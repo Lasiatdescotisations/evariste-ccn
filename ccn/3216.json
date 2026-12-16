@@ -1,0 +1,2266 @@
+{
+  "idcc": "3216",
+  "titre": "Convention collective nationale des salariés du négoce des matériaux de construction du 8 décembre 2015",
+  "titre_court": "Négoce des matériaux de construction",
+  "mots_cles": [
+    "négoce de matériaux",
+    "matériaux de construction",
+    "négoce bois",
+    "bois d'œuvre",
+    "FNBM",
+    "distribution matériaux",
+    "quincaillerie bâtiment"
+  ],
+  "kali": {
+    "cont": "KALICONT000034335661",
+    "legifrance": "2026-12-15"
+  },
+  "classifications": [
+    {
+      "id": "cl2015",
+      "libelle": "OETAM niveaux I à V et cadres niveaux VI à IX (coefficients)",
+      "niveaux": [
+        {
+          "id": "I",
+          "libelle": "Niveau I, coefficient 165",
+          "categorie": "employe",
+          "position": "I",
+          "coefficient": 165,
+          "alias_dsn": [
+            "\\b(coef\\w*\\.?\\s*)?165\\b",
+            "^\\s*I\\s*-?\\s*\\s*$"
+          ]
+        },
+        {
+          "id": "IIA",
+          "libelle": "Niveau II échelon A, coefficient 170",
+          "categorie": "employe",
+          "position": "II",
+          "coefficient": 170,
+          "alias_dsn": [
+            "\\b(coef\\w*\\.?\\s*)?170\\b",
+            "^\\s*II\\s*-?\\s*A\\s*$"
+          ]
+        },
+        {
+          "id": "IIB",
+          "libelle": "Niveau II échelon B, coefficient 180",
+          "categorie": "employe",
+          "position": "II",
+          "coefficient": 180,
+          "alias_dsn": [
+            "\\b(coef\\w*\\.?\\s*)?180\\b",
+            "^\\s*II\\s*-?\\s*B\\s*$"
+          ]
+        },
+        {
+          "id": "IIC",
+          "libelle": "Niveau II échelon C, coefficient 195",
+          "categorie": "employe",
+          "position": "II",
+          "coefficient": 195,
+          "alias_dsn": [
+            "\\b(coef\\w*\\.?\\s*)?195\\b",
+            "^\\s*II\\s*-?\\s*C\\s*$"
+          ]
+        },
+        {
+          "id": "IIIA",
+          "libelle": "Niveau III échelon A, coefficient 210",
+          "categorie": "employe",
+          "position": "III",
+          "coefficient": 210,
+          "alias_dsn": [
+            "\\b(coef\\w*\\.?\\s*)?210\\b",
+            "^\\s*III\\s*-?\\s*A\\s*$"
+          ]
+        },
+        {
+          "id": "IIIB",
+          "libelle": "Niveau III échelon B, coefficient 225",
+          "categorie": "employe",
+          "position": "III",
+          "coefficient": 225,
+          "alias_dsn": [
+            "\\b(coef\\w*\\.?\\s*)?225\\b",
+            "^\\s*III\\s*-?\\s*B\\s*$"
+          ]
+        },
+        {
+          "id": "IIIC",
+          "libelle": "Niveau III échelon C, coefficient 245",
+          "categorie": "employe",
+          "position": "III",
+          "coefficient": 245,
+          "alias_dsn": [
+            "\\b(coef\\w*\\.?\\s*)?245\\b",
+            "^\\s*III\\s*-?\\s*C\\s*$"
+          ]
+        },
+        {
+          "id": "IVA",
+          "libelle": "Niveau IV échelon A, coefficient 250",
+          "categorie": "technicien",
+          "position": "IV",
+          "coefficient": 250,
+          "alias_dsn": [
+            "\\b(coef\\w*\\.?\\s*)?250\\b",
+            "^\\s*IV\\s*-?\\s*A\\s*$"
+          ]
+        },
+        {
+          "id": "IVB",
+          "libelle": "Niveau IV échelon B, coefficient 270",
+          "categorie": "technicien",
+          "position": "IV",
+          "coefficient": 270,
+          "alias_dsn": [
+            "\\b(coef\\w*\\.?\\s*)?270\\b",
+            "^\\s*IV\\s*-?\\s*B\\s*$"
+          ]
+        },
+        {
+          "id": "IVC",
+          "libelle": "Niveau IV échelon C, coefficient 290",
+          "categorie": "technicien",
+          "position": "IV",
+          "coefficient": 290,
+          "alias_dsn": [
+            "\\b(coef\\w*\\.?\\s*)?290\\b",
+            "^\\s*IV\\s*-?\\s*C\\s*$"
+          ]
+        },
+        {
+          "id": "VA",
+          "libelle": "Niveau V échelon A, coefficient 310",
+          "categorie": "agent_maitrise",
+          "position": "V",
+          "coefficient": 310,
+          "alias_dsn": [
+            "\\b(coef\\w*\\.?\\s*)?310\\b",
+            "^\\s*V\\s*-?\\s*A\\s*$"
+          ]
+        },
+        {
+          "id": "VB",
+          "libelle": "Niveau V échelon B, coefficient 330",
+          "categorie": "agent_maitrise",
+          "position": "V",
+          "coefficient": 330,
+          "alias_dsn": [
+            "\\b(coef\\w*\\.?\\s*)?330\\b",
+            "^\\s*V\\s*-?\\s*B\\s*$"
+          ]
+        },
+        {
+          "id": "VC",
+          "libelle": "Niveau V échelon C, coefficient 350",
+          "categorie": "agent_maitrise",
+          "position": "V",
+          "coefficient": 350,
+          "alias_dsn": [
+            "\\b(coef\\w*\\.?\\s*)?350\\b",
+            "^\\s*V\\s*-?\\s*C\\s*$"
+          ]
+        },
+        {
+          "id": "CVIA",
+          "libelle": "Niveau VI échelon A, coefficient 350",
+          "categorie": "cadre",
+          "position": "VI",
+          "coefficient": 350,
+          "alias_dsn": [
+            "\\b(coef\\w*\\.?\\s*)?350\\b",
+            "^\\s*VI\\s*-?\\s*A\\s*$"
+          ]
+        },
+        {
+          "id": "CVIB",
+          "libelle": "Niveau VI échelon B, coefficient 380",
+          "categorie": "cadre",
+          "position": "VI",
+          "coefficient": 380,
+          "alias_dsn": [
+            "\\b(coef\\w*\\.?\\s*)?380\\b",
+            "^\\s*VI\\s*-?\\s*B\\s*$"
+          ]
+        },
+        {
+          "id": "CVIIA",
+          "libelle": "Niveau VII échelon A, coefficient 410",
+          "categorie": "cadre",
+          "position": "VII",
+          "coefficient": 410,
+          "alias_dsn": [
+            "\\b(coef\\w*\\.?\\s*)?410\\b",
+            "^\\s*VII\\s*-?\\s*A\\s*$"
+          ]
+        },
+        {
+          "id": "CVIIB",
+          "libelle": "Niveau VII échelon B, coefficient 450",
+          "categorie": "cadre",
+          "position": "VII",
+          "coefficient": 450,
+          "alias_dsn": [
+            "\\b(coef\\w*\\.?\\s*)?450\\b",
+            "^\\s*VII\\s*-?\\s*B\\s*$"
+          ]
+        },
+        {
+          "id": "CVIIC",
+          "libelle": "Niveau VII échelon C, coefficient 490",
+          "categorie": "cadre",
+          "position": "VII",
+          "coefficient": 490,
+          "alias_dsn": [
+            "\\b(coef\\w*\\.?\\s*)?490\\b",
+            "^\\s*VII\\s*-?\\s*C\\s*$"
+          ]
+        },
+        {
+          "id": "CVIIIA",
+          "libelle": "Niveau VIII échelon A, coefficient 550",
+          "categorie": "cadre",
+          "position": "VIII",
+          "coefficient": 550,
+          "alias_dsn": [
+            "\\b(coef\\w*\\.?\\s*)?550\\b",
+            "^\\s*VIII\\s*-?\\s*A\\s*$"
+          ]
+        },
+        {
+          "id": "CVIIIB",
+          "libelle": "Niveau VIII échelon B, coefficient 600",
+          "categorie": "cadre",
+          "position": "VIII",
+          "coefficient": 600,
+          "alias_dsn": [
+            "\\b(coef\\w*\\.?\\s*)?600\\b",
+            "^\\s*VIII\\s*-?\\s*B\\s*$"
+          ]
+        },
+        {
+          "id": "CVIIIC",
+          "libelle": "Niveau VIII échelon C, coefficient 650",
+          "categorie": "cadre",
+          "position": "VIII",
+          "coefficient": 650,
+          "alias_dsn": [
+            "\\b(coef\\w*\\.?\\s*)?650\\b",
+            "^\\s*VIII\\s*-?\\s*C\\s*$"
+          ]
+        },
+        {
+          "id": "CIXA",
+          "libelle": "Niveau IX échelon A, coefficient 680",
+          "categorie": "cadre",
+          "position": "IX",
+          "coefficient": 680,
+          "alias_dsn": [
+            "\\b(coef\\w*\\.?\\s*)?680\\b",
+            "^\\s*IX\\s*-?\\s*A\\s*$"
+          ]
+        },
+        {
+          "id": "CIXB",
+          "libelle": "Niveau IX échelon B, coefficient 750",
+          "categorie": "cadre",
+          "position": "IX",
+          "coefficient": 750,
+          "alias_dsn": [
+            "\\b(coef\\w*\\.?\\s*)?750\\b",
+            "^\\s*IX\\s*-?\\s*B\\s*$"
+          ]
+        }
+      ]
+    }
+  ],
+  "regles": [
+    {
+      "id": "minima.oetam.2026",
+      "theme": "minima",
+      "effet": {
+        "debut": "2026-05-11",
+        "condition": "Avenant étendu par arrêté du 4 mai 2026 (JO du 10 mai 2026) ; dès le 1er mars 2026 pour les adhérents des organisations signataires."
+      },
+      "champ": {
+        "niveaux": [
+          "I",
+          "IIA",
+          "IIB",
+          "IIC",
+          "IIIA",
+          "IIIB",
+          "IIIC",
+          "IVA",
+          "IVB",
+          "IVC",
+          "VA",
+          "VB",
+          "VC"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-15",
+      "source": [
+        {
+          "texte": "KALITEXT000032593548",
+          "titre_texte": "Convention collective nationale des salariés du négoce des matériaux de construction du 8 décembre 2015",
+          "article": "KALIARTI000054308547",
+          "num": "2.2",
+          "extension": "2026-05-10"
+        }
+      ],
+      "parametres": {
+        "unite": "mensuel",
+        "base_horaire_mensuelle": 151.67,
+        "valeurs": [
+          {
+            "niveau": "I",
+            "montant": 1848.65
+          },
+          {
+            "niveau": "IIA",
+            "montant": 1856.0
+          },
+          {
+            "niveau": "IIB",
+            "montant": 1869.0
+          },
+          {
+            "niveau": "IIC",
+            "montant": 1929.0
+          },
+          {
+            "niveau": "IIIA",
+            "montant": 1989.0
+          },
+          {
+            "niveau": "IIIB",
+            "montant": 2049.0
+          },
+          {
+            "niveau": "IIIC",
+            "montant": 2129.0
+          },
+          {
+            "niveau": "IVA",
+            "montant": 2149.0
+          },
+          {
+            "niveau": "IVB",
+            "montant": 2229.0
+          },
+          {
+            "niveau": "IVC",
+            "montant": 2309.0
+          },
+          {
+            "niveau": "VA",
+            "montant": 2389.0
+          },
+          {
+            "niveau": "VB",
+            "montant": 2469.0
+          },
+          {
+            "niveau": "VC",
+            "montant": 2549.0
+          }
+        ]
+      },
+      "notes": [
+        "Formule : coefficient × 4 € + partie fixe (1 188,65 € au coef. 165, 1 176 € au coef. 170, 1 149 € au-delà).",
+        "Article 2.2 dans sa rédaction issue de l'avenant du 12 février 2026."
+      ]
+    },
+    {
+      "id": "minima.cadres.2026",
+      "theme": "minima",
+      "effet": {
+        "debut": "2026-05-11",
+        "condition": "Avenant étendu par arrêté du 4 mai 2026 (JO du 10 mai 2026) ; dès le 1er mars 2026 pour les adhérents des organisations signataires."
+      },
+      "champ": {
+        "niveaux": [
+          "CVIA",
+          "CVIB",
+          "CVIIA",
+          "CVIIB",
+          "CVIIC",
+          "CVIIIA",
+          "CVIIIB",
+          "CVIIIC",
+          "CIXA",
+          "CIXB"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-15",
+      "source": [
+        {
+          "texte": "KALITEXT000032593548",
+          "titre_texte": "Convention collective nationale des salariés du négoce des matériaux de construction du 8 décembre 2015",
+          "article": "KALIARTI000054308543",
+          "num": "3.2.5",
+          "extension": "2026-05-10"
+        }
+      ],
+      "parametres": {
+        "unite": "annuel",
+        "assiette": "Rémunération brute annuelle cotisée de l'année civile, hors heures supplémentaires et complémentaires, frais, épargne salariale, primes liées aux conditions de travail, indemnités de rupture et compléments maladie (art. 3.2.3)",
+        "valeurs": [
+          {
+            "niveau": "CVIA",
+            "montant": 33190.5
+          },
+          {
+            "niveau": "CVIB",
+            "montant": 36035.4
+          },
+          {
+            "niveau": "CVIIA",
+            "montant": 38880.3
+          },
+          {
+            "niveau": "CVIIB",
+            "montant": 42673.5
+          },
+          {
+            "niveau": "CVIIC",
+            "montant": 46466.7
+          },
+          {
+            "niveau": "CVIIIA",
+            "montant": 52156.5
+          },
+          {
+            "niveau": "CVIIIB",
+            "montant": 56898.0
+          },
+          {
+            "niveau": "CVIIIC",
+            "montant": 61639.5
+          },
+          {
+            "niveau": "CIXA",
+            "montant": 64484.4
+          },
+          {
+            "niveau": "CIXB",
+            "montant": 71122.5
+          }
+        ]
+      },
+      "notes": [
+        "Rémunération minimale annuelle garantie (RMAG) = 94,83 € × coefficient × 12,2 ; valeurs de la grille au 1er mars 2026 (VPA 94,83).",
+        "Contrôle en fin d'année civile, régularisation au plus tard fin janvier ou au solde de tout compte ; prorata calendaire."
+      ]
+    },
+    {
+      "id": "essai.2016",
+      "theme": "periode_essai",
+      "effet": {
+        "debut": "2017-05-01",
+        "debut_estime": true,
+        "condition": "Convention étendue par arrêté du 21 mars 2017 (date d'effet pour toutes les entreprises estimée)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-15",
+      "source": [
+        {
+          "texte": "KALITEXT000032593548",
+          "titre_texte": "Convention collective nationale des salariés du négoce des matériaux de construction du 8 décembre 2015",
+          "article": "KALIARTI000032593657",
+          "num": "2.1.1"
+        },
+        {
+          "texte": "KALITEXT000032593548",
+          "titre_texte": "Convention collective nationale des salariés du négoce des matériaux de construction du 8 décembre 2015",
+          "article": "KALIARTI000032593696",
+          "num": "3.1.1"
+        }
+      ],
+      "parametres": {
+        "conclu_le": "2015-12-08",
+        "lignes": [
+          {
+            "niveaux": [
+              "I",
+              "IIA",
+              "IIB",
+              "IIC",
+              "IIIA",
+              "IIIB",
+              "IIIC"
+            ],
+            "duree": 2,
+            "unite": "mois",
+            "renouvellement": 2
+          },
+          {
+            "niveaux": [
+              "IVA",
+              "IVB",
+              "IVC",
+              "VA",
+              "VB",
+              "VC"
+            ],
+            "duree": 3,
+            "unite": "mois",
+            "renouvellement": 3
+          },
+          {
+            "niveaux": [
+              "CVIA",
+              "CVIB",
+              "CVIIA",
+              "CVIIB",
+              "CVIIC",
+              "CVIIIA",
+              "CVIIIB",
+              "CVIIIC",
+              "CIXA",
+              "CIXB"
+            ],
+            "duree": 4,
+            "unite": "mois",
+            "renouvellement": 4
+          }
+        ]
+      },
+      "notes": [
+        "Renouvellement par écrit, s'il est prévu au contrat ou à la lettre d'embauche.",
+        "Durée des CDD, intérim, apprentissage ou stage de fin d'études déduite (stage : moitié au plus)."
+      ]
+    },
+    {
+      "id": "preavis.2016",
+      "theme": "preavis",
+      "effet": {
+        "debut": "2017-05-01",
+        "debut_estime": true,
+        "condition": "Convention étendue par arrêté du 21 mars 2017 (date d'effet pour toutes les entreprises estimée)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-15",
+      "source": [
+        {
+          "texte": "KALITEXT000032593548",
+          "titre_texte": "Convention collective nationale des salariés du négoce des matériaux de construction du 8 décembre 2015",
+          "article": "KALIARTI000032593680",
+          "num": "2.6.1.2"
+        },
+        {
+          "texte": "KALITEXT000032593548",
+          "titre_texte": "Convention collective nationale des salariés du négoce des matériaux de construction du 8 décembre 2015",
+          "article": "KALIARTI000032593686",
+          "num": "2.6.2.2"
+        },
+        {
+          "texte": "KALITEXT000032593548",
+          "titre_texte": "Convention collective nationale des salariés du négoce des matériaux de construction du 8 décembre 2015",
+          "article": "KALIARTI000032593719",
+          "num": "3.7.1.2"
+        },
+        {
+          "texte": "KALITEXT000032593548",
+          "titre_texte": "Convention collective nationale des salariés du négoce des matériaux de construction du 8 décembre 2015",
+          "article": "KALIARTI000032593724",
+          "num": "3.7.2.2"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "motif": "tous",
+            "niveaux": [
+              "I",
+              "IIA",
+              "IIB",
+              "IIC",
+              "IIIA",
+              "IIIB",
+              "IIIC",
+              "IVA",
+              "IVB",
+              "IVC",
+              "VA",
+              "VB",
+              "VC",
+              "CVIA",
+              "CVIB",
+              "CVIIA",
+              "CVIIB",
+              "CVIIC",
+              "CVIIIA",
+              "CVIIIB",
+              "CVIIIC",
+              "CIXA",
+              "CIXB"
+            ],
+            "duree": 1,
+            "unite": "semaines"
+          },
+          {
+            "motif": "tous",
+            "niveaux": [
+              "I",
+              "IIA",
+              "IIB",
+              "IIC",
+              "IIIA",
+              "IIIB",
+              "IIIC",
+              "IVA",
+              "IVB",
+              "IVC",
+              "VA",
+              "VB",
+              "VC",
+              "CVIA",
+              "CVIB",
+              "CVIIA",
+              "CVIIB",
+              "CVIIC",
+              "CVIIIA",
+              "CVIIIB",
+              "CVIIIC",
+              "CIXA",
+              "CIXB"
+            ],
+            "anciennete_min_annees": 0.5,
+            "duree": 1,
+            "unite": "mois"
+          },
+          {
+            "motif": "licenciement",
+            "niveaux": [
+              "I",
+              "IIA",
+              "IIB",
+              "IIC",
+              "IIIA",
+              "IIIB",
+              "IIIC",
+              "IVA",
+              "IVB",
+              "IVC",
+              "VA",
+              "VB",
+              "VC"
+            ],
+            "anciennete_min_annees": 1,
+            "duree": 2,
+            "unite": "mois"
+          },
+          {
+            "motif": "tous",
+            "niveaux": [
+              "CVIA",
+              "CVIB",
+              "CVIIA",
+              "CVIIB",
+              "CVIIC",
+              "CVIIIA",
+              "CVIIIB",
+              "CVIIIC",
+              "CIXA",
+              "CIXB"
+            ],
+            "anciennete_min_annees": 1,
+            "duree": 3,
+            "unite": "mois"
+          }
+        ]
+      },
+      "notes": [
+        "OETAM démissionnaires : 1 mois à partir de 6 mois d'ancienneté (pas d'allongement après 1 an).",
+        "Recherche d'emploi : 2 heures par jour (OETAM), 50 heures par mois (cadres)."
+      ]
+    },
+    {
+      "id": "anciennete.i.2026",
+      "theme": "anciennete",
+      "effet": {
+        "debut": "2026-05-11",
+        "condition": "Avenant étendu par arrêté du 4 mai 2026 (JO du 10 mai 2026) ; dès le 1er mars 2026 pour les adhérents des organisations signataires."
+      },
+      "champ": {
+        "niveaux": [
+          "I"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-15",
+      "source": [
+        {
+          "texte": "KALITEXT000032593548",
+          "titre_texte": "Convention collective nationale des salariés du négoce des matériaux de construction du 8 décembre 2015",
+          "article": "KALIARTI000054308545",
+          "num": "2.3.3",
+          "extension": "2026-05-10"
+        },
+        {
+          "texte": "KALITEXT000032593548",
+          "titre_texte": "Convention collective nationale des salariés du négoce des matériaux de construction du 8 décembre 2015",
+          "article": "KALIARTI000032593661",
+          "num": "2.3.1"
+        }
+      ],
+      "parametres": {
+        "base": "montant_fixe",
+        "annees_min": 3,
+        "paliers": [
+          {
+            "annees": 3,
+            "taux": 38.51
+          },
+          {
+            "annees": 6,
+            "taux": 77.02
+          },
+          {
+            "annees": 9,
+            "taux": 115.53
+          },
+          {
+            "annees": 12,
+            "taux": 154.05
+          },
+          {
+            "annees": 15,
+            "taux": 192.56
+          }
+        ],
+        "incluse_dans_minimum": false
+      },
+      "notes": [
+        "Coefficient 165 : barème mensuel pour la durée légale, au prorata en cas de temps partiel ; barème inchangé au 1er mars 2026.",
+        "Due à partir du 1er jour du mois de la date anniversaire ; cadres : pas de prime d'ancienneté."
+      ]
+    },
+    {
+      "id": "anciennete.iia.2026",
+      "theme": "anciennete",
+      "effet": {
+        "debut": "2026-05-11",
+        "condition": "Avenant étendu par arrêté du 4 mai 2026 (JO du 10 mai 2026) ; dès le 1er mars 2026 pour les adhérents des organisations signataires."
+      },
+      "champ": {
+        "niveaux": [
+          "IIA"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-15",
+      "source": [
+        {
+          "texte": "KALITEXT000032593548",
+          "titre_texte": "Convention collective nationale des salariés du négoce des matériaux de construction du 8 décembre 2015",
+          "article": "KALIARTI000054308545",
+          "num": "2.3.3",
+          "extension": "2026-05-10"
+        },
+        {
+          "texte": "KALITEXT000032593548",
+          "titre_texte": "Convention collective nationale des salariés du négoce des matériaux de construction du 8 décembre 2015",
+          "article": "KALIARTI000032593661",
+          "num": "2.3.1"
+        }
+      ],
+      "parametres": {
+        "base": "montant_fixe",
+        "annees_min": 3,
+        "paliers": [
+          {
+            "annees": 3,
+            "taux": 38.82
+          },
+          {
+            "annees": 6,
+            "taux": 77.65
+          },
+          {
+            "annees": 9,
+            "taux": 116.48
+          },
+          {
+            "annees": 12,
+            "taux": 155.3
+          },
+          {
+            "annees": 15,
+            "taux": 194.13
+          }
+        ],
+        "incluse_dans_minimum": false
+      },
+      "notes": [
+        "Coefficient 170 : barème mensuel pour la durée légale, au prorata en cas de temps partiel ; barème inchangé au 1er mars 2026.",
+        "Due à partir du 1er jour du mois de la date anniversaire ; cadres : pas de prime d'ancienneté."
+      ]
+    },
+    {
+      "id": "anciennete.iib.2026",
+      "theme": "anciennete",
+      "effet": {
+        "debut": "2026-05-11",
+        "condition": "Avenant étendu par arrêté du 4 mai 2026 (JO du 10 mai 2026) ; dès le 1er mars 2026 pour les adhérents des organisations signataires."
+      },
+      "champ": {
+        "niveaux": [
+          "IIB"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-15",
+      "source": [
+        {
+          "texte": "KALITEXT000032593548",
+          "titre_texte": "Convention collective nationale des salariés du négoce des matériaux de construction du 8 décembre 2015",
+          "article": "KALIARTI000054308545",
+          "num": "2.3.3",
+          "extension": "2026-05-10"
+        },
+        {
+          "texte": "KALITEXT000032593548",
+          "titre_texte": "Convention collective nationale des salariés du négoce des matériaux de construction du 8 décembre 2015",
+          "article": "KALIARTI000032593661",
+          "num": "2.3.1"
+        }
+      ],
+      "parametres": {
+        "base": "montant_fixe",
+        "annees_min": 3,
+        "paliers": [
+          {
+            "annees": 3,
+            "taux": 39.53
+          },
+          {
+            "annees": 6,
+            "taux": 79.06
+          },
+          {
+            "annees": 9,
+            "taux": 118.59
+          },
+          {
+            "annees": 12,
+            "taux": 158.13
+          },
+          {
+            "annees": 15,
+            "taux": 197.65
+          }
+        ],
+        "incluse_dans_minimum": false
+      },
+      "notes": [
+        "Coefficient 180 : barème mensuel pour la durée légale, au prorata en cas de temps partiel ; barème inchangé au 1er mars 2026.",
+        "Due à partir du 1er jour du mois de la date anniversaire ; cadres : pas de prime d'ancienneté."
+      ]
+    },
+    {
+      "id": "anciennete.iic.2026",
+      "theme": "anciennete",
+      "effet": {
+        "debut": "2026-05-11",
+        "condition": "Avenant étendu par arrêté du 4 mai 2026 (JO du 10 mai 2026) ; dès le 1er mars 2026 pour les adhérents des organisations signataires."
+      },
+      "champ": {
+        "niveaux": [
+          "IIC"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-15",
+      "source": [
+        {
+          "texte": "KALITEXT000032593548",
+          "titre_texte": "Convention collective nationale des salariés du négoce des matériaux de construction du 8 décembre 2015",
+          "article": "KALIARTI000054308545",
+          "num": "2.3.3",
+          "extension": "2026-05-10"
+        },
+        {
+          "texte": "KALITEXT000032593548",
+          "titre_texte": "Convention collective nationale des salariés du négoce des matériaux de construction du 8 décembre 2015",
+          "article": "KALIARTI000032593661",
+          "num": "2.3.1"
+        }
+      ],
+      "parametres": {
+        "base": "montant_fixe",
+        "annees_min": 3,
+        "paliers": [
+          {
+            "annees": 3,
+            "taux": 40.93
+          },
+          {
+            "annees": 6,
+            "taux": 81.86
+          },
+          {
+            "annees": 9,
+            "taux": 122.78
+          },
+          {
+            "annees": 12,
+            "taux": 163.72
+          },
+          {
+            "annees": 15,
+            "taux": 204.65
+          }
+        ],
+        "incluse_dans_minimum": false
+      },
+      "notes": [
+        "Coefficient 195 : barème mensuel pour la durée légale, au prorata en cas de temps partiel ; barème inchangé au 1er mars 2026.",
+        "Due à partir du 1er jour du mois de la date anniversaire ; cadres : pas de prime d'ancienneté."
+      ]
+    },
+    {
+      "id": "anciennete.iiia.2026",
+      "theme": "anciennete",
+      "effet": {
+        "debut": "2026-05-11",
+        "condition": "Avenant étendu par arrêté du 4 mai 2026 (JO du 10 mai 2026) ; dès le 1er mars 2026 pour les adhérents des organisations signataires."
+      },
+      "champ": {
+        "niveaux": [
+          "IIIA"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-15",
+      "source": [
+        {
+          "texte": "KALITEXT000032593548",
+          "titre_texte": "Convention collective nationale des salariés du négoce des matériaux de construction du 8 décembre 2015",
+          "article": "KALIARTI000054308545",
+          "num": "2.3.3",
+          "extension": "2026-05-10"
+        },
+        {
+          "texte": "KALITEXT000032593548",
+          "titre_texte": "Convention collective nationale des salariés du négoce des matériaux de construction du 8 décembre 2015",
+          "article": "KALIARTI000032593661",
+          "num": "2.3.1"
+        }
+      ],
+      "parametres": {
+        "base": "montant_fixe",
+        "annees_min": 3,
+        "paliers": [
+          {
+            "annees": 3,
+            "taux": 42.32
+          },
+          {
+            "annees": 6,
+            "taux": 84.65
+          },
+          {
+            "annees": 9,
+            "taux": 126.99
+          },
+          {
+            "annees": 12,
+            "taux": 169.3
+          },
+          {
+            "annees": 15,
+            "taux": 211.64
+          }
+        ],
+        "incluse_dans_minimum": false
+      },
+      "notes": [
+        "Coefficient 210 : barème mensuel pour la durée légale, au prorata en cas de temps partiel ; barème inchangé au 1er mars 2026.",
+        "Due à partir du 1er jour du mois de la date anniversaire ; cadres : pas de prime d'ancienneté."
+      ]
+    },
+    {
+      "id": "anciennete.iiib.2026",
+      "theme": "anciennete",
+      "effet": {
+        "debut": "2026-05-11",
+        "condition": "Avenant étendu par arrêté du 4 mai 2026 (JO du 10 mai 2026) ; dès le 1er mars 2026 pour les adhérents des organisations signataires."
+      },
+      "champ": {
+        "niveaux": [
+          "IIIB"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-15",
+      "source": [
+        {
+          "texte": "KALITEXT000032593548",
+          "titre_texte": "Convention collective nationale des salariés du négoce des matériaux de construction du 8 décembre 2015",
+          "article": "KALIARTI000054308545",
+          "num": "2.3.3",
+          "extension": "2026-05-10"
+        },
+        {
+          "texte": "KALITEXT000032593548",
+          "titre_texte": "Convention collective nationale des salariés du négoce des matériaux de construction du 8 décembre 2015",
+          "article": "KALIARTI000032593661",
+          "num": "2.3.1"
+        }
+      ],
+      "parametres": {
+        "base": "montant_fixe",
+        "annees_min": 3,
+        "paliers": [
+          {
+            "annees": 3,
+            "taux": 43.73
+          },
+          {
+            "annees": 6,
+            "taux": 87.45
+          },
+          {
+            "annees": 9,
+            "taux": 131.18
+          },
+          {
+            "annees": 12,
+            "taux": 174.91
+          },
+          {
+            "annees": 15,
+            "taux": 218.63
+          }
+        ],
+        "incluse_dans_minimum": false
+      },
+      "notes": [
+        "Coefficient 225 : barème mensuel pour la durée légale, au prorata en cas de temps partiel ; barème inchangé au 1er mars 2026.",
+        "Due à partir du 1er jour du mois de la date anniversaire ; cadres : pas de prime d'ancienneté."
+      ]
+    },
+    {
+      "id": "anciennete.iiic.2026",
+      "theme": "anciennete",
+      "effet": {
+        "debut": "2026-05-11",
+        "condition": "Avenant étendu par arrêté du 4 mai 2026 (JO du 10 mai 2026) ; dès le 1er mars 2026 pour les adhérents des organisations signataires."
+      },
+      "champ": {
+        "niveaux": [
+          "IIIC"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-15",
+      "source": [
+        {
+          "texte": "KALITEXT000032593548",
+          "titre_texte": "Convention collective nationale des salariés du négoce des matériaux de construction du 8 décembre 2015",
+          "article": "KALIARTI000054308545",
+          "num": "2.3.3",
+          "extension": "2026-05-10"
+        },
+        {
+          "texte": "KALITEXT000032593548",
+          "titre_texte": "Convention collective nationale des salariés du négoce des matériaux de construction du 8 décembre 2015",
+          "article": "KALIARTI000032593661",
+          "num": "2.3.1"
+        }
+      ],
+      "parametres": {
+        "base": "montant_fixe",
+        "annees_min": 3,
+        "paliers": [
+          {
+            "annees": 3,
+            "taux": 45.59
+          },
+          {
+            "annees": 6,
+            "taux": 91.18
+          },
+          {
+            "annees": 9,
+            "taux": 136.77
+          },
+          {
+            "annees": 12,
+            "taux": 182.37
+          },
+          {
+            "annees": 15,
+            "taux": 227.95
+          }
+        ],
+        "incluse_dans_minimum": false
+      },
+      "notes": [
+        "Coefficient 245 : barème mensuel pour la durée légale, au prorata en cas de temps partiel ; barème inchangé au 1er mars 2026.",
+        "Due à partir du 1er jour du mois de la date anniversaire ; cadres : pas de prime d'ancienneté."
+      ]
+    },
+    {
+      "id": "anciennete.iva.2026",
+      "theme": "anciennete",
+      "effet": {
+        "debut": "2026-05-11",
+        "condition": "Avenant étendu par arrêté du 4 mai 2026 (JO du 10 mai 2026) ; dès le 1er mars 2026 pour les adhérents des organisations signataires."
+      },
+      "champ": {
+        "niveaux": [
+          "IVA"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-15",
+      "source": [
+        {
+          "texte": "KALITEXT000032593548",
+          "titre_texte": "Convention collective nationale des salariés du négoce des matériaux de construction du 8 décembre 2015",
+          "article": "KALIARTI000054308545",
+          "num": "2.3.3",
+          "extension": "2026-05-10"
+        },
+        {
+          "texte": "KALITEXT000032593548",
+          "titre_texte": "Convention collective nationale des salariés du négoce des matériaux de construction du 8 décembre 2015",
+          "article": "KALIARTI000032593661",
+          "num": "2.3.1"
+        }
+      ],
+      "parametres": {
+        "base": "montant_fixe",
+        "annees_min": 3,
+        "paliers": [
+          {
+            "annees": 3,
+            "taux": 46.06
+          },
+          {
+            "annees": 6,
+            "taux": 92.12
+          },
+          {
+            "annees": 9,
+            "taux": 138.17
+          },
+          {
+            "annees": 12,
+            "taux": 184.23
+          },
+          {
+            "annees": 15,
+            "taux": 230.29
+          }
+        ],
+        "incluse_dans_minimum": false
+      },
+      "notes": [
+        "Coefficient 250 : barème mensuel pour la durée légale, au prorata en cas de temps partiel ; barème inchangé au 1er mars 2026.",
+        "Due à partir du 1er jour du mois de la date anniversaire ; cadres : pas de prime d'ancienneté."
+      ]
+    },
+    {
+      "id": "anciennete.ivb.2026",
+      "theme": "anciennete",
+      "effet": {
+        "debut": "2026-05-11",
+        "condition": "Avenant étendu par arrêté du 4 mai 2026 (JO du 10 mai 2026) ; dès le 1er mars 2026 pour les adhérents des organisations signataires."
+      },
+      "champ": {
+        "niveaux": [
+          "IVB"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-15",
+      "source": [
+        {
+          "texte": "KALITEXT000032593548",
+          "titre_texte": "Convention collective nationale des salariés du négoce des matériaux de construction du 8 décembre 2015",
+          "article": "KALIARTI000054308545",
+          "num": "2.3.3",
+          "extension": "2026-05-10"
+        },
+        {
+          "texte": "KALITEXT000032593548",
+          "titre_texte": "Convention collective nationale des salariés du négoce des matériaux de construction du 8 décembre 2015",
+          "article": "KALIARTI000032593661",
+          "num": "2.3.1"
+        }
+      ],
+      "parametres": {
+        "base": "montant_fixe",
+        "annees_min": 3,
+        "paliers": [
+          {
+            "annees": 3,
+            "taux": 47.92
+          },
+          {
+            "annees": 6,
+            "taux": 95.85
+          },
+          {
+            "annees": 9,
+            "taux": 143.77
+          },
+          {
+            "annees": 12,
+            "taux": 191.7
+          },
+          {
+            "annees": 15,
+            "taux": 239.61
+          }
+        ],
+        "incluse_dans_minimum": false
+      },
+      "notes": [
+        "Coefficient 270 : barème mensuel pour la durée légale, au prorata en cas de temps partiel ; barème inchangé au 1er mars 2026.",
+        "Due à partir du 1er jour du mois de la date anniversaire ; cadres : pas de prime d'ancienneté."
+      ]
+    },
+    {
+      "id": "anciennete.ivc.2026",
+      "theme": "anciennete",
+      "effet": {
+        "debut": "2026-05-11",
+        "condition": "Avenant étendu par arrêté du 4 mai 2026 (JO du 10 mai 2026) ; dès le 1er mars 2026 pour les adhérents des organisations signataires."
+      },
+      "champ": {
+        "niveaux": [
+          "IVC"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-15",
+      "source": [
+        {
+          "texte": "KALITEXT000032593548",
+          "titre_texte": "Convention collective nationale des salariés du négoce des matériaux de construction du 8 décembre 2015",
+          "article": "KALIARTI000054308545",
+          "num": "2.3.3",
+          "extension": "2026-05-10"
+        },
+        {
+          "texte": "KALITEXT000032593548",
+          "titre_texte": "Convention collective nationale des salariés du négoce des matériaux de construction du 8 décembre 2015",
+          "article": "KALIARTI000032593661",
+          "num": "2.3.1"
+        }
+      ],
+      "parametres": {
+        "base": "montant_fixe",
+        "annees_min": 3,
+        "paliers": [
+          {
+            "annees": 3,
+            "taux": 49.79
+          },
+          {
+            "annees": 6,
+            "taux": 99.58
+          },
+          {
+            "annees": 9,
+            "taux": 149.36
+          },
+          {
+            "annees": 12,
+            "taux": 199.15
+          },
+          {
+            "annees": 15,
+            "taux": 248.94
+          }
+        ],
+        "incluse_dans_minimum": false
+      },
+      "notes": [
+        "Coefficient 290 : barème mensuel pour la durée légale, au prorata en cas de temps partiel ; barème inchangé au 1er mars 2026.",
+        "Due à partir du 1er jour du mois de la date anniversaire ; cadres : pas de prime d'ancienneté."
+      ]
+    },
+    {
+      "id": "anciennete.va.2026",
+      "theme": "anciennete",
+      "effet": {
+        "debut": "2026-05-11",
+        "condition": "Avenant étendu par arrêté du 4 mai 2026 (JO du 10 mai 2026) ; dès le 1er mars 2026 pour les adhérents des organisations signataires."
+      },
+      "champ": {
+        "niveaux": [
+          "VA"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-15",
+      "source": [
+        {
+          "texte": "KALITEXT000032593548",
+          "titre_texte": "Convention collective nationale des salariés du négoce des matériaux de construction du 8 décembre 2015",
+          "article": "KALIARTI000054308545",
+          "num": "2.3.3",
+          "extension": "2026-05-10"
+        },
+        {
+          "texte": "KALITEXT000032593548",
+          "titre_texte": "Convention collective nationale des salariés du négoce des matériaux de construction du 8 décembre 2015",
+          "article": "KALIARTI000032593661",
+          "num": "2.3.1"
+        }
+      ],
+      "parametres": {
+        "base": "montant_fixe",
+        "annees_min": 3,
+        "paliers": [
+          {
+            "annees": 3,
+            "taux": 51.64
+          },
+          {
+            "annees": 6,
+            "taux": 103.3
+          },
+          {
+            "annees": 9,
+            "taux": 154.95
+          },
+          {
+            "annees": 12,
+            "taux": 206.61
+          },
+          {
+            "annees": 15,
+            "taux": 258.26
+          }
+        ],
+        "incluse_dans_minimum": false
+      },
+      "notes": [
+        "Coefficient 310 : barème mensuel pour la durée légale, au prorata en cas de temps partiel ; barème inchangé au 1er mars 2026.",
+        "Due à partir du 1er jour du mois de la date anniversaire ; cadres : pas de prime d'ancienneté."
+      ]
+    },
+    {
+      "id": "anciennete.vb.2026",
+      "theme": "anciennete",
+      "effet": {
+        "debut": "2026-05-11",
+        "condition": "Avenant étendu par arrêté du 4 mai 2026 (JO du 10 mai 2026) ; dès le 1er mars 2026 pour les adhérents des organisations signataires."
+      },
+      "champ": {
+        "niveaux": [
+          "VB"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-15",
+      "source": [
+        {
+          "texte": "KALITEXT000032593548",
+          "titre_texte": "Convention collective nationale des salariés du négoce des matériaux de construction du 8 décembre 2015",
+          "article": "KALIARTI000054308545",
+          "num": "2.3.3",
+          "extension": "2026-05-10"
+        },
+        {
+          "texte": "KALITEXT000032593548",
+          "titre_texte": "Convention collective nationale des salariés du négoce des matériaux de construction du 8 décembre 2015",
+          "article": "KALIARTI000032593661",
+          "num": "2.3.1"
+        }
+      ],
+      "parametres": {
+        "base": "montant_fixe",
+        "annees_min": 3,
+        "paliers": [
+          {
+            "annees": 3,
+            "taux": 53.52
+          },
+          {
+            "annees": 6,
+            "taux": 107.03
+          },
+          {
+            "annees": 9,
+            "taux": 160.56
+          },
+          {
+            "annees": 12,
+            "taux": 214.07
+          },
+          {
+            "annees": 15,
+            "taux": 267.59
+          }
+        ],
+        "incluse_dans_minimum": false
+      },
+      "notes": [
+        "Coefficient 330 : barème mensuel pour la durée légale, au prorata en cas de temps partiel ; barème inchangé au 1er mars 2026.",
+        "Due à partir du 1er jour du mois de la date anniversaire ; cadres : pas de prime d'ancienneté."
+      ]
+    },
+    {
+      "id": "anciennete.vc.2026",
+      "theme": "anciennete",
+      "effet": {
+        "debut": "2026-05-11",
+        "condition": "Avenant étendu par arrêté du 4 mai 2026 (JO du 10 mai 2026) ; dès le 1er mars 2026 pour les adhérents des organisations signataires."
+      },
+      "champ": {
+        "niveaux": [
+          "VC"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-15",
+      "source": [
+        {
+          "texte": "KALITEXT000032593548",
+          "titre_texte": "Convention collective nationale des salariés du négoce des matériaux de construction du 8 décembre 2015",
+          "article": "KALIARTI000054308545",
+          "num": "2.3.3",
+          "extension": "2026-05-10"
+        },
+        {
+          "texte": "KALITEXT000032593548",
+          "titre_texte": "Convention collective nationale des salariés du négoce des matériaux de construction du 8 décembre 2015",
+          "article": "KALIARTI000032593661",
+          "num": "2.3.1"
+        }
+      ],
+      "parametres": {
+        "base": "montant_fixe",
+        "annees_min": 3,
+        "paliers": [
+          {
+            "annees": 3,
+            "taux": 55.38
+          },
+          {
+            "annees": 6,
+            "taux": 110.77
+          },
+          {
+            "annees": 9,
+            "taux": 166.14
+          },
+          {
+            "annees": 12,
+            "taux": 221.53
+          },
+          {
+            "annees": 15,
+            "taux": 276.91
+          }
+        ],
+        "incluse_dans_minimum": false
+      },
+      "notes": [
+        "Coefficient 350 : barème mensuel pour la durée légale, au prorata en cas de temps partiel ; barème inchangé au 1er mars 2026.",
+        "Due à partir du 1er jour du mois de la date anniversaire ; cadres : pas de prime d'ancienneté."
+      ]
+    },
+    {
+      "id": "maladie.oetam.2016",
+      "theme": "maladie",
+      "effet": {
+        "debut": "2017-05-01",
+        "debut_estime": true,
+        "condition": "Convention étendue par arrêté du 21 mars 2017 (date d'effet pour toutes les entreprises estimée)."
+      },
+      "champ": {
+        "niveaux": [
+          "I",
+          "IIA",
+          "IIB",
+          "IIC",
+          "IIIA",
+          "IIIB",
+          "IIIC",
+          "IVA",
+          "IVB",
+          "IVC",
+          "VA",
+          "VB",
+          "VC"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-15",
+      "source": [
+        {
+          "texte": "KALITEXT000032593548",
+          "titre_texte": "Convention collective nationale des salariés du négoce des matériaux de construction du 8 décembre 2015",
+          "article": "KALIARTI000032593672",
+          "num": "2.5.1"
+        }
+      ],
+      "parametres": {
+        "deduction_ij": "brutes",
+        "assiette": "net",
+        "plafond_net": true,
+        "salaire_reference": "Rémunération nette (heures supplémentaires comprises) qu'il aurait perçue, hors primes liées à la présence",
+        "decompte": "12 mois antérieurs",
+        "periode_reference_mois": 12,
+        "origine": "non_professionnelle",
+        "carence_jours": 2,
+        "anciennete_min_mois": 12,
+        "citations": [
+          {
+            "sujet": "assiette",
+            "extrait": "L'indemnité est égale au montant de la rémunération nette (heures supplémentaires comprises) que le salarié aurait perçue s'il avait travaillé",
+            "num": "2.5.1",
+            "article": "KALIARTI000032593672"
+          },
+          {
+            "sujet": "decompte",
+            "extrait": "il est tenu compte du nombre de jours déjà indemnisés au titre de la maladie et de l'accident, y compris accident du travail et maladie professionnelle, durant les 12 mois antérieurs",
+            "num": "2.5.1",
+            "article": "KALIARTI000032593672"
+          }
+        ],
+        "paliers": [
+          {
+            "anciennete_min_annees": 1,
+            "periodes": [
+              {
+                "jours": 60,
+                "taux": 100
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 6,
+            "periodes": [
+              {
+                "jours": 90,
+                "taux": 100
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 11,
+            "periodes": [
+              {
+                "jours": 120,
+                "taux": 100
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 21,
+            "periodes": [
+              {
+                "jours": 120,
+                "taux": 100
+              },
+              {
+                "jours": 60,
+                "taux": 66.66
+              }
+            ]
+          }
+        ]
+      },
+      "notes": [
+        "Tableau lu : 2e à 6e année 60 j ; 7e à 11e 90 j ; 12e à 21e 120 j ; à partir de la 22e année 120 j à 100 % puis 60 j à 66,66 % (ancienneté révolue : 1, 6, 11, 21 ans).",
+        "Indemnisation à partir du 3e jour d'absence ; accident de trajet inclus."
+      ]
+    },
+    {
+      "id": "maladie.cadres.2016",
+      "theme": "maladie",
+      "effet": {
+        "debut": "2017-05-01",
+        "debut_estime": true,
+        "condition": "Convention étendue par arrêté du 21 mars 2017 (date d'effet pour toutes les entreprises estimée)."
+      },
+      "champ": {
+        "niveaux": [
+          "CVIA",
+          "CVIB",
+          "CVIIA",
+          "CVIIB",
+          "CVIIC",
+          "CVIIIA",
+          "CVIIIB",
+          "CVIIIC",
+          "CIXA",
+          "CIXB"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-15",
+      "source": [
+        {
+          "texte": "KALITEXT000032593548",
+          "titre_texte": "Convention collective nationale des salariés du négoce des matériaux de construction du 8 décembre 2015",
+          "article": "KALIARTI000032593706",
+          "num": "3.4.1"
+        }
+      ],
+      "parametres": {
+        "deduction_ij": "brutes",
+        "assiette": "net",
+        "plafond_net": true,
+        "salaire_reference": "Rémunération nette (heures supplémentaires comprises) qu'il aurait perçue, hors primes liées à la présence",
+        "decompte": "12 mois antérieurs",
+        "periode_reference_mois": 12,
+        "origine": "non_professionnelle",
+        "carence_jours": 0,
+        "anciennete_min_mois": 12,
+        "citations": [
+          {
+            "sujet": "assiette",
+            "extrait": "L'indemnité est égale au montant de la rémunération nette (heures supplémentaires comprises) que le salarié aurait perçue s'il avait travaillé",
+            "num": "3.4.1",
+            "article": "KALIARTI000032593706"
+          },
+          {
+            "sujet": "decompte",
+            "extrait": "il est tenu compte du nombre de jours déjà indemnisés au titre de la maladie et de l'accident, y compris accident du travail et maladie professionnelle, durant les 12 mois antérieurs",
+            "num": "3.4.1",
+            "article": "KALIARTI000032593706"
+          }
+        ],
+        "paliers": [
+          {
+            "anciennete_min_annees": 1,
+            "periodes": [
+              {
+                "jours": 90,
+                "taux": 100
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 5,
+            "periodes": [
+              {
+                "jours": 120,
+                "taux": 100
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 10,
+            "periodes": [
+              {
+                "jours": 150,
+                "taux": 100
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 15,
+            "periodes": [
+              {
+                "jours": 180,
+                "taux": 100
+              }
+            ]
+          }
+        ]
+      },
+      "notes": [
+        "Pas de délai de carence prévu pour les cadres ; accident de trajet inclus."
+      ]
+    },
+    {
+      "id": "maladie.at.2016",
+      "theme": "maladie",
+      "effet": {
+        "debut": "2017-05-01",
+        "debut_estime": true,
+        "condition": "Convention étendue par arrêté du 21 mars 2017 (date d'effet pour toutes les entreprises estimée)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-15",
+      "source": [
+        {
+          "texte": "KALITEXT000032593548",
+          "titre_texte": "Convention collective nationale des salariés du négoce des matériaux de construction du 8 décembre 2015",
+          "article": "KALIARTI000032593673",
+          "num": "2.5.2"
+        },
+        {
+          "texte": "KALITEXT000032593548",
+          "titre_texte": "Convention collective nationale des salariés du négoce des matériaux de construction du 8 décembre 2015",
+          "article": "KALIARTI000032593707",
+          "num": "3.4.2"
+        }
+      ],
+      "parametres": {
+        "deduction_ij": "brutes",
+        "assiette": "net",
+        "plafond_net": true,
+        "salaire_reference": "Rémunération nette (heures supplémentaires comprises) qu'il aurait perçue, hors primes liées à la présence",
+        "decompte": "12 derniers mois (AT/MP seulement)",
+        "periode_reference_mois": 12,
+        "origine": "professionnelle",
+        "carence_jours": 0,
+        "anciennete_min_mois": 0,
+        "citations": [
+          {
+            "sujet": "assiette",
+            "extrait": "L'indemnité est égale au montant de la rémunération nette (heures supplémentaires comprises) que le salarié aurait perçue s'il avait travaillé",
+            "num": "2.5.2",
+            "article": "KALIARTI000032593673"
+          }
+        ],
+        "paliers": [
+          {
+            "anciennete_min_annees": 0,
+            "periodes": [
+              {
+                "jours": 180,
+                "taux": 100
+              }
+            ]
+          }
+        ]
+      },
+      "notes": [
+        "Sans condition d'ancienneté ni carence ; les absences maladie antérieures ne sont pas décomptées."
+      ]
+    },
+    {
+      "id": "majorations.2016",
+      "theme": "majorations",
+      "effet": {
+        "debut": "2017-05-01",
+        "debut_estime": true,
+        "condition": "Convention étendue par arrêté du 21 mars 2017 (date d'effet pour toutes les entreprises estimée)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-15",
+      "source": [
+        {
+          "texte": "KALITEXT000032593548",
+          "titre_texte": "Convention collective nationale des salariés du négoce des matériaux de construction du 8 décembre 2015",
+          "article": "KALIARTI000045361061",
+          "num": "1.8"
+        },
+        {
+          "texte": "KALITEXT000032593548",
+          "titre_texte": "Convention collective nationale des salariés du négoce des matériaux de construction du 8 décembre 2015",
+          "article": "KALIARTI000032593589",
+          "num": "1.9"
+        },
+        {
+          "texte": "KALITEXT000032593548",
+          "titre_texte": "Convention collective nationale des salariés du négoce des matériaux de construction du 8 décembre 2015",
+          "article": "KALIARTI000032593624",
+          "num": "1.14.2"
+        },
+        {
+          "texte": "KALITEXT000032593548",
+          "titre_texte": "Convention collective nationale des salariés du négoce des matériaux de construction du 8 décembre 2015",
+          "article": "KALIARTI000032593625",
+          "num": "1.14.3"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "dimanche",
+            "libelle": "Travail exceptionnel le dimanche",
+            "taux": 100,
+            "unite": "pourcent"
+          },
+          {
+            "type": "jour_ferie",
+            "libelle": "Travail un jour férié (autre que le 1er mai)",
+            "taux": 100,
+            "unite": "pourcent"
+          },
+          {
+            "type": "nuit",
+            "libelle": "Travail exceptionnel de nuit (21 h - 6 h)",
+            "de_heure": 21,
+            "a_heure": 6,
+            "taux": 75,
+            "unite": "pourcent"
+          },
+          {
+            "type": "nuit",
+            "libelle": "Travail régulier de nuit et travailleur de nuit : prime de nuit d'au moins 20 % du salaire de base",
+            "de_heure": 21,
+            "a_heure": 6,
+            "taux": 20,
+            "unite": "pourcent"
+          }
+        ]
+      },
+      "notes": [
+        "Majorations pour heures supplémentaires (25 % / 50 %) cumulables le cas échéant."
+      ]
+    },
+    {
+      "id": "primes.2016",
+      "theme": "primes",
+      "effet": {
+        "debut": "2017-05-01",
+        "debut_estime": true,
+        "condition": "Convention étendue par arrêté du 21 mars 2017 (date d'effet pour toutes les entreprises estimée)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-15",
+      "source": [
+        {
+          "texte": "KALITEXT000032593548",
+          "titre_texte": "Convention collective nationale des salariés du négoce des matériaux de construction du 8 décembre 2015",
+          "article": "KALIARTI000045906590",
+          "num": "1.21.3"
+        },
+        {
+          "texte": "KALITEXT000032593548",
+          "titre_texte": "Convention collective nationale des salariés du négoce des matériaux de construction du 8 décembre 2015",
+          "article": "KALIARTI000032593626",
+          "num": "1.15"
+        },
+        {
+          "texte": "KALITEXT000032593548",
+          "titre_texte": "Convention collective nationale des salariés du négoce des matériaux de construction du 8 décembre 2015",
+          "article": "KALIARTI000045362541",
+          "num": "1.14.1"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "vacances",
+            "libelle": "Prime de vacances : 20 % du salaire du mois de mai",
+            "taux": 20,
+            "assiette": "Salaire du mois de mai (ou salaire qui aurait été perçu en cas de maladie ou maternité)",
+            "periodicite": "annuelle",
+            "versement": "Au premier départ en congés",
+            "anciennete_min_mois": 12
+          },
+          {
+            "type": "panier",
+            "libelle": "Prime de panier de nuit : 2,5 fois le minimum garanti (10,98 € avec le MG à 4,39 €)",
+            "montant": 10.98,
+            "assiette": "2,5 × minimum garanti",
+            "periodicite": "par_evenement",
+            "versement": "Travailleur de nuit ; travail régulier ou exceptionnel de nuit au-delà de minuit"
+          },
+          {
+            "type": "panier",
+            "libelle": "Indemnité de repas des chauffeurs : au moins 2,5 fois le minimum garanti par repas",
+            "montant": 10.98,
+            "assiette": "2,5 × minimum garanti, dans la limite du barème URSSAF",
+            "periodicite": "par_evenement",
+            "versement": "Repas pris à l'extérieur du fait d'un déplacement"
+          }
+        ]
+      },
+      "notes": [
+        "Prime de vacances : ancienneté d'un an au 31 mai ; au prorata si moins de 30 jours ouvrables de congés (version de l'avenant du 14 janvier 2022).",
+        "Montants indexés sur le minimum garanti : à recalculer à chaque revalorisation."
+      ]
+    },
+    {
+      "id": "conges.2016",
+      "theme": "conges",
+      "effet": {
+        "debut": "2017-05-01",
+        "debut_estime": true,
+        "condition": "Convention étendue par arrêté du 21 mars 2017 (date d'effet pour toutes les entreprises estimée)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-15",
+      "source": [
+        {
+          "texte": "KALITEXT000032593548",
+          "titre_texte": "Convention collective nationale des salariés du négoce des matériaux de construction du 8 décembre 2015",
+          "article": "KALIARTI000045361055",
+          "num": "1.21.1"
+        },
+        {
+          "texte": "KALITEXT000032593548",
+          "titre_texte": "Convention collective nationale des salariés du négoce des matériaux de construction du 8 décembre 2015",
+          "article": "KALIARTI000032593709",
+          "num": "3.5"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "anciennete",
+            "libelle": "Congé d'ancienneté",
+            "jours": 1,
+            "unite": "ouvrables",
+            "anciennete_min_annees": 20
+          },
+          {
+            "type": "anciennete",
+            "libelle": "Congé d'ancienneté",
+            "jours": 2,
+            "unite": "ouvrables",
+            "anciennete_min_annees": 25
+          },
+          {
+            "type": "anciennete",
+            "libelle": "Congé d'ancienneté",
+            "jours": 3,
+            "unite": "ouvrables",
+            "anciennete_min_annees": 30
+          },
+          {
+            "type": "cadre",
+            "libelle": "Congés supplémentaires des cadres",
+            "jours": 2,
+            "unite": "ouvres",
+            "condition": "1 an d'ancienneté en tant que cadre"
+          }
+        ]
+      },
+      "notes": [
+        "Jours d'ancienneté acquis au 1er juin, pris en accord avec l'employeur ; hors période légale, pas de jours de fractionnement."
+      ]
+    },
+    {
+      "id": "absences.2016",
+      "theme": "absences",
+      "effet": {
+        "debut": "2017-05-01",
+        "debut_estime": true,
+        "condition": "Convention étendue par arrêté du 21 mars 2017 (date d'effet pour toutes les entreprises estimée)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-15",
+      "source": [
+        {
+          "texte": "KALITEXT000032593548",
+          "titre_texte": "Convention collective nationale des salariés du négoce des matériaux de construction du 8 décembre 2015",
+          "article": "KALIARTI000032593590",
+          "num": "1.10"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "evenement": "mariage_pacs",
+            "libelle": "Mariage ou PACS",
+            "jours": 4,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "mariage_enfant",
+            "libelle": "Mariage d'un enfant",
+            "jours": 2,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "naissance",
+            "libelle": "Naissance ou adoption",
+            "jours": 3,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "adoption",
+            "libelle": "Adoption",
+            "jours": 3,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_conjoint",
+            "libelle": "Décès du conjoint marié ou pacsé",
+            "jours": 4,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_enfant",
+            "libelle": "Décès d'un enfant",
+            "jours": 4,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_parent",
+            "libelle": "Décès du père ou de la mère",
+            "jours": 2,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_frere_soeur",
+            "libelle": "Décès d'un frère ou d'une sœur",
+            "jours": 1,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_grand_parent",
+            "libelle": "Décès d'un grand-parent",
+            "jours": 1,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_petit_enfant",
+            "libelle": "Décès d'un petit-enfant",
+            "jours": 1,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_beau_parent",
+            "libelle": "Décès d'un beau-parent",
+            "jours": 1,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_autre",
+            "libelle": "Décès d'un oncle, d'une tante, d'un enfant du conjoint, d'un gendre, d'une belle-fille, d'un beau-frère ou d'une belle-sœur",
+            "jours": 1,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "enfant_malade",
+            "libelle": "Hospitalisation d'un enfant de moins de 16 ans",
+            "jours": 1,
+            "unite": "ouvrables",
+            "condition": "1 jour par an, sur certificat d'hospitalisation"
+          }
+        ]
+      },
+      "notes": [
+        "À prendre dans les 15 jours avant ou après l'événement ; unité « jours » lue en jours ouvrables.",
+        "Le minimum légal L3142-4 s'applique quand il est plus favorable (mariage 4 j, décès d'un enfant 12 ou 14 j, conjoint 3 j, parent 3 j, frère ou sœur 3 j, handicap d'un enfant 5 j)."
+      ]
+    },
+    {
+      "id": "feries.2016",
+      "theme": "feries",
+      "effet": {
+        "debut": "2017-05-01",
+        "debut_estime": true,
+        "condition": "Convention étendue par arrêté du 21 mars 2017 (date d'effet pour toutes les entreprises estimée)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-15",
+      "source": [
+        {
+          "texte": "KALITEXT000032593548",
+          "titre_texte": "Convention collective nationale des salariés du négoce des matériaux de construction du 8 décembre 2015",
+          "article": "KALIARTI000032593589",
+          "num": "1.9"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "chomes",
+            "libelle": "1er mai",
+            "valeur": "Chômé et payé"
+          },
+          {
+            "type": "travaille",
+            "libelle": "Autres jours fériés",
+            "valeur": "L'employeur peut faire travailler ; majoration de 100 %"
+          },
+          {
+            "type": "autre",
+            "libelle": "Alsace-Moselle et DOM",
+            "valeur": "Vendredi saint et 26 décembre en Alsace-Moselle ; abolition de l'esclavage dans les DOM"
+          },
+          {
+            "type": "autre",
+            "libelle": "Férié sur un repos non habituel imposé",
+            "valeur": "Donne droit à un autre jour de repos ; ponts récupérables"
+          }
+        ]
+      }
+    },
+    {
+      "id": "temps.2016",
+      "theme": "temps_travail",
+      "effet": {
+        "debut": "2017-05-01",
+        "debut_estime": true,
+        "condition": "Convention étendue par arrêté du 21 mars 2017 (date d'effet pour toutes les entreprises estimée)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-15",
+      "source": [
+        {
+          "texte": "KALITEXT000032593548",
+          "titre_texte": "Convention collective nationale des salariés du négoce des matériaux de construction du 8 décembre 2015",
+          "article": "KALIARTI000045361032",
+          "num": "4.1.2"
+        },
+        {
+          "texte": "KALITEXT000032593548",
+          "titre_texte": "Convention collective nationale des salariés du négoce des matériaux de construction du 8 décembre 2015",
+          "article": "KALIARTI000045361061",
+          "num": "1.8"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "contingent_hs",
+            "libelle": "Contingent d'heures supplémentaires",
+            "heures": 220,
+            "valeur": "220 h par an et par salarié"
+          },
+          {
+            "type": "autre",
+            "libelle": "Repos hebdomadaire",
+            "valeur": "48 h incluant le dimanche ; 35 h en cas de travail le samedi, avec repos équivalent"
+          }
+        ]
+      }
+    },
+    {
+      "id": "nuit.2016",
+      "theme": "nuit",
+      "effet": {
+        "debut": "2017-05-01",
+        "debut_estime": true,
+        "condition": "Convention étendue par arrêté du 21 mars 2017 (date d'effet pour toutes les entreprises estimée)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-15",
+      "source": [
+        {
+          "texte": "KALITEXT000032593548",
+          "titre_texte": "Convention collective nationale des salariés du négoce des matériaux de construction du 8 décembre 2015",
+          "article": "KALIARTI000045362543",
+          "num": "1.14"
+        },
+        {
+          "texte": "KALITEXT000032593548",
+          "titre_texte": "Convention collective nationale des salariés du négoce des matériaux de construction du 8 décembre 2015",
+          "article": "KALIARTI000045362541",
+          "num": "1.14.1"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "plage",
+            "libelle": "Plage de nuit",
+            "valeur": "21 h - 6 h"
+          },
+          {
+            "type": "travailleur_nuit",
+            "libelle": "Travailleur de nuit",
+            "valeur": "2 fois par semaine au moins 3 h entre 21 h et 6 h, ou 270 h sur 12 mois"
+          },
+          {
+            "type": "contrepartie_repos",
+            "libelle": "Repos compensateur",
+            "valeur": "Au moins 15 minutes par tranche de 8 heures de nuit"
+          },
+          {
+            "type": "contrepartie_financiere",
+            "libelle": "Prime de nuit",
+            "valeur": "Au moins 20 % du salaire de base, plus une prime de panier de 2,5 MG"
+          },
+          {
+            "type": "duree_max",
+            "libelle": "Durée maximale",
+            "valeur": "8 h par jour ; 40 h en moyenne sur 12 semaines"
+          },
+          {
+            "type": "autre",
+            "libelle": "Suivi médical",
+            "valeur": "Avant l'affectation puis tous les 6 mois"
+          }
+        ]
+      }
+    },
+    {
+      "id": "anciennete-absences",
+      "theme": "anciennete_absences",
+      "effet": {
+        "debut": "2026-11-27",
+        "condition": "Date de relecture de la règle sur Légifrance ; la date d’effet du texte n’a pas été relevée."
+      },
+      "statut": "brouillon",
+      "verifie_le": "2026-11-27",
+      "source": [
+        {
+          "num": "art. 1.18",
+          "url": "https://www.legifrance.gouv.fr/conv_coll/id/KALICONT000034335661"
+        }
+      ],
+      "parametres": {
+        "pour": [
+          "indemnite_licenciement"
+        ],
+        "lignes": [
+          {
+            "absence": "maladie",
+            "prise_en_compte": "limitee",
+            "mode": "excedent",
+            "limite_jours": 60,
+            "limite_par_anciennete": [
+              {
+                "annees": 1,
+                "jours": 60
+              },
+              {
+                "annees": 6,
+                "jours": 90
+              },
+              {
+                "annees": 11,
+                "jours": 120
+              },
+              {
+                "annees": 21,
+                "jours": 180
+              }
+            ],
+            "article": "art. 1.18"
+          },
+          {
+            "absence": "accident_trajet",
+            "prise_en_compte": "limitee",
+            "mode": "excedent",
+            "limite_jours": 60,
+            "limite_par_anciennete": [
+              {
+                "annees": 1,
+                "jours": 60
+              },
+              {
+                "annees": 6,
+                "jours": 90
+              },
+              {
+                "annees": 11,
+                "jours": 120
+              },
+              {
+                "annees": 21,
+                "jours": 180
+              }
+            ],
+            "article": "art. 1.18"
+          }
+        ]
+      },
+      "notes": [
+        "Art. 1.18 : la maladie compte quand elle donne lieu à indemnisation conventionnelle par l'employeur : 60 jours de la 2e à la 6e année, 90 jours de la 7e à la 11e, 120 jours de la 12e à la 21e, 180 jours dès la 22e (tableau maladie et accident de trajet). AT/MP, maternité, adoption, paternité, congés payés comptés ; congé parental pour moitié. Approximation : durée par ligne d'absence, sans la carence de 2 jours. Les autres absences suivent le Code du travail. (Relu sur Légifrance le 27/11/2026.)",
+        "Repris de l’outil de calcul d’indemnités de rupture (V4.10), qui applique cette règle à l’ancienneté de l’indemnité. Les absences non citées suivent le Code du travail."
+      ]
+    }
+  ],
+  "notes": [
+    "Texte de base trop volumineux pour une page Légifrance : lu titre par titre."
+  ]
+}

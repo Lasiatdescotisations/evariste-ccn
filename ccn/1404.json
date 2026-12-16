@@ -1,0 +1,703 @@
+{
+  "idcc": "1404",
+  "titre": "Convention collective nationale métropolitaine des entreprises de la maintenance, distribution et location de matériels agricoles, de travaux publics, de bâtiment, de manutention, de motoculture de plaisance et activités connexes (SDLM), révisée par avenant du 23 avril 2012",
+  "titre_court": "SDLM",
+  "mots_cles": [
+    "SDLM",
+    "matériels agricoles",
+    "machinisme agricole",
+    "travaux publics",
+    "manutention",
+    "motoculture",
+    "concessionnaire",
+    "tracteurs",
+    "location de matériel",
+    "réparation"
+  ],
+  "kali": {
+    "cont": "KALICONT000005635653",
+    "piste": "2026-12-13"
+  },
+  "classifications": [
+    {
+      "id": "sdlm",
+      "libelle": "Classification 2010 (niveaux I à IX, coefficients A10 à C60)",
+      "niveaux": [
+        {
+          "id": "A10",
+          "libelle": "Niveau I, coefficient A10",
+          "categorie": "ouvrier",
+          "position": "I",
+          "alias_dsn": [
+            "\\bA10\\b"
+          ]
+        },
+        {
+          "id": "A20",
+          "libelle": "Niveau I, coefficient A20",
+          "categorie": "ouvrier",
+          "position": "I",
+          "alias_dsn": [
+            "\\bA20\\b"
+          ]
+        },
+        {
+          "id": "A30",
+          "libelle": "Niveau II, coefficient A30",
+          "categorie": "ouvrier",
+          "position": "II",
+          "alias_dsn": [
+            "\\bA30\\b"
+          ]
+        },
+        {
+          "id": "A40",
+          "libelle": "Niveau II, coefficient A40",
+          "categorie": "ouvrier",
+          "position": "II",
+          "alias_dsn": [
+            "\\bA40\\b"
+          ]
+        },
+        {
+          "id": "A50",
+          "libelle": "Niveau II, coefficient A50",
+          "categorie": "ouvrier",
+          "position": "II",
+          "alias_dsn": [
+            "\\bA50\\b"
+          ]
+        },
+        {
+          "id": "A60",
+          "libelle": "Niveau III, coefficient A60",
+          "categorie": "ouvrier",
+          "position": "III",
+          "alias_dsn": [
+            "\\bA60\\b"
+          ]
+        },
+        {
+          "id": "A70",
+          "libelle": "Niveau III, coefficient A70",
+          "categorie": "ouvrier",
+          "position": "III",
+          "alias_dsn": [
+            "\\bA70\\b"
+          ]
+        },
+        {
+          "id": "A80",
+          "libelle": "Niveau III, coefficient A80",
+          "categorie": "ouvrier",
+          "position": "III",
+          "alias_dsn": [
+            "\\bA80\\b"
+          ]
+        },
+        {
+          "id": "B10",
+          "libelle": "Niveau IV, coefficient B10",
+          "categorie": "agent_maitrise",
+          "position": "IV",
+          "alias_dsn": [
+            "\\bB10\\b"
+          ]
+        },
+        {
+          "id": "B20",
+          "libelle": "Niveau IV, coefficient B20",
+          "categorie": "agent_maitrise",
+          "position": "IV",
+          "alias_dsn": [
+            "\\bB20\\b"
+          ]
+        },
+        {
+          "id": "B30",
+          "libelle": "Niveau IV, coefficient B30",
+          "categorie": "agent_maitrise",
+          "position": "IV",
+          "alias_dsn": [
+            "\\bB30\\b"
+          ]
+        },
+        {
+          "id": "B40",
+          "libelle": "Niveau V, coefficient B40",
+          "categorie": "agent_maitrise",
+          "position": "V",
+          "alias_dsn": [
+            "\\bB40\\b"
+          ]
+        },
+        {
+          "id": "B50",
+          "libelle": "Niveau V, coefficient B50",
+          "categorie": "agent_maitrise",
+          "position": "V",
+          "alias_dsn": [
+            "\\bB50\\b"
+          ]
+        },
+        {
+          "id": "B60",
+          "libelle": "Niveau V, coefficient B60",
+          "categorie": "agent_maitrise",
+          "position": "V",
+          "alias_dsn": [
+            "\\bB60\\b"
+          ]
+        },
+        {
+          "id": "B70",
+          "libelle": "Niveau VI, coefficient B70",
+          "categorie": "agent_maitrise",
+          "position": "VI",
+          "alias_dsn": [
+            "\\bB70\\b"
+          ]
+        },
+        {
+          "id": "B80",
+          "libelle": "Niveau VI, coefficient B80",
+          "categorie": "agent_maitrise",
+          "position": "VI",
+          "alias_dsn": [
+            "\\bB80\\b"
+          ]
+        },
+        {
+          "id": "C10",
+          "libelle": "Niveau VII, coefficient C10",
+          "categorie": "cadre",
+          "position": "VII",
+          "alias_dsn": [
+            "\\bC10\\b"
+          ]
+        },
+        {
+          "id": "C20",
+          "libelle": "Niveau VII, coefficient C20",
+          "categorie": "cadre",
+          "position": "VII",
+          "alias_dsn": [
+            "\\bC20\\b"
+          ]
+        },
+        {
+          "id": "C30",
+          "libelle": "Niveau VIII, coefficient C30",
+          "categorie": "cadre",
+          "position": "VIII",
+          "alias_dsn": [
+            "\\bC30\\b"
+          ]
+        },
+        {
+          "id": "C40",
+          "libelle": "Niveau VIII, coefficient C40",
+          "categorie": "cadre",
+          "position": "VIII",
+          "alias_dsn": [
+            "\\bC40\\b"
+          ]
+        },
+        {
+          "id": "C50",
+          "libelle": "Niveau IX, coefficient C50",
+          "categorie": "cadre",
+          "position": "IX",
+          "alias_dsn": [
+            "\\bC50\\b"
+          ]
+        },
+        {
+          "id": "C60",
+          "libelle": "Niveau IX, coefficient C60",
+          "categorie": "cadre",
+          "position": "IX",
+          "alias_dsn": [
+            "\\bC60\\b"
+          ]
+        }
+      ]
+    }
+  ],
+  "regles": [
+    {
+      "id": "minima.2026",
+      "theme": "minima",
+      "effet": {
+        "debut": "2026-05-30",
+        "condition": "Lendemain de la publication de l'arrêté d'extension (JO du 29 mai 2026) ; adhérents des organisations signataires : dès le 1er mars 2026."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000054177276",
+          "titre_texte": "Avenant n° 16 du 18 février 2026 relatif au barème des salaires minima à compter du 1er mars 2026",
+          "article": "KALIARTI000054177280",
+          "num": "1er",
+          "extension": "2026-05-29"
+        }
+      ],
+      "parametres": {
+        "unite": "mensuel",
+        "valeurs": [
+          {
+            "niveau": "A10",
+            "montant": 1851.43
+          },
+          {
+            "niveau": "A20",
+            "montant": 1879.19
+          },
+          {
+            "niveau": "A30",
+            "montant": 1907.42
+          },
+          {
+            "niveau": "A40",
+            "montant": 1936.01
+          },
+          {
+            "niveau": "A50",
+            "montant": 1965.04
+          },
+          {
+            "niveau": "A60",
+            "montant": 2020.06
+          },
+          {
+            "niveau": "A70",
+            "montant": 2076.62
+          },
+          {
+            "niveau": "A80",
+            "montant": 2134.76
+          },
+          {
+            "niveau": "B10",
+            "montant": 2198.81
+          },
+          {
+            "niveau": "B20",
+            "montant": 2297.75
+          },
+          {
+            "niveau": "B30",
+            "montant": 2401.16
+          },
+          {
+            "niveau": "B40",
+            "montant": 2509.2
+          },
+          {
+            "niveau": "B50",
+            "montant": 2622.12
+          },
+          {
+            "niveau": "B60",
+            "montant": 2740.11
+          },
+          {
+            "niveau": "B70",
+            "montant": 2863.42
+          },
+          {
+            "niveau": "B80",
+            "montant": 2992.28
+          },
+          {
+            "niveau": "C10",
+            "montant": 3141.9
+          },
+          {
+            "niveau": "C20",
+            "montant": 3456.1
+          },
+          {
+            "niveau": "C30",
+            "montant": 3974.52
+          },
+          {
+            "niveau": "C40",
+            "montant": 4570.68
+          },
+          {
+            "niveau": "C50",
+            "montant": 5256.27
+          },
+          {
+            "niveau": "C60",
+            "montant": 6044.71
+          }
+        ]
+      },
+      "notes": [
+        "Niveaux I à III : ouvriers et employés ; IV à VI : techniciens et agents de maîtrise ; VII à IX : cadres."
+      ]
+    },
+    {
+      "id": "anciennete.2012",
+      "theme": "anciennete",
+      "effet": {
+        "debut": "2013-11-03",
+        "condition": "Convention révisée par l'avenant du 23 avril 2012, étendue (en vigueur dans cette version depuis le 3 novembre 2013)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000026355879",
+          "titre_texte": "Convention collective nationale métropolitaine des entreprises de la maintenance, distribution et location de matériels agricoles, de travaux publics, de bâtiment, de manutention, de motoculture de plaisance et activités connexes (SDLM), révisée par avenant du 23 avril 2012",
+          "article": "KALIARTI000026356056",
+          "num": "4.23"
+        }
+      ],
+      "parametres": {
+        "base": "minimum_conventionnel",
+        "paliers": [
+          {
+            "annees": 5,
+            "taux": 5
+          },
+          {
+            "annees": 8,
+            "taux": 7
+          },
+          {
+            "annees": 11,
+            "taux": 10
+          },
+          {
+            "annees": 15,
+            "taux": 13
+          }
+        ],
+        "incluse_dans_minimum": false
+      },
+      "notes": [
+        "Tous salariés, cadres compris ; proratisée à la durée du travail, majorée des heures supplémentaires ; ligne distincte du bulletin."
+      ]
+    },
+    {
+      "id": "essai.2012",
+      "theme": "periode_essai",
+      "effet": {
+        "debut": "2013-11-03",
+        "condition": "Convention révisée par l'avenant du 23 avril 2012, étendue (en vigueur dans cette version depuis le 3 novembre 2013)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000026355879",
+          "titre_texte": "Convention collective nationale métropolitaine des entreprises de la maintenance, distribution et location de matériels agricoles, de travaux publics, de bâtiment, de manutention, de motoculture de plaisance et activités connexes (SDLM), révisée par avenant du 23 avril 2012",
+          "article": "KALIARTI000026356024",
+          "num": "3.14.0"
+        },
+        {
+          "texte": "KALITEXT000026355879",
+          "titre_texte": "Convention collective nationale métropolitaine des entreprises de la maintenance, distribution et location de matériels agricoles, de travaux publics, de bâtiment, de manutention, de motoculture de plaisance et activités connexes (SDLM), révisée par avenant du 23 avril 2012",
+          "article": "KALIARTI000026356063",
+          "num": "6.20"
+        }
+      ],
+      "parametres": {
+        "conclu_le": "2012-04-23",
+        "lignes": [
+          {
+            "categories": [
+              "ouvrier",
+              "employe"
+            ],
+            "niveaux": [
+              "A10",
+              "A20",
+              "A30",
+              "A40",
+              "A50"
+            ],
+            "duree": 1,
+            "unite": "mois",
+            "renouvellement": 1
+          },
+          {
+            "categories": [
+              "ouvrier",
+              "employe"
+            ],
+            "niveaux": [
+              "A60",
+              "A70",
+              "A80"
+            ],
+            "duree": 2,
+            "unite": "mois",
+            "renouvellement": 2
+          },
+          {
+            "categories": [
+              "technicien",
+              "agent_maitrise"
+            ],
+            "duree": 3,
+            "unite": "mois",
+            "renouvellement": 3
+          },
+          {
+            "categories": [
+              "cadre"
+            ],
+            "duree": 3,
+            "unite": "mois",
+            "renouvellement": 3
+          }
+        ]
+      },
+      "notes": [
+        "Renouvelable une fois pour une durée au plus égale à la période initiale.",
+        "Niveaux I-II : 1 mois ; niveau III : 2 mois ; niveaux IV à VI et cadres : 3 mois."
+      ]
+    },
+    {
+      "id": "preavis.2012",
+      "theme": "preavis",
+      "effet": {
+        "debut": "2013-11-03",
+        "condition": "Convention révisée par l'avenant du 23 avril 2012, étendue (en vigueur dans cette version depuis le 3 novembre 2013)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000026355879",
+          "titre_texte": "Convention collective nationale métropolitaine des entreprises de la maintenance, distribution et location de matériels agricoles, de travaux publics, de bâtiment, de manutention, de motoculture de plaisance et activités connexes (SDLM), révisée par avenant du 23 avril 2012",
+          "article": "KALIARTI000026356039",
+          "num": "3.41.0"
+        },
+        {
+          "texte": "KALITEXT000026355879",
+          "titre_texte": "Convention collective nationale métropolitaine des entreprises de la maintenance, distribution et location de matériels agricoles, de travaux publics, de bâtiment, de manutention, de motoculture de plaisance et activités connexes (SDLM), révisée par avenant du 23 avril 2012",
+          "article": "KALIARTI000026356071",
+          "num": "6.50"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "motif": "demission",
+            "categories": [
+              "ouvrier",
+              "employe"
+            ],
+            "niveaux": [
+              "A10",
+              "A20",
+              "A30",
+              "A40",
+              "A50"
+            ],
+            "duree": 1,
+            "unite": "mois"
+          },
+          {
+            "motif": "licenciement",
+            "categories": [
+              "ouvrier",
+              "employe"
+            ],
+            "niveaux": [
+              "A10",
+              "A20",
+              "A30",
+              "A40",
+              "A50"
+            ],
+            "duree": 1,
+            "unite": "mois"
+          },
+          {
+            "motif": "licenciement",
+            "categories": [
+              "ouvrier",
+              "employe"
+            ],
+            "niveaux": [
+              "A10",
+              "A20",
+              "A30",
+              "A40",
+              "A50"
+            ],
+            "anciennete_min_annees": 2,
+            "duree": 2,
+            "unite": "mois"
+          },
+          {
+            "motif": "tous",
+            "categories": [
+              "ouvrier",
+              "employe"
+            ],
+            "niveaux": [
+              "A60",
+              "A70",
+              "A80"
+            ],
+            "duree": 2,
+            "unite": "mois"
+          },
+          {
+            "motif": "tous",
+            "categories": [
+              "technicien",
+              "agent_maitrise"
+            ],
+            "duree": 3,
+            "unite": "mois"
+          },
+          {
+            "motif": "tous",
+            "categories": [
+              "cadre"
+            ],
+            "duree": 3,
+            "unite": "mois"
+          }
+        ]
+      },
+      "notes": [
+        "Le salarié licencié ayant effectué la moitié du préavis peut partir pour un nouvel emploi en prévenant 15 jours avant."
+      ]
+    },
+    {
+      "id": "maladie.mutualisation",
+      "theme": "maladie",
+      "effet": {
+        "debut": "2010-04-14",
+        "debut_estime": true,
+        "condition": "Garantie incapacité de l'avenant n° 40 (version étendue publiée le 13 avril 2010)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-15",
+      "source": [
+        {
+          "texte": "KALITEXT000005650583",
+          "titre_texte": "Avenant n° 40 du 10 décembre 1987 relatif à la mutualisation du risque maladie-accident",
+          "article": "KALIARTI000021293985",
+          "num": "3",
+          "extension": "2010-04-13"
+        }
+      ],
+      "parametres": {
+        "origine": "toutes",
+        "carence_jours": 0,
+        "anciennete_min_mois": 12,
+        "periode_reference_mois": 12,
+        "deduction_ij": "brutes",
+        "paliers": [
+          {
+            "anciennete_min_annees": 1,
+            "periodes": [
+              {
+                "jours": 180,
+                "taux": 100
+              }
+            ]
+          }
+        ],
+        "assiette": "net",
+        "plafond_net": true,
+        "salaire_reference": "salaire net",
+        "decompte": "180 jours sur une période de 12 mois consécutifs",
+        "citations": [
+          {
+            "sujet": "assiette",
+            "extrait": "100 % de leur salaire net durant 180 jours sur une période de 12 mois consécutifs puis 80 % de leur salaire net jusqu'au 1 095e jour d'arrêt",
+            "num": "3",
+            "article": "KALIARTI000021293985"
+          }
+        ]
+      },
+      "notes": [
+        "Régime mutualisé de branche (assureur) : 100 % du salaire net pendant 180 jours sur 12 mois consécutifs, puis 80 % jusqu'au 1 095e jour.",
+        "Moins d'1 an d'ancienneté : 80 % du net après une franchise de 60 jours par arrêt."
+      ]
+    },
+    {
+      "id": "primes.panier",
+      "theme": "primes",
+      "effet": {
+        "debut": "2013-11-03",
+        "condition": "Convention révisée par l'avenant du 23 avril 2012, étendue (en vigueur dans cette version depuis le 3 novembre 2013)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000026355879",
+          "titre_texte": "Convention collective nationale métropolitaine des entreprises de la maintenance, distribution et location de matériels agricoles, de travaux publics, de bâtiment, de manutention, de motoculture de plaisance et activités connexes (SDLM), révisée par avenant du 23 avril 2012",
+          "article": "KALIARTI000026356057",
+          "num": "4.24"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "panier",
+            "libelle": "Indemnité de panier de nuit (plus de 2 h entre 21 h et 6 h)",
+            "assiette": "1,5 × salaire horaire du premier coefficient (A10)",
+            "periodicite": "par_jour"
+          }
+        ]
+      },
+      "notes": [
+        "Avec la grille 2026 : 1,5 × 1 851,43 / 151,67 ≈ 18,31 € ; le SMIC n'est pas la référence (premier coefficient du barème)."
+      ]
+    },
+    {
+      "id": "anciennete-absences",
+      "theme": "anciennete_absences",
+      "effet": {
+        "debut": "2026-11-27",
+        "condition": "Date de relecture de la règle sur Légifrance ; la date d’effet du texte n’a pas été relevée."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-11-27",
+      "source": [
+        {
+          "texte": "KALITEXT000026355879",
+          "titre_texte": "Texte de base : Convention collective nationale métropolitaine des entreprises de la maintenance, distribution et location de matériels agricoles, de travaux publics, de bâtiment, de manutention, de motoculture de plaisance et activités connexes, dite SDLM du 23 avril 2012",
+          "article": "KALIARTI000026355951",
+          "num": "0.21"
+        }
+      ],
+      "parametres": {
+        "pour": [
+          "indemnite_licenciement"
+        ],
+        "lignes": [
+          {
+            "absence": "maladie",
+            "prise_en_compte": "limitee",
+            "mode": "excedent",
+            "limite_jours": 90,
+            "article": "art. 0.21"
+          }
+        ]
+      },
+      "notes": [
+        "Art. 0.21 : comptés : AT/MP (l'accident de trajet est exclu expressément), maladie ou accident non professionnel dans la limite de 3 mois par année civile, maternité, adoption, paternité, congé parental pour moitié, congés payés et exceptionnels. Approximation : 3 mois par ligne d'absence saisie. Les autres absences suivent le Code du travail. (Relu sur Légifrance le 27/11/2026.)",
+        "Repris de l’outil de calcul d’indemnités de rupture (V4.10), qui applique cette règle à l’ancienneté de l’indemnité. Les absences non citées suivent le Code du travail."
+      ]
+    }
+  ],
+  "sans_disposition": {
+    "majorations": "Heures supplémentaires, dimanche et astreintes : accord du 22 janvier 1999 sur la durée du travail (non relevé) ; à défaut, taux légaux.",
+    "deplacements": "Pas d'indemnité conventionnelle chiffrée relevée : barèmes URSSAF (onglet « Code du travail »)."
+  }
+}

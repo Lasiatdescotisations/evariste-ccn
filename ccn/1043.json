@@ -1,0 +1,923 @@
+{
+  "idcc": "1043",
+  "titre": "Convention collective nationale des gardiens, concierges et employés d'immeubles du 11 décembre 1979",
+  "titre_court": "Gardiens, concierges",
+  "mots_cles": [
+    "gardiens",
+    "concierges",
+    "employés d'immeubles",
+    "syndic",
+    "copropriété",
+    "loge"
+  ],
+  "kali": {
+    "cont": "KALICONT000005635953",
+    "kali_data": "3.539.0"
+  },
+  "classifications": [
+    {
+      "id": "a",
+      "libelle": "Catégorie A : salariés à service horaire (coefficient de 580 à 705)",
+      "categorie": "employe",
+      "niveaux": [
+        {
+          "id": "A-580",
+          "libelle": "Coefficient 580, catégorie A (service horaire)",
+          "categorie": "employe",
+          "coefficient": 580,
+          "alias_dsn": [
+            "\\b580\\b"
+          ]
+        },
+        {
+          "id": "A-600",
+          "libelle": "Coefficient 600, catégorie A (service horaire)",
+          "categorie": "employe",
+          "coefficient": 600,
+          "alias_dsn": [
+            "\\b600\\b"
+          ]
+        },
+        {
+          "id": "A-620",
+          "libelle": "Coefficient 620, catégorie A (service horaire)",
+          "categorie": "employe",
+          "coefficient": 620,
+          "alias_dsn": [
+            "\\b620\\b"
+          ]
+        },
+        {
+          "id": "A-640",
+          "libelle": "Coefficient 640, catégorie A (service horaire)",
+          "categorie": "employe",
+          "coefficient": 640,
+          "alias_dsn": [
+            "\\b640\\b"
+          ]
+        },
+        {
+          "id": "A-660",
+          "libelle": "Coefficient 660, catégorie A (service horaire)",
+          "categorie": "employe",
+          "coefficient": 660,
+          "alias_dsn": [
+            "\\b660\\b"
+          ]
+        },
+        {
+          "id": "A-680",
+          "libelle": "Coefficient 680, catégorie A (service horaire)",
+          "categorie": "employe",
+          "coefficient": 680,
+          "alias_dsn": [
+            "\\b680\\b"
+          ]
+        },
+        {
+          "id": "A-705",
+          "libelle": "Coefficient 705, catégorie A (service horaire)",
+          "categorie": "employe",
+          "coefficient": 705,
+          "alias_dsn": [
+            "\\b705\\b"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b",
+      "libelle": "Catégorie B : gardiens à service en unités de valeur (coefficient de 580 à 705)",
+      "categorie": "employe",
+      "niveaux": [
+        {
+          "id": "B-580",
+          "libelle": "Coefficient 580, catégorie B (service en unités de valeur)",
+          "categorie": "employe",
+          "coefficient": 580,
+          "alias_dsn": [
+            "\\b580\\b"
+          ]
+        },
+        {
+          "id": "B-600",
+          "libelle": "Coefficient 600, catégorie B (service en unités de valeur)",
+          "categorie": "employe",
+          "coefficient": 600,
+          "alias_dsn": [
+            "\\b600\\b"
+          ]
+        },
+        {
+          "id": "B-620",
+          "libelle": "Coefficient 620, catégorie B (service en unités de valeur)",
+          "categorie": "employe",
+          "coefficient": 620,
+          "alias_dsn": [
+            "\\b620\\b"
+          ]
+        },
+        {
+          "id": "B-640",
+          "libelle": "Coefficient 640, catégorie B (service en unités de valeur)",
+          "categorie": "employe",
+          "coefficient": 640,
+          "alias_dsn": [
+            "\\b640\\b"
+          ]
+        },
+        {
+          "id": "B-660",
+          "libelle": "Coefficient 660, catégorie B (service en unités de valeur)",
+          "categorie": "employe",
+          "coefficient": 660,
+          "alias_dsn": [
+            "\\b660\\b"
+          ]
+        },
+        {
+          "id": "B-680",
+          "libelle": "Coefficient 680, catégorie B (service en unités de valeur)",
+          "categorie": "employe",
+          "coefficient": 680,
+          "alias_dsn": [
+            "\\b680\\b"
+          ]
+        },
+        {
+          "id": "B-705",
+          "libelle": "Coefficient 705, catégorie B (service en unités de valeur)",
+          "categorie": "employe",
+          "coefficient": 705,
+          "alias_dsn": [
+            "\\b705\\b"
+          ]
+        }
+      ]
+    }
+  ],
+  "regles": [
+    {
+      "id": "minima.a.2025",
+      "theme": "minima",
+      "effet": {
+        "debut": "2025-05-01",
+        "fin": "2026-04-30",
+        "condition": "1er jour du mois suivant la publication de l'arrêté d'extension (JO du 26 avril 2025)."
+      },
+      "champ": {
+        "grille": "a"
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000051447059",
+          "titre_texte": "Avenant n° 110 du 17 janvier 2025 relatif aux salaires 2025",
+          "article": "KALIARTI000051447065",
+          "num": "2",
+          "extension": "2025-04-26"
+        }
+      ],
+      "parametres": {
+        "unite": "mensuel",
+        "base_horaire_mensuelle": 151.67,
+        "valeur_point": 1.62,
+        "fixe": 915,
+        "assiette": "Pour 151,67 heures ; au prorata des heures contractuelles.",
+        "valeurs": [
+          {
+            "niveau": "A-580",
+            "montant": 1854.6
+          },
+          {
+            "niveau": "A-600",
+            "montant": 1887.0
+          },
+          {
+            "niveau": "A-620",
+            "montant": 1919.4
+          },
+          {
+            "niveau": "A-640",
+            "montant": 1951.8
+          },
+          {
+            "niveau": "A-660",
+            "montant": 1984.2
+          },
+          {
+            "niveau": "A-680",
+            "montant": 2016.6
+          },
+          {
+            "niveau": "A-705",
+            "montant": 2057.1
+          }
+        ]
+      },
+      "notes": [
+        "Minimum = coefficient × 1,62 + 915 € (art. 22). Le coefficient est la somme des points des six critères (580 à 705) : les lignes du tableau sont des exemples."
+      ]
+    },
+    {
+      "id": "minima.b.2025",
+      "theme": "minima",
+      "effet": {
+        "debut": "2025-05-01",
+        "fin": "2026-04-30",
+        "condition": "1er jour du mois suivant la publication de l'arrêté d'extension (JO du 26 avril 2025)."
+      },
+      "champ": {
+        "grille": "b"
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000051447059",
+          "titre_texte": "Avenant n° 110 du 17 janvier 2025 relatif aux salaires 2025",
+          "article": "KALIARTI000051447065",
+          "num": "2",
+          "extension": "2025-04-26"
+        }
+      ],
+      "parametres": {
+        "unite": "mensuel",
+        "base_horaire_mensuelle": 151.67,
+        "valeur_point": 1.76,
+        "fixe": 915,
+        "assiette": "Pour 10 000 unités de valeur (service complet) ; au prorata des UV.",
+        "valeurs": [
+          {
+            "niveau": "B-580",
+            "montant": 1935.8
+          },
+          {
+            "niveau": "B-600",
+            "montant": 1971.0
+          },
+          {
+            "niveau": "B-620",
+            "montant": 2006.2
+          },
+          {
+            "niveau": "B-640",
+            "montant": 2041.4
+          },
+          {
+            "niveau": "B-660",
+            "montant": 2076.6
+          },
+          {
+            "niveau": "B-680",
+            "montant": 2111.8
+          },
+          {
+            "niveau": "B-705",
+            "montant": 2155.8
+          }
+        ]
+      },
+      "notes": [
+        "Minimum = coefficient × 1,76 + 915 € (art. 22). Le coefficient est la somme des points des six critères (580 à 705) : les lignes du tableau sont des exemples."
+      ]
+    },
+    {
+      "id": "minima.a.2026",
+      "theme": "minima",
+      "effet": {
+        "debut": "2026-05-01",
+        "condition": "1er jour du mois suivant la publication de l'arrêté d'extension (JO du 17 avril 2026)."
+      },
+      "champ": {
+        "grille": "a"
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000054091896",
+          "titre_texte": "Avenant n° 115 du 20 janvier 2026 relatif aux salaires 2026",
+          "article": "KALIARTI000054091902",
+          "num": "2",
+          "extension": "2026-04-17"
+        }
+      ],
+      "parametres": {
+        "unite": "mensuel",
+        "base_horaire_mensuelle": 151.67,
+        "valeur_point": 1.65,
+        "fixe": 920,
+        "assiette": "Pour 151,67 heures ; au prorata des heures contractuelles.",
+        "valeurs": [
+          {
+            "niveau": "A-580",
+            "montant": 1877.0
+          },
+          {
+            "niveau": "A-600",
+            "montant": 1910.0
+          },
+          {
+            "niveau": "A-620",
+            "montant": 1943.0
+          },
+          {
+            "niveau": "A-640",
+            "montant": 1976.0
+          },
+          {
+            "niveau": "A-660",
+            "montant": 2009.0
+          },
+          {
+            "niveau": "A-680",
+            "montant": 2042.0
+          },
+          {
+            "niveau": "A-705",
+            "montant": 2083.25
+          }
+        ]
+      },
+      "notes": [
+        "Minimum = coefficient × 1,65 + 920 € (art. 22). Le coefficient est la somme des points des six critères (580 à 705) : les lignes du tableau sont des exemples."
+      ]
+    },
+    {
+      "id": "minima.b.2026",
+      "theme": "minima",
+      "effet": {
+        "debut": "2026-05-01",
+        "condition": "1er jour du mois suivant la publication de l'arrêté d'extension (JO du 17 avril 2026)."
+      },
+      "champ": {
+        "grille": "b"
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000054091896",
+          "titre_texte": "Avenant n° 115 du 20 janvier 2026 relatif aux salaires 2026",
+          "article": "KALIARTI000054091902",
+          "num": "2",
+          "extension": "2026-04-17"
+        }
+      ],
+      "parametres": {
+        "unite": "mensuel",
+        "base_horaire_mensuelle": 151.67,
+        "valeur_point": 1.79,
+        "fixe": 920,
+        "assiette": "Pour 10 000 unités de valeur (service complet) ; au prorata des UV.",
+        "valeurs": [
+          {
+            "niveau": "B-580",
+            "montant": 1958.2
+          },
+          {
+            "niveau": "B-600",
+            "montant": 1994.0
+          },
+          {
+            "niveau": "B-620",
+            "montant": 2029.8
+          },
+          {
+            "niveau": "B-640",
+            "montant": 2065.6
+          },
+          {
+            "niveau": "B-660",
+            "montant": 2101.4
+          },
+          {
+            "niveau": "B-680",
+            "montant": 2137.2
+          },
+          {
+            "niveau": "B-705",
+            "montant": 2181.95
+          }
+        ]
+      },
+      "notes": [
+        "Minimum = coefficient × 1,79 + 920 € (art. 22). Le coefficient est la somme des points des six critères (580 à 705) : les lignes du tableau sont des exemples."
+      ]
+    },
+    {
+      "id": "essai.2017",
+      "theme": "periode_essai",
+      "effet": {
+        "debut": "2017-05-07",
+        "condition": "Version issue des avenants n° 88 et 88 bis, étendus par arrêté du 4 mai 2017 (JO du 6 mai 2017)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000021180979",
+          "titre_texte": "Convention collective nationale des gardiens, concierges et employés d'immeubles du 11 décembre 1979 (réécrite par l'avenant n° 74)",
+          "article": "KALIARTI000021181014",
+          "num": "11",
+          "extension": "2017-05-06"
+        }
+      ],
+      "parametres": {
+        "conclu_le": "2016-01-11",
+        "lignes": [
+          {
+            "categories": [
+              "employe"
+            ],
+            "condition": "salarié non logé",
+            "duree": 1,
+            "unite": "mois",
+            "renouvellement": 1
+          },
+          {
+            "categories": [
+              "employe"
+            ],
+            "condition": "salarié logé, catégorie A ou B",
+            "duree": 2,
+            "unite": "mois"
+          },
+          {
+            "categories": [
+              "agent_maitrise"
+            ],
+            "duree": 2,
+            "unite": "mois",
+            "renouvellement": 2
+          }
+        ]
+      },
+      "notes": [
+        "Agent de maîtrise : poste classé à l'échelon e dans au moins trois des six critères."
+      ]
+    },
+    {
+      "id": "preavis.2017",
+      "theme": "preavis",
+      "effet": {
+        "debut": "2017-05-07",
+        "condition": "Version issue des avenants n° 88 et 88 bis, étendus par arrêté du 4 mai 2017 (JO du 6 mai 2017)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000021180979",
+          "titre_texte": "Convention collective nationale des gardiens, concierges et employés d'immeubles du 11 décembre 1979 (réécrite par l'avenant n° 74)",
+          "article": "KALIARTI000021181021",
+          "num": "14",
+          "extension": "2017-05-06"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "motif": "licenciement",
+            "niveaux": [
+              "A-580",
+              "A-600",
+              "A-620",
+              "A-640",
+              "A-660",
+              "A-680",
+              "A-705"
+            ],
+            "duree": 1,
+            "unite": "mois"
+          },
+          {
+            "motif": "licenciement",
+            "niveaux": [
+              "A-580",
+              "A-600",
+              "A-620",
+              "A-640",
+              "A-660",
+              "A-680",
+              "A-705"
+            ],
+            "anciennete_min_annees": 2,
+            "duree": 2,
+            "unite": "mois"
+          },
+          {
+            "motif": "licenciement",
+            "niveaux": [
+              "B-580",
+              "B-600",
+              "B-620",
+              "B-640",
+              "B-660",
+              "B-680",
+              "B-705"
+            ],
+            "duree": 3,
+            "unite": "mois"
+          },
+          {
+            "motif": "demission",
+            "categories": [
+              "tous"
+            ],
+            "condition": "salarié non logé, coefficient ≤ 602",
+            "duree": 8,
+            "unite": "jours"
+          },
+          {
+            "motif": "demission",
+            "categories": [
+              "tous"
+            ],
+            "condition": "coefficient > 602 ou salarié logé",
+            "duree": 1,
+            "unite": "mois"
+          }
+        ]
+      },
+      "notes": [
+        "Le logement de fonction doit être libéré à la fin du préavis."
+      ]
+    },
+    {
+      "id": "maladie.non_pro.2009",
+      "theme": "maladie",
+      "effet": {
+        "debut": "2009-04-27",
+        "debut_estime": true,
+        "condition": "Article 30.1 non étendu : applicable aux seuls employeurs adhérents d'une organisation signataire."
+      },
+      "champ": {
+        "adherents": [
+          "Organisations signataires de la convention"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-14",
+      "source": [
+        {
+          "texte": "KALITEXT000021180979",
+          "titre_texte": "Convention collective nationale des gardiens, concierges et employés d'immeubles du 11 décembre 1979 (réécrite par l'avenant n° 74)",
+          "article": "KALIARTI000021181064",
+          "num": "30.1"
+        }
+      ],
+      "parametres": {
+        "origine": "non_professionnelle",
+        "carence_jours": 0,
+        "anciennete_min_mois": 12,
+        "periode_reference_mois": 12,
+        "deduction_ij": "brutes",
+        "paliers": [
+          {
+            "anciennete_min_annees": 1,
+            "periodes": [
+              {
+                "jours": 30,
+                "taux": 90
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 3,
+            "periodes": [
+              {
+                "jours": 90,
+                "taux": 90
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 8,
+            "periodes": [
+              {
+                "jours": 110,
+                "taux": 90
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 13,
+            "periodes": [
+              {
+                "jours": 120,
+                "taux": 90
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 18,
+            "periodes": [
+              {
+                "jours": 130,
+                "taux": 90
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 23,
+            "periodes": [
+              {
+                "jours": 170,
+                "taux": 90
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 33,
+            "periodes": [
+              {
+                "jours": 190,
+                "taux": 90
+              }
+            ]
+          }
+        ],
+        "assiette": "brut",
+        "plafond_net": false,
+        "salaire_reference": "90 % de la rémunération globale brute mensuelle contractuelle qu'il aurait perçue dans les conditions contractuelles précédant l'arrêt",
+        "decompte": "12 mois antérieurs (arrêts pour accident du travail non comptés)",
+        "citations": [
+          {
+            "sujet": "assiette",
+            "extrait": "les salariés recevront 90 % de leur rémunération globale brute mensuelle contractuelle",
+            "num": "30.1",
+            "article": "KALIARTI000021181064"
+          },
+          {
+            "sujet": "reference",
+            "extrait": "La rémunération à prendre en considération est celle que l'intéressé aurait perçue en restant en activité dans les conditions contractuelles précédant l'arrêt de travail.",
+            "num": "30.1",
+            "article": "KALIARTI000021181064"
+          },
+          {
+            "sujet": "decompte",
+            "extrait": "il sera tenu compte des indemnités déjà perçues par l'intéressé durant les 12 mois antérieurs",
+            "num": "30.1",
+            "article": "KALIARTI000021181064"
+          }
+        ]
+      },
+      "notes": [
+        "Date du texte réécrit (avenant n° 74 du 27 avril 2009).",
+        "Pour les autres employeurs, le maintien légal (L1226-1) s'applique."
+      ]
+    },
+    {
+      "id": "maladie.pro.2009",
+      "theme": "maladie",
+      "effet": {
+        "debut": "2009-04-27",
+        "debut_estime": true,
+        "condition": "Article 30.1 non étendu : applicable aux seuls employeurs adhérents d'une organisation signataire."
+      },
+      "champ": {
+        "adherents": [
+          "Organisations signataires de la convention"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-14",
+      "source": [
+        {
+          "texte": "KALITEXT000021180979",
+          "titre_texte": "Convention collective nationale des gardiens, concierges et employés d'immeubles du 11 décembre 1979 (réécrite par l'avenant n° 74)",
+          "article": "KALIARTI000021181064",
+          "num": "30.1"
+        }
+      ],
+      "parametres": {
+        "origine": "professionnelle",
+        "carence_jours": 0,
+        "anciennete_min_mois": 0,
+        "periode_reference_mois": 12,
+        "deduction_ij": "brutes",
+        "paliers": [
+          {
+            "anciennete_min_annees": 0,
+            "periodes": [
+              {
+                "jours": 30,
+                "taux": 90
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 3,
+            "periodes": [
+              {
+                "jours": 90,
+                "taux": 90
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 8,
+            "periodes": [
+              {
+                "jours": 110,
+                "taux": 90
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 13,
+            "periodes": [
+              {
+                "jours": 120,
+                "taux": 90
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 18,
+            "periodes": [
+              {
+                "jours": 130,
+                "taux": 90
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 23,
+            "periodes": [
+              {
+                "jours": 170,
+                "taux": 90
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 33,
+            "periodes": [
+              {
+                "jours": 190,
+                "taux": 90
+              }
+            ]
+          }
+        ],
+        "assiette": "brut",
+        "plafond_net": false,
+        "salaire_reference": "90 % de la rémunération globale brute mensuelle contractuelle qu'il aurait perçue dans les conditions contractuelles précédant l'arrêt",
+        "decompte": "12 mois antérieurs (arrêts pour accident du travail non comptés)",
+        "citations": [
+          {
+            "sujet": "assiette",
+            "extrait": "les salariés recevront 90 % de leur rémunération globale brute mensuelle contractuelle",
+            "num": "30.1",
+            "article": "KALIARTI000021181064"
+          },
+          {
+            "sujet": "reference",
+            "extrait": "La rémunération à prendre en considération est celle que l'intéressé aurait perçue en restant en activité dans les conditions contractuelles précédant l'arrêt de travail.",
+            "num": "30.1",
+            "article": "KALIARTI000021181064"
+          },
+          {
+            "sujet": "decompte",
+            "extrait": "il sera tenu compte des indemnités déjà perçues par l'intéressé durant les 12 mois antérieurs",
+            "num": "30.1",
+            "article": "KALIARTI000021181064"
+          }
+        ]
+      },
+      "notes": [
+        "Accident du travail : sans condition d'1 an d'ancienneté (1re tranche retenue dès l'embauche, lecture à confirmer)."
+      ]
+    },
+    {
+      "id": "anciennete.2017",
+      "theme": "anciennete",
+      "effet": {
+        "debut": "2017-05-07",
+        "condition": "Version issue des avenants n° 88 et 88 bis, étendus par arrêté du 4 mai 2017 (JO du 6 mai 2017)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000021180979",
+          "titre_texte": "Convention collective nationale des gardiens, concierges et employés d'immeubles du 11 décembre 1979 (réécrite par l'avenant n° 74)",
+          "article": "KALIARTI000021181044",
+          "num": "24",
+          "extension": "2017-05-06"
+        }
+      ],
+      "parametres": {
+        "base": "minimum_conventionnel",
+        "incluse_dans_minimum": false,
+        "paliers": [
+          {
+            "annees": 3,
+            "taux": 3
+          },
+          {
+            "annees": 6,
+            "taux": 6
+          },
+          {
+            "annees": 9,
+            "taux": 9
+          },
+          {
+            "annees": 12,
+            "taux": 12
+          },
+          {
+            "annees": 15,
+            "taux": 15
+          },
+          {
+            "annees": 18,
+            "taux": 18
+          }
+        ]
+      },
+      "notes": [
+        "Prime calculée sur le salaire minimum brut mensuel conventionnel (art. 22.2 a), ancienneté chez le même employeur."
+      ]
+    },
+    {
+      "id": "majorations.2021",
+      "theme": "majorations",
+      "effet": {
+        "debut": "2021-12-24",
+        "condition": "Version étendue par arrêté du 17 décembre 2021 (JO du 23 décembre 2021)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000021180979",
+          "titre_texte": "Convention collective nationale des gardiens, concierges et employés d'immeubles du 11 décembre 1979 (réécrite par l'avenant n° 74)",
+          "article": "KALIARTI000021181035",
+          "num": "19",
+          "extension": "2021-12-23"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "dimanche",
+            "libelle": "Permanence des dimanches et jours fériés : 1/30 de la rémunération mensuelle + repos compensateur, ou 2/30 sans repos",
+            "taux": 3.33,
+            "unite": "pourcent"
+          }
+        ]
+      },
+      "notes": [
+        "Taux exprimé en % de la rémunération globale brute mensuelle conventionnelle (1/30 ≈ 3,33 %).",
+        "Heures supplémentaires : taux légaux."
+      ]
+    },
+    {
+      "id": "primes.2026",
+      "theme": "primes",
+      "effet": {
+        "debut": "2026-05-01",
+        "fin": "2026-12-31",
+        "condition": "1er jour du mois suivant la publication de l'arrêté d'extension (JO du 17 avril 2026)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000054091896",
+          "titre_texte": "Avenant n° 115 du 20 janvier 2026 relatif aux salaires 2026",
+          "article": "KALIARTI000054091905",
+          "num": "5",
+          "extension": "2026-04-17"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "autre",
+            "libelle": "Prime unique d'obtention par VAE du CQP de la branche ou du CAP de gardien d'immeuble (en 2026), égale au SMIC mensuel 35 h",
+            "assiette": "SMIC mensuel en vigueur (35 heures)",
+            "periodicite": "ponctuelle",
+            "versement": "Avec le salaire du mois suivant l'obtention"
+          }
+        ]
+      },
+      "notes": [
+        "Diplôme obtenu entre le 1er janvier et le 31 décembre 2026 ; reconduction en 2027 à décider."
+      ]
+    }
+  ],
+  "notes": [
+    "Le coefficient hiérarchique (somme des points de six critères, avenant n° 88 bis) n'a pas de grille fixe : les minima sont donnés pour des coefficients types et se calculent par la formule.",
+    "Salaire en nature (logement, électricité) fixé chaque année par l'avenant salaires : non modélisé."
+  ],
+  "sans_disposition": {
+    "anciennete_absences": "Code du travail : Règles de suspension seulement. (Relu sur Légifrance le 24/11/2026.)"
+  }
+}

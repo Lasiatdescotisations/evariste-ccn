@@ -1,0 +1,794 @@
+{
+  "idcc": "0843",
+  "titre": "Convention collective nationale de la boulangerie-pâtisserie (entreprises artisanales) du 19 mars 1976",
+  "titre_court": "Boulangerie-pâtisserie",
+  "mots_cles": [
+    "boulangerie",
+    "pâtisserie",
+    "boulanger",
+    "artisanale"
+  ],
+  "kali": {
+    "cont": "KALICONT000005635886",
+    "kali_data": "3.539.0"
+  },
+  "classifications": [
+    {
+      "id": "coef",
+      "libelle": "Coefficients 155 à 240 (fabrication, vente, services)",
+      "categorie": "employe",
+      "niveaux": [
+        {
+          "id": "155",
+          "libelle": "Coefficient 155",
+          "categorie": "employe",
+          "coefficient": 155,
+          "alias_dsn": [
+            "\\b155\\b"
+          ]
+        },
+        {
+          "id": "160",
+          "libelle": "Coefficient 160",
+          "categorie": "employe",
+          "coefficient": 160,
+          "alias_dsn": [
+            "\\b160\\b"
+          ]
+        },
+        {
+          "id": "165",
+          "libelle": "Coefficient 165",
+          "categorie": "employe",
+          "coefficient": 165,
+          "alias_dsn": [
+            "\\b165\\b"
+          ]
+        },
+        {
+          "id": "170",
+          "libelle": "Coefficient 170",
+          "categorie": "employe",
+          "coefficient": 170,
+          "alias_dsn": [
+            "\\b170\\b"
+          ]
+        },
+        {
+          "id": "175",
+          "libelle": "Coefficient 175",
+          "categorie": "employe",
+          "coefficient": 175,
+          "alias_dsn": [
+            "\\b175\\b"
+          ]
+        },
+        {
+          "id": "180",
+          "libelle": "Coefficient 180",
+          "categorie": "employe",
+          "coefficient": 180,
+          "alias_dsn": [
+            "\\b180\\b"
+          ]
+        },
+        {
+          "id": "185",
+          "libelle": "Coefficient 185",
+          "categorie": "employe",
+          "coefficient": 185,
+          "alias_dsn": [
+            "\\b185\\b"
+          ]
+        },
+        {
+          "id": "190",
+          "libelle": "Coefficient 190",
+          "categorie": "employe",
+          "coefficient": 190,
+          "alias_dsn": [
+            "\\b190\\b"
+          ]
+        },
+        {
+          "id": "195",
+          "libelle": "Coefficient 195",
+          "categorie": "employe",
+          "coefficient": 195,
+          "alias_dsn": [
+            "\\b195\\b"
+          ]
+        },
+        {
+          "id": "240",
+          "libelle": "Coefficient 240",
+          "categorie": "agent_maitrise",
+          "coefficient": 240,
+          "alias_dsn": [
+            "\\b240\\b"
+          ]
+        }
+      ],
+      "source": {
+        "texte": "KALITEXT000005688564",
+        "titre_texte": "Convention collective nationale de la boulangerie-pâtisserie du 19 mars 1976",
+        "article": "KALIARTI000005873107",
+        "num": "9"
+      }
+    },
+    {
+      "id": "cadres",
+      "libelle": "Personnel d'encadrement (avenant n° 97)",
+      "categorie": "cadre",
+      "niveaux": [
+        {
+          "id": "cadre1",
+          "libelle": "Cadre 1 (forfait annuel de 218 jours)",
+          "categorie": "cadre",
+          "coefficient": 300,
+          "alias_dsn": [
+            "cadre\\s*1\\b"
+          ]
+        },
+        {
+          "id": "cadre2",
+          "libelle": "Cadre 2 (cadre dirigeant)",
+          "categorie": "cadre",
+          "coefficient": 400,
+          "alias_dsn": [
+            "cadre\\s*2\\b"
+          ]
+        }
+      ]
+    }
+  ],
+  "regles": [
+    {
+      "id": "minima.horaire.2025",
+      "theme": "minima",
+      "effet": {
+        "debut": "2025-03-15",
+        "fin": "2026-04-17",
+        "condition": "Toutes entreprises : lendemain de la publication de l'arrêté d'extension (JO du 14 mars 2025) ; adhérents : dès le 1er janvier 2025."
+      },
+      "champ": {
+        "grille": "coef"
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000051379197",
+          "titre_texte": "Avenant n° 136 du 27 novembre 2024 relatif aux salaires",
+          "article": "KALIARTI000051379204",
+          "num": "1er",
+          "extension": "2025-03-14"
+        }
+      ],
+      "parametres": {
+        "unite": "horaire",
+        "valeurs": [
+          {
+            "niveau": "155",
+            "montant": 12.26
+          },
+          {
+            "niveau": "160",
+            "montant": 12.38
+          },
+          {
+            "niveau": "165",
+            "montant": 12.51
+          },
+          {
+            "niveau": "170",
+            "montant": 12.63
+          },
+          {
+            "niveau": "175",
+            "montant": 12.76
+          },
+          {
+            "niveau": "180",
+            "montant": 12.88
+          },
+          {
+            "niveau": "185",
+            "montant": 13.15
+          },
+          {
+            "niveau": "190",
+            "montant": 13.27
+          },
+          {
+            "niveau": "195",
+            "montant": 13.38
+          },
+          {
+            "niveau": "240",
+            "montant": 14.42
+          }
+        ]
+      },
+      "notes": [
+        "Salaire horaire = valeur du point × coefficient + constante (art. 10) ; mêmes montants pour la fabrication, la vente et les services à coefficient égal."
+      ]
+    },
+    {
+      "id": "minima.horaire.2026",
+      "theme": "minima",
+      "effet": {
+        "debut": "2026-04-18",
+        "condition": "Toutes entreprises : lendemain de la publication de l'arrêté d'extension (JO du 17 avril 2026) ; adhérents : dès le 1er janvier 2026."
+      },
+      "champ": {
+        "grille": "coef"
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000054066505",
+          "titre_texte": "Avenant n° 139 du 14 janvier 2026 relatif aux salaires",
+          "article": "KALIARTI000054066509",
+          "num": "1er",
+          "extension": "2026-04-17"
+        }
+      ],
+      "parametres": {
+        "unite": "horaire",
+        "valeurs": [
+          {
+            "niveau": "155",
+            "montant": 12.41
+          },
+          {
+            "niveau": "160",
+            "montant": 12.53
+          },
+          {
+            "niveau": "165",
+            "montant": 12.66
+          },
+          {
+            "niveau": "170",
+            "montant": 12.78
+          },
+          {
+            "niveau": "175",
+            "montant": 12.91
+          },
+          {
+            "niveau": "180",
+            "montant": 13.03
+          },
+          {
+            "niveau": "185",
+            "montant": 13.31
+          },
+          {
+            "niveau": "190",
+            "montant": 13.43
+          },
+          {
+            "niveau": "195",
+            "montant": 13.54
+          },
+          {
+            "niveau": "240",
+            "montant": 14.59
+          }
+        ]
+      },
+      "notes": [
+        "Salaire horaire = valeur du point × coefficient + constante (art. 10) ; mêmes montants pour la fabrication, la vente et les services à coefficient égal."
+      ]
+    },
+    {
+      "id": "minima.cadres.2025",
+      "theme": "minima",
+      "effet": {
+        "debut": "2025-03-15",
+        "fin": "2026-04-17",
+        "condition": "Toutes entreprises : lendemain de la publication de l'arrêté d'extension (JO du 14 mars 2025) ; adhérents : dès le 1er janvier 2025."
+      },
+      "champ": {
+        "grille": "cadres"
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000051379197",
+          "titre_texte": "Avenant n° 136 du 27 novembre 2024 relatif aux salaires",
+          "article": "KALIARTI000051379206",
+          "num": "3",
+          "extension": "2025-03-14"
+        }
+      ],
+      "parametres": {
+        "unite": "annuel",
+        "assiette": "Rémunération annuelle brute (cadre 1 : forfait de 218 jours)",
+        "valeurs": [
+          {
+            "niveau": "cadre1",
+            "montant": 39398
+          },
+          {
+            "niveau": "cadre2",
+            "montant": 56528
+          }
+        ]
+      }
+    },
+    {
+      "id": "minima.cadres.2026",
+      "theme": "minima",
+      "effet": {
+        "debut": "2026-04-18",
+        "condition": "Toutes entreprises : lendemain de la publication de l'arrêté d'extension (JO du 17 avril 2026) ; adhérents : dès le 1er janvier 2026."
+      },
+      "champ": {
+        "grille": "cadres"
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000054066505",
+          "titre_texte": "Avenant n° 139 du 14 janvier 2026 relatif aux salaires",
+          "article": "KALIARTI000054066511",
+          "num": "3",
+          "extension": "2026-04-17"
+        }
+      ],
+      "parametres": {
+        "unite": "annuel",
+        "assiette": "Rémunération annuelle brute (cadre 1 : forfait de 218 jours)",
+        "valeurs": [
+          {
+            "niveau": "cadre1",
+            "montant": 39871
+          },
+          {
+            "niveau": "cadre2",
+            "montant": 57206
+          }
+        ]
+      }
+    },
+    {
+      "id": "essai.1976",
+      "theme": "periode_essai",
+      "effet": {
+        "debut": "1976-03-19",
+        "debut_estime": true,
+        "condition": "Texte de base de 1976 ; date d'effet de l'extension à relever."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000005688564",
+          "titre_texte": "Convention collective nationale de la boulangerie-pâtisserie du 19 mars 1976",
+          "article": "KALIARTI000005873126",
+          "num": "17"
+        },
+        {
+          "texte": "KALITEXT000005688564",
+          "titre_texte": "Convention collective nationale de la boulangerie-pâtisserie du 19 mars 1976",
+          "article": "KALIARTI000038678692",
+          "num": "Annexe encadrement, 1er"
+        }
+      ],
+      "parametres": {
+        "conclu_le": "1976-03-19",
+        "lignes": [
+          {
+            "categories": [
+              "employe",
+              "ouvrier",
+              "agent_maitrise"
+            ],
+            "duree": 30,
+            "unite": "jours"
+          },
+          {
+            "categories": [
+              "cadre"
+            ],
+            "duree": 4,
+            "unite": "mois",
+            "renouvellement": 4,
+            "conclu_le": "2010-07-20"
+          }
+        ]
+      },
+      "notes": [
+        "Cadres : statut du personnel d'encadrement (avenant n° 97), renouvellement par écrit avant la fin de la période initiale."
+      ]
+    },
+    {
+      "id": "preavis.1976",
+      "theme": "preavis",
+      "effet": {
+        "debut": "1976-03-19",
+        "debut_estime": true,
+        "condition": "Texte de base de 1976 ; date d'effet de l'extension à relever."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000005688564",
+          "titre_texte": "Convention collective nationale de la boulangerie-pâtisserie du 19 mars 1976",
+          "article": "KALIARTI000005873152",
+          "num": "32"
+        },
+        {
+          "texte": "KALITEXT000005688564",
+          "titre_texte": "Convention collective nationale de la boulangerie-pâtisserie du 19 mars 1976",
+          "article": "KALIARTI000038678849",
+          "num": "Annexe encadrement, 6"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "motif": "tous",
+            "categories": [
+              "employe",
+              "ouvrier",
+              "agent_maitrise"
+            ],
+            "duree": 1,
+            "unite": "semaines"
+          },
+          {
+            "motif": "licenciement",
+            "categories": [
+              "employe",
+              "ouvrier",
+              "agent_maitrise"
+            ],
+            "anciennete_min_annees": 0.5,
+            "duree": 1,
+            "unite": "mois"
+          },
+          {
+            "motif": "licenciement",
+            "categories": [
+              "employe",
+              "ouvrier",
+              "agent_maitrise"
+            ],
+            "anciennete_min_annees": 2,
+            "duree": 2,
+            "unite": "mois"
+          },
+          {
+            "motif": "demission",
+            "categories": [
+              "employe",
+              "ouvrier",
+              "agent_maitrise"
+            ],
+            "anciennete_min_annees": 0.5,
+            "duree": 2,
+            "unite": "semaines"
+          },
+          {
+            "motif": "demission",
+            "categories": [
+              "cadre"
+            ],
+            "duree": 2,
+            "unite": "mois"
+          },
+          {
+            "motif": "licenciement",
+            "categories": [
+              "cadre"
+            ],
+            "duree": 6,
+            "unite": "semaines"
+          },
+          {
+            "motif": "licenciement",
+            "categories": [
+              "cadre"
+            ],
+            "anciennete_min_annees": 2,
+            "duree": 3,
+            "unite": "mois"
+          }
+        ]
+      },
+      "notes": [
+        "Cadre licencié avant 2 ans : 1 mois et demi (6 semaines).",
+        "2 heures par jour pendant la dernière semaine du préavis de licenciement."
+      ]
+    },
+    {
+      "id": "maladie.non_pro.1976",
+      "theme": "maladie",
+      "effet": {
+        "debut": "1976-03-19",
+        "debut_estime": true,
+        "condition": "Texte de base de 1976 ; date d'effet de l'extension à relever."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-14",
+      "source": [
+        {
+          "texte": "KALITEXT000005688564",
+          "titre_texte": "Convention collective nationale de la boulangerie-pâtisserie du 19 mars 1976",
+          "article": "KALIARTI000005873167",
+          "num": "37.1"
+        }
+      ],
+      "parametres": {
+        "origine": "non_professionnelle",
+        "carence_jours": 7,
+        "anciennete_min_mois": 12,
+        "deduction_ij": "brutes",
+        "paliers": [
+          {
+            "anciennete_min_annees": 1,
+            "periodes": [
+              {
+                "jours": 180,
+                "taux": 90
+              }
+            ]
+          }
+        ],
+        "assiette": "brut",
+        "plafond_net": true,
+        "salaire_reference": "90 % du salaire brut moyen des 3 derniers mois précédant l'arrêt, hors primes exceptionnelles et gratifications",
+        "decompte": "année civile (180 jours au plus)",
+        "citations": [
+          {
+            "sujet": "assiette",
+            "extrait": "l'indemnisation est égale à 90 % du salaire brut moyen des 3 derniers mois précédant l'arrêt de travail à l'exclusion des primes présentant un caractère exceptionnel et des gratifications",
+            "num": "37.1",
+            "article": "KALIARTI000005873167"
+          },
+          {
+            "sujet": "plafond",
+            "extrait": "Le montant des prestations ne doit pas dépasser 100 % du salaire net que le salarié aurait perçu s'il avait continué à travailler.",
+            "num": "37.1",
+            "article": "KALIARTI000005873167"
+          },
+          {
+            "sujet": "decompte",
+            "extrait": "sans toutefois que le nombre de journées indemnisées puisse, pendant ladite année civile, dépasser au total le maximum prévu, soit 180 jours",
+            "num": "37.1",
+            "article": "KALIARTI000005873167"
+          }
+        ]
+      },
+      "notes": [
+        "Carence réduite à 3 jours pour un arrêt de plus de 45 jours ou une affection de longue durée.",
+        "Ancienneté d'1 an dans la profession (pas seulement dans l'entreprise).",
+        "180 jours au plus par année civile. Garantie assurée par le régime de prévoyance de branche."
+      ]
+    },
+    {
+      "id": "maladie.pro.1976",
+      "theme": "maladie",
+      "effet": {
+        "debut": "1976-03-19",
+        "debut_estime": true,
+        "condition": "Texte de base de 1976 ; date d'effet de l'extension à relever."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-14",
+      "source": [
+        {
+          "texte": "KALITEXT000005688564",
+          "titre_texte": "Convention collective nationale de la boulangerie-pâtisserie du 19 mars 1976",
+          "article": "KALIARTI000005873167",
+          "num": "37.1"
+        }
+      ],
+      "parametres": {
+        "origine": "professionnelle",
+        "carence_jours": 0,
+        "anciennete_min_mois": 0,
+        "deduction_ij": "brutes",
+        "paliers": [
+          {
+            "anciennete_min_annees": 0,
+            "periodes": [
+              {
+                "jours": 180,
+                "taux": 90
+              }
+            ]
+          }
+        ],
+        "assiette": "brut",
+        "plafond_net": true,
+        "salaire_reference": "90 % du salaire brut moyen des 3 derniers mois précédant l'arrêt, hors primes exceptionnelles et gratifications",
+        "decompte": "année civile (180 jours au plus)",
+        "citations": [
+          {
+            "sujet": "assiette",
+            "extrait": "l'indemnisation est égale à 90 % du salaire brut moyen des 3 derniers mois précédant l'arrêt de travail à l'exclusion des primes présentant un caractère exceptionnel et des gratifications",
+            "num": "37.1",
+            "article": "KALIARTI000005873167"
+          },
+          {
+            "sujet": "plafond",
+            "extrait": "Le montant des prestations ne doit pas dépasser 100 % du salaire net que le salarié aurait perçu s'il avait continué à travailler.",
+            "num": "37.1",
+            "article": "KALIARTI000005873167"
+          },
+          {
+            "sujet": "decompte",
+            "extrait": "sans toutefois que le nombre de journées indemnisées puisse, pendant ladite année civile, dépasser au total le maximum prévu, soit 180 jours",
+            "num": "37.1",
+            "article": "KALIARTI000005873167"
+          }
+        ]
+      },
+      "notes": [
+        "Accident du travail, de trajet ou maladie professionnelle : dès le 1er jour, sans condition d'ancienneté."
+      ]
+    },
+    {
+      "id": "majorations.1976",
+      "theme": "majorations",
+      "effet": {
+        "debut": "1976-03-19",
+        "debut_estime": true,
+        "condition": "Texte de base de 1976 ; date d'effet de l'extension à relever."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000005688564",
+          "titre_texte": "Convention collective nationale de la boulangerie-pâtisserie du 19 mars 1976",
+          "article": "KALIARTI000005873134",
+          "num": "23"
+        },
+        {
+          "texte": "KALITEXT000005688564",
+          "titre_texte": "Convention collective nationale de la boulangerie-pâtisserie du 19 mars 1976",
+          "article": "KALIARTI000005873146",
+          "num": "28"
+        },
+        {
+          "texte": "KALITEXT000005688564",
+          "titre_texte": "Convention collective nationale de la boulangerie-pâtisserie du 19 mars 1976",
+          "article": "KALIARTI000005873145",
+          "num": "27"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "nuit",
+            "libelle": "Heures entre 20 h et 6 h",
+            "taux": 25,
+            "unite": "pourcent"
+          },
+          {
+            "type": "dimanche",
+            "libelle": "Travail du dimanche",
+            "taux": 20,
+            "unite": "pourcent"
+          },
+          {
+            "type": "jour_ferie",
+            "libelle": "Jour férié complémentaire travaillé : salaire doublé",
+            "taux": 100,
+            "unite": "pourcent"
+          }
+        ]
+      },
+      "notes": [
+        "Heures supplémentaires : régime légal.",
+        "Travailleur de nuit : compensation en repos en plus."
+      ]
+    },
+    {
+      "id": "primes.fin_annee.2026",
+      "theme": "primes",
+      "effet": {
+        "debut": "2026-01-01",
+        "condition": "Taux fixé par l'avenant n° 133, étendu par arrêté du 14 mars 2024 (JO du 30 mars 2024) : applicable à toutes les entreprises.",
+        "fin": "2026-12-31"
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-15",
+      "source": [
+        {
+          "texte": "KALITEXT000005688564",
+          "titre_texte": "Convention collective nationale de la boulangerie-pâtisserie du 19 mars 1976",
+          "article": "KALIARTI000049356038",
+          "num": "42"
+        },
+        {
+          "texte": "KALITEXT000049271098",
+          "titre_texte": "Avenant n° 133 du 14 décembre 2023 relatif à la modification de l'article 42 « Prime de fin d'année »",
+          "article": "KALIARTI000049271104",
+          "num": "1er",
+          "extension": "2024-03-30"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "fin_annee",
+            "libelle": "Prime de fin d'année : 4,75 % du salaire brut de l'année",
+            "taux": 4.75,
+            "assiette": "Salaire brut payé du 1er janvier au 31 décembre (ou jusqu'au départ dans les cas prévus)",
+            "periodicite": "annuelle",
+            "versement": "Due aux salariés présents au 31 décembre, payée au plus tard le 15 janvier",
+            "anciennete_min_mois": 12
+          }
+        ]
+      },
+      "notes": [
+        "Calendrier de l'article 42 : 4,25 % en 2024, 4,50 % en 2025, 4,75 % en 2026, 5 % à partir du 1er janvier 2027.",
+        "Départ en cours d'année avec 1 an de présence (retraite, préretraite, licenciement économique) : prime calculée sur le brut payé jusqu'au départ. Salariés embauchés après un licenciement économique : au prorata du temps de présence.",
+        "Ne s'ajoute pas aux avantages de même nature déjà accordés en fin d'année (13e mois partiel, étrennes…).",
+        "Certains départements ont leurs propres accords (ex. Bouches-du-Rhône) : non modélisés ; le taux national s'applique s'il est plus favorable."
+      ]
+    },
+    {
+      "id": "primes.fin_annee.2027",
+      "theme": "primes",
+      "effet": {
+        "debut": "2027-01-01",
+        "condition": "Taux fixé par l'avenant n° 133, étendu par arrêté du 14 mars 2024 (JO du 30 mars 2024) : applicable à toutes les entreprises."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-15",
+      "source": [
+        {
+          "texte": "KALITEXT000005688564",
+          "titre_texte": "Convention collective nationale de la boulangerie-pâtisserie du 19 mars 1976",
+          "article": "KALIARTI000049356038",
+          "num": "42"
+        },
+        {
+          "texte": "KALITEXT000049271098",
+          "titre_texte": "Avenant n° 133 du 14 décembre 2023 relatif à la modification de l'article 42 « Prime de fin d'année »",
+          "article": "KALIARTI000049271104",
+          "num": "1er",
+          "extension": "2024-03-30"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "fin_annee",
+            "libelle": "Prime de fin d'année : 5 % du salaire brut de l'année",
+            "taux": 5,
+            "assiette": "Salaire brut payé du 1er janvier au 31 décembre (ou jusqu'au départ dans les cas prévus)",
+            "periodicite": "annuelle",
+            "versement": "Due aux salariés présents au 31 décembre, payée au plus tard le 15 janvier",
+            "anciennete_min_mois": 12
+          }
+        ]
+      },
+      "notes": [
+        "Calendrier de l'article 42 : 4,25 % en 2024, 4,50 % en 2025, 4,75 % en 2026, 5 % à partir du 1er janvier 2027.",
+        "Départ en cours d'année avec 1 an de présence (retraite, préretraite, licenciement économique) : prime calculée sur le brut payé jusqu'au départ. Salariés embauchés après un licenciement économique : au prorata du temps de présence.",
+        "Ne s'ajoute pas aux avantages de même nature déjà accordés en fin d'année (13e mois partiel, étrennes…).",
+        "Certains départements ont leurs propres accords (ex. Bouches-du-Rhône) : non modélisés ; le taux national s'applique s'il est plus favorable."
+      ]
+    }
+  ],
+  "sans_disposition": {
+    "anciennete": "Pas de prime d'ancienneté conventionnelle nationale.",
+    "anciennete_absences": "Code du travail : Rien pour le licenciement. Départ en retraite : ancienneté professionnelle de branche (attestation AG2R) incluant maladie, maternité, invalidité et AT, non modélisée. (Relu sur Légifrance le 24/11/2026.)"
+  },
+  "notes": [
+    "Avenants départementaux (Île-de-France, Bouches-du-Rhône) fixant des salaires propres : non modélisés."
+  ]
+}

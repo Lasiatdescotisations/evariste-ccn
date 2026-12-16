@@ -1,0 +1,1459 @@
+{
+  "idcc": "0573",
+  "titre": "Convention collective nationale des commerces de gros du 23 juin 1970",
+  "titre_court": "Commerces de gros",
+  "mots_cles": [
+    "commerce de gros",
+    "grossiste",
+    "négoce"
+  ],
+  "kali": {
+    "cont": "KALICONT000005635373",
+    "kali_data": "3.539.0"
+  },
+  "classifications": [
+    {
+      "id": "cg",
+      "libelle": "Classification du 5 mai 1992 (niveaux I à X, échelons)",
+      "categorie": "tous",
+      "niveaux": [
+        {
+          "id": "I-1",
+          "libelle": "Niveau I, échelon 1",
+          "categorie": "employe",
+          "position": "I",
+          "coefficient": 1.1,
+          "alias_dsn": [
+            "\\bniv\\w*\\.?\\s*(I|1)\\b.*\\b[ée]ch\\w*\\.?\\s*1\\b",
+            "^\\s*n\\s*(I|1)\\s*[-/ ]?\\s*e\\s*1\\s*$"
+          ]
+        },
+        {
+          "id": "I-2",
+          "libelle": "Niveau I, échelon 2",
+          "categorie": "employe",
+          "position": "I",
+          "coefficient": 1.2,
+          "alias_dsn": [
+            "\\bniv\\w*\\.?\\s*(I|1)\\b.*\\b[ée]ch\\w*\\.?\\s*2\\b",
+            "^\\s*n\\s*(I|1)\\s*[-/ ]?\\s*e\\s*2\\s*$"
+          ]
+        },
+        {
+          "id": "I-3",
+          "libelle": "Niveau I, échelon 3",
+          "categorie": "employe",
+          "position": "I",
+          "coefficient": 1.3,
+          "alias_dsn": [
+            "\\bniv\\w*\\.?\\s*(I|1)\\b.*\\b[ée]ch\\w*\\.?\\s*3\\b",
+            "^\\s*n\\s*(I|1)\\s*[-/ ]?\\s*e\\s*3\\s*$"
+          ]
+        },
+        {
+          "id": "II-1",
+          "libelle": "Niveau II, échelon 1",
+          "categorie": "employe",
+          "position": "II",
+          "coefficient": 2.1,
+          "alias_dsn": [
+            "\\bniv\\w*\\.?\\s*(II|2)\\b.*\\b[ée]ch\\w*\\.?\\s*1\\b",
+            "^\\s*n\\s*(II|2)\\s*[-/ ]?\\s*e\\s*1\\s*$"
+          ]
+        },
+        {
+          "id": "II-2",
+          "libelle": "Niveau II, échelon 2",
+          "categorie": "employe",
+          "position": "II",
+          "coefficient": 2.2,
+          "alias_dsn": [
+            "\\bniv\\w*\\.?\\s*(II|2)\\b.*\\b[ée]ch\\w*\\.?\\s*2\\b",
+            "^\\s*n\\s*(II|2)\\s*[-/ ]?\\s*e\\s*2\\s*$"
+          ]
+        },
+        {
+          "id": "II-3",
+          "libelle": "Niveau II, échelon 3",
+          "categorie": "employe",
+          "position": "II",
+          "coefficient": 2.3,
+          "alias_dsn": [
+            "\\bniv\\w*\\.?\\s*(II|2)\\b.*\\b[ée]ch\\w*\\.?\\s*3\\b",
+            "^\\s*n\\s*(II|2)\\s*[-/ ]?\\s*e\\s*3\\s*$"
+          ]
+        },
+        {
+          "id": "III-1",
+          "libelle": "Niveau III, échelon 1",
+          "categorie": "employe",
+          "position": "III",
+          "coefficient": 3.1,
+          "alias_dsn": [
+            "\\bniv\\w*\\.?\\s*(III|3)\\b.*\\b[ée]ch\\w*\\.?\\s*1\\b",
+            "^\\s*n\\s*(III|3)\\s*[-/ ]?\\s*e\\s*1\\s*$"
+          ]
+        },
+        {
+          "id": "III-2",
+          "libelle": "Niveau III, échelon 2",
+          "categorie": "employe",
+          "position": "III",
+          "coefficient": 3.2,
+          "alias_dsn": [
+            "\\bniv\\w*\\.?\\s*(III|3)\\b.*\\b[ée]ch\\w*\\.?\\s*2\\b",
+            "^\\s*n\\s*(III|3)\\s*[-/ ]?\\s*e\\s*2\\s*$"
+          ]
+        },
+        {
+          "id": "III-3",
+          "libelle": "Niveau III, échelon 3",
+          "categorie": "employe",
+          "position": "III",
+          "coefficient": 3.3,
+          "alias_dsn": [
+            "\\bniv\\w*\\.?\\s*(III|3)\\b.*\\b[ée]ch\\w*\\.?\\s*3\\b",
+            "^\\s*n\\s*(III|3)\\s*[-/ ]?\\s*e\\s*3\\s*$"
+          ]
+        },
+        {
+          "id": "IV-1",
+          "libelle": "Niveau IV, échelon 1",
+          "categorie": "employe",
+          "position": "IV",
+          "coefficient": 4.1,
+          "alias_dsn": [
+            "\\bniv\\w*\\.?\\s*(IV|4)\\b.*\\b[ée]ch\\w*\\.?\\s*1\\b",
+            "^\\s*n\\s*(IV|4)\\s*[-/ ]?\\s*e\\s*1\\s*$"
+          ]
+        },
+        {
+          "id": "IV-2",
+          "libelle": "Niveau IV, échelon 2",
+          "categorie": "employe",
+          "position": "IV",
+          "coefficient": 4.2,
+          "alias_dsn": [
+            "\\bniv\\w*\\.?\\s*(IV|4)\\b.*\\b[ée]ch\\w*\\.?\\s*2\\b",
+            "^\\s*n\\s*(IV|4)\\s*[-/ ]?\\s*e\\s*2\\s*$"
+          ]
+        },
+        {
+          "id": "IV-3",
+          "libelle": "Niveau IV, échelon 3",
+          "categorie": "employe",
+          "position": "IV",
+          "coefficient": 4.3,
+          "alias_dsn": [
+            "\\bniv\\w*\\.?\\s*(IV|4)\\b.*\\b[ée]ch\\w*\\.?\\s*3\\b",
+            "^\\s*n\\s*(IV|4)\\s*[-/ ]?\\s*e\\s*3\\s*$"
+          ]
+        },
+        {
+          "id": "V-1",
+          "libelle": "Niveau V, échelon 1",
+          "categorie": "technicien",
+          "position": "V",
+          "coefficient": 5.1,
+          "alias_dsn": [
+            "\\bniv\\w*\\.?\\s*(V|5)\\b.*\\b[ée]ch\\w*\\.?\\s*1\\b",
+            "^\\s*n\\s*(V|5)\\s*[-/ ]?\\s*e\\s*1\\s*$"
+          ]
+        },
+        {
+          "id": "V-2",
+          "libelle": "Niveau V, échelon 2",
+          "categorie": "technicien",
+          "position": "V",
+          "coefficient": 5.2,
+          "alias_dsn": [
+            "\\bniv\\w*\\.?\\s*(V|5)\\b.*\\b[ée]ch\\w*\\.?\\s*2\\b",
+            "^\\s*n\\s*(V|5)\\s*[-/ ]?\\s*e\\s*2\\s*$"
+          ]
+        },
+        {
+          "id": "V-3",
+          "libelle": "Niveau V, échelon 3",
+          "categorie": "technicien",
+          "position": "V",
+          "coefficient": 5.3,
+          "alias_dsn": [
+            "\\bniv\\w*\\.?\\s*(V|5)\\b.*\\b[ée]ch\\w*\\.?\\s*3\\b",
+            "^\\s*n\\s*(V|5)\\s*[-/ ]?\\s*e\\s*3\\s*$"
+          ]
+        },
+        {
+          "id": "VI-1",
+          "libelle": "Niveau VI, échelon 1",
+          "categorie": "agent_maitrise",
+          "position": "VI",
+          "coefficient": 6.1,
+          "alias_dsn": [
+            "\\bniv\\w*\\.?\\s*(VI|6)\\b.*\\b[ée]ch\\w*\\.?\\s*1\\b",
+            "^\\s*n\\s*(VI|6)\\s*[-/ ]?\\s*e\\s*1\\s*$"
+          ]
+        },
+        {
+          "id": "VI-2",
+          "libelle": "Niveau VI, échelon 2",
+          "categorie": "agent_maitrise",
+          "position": "VI",
+          "coefficient": 6.2,
+          "alias_dsn": [
+            "\\bniv\\w*\\.?\\s*(VI|6)\\b.*\\b[ée]ch\\w*\\.?\\s*2\\b",
+            "^\\s*n\\s*(VI|6)\\s*[-/ ]?\\s*e\\s*2\\s*$"
+          ]
+        },
+        {
+          "id": "VI-3",
+          "libelle": "Niveau VI, échelon 3",
+          "categorie": "agent_maitrise",
+          "position": "VI",
+          "coefficient": 6.3,
+          "alias_dsn": [
+            "\\bniv\\w*\\.?\\s*(VI|6)\\b.*\\b[ée]ch\\w*\\.?\\s*3\\b",
+            "^\\s*n\\s*(VI|6)\\s*[-/ ]?\\s*e\\s*3\\s*$"
+          ]
+        },
+        {
+          "id": "VII-1",
+          "libelle": "Niveau VII, échelon 1",
+          "categorie": "cadre",
+          "position": "VII",
+          "coefficient": 7.1,
+          "alias_dsn": [
+            "\\bniv\\w*\\.?\\s*(VII|7)\\b.*\\b[ée]ch\\w*\\.?\\s*1\\b",
+            "^\\s*n\\s*(VII|7)\\s*[-/ ]?\\s*e\\s*1\\s*$"
+          ]
+        },
+        {
+          "id": "VII-2",
+          "libelle": "Niveau VII, échelon 2",
+          "categorie": "cadre",
+          "position": "VII",
+          "coefficient": 7.2,
+          "alias_dsn": [
+            "\\bniv\\w*\\.?\\s*(VII|7)\\b.*\\b[ée]ch\\w*\\.?\\s*2\\b",
+            "^\\s*n\\s*(VII|7)\\s*[-/ ]?\\s*e\\s*2\\s*$"
+          ]
+        },
+        {
+          "id": "VII-3",
+          "libelle": "Niveau VII, échelon 3",
+          "categorie": "cadre",
+          "position": "VII",
+          "coefficient": 7.3,
+          "alias_dsn": [
+            "\\bniv\\w*\\.?\\s*(VII|7)\\b.*\\b[ée]ch\\w*\\.?\\s*3\\b",
+            "^\\s*n\\s*(VII|7)\\s*[-/ ]?\\s*e\\s*3\\s*$"
+          ]
+        },
+        {
+          "id": "VIII-1",
+          "libelle": "Niveau VIII, échelon 1",
+          "categorie": "cadre",
+          "position": "VIII",
+          "coefficient": 8.1,
+          "alias_dsn": [
+            "\\bniv\\w*\\.?\\s*(VIII|8)\\b.*\\b[ée]ch\\w*\\.?\\s*1\\b",
+            "^\\s*n\\s*(VIII|8)\\s*[-/ ]?\\s*e\\s*1\\s*$"
+          ]
+        },
+        {
+          "id": "VIII-2",
+          "libelle": "Niveau VIII, échelon 2",
+          "categorie": "cadre",
+          "position": "VIII",
+          "coefficient": 8.2,
+          "alias_dsn": [
+            "\\bniv\\w*\\.?\\s*(VIII|8)\\b.*\\b[ée]ch\\w*\\.?\\s*2\\b",
+            "^\\s*n\\s*(VIII|8)\\s*[-/ ]?\\s*e\\s*2\\s*$"
+          ]
+        },
+        {
+          "id": "VIII-3",
+          "libelle": "Niveau VIII, échelon 3",
+          "categorie": "cadre",
+          "position": "VIII",
+          "coefficient": 8.3,
+          "alias_dsn": [
+            "\\bniv\\w*\\.?\\s*(VIII|8)\\b.*\\b[ée]ch\\w*\\.?\\s*3\\b",
+            "^\\s*n\\s*(VIII|8)\\s*[-/ ]?\\s*e\\s*3\\s*$"
+          ]
+        },
+        {
+          "id": "IX-1",
+          "libelle": "Niveau IX, échelon 1",
+          "categorie": "cadre",
+          "position": "IX",
+          "coefficient": 9.1,
+          "alias_dsn": [
+            "\\bniv\\w*\\.?\\s*(IX|9)\\b.*\\b[ée]ch\\w*\\.?\\s*1\\b",
+            "^\\s*n\\s*(IX|9)\\s*[-/ ]?\\s*e\\s*1\\s*$"
+          ]
+        },
+        {
+          "id": "IX-2",
+          "libelle": "Niveau IX, échelon 2",
+          "categorie": "cadre",
+          "position": "IX",
+          "coefficient": 9.2,
+          "alias_dsn": [
+            "\\bniv\\w*\\.?\\s*(IX|9)\\b.*\\b[ée]ch\\w*\\.?\\s*2\\b",
+            "^\\s*n\\s*(IX|9)\\s*[-/ ]?\\s*e\\s*2\\s*$"
+          ]
+        },
+        {
+          "id": "X-1",
+          "libelle": "Niveau X, échelon 1",
+          "categorie": "cadre",
+          "position": "X",
+          "coefficient": 10.1,
+          "alias_dsn": [
+            "\\bniv\\w*\\.?\\s*(X|10)\\b.*\\b[ée]ch\\w*\\.?\\s*1\\b",
+            "^\\s*n\\s*(X|10)\\s*[-/ ]?\\s*e\\s*1\\s*$"
+          ]
+        },
+        {
+          "id": "X-2",
+          "libelle": "Niveau X, échelon 2",
+          "categorie": "cadre",
+          "position": "X",
+          "coefficient": 10.2,
+          "alias_dsn": [
+            "\\bniv\\w*\\.?\\s*(X|10)\\b.*\\b[ée]ch\\w*\\.?\\s*2\\b",
+            "^\\s*n\\s*(X|10)\\s*[-/ ]?\\s*e\\s*2\\s*$"
+          ]
+        }
+      ],
+      "source": {
+        "texte": "KALITEXT000005673627",
+        "titre_texte": "Accord du 5 mai 1992 relatif à la classification et au salaire conventionnel",
+        "article": "KALIARTI000005836488",
+        "num": "Titre I"
+      }
+    }
+  ],
+  "regles": [
+    {
+      "id": "minima.etam.2025",
+      "theme": "minima",
+      "effet": {
+        "debut": "2025-03-30",
+        "fin": "2026-06-27",
+        "condition": "Toutes entreprises : lendemain de la publication de l'arrêté d'extension (JO du 29 mars 2025) ; adhérents : dès le 1er janvier 2025."
+      },
+      "champ": {
+        "niveaux": [
+          "I-1",
+          "I-2",
+          "I-3",
+          "II-1",
+          "II-2",
+          "II-3",
+          "III-1",
+          "III-2",
+          "III-3",
+          "IV-1",
+          "IV-2",
+          "IV-3",
+          "V-1",
+          "V-2",
+          "V-3",
+          "VI-1",
+          "VI-2",
+          "VI-3"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000051352244",
+          "titre_texte": "Accord du 16 décembre 2024 relatif aux salaires minima",
+          "article": "KALIARTI000051352247",
+          "num": "1er",
+          "extension": "2025-03-29"
+        }
+      ],
+      "parametres": {
+        "unite": "mensuel",
+        "valeurs": [
+          {
+            "niveau": "I-1",
+            "montant": 1817.1
+          },
+          {
+            "niveau": "I-2",
+            "montant": 1828.0
+          },
+          {
+            "niveau": "I-3",
+            "montant": 1838.97
+          },
+          {
+            "niveau": "II-1",
+            "montant": 1850.0
+          },
+          {
+            "niveau": "II-2",
+            "montant": 1861.1
+          },
+          {
+            "niveau": "II-3",
+            "montant": 1872.27
+          },
+          {
+            "niveau": "III-1",
+            "montant": 1883.5
+          },
+          {
+            "niveau": "III-2",
+            "montant": 1894.8
+          },
+          {
+            "niveau": "III-3",
+            "montant": 1906.17
+          },
+          {
+            "niveau": "IV-1",
+            "montant": 1917.61
+          },
+          {
+            "niveau": "IV-2",
+            "montant": 1929.12
+          },
+          {
+            "niveau": "IV-3",
+            "montant": 1940.69
+          },
+          {
+            "niveau": "V-1",
+            "montant": 1948.67
+          },
+          {
+            "niveau": "V-2",
+            "montant": 2021.75
+          },
+          {
+            "niveau": "V-3",
+            "montant": 2097.56
+          },
+          {
+            "niveau": "VI-1",
+            "montant": 2176.22
+          },
+          {
+            "niveau": "VI-2",
+            "montant": 2257.83
+          },
+          {
+            "niveau": "VI-3",
+            "montant": 2342.5
+          }
+        ],
+        "base_horaire_mensuelle": 151.67
+      }
+    },
+    {
+      "id": "minima.cadres.2025",
+      "theme": "minima",
+      "effet": {
+        "debut": "2025-03-30",
+        "fin": "2026-06-27",
+        "condition": "Toutes entreprises : lendemain de la publication de l'arrêté d'extension (JO du 29 mars 2025) ; adhérents : dès le 1er janvier 2025."
+      },
+      "champ": {
+        "niveaux": [
+          "VII-1",
+          "VII-2",
+          "VII-3",
+          "VIII-1",
+          "VIII-2",
+          "VIII-3",
+          "IX-1",
+          "IX-2",
+          "X-1",
+          "X-2"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000051352244",
+          "titre_texte": "Accord du 16 décembre 2024 relatif aux salaires minima",
+          "article": "KALIARTI000051352247",
+          "num": "1er",
+          "extension": "2025-03-29"
+        }
+      ],
+      "parametres": {
+        "unite": "annuel",
+        "valeurs": [
+          {
+            "niveau": "VII-1",
+            "montant": 29963.76
+          },
+          {
+            "niveau": "VII-2",
+            "montant": 31461.94
+          },
+          {
+            "niveau": "VII-3",
+            "montant": 33035.04
+          },
+          {
+            "niveau": "VIII-1",
+            "montant": 38231.45
+          },
+          {
+            "niveau": "VIII-2",
+            "montant": 42054.6
+          },
+          {
+            "niveau": "VIII-3",
+            "montant": 46260.06
+          },
+          {
+            "niveau": "IX-1",
+            "montant": 50886.07
+          },
+          {
+            "niveau": "IX-2",
+            "montant": 55974.67
+          },
+          {
+            "niveau": "X-1",
+            "montant": 64370.87
+          },
+          {
+            "niveau": "X-2",
+            "montant": 77245.05
+          }
+        ],
+        "assiette": "Total des salaires bruts perçus dans l'année, apprécié au 31 décembre, prorata temporis."
+      }
+    },
+    {
+      "id": "minima.etam.2026-03",
+      "theme": "minima",
+      "effet": {
+        "debut": "2026-06-28",
+        "fin": "2026-10-13",
+        "condition": "Toutes entreprises : lendemain de la publication de l'arrêté d'extension (JO du 27 juin 2026) ; adhérents : dès le 1er mars 2026."
+      },
+      "champ": {
+        "niveaux": [
+          "I-1",
+          "I-2",
+          "I-3",
+          "II-1",
+          "II-2",
+          "II-3",
+          "III-1",
+          "III-2",
+          "III-3",
+          "IV-1",
+          "IV-2",
+          "IV-3",
+          "V-1",
+          "V-2",
+          "V-3",
+          "VI-1",
+          "VI-2",
+          "VI-3"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000054454077",
+          "titre_texte": "Accord du 17 mars 2026 relatif aux salaires",
+          "article": "KALIARTI000054454080",
+          "num": "1er",
+          "extension": "2026-06-27"
+        }
+      ],
+      "parametres": {
+        "unite": "mensuel",
+        "valeurs": [
+          {
+            "niveau": "I-1",
+            "montant": 1839.81
+          },
+          {
+            "niveau": "I-2",
+            "montant": 1850.85
+          },
+          {
+            "niveau": "I-3",
+            "montant": 1861.96
+          },
+          {
+            "niveau": "II-1",
+            "montant": 1873.13
+          },
+          {
+            "niveau": "II-2",
+            "montant": 1884.37
+          },
+          {
+            "niveau": "II-3",
+            "montant": 1895.67
+          },
+          {
+            "niveau": "III-1",
+            "montant": 1907.05
+          },
+          {
+            "niveau": "III-2",
+            "montant": 1918.49
+          },
+          {
+            "niveau": "III-3",
+            "montant": 1930.0
+          },
+          {
+            "niveau": "IV-1",
+            "montant": 1941.58
+          },
+          {
+            "niveau": "IV-2",
+            "montant": 1953.23
+          },
+          {
+            "niveau": "IV-3",
+            "montant": 1964.95
+          },
+          {
+            "niveau": "V-1",
+            "montant": 1973.03
+          },
+          {
+            "niveau": "V-2",
+            "montant": 2047.02
+          },
+          {
+            "niveau": "V-3",
+            "montant": 2123.78
+          },
+          {
+            "niveau": "VI-1",
+            "montant": 2203.43
+          },
+          {
+            "niveau": "VI-2",
+            "montant": 2286.05
+          },
+          {
+            "niveau": "VI-3",
+            "montant": 2371.78
+          }
+        ],
+        "base_horaire_mensuelle": 151.67
+      }
+    },
+    {
+      "id": "minima.cadres.2026-03",
+      "theme": "minima",
+      "effet": {
+        "debut": "2026-06-28",
+        "fin": "2026-10-13",
+        "condition": "Toutes entreprises : lendemain de la publication de l'arrêté d'extension (JO du 27 juin 2026) ; adhérents : dès le 1er mars 2026."
+      },
+      "champ": {
+        "niveaux": [
+          "VII-1",
+          "VII-2",
+          "VII-3",
+          "VIII-1",
+          "VIII-2",
+          "VIII-3",
+          "IX-1",
+          "IX-2",
+          "X-1",
+          "X-2"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000054454077",
+          "titre_texte": "Accord du 17 mars 2026 relatif aux salaires",
+          "article": "KALIARTI000054454080",
+          "num": "1er",
+          "extension": "2026-06-27"
+        }
+      ],
+      "parametres": {
+        "unite": "annuel",
+        "valeurs": [
+          {
+            "niveau": "VII-1",
+            "montant": 30338.3
+          },
+          {
+            "niveau": "VII-2",
+            "montant": 31855.22
+          },
+          {
+            "niveau": "VII-3",
+            "montant": 33447.98
+          },
+          {
+            "niveau": "VIII-1",
+            "montant": 38709.35
+          },
+          {
+            "niveau": "VIII-2",
+            "montant": 42580.28
+          },
+          {
+            "niveau": "VIII-3",
+            "montant": 46838.31
+          },
+          {
+            "niveau": "IX-1",
+            "montant": 51522.14
+          },
+          {
+            "niveau": "IX-2",
+            "montant": 56674.36
+          },
+          {
+            "niveau": "X-1",
+            "montant": 65175.51
+          },
+          {
+            "niveau": "X-2",
+            "montant": 78210.61
+          }
+        ],
+        "assiette": "Total des salaires bruts perçus dans l'année, apprécié au 31 décembre, prorata temporis."
+      }
+    },
+    {
+      "id": "minima.etam.2026-09",
+      "theme": "minima",
+      "effet": {
+        "debut": "2026-10-14",
+        "condition": "Toutes entreprises : lendemain de la publication de l'arrêté d'extension (JO du 13 octobre 2026) ; adhérents : dès le 1er septembre 2026."
+      },
+      "champ": {
+        "niveaux": [
+          "I-1",
+          "I-2",
+          "I-3",
+          "II-1",
+          "II-2",
+          "II-3",
+          "III-1",
+          "III-2",
+          "III-3",
+          "IV-1",
+          "IV-2",
+          "IV-3",
+          "V-1",
+          "V-2",
+          "V-3",
+          "VI-1",
+          "VI-2",
+          "VI-3"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000055076679",
+          "titre_texte": "Accord du 20 juillet 2026 relatif aux salaires au 1er septembre 2026",
+          "article": "KALIARTI000055076682",
+          "num": "1er",
+          "extension": "2026-10-13"
+        }
+      ],
+      "parametres": {
+        "unite": "mensuel",
+        "valeurs": [
+          {
+            "niveau": "I-1",
+            "montant": 1871.09
+          },
+          {
+            "niveau": "I-2",
+            "montant": 1882.32
+          },
+          {
+            "niveau": "I-3",
+            "montant": 1893.61
+          },
+          {
+            "niveau": "II-1",
+            "montant": 1904.97
+          },
+          {
+            "niveau": "II-2",
+            "montant": 1916.4
+          },
+          {
+            "niveau": "II-3",
+            "montant": 1927.9
+          },
+          {
+            "niveau": "III-1",
+            "montant": 1939.47
+          },
+          {
+            "niveau": "III-2",
+            "montant": 1951.1
+          },
+          {
+            "niveau": "III-3",
+            "montant": 1962.81
+          },
+          {
+            "niveau": "IV-1",
+            "montant": 1974.59
+          },
+          {
+            "niveau": "IV-2",
+            "montant": 1986.43
+          },
+          {
+            "niveau": "IV-3",
+            "montant": 1998.35
+          },
+          {
+            "niveau": "V-1",
+            "montant": 2006.57
+          },
+          {
+            "niveau": "V-2",
+            "montant": 2081.82
+          },
+          {
+            "niveau": "V-3",
+            "montant": 2159.89
+          },
+          {
+            "niveau": "VI-1",
+            "montant": 2240.88
+          },
+          {
+            "niveau": "VI-2",
+            "montant": 2324.92
+          },
+          {
+            "niveau": "VI-3",
+            "montant": 2412.1
+          }
+        ],
+        "base_horaire_mensuelle": 151.67
+      }
+    },
+    {
+      "id": "minima.cadres.2026-09",
+      "theme": "minima",
+      "effet": {
+        "debut": "2026-10-14",
+        "condition": "Toutes entreprises : lendemain de la publication de l'arrêté d'extension (JO du 13 octobre 2026) ; adhérents : dès le 1er septembre 2026."
+      },
+      "champ": {
+        "niveaux": [
+          "VII-1",
+          "VII-2",
+          "VII-3",
+          "VIII-1",
+          "VIII-2",
+          "VIII-3",
+          "IX-1",
+          "IX-2",
+          "X-1",
+          "X-2"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000055076679",
+          "titre_texte": "Accord du 20 juillet 2026 relatif aux salaires au 1er septembre 2026",
+          "article": "KALIARTI000055076682",
+          "num": "1er",
+          "extension": "2026-10-13"
+        }
+      ],
+      "parametres": {
+        "unite": "annuel",
+        "valeurs": [
+          {
+            "niveau": "VII-1",
+            "montant": 30854.05
+          },
+          {
+            "niveau": "VII-2",
+            "montant": 32396.76
+          },
+          {
+            "niveau": "VII-3",
+            "montant": 34016.6
+          },
+          {
+            "niveau": "VIII-1",
+            "montant": 39367.41
+          },
+          {
+            "niveau": "VIII-2",
+            "montant": 43304.15
+          },
+          {
+            "niveau": "VIII-3",
+            "montant": 47634.56
+          },
+          {
+            "niveau": "IX-1",
+            "montant": 52398.02
+          },
+          {
+            "niveau": "IX-2",
+            "montant": 57637.82
+          },
+          {
+            "niveau": "X-1",
+            "montant": 66283.49
+          },
+          {
+            "niveau": "X-2",
+            "montant": 79540.19
+          }
+        ],
+        "assiette": "Total des salaires bruts perçus dans l'année, apprécié au 31 décembre, prorata temporis."
+      }
+    },
+    {
+      "id": "essai.2013",
+      "theme": "periode_essai",
+      "effet": {
+        "debut": "2013-10-24",
+        "condition": "Version modifiée par l'avenant n° 1 du 23 février 2012, étendue par arrêté du 11 octobre 2013 (JO du 23 octobre 2013)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000005673619",
+          "titre_texte": "Convention collective nationale des commerces de gros du 23 juin 1970",
+          "article": "KALIARTI000005836399",
+          "num": "33",
+          "extension": "2013-10-23"
+        }
+      ],
+      "parametres": {
+        "conclu_le": "2012-02-23",
+        "lignes": [
+          {
+            "categories": [
+              "employe",
+              "ouvrier"
+            ],
+            "duree": 2,
+            "unite": "mois"
+          },
+          {
+            "categories": [
+              "technicien",
+              "agent_maitrise"
+            ],
+            "duree": 3,
+            "unite": "mois"
+          },
+          {
+            "categories": [
+              "cadre"
+            ],
+            "duree": 4,
+            "unite": "mois"
+          }
+        ]
+      },
+      "notes": [
+        "Pas de renouvellement prévu par la convention.",
+        "Catégorie des niveaux : I à IV employés, V techniciens, VI agents de maîtrise, VII à X cadres (accord de classification du 5 mai 1992). Le niveau V peut aussi viser des employés qualifiés : vérifier l'emploi."
+      ]
+    },
+    {
+      "id": "preavis.2013",
+      "theme": "preavis",
+      "effet": {
+        "debut": "2013-10-24",
+        "condition": "Version modifiée par l'avenant n° 1 du 23 février 2012, étendue par arrêté du 11 octobre 2013 (JO du 23 octobre 2013)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000005673619",
+          "titre_texte": "Convention collective nationale des commerces de gros du 23 juin 1970",
+          "article": "KALIARTI000005836402",
+          "num": "35",
+          "extension": "2013-10-23"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "motif": "tous",
+            "categories": [
+              "employe",
+              "ouvrier"
+            ],
+            "duree": 1,
+            "unite": "mois"
+          },
+          {
+            "motif": "licenciement",
+            "categories": [
+              "employe",
+              "ouvrier"
+            ],
+            "anciennete_min_annees": 2,
+            "duree": 2,
+            "unite": "mois"
+          },
+          {
+            "motif": "tous",
+            "categories": [
+              "technicien",
+              "agent_maitrise"
+            ],
+            "duree": 2,
+            "unite": "mois"
+          },
+          {
+            "motif": "tous",
+            "categories": [
+              "cadre"
+            ],
+            "duree": 3,
+            "unite": "mois"
+          }
+        ]
+      },
+      "notes": [
+        "Licenciement pour faute grave ou force majeure : pas de préavis.",
+        "2 heures par jour pour chercher un emploi, dans la limite de 40 heures, en cas de licenciement."
+      ]
+    },
+    {
+      "id": "maladie.non_pro.2013",
+      "theme": "maladie",
+      "effet": {
+        "debut": "2013-10-24",
+        "condition": "Version modifiée par l'avenant n° 1 du 23 février 2012, étendue par arrêté du 11 octobre 2013 (JO du 23 octobre 2013)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-14",
+      "source": [
+        {
+          "texte": "KALITEXT000005673619",
+          "titre_texte": "Convention collective nationale des commerces de gros du 23 juin 1970",
+          "article": "KALIARTI000005836426",
+          "num": "53",
+          "extension": "2013-10-23"
+        }
+      ],
+      "parametres": {
+        "origine": "non_professionnelle",
+        "carence_jours": 7,
+        "anciennete_min_mois": 12,
+        "periode_reference_mois": 12,
+        "deduction_ij": "brutes",
+        "paliers": [
+          {
+            "anciennete_min_annees": 1,
+            "periodes": [
+              {
+                "jours": 30,
+                "taux": 90
+              },
+              {
+                "jours": 30,
+                "taux": 66.66
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 6,
+            "periodes": [
+              {
+                "jours": 40,
+                "taux": 90
+              },
+              {
+                "jours": 40,
+                "taux": 66.66
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 11,
+            "periodes": [
+              {
+                "jours": 50,
+                "taux": 90
+              },
+              {
+                "jours": 50,
+                "taux": 66.66
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 16,
+            "periodes": [
+              {
+                "jours": 60,
+                "taux": 90
+              },
+              {
+                "jours": 60,
+                "taux": 66.66
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 21,
+            "periodes": [
+              {
+                "jours": 70,
+                "taux": 90
+              },
+              {
+                "jours": 70,
+                "taux": 66.66
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 26,
+            "periodes": [
+              {
+                "jours": 80,
+                "taux": 90
+              },
+              {
+                "jours": 80,
+                "taux": 66.66
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 31,
+            "periodes": [
+              {
+                "jours": 90,
+                "taux": 90
+              },
+              {
+                "jours": 90,
+                "taux": 66.66
+              }
+            ]
+          }
+        ],
+        "assiette": "brut",
+        "plafond_net": false,
+        "salaire_reference": "rémunération brute qu'il aurait gagnée, à l'horaire pratiqué pendant l'absence dans l'établissement",
+        "decompte": "12 mois antérieurs",
+        "citations": [
+          {
+            "sujet": "assiette",
+            "extrait": "pendant 30 jours, 90 % de la rémunération brute que le salarié aurait gagnée s'il avait continué à travailler",
+            "num": "53",
+            "article": "KALIARTI000005836426"
+          },
+          {
+            "sujet": "plafond",
+            "extrait": "un salarié ne pourra percevoir […] une indemnisation plus importante que le salaire qu'il aurait perçu s'il avait continué à travailler",
+            "num": "53",
+            "article": "KALIARTI000005836426"
+          },
+          {
+            "sujet": "reference",
+            "extrait": "La rémunération à prendre en considération est celle correspondant à l'horaire pratiqué, pendant l'absence de l'intéressé, dans l'établissement ou partie d'établissement.",
+            "num": "53",
+            "article": "KALIARTI000005836426"
+          },
+          {
+            "sujet": "decompte",
+            "extrait": "il sera tenu compte des indemnités déjà perçues par l'intéressé durant les 12 mois antérieurs",
+            "num": "53",
+            "article": "KALIARTI000005836426"
+          }
+        ]
+      },
+      "notes": [
+        "Indemnisation dès le 1er jour en cas d'hospitalisation (réelle ou à domicile).",
+        "Durées augmentées de 10 jours par période entière de 5 ans d'ancienneté au-delà de la 1re année, dans la limite de 90 jours chacune.",
+        "Les indemnités de prévoyance ne sont déduites que pour la part financée par l'employeur.",
+        "Plafond : « le salaire qu'il aurait perçu », sans préciser brut ou net."
+      ]
+    },
+    {
+      "id": "maladie.pro.2013",
+      "theme": "maladie",
+      "effet": {
+        "debut": "2013-10-24",
+        "condition": "Version modifiée par l'avenant n° 1 du 23 février 2012, étendue par arrêté du 11 octobre 2013 (JO du 23 octobre 2013)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-14",
+      "source": [
+        {
+          "texte": "KALITEXT000005673619",
+          "titre_texte": "Convention collective nationale des commerces de gros du 23 juin 1970",
+          "article": "KALIARTI000005836426",
+          "num": "53",
+          "extension": "2013-10-23"
+        }
+      ],
+      "parametres": {
+        "origine": "professionnelle",
+        "carence_jours": 0,
+        "anciennete_min_mois": 12,
+        "periode_reference_mois": 12,
+        "deduction_ij": "brutes",
+        "paliers": [
+          {
+            "anciennete_min_annees": 1,
+            "periodes": [
+              {
+                "jours": 40,
+                "taux": 90
+              },
+              {
+                "jours": 40,
+                "taux": 66.66
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 6,
+            "periodes": [
+              {
+                "jours": 50,
+                "taux": 90
+              },
+              {
+                "jours": 50,
+                "taux": 66.66
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 11,
+            "periodes": [
+              {
+                "jours": 60,
+                "taux": 90
+              },
+              {
+                "jours": 60,
+                "taux": 66.66
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 16,
+            "periodes": [
+              {
+                "jours": 70,
+                "taux": 90
+              },
+              {
+                "jours": 70,
+                "taux": 66.66
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 21,
+            "periodes": [
+              {
+                "jours": 80,
+                "taux": 90
+              },
+              {
+                "jours": 80,
+                "taux": 66.66
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 26,
+            "periodes": [
+              {
+                "jours": 90,
+                "taux": 90
+              },
+              {
+                "jours": 90,
+                "taux": 66.66
+              }
+            ]
+          }
+        ],
+        "assiette": "brut",
+        "plafond_net": false,
+        "salaire_reference": "rémunération brute qu'il aurait gagnée, à l'horaire pratiqué pendant l'absence dans l'établissement",
+        "decompte": "12 mois antérieurs",
+        "citations": [
+          {
+            "sujet": "assiette",
+            "extrait": "pendant 30 jours, 90 % de la rémunération brute que le salarié aurait gagnée s'il avait continué à travailler",
+            "num": "53",
+            "article": "KALIARTI000005836426"
+          },
+          {
+            "sujet": "plafond",
+            "extrait": "un salarié ne pourra percevoir […] une indemnisation plus importante que le salaire qu'il aurait perçu s'il avait continué à travailler",
+            "num": "53",
+            "article": "KALIARTI000005836426"
+          },
+          {
+            "sujet": "reference",
+            "extrait": "La rémunération à prendre en considération est celle correspondant à l'horaire pratiqué, pendant l'absence de l'intéressé, dans l'établissement ou partie d'établissement.",
+            "num": "53",
+            "article": "KALIARTI000005836426"
+          },
+          {
+            "sujet": "decompte",
+            "extrait": "il sera tenu compte des indemnités déjà perçues par l'intéressé durant les 12 mois antérieurs",
+            "num": "53",
+            "article": "KALIARTI000005836426"
+          }
+        ]
+      },
+      "notes": [
+        "Accident du travail ou maladie professionnelle, hors accident de trajet (qui suit le régime non professionnel).",
+        "Durées majorées de 10 jours par rapport au régime non professionnel, dans la limite de 90 jours.",
+        "Plafond : « le salaire qu'il aurait perçu », sans préciser brut ou net."
+      ]
+    },
+    {
+      "id": "majorations.1970",
+      "theme": "majorations",
+      "effet": {
+        "debut": "1972-08-29",
+        "debut_estime": true
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000005673619",
+          "titre_texte": "Convention collective nationale des commerces de gros du 23 juin 1970",
+          "article": "KALIARTI000005836418",
+          "num": "46"
+        },
+        {
+          "texte": "KALITEXT000005673619",
+          "titre_texte": "Convention collective nationale des commerces de gros du 23 juin 1970",
+          "article": "KALIARTI000005836419",
+          "num": "47"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "dimanche",
+            "libelle": "Travail habituel le dimanche",
+            "taux": 10,
+            "unite": "pourcent"
+          },
+          {
+            "type": "dimanche",
+            "libelle": "Dimanche travaillé exceptionnellement (3 par an au plus), plus un repos compensateur",
+            "taux": 100,
+            "unite": "pourcent"
+          },
+          {
+            "type": "nuit",
+            "libelle": "Travail habituel de nuit ou par équipe, heures entre 22 h et 6 h",
+            "taux": 10,
+            "unite": "pourcent"
+          },
+          {
+            "type": "nuit",
+            "libelle": "Travail exceptionnel de nuit (sédentaires), heures entre 22 h et 6 h",
+            "taux": 25,
+            "unite": "pourcent"
+          }
+        ]
+      },
+      "notes": [
+        "Date d'effet : publication de l'arrêté d'extension du texte de base (JONC du 29 août 1972).",
+        "Heures supplémentaires : taux légaux (25 % puis 50 %).",
+        "Au moins 4 heures de nuit : casse-croûte ou indemnité égale à 1,5 fois le minimum garanti."
+      ]
+    },
+    {
+      "id": "anciennete.2006",
+      "theme": "anciennete",
+      "effet": {
+        "debut": "2013-10-24",
+        "condition": "Garantie fixée par l'avenant du 13 avril 2006 ; article de l'accord de classification étendu en dernier lieu par arrêté du 11 octobre 2013."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000005673627",
+          "titre_texte": "Accord du 5 mai 1992 relatif à la classification et au salaire conventionnel",
+          "article": "KALIARTI000005836497",
+          "num": "Titre IV, A",
+          "extension": "2013-10-23"
+        }
+      ],
+      "parametres": {
+        "base": "minimum_conventionnel",
+        "incluse_dans_minimum": true,
+        "paliers": [
+          {
+            "annees": 4,
+            "taux": 5
+          },
+          {
+            "annees": 8,
+            "taux": 9
+          },
+          {
+            "annees": 12,
+            "taux": 13
+          },
+          {
+            "annees": 16,
+            "taux": 17
+          }
+        ],
+        "formule": "Garantie annuelle : salaires bruts de l'année civile ≥ somme des 12 minima mensuels conventionnels × (1 + taux)."
+      },
+      "notes": [
+        "Secteur non alimentaire seulement. Ce n'est pas une prime : c'est un minimum annuel majoré, vérifié au 31 décembre.",
+        "Secteur alimentaire : garantie annuelle de rémunération égale aux 12 minima mensuels + 2 %, après 1 an d'activité.",
+        "Exclus de la comparaison : heures supplémentaires, majorations conventionnelles, primes liées aux contraintes de l'emploi, sommes sans caractère de salaire, primes de type 13e mois."
+      ]
+    }
+  ],
+  "sans_disposition": {
+    "primes": "Pas de prime conventionnelle nationale (pas de 13e mois ni de prime de vacances dans le texte de base).",
+    "anciennete_absences": "Code du travail : Texte de base, avenant I (cadres) et avenants II (agents de maîtrise) : pas de règle sur les absences pour l'indemnité (relu le 28/11/2026). (Relu sur Légifrance le 24/11/2026.)"
+  },
+  "notes": [
+    "Niveaux I à VI : minimum mensuel pour 151,67 h. Niveaux VII à X (cadres) : minimum annuel vérifié au 31 décembre.",
+    "Avenants sectoriels (fournitures dentaires, etc.) non modélisés."
+  ]
+}

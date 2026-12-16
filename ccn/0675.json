@@ -1,0 +1,1058 @@
+{
+  "idcc": "0675",
+  "titre": "Convention collective nationale des maisons à succursales de vente au détail d'habillement du 30 juin 1972",
+  "titre_court": "Succursales habillement",
+  "mots_cles": [
+    "habillement",
+    "succursales",
+    "prêt-à-porter",
+    "magasin de vêtements",
+    "enseigne",
+    "vente au détail",
+    "textile",
+    "chaussures"
+  ],
+  "kali": {
+    "cont": "KALICONT000005635617",
+    "piste": "2026-12-13"
+  },
+  "classifications": [
+    {
+      "id": "cat",
+      "libelle": "Employés 1 à 4, agents de maîtrise 1 et 2, cadres 1 à 3 (accord du 20 juin 2016)",
+      "niveaux": [
+        {
+          "id": "e1",
+          "libelle": "Employé 1",
+          "categorie": "employe",
+          "alias_dsn": [
+            "\\bemp\\w*\\W*1\\b"
+          ]
+        },
+        {
+          "id": "e2",
+          "libelle": "Employé 2",
+          "categorie": "employe",
+          "alias_dsn": [
+            "\\bemp\\w*\\W*2\\b"
+          ]
+        },
+        {
+          "id": "e3",
+          "libelle": "Employé 3",
+          "categorie": "employe",
+          "alias_dsn": [
+            "\\bemp\\w*\\W*3\\b"
+          ]
+        },
+        {
+          "id": "e4",
+          "libelle": "Employé 4",
+          "categorie": "employe",
+          "alias_dsn": [
+            "\\bemp\\w*\\W*4\\b"
+          ]
+        },
+        {
+          "id": "am1",
+          "libelle": "Agent de maîtrise 1",
+          "categorie": "agent_maitrise",
+          "alias_dsn": [
+            "\\bage\\w*\\W*1\\b"
+          ]
+        },
+        {
+          "id": "am2",
+          "libelle": "Agent de maîtrise 2",
+          "categorie": "agent_maitrise",
+          "alias_dsn": [
+            "\\bage\\w*\\W*2\\b"
+          ]
+        },
+        {
+          "id": "c1",
+          "libelle": "Cadre 1",
+          "categorie": "cadre",
+          "alias_dsn": [
+            "\\bcad\\w*\\W*1\\b"
+          ]
+        },
+        {
+          "id": "c2",
+          "libelle": "Cadre 2",
+          "categorie": "cadre",
+          "alias_dsn": [
+            "\\bcad\\w*\\W*2\\b"
+          ]
+        },
+        {
+          "id": "c3",
+          "libelle": "Cadre 3",
+          "categorie": "cadre",
+          "alias_dsn": [
+            "\\bcad\\w*\\W*3\\b"
+          ]
+        }
+      ]
+    }
+  ],
+  "regles": [
+    {
+      "id": "minima.2026",
+      "theme": "minima",
+      "effet": {
+        "debut": "2026-07-11",
+        "condition": "Lendemain de la publication de l'arrêté d'extension (JO du 10 juillet 2026) ; adhérents des organisations signataires : dès le 1er mai 2026."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000054871910",
+          "titre_texte": "Accord du 16 avril 2026 relatif aux salaires mensuels minima garantis",
+          "article": "KALIARTI000054871913",
+          "num": "1er",
+          "extension": "2026-07-10"
+        }
+      ],
+      "parametres": {
+        "unite": "mensuel",
+        "valeurs": [
+          {
+            "niveau": "e1",
+            "montant": 1824.0
+          },
+          {
+            "niveau": "e2",
+            "montant": 1837.0
+          },
+          {
+            "niveau": "e3",
+            "montant": 1851.0
+          },
+          {
+            "niveau": "e4",
+            "montant": 1900.0
+          },
+          {
+            "niveau": "am1",
+            "montant": 1981.0
+          },
+          {
+            "niveau": "am2",
+            "montant": 2058.0
+          },
+          {
+            "niveau": "c1",
+            "montant": 2348.0
+          },
+          {
+            "niveau": "c2",
+            "montant": 2581.0
+          },
+          {
+            "niveau": "c3",
+            "montant": 3044.0
+          }
+        ]
+      },
+      "notes": [
+        "Employés et agents de maîtrise : la rémunération minimale conventionnelle est le minimum augmenté de la prime d'ancienneté.",
+        "Cadres au forfait jours : rémunération majorée d'au moins 15 % (hors ancienneté).",
+        "Négociation 2027 prévue en décembre 2026."
+      ]
+    },
+    {
+      "id": "anciennete.e1.2026",
+      "theme": "anciennete",
+      "effet": {
+        "debut": "2026-07-11",
+        "condition": "Lendemain de la publication de l'arrêté d'extension (JO du 10 juillet 2026) ; adhérents des organisations signataires : dès le 1er mai 2026."
+      },
+      "champ": {
+        "niveaux": [
+          "e1"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000054871910",
+          "titre_texte": "Accord du 16 avril 2026 relatif aux salaires mensuels minima garantis",
+          "article": "KALIARTI000054871913",
+          "num": "1er A.2",
+          "extension": "2026-07-10"
+        }
+      ],
+      "parametres": {
+        "base": "montant_fixe",
+        "paliers": [
+          {
+            "annees": 3,
+            "taux": 30.76
+          },
+          {
+            "annees": 6,
+            "taux": 61.52
+          },
+          {
+            "annees": 9,
+            "taux": 92.06
+          },
+          {
+            "annees": 12,
+            "taux": 122.8
+          },
+          {
+            "annees": 15,
+            "taux": 153.57
+          },
+          {
+            "annees": 20,
+            "taux": 204.56
+          }
+        ],
+        "incluse_dans_minimum": false
+      },
+      "notes": [
+        "Montants mensuels pour un temps complet, proratisés au temps de travail ; s'ajoutent au salaire réel (art. 31)."
+      ]
+    },
+    {
+      "id": "anciennete.e2.2026",
+      "theme": "anciennete",
+      "effet": {
+        "debut": "2026-07-11",
+        "condition": "Lendemain de la publication de l'arrêté d'extension (JO du 10 juillet 2026) ; adhérents des organisations signataires : dès le 1er mai 2026."
+      },
+      "champ": {
+        "niveaux": [
+          "e2"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000054871910",
+          "titre_texte": "Accord du 16 avril 2026 relatif aux salaires mensuels minima garantis",
+          "article": "KALIARTI000054871913",
+          "num": "1er A.2",
+          "extension": "2026-07-10"
+        }
+      ],
+      "parametres": {
+        "base": "montant_fixe",
+        "paliers": [
+          {
+            "annees": 3,
+            "taux": 31.1
+          },
+          {
+            "annees": 6,
+            "taux": 61.99
+          },
+          {
+            "annees": 9,
+            "taux": 93.07
+          },
+          {
+            "annees": 12,
+            "taux": 124.2
+          },
+          {
+            "annees": 15,
+            "taux": 155.29
+          },
+          {
+            "annees": 20,
+            "taux": 206.92
+          }
+        ],
+        "incluse_dans_minimum": false
+      },
+      "notes": [
+        "Montants mensuels pour un temps complet, proratisés au temps de travail ; s'ajoutent au salaire réel (art. 31)."
+      ]
+    },
+    {
+      "id": "anciennete.e3.2026",
+      "theme": "anciennete",
+      "effet": {
+        "debut": "2026-07-11",
+        "condition": "Lendemain de la publication de l'arrêté d'extension (JO du 10 juillet 2026) ; adhérents des organisations signataires : dès le 1er mai 2026."
+      },
+      "champ": {
+        "niveaux": [
+          "e3"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000054871910",
+          "titre_texte": "Accord du 16 avril 2026 relatif aux salaires mensuels minima garantis",
+          "article": "KALIARTI000054871913",
+          "num": "1er A.2",
+          "extension": "2026-07-10"
+        }
+      ],
+      "parametres": {
+        "base": "montant_fixe",
+        "paliers": [
+          {
+            "annees": 3,
+            "taux": 31.96
+          },
+          {
+            "annees": 6,
+            "taux": 64.13
+          },
+          {
+            "annees": 9,
+            "taux": 96.09
+          },
+          {
+            "annees": 12,
+            "taux": 128.04
+          },
+          {
+            "annees": 15,
+            "taux": 160.2
+          },
+          {
+            "annees": 20,
+            "taux": 213.33
+          }
+        ],
+        "incluse_dans_minimum": false
+      },
+      "notes": [
+        "Montants mensuels pour un temps complet, proratisés au temps de travail ; s'ajoutent au salaire réel (art. 31)."
+      ]
+    },
+    {
+      "id": "anciennete.e4.2026",
+      "theme": "anciennete",
+      "effet": {
+        "debut": "2026-07-11",
+        "condition": "Lendemain de la publication de l'arrêté d'extension (JO du 10 juillet 2026) ; adhérents des organisations signataires : dès le 1er mai 2026."
+      },
+      "champ": {
+        "niveaux": [
+          "e4"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000054871910",
+          "titre_texte": "Accord du 16 avril 2026 relatif aux salaires mensuels minima garantis",
+          "article": "KALIARTI000054871913",
+          "num": "1er A.2",
+          "extension": "2026-07-10"
+        }
+      ],
+      "parametres": {
+        "base": "montant_fixe",
+        "paliers": [
+          {
+            "annees": 3,
+            "taux": 33.3
+          },
+          {
+            "annees": 6,
+            "taux": 66.6
+          },
+          {
+            "annees": 9,
+            "taux": 100.12
+          },
+          {
+            "annees": 12,
+            "taux": 133.43
+          },
+          {
+            "annees": 15,
+            "taux": 166.75
+          },
+          {
+            "annees": 20,
+            "taux": 222.36
+          }
+        ],
+        "incluse_dans_minimum": false
+      },
+      "notes": [
+        "Montants mensuels pour un temps complet, proratisés au temps de travail ; s'ajoutent au salaire réel (art. 31)."
+      ]
+    },
+    {
+      "id": "anciennete.am1.2026",
+      "theme": "anciennete",
+      "effet": {
+        "debut": "2026-07-11",
+        "condition": "Lendemain de la publication de l'arrêté d'extension (JO du 10 juillet 2026) ; adhérents des organisations signataires : dès le 1er mai 2026."
+      },
+      "champ": {
+        "niveaux": [
+          "am1"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000054871910",
+          "titre_texte": "Accord du 16 avril 2026 relatif aux salaires mensuels minima garantis",
+          "article": "KALIARTI000054871913",
+          "num": "1er A.2",
+          "extension": "2026-07-10"
+        }
+      ],
+      "parametres": {
+        "base": "montant_fixe",
+        "paliers": [
+          {
+            "annees": 3,
+            "taux": 35.06
+          },
+          {
+            "annees": 6,
+            "taux": 70.12
+          },
+          {
+            "annees": 9,
+            "taux": 105.18
+          },
+          {
+            "annees": 12,
+            "taux": 140.24
+          },
+          {
+            "annees": 15,
+            "taux": 175.28
+          },
+          {
+            "annees": 20,
+            "taux": 233.72
+          }
+        ],
+        "incluse_dans_minimum": false
+      },
+      "notes": [
+        "Montants mensuels pour un temps complet, proratisés au temps de travail ; s'ajoutent au salaire réel (art. 31)."
+      ]
+    },
+    {
+      "id": "anciennete.am2.2026",
+      "theme": "anciennete",
+      "effet": {
+        "debut": "2026-07-11",
+        "condition": "Lendemain de la publication de l'arrêté d'extension (JO du 10 juillet 2026) ; adhérents des organisations signataires : dès le 1er mai 2026."
+      },
+      "champ": {
+        "niveaux": [
+          "am2"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000054871910",
+          "titre_texte": "Accord du 16 avril 2026 relatif aux salaires mensuels minima garantis",
+          "article": "KALIARTI000054871913",
+          "num": "1er A.2",
+          "extension": "2026-07-10"
+        }
+      ],
+      "parametres": {
+        "base": "montant_fixe",
+        "paliers": [
+          {
+            "annees": 3,
+            "taux": 38.24
+          },
+          {
+            "annees": 6,
+            "taux": 76.68
+          },
+          {
+            "annees": 9,
+            "taux": 114.94
+          },
+          {
+            "annees": 12,
+            "taux": 153.18
+          },
+          {
+            "annees": 15,
+            "taux": 191.65
+          },
+          {
+            "annees": 20,
+            "taux": 255.52
+          }
+        ],
+        "incluse_dans_minimum": false
+      },
+      "notes": [
+        "Montants mensuels pour un temps complet, proratisés au temps de travail ; s'ajoutent au salaire réel (art. 31)."
+      ]
+    },
+    {
+      "id": "anciennete.cadres",
+      "theme": "anciennete",
+      "effet": {
+        "debut": "2026-07-11",
+        "condition": "Lendemain de la publication de l'arrêté d'extension (JO du 10 juillet 2026) ; adhérents des organisations signataires : dès le 1er mai 2026."
+      },
+      "champ": {
+        "categories": [
+          "cadre"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000054871910",
+          "titre_texte": "Accord du 16 avril 2026 relatif aux salaires mensuels minima garantis",
+          "article": "KALIARTI000054871913",
+          "num": "1er B.2",
+          "extension": "2026-07-10"
+        }
+      ],
+      "parametres": {
+        "base": "montant_fixe",
+        "incluse_dans_minimum": true
+      },
+      "notes": [
+        "Cadres : prime d'ancienneté incluse forfaitairement dans la rémunération si celle-ci atteint au moins le minimum garanti majoré (avenant Cadres, art. 11)."
+      ]
+    },
+    {
+      "id": "essai.2018",
+      "theme": "periode_essai",
+      "effet": {
+        "debut": "2019-08-24",
+        "condition": "Accord du 15 juin 2018 relatif aux périodes d'essai, étendu (JO du 23 août 2019) ; texte en vigueur depuis le 1er septembre 2018 pour les adhérents."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000038115882",
+          "titre_texte": "Accord du 15 juin 2018 relatif aux périodes d'essai",
+          "article": "KALIARTI000038115887",
+          "num": "1.1",
+          "extension": "2019-08-23"
+        },
+        {
+          "texte": "KALITEXT000038115882",
+          "titre_texte": "Accord du 15 juin 2018 relatif aux périodes d'essai",
+          "article": "KALIARTI000038115888",
+          "num": "1.2",
+          "extension": "2019-08-23"
+        },
+        {
+          "texte": "KALITEXT000038115882",
+          "titre_texte": "Accord du 15 juin 2018 relatif aux périodes d'essai",
+          "article": "KALIARTI000038115889",
+          "num": "1.3",
+          "extension": "2019-08-23"
+        }
+      ],
+      "parametres": {
+        "conclu_le": "2018-06-15",
+        "lignes": [
+          {
+            "categories": [
+              "employe"
+            ],
+            "duree": 2,
+            "unite": "mois"
+          },
+          {
+            "categories": [
+              "agent_maitrise"
+            ],
+            "duree": 2,
+            "unite": "mois",
+            "renouvellement": 2
+          },
+          {
+            "categories": [
+              "cadre"
+            ],
+            "duree": 3,
+            "unite": "mois",
+            "renouvellement": 3
+          }
+        ]
+      }
+    },
+    {
+      "id": "preavis.1972",
+      "theme": "preavis",
+      "effet": {
+        "debut": "1977-05-02",
+        "debut_estime": true,
+        "condition": "Convention étendue (arrêté du 8 décembre 1972) ; avenants Maîtrise et Cadres."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000005679762",
+          "titre_texte": "Convention collective nationale des maisons à succursales de vente au détail d'habillement du 30 juin 1972",
+          "article": "KALIARTI000005851078",
+          "num": "38"
+        },
+        {
+          "texte": "KALITEXT000005679768",
+          "titre_texte": "Avenant Maîtrise du 30 juin 1972",
+          "article": "KALIARTI000005851119",
+          "num": "9"
+        },
+        {
+          "texte": "KALITEXT000005679774",
+          "titre_texte": "Avenant Cadres du 30 juin 1972",
+          "article": "KALIARTI000005851144",
+          "num": "13"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "motif": "tous",
+            "categories": [
+              "employe"
+            ],
+            "anciennete_min_annees": 0.08,
+            "duree": 15,
+            "unite": "jours"
+          },
+          {
+            "motif": "tous",
+            "categories": [
+              "employe"
+            ],
+            "anciennete_min_annees": 0.5,
+            "duree": 1,
+            "unite": "mois"
+          },
+          {
+            "motif": "licenciement",
+            "categories": [
+              "employe"
+            ],
+            "anciennete_min_annees": 2,
+            "duree": 2,
+            "unite": "mois"
+          },
+          {
+            "motif": "tous",
+            "categories": [
+              "agent_maitrise"
+            ],
+            "duree": 2,
+            "unite": "mois"
+          },
+          {
+            "motif": "tous",
+            "categories": [
+              "cadre"
+            ],
+            "duree": 3,
+            "unite": "mois"
+          }
+        ]
+      },
+      "notes": [
+        "Moins d'un mois de présence : pas de délai-congé conventionnel (lecture de « après le mois d'essai »)."
+      ]
+    },
+    {
+      "id": "maladie.employes",
+      "theme": "maladie",
+      "effet": {
+        "debut": "1977-05-02",
+        "debut_estime": true,
+        "condition": "Convention et avenants étendus."
+      },
+      "champ": {
+        "categories": [
+          "employe"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-15",
+      "source": [
+        {
+          "texte": "KALITEXT000005679762",
+          "titre_texte": "Convention collective nationale des maisons à succursales de vente au détail d'habillement du 30 juin 1972",
+          "article": "KALIARTI000005851089",
+          "num": "48"
+        }
+      ],
+      "parametres": {
+        "origine": "toutes",
+        "carence_jours": 3,
+        "anciennete_min_mois": 12,
+        "deduction_ij": "brutes",
+        "paliers": [
+          {
+            "anciennete_min_annees": 1,
+            "periodes": [
+              {
+                "jours": 30,
+                "taux": 100
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 3,
+            "periodes": [
+              {
+                "jours": 30,
+                "taux": 100
+              },
+              {
+                "jours": 30,
+                "taux": 75
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 5,
+            "periodes": [
+              {
+                "jours": 60,
+                "taux": 100
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 8,
+            "periodes": [
+              {
+                "jours": 75,
+                "taux": 100
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 13,
+            "periodes": [
+              {
+                "jours": 90,
+                "taux": 100
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 18,
+            "periodes": [
+              {
+                "jours": 105,
+                "taux": 100
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 23,
+            "periodes": [
+              {
+                "jours": 120,
+                "taux": 100
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 28,
+            "periodes": [
+              {
+                "jours": 150,
+                "taux": 100
+              }
+            ]
+          }
+        ],
+        "assiette": "non_precise",
+        "plafond_net": false,
+        "salaire_reference": "total des indemnités limité au salaire mensuel moyen des 12 mois précédant la maladie et au plafond de la Sécurité sociale",
+        "decompte": "année à compter du jour anniversaire de l'entrée",
+        "citations": [
+          {
+            "sujet": "reference",
+            "extrait": "sans que, cependant, le total des indemnités […] que percevra ainsi l'employé malade puisse excéder ni le salaire mensuel moyen perçu par lui pendant les 12 mois précédant la maladie ni le salaire plafond de la sécurité sociale",
+            "num": "48",
+            "article": "KALIARTI000005851089"
+          },
+          {
+            "sujet": "decompte",
+            "extrait": "Les indemnités susvisées ne peuvent être versées pendant plus de 1 ou 5 mois suivant le cas, au cours d'une même année à compter du jour anniversaire de l'entrée du salarié dans l'entreprise.",
+            "num": "48",
+            "article": "KALIARTI000005851089"
+          }
+        ]
+      },
+      "notes": [
+        "Mois comptés 30 jours. Total plafonné au salaire moyen des 12 mois et au plafond de la Sécurité sociale (employés). Durées par année d'ancienneté (date anniversaire).",
+        "Employés : le complément est plafonné au salaire mensuel moyen des 12 mois précédents et au plafond de la Sécurité sociale (pas un plafond au net)."
+      ]
+    },
+    {
+      "id": "maladie.maitrise",
+      "theme": "maladie",
+      "effet": {
+        "debut": "1977-05-02",
+        "debut_estime": true,
+        "condition": "Convention et avenants étendus."
+      },
+      "champ": {
+        "categories": [
+          "agent_maitrise"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-15",
+      "source": [
+        {
+          "texte": "KALITEXT000005679768",
+          "titre_texte": "Avenant Maîtrise du 30 juin 1972",
+          "article": "KALIARTI000005851124",
+          "num": "13"
+        }
+      ],
+      "parametres": {
+        "origine": "toutes",
+        "carence_jours": 0,
+        "anciennete_min_mois": 12,
+        "deduction_ij": "brutes",
+        "paliers": [
+          {
+            "anciennete_min_annees": 1,
+            "periodes": [
+              {
+                "jours": 30,
+                "taux": 100
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 3,
+            "periodes": [
+              {
+                "jours": 30,
+                "taux": 100
+              },
+              {
+                "jours": 30,
+                "taux": 75
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 5,
+            "periodes": [
+              {
+                "jours": 60,
+                "taux": 100
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 8,
+            "periodes": [
+              {
+                "jours": 75,
+                "taux": 100
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 13,
+            "periodes": [
+              {
+                "jours": 90,
+                "taux": 100
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 18,
+            "periodes": [
+              {
+                "jours": 105,
+                "taux": 100
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 23,
+            "periodes": [
+              {
+                "jours": 120,
+                "taux": 100
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 28,
+            "periodes": [
+              {
+                "jours": 150,
+                "taux": 100
+              }
+            ]
+          }
+        ],
+        "assiette": "non_precise",
+        "plafond_net": false,
+        "salaire_reference": "tous éléments de salaire compris",
+        "decompte": "année à compter du jour anniversaire de l'entrée",
+        "citations": [
+          {
+            "sujet": "reference",
+            "extrait": "une indemnité complémentaire (tous éléments de salaires compris)",
+            "num": "13 (maîtrise)",
+            "article": "KALIARTI000005851124"
+          },
+          {
+            "sujet": "decompte",
+            "extrait": "Si plusieurs congés de maladie sont pris au cours d'une même année (à compter du jour anniversaire d'entrée dans l'entreprise), la durée totale d'indemnisation ne peut dépasser, au cours de cette même année, la durée à laquelle l'ancienneté de l'intéressé lui donne droit.",
+            "num": "13 (maîtrise)",
+            "article": "KALIARTI000005851124"
+          }
+        ]
+      },
+      "notes": [
+        "Mois comptés 30 jours. Total plafonné au salaire moyen des 12 mois et au plafond de la Sécurité sociale (employés). Durées par année d'ancienneté (date anniversaire).",
+        "Pas de carence conventionnelle mentionnée : l'indemnité complète les IJSS (servies dès le 4e jour)."
+      ]
+    },
+    {
+      "id": "maladie.cadres",
+      "theme": "maladie",
+      "effet": {
+        "debut": "1977-05-02",
+        "debut_estime": true,
+        "condition": "Convention et avenants étendus."
+      },
+      "champ": {
+        "categories": [
+          "cadre"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-15",
+      "source": [
+        {
+          "texte": "KALITEXT000005679774",
+          "titre_texte": "Avenant Cadres du 30 juin 1972",
+          "article": "KALIARTI000005851150",
+          "num": "18"
+        }
+      ],
+      "parametres": {
+        "origine": "toutes",
+        "carence_jours": 0,
+        "anciennete_min_mois": 12,
+        "deduction_ij": "brutes",
+        "paliers": [
+          {
+            "anciennete_min_annees": 1,
+            "periodes": [
+              {
+                "jours": 60,
+                "taux": 100
+              },
+              {
+                "jours": 30,
+                "taux": 75
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 5,
+            "periodes": [
+              {
+                "jours": 90,
+                "taux": 100
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 10,
+            "periodes": [
+              {
+                "jours": 90,
+                "taux": 100
+              },
+              {
+                "jours": 30,
+                "taux": 75
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 15,
+            "periodes": [
+              {
+                "jours": 120,
+                "taux": 100
+              },
+              {
+                "jours": 30,
+                "taux": 75
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 20,
+            "periodes": [
+              {
+                "jours": 180,
+                "taux": 100
+              }
+            ]
+          }
+        ],
+        "assiette": "non_precise",
+        "plafond_net": false,
+        "salaire_reference": "tous éléments de salaire compris",
+        "decompte": "année à compter du jour anniversaire de l'entrée",
+        "citations": [
+          {
+            "sujet": "reference",
+            "extrait": "une indemnité complémentaire (tous éléments de salaires compris)",
+            "num": "18 (cadres)",
+            "article": "KALIARTI000005851150"
+          },
+          {
+            "sujet": "decompte",
+            "extrait": "Si plusieurs congés de maladie sont pris au cours d'une même année (à compter du jour anniversaire d'entrée dans l'entreprise), la durée totale d'indemnisation ne peut dépasser, au cours de cette même année, la durée à laquelle l'ancienneté de l'intéressé lui donne droit.",
+            "num": "18 (cadres)",
+            "article": "KALIARTI000005851150"
+          }
+        ]
+      },
+      "notes": [
+        "Mois comptés 30 jours. Total plafonné au salaire moyen des 12 mois et au plafond de la Sécurité sociale (employés). Durées par année d'ancienneté (date anniversaire).",
+        "Pas de carence conventionnelle mentionnée : l'indemnité complète les IJSS (servies dès le 4e jour)."
+      ]
+    }
+  ],
+  "sans_disposition": {
+    "majorations": "Pas de majoration conventionnelle relevée : taux légaux pour les heures supplémentaires.",
+    "primes": "Pas de 13e mois ni de prime de vacances conventionnelle relevés.",
+    "deplacements": "Pas d'indemnité conventionnelle chiffrée : barèmes URSSAF (onglet « Code du travail »).",
+    "anciennete_absences": "Code du travail : Aucune règle propre. (Relu sur Légifrance le 27/11/2026.)"
+  }
+}

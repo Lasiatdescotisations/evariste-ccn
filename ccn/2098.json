@@ -1,0 +1,1097 @@
+{
+  "idcc": "2098",
+  "titre": "Convention collective nationale du personnel des prestataires de services dans le domaine du secteur tertiaire du 13 août 1999",
+  "titre_court": "Prestataires de services du tertiaire",
+  "mots_cles": [
+    "prestataires de services",
+    "tertiaire",
+    "centre d'appels",
+    "call center",
+    "télémarketing",
+    "accueil",
+    "hôtesse",
+    "animation commerciale",
+    "PSST",
+    "SNPA"
+  ],
+  "kali": {
+    "cont": "KALICONT000005635550",
+    "kali_data": "3.539.0"
+  },
+  "classifications": [
+    {
+      "id": "coef",
+      "libelle": "Niveaux I à IX, coefficients 120 à 550",
+      "categorie": "tous",
+      "niveaux": [
+        {
+          "id": "120",
+          "libelle": "Niveau I, coefficient 120",
+          "categorie": "employe",
+          "position": "I",
+          "coefficient": 120,
+          "alias_dsn": [
+            "\\bcoef\\w*\\.?\\s*120\\b",
+            "^\\s*120\\s*$"
+          ]
+        },
+        {
+          "id": "130",
+          "libelle": "Niveau I, coefficient 130",
+          "categorie": "employe",
+          "position": "I",
+          "coefficient": 130,
+          "alias_dsn": [
+            "\\bcoef\\w*\\.?\\s*130\\b",
+            "^\\s*130\\s*$"
+          ]
+        },
+        {
+          "id": "140",
+          "libelle": "Niveau I, coefficient 140",
+          "categorie": "employe",
+          "position": "I",
+          "coefficient": 140,
+          "alias_dsn": [
+            "\\bcoef\\w*\\.?\\s*140\\b",
+            "^\\s*140\\s*$"
+          ]
+        },
+        {
+          "id": "150",
+          "libelle": "Niveau II, coefficient 150",
+          "categorie": "employe",
+          "position": "II",
+          "coefficient": 150,
+          "alias_dsn": [
+            "\\bcoef\\w*\\.?\\s*150\\b",
+            "^\\s*150\\s*$"
+          ]
+        },
+        {
+          "id": "160",
+          "libelle": "Niveau II, coefficient 160",
+          "categorie": "employe",
+          "position": "II",
+          "coefficient": 160,
+          "alias_dsn": [
+            "\\bcoef\\w*\\.?\\s*160\\b",
+            "^\\s*160\\s*$"
+          ]
+        },
+        {
+          "id": "170",
+          "libelle": "Niveau III, coefficient 170",
+          "categorie": "employe",
+          "position": "III",
+          "coefficient": 170,
+          "alias_dsn": [
+            "\\bcoef\\w*\\.?\\s*170\\b",
+            "^\\s*170\\s*$"
+          ]
+        },
+        {
+          "id": "190",
+          "libelle": "Niveau III, coefficient 190",
+          "categorie": "employe",
+          "position": "III",
+          "coefficient": 190,
+          "alias_dsn": [
+            "\\bcoef\\w*\\.?\\s*190\\b",
+            "^\\s*190\\s*$"
+          ]
+        },
+        {
+          "id": "200",
+          "libelle": "Niveau IV, coefficient 200",
+          "categorie": "agent_maitrise",
+          "position": "IV",
+          "coefficient": 200,
+          "alias_dsn": [
+            "\\bcoef\\w*\\.?\\s*200\\b",
+            "^\\s*200\\s*$"
+          ]
+        },
+        {
+          "id": "220",
+          "libelle": "Niveau IV, coefficient 220",
+          "categorie": "agent_maitrise",
+          "position": "IV",
+          "coefficient": 220,
+          "alias_dsn": [
+            "\\bcoef\\w*\\.?\\s*220\\b",
+            "^\\s*220\\s*$"
+          ]
+        },
+        {
+          "id": "230",
+          "libelle": "Niveau V, coefficient 230",
+          "categorie": "agent_maitrise",
+          "position": "V",
+          "coefficient": 230,
+          "alias_dsn": [
+            "\\bcoef\\w*\\.?\\s*230\\b",
+            "^\\s*230\\s*$"
+          ]
+        },
+        {
+          "id": "240",
+          "libelle": "Niveau V, coefficient 240",
+          "categorie": "agent_maitrise",
+          "position": "V",
+          "coefficient": 240,
+          "alias_dsn": [
+            "\\bcoef\\w*\\.?\\s*240\\b",
+            "^\\s*240\\s*$"
+          ]
+        },
+        {
+          "id": "250",
+          "libelle": "Niveau VI, coefficient 250",
+          "categorie": "agent_maitrise",
+          "position": "VI",
+          "coefficient": 250,
+          "alias_dsn": [
+            "\\bcoef\\w*\\.?\\s*250\\b",
+            "^\\s*250\\s*$"
+          ]
+        },
+        {
+          "id": "260",
+          "libelle": "Niveau VI, coefficient 260",
+          "categorie": "agent_maitrise",
+          "position": "VI",
+          "coefficient": 260,
+          "alias_dsn": [
+            "\\bcoef\\w*\\.?\\s*260\\b",
+            "^\\s*260\\s*$"
+          ]
+        },
+        {
+          "id": "280",
+          "libelle": "Niveau VII, coefficient 280",
+          "categorie": "cadre",
+          "position": "VII",
+          "coefficient": 280,
+          "alias_dsn": [
+            "\\bcoef\\w*\\.?\\s*280\\b",
+            "^\\s*280\\s*$"
+          ]
+        },
+        {
+          "id": "290",
+          "libelle": "Niveau VII, coefficient 290",
+          "categorie": "cadre",
+          "position": "VII",
+          "coefficient": 290,
+          "alias_dsn": [
+            "\\bcoef\\w*\\.?\\s*290\\b",
+            "^\\s*290\\s*$"
+          ]
+        },
+        {
+          "id": "300",
+          "libelle": "Niveau VII, coefficient 300",
+          "categorie": "cadre",
+          "position": "VII",
+          "coefficient": 300,
+          "alias_dsn": [
+            "\\bcoef\\w*\\.?\\s*300\\b",
+            "^\\s*300\\s*$"
+          ]
+        },
+        {
+          "id": "330",
+          "libelle": "Niveau VII, coefficient 330",
+          "categorie": "cadre",
+          "position": "VII",
+          "coefficient": 330,
+          "alias_dsn": [
+            "\\bcoef\\w*\\.?\\s*330\\b",
+            "^\\s*330\\s*$"
+          ]
+        },
+        {
+          "id": "360",
+          "libelle": "Niveau VIII, coefficient 360",
+          "categorie": "cadre",
+          "position": "VIII",
+          "coefficient": 360,
+          "alias_dsn": [
+            "\\bcoef\\w*\\.?\\s*360\\b",
+            "^\\s*360\\s*$"
+          ]
+        },
+        {
+          "id": "390",
+          "libelle": "Niveau VIII, coefficient 390",
+          "categorie": "cadre",
+          "position": "VIII",
+          "coefficient": 390,
+          "alias_dsn": [
+            "\\bcoef\\w*\\.?\\s*390\\b",
+            "^\\s*390\\s*$"
+          ]
+        },
+        {
+          "id": "420",
+          "libelle": "Niveau VIII, coefficient 420",
+          "categorie": "cadre",
+          "position": "VIII",
+          "coefficient": 420,
+          "alias_dsn": [
+            "\\bcoef\\w*\\.?\\s*420\\b",
+            "^\\s*420\\s*$"
+          ]
+        },
+        {
+          "id": "450",
+          "libelle": "Niveau IX, coefficient 450",
+          "categorie": "cadre",
+          "position": "IX",
+          "coefficient": 450,
+          "alias_dsn": [
+            "\\bcoef\\w*\\.?\\s*450\\b",
+            "^\\s*450\\s*$"
+          ]
+        },
+        {
+          "id": "500",
+          "libelle": "Niveau IX, coefficient 500",
+          "categorie": "cadre",
+          "position": "IX",
+          "coefficient": 500,
+          "alias_dsn": [
+            "\\bcoef\\w*\\.?\\s*500\\b",
+            "^\\s*500\\s*$"
+          ]
+        },
+        {
+          "id": "550",
+          "libelle": "Niveau IX, coefficient 550",
+          "categorie": "cadre",
+          "position": "IX",
+          "coefficient": 550,
+          "alias_dsn": [
+            "\\bcoef\\w*\\.?\\s*550\\b",
+            "^\\s*550\\s*$"
+          ]
+        }
+      ]
+    }
+  ],
+  "regles": [
+    {
+      "id": "minima.2025",
+      "theme": "minima",
+      "effet": {
+        "debut": "2025-11-01",
+        "fin": "2026-07-31",
+        "condition": "Grille n° 2 (annexe III) : 4 mois après l'entrée en vigueur de la grille n° 1, elle-même au 1er juillet 2025 (extension publiée au JO du 21 juin 2025)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000051843359",
+          "titre_texte": "Accord du 8 avril 2025 relatif aux salaires et à la valeur du point",
+          "article": "KALIARTI000051843388",
+          "num": "Annexe III",
+          "extension": "2025-06-21"
+        }
+      ],
+      "parametres": {
+        "unite": "mensuel",
+        "valeur_point": 3.876,
+        "valeurs": [
+          {
+            "niveau": "120",
+            "montant": 1806.22
+          },
+          {
+            "niveau": "130",
+            "montant": 1813.97
+          },
+          {
+            "niveau": "140",
+            "montant": 1821.72
+          },
+          {
+            "niveau": "150",
+            "montant": 1829.47
+          },
+          {
+            "niveau": "160",
+            "montant": 1837.22
+          },
+          {
+            "niveau": "170",
+            "montant": 1844.98
+          },
+          {
+            "niveau": "190",
+            "montant": 1868.23
+          },
+          {
+            "niveau": "200",
+            "montant": 1934.18
+          },
+          {
+            "niveau": "220",
+            "montant": 1998.15
+          },
+          {
+            "niveau": "230",
+            "montant": 2039.55
+          },
+          {
+            "niveau": "240",
+            "montant": 2099.75
+          },
+          {
+            "niveau": "250",
+            "montant": 2152.44
+          },
+          {
+            "niveau": "260",
+            "montant": 2223.93
+          },
+          {
+            "niveau": "280",
+            "montant": 2503.47
+          },
+          {
+            "niveau": "290",
+            "montant": 2680.45
+          },
+          {
+            "niveau": "300",
+            "montant": 3141.32
+          },
+          {
+            "niveau": "330",
+            "montant": 3185.57
+          },
+          {
+            "niveau": "360",
+            "montant": 3406.79
+          },
+          {
+            "niveau": "390",
+            "montant": 3683.31
+          },
+          {
+            "niveau": "420",
+            "montant": 3959.84
+          },
+          {
+            "niveau": "450",
+            "montant": 4837.34
+          },
+          {
+            "niveau": "500",
+            "montant": 5722.22
+          },
+          {
+            "niveau": "550",
+            "montant": 6301.08
+          }
+        ]
+      },
+      "notes": [
+        "Grille n° 1 (annexe I) applicable du 1er juillet au 31 octobre 2025.",
+        "Valeur du point : 3,876 € (employés), 3,763 € (TAM), 3,687 € (cadres) ; minimum = indice × valeur du point."
+      ]
+    },
+    {
+      "id": "minima.2026",
+      "theme": "minima",
+      "effet": {
+        "debut": "2026-08-01",
+        "condition": "1er jour du mois civil suivant la publication de l'arrêté d'extension (JO du 31 juillet 2026)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000054936719",
+          "titre_texte": "Accord du 27 mai 2026 relatif aux salaires et à la valeur de point",
+          "article": "KALIARTI000054936744",
+          "num": "Annexe I",
+          "extension": "2026-07-31"
+        }
+      ],
+      "parametres": {
+        "unite": "mensuel",
+        "valeurs": [
+          {
+            "niveau": "120",
+            "montant": 1867.02
+          },
+          {
+            "niveau": "130",
+            "montant": 1867.02
+          },
+          {
+            "niveau": "140",
+            "montant": 1867.02
+          },
+          {
+            "niveau": "150",
+            "montant": 1870.0
+          },
+          {
+            "niveau": "160",
+            "montant": 1873.97
+          },
+          {
+            "niveau": "170",
+            "montant": 1881.88
+          },
+          {
+            "niveau": "190",
+            "montant": 1905.6
+          },
+          {
+            "niveau": "200",
+            "montant": 1972.87
+          },
+          {
+            "niveau": "220",
+            "montant": 2038.12
+          },
+          {
+            "niveau": "230",
+            "montant": 2080.34
+          },
+          {
+            "niveau": "240",
+            "montant": 2141.75
+          },
+          {
+            "niveau": "250",
+            "montant": 2195.48
+          },
+          {
+            "niveau": "260",
+            "montant": 2268.41
+          },
+          {
+            "niveau": "280",
+            "montant": 2553.54
+          },
+          {
+            "niveau": "290",
+            "montant": 2734.06
+          },
+          {
+            "niveau": "300",
+            "montant": 3204.15
+          },
+          {
+            "niveau": "330",
+            "montant": 3249.28
+          },
+          {
+            "niveau": "360",
+            "montant": 3474.92
+          },
+          {
+            "niveau": "390",
+            "montant": 3756.98
+          },
+          {
+            "niveau": "420",
+            "montant": 4039.03
+          },
+          {
+            "niveau": "450",
+            "montant": 4934.09
+          },
+          {
+            "niveau": "500",
+            "montant": 5836.67
+          },
+          {
+            "niveau": "550",
+            "montant": 6427.1
+          }
+        ]
+      },
+      "notes": [
+        "Valeurs du point 2026 : employés 4,006481 € (coef. 120) à 3,953520 € (160 à 190) ; TAM 3,838260 € ; cadres 3,760740 €.",
+        "Coefficients 120 (6 mois), 200 (24 mois), 280 et 290 (12 mois) : durée d'application limitée.",
+        "Les premiers coefficients sont alignés sur le SMIC du 1er juin 2026 ; la négociation 2026 se poursuit."
+      ]
+    },
+    {
+      "id": "minima.commerciaux.2026",
+      "theme": "minima",
+      "effet": {
+        "debut": "2026-08-01",
+        "condition": "1er jour du mois civil suivant la publication de l'arrêté d'extension (JO du 31 juillet 2026)."
+      },
+      "champ": {
+        "niveaux": [
+          "280",
+          "290",
+          "300",
+          "330",
+          "360",
+          "390",
+          "420",
+          "450",
+          "500",
+          "550"
+        ],
+        "activite": "effectifs commerciaux (art. 4 de l'accord)"
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000054936719",
+          "titre_texte": "Accord du 27 mai 2026 relatif aux salaires et à la valeur de point",
+          "article": "KALIARTI000054936745",
+          "num": "Annexe II",
+          "extension": "2026-07-31"
+        }
+      ],
+      "parametres": {
+        "unite": "annuel",
+        "assiette": "Effectifs commerciaux à rémunération en partie variable (coef. 280 et plus) : le mensuel peut être réduit de moins de 10 % si l'annuel atteint 12 × minimum mensuel + 10 %.",
+        "valeurs": [
+          {
+            "niveau": "280",
+            "montant": 33706.76
+          },
+          {
+            "niveau": "290",
+            "montant": 36086.57
+          },
+          {
+            "niveau": "300",
+            "montant": 42294.79
+          },
+          {
+            "niveau": "330",
+            "montant": 42890.49
+          },
+          {
+            "niveau": "360",
+            "montant": 45868.99
+          },
+          {
+            "niveau": "390",
+            "montant": 49592.13
+          },
+          {
+            "niveau": "420",
+            "montant": 53315.26
+          },
+          {
+            "niveau": "450",
+            "montant": 65130.0
+          },
+          {
+            "niveau": "500",
+            "montant": 77044.02
+          },
+          {
+            "niveau": "550",
+            "montant": 84837.78
+          }
+        ]
+      }
+    },
+    {
+      "id": "essai.1999",
+      "theme": "periode_essai",
+      "effet": {
+        "debut": "2000-03-01",
+        "debut_estime": true,
+        "condition": "Convention étendue par arrêté du 23 février 2000 (date de publication à confirmer)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000005679043",
+          "titre_texte": "Convention collective nationale du personnel des prestataires de services dans le domaine du secteur tertiaire du 13 août 1999",
+          "article": "KALIARTI000005850302",
+          "num": "13.2"
+        }
+      ],
+      "parametres": {
+        "conclu_le": "1999-08-13",
+        "lignes": [
+          {
+            "categories": [
+              "employe"
+            ],
+            "duree": 1,
+            "unite": "mois",
+            "renouvellement": 0.5,
+            "condition": "prolongation de 2 semaines pour les employés qualifiés (coef. 170 et plus)"
+          },
+          {
+            "categories": [
+              "technicien",
+              "agent_maitrise"
+            ],
+            "duree": 2,
+            "unite": "mois",
+            "renouvellement": 1
+          },
+          {
+            "categories": [
+              "cadre"
+            ],
+            "duree": 3,
+            "unite": "mois",
+            "renouvellement": 2
+          }
+        ]
+      },
+      "notes": [
+        "Les absences suspendent et prolongent l'essai."
+      ]
+    },
+    {
+      "id": "preavis.1999",
+      "theme": "preavis",
+      "effet": {
+        "debut": "2000-03-01",
+        "debut_estime": true,
+        "condition": "Convention étendue par arrêté du 23 février 2000 (date de publication à confirmer)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000005679043",
+          "titre_texte": "Convention collective nationale du personnel des prestataires de services dans le domaine du secteur tertiaire du 13 août 1999",
+          "article": "KALIARTI000005850366",
+          "num": "19.1"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "motif": "tous",
+            "categories": [
+              "employe"
+            ],
+            "duree": 1,
+            "unite": "mois"
+          },
+          {
+            "motif": "licenciement",
+            "categories": [
+              "employe"
+            ],
+            "anciennete_min_annees": 2,
+            "duree": 2,
+            "unite": "mois"
+          },
+          {
+            "motif": "tous",
+            "categories": [
+              "technicien",
+              "agent_maitrise"
+            ],
+            "duree": 2,
+            "unite": "mois"
+          },
+          {
+            "motif": "tous",
+            "categories": [
+              "cadre"
+            ],
+            "duree": 3,
+            "unite": "mois"
+          }
+        ]
+      },
+      "notes": [
+        "Cadres : 2 mois en cas de départ volontaire à la retraite.",
+        "2 heures par jour pour chercher un emploi (payées seulement en cas de licenciement)."
+      ]
+    },
+    {
+      "id": "maladie.1999",
+      "theme": "maladie",
+      "effet": {
+        "debut": "2000-03-01",
+        "debut_estime": true,
+        "condition": "Convention étendue par arrêté du 23 février 2000 (date de publication à confirmer)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-14",
+      "source": [
+        {
+          "texte": "KALITEXT000005679043",
+          "titre_texte": "Convention collective nationale du personnel des prestataires de services dans le domaine du secteur tertiaire du 13 août 1999",
+          "article": "KALIARTI000005850355",
+          "num": "18.1 B"
+        }
+      ],
+      "parametres": {
+        "origine": "non_professionnelle",
+        "carence_jours": 7,
+        "anciennete_min_mois": 12,
+        "periode_reference_mois": 12,
+        "deduction_ij": "brutes",
+        "paliers": [
+          {
+            "anciennete_min_annees": 1,
+            "periodes": [
+              {
+                "jours": 30,
+                "taux": 90
+              },
+              {
+                "jours": 30,
+                "taux": 75
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 3,
+            "periodes": [
+              {
+                "jours": 30,
+                "taux": 100
+              },
+              {
+                "jours": 30,
+                "taux": 80
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 8,
+            "periodes": [
+              {
+                "jours": 40,
+                "taux": 100
+              },
+              {
+                "jours": 40,
+                "taux": 80
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 13,
+            "periodes": [
+              {
+                "jours": 50,
+                "taux": 100
+              },
+              {
+                "jours": 50,
+                "taux": 80
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 18,
+            "periodes": [
+              {
+                "jours": 60,
+                "taux": 100
+              },
+              {
+                "jours": 60,
+                "taux": 80
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 23,
+            "periodes": [
+              {
+                "jours": 70,
+                "taux": 100
+              },
+              {
+                "jours": 70,
+                "taux": 80
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 28,
+            "periodes": [
+              {
+                "jours": 80,
+                "taux": 100
+              },
+              {
+                "jours": 80,
+                "taux": 80
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 33,
+            "periodes": [
+              {
+                "jours": 90,
+                "taux": 100
+              },
+              {
+                "jours": 90,
+                "taux": 80
+              }
+            ]
+          }
+        ],
+        "assiette": "brut",
+        "plafond_net": true,
+        "salaire_reference": "rémunération brute qu'il aurait gagnée, à l'horaire pratiqué dans l'entreprise pendant l'absence",
+        "decompte": "12 mois antérieurs",
+        "citations": [
+          {
+            "sujet": "assiette",
+            "extrait": "pendant 30 jours, 90 % de la rémunération brute que le salarié aurait gagnée s'il avait continué à travailler",
+            "num": "18.1 B",
+            "article": "KALIARTI000005850355"
+          },
+          {
+            "sujet": "plafond",
+            "extrait": "un salarié ne pourra percevoir […] une rémunération nette plus importante que celle qu'il aurait perçue s'il avait continué à travailler",
+            "num": "18.1 B",
+            "article": "KALIARTI000005850355"
+          },
+          {
+            "sujet": "reference",
+            "extrait": "La rémunération à prendre en considération est celle correspondant à l'horaire pratiqué dans l'entreprise pendant l'absence de l'intéressé.",
+            "num": "18.1 B",
+            "article": "KALIARTI000005850355"
+          },
+          {
+            "sujet": "decompte",
+            "extrait": "il sera tenu compte des indemnités déjà perçues par l'intéressé durant les 12 mois antérieurs",
+            "num": "18.1 B",
+            "article": "KALIARTI000005850355"
+          }
+        ]
+      },
+      "notes": [
+        "Dès le 1er jour en cas d'hospitalisation.",
+        "Lecture : + 10 jours par période entière de 5 ans au-delà de 3 ans, plafond 90 jours par période (paliers 8, 13, 18… ans) ; « après 3 ans » lu comme « à partir de 3 ans »."
+      ]
+    },
+    {
+      "id": "maladie.at.1999",
+      "theme": "maladie",
+      "effet": {
+        "debut": "2000-03-01",
+        "debut_estime": true,
+        "condition": "Convention étendue par arrêté du 23 février 2000 (date de publication à confirmer)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-14",
+      "source": [
+        {
+          "texte": "KALITEXT000005679043",
+          "titre_texte": "Convention collective nationale du personnel des prestataires de services dans le domaine du secteur tertiaire du 13 août 1999",
+          "article": "KALIARTI000005850355",
+          "num": "18.1 B"
+        }
+      ],
+      "parametres": {
+        "origine": "professionnelle",
+        "carence_jours": 0,
+        "anciennete_min_mois": 12,
+        "periode_reference_mois": 12,
+        "deduction_ij": "brutes",
+        "paliers": [
+          {
+            "anciennete_min_annees": 1,
+            "periodes": [
+              {
+                "jours": 30,
+                "taux": 90
+              },
+              {
+                "jours": 30,
+                "taux": 75
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 3,
+            "periodes": [
+              {
+                "jours": 30,
+                "taux": 100
+              },
+              {
+                "jours": 30,
+                "taux": 80
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 8,
+            "periodes": [
+              {
+                "jours": 40,
+                "taux": 100
+              },
+              {
+                "jours": 40,
+                "taux": 80
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 13,
+            "periodes": [
+              {
+                "jours": 50,
+                "taux": 100
+              },
+              {
+                "jours": 50,
+                "taux": 80
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 18,
+            "periodes": [
+              {
+                "jours": 60,
+                "taux": 100
+              },
+              {
+                "jours": 60,
+                "taux": 80
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 23,
+            "periodes": [
+              {
+                "jours": 70,
+                "taux": 100
+              },
+              {
+                "jours": 70,
+                "taux": 80
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 28,
+            "periodes": [
+              {
+                "jours": 80,
+                "taux": 100
+              },
+              {
+                "jours": 80,
+                "taux": 80
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 33,
+            "periodes": [
+              {
+                "jours": 90,
+                "taux": 100
+              },
+              {
+                "jours": 90,
+                "taux": 80
+              }
+            ]
+          }
+        ],
+        "assiette": "brut",
+        "plafond_net": true,
+        "salaire_reference": "rémunération brute qu'il aurait gagnée, à l'horaire pratiqué dans l'entreprise pendant l'absence",
+        "decompte": "12 mois antérieurs",
+        "citations": [
+          {
+            "sujet": "assiette",
+            "extrait": "pendant 30 jours, 90 % de la rémunération brute que le salarié aurait gagnée s'il avait continué à travailler",
+            "num": "18.1 B",
+            "article": "KALIARTI000005850355"
+          },
+          {
+            "sujet": "plafond",
+            "extrait": "un salarié ne pourra percevoir […] une rémunération nette plus importante que celle qu'il aurait perçue s'il avait continué à travailler",
+            "num": "18.1 B",
+            "article": "KALIARTI000005850355"
+          },
+          {
+            "sujet": "reference",
+            "extrait": "La rémunération à prendre en considération est celle correspondant à l'horaire pratiqué dans l'entreprise pendant l'absence de l'intéressé.",
+            "num": "18.1 B",
+            "article": "KALIARTI000005850355"
+          },
+          {
+            "sujet": "decompte",
+            "extrait": "il sera tenu compte des indemnités déjà perçues par l'intéressé durant les 12 mois antérieurs",
+            "num": "18.1 B",
+            "article": "KALIARTI000005850355"
+          }
+        ]
+      },
+      "notes": [
+        "AT et maladie professionnelle (hors trajet) : dès le 1er jour, 1 an d'ancienneté requis."
+      ]
+    },
+    {
+      "id": "anciennete-absences",
+      "theme": "anciennete_absences",
+      "effet": {
+        "debut": "2026-11-24",
+        "condition": "Date de relecture de la règle sur Légifrance ; la date d’effet du texte n’a pas été relevée."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-11-24",
+      "source": [
+        {
+          "texte": "KALITEXT000005679043",
+          "titre_texte": "Texte de base : Convention collective nationale du personnel des prestataires de services dans le domaine du secteur tertiaire du 13 août 1999",
+          "article": "KALIARTI000024922383",
+          "num": "16"
+        }
+      ],
+      "parametres": {
+        "pour": [
+          "indemnite_licenciement"
+        ],
+        "lignes": [
+          {
+            "absence": "maladie",
+            "prise_en_compte": "totale",
+            "article": "art. 16"
+          },
+          {
+            "absence": "accident_trajet",
+            "prise_en_compte": "totale",
+            "article": "art. 16"
+          }
+        ]
+      },
+      "notes": [
+        "Art. 16 : assimilés à du travail effectif, « notamment », congés payés, événements familiaux, périodes de maladie, AT/MP, maternité, congés parentaux pour moitié, enfant malade, formation économique et syndicale. L'accident de trajet est traité comme la maladie. Les autres absences suivent le Code du travail. (Relu sur Légifrance le 24/11/2026.)",
+        "Repris de l’outil de calcul d’indemnités de rupture (V4.10), qui applique cette règle à l’ancienneté de l’indemnité. Les absences non citées suivent le Code du travail."
+      ]
+    }
+  ],
+  "sans_disposition": {
+    "anciennete": "Pas de prime d'ancienneté conventionnelle.",
+    "majorations": "Heures supplémentaires : taux légaux (art. 36), récupérables en repos majoré. Pas de majoration de nuit ou de dimanche relevée dans le texte de base.",
+    "primes": "Pas de 13e mois ni de prime de vacances conventionnelle."
+  }
+}

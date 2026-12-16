@@ -1,0 +1,752 @@
+{
+  "idcc": "1527",
+  "titre": "Convention collective nationale de l'immobilier, administrateurs de biens, sociétés immobilières, agents immobiliers, etc. du 9 septembre 1988",
+  "titre_court": "Immobilier",
+  "mots_cles": [
+    "immobilier",
+    "agence immobilière",
+    "administrateur de biens",
+    "FNAIM",
+    "agent immobilier"
+  ],
+  "kali": {
+    "cont": "KALICONT000005635413",
+    "kali_data": "3.539.0"
+  },
+  "classifications": [
+    {
+      "id": "immo",
+      "libelle": "Classification de l'annexe I (E1 à C4)",
+      "categorie": "tous",
+      "niveaux": [
+        {
+          "id": "E1",
+          "libelle": "Employé niveau 1 (E1)",
+          "categorie": "employe",
+          "coefficient": 1,
+          "alias_dsn": [
+            "\\bE\\s*-?\\s*1\\b"
+          ]
+        },
+        {
+          "id": "E2",
+          "libelle": "Employé niveau 2 (E2)",
+          "categorie": "employe",
+          "coefficient": 2,
+          "alias_dsn": [
+            "\\bE\\s*-?\\s*2\\b"
+          ]
+        },
+        {
+          "id": "E3",
+          "libelle": "Employé niveau 3 (E3)",
+          "categorie": "employe",
+          "coefficient": 3,
+          "alias_dsn": [
+            "\\bE\\s*-?\\s*3\\b"
+          ]
+        },
+        {
+          "id": "AM1",
+          "libelle": "Agent de maîtrise niveau 1 (AM1)",
+          "categorie": "agent_maitrise",
+          "coefficient": 4,
+          "alias_dsn": [
+            "\\bAM\\s*-?\\s*1\\b"
+          ]
+        },
+        {
+          "id": "AM2",
+          "libelle": "Agent de maîtrise niveau 2 (AM2)",
+          "categorie": "agent_maitrise",
+          "coefficient": 5,
+          "alias_dsn": [
+            "\\bAM\\s*-?\\s*2\\b"
+          ]
+        },
+        {
+          "id": "C1",
+          "libelle": "Cadre niveau 1 (C1)",
+          "categorie": "cadre",
+          "coefficient": 6,
+          "alias_dsn": [
+            "\\bC\\s*-?\\s*1\\b"
+          ]
+        },
+        {
+          "id": "C2",
+          "libelle": "Cadre niveau 2 (C2)",
+          "categorie": "cadre",
+          "coefficient": 7,
+          "alias_dsn": [
+            "\\bC\\s*-?\\s*2\\b"
+          ]
+        },
+        {
+          "id": "C3",
+          "libelle": "Cadre niveau 3 (C3)",
+          "categorie": "cadre",
+          "coefficient": 8,
+          "alias_dsn": [
+            "\\bC\\s*-?\\s*3\\b"
+          ]
+        },
+        {
+          "id": "C4",
+          "libelle": "Cadre niveau 4 (C4)",
+          "categorie": "cadre",
+          "coefficient": 9,
+          "alias_dsn": [
+            "\\bC\\s*-?\\s*4\\b"
+          ]
+        }
+      ]
+    }
+  ],
+  "regles": [
+    {
+      "id": "minima.2025-03",
+      "theme": "minima",
+      "effet": {
+        "debut": "2025-04-27",
+        "fin": "2026-05-10",
+        "condition": "Toutes entreprises : lendemain de la publication de l'arrêté d'extension (JO du 26 avril 2025) ; adhérents : dès le 1er mars 2025."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000051537730",
+          "titre_texte": "Avenant n° 104 du 10 février 2025 (annexe II)",
+          "article": "KALIARTI000051537733",
+          "num": "1er",
+          "extension": "2025-04-26"
+        }
+      ],
+      "parametres": {
+        "unite": "annuel",
+        "assiette": "Montants sur 13 mois, hors prime d'ancienneté (le 13e mois de l'article 38 est compris).",
+        "valeurs": [
+          {
+            "niveau": "E1",
+            "montant": 23424
+          },
+          {
+            "niveau": "E2",
+            "montant": 24115
+          },
+          {
+            "niveau": "E3",
+            "montant": 24758
+          },
+          {
+            "niveau": "AM1",
+            "montant": 25241
+          },
+          {
+            "niveau": "AM2",
+            "montant": 26076
+          },
+          {
+            "niveau": "C1",
+            "montant": 27777
+          },
+          {
+            "niveau": "C2",
+            "montant": 36386
+          },
+          {
+            "niveau": "C3",
+            "montant": 43567
+          },
+          {
+            "niveau": "C4",
+            "montant": 49064
+          }
+        ]
+      }
+    },
+    {
+      "id": "minima.2026-04",
+      "theme": "minima",
+      "effet": {
+        "debut": "2026-05-11",
+        "fin": "2026-09-19",
+        "condition": "Toutes entreprises : lendemain de la publication de l'arrêté d'extension (JO du 10 mai 2026) ; adhérents : dès le 1er avril 2026."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000054303854",
+          "titre_texte": "Avenant n° 110 du 4 mars 2026 (annexes II et IV)",
+          "article": "KALIARTI000054303857",
+          "num": "1er",
+          "extension": "2026-05-10"
+        }
+      ],
+      "parametres": {
+        "unite": "annuel",
+        "assiette": "Montants sur 13 mois, hors prime d'ancienneté (le 13e mois de l'article 38 est compris).",
+        "valeurs": [
+          {
+            "niveau": "E1",
+            "montant": 23700
+          },
+          {
+            "niveau": "E2",
+            "montant": 24428
+          },
+          {
+            "niveau": "E3",
+            "montant": 25080
+          },
+          {
+            "niveau": "AM1",
+            "montant": 25569
+          },
+          {
+            "niveau": "AM2",
+            "montant": 26415
+          },
+          {
+            "niveau": "C1",
+            "montant": 28333
+          },
+          {
+            "niveau": "C2",
+            "montant": 36932
+          },
+          {
+            "niveau": "C3",
+            "montant": 44221
+          },
+          {
+            "niveau": "C4",
+            "montant": 49800
+          }
+        ]
+      }
+    },
+    {
+      "id": "minima.2026-06",
+      "theme": "minima",
+      "effet": {
+        "debut": "2026-09-20",
+        "condition": "Toutes entreprises : lendemain de la publication de l'arrêté d'extension (JO du 19 septembre 2026) ; adhérents : dès le 1er juin 2026. Seul E1 change."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000054951900",
+          "titre_texte": "Avenant n° 111 du 24 juin 2026 (annexe II)",
+          "article": "KALIARTI000054951903",
+          "num": "1er",
+          "extension": "2026-09-19"
+        }
+      ],
+      "parametres": {
+        "unite": "annuel",
+        "assiette": "Montants sur 13 mois, hors prime d'ancienneté (le 13e mois de l'article 38 est compris).",
+        "valeurs": [
+          {
+            "niveau": "E1",
+            "montant": 24272
+          },
+          {
+            "niveau": "E2",
+            "montant": 24428
+          },
+          {
+            "niveau": "E3",
+            "montant": 25080
+          },
+          {
+            "niveau": "AM1",
+            "montant": 25569
+          },
+          {
+            "niveau": "AM2",
+            "montant": 26415
+          },
+          {
+            "niveau": "C1",
+            "montant": 28333
+          },
+          {
+            "niveau": "C2",
+            "montant": 36932
+          },
+          {
+            "niveau": "C3",
+            "montant": 44221
+          },
+          {
+            "niveau": "C4",
+            "montant": 49800
+          }
+        ]
+      }
+    },
+    {
+      "id": "essai.2021",
+      "theme": "periode_essai",
+      "effet": {
+        "debut": "2021-07-15",
+        "condition": "Version actualisée par l'avenant n° 83, étendue par arrêté du 2 juillet 2021 (JO du 14 juillet 2021)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000023759095",
+          "titre_texte": "Convention collective nationale de l'immobilier du 9 septembre 1988",
+          "article": "KALIARTI000023759150",
+          "num": "13.2",
+          "extension": "2021-07-14"
+        }
+      ],
+      "parametres": {
+        "conclu_le": "2019-12-02",
+        "lignes": [
+          {
+            "niveaux": [
+              "E1"
+            ],
+            "duree": 1,
+            "unite": "mois",
+            "renouvellement": 1
+          },
+          {
+            "niveaux": [
+              "E2",
+              "E3"
+            ],
+            "duree": 2,
+            "unite": "mois",
+            "renouvellement": 1
+          },
+          {
+            "niveaux": [
+              "AM1",
+              "AM2",
+              "C1",
+              "C2",
+              "C3",
+              "C4"
+            ],
+            "duree": 3,
+            "unite": "mois",
+            "renouvellement": 3
+          }
+        ]
+      },
+      "notes": [
+        "CDI. Négociateurs VRP multi-employeurs : 3 mois au plus, renouvellement inclus.",
+        "Renouvellement par écrit, accepté expressément par le salarié."
+      ]
+    },
+    {
+      "id": "preavis.2021",
+      "theme": "preavis",
+      "effet": {
+        "debut": "2021-07-15",
+        "condition": "Version actualisée par l'avenant n° 83, étendue par arrêté du 2 juillet 2021 (JO du 14 juillet 2021)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000023759095",
+          "titre_texte": "Convention collective nationale de l'immobilier du 9 septembre 1988",
+          "article": "KALIARTI000023759231",
+          "num": "32",
+          "extension": "2021-07-14"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "motif": "tous",
+            "categories": [
+              "employe",
+              "ouvrier"
+            ],
+            "duree": 1,
+            "unite": "mois"
+          },
+          {
+            "motif": "tous",
+            "categories": [
+              "employe",
+              "ouvrier"
+            ],
+            "anciennete_min_annees": 2,
+            "duree": 2,
+            "unite": "mois"
+          },
+          {
+            "motif": "tous",
+            "categories": [
+              "agent_maitrise"
+            ],
+            "duree": 1,
+            "unite": "mois"
+          },
+          {
+            "motif": "tous",
+            "categories": [
+              "agent_maitrise"
+            ],
+            "anciennete_min_annees": 1,
+            "duree": 2,
+            "unite": "mois"
+          },
+          {
+            "motif": "tous",
+            "categories": [
+              "cadre"
+            ],
+            "duree": 3,
+            "unite": "mois"
+          }
+        ]
+      },
+      "notes": [
+        "Négociateurs : voir l'annexe IV (statut du négociateur immobilier).",
+        "2 heures par jour pour chercher un emploi, sans réduction de salaire."
+      ]
+    },
+    {
+      "id": "maladie.non_pro.2021",
+      "theme": "maladie",
+      "effet": {
+        "debut": "2021-07-15",
+        "condition": "Version actualisée par l'avenant n° 83, étendue par arrêté du 2 juillet 2021 (JO du 14 juillet 2021)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-14",
+      "source": [
+        {
+          "texte": "KALITEXT000023759095",
+          "titre_texte": "Convention collective nationale de l'immobilier du 9 septembre 1988",
+          "article": "KALIARTI000023759211",
+          "num": "24.2",
+          "extension": "2021-07-14"
+        }
+      ],
+      "parametres": {
+        "origine": "non_professionnelle",
+        "carence_jours": 0,
+        "anciennete_min_mois": 12,
+        "periode_reference_mois": 12,
+        "deduction_ij": "brutes",
+        "paliers": [
+          {
+            "anciennete_min_annees": 1,
+            "periodes": [
+              {
+                "jours": 30,
+                "taux": 90
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 3,
+            "periodes": [
+              {
+                "jours": 90,
+                "taux": 90
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 8,
+            "periodes": [
+              {
+                "jours": 110,
+                "taux": 90
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 13,
+            "periodes": [
+              {
+                "jours": 120,
+                "taux": 90
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 18,
+            "periodes": [
+              {
+                "jours": 130,
+                "taux": 90
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 23,
+            "periodes": [
+              {
+                "jours": 170,
+                "taux": 90
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 33,
+            "periodes": [
+              {
+                "jours": 190,
+                "taux": 90
+              }
+            ]
+          }
+        ],
+        "assiette": "brut",
+        "plafond_net": false,
+        "salaire_reference": "90 % du salaire brut mensuel contractuel (art. 37.3.1) acquis à la date de l'arrêt ; salariés à commissions : 1/13 de la rémunération contractuelle des 12 mois précédents, ou minimum conventionnel + commissions échues, selon le contrat (à défaut, la formule la plus favorable)",
+        "decompte": "12 mois antérieurs (arrêts AT/MP non comptés)",
+        "citations": [
+          {
+            "sujet": "assiette",
+            "extrait": "le maintien de la rémunération du salarié malade ou accidenté a pour assiette 90 % du salaire brut mensuel contractuel défini à l'article 37.3.1 […] acquis à la date de l'arrêt",
+            "num": "24.2",
+            "article": "KALIARTI000023759211"
+          },
+          {
+            "sujet": "reference",
+            "extrait": "soit le maintien du seul salaire global brut mensuel contractuel (soit 1/13 de la rémunération contractuelle perçue pendant les 12 mois précédant)",
+            "num": "24.2",
+            "article": "KALIARTI000023759211"
+          },
+          {
+            "sujet": "decompte",
+            "extrait": "il sera tenu compte des indemnités déjà perçues par l'intéressé durant les 12 mois antérieurs […] il ne sera pas tenu compte des périodes indemnisées à la suite d'une maladie ou d'un accident d'origine professionnelle",
+            "num": "24.2",
+            "article": "KALIARTI000023759211"
+          }
+        ]
+      },
+      "notes": [
+        "Indemnisation dès le 1er jour d'absence.",
+        "Ne s'applique que si plus favorable que le maintien légal (L1226-1)."
+      ]
+    },
+    {
+      "id": "maladie.pro.2021",
+      "theme": "maladie",
+      "effet": {
+        "debut": "2021-07-15",
+        "condition": "Version actualisée par l'avenant n° 83, étendue par arrêté du 2 juillet 2021 (JO du 14 juillet 2021)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-14",
+      "source": [
+        {
+          "texte": "KALITEXT000023759095",
+          "titre_texte": "Convention collective nationale de l'immobilier du 9 septembre 1988",
+          "article": "KALIARTI000023759211",
+          "num": "24.2",
+          "extension": "2021-07-14"
+        }
+      ],
+      "parametres": {
+        "origine": "professionnelle",
+        "carence_jours": 0,
+        "anciennete_min_mois": 0,
+        "periode_reference_mois": 12,
+        "deduction_ij": "brutes",
+        "paliers": [
+          {
+            "anciennete_min_annees": 0,
+            "periodes": [
+              {
+                "jours": 30,
+                "taux": 90
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 3,
+            "periodes": [
+              {
+                "jours": 90,
+                "taux": 90
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 8,
+            "periodes": [
+              {
+                "jours": 110,
+                "taux": 90
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 13,
+            "periodes": [
+              {
+                "jours": 120,
+                "taux": 90
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 18,
+            "periodes": [
+              {
+                "jours": 130,
+                "taux": 90
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 23,
+            "periodes": [
+              {
+                "jours": 170,
+                "taux": 90
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 33,
+            "periodes": [
+              {
+                "jours": 190,
+                "taux": 90
+              }
+            ]
+          }
+        ],
+        "assiette": "brut",
+        "plafond_net": false,
+        "salaire_reference": "90 % du salaire brut mensuel contractuel (art. 37.3.1) acquis à la date de l'arrêt ; salariés à commissions : 1/13 de la rémunération contractuelle des 12 mois précédents, ou minimum conventionnel + commissions échues, selon le contrat (à défaut, la formule la plus favorable)",
+        "decompte": "12 mois antérieurs (arrêts AT/MP non comptés)",
+        "citations": [
+          {
+            "sujet": "assiette",
+            "extrait": "le maintien de la rémunération du salarié malade ou accidenté a pour assiette 90 % du salaire brut mensuel contractuel défini à l'article 37.3.1 […] acquis à la date de l'arrêt",
+            "num": "24.2",
+            "article": "KALIARTI000023759211"
+          },
+          {
+            "sujet": "reference",
+            "extrait": "soit le maintien du seul salaire global brut mensuel contractuel (soit 1/13 de la rémunération contractuelle perçue pendant les 12 mois précédant)",
+            "num": "24.2",
+            "article": "KALIARTI000023759211"
+          },
+          {
+            "sujet": "decompte",
+            "extrait": "il sera tenu compte des indemnités déjà perçues par l'intéressé durant les 12 mois antérieurs […] il ne sera pas tenu compte des périodes indemnisées à la suite d'une maladie ou d'un accident d'origine professionnelle",
+            "num": "24.2",
+            "article": "KALIARTI000023759211"
+          }
+        ]
+      },
+      "notes": [
+        "Accident du travail : mêmes conditions que la maladie, sans condition d'1 an d'ancienneté (durée de la 1re tranche retenue dès l'embauche, lecture à confirmer).",
+        "Les périodes indemnisées pour AT/MP ne s'imputent pas sur les 12 mois glissants."
+      ]
+    },
+    {
+      "id": "anciennete.2024",
+      "theme": "anciennete",
+      "effet": {
+        "debut": "2024-08-10",
+        "condition": "Montant fixé par l'avenant n° 103, étendu par arrêté du 23 juillet 2024 (JO du 9 août 2024)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000023759095",
+          "titre_texte": "Convention collective nationale de l'immobilier du 9 septembre 1988",
+          "article": "KALIARTI000023759241",
+          "num": "36",
+          "extension": "2024-08-09"
+        }
+      ],
+      "parametres": {
+        "base": "montant_fixe",
+        "paliers": [
+          {
+            "annees": 3,
+            "taux": 32
+          },
+          {
+            "annees": 6,
+            "taux": 64
+          },
+          {
+            "annees": 9,
+            "taux": 96
+          },
+          {
+            "annees": 12,
+            "taux": 128
+          },
+          {
+            "annees": 15,
+            "taux": 160
+          }
+        ],
+        "formule": "32 € par mois × nombre de périodes entières de 3 ans d'ancienneté, versé à partir du 1er janvier suivant chaque échéance (sans plafond).",
+        "incluse_dans_minimum": false
+      },
+      "notes": [
+        "Majoration du salaire global brut mensuel contractuel ; les paliers au-delà de 15 ans continuent de 32 € en 32 €."
+      ]
+    },
+    {
+      "id": "primes.2021",
+      "theme": "primes",
+      "effet": {
+        "debut": "2021-07-15",
+        "condition": "Version actualisée par l'avenant n° 83, étendue par arrêté du 2 juillet 2021 (JO du 14 juillet 2021)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000023759095",
+          "titre_texte": "Convention collective nationale de l'immobilier du 9 septembre 1988",
+          "article": "KALIARTI000023759247",
+          "num": "38",
+          "extension": "2021-07-14"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "treizieme_mois",
+            "libelle": "13e mois : 1 mois de salaire global brut mensuel contractuel",
+            "assiette": "Salaire global brut mensuel contractuel (art. 37.3.1)",
+            "periodicite": "annuelle",
+            "versement": "Avec le salaire de décembre, ou en deux fois par semestre",
+            "incluse_dans_minimum": true
+          }
+        ]
+      },
+      "notes": [
+        "Prorata du temps de présence ; les périodes de maintien de salaire comptent comme présence.",
+        "Salariés à la commission : le 13e mois peut être inclus dans la rémunération si le minimum annuel est garanti."
+      ]
+    }
+  ],
+  "sans_disposition": {
+    "majorations": "Heures supplémentaires : renvoi aux taux légaux (art. 20). Pas de majoration conventionnelle de nuit ou de dimanche dans le texte de base.",
+    "anciennete_absences": "Code du travail : Seuls les congés pour événements familiaux et la réserve sont assimilés. (Relu sur Légifrance le 24/11/2026.)"
+  },
+  "notes": [
+    "Minima annuels sur 13 mois : la comparaison au SMIC porte sur l'année.",
+    "Négociateurs immobiliers (annexe IV) non modélisés : VRP 1 540 € par mois depuis le 1er avril 2026, non-VRP au SMIC."
+  ]
+}

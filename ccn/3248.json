@@ -1,0 +1,1383 @@
+{
+  "idcc": "3248",
+  "titre": "Convention collective nationale de la métallurgie du 7 février 2022",
+  "titre_court": "Métallurgie",
+  "mots_cles": [
+    "métallurgie",
+    "UIMM",
+    "industrie",
+    "mécanique",
+    "sidérurgie"
+  ],
+  "kali": {
+    "cont": "KALICONT000046993250",
+    "kali_data": "3.539.0"
+  },
+  "classifications": [
+    {
+      "id": "metallurgie",
+      "libelle": "Classification de la métallurgie (groupes A à I, classes 1 à 18)",
+      "niveaux": [
+        {
+          "id": "A1",
+          "libelle": "Groupe A, classe 1",
+          "position": "A",
+          "coefficient": 1,
+          "alias_dsn": [
+            "^\\s*A\\s*[-/ ]?\\s*1\\s*$",
+            "\\bgroupe\\s*A\\b.*\\bclasse\\s*1\\b"
+          ]
+        },
+        {
+          "id": "A2",
+          "libelle": "Groupe A, classe 2",
+          "position": "A",
+          "coefficient": 2,
+          "alias_dsn": [
+            "^\\s*A\\s*[-/ ]?\\s*2\\s*$",
+            "\\bgroupe\\s*A\\b.*\\bclasse\\s*2\\b"
+          ]
+        },
+        {
+          "id": "B3",
+          "libelle": "Groupe B, classe 3",
+          "position": "B",
+          "coefficient": 3,
+          "alias_dsn": [
+            "^\\s*B\\s*[-/ ]?\\s*3\\s*$",
+            "\\bgroupe\\s*B\\b.*\\bclasse\\s*3\\b"
+          ]
+        },
+        {
+          "id": "B4",
+          "libelle": "Groupe B, classe 4",
+          "position": "B",
+          "coefficient": 4,
+          "alias_dsn": [
+            "^\\s*B\\s*[-/ ]?\\s*4\\s*$",
+            "\\bgroupe\\s*B\\b.*\\bclasse\\s*4\\b"
+          ]
+        },
+        {
+          "id": "C5",
+          "libelle": "Groupe C, classe 5",
+          "position": "C",
+          "coefficient": 5,
+          "alias_dsn": [
+            "^\\s*C\\s*[-/ ]?\\s*5\\s*$",
+            "\\bgroupe\\s*C\\b.*\\bclasse\\s*5\\b"
+          ]
+        },
+        {
+          "id": "C6",
+          "libelle": "Groupe C, classe 6",
+          "position": "C",
+          "coefficient": 6,
+          "alias_dsn": [
+            "^\\s*C\\s*[-/ ]?\\s*6\\s*$",
+            "\\bgroupe\\s*C\\b.*\\bclasse\\s*6\\b"
+          ]
+        },
+        {
+          "id": "D7",
+          "libelle": "Groupe D, classe 7",
+          "position": "D",
+          "coefficient": 7,
+          "alias_dsn": [
+            "^\\s*D\\s*[-/ ]?\\s*7\\s*$",
+            "\\bgroupe\\s*D\\b.*\\bclasse\\s*7\\b"
+          ]
+        },
+        {
+          "id": "D8",
+          "libelle": "Groupe D, classe 8",
+          "position": "D",
+          "coefficient": 8,
+          "alias_dsn": [
+            "^\\s*D\\s*[-/ ]?\\s*8\\s*$",
+            "\\bgroupe\\s*D\\b.*\\bclasse\\s*8\\b"
+          ]
+        },
+        {
+          "id": "E9",
+          "libelle": "Groupe E, classe 9",
+          "position": "E",
+          "coefficient": 9,
+          "alias_dsn": [
+            "^\\s*E\\s*[-/ ]?\\s*9\\s*$",
+            "\\bgroupe\\s*E\\b.*\\bclasse\\s*9\\b"
+          ]
+        },
+        {
+          "id": "E10",
+          "libelle": "Groupe E, classe 10",
+          "position": "E",
+          "coefficient": 10,
+          "alias_dsn": [
+            "^\\s*E\\s*[-/ ]?\\s*10\\s*$",
+            "\\bgroupe\\s*E\\b.*\\bclasse\\s*10\\b"
+          ]
+        },
+        {
+          "id": "F11",
+          "libelle": "Groupe F, classe 11",
+          "position": "F",
+          "coefficient": 11,
+          "alias_dsn": [
+            "^\\s*F\\s*[-/ ]?\\s*11\\s*$",
+            "\\bgroupe\\s*F\\b.*\\bclasse\\s*11\\b"
+          ],
+          "categorie": "cadre"
+        },
+        {
+          "id": "F12",
+          "libelle": "Groupe F, classe 12",
+          "position": "F",
+          "coefficient": 12,
+          "alias_dsn": [
+            "^\\s*F\\s*[-/ ]?\\s*12\\s*$",
+            "\\bgroupe\\s*F\\b.*\\bclasse\\s*12\\b"
+          ],
+          "categorie": "cadre"
+        },
+        {
+          "id": "G13",
+          "libelle": "Groupe G, classe 13",
+          "position": "G",
+          "coefficient": 13,
+          "alias_dsn": [
+            "^\\s*G\\s*[-/ ]?\\s*13\\s*$",
+            "\\bgroupe\\s*G\\b.*\\bclasse\\s*13\\b"
+          ],
+          "categorie": "cadre"
+        },
+        {
+          "id": "G14",
+          "libelle": "Groupe G, classe 14",
+          "position": "G",
+          "coefficient": 14,
+          "alias_dsn": [
+            "^\\s*G\\s*[-/ ]?\\s*14\\s*$",
+            "\\bgroupe\\s*G\\b.*\\bclasse\\s*14\\b"
+          ],
+          "categorie": "cadre"
+        },
+        {
+          "id": "H15",
+          "libelle": "Groupe H, classe 15",
+          "position": "H",
+          "coefficient": 15,
+          "alias_dsn": [
+            "^\\s*H\\s*[-/ ]?\\s*15\\s*$",
+            "\\bgroupe\\s*H\\b.*\\bclasse\\s*15\\b"
+          ],
+          "categorie": "cadre"
+        },
+        {
+          "id": "H16",
+          "libelle": "Groupe H, classe 16",
+          "position": "H",
+          "coefficient": 16,
+          "alias_dsn": [
+            "^\\s*H\\s*[-/ ]?\\s*16\\s*$",
+            "\\bgroupe\\s*H\\b.*\\bclasse\\s*16\\b"
+          ],
+          "categorie": "cadre"
+        },
+        {
+          "id": "I17",
+          "libelle": "Groupe I, classe 17",
+          "position": "I",
+          "coefficient": 17,
+          "alias_dsn": [
+            "^\\s*I\\s*[-/ ]?\\s*17\\s*$",
+            "\\bgroupe\\s*I\\b.*\\bclasse\\s*17\\b"
+          ],
+          "categorie": "cadre"
+        },
+        {
+          "id": "I18",
+          "libelle": "Groupe I, classe 18",
+          "position": "I",
+          "coefficient": 18,
+          "alias_dsn": [
+            "^\\s*I\\s*[-/ ]?\\s*18\\s*$",
+            "\\bgroupe\\s*I\\b.*\\bclasse\\s*18\\b"
+          ],
+          "categorie": "cadre"
+        }
+      ]
+    }
+  ],
+  "regles": [
+    {
+      "id": "minima.2026",
+      "theme": "minima",
+      "effet": {
+        "debut": "2026-06-06",
+        "condition": "Lendemain de la publication de l'arrêté d'extension (JO du 5 juin 2026) ; dès le 11 mars 2026 pour les adhérents des organisations signataires."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000054254725",
+          "titre_texte": "Avenant du 20 février 2026 relatif aux salaires minima hiérarchiques",
+          "article": "KALIARTI000054254729",
+          "num": "1er",
+          "extension": "2026-06-05"
+        }
+      ],
+      "parametres": {
+        "unite": "annuel",
+        "base_horaire_mensuelle": 151.66,
+        "assiette": "Tous éléments bruts soumis à cotisations, hors prime d'ancienneté, majorations pour travaux pénibles, contreparties d'organisation particulière, primes exceptionnelles (art. 140).",
+        "valeurs": [
+          {
+            "niveau": "A1",
+            "montant": 21980
+          },
+          {
+            "niveau": "A2",
+            "montant": 22100
+          },
+          {
+            "niveau": "B3",
+            "montant": 22710
+          },
+          {
+            "niveau": "B4",
+            "montant": 23620
+          },
+          {
+            "niveau": "C5",
+            "montant": 24510
+          },
+          {
+            "niveau": "C6",
+            "montant": 25780
+          },
+          {
+            "niveau": "D7",
+            "montant": 26680
+          },
+          {
+            "niveau": "D8",
+            "montant": 28700
+          },
+          {
+            "niveau": "E9",
+            "montant": 30760
+          },
+          {
+            "niveau": "E10",
+            "montant": 33970
+          },
+          {
+            "niveau": "F11",
+            "montant": 35200
+          },
+          {
+            "niveau": "F12",
+            "montant": 37000
+          },
+          {
+            "niveau": "G13",
+            "montant": 40350
+          },
+          {
+            "niveau": "G14",
+            "montant": 44250
+          },
+          {
+            "niveau": "H15",
+            "montant": 47380
+          },
+          {
+            "niveau": "H16",
+            "montant": 52370
+          },
+          {
+            "niveau": "I17",
+            "montant": 59720
+          },
+          {
+            "niveau": "I18",
+            "montant": 68450
+          }
+        ]
+      },
+      "notes": [
+        "Majoration de 15 % (forfait heures) ou 30 % (forfait jours) : art. 139.",
+        "Groupe F, débutants (moins de 6 ans d'expérience) : barème spécifique plus bas, non modélisé.",
+        "Période transitoire possible jusqu'en 2030 pour certaines entreprises de 150 salariés ou moins (art. 141).",
+        "Le barème 2025 n'est plus lisible dans KALI (annexe 6.1 réécrite) : historique à compléter."
+      ]
+    },
+    {
+      "id": "anciennete.2024",
+      "theme": "anciennete",
+      "effet": {
+        "debut": "2024-01-01",
+        "condition": "Entrée en vigueur de la convention le 1er janvier 2024 (étendue par arrêté du 14 décembre 2022)."
+      },
+      "champ": {
+        "niveaux": [
+          "A1",
+          "A2",
+          "B3",
+          "B4",
+          "C5",
+          "C6",
+          "D7",
+          "D8",
+          "E9",
+          "E10"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000046314281",
+          "titre_texte": "Convention collective nationale de la métallurgie du 7 février 2022",
+          "article": "KALIARTI000046314840",
+          "num": "142"
+        },
+        {
+          "texte": "KALITEXT000046314281",
+          "titre_texte": "Convention collective nationale de la métallurgie du 7 février 2022",
+          "article": "KALIARTI000046314923",
+          "num": "Annexe 7"
+        }
+      ],
+      "parametres": {
+        "base": "valeur_point",
+        "annees_min": 3,
+        "annees_max": 15,
+        "formule": "valeur du point × taux de la classe × 100 × années d'ancienneté (de 3 à 15 ans), pour 35 heures, proratisée selon l'horaire",
+        "taux_par_niveau": [
+          {
+            "niveau": "A1",
+            "taux": 1.45
+          },
+          {
+            "niveau": "A2",
+            "taux": 1.6
+          },
+          {
+            "niveau": "B3",
+            "taux": 1.75
+          },
+          {
+            "niveau": "B4",
+            "taux": 1.95
+          },
+          {
+            "niveau": "C5",
+            "taux": 2.2
+          },
+          {
+            "niveau": "C6",
+            "taux": 2.45
+          },
+          {
+            "niveau": "D7",
+            "taux": 2.6
+          },
+          {
+            "niveau": "D8",
+            "taux": 2.9
+          },
+          {
+            "niveau": "E9",
+            "taux": 3.3
+          },
+          {
+            "niveau": "E10",
+            "taux": 3.8
+          }
+        ],
+        "parametre_externe": "Valeur du point fixée par accord territorial ou sectoriel (29 accords dans KALI)."
+      },
+      "notes": [
+        "Groupes A à E seulement.",
+        "Complément différentiel pour les salariés présents au 31/12/2023 (art. 143), non modélisé."
+      ]
+    },
+    {
+      "id": "essai.2024",
+      "theme": "periode_essai",
+      "effet": {
+        "debut": "2024-01-01",
+        "condition": "Entrée en vigueur de la convention le 1er janvier 2024 (étendue par arrêté du 14 décembre 2022)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000046314281",
+          "titre_texte": "Convention collective nationale de la métallurgie du 7 février 2022",
+          "article": "KALIARTI000046314492",
+          "num": "70.3"
+        },
+        {
+          "texte": "KALITEXT000046314281",
+          "titre_texte": "Convention collective nationale de la métallurgie du 7 février 2022",
+          "article": "KALIARTI000046314494",
+          "num": "70.4"
+        }
+      ],
+      "parametres": {
+        "conclu_le": "2022-02-07",
+        "lignes": [
+          {
+            "niveaux": [
+              "A1",
+              "A2",
+              "B3",
+              "B4"
+            ],
+            "duree": 2,
+            "unite": "mois",
+            "renouvellement": 0
+          },
+          {
+            "niveaux": [
+              "C5",
+              "C6"
+            ],
+            "duree": 2,
+            "unite": "mois",
+            "renouvellement": 1
+          },
+          {
+            "niveaux": [
+              "D7",
+              "D8"
+            ],
+            "duree": 3,
+            "unite": "mois",
+            "renouvellement": 1
+          },
+          {
+            "niveaux": [
+              "E9",
+              "E10"
+            ],
+            "duree": 3,
+            "unite": "mois",
+            "renouvellement": 2
+          },
+          {
+            "niveaux": [
+              "F11",
+              "F12",
+              "G13",
+              "G14",
+              "H15",
+              "H16",
+              "I17",
+              "I18"
+            ],
+            "duree": 4,
+            "unite": "mois",
+            "renouvellement": 2
+          }
+        ]
+      },
+      "notes": [
+        "Renouvellement = durée totale maximale moins durée initiale (A-B : 2 mois au total, donc pas de renouvellement)."
+      ]
+    },
+    {
+      "id": "preavis.2024",
+      "theme": "preavis",
+      "effet": {
+        "debut": "2024-01-01",
+        "condition": "Entrée en vigueur de la convention le 1er janvier 2024 (étendue par arrêté du 14 décembre 2022)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000046314281",
+          "titre_texte": "Convention collective nationale de la métallurgie du 7 février 2022",
+          "article": "KALIARTI000046314530",
+          "num": "75.2.1"
+        },
+        {
+          "texte": "KALITEXT000046314281",
+          "titre_texte": "Convention collective nationale de la métallurgie du 7 février 2022",
+          "article": "KALIARTI000046314525",
+          "num": "74.2.1"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "motif": "licenciement",
+            "niveaux": [
+              "A1",
+              "A2",
+              "B3",
+              "B4",
+              "C5",
+              "C6",
+              "D7",
+              "D8",
+              "E9",
+              "E10",
+              "F11",
+              "F12",
+              "G13",
+              "G14",
+              "H15",
+              "H16",
+              "I17",
+              "I18"
+            ],
+            "duree": 1,
+            "unite": "mois"
+          },
+          {
+            "motif": "licenciement",
+            "niveaux": [
+              "A1",
+              "A2",
+              "B3",
+              "B4",
+              "C5",
+              "C6",
+              "D7",
+              "D8",
+              "E9",
+              "E10",
+              "F11",
+              "F12",
+              "G13",
+              "G14",
+              "H15",
+              "H16",
+              "I17",
+              "I18"
+            ],
+            "anciennete_min_annees": 2,
+            "duree": 2,
+            "unite": "mois"
+          },
+          {
+            "motif": "licenciement",
+            "niveaux": [
+              "E9",
+              "E10"
+            ],
+            "anciennete_min_annees": 3,
+            "duree": 3,
+            "unite": "mois"
+          },
+          {
+            "motif": "licenciement",
+            "niveaux": [
+              "F11",
+              "F12",
+              "G13",
+              "G14",
+              "H15",
+              "H16",
+              "I17",
+              "I18"
+            ],
+            "anciennete_min_annees": 3,
+            "duree": 3,
+            "unite": "mois"
+          },
+          {
+            "motif": "demission",
+            "niveaux": [
+              "A1",
+              "A2",
+              "B3",
+              "B4"
+            ],
+            "duree": 2,
+            "unite": "semaines"
+          },
+          {
+            "motif": "demission",
+            "niveaux": [
+              "C5",
+              "C6"
+            ],
+            "duree": 1,
+            "unite": "mois"
+          },
+          {
+            "motif": "demission",
+            "niveaux": [
+              "D7",
+              "D8",
+              "E9",
+              "E10"
+            ],
+            "duree": 2,
+            "unite": "mois"
+          },
+          {
+            "motif": "demission",
+            "niveaux": [
+              "F11",
+              "F12",
+              "G13",
+              "G14",
+              "H15",
+              "H16",
+              "I17",
+              "I18"
+            ],
+            "duree": 3,
+            "unite": "mois"
+          }
+        ]
+      },
+      "notes": [
+        "Licenciement, groupes F à I avec au moins 3 ans : 4 mois de 50 à 55 ans, 6 mois à 55 ans et plus ; 6 mois de 50 à 55 ans avec au moins 5 ans. L'âge n'est pas encore un critère du schéma."
+      ]
+    },
+    {
+      "id": "maladie.a_e.2024",
+      "theme": "maladie",
+      "effet": {
+        "debut": "2024-01-01",
+        "condition": "Entrée en vigueur de la convention le 1er janvier 2024 (étendue par arrêté du 14 décembre 2022)."
+      },
+      "champ": {
+        "niveaux": [
+          "A1",
+          "A2",
+          "B3",
+          "B4",
+          "C5",
+          "C6",
+          "D7",
+          "D8",
+          "E9",
+          "E10"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-14",
+      "source": [
+        {
+          "texte": "KALITEXT000046314281",
+          "titre_texte": "Convention collective nationale de la métallurgie du 7 février 2022",
+          "article": "KALIARTI000046314604",
+          "num": "91.1.1"
+        },
+        {
+          "texte": "KALITEXT000046314281",
+          "titre_texte": "Convention collective nationale de la métallurgie du 7 février 2022",
+          "article": "KALIARTI000046314606",
+          "num": "91.1.2.1"
+        },
+        {
+          "texte": "KALITEXT000046314281",
+          "titre_texte": "Convention collective nationale de la métallurgie du 7 février 2022",
+          "article": "KALIARTI000046314608",
+          "num": "91.1.3",
+          "extension": "2024-10-08"
+        }
+      ],
+      "parametres": {
+        "carence_jours": 0,
+        "anciennete_min_mois": 12,
+        "deduction_ij": "brutes",
+        "paliers": [
+          {
+            "anciennete_min_annees": 1,
+            "periodes": [
+              {
+                "jours": 90,
+                "taux": 100
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 5,
+            "periodes": [
+              {
+                "jours": 120,
+                "taux": 100
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 10,
+            "periodes": [
+              {
+                "jours": 150,
+                "taux": 100
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 15,
+            "periodes": [
+              {
+                "jours": 180,
+                "taux": 100
+              }
+            ]
+          }
+        ],
+        "assiette": "brut",
+        "plafond_net": true,
+        "salaire_reference": "rémunération brute qu'il aurait perçue, à l'horaire pratiqué pendant l'absence ; primes à périodicité supérieure au mois prises au prorata",
+        "decompte": "année civile (règles particulières pour un arrêt à cheval sur deux années)",
+        "citations": [
+          {
+            "sujet": "assiette",
+            "extrait": "L'indemnisation versée s'entend de la rémunération brute que le salarié aurait perçue s'il avait continué à travailler.",
+            "num": "91.1.3",
+            "article": "KALIARTI000046314608"
+          },
+          {
+            "sujet": "reference",
+            "extrait": "La rémunération à prendre en considération est celle correspondant à l'horaire pratiqué, pendant son absence, dans l'établissement ou partie d'établissement. […] Toute prime ou gratification à périodicité supérieure au mois […] n'est prise en compte que dans la limite d'un montant calculé à due proportion.",
+            "num": "91.1.3",
+            "article": "KALIARTI000046314608"
+          },
+          {
+            "sujet": "plafond",
+            "extrait": "une indemnisation plus importante que la rémunération nette qu'il aurait perçue s'il avait continué à travailler pendant la période de suspension de son contrat",
+            "num": "91.1.3",
+            "article": "KALIARTI000046314608"
+          },
+          {
+            "sujet": "decompte",
+            "extrait": "il est tenu compte des indemnités déjà perçues par l'intéressé au cours de l'année civile",
+            "num": "91.1.3",
+            "article": "KALIARTI000046314608"
+          }
+        ]
+      },
+      "notes": [
+        "Indemnisation dès le 1er jour entièrement non travaillé.",
+        "AT/MP survenu dans l'entreprise : condition d'ancienneté ramenée à 3 mois."
+      ]
+    },
+    {
+      "id": "maladie.f_i.2024",
+      "theme": "maladie",
+      "effet": {
+        "debut": "2024-01-01",
+        "condition": "Entrée en vigueur de la convention le 1er janvier 2024 (étendue par arrêté du 14 décembre 2022)."
+      },
+      "champ": {
+        "niveaux": [
+          "F11",
+          "F12",
+          "G13",
+          "G14",
+          "H15",
+          "H16",
+          "I17",
+          "I18"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-14",
+      "source": [
+        {
+          "texte": "KALITEXT000046314281",
+          "titre_texte": "Convention collective nationale de la métallurgie du 7 février 2022",
+          "article": "KALIARTI000046314604",
+          "num": "91.1.1"
+        },
+        {
+          "texte": "KALITEXT000046314281",
+          "titre_texte": "Convention collective nationale de la métallurgie du 7 février 2022",
+          "article": "KALIARTI000046314607",
+          "num": "91.1.2.2"
+        },
+        {
+          "texte": "KALITEXT000046314281",
+          "titre_texte": "Convention collective nationale de la métallurgie du 7 février 2022",
+          "article": "KALIARTI000046314608",
+          "num": "91.1.3",
+          "extension": "2024-10-08"
+        }
+      ],
+      "parametres": {
+        "carence_jours": 0,
+        "anciennete_min_mois": 12,
+        "deduction_ij": "brutes",
+        "paliers": [
+          {
+            "anciennete_min_annees": 1,
+            "periodes": [
+              {
+                "jours": 90,
+                "taux": 100
+              },
+              {
+                "jours": 90,
+                "taux": 50
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 5,
+            "periodes": [
+              {
+                "jours": 120,
+                "taux": 100
+              },
+              {
+                "jours": 120,
+                "taux": 50
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 10,
+            "periodes": [
+              {
+                "jours": 150,
+                "taux": 100
+              },
+              {
+                "jours": 150,
+                "taux": 50
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 15,
+            "periodes": [
+              {
+                "jours": 180,
+                "taux": 100
+              },
+              {
+                "jours": 180,
+                "taux": 50
+              }
+            ]
+          }
+        ],
+        "assiette": "brut",
+        "plafond_net": true,
+        "salaire_reference": "rémunération brute qu'il aurait perçue, à l'horaire pratiqué pendant l'absence ; primes à périodicité supérieure au mois prises au prorata",
+        "decompte": "année civile (règles particulières pour un arrêt à cheval sur deux années)",
+        "citations": [
+          {
+            "sujet": "assiette",
+            "extrait": "L'indemnisation versée s'entend de la rémunération brute que le salarié aurait perçue s'il avait continué à travailler.",
+            "num": "91.1.3",
+            "article": "KALIARTI000046314608"
+          },
+          {
+            "sujet": "reference",
+            "extrait": "La rémunération à prendre en considération est celle correspondant à l'horaire pratiqué, pendant son absence, dans l'établissement ou partie d'établissement. […] Toute prime ou gratification à périodicité supérieure au mois […] n'est prise en compte que dans la limite d'un montant calculé à due proportion.",
+            "num": "91.1.3",
+            "article": "KALIARTI000046314608"
+          },
+          {
+            "sujet": "plafond",
+            "extrait": "une indemnisation plus importante que la rémunération nette qu'il aurait perçue s'il avait continué à travailler pendant la période de suspension de son contrat",
+            "num": "91.1.3",
+            "article": "KALIARTI000046314608"
+          },
+          {
+            "sujet": "decompte",
+            "extrait": "il est tenu compte des indemnités déjà perçues par l'intéressé au cours de l'année civile",
+            "num": "91.1.3",
+            "article": "KALIARTI000046314608"
+          }
+        ]
+      },
+      "notes": [
+        "AT/MP survenu dans l'entreprise : condition d'ancienneté ramenée à 3 mois."
+      ]
+    },
+    {
+      "id": "majorations.2024",
+      "theme": "majorations",
+      "effet": {
+        "debut": "2024-01-01",
+        "condition": "Entrée en vigueur de la convention le 1er janvier 2024 (étendue par arrêté du 14 décembre 2022)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000046314281",
+          "titre_texte": "Convention collective nationale de la métallurgie du 7 février 2022",
+          "article": "KALIARTI000046314672",
+          "num": "99.2"
+        },
+        {
+          "texte": "KALITEXT000046314281",
+          "titre_texte": "Convention collective nationale de la métallurgie du 7 février 2022",
+          "article": "KALIARTI000046314758",
+          "num": "110"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "heures_supplementaires",
+            "de_heure": 36,
+            "a_heure": 43,
+            "taux": 25,
+            "unite": "pourcent"
+          },
+          {
+            "type": "heures_supplementaires",
+            "de_heure": 44,
+            "taux": 50,
+            "unite": "pourcent"
+          },
+          {
+            "type": "nuit",
+            "libelle": "Travailleur de nuit : réduction d'horaire de 20 minutes par semaine travaillée de nuit (jusqu'à 16 h de repos par an)",
+            "taux": 0,
+            "unite": "repos_pourcent"
+          }
+        ]
+      },
+      "notes": [
+        "Pas de majoration conventionnelle nationale pour le dimanche ; des accords territoriaux peuvent en prévoir."
+      ]
+    },
+    {
+      "id": "absences.2024",
+      "theme": "absences",
+      "effet": {
+        "debut": "2024-01-01",
+        "condition": "Convention du 7 février 2022, étendue, en vigueur au 1er janvier 2024."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000046314281",
+          "titre_texte": "Convention collective nationale de la métallurgie du 7 février 2022",
+          "article": "KALIARTI000046314596",
+          "num": "90"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "evenement": "mariage_pacs",
+            "libelle": "Mariage ou PACS du salarié",
+            "jours": 7,
+            "unite": "calendaires",
+            "condition": "Une semaine"
+          },
+          {
+            "evenement": "mariage_enfant",
+            "libelle": "Mariage d'un enfant",
+            "jours": 1,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "naissance",
+            "libelle": "Naissance",
+            "jours": 3,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "adoption",
+            "libelle": "Arrivée d'un enfant en vue d'adoption",
+            "jours": 3,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_enfant",
+            "libelle": "Décès d'un enfant de 25 ans et plus sans enfant",
+            "jours": 5,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_enfant",
+            "libelle": "Décès d'un enfant de moins de 25 ans, enfant lui-même parent, ou personne de moins de 25 ans à charge",
+            "jours": 7,
+            "unite": "ouvres",
+            "condition": "Plus congé de deuil de 8 jours"
+          },
+          {
+            "evenement": "deces_conjoint",
+            "libelle": "Décès du conjoint, partenaire de PACS, concubin",
+            "jours": 3,
+            "unite": "ouvrables",
+            "condition": "5 jours calendaires en cas d'enfant(s) à charge (non cumulables)"
+          },
+          {
+            "evenement": "deces_parent",
+            "libelle": "Décès du père ou de la mère",
+            "jours": 3,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_beau_parent",
+            "libelle": "Décès du beau-père ou de la belle-mère",
+            "jours": 3,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_frere_soeur",
+            "libelle": "Décès d'un frère ou d'une sœur",
+            "jours": 3,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "handicap_enfant",
+            "libelle": "Annonce d'un handicap, d'une pathologie chronique ou d'un cancer chez un enfant",
+            "jours": 2,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_grand_parent",
+            "libelle": "Décès d'un grand-parent",
+            "jours": 1,
+            "unite": "calendaires"
+          },
+          {
+            "evenement": "deces_petit_enfant",
+            "libelle": "Décès d'un petit-enfant",
+            "jours": 1,
+            "unite": "calendaires"
+          }
+        ]
+      },
+      "notes": [
+        "L'article 90 reprend les durées légales de 2022. Depuis le 14 juin 2026, la loi prévoit 12 ou 14 jours pour le décès d'un enfant et 10 jours pour l'annonce du handicap d'un enfant : ces durées légales s'appliquent.",
+        "Sans condition d'ancienneté ; sans perte de salaire ; assimilés à du travail effectif pour les congés payés."
+      ]
+    },
+    {
+      "id": "conges.2024",
+      "theme": "conges",
+      "effet": {
+        "debut": "2024-01-01",
+        "condition": "Convention du 7 février 2022, étendue, en vigueur au 1er janvier 2024."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000046314281",
+          "titre_texte": "Convention collective nationale de la métallurgie du 7 février 2022",
+          "article": "KALIARTI000046314586",
+          "num": "89.1"
+        },
+        {
+          "texte": "KALITEXT000046314281",
+          "titre_texte": "Convention collective nationale de la métallurgie du 7 février 2022",
+          "article": "KALIARTI000046314587",
+          "num": "89.2"
+        },
+        {
+          "texte": "KALITEXT000046314281",
+          "titre_texte": "Convention collective nationale de la métallurgie du 7 février 2022",
+          "article": "KALIARTI000046314576",
+          "num": "86"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "anciennete",
+            "libelle": "Congé supplémentaire",
+            "jours": 1,
+            "unite": "ouvrables",
+            "anciennete_min_annees": 2
+          },
+          {
+            "type": "age",
+            "libelle": "Congé supplémentaire (45 ans et plus)",
+            "jours": 2,
+            "unite": "ouvrables",
+            "anciennete_min_annees": 2
+          },
+          {
+            "type": "age",
+            "libelle": "Congé supplémentaire (plus de 55 ans)",
+            "jours": 3,
+            "unite": "ouvrables",
+            "anciennete_min_annees": 20
+          },
+          {
+            "type": "cadre",
+            "libelle": "Cadres dirigeants et salariés en forfait annuel (heures ou jours)",
+            "jours": 1,
+            "unite": "ouvrables",
+            "anciennete_min_annees": 1,
+            "condition": "En plus des jours ci-dessus"
+          },
+          {
+            "type": "autre",
+            "libelle": "Rappel pendant les congés payés",
+            "jours": 2,
+            "unite": "ouvrables",
+            "condition": "Frais remboursés sur justificatifs"
+          }
+        ]
+      },
+      "notes": [
+        "Droits appréciés à la fin de la période de référence, au prorata du congé légal acquis, arrondis au jour supérieur.",
+        "Ne s'appliquent pas si un accord d'entreprise prévoit des congés supplémentaires (art. L3141-10)."
+      ]
+    },
+    {
+      "id": "temps.2024",
+      "theme": "temps_travail",
+      "effet": {
+        "debut": "2024-01-01",
+        "condition": "Convention du 7 février 2022, en vigueur au 1er janvier 2024."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000046314281",
+          "titre_texte": "Convention collective nationale de la métallurgie du 7 février 2022",
+          "article": "KALIARTI000046314779",
+          "num": "117.1"
+        },
+        {
+          "texte": "KALITEXT000046314281",
+          "titre_texte": "Convention collective nationale de la métallurgie du 7 février 2022",
+          "article": "KALIARTI000046314782",
+          "num": "117.2"
+        },
+        {
+          "texte": "KALITEXT000046314281",
+          "titre_texte": "Convention collective nationale de la métallurgie du 7 février 2022",
+          "article": "KALIARTI000046314783",
+          "num": "117.3"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "temps_partiel_min",
+            "libelle": "Durée minimale du temps partiel",
+            "heures": 24,
+            "valeur": "24 h par semaine (7 h pour les formateurs)"
+          },
+          {
+            "type": "complementaires_limite",
+            "libelle": "Plafond des heures complémentaires",
+            "valeur": "1/5 de la durée du contrat"
+          },
+          {
+            "type": "complementaires_taux",
+            "libelle": "Majoration jusqu'à 1/10 du contrat",
+            "taux": 10
+          },
+          {
+            "type": "complementaires_taux",
+            "libelle": "Majoration de 1/10 à 1/5 du contrat",
+            "taux": 25
+          },
+          {
+            "type": "complements_heures",
+            "libelle": "Avenants de complément d'heures",
+            "valeur": "8 par an au plus (hors remplacement d'un salarié nommément désigné) ; heures au-delà majorées d'au moins 25 %"
+          }
+        ]
+      }
+    },
+    {
+      "id": "nuit.2024",
+      "theme": "nuit",
+      "effet": {
+        "debut": "2024-01-01",
+        "condition": "Convention du 7 février 2022, en vigueur au 1er janvier 2024."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000046314281",
+          "titre_texte": "Convention collective nationale de la métallurgie du 7 février 2022",
+          "article": "KALIARTI000046314754",
+          "num": "108"
+        },
+        {
+          "texte": "KALITEXT000046314281",
+          "titre_texte": "Convention collective nationale de la métallurgie du 7 février 2022",
+          "article": "KALIARTI000046314758",
+          "num": "110"
+        },
+        {
+          "texte": "KALITEXT000046314281",
+          "titre_texte": "Convention collective nationale de la métallurgie du 7 février 2022",
+          "article": "KALIARTI000046314759",
+          "num": "111"
+        },
+        {
+          "texte": "KALITEXT000046314281",
+          "titre_texte": "Convention collective nationale de la métallurgie du 7 février 2022",
+          "article": "KALIARTI000046314765",
+          "num": "112"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "plage",
+            "libelle": "Travail de nuit",
+            "valeur": "De 21 h à 6 h"
+          },
+          {
+            "type": "travailleur_nuit",
+            "libelle": "Travailleur de nuit",
+            "valeur": "3 heures au moins 2 fois par semaine, ou 320 heures sur 12 mois"
+          },
+          {
+            "type": "contrepartie_repos",
+            "libelle": "Réduction d'horaire",
+            "valeur": "20 minutes par semaine travaillée de nuit (jusqu'à 16 heures de repos par an)"
+          },
+          {
+            "type": "pause",
+            "libelle": "Pause",
+            "valeur": "20 minutes pour un poste de 6 heures ou plus"
+          },
+          {
+            "type": "garantie",
+            "libelle": "Transport et allaitement",
+            "valeur": "Moyen de transport assuré à la prise et à la fin de poste ; droit au poste de jour prolongé de 3 mois en cas d'allaitement"
+          }
+        ]
+      },
+      "notes": [
+        "Majoration salariale de nuit : voir le thème Majorations."
+      ]
+    },
+    {
+      "id": "anciennete-absences",
+      "theme": "anciennete_absences",
+      "effet": {
+        "debut": "2026-11-24",
+        "condition": "Date de relecture de la règle sur Légifrance ; la date d’effet du texte n’a pas été relevée."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-11-24",
+      "source": [
+        {
+          "texte": "KALITEXT000046314281",
+          "titre_texte": "Texte de base : Convention collective nationale de la métallurgie du 7 février 2022 - Étendue par arrêté du 14 décembre 2022 JORF 22 décembre 2022",
+          "article": "KALIARTI000046314519",
+          "num": "73"
+        },
+        {
+          "texte": "KALITEXT000046314281",
+          "titre_texte": "Texte de base : Convention collective nationale de la métallurgie du 7 février 2022 - Étendue par arrêté du 14 décembre 2022 JORF 22 décembre 2022",
+          "article": "KALIARTI000046314427",
+          "num": "3"
+        }
+      ],
+      "parametres": {
+        "pour": [
+          "indemnite_licenciement"
+        ],
+        "lignes": [
+          {
+            "absence": "maladie",
+            "prise_en_compte": "limitee",
+            "mode": "seuil",
+            "limite_jours": 366,
+            "article": "art. 73",
+            "condition": "Groupes d'emplois A à E"
+          },
+          {
+            "absence": "accident_trajet",
+            "prise_en_compte": "limitee",
+            "mode": "seuil",
+            "limite_jours": 366,
+            "article": "art. 73",
+            "condition": "Groupes d'emplois A à E"
+          },
+          {
+            "absence": "conge_parental_temps_plein",
+            "prise_en_compte": "limitee",
+            "mode": "seuil",
+            "limite_jours": 366,
+            "article": "art. 73",
+            "condition": "Groupes d'emplois A à E"
+          },
+          {
+            "absence": "conge_sans_solde",
+            "prise_en_compte": "limitee",
+            "mode": "seuil",
+            "limite_jours": 366,
+            "article": "art. 73",
+            "condition": "Groupes d'emplois A à E"
+          },
+          {
+            "absence": "conge_sabbatique",
+            "prise_en_compte": "limitee",
+            "mode": "seuil",
+            "limite_jours": 366,
+            "article": "art. 73",
+            "condition": "Groupes d'emplois A à E"
+          },
+          {
+            "absence": "creation_entreprise",
+            "prise_en_compte": "limitee",
+            "mode": "seuil",
+            "limite_jours": 366,
+            "article": "art. 73",
+            "condition": "Groupes d'emplois A à E"
+          },
+          {
+            "absence": "activite_partielle",
+            "prise_en_compte": "limitee",
+            "mode": "seuil",
+            "limite_jours": 366,
+            "article": "art. 73",
+            "condition": "Groupes d'emplois A à E"
+          },
+          {
+            "absence": "greve",
+            "prise_en_compte": "limitee",
+            "mode": "seuil",
+            "limite_jours": 366,
+            "article": "art. 73",
+            "condition": "Groupes d'emplois A à E"
+          },
+          {
+            "absence": "mise_a_pied",
+            "prise_en_compte": "limitee",
+            "mode": "seuil",
+            "limite_jours": 366,
+            "article": "art. 73",
+            "condition": "Groupes d'emplois A à E"
+          },
+          {
+            "absence": "toutes_suspensions",
+            "libelle": "Toutes les périodes de suspension du contrat",
+            "prise_en_compte": "totale",
+            "article": "art. 3 et 73",
+            "condition": "Groupes d'emplois F à I"
+          }
+        ]
+      },
+      "notes": [
+        "Art. 3 et 73 : toutes les périodes de suspension comptent. Pour l'indemnité de rupture des groupes A à E, une suspension d'une durée continue supérieure à un an ne compte pas (sauf congé financé par le CET) ; groupes F à I : toutes les suspensions comptent. Chaque ligne d'absence saisie est lue comme une période continue. Non modélisé : ancienneté majorée de 50 % pour les salariés en forfait jours (groupes A à E). (Relu sur Légifrance le 24/11/2026.)",
+        "Repris de l’outil de calcul d’indemnités de rupture (V4.10), qui applique cette règle à l’ancienneté de l’indemnité. Les absences non citées suivent le Code du travail."
+      ]
+    }
+  ],
+  "sans_disposition": {
+    "primes": "Aucune prime nationale hors prime d'ancienneté ; des primes peuvent exister dans les accords territoriaux.",
+    "feries": "Pas de jour férié chômé conventionnel au-delà de la loi relevé dans la convention nationale.",
+    "avantages": "Pas d'avantage en nature ou de pause rémunérée conventionnels relevés dans la convention nationale."
+  }
+}

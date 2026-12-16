@@ -1,0 +1,1550 @@
+{
+  "idcc": "2614",
+  "titre": "Convention collective nationale des employés, techniciens et agents de maîtrise des travaux publics du 12 juillet 2006",
+  "titre_court": "Travaux publics ETAM",
+  "mots_cles": [
+    "travaux publics",
+    "TP",
+    "ETAM",
+    "technicien TP",
+    "agent de maîtrise",
+    "conducteur de travaux",
+    "BTP",
+    "FNTP",
+    "FRTP"
+  ],
+  "kali": {
+    "cont": "KALICONT000018926209",
+    "piste": "2026-12-13"
+  },
+  "classifications": [
+    {
+      "id": "etam",
+      "libelle": "ETAM des travaux publics (niveaux A à H)",
+      "niveaux": [
+        {
+          "id": "A",
+          "libelle": "Niveau A",
+          "categorie": "employe",
+          "position": "A",
+          "alias_dsn": [
+            "\\bniv\\w*\\.?\\s*A\\b",
+            "^\\s*A\\s*$"
+          ]
+        },
+        {
+          "id": "B",
+          "libelle": "Niveau B",
+          "categorie": "employe",
+          "position": "B",
+          "alias_dsn": [
+            "\\bniv\\w*\\.?\\s*B\\b",
+            "^\\s*B\\s*$"
+          ]
+        },
+        {
+          "id": "C",
+          "libelle": "Niveau C",
+          "categorie": "employe",
+          "position": "C",
+          "alias_dsn": [
+            "\\bniv\\w*\\.?\\s*C\\b",
+            "^\\s*C\\s*$"
+          ]
+        },
+        {
+          "id": "D",
+          "libelle": "Niveau D",
+          "categorie": "employe",
+          "position": "D",
+          "alias_dsn": [
+            "\\bniv\\w*\\.?\\s*D\\b",
+            "^\\s*D\\s*$"
+          ]
+        },
+        {
+          "id": "E",
+          "libelle": "Niveau E",
+          "categorie": "technicien",
+          "position": "E",
+          "alias_dsn": [
+            "\\bniv\\w*\\.?\\s*E\\b",
+            "^\\s*E\\s*$"
+          ]
+        },
+        {
+          "id": "F",
+          "libelle": "Niveau F",
+          "categorie": "technicien",
+          "position": "F",
+          "alias_dsn": [
+            "\\bniv\\w*\\.?\\s*F\\b",
+            "^\\s*F\\s*$"
+          ]
+        },
+        {
+          "id": "G",
+          "libelle": "Niveau G",
+          "categorie": "technicien",
+          "position": "G",
+          "alias_dsn": [
+            "\\bniv\\w*\\.?\\s*G\\b",
+            "^\\s*G\\s*$"
+          ]
+        },
+        {
+          "id": "H",
+          "libelle": "Niveau H",
+          "categorie": "technicien",
+          "position": "H",
+          "alias_dsn": [
+            "\\bniv\\w*\\.?\\s*H\\b",
+            "^\\s*H\\s*$"
+          ]
+        }
+      ]
+    }
+  ],
+  "regles": [
+    {
+      "id": "minima.ara.2024",
+      "theme": "minima",
+      "effet": {
+        "debut": "2024-03-31",
+        "condition": "Lendemain de la publication de l'arrêté d'extension (JO du 30 mars 2024)."
+      },
+      "champ": {
+        "territoire": "Auvergne-Rhône-Alpes"
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000049271386",
+          "titre_texte": "Auvergne-Rhône-Alpes Accord du 15 décembre 2023 relatif aux salaires minima hiérarchiques pour 2024",
+          "article": "KALIARTI000049271390",
+          "num": "1er",
+          "extension": "2024-03-30"
+        }
+      ],
+      "parametres": {
+        "unite": "annuel",
+        "valeurs": [
+          {
+            "niveau": "A",
+            "montant": 23211.0
+          },
+          {
+            "niveau": "B",
+            "montant": 24700.0
+          },
+          {
+            "niveau": "C",
+            "montant": 26443.0
+          },
+          {
+            "niveau": "D",
+            "montant": 28685.0
+          },
+          {
+            "niveau": "E",
+            "montant": 32147.0
+          },
+          {
+            "niveau": "F",
+            "montant": 35738.0
+          },
+          {
+            "niveau": "G",
+            "montant": 38511.0
+          },
+          {
+            "niveau": "H",
+            "montant": 39678.0
+          }
+        ]
+      },
+      "notes": [
+        "Dernier accord régional Auvergne-Rhône-Alpes publié dans KALI au 13/12/2026 (grille 2024). Les grilles 2025 et 2026 éventuelles n'y figurent pas : à vérifier auprès de la FRTP.",
+        "Base 35 heures hebdomadaires ou en moyenne sur l'année."
+      ]
+    },
+    {
+      "id": "minima.ara.2024.forfait_jours",
+      "theme": "minima",
+      "effet": {
+        "debut": "2024-03-31",
+        "condition": "Lendemain de la publication de l'arrêté d'extension (JO du 30 mars 2024)."
+      },
+      "champ": {
+        "niveaux": [
+          "F",
+          "G",
+          "H"
+        ],
+        "territoire": "Auvergne-Rhône-Alpes",
+        "activite": "ETAM en convention de forfait annuel en jours"
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000049271386",
+          "titre_texte": "Auvergne-Rhône-Alpes Accord du 15 décembre 2023 relatif aux salaires minima hiérarchiques pour 2024",
+          "article": "KALIARTI000049271391",
+          "num": "2",
+          "extension": "2024-03-30"
+        }
+      ],
+      "parametres": {
+        "unite": "annuel",
+        "valeurs": [
+          {
+            "niveau": "F",
+            "montant": 41099.0
+          },
+          {
+            "niveau": "G",
+            "montant": 44287.0
+          },
+          {
+            "niveau": "H",
+            "montant": 45630.0
+          }
+        ]
+      },
+      "notes": [
+        "Dernier accord régional Auvergne-Rhône-Alpes publié dans KALI au 13/12/2026 (grille 2024). Les grilles 2025 et 2026 éventuelles n'y figurent pas : à vérifier auprès de la FRTP."
+      ]
+    },
+    {
+      "id": "essai.2010",
+      "theme": "periode_essai",
+      "effet": {
+        "debut": "2010-10-05",
+        "debut_estime": true,
+        "condition": "Accord du 5 octobre 2010 relatif aux périodes d'essai (étendu)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000018926214",
+          "titre_texte": "Convention collective nationale des employés, techniciens et agents de maîtrise des travaux publics du 12 juillet 2006",
+          "article": "KALIARTI000018926256",
+          "num": "2.3"
+        }
+      ],
+      "parametres": {
+        "conclu_le": "2010-10-05",
+        "lignes": [
+          {
+            "categories": [
+              "employe"
+            ],
+            "duree": 2,
+            "unite": "mois",
+            "renouvellement": 2
+          },
+          {
+            "categories": [
+              "technicien",
+              "agent_maitrise"
+            ],
+            "duree": 3,
+            "unite": "mois",
+            "renouvellement": 3
+          }
+        ]
+      },
+      "notes": [
+        "Renouvellement une fois, avec un délai de prévenance de 8 jours calendaires ; total maximum 4 mois (employés) et 6 mois (TAM).",
+        "Accord conclu après le 26/06/2008 : ces durées s'appliquent (art. L1221-22)."
+      ]
+    },
+    {
+      "id": "preavis.2006",
+      "theme": "preavis",
+      "effet": {
+        "debut": "2006-07-12",
+        "condition": "Convention du 12 juillet 2006 (étendue)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000018926214",
+          "titre_texte": "Convention collective nationale des employés, techniciens et agents de maîtrise des travaux publics du 12 juillet 2006",
+          "article": "KALIARTI000018926304",
+          "num": "8.1"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "motif": "tous",
+            "duree": 1,
+            "unite": "mois"
+          },
+          {
+            "motif": "tous",
+            "anciennete_min_annees": 2,
+            "duree": 2,
+            "unite": "mois"
+          }
+        ]
+      },
+      "notes": [
+        "Licenciement : 3 mois pour 15 ans d'ancienneté et plus de 55 ans à l'expiration du préavis.",
+        "Démission : mêmes durées, sauf accord pour une durée inférieure."
+      ]
+    },
+    {
+      "id": "maladie.2006",
+      "theme": "maladie",
+      "effet": {
+        "debut": "2006-07-12",
+        "condition": "Convention du 12 juillet 2006 (étendue)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-15",
+      "source": [
+        {
+          "texte": "KALITEXT000018926214",
+          "titre_texte": "Convention collective nationale des employés, techniciens et agents de maîtrise des travaux publics du 12 juillet 2006",
+          "article": "KALIARTI000018926294",
+          "num": "6.5"
+        },
+        {
+          "texte": "KALITEXT000018926214",
+          "titre_texte": "Convention collective nationale des employés, techniciens et agents de maîtrise des travaux publics du 12 juillet 2006",
+          "article": "KALIARTI000018926293",
+          "num": "6.4"
+        }
+      ],
+      "parametres": {
+        "origine": "non_professionnelle",
+        "carence_jours": 0,
+        "anciennete_min_mois": 12,
+        "deduction_ij": "brutes",
+        "paliers": [
+          {
+            "anciennete_min_annees": 1,
+            "periodes": [
+              {
+                "jours": 90,
+                "taux": 100
+              }
+            ]
+          }
+        ],
+        "assiette": "non_precise",
+        "plafond_net": true,
+        "salaire_reference": "appointements mensuels, sans dépasser la rémunération nette qui aurait été perçue",
+        "decompte": "année civile",
+        "citations": [
+          {
+            "sujet": "reference",
+            "extrait": "l'employeur maintiendra à l'ETAM ses appointements mensuels, dans les conditions prévues à l'article 6.4",
+            "num": "6.5",
+            "article": "KALIARTI000018926294"
+          },
+          {
+            "sujet": "plafond",
+            "extrait": "ne pourra avoir pour effet d'excéder la rémunération nette qui aurait été perçue par l'ETAM s'il avait travaillé",
+            "num": "6.4",
+            "article": "KALIARTI000018926293"
+          },
+          {
+            "sujet": "decompte",
+            "extrait": "Si l'ETAM est indisponible à plusieurs reprises, pour maladie ou accident pendant la même année civile, il ne peut exiger que le total du temps rémunéré à plein tarif excède la durée prévue",
+            "num": "6.5",
+            "article": "KALIARTI000018926294"
+          }
+        ]
+      },
+      "notes": [
+        "Condition : 1 an de présence dans l'entreprise ou 5 ans de service dans le BTP. À partir du 91e jour, relais du régime de prévoyance des ETAM.",
+        "Durée maximale à plein tarif sur l'année civile, toutes absences confondues : 90 jours.",
+        "Exclus : accidents de sport entraînant plus d'un mois d'arrêt."
+      ]
+    },
+    {
+      "id": "maladie.at.2006",
+      "theme": "maladie",
+      "effet": {
+        "debut": "2006-07-12",
+        "condition": "Convention du 12 juillet 2006 (étendue)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-15",
+      "source": [
+        {
+          "texte": "KALITEXT000018926214",
+          "titre_texte": "Convention collective nationale des employés, techniciens et agents de maîtrise des travaux publics du 12 juillet 2006",
+          "article": "KALIARTI000018926294",
+          "num": "6.5"
+        },
+        {
+          "texte": "KALITEXT000018926214",
+          "titre_texte": "Convention collective nationale des employés, techniciens et agents de maîtrise des travaux publics du 12 juillet 2006",
+          "article": "KALIARTI000018926293",
+          "num": "6.4"
+        }
+      ],
+      "parametres": {
+        "origine": "professionnelle",
+        "carence_jours": 0,
+        "anciennete_min_mois": 0,
+        "deduction_ij": "brutes",
+        "paliers": [
+          {
+            "anciennete_min_annees": 0,
+            "periodes": [
+              {
+                "jours": 90,
+                "taux": 100
+              }
+            ]
+          }
+        ],
+        "assiette": "non_precise",
+        "plafond_net": true,
+        "salaire_reference": "appointements mensuels, sans dépasser la rémunération nette qui aurait été perçue",
+        "decompte": "année civile",
+        "citations": [
+          {
+            "sujet": "reference",
+            "extrait": "l'employeur maintiendra à l'ETAM ses appointements mensuels, dans les conditions prévues à l'article 6.4",
+            "num": "6.5",
+            "article": "KALIARTI000018926294"
+          },
+          {
+            "sujet": "plafond",
+            "extrait": "ne pourra avoir pour effet d'excéder la rémunération nette qui aurait été perçue par l'ETAM s'il avait travaillé",
+            "num": "6.4",
+            "article": "KALIARTI000018926293"
+          },
+          {
+            "sujet": "decompte",
+            "extrait": "Si l'ETAM est indisponible à plusieurs reprises, pour maladie ou accident pendant la même année civile, il ne peut exiger que le total du temps rémunéré à plein tarif excède la durée prévue",
+            "num": "6.5",
+            "article": "KALIARTI000018926294"
+          }
+        ]
+      },
+      "notes": [
+        "Sans condition d'ancienneté."
+      ]
+    },
+    {
+      "id": "majorations.2006",
+      "theme": "majorations",
+      "effet": {
+        "debut": "2007-06-30",
+        "debut_estime": true,
+        "condition": "Arrêté d'extension du 15 juin 2007."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000018926214",
+          "titre_texte": "Convention collective nationale des employés, techniciens et agents de maîtrise des travaux publics du 12 juillet 2006",
+          "article": "KALIARTI000018926395",
+          "num": "4.2.10"
+        },
+        {
+          "texte": "KALITEXT000018926214",
+          "titre_texte": "Convention collective nationale des employés, techniciens et agents de maîtrise des travaux publics du 12 juillet 2006",
+          "article": "KALIARTI000018926369",
+          "num": "4.1.2"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "heures_supplementaires",
+            "de_heure": 36,
+            "a_heure": 43,
+            "taux": 25,
+            "unite": "pourcent"
+          },
+          {
+            "type": "heures_supplementaires",
+            "de_heure": 44,
+            "taux": 50,
+            "unite": "pourcent"
+          },
+          {
+            "type": "nuit",
+            "taux": 100,
+            "unite": "pourcent",
+            "libelle": "Travail exceptionnel de nuit (20 h - 6 h)"
+          },
+          {
+            "type": "dimanche",
+            "taux": 100,
+            "unite": "pourcent",
+            "libelle": "Travail exceptionnel"
+          },
+          {
+            "type": "jour_ferie",
+            "taux": 100,
+            "unite": "pourcent",
+            "libelle": "Travail exceptionnel"
+          }
+        ]
+      },
+      "notes": [
+        "Heures supplémentaires : taux légaux (renvoi à la loi).",
+        "Les majorations de 100 % (travail exceptionnel) ne se cumulent pas avec celles des heures supplémentaires : seul le taux le plus élevé s'applique.",
+        "Travailleurs de nuit habituels (art. 4.2.11) : compensation financière fixée par l'entreprise et repos de 1 ou 2 jours selon les heures de nuit."
+      ]
+    },
+    {
+      "id": "primes.vacances",
+      "theme": "primes",
+      "effet": {
+        "debut": "2006-07-12",
+        "condition": "Convention du 12 juillet 2006 (étendue)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000018926214",
+          "titre_texte": "Convention collective nationale des employés, techniciens et agents de maîtrise des travaux publics du 12 juillet 2006",
+          "article": "KALIARTI000018926273",
+          "num": "5.1.2"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "vacances",
+            "libelle": "Prime de vacances",
+            "taux": 30,
+            "assiette": "Indemnité de congé correspondant à 24 jours ouvrables",
+            "periodicite": "annuelle",
+            "versement": "Avec l'indemnité de congé (caisse de congés payés BTP)"
+          }
+        ]
+      },
+      "notes": [
+        "Condition : 6 mois de présence dans une ou plusieurs entreprises du BTP."
+      ]
+    },
+    {
+      "id": "deplacements.ain.2024",
+      "theme": "deplacements",
+      "effet": {
+        "debut": "2024-03-31",
+        "condition": "Lendemain de la publication de l'arrêté d'extension (JO du 30 mars 2024)."
+      },
+      "champ": {
+        "territoire": "Ain",
+        "activite": "ETAM non sédentaires"
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000049271253",
+          "titre_texte": "Rhône-Alpes Accord du 15 décembre 2023 relatif au barème des indemnités de petits déplacements pour 2024",
+          "article": "KALIARTI000049271256",
+          "num": "1er",
+          "extension": "2024-03-30"
+        },
+        {
+          "texte": "KALITEXT000018926214",
+          "titre_texte": "Convention collective nationale des employés, techniciens et agents de maîtrise des travaux publics du 12 juillet 2006",
+          "article": "KALIARTI000018926420",
+          "num": "7.1.9"
+        }
+      ],
+      "parametres": {
+        "zones": [
+          {
+            "zone": "1A",
+            "km_min": 0,
+            "km_max": 4,
+            "trajet": 0.57,
+            "transport": 0.86
+          },
+          {
+            "zone": "1B",
+            "km_min": 4,
+            "km_max": 10,
+            "trajet": 1.35,
+            "transport": 3.0
+          },
+          {
+            "zone": "2",
+            "km_min": 10,
+            "km_max": 20,
+            "trajet": 2.66,
+            "transport": 6.42
+          },
+          {
+            "zone": "3",
+            "km_min": 20,
+            "km_max": 30,
+            "trajet": 4.04,
+            "transport": 10.53
+          },
+          {
+            "zone": "4",
+            "km_min": 30,
+            "km_max": 40,
+            "trajet": 5.34,
+            "transport": 14.81
+          },
+          {
+            "zone": "5",
+            "km_min": 40,
+            "km_max": 50,
+            "trajet": 6.86,
+            "transport": 19.03
+          }
+        ],
+        "repas": 13.2,
+        "mesure": "zones concentriques autour du point de départ (siège, agence ou bureau)"
+      },
+      "notes": [
+        "Transport et trajet majorés de 25 % en zone de montagne.",
+        "Barème des ouvriers des travaux publics (2024, dernier publié dans KALI), applicable aux ETAM non sédentaires par l'article 7.1.9. Non cumulable avec le grand déplacement."
+      ]
+    },
+    {
+      "id": "deplacements.drome_ardeche.2024",
+      "theme": "deplacements",
+      "effet": {
+        "debut": "2024-03-31",
+        "condition": "Lendemain de la publication de l'arrêté d'extension (JO du 30 mars 2024)."
+      },
+      "champ": {
+        "territoire": "Drôme, Ardèche",
+        "activite": "ETAM non sédentaires"
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000049271253",
+          "titre_texte": "Rhône-Alpes Accord du 15 décembre 2023 relatif au barème des indemnités de petits déplacements pour 2024",
+          "article": "KALIARTI000049271256",
+          "num": "1er",
+          "extension": "2024-03-30"
+        },
+        {
+          "texte": "KALITEXT000018926214",
+          "titre_texte": "Convention collective nationale des employés, techniciens et agents de maîtrise des travaux publics du 12 juillet 2006",
+          "article": "KALIARTI000018926420",
+          "num": "7.1.9"
+        }
+      ],
+      "parametres": {
+        "zones": [
+          {
+            "zone": "1A",
+            "km_min": 0,
+            "km_max": 5,
+            "trajet": 0.78,
+            "transport": 1.88
+          },
+          {
+            "zone": "1B",
+            "km_min": 5,
+            "km_max": 10,
+            "trajet": 1.4,
+            "transport": 3.2
+          },
+          {
+            "zone": "2",
+            "km_min": 10,
+            "km_max": 20,
+            "trajet": 3.06,
+            "transport": 6.36
+          },
+          {
+            "zone": "3",
+            "km_min": 20,
+            "km_max": 30,
+            "trajet": 4.46,
+            "transport": 10.18
+          },
+          {
+            "zone": "4",
+            "km_min": 30,
+            "km_max": 40,
+            "trajet": 6.07,
+            "transport": 14.3
+          },
+          {
+            "zone": "5",
+            "km_min": 40,
+            "km_max": 50,
+            "trajet": 7.44,
+            "transport": 18.22
+          }
+        ],
+        "repas": 13.2,
+        "mesure": "zones concentriques autour du point de départ (siège, agence ou bureau)"
+      },
+      "notes": [
+        "Barème des ouvriers des travaux publics (2024, dernier publié dans KALI), applicable aux ETAM non sédentaires par l'article 7.1.9. Non cumulable avec le grand déplacement."
+      ]
+    },
+    {
+      "id": "deplacements.isere.2024",
+      "theme": "deplacements",
+      "effet": {
+        "debut": "2024-03-31",
+        "condition": "Lendemain de la publication de l'arrêté d'extension (JO du 30 mars 2024)."
+      },
+      "champ": {
+        "territoire": "Isère",
+        "activite": "ETAM non sédentaires"
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000049271253",
+          "titre_texte": "Rhône-Alpes Accord du 15 décembre 2023 relatif au barème des indemnités de petits déplacements pour 2024",
+          "article": "KALIARTI000049271256",
+          "num": "1er",
+          "extension": "2024-03-30"
+        },
+        {
+          "texte": "KALITEXT000018926214",
+          "titre_texte": "Convention collective nationale des employés, techniciens et agents de maîtrise des travaux publics du 12 juillet 2006",
+          "article": "KALIARTI000018926420",
+          "num": "7.1.9"
+        }
+      ],
+      "parametres": {
+        "zones": [
+          {
+            "zone": "1A",
+            "km_min": 0,
+            "km_max": 5,
+            "trajet": 0.69,
+            "transport": 1.16
+          },
+          {
+            "zone": "1B",
+            "km_min": 5,
+            "km_max": 10,
+            "trajet": 1.97,
+            "transport": 3.5
+          },
+          {
+            "zone": "2",
+            "km_min": 10,
+            "km_max": 20,
+            "trajet": 3.81,
+            "transport": 6.87
+          },
+          {
+            "zone": "3",
+            "km_min": 20,
+            "km_max": 30,
+            "trajet": 5.89,
+            "transport": 11.23
+          },
+          {
+            "zone": "4",
+            "km_min": 30,
+            "km_max": 40,
+            "trajet": 7.97,
+            "transport": 15.55
+          },
+          {
+            "zone": "5",
+            "km_min": 40,
+            "km_max": 50,
+            "trajet": 9.93,
+            "transport": 19.62
+          }
+        ],
+        "repas": 13.2,
+        "mesure": "zones concentriques autour du point de départ (siège, agence ou bureau)"
+      },
+      "notes": [
+        "Repas de nuit : 13,97 €. Clause « panier » propre à l'Isère maintenue.",
+        "Barème des ouvriers des travaux publics (2024, dernier publié dans KALI), applicable aux ETAM non sédentaires par l'article 7.1.9. Non cumulable avec le grand déplacement."
+      ]
+    },
+    {
+      "id": "deplacements.loire.2024",
+      "theme": "deplacements",
+      "effet": {
+        "debut": "2024-03-31",
+        "condition": "Lendemain de la publication de l'arrêté d'extension (JO du 30 mars 2024)."
+      },
+      "champ": {
+        "territoire": "Loire",
+        "activite": "ETAM non sédentaires"
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000049271253",
+          "titre_texte": "Rhône-Alpes Accord du 15 décembre 2023 relatif au barème des indemnités de petits déplacements pour 2024",
+          "article": "KALIARTI000049271256",
+          "num": "1er",
+          "extension": "2024-03-30"
+        },
+        {
+          "texte": "KALITEXT000018926214",
+          "titre_texte": "Convention collective nationale des employés, techniciens et agents de maîtrise des travaux publics du 12 juillet 2006",
+          "article": "KALIARTI000018926420",
+          "num": "7.1.9"
+        }
+      ],
+      "parametres": {
+        "zones": [
+          {
+            "zone": "1",
+            "km_min": 0,
+            "km_max": 10,
+            "trajet": 1.62,
+            "transport": 3.34
+          },
+          {
+            "zone": "2",
+            "km_min": 10,
+            "km_max": 20,
+            "trajet": 3.33,
+            "transport": 6.8
+          },
+          {
+            "zone": "3",
+            "km_min": 20,
+            "km_max": 30,
+            "trajet": 4.95,
+            "transport": 11.05
+          },
+          {
+            "zone": "4",
+            "km_min": 30,
+            "km_max": 40,
+            "trajet": 6.7,
+            "transport": 15.51
+          },
+          {
+            "zone": "5",
+            "km_min": 40,
+            "km_max": 50,
+            "trajet": 8.64,
+            "transport": 20.2
+          }
+        ],
+        "repas": 13.2,
+        "mesure": "zones concentriques autour du point de départ (siège, agence ou bureau)"
+      },
+      "notes": [
+        "Limites des zones non rappelées par l'accord : lecture 0-10, 10-20… km.",
+        "Barème des ouvriers des travaux publics (2024, dernier publié dans KALI), applicable aux ETAM non sédentaires par l'article 7.1.9. Non cumulable avec le grand déplacement."
+      ]
+    },
+    {
+      "id": "deplacements.rhone_entreprises_situees_hors.2024",
+      "theme": "deplacements",
+      "effet": {
+        "debut": "2024-03-31",
+        "condition": "Lendemain de la publication de l'arrêté d'extension (JO du 30 mars 2024)."
+      },
+      "champ": {
+        "territoire": "Rhône (entreprises situées hors de la métropole de Lyon)",
+        "activite": "ETAM non sédentaires"
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000049271253",
+          "titre_texte": "Rhône-Alpes Accord du 15 décembre 2023 relatif au barème des indemnités de petits déplacements pour 2024",
+          "article": "KALIARTI000049271256",
+          "num": "1er",
+          "extension": "2024-03-30"
+        },
+        {
+          "texte": "KALITEXT000018926214",
+          "titre_texte": "Convention collective nationale des employés, techniciens et agents de maîtrise des travaux publics du 12 juillet 2006",
+          "article": "KALIARTI000018926420",
+          "num": "7.1.9"
+        }
+      ],
+      "parametres": {
+        "zones": [
+          {
+            "zone": "1A",
+            "km_min": 0,
+            "km_max": 4,
+            "trajet": 1.06,
+            "transport": 3.71
+          },
+          {
+            "zone": "1B",
+            "km_min": 4,
+            "km_max": 10,
+            "trajet": 1.78,
+            "transport": 4.65
+          },
+          {
+            "zone": "2",
+            "km_min": 10,
+            "km_max": 20,
+            "trajet": 3.3,
+            "transport": 8.91
+          },
+          {
+            "zone": "3",
+            "km_min": 20,
+            "km_max": 30,
+            "trajet": 4.76,
+            "transport": 13.84
+          },
+          {
+            "zone": "4",
+            "km_min": 30,
+            "km_max": 40,
+            "trajet": 6.22,
+            "transport": 19.18
+          },
+          {
+            "zone": "5",
+            "km_min": 40,
+            "km_max": 50,
+            "trajet": 7.58,
+            "transport": 24.21
+          }
+        ],
+        "repas": 13.2,
+        "mesure": "zones concentriques autour du point de départ (siège, agence ou bureau)"
+      },
+      "notes": [
+        "Barème des ouvriers des travaux publics (2024, dernier publié dans KALI), applicable aux ETAM non sédentaires par l'article 7.1.9. Non cumulable avec le grand déplacement."
+      ]
+    },
+    {
+      "id": "deplacements.rhone_entreprises_situees_dans.2024",
+      "theme": "deplacements",
+      "effet": {
+        "debut": "2024-03-31",
+        "condition": "Lendemain de la publication de l'arrêté d'extension (JO du 30 mars 2024)."
+      },
+      "champ": {
+        "territoire": "Rhône (entreprises situées dans la métropole de Lyon)",
+        "activite": "ETAM non sédentaires"
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000049271253",
+          "titre_texte": "Rhône-Alpes Accord du 15 décembre 2023 relatif au barème des indemnités de petits déplacements pour 2024",
+          "article": "KALIARTI000049271256",
+          "num": "1er",
+          "extension": "2024-03-30"
+        },
+        {
+          "texte": "KALITEXT000018926214",
+          "titre_texte": "Convention collective nationale des employés, techniciens et agents de maîtrise des travaux publics du 12 juillet 2006",
+          "article": "KALIARTI000018926420",
+          "num": "7.1.9"
+        }
+      ],
+      "parametres": {
+        "zones": [
+          {
+            "zone": "1",
+            "km_min": 0,
+            "km_max": 10,
+            "trajet": 1.78,
+            "transport": 4.65
+          },
+          {
+            "zone": "2",
+            "km_min": 10,
+            "km_max": 20,
+            "trajet": 3.3,
+            "transport": 8.91
+          },
+          {
+            "zone": "3",
+            "km_min": 20,
+            "km_max": 30,
+            "trajet": 4.76,
+            "transport": 13.84
+          },
+          {
+            "zone": "4",
+            "km_min": 30,
+            "km_max": 40,
+            "trajet": 6.22,
+            "transport": 19.18
+          },
+          {
+            "zone": "5",
+            "km_min": 40,
+            "km_max": 50,
+            "trajet": 7.58,
+            "transport": 24.21
+          }
+        ],
+        "repas": 13.2,
+        "mesure": "zones concentriques autour du point de départ (siège, agence ou bureau)"
+      },
+      "notes": [
+        "Siège, agence ou bureau dans la métropole de Lyon : zone 1 de 0 à 10 km ; zones suivantes lues comme celles du Rhône.",
+        "Barème des ouvriers des travaux publics (2024, dernier publié dans KALI), applicable aux ETAM non sédentaires par l'article 7.1.9. Non cumulable avec le grand déplacement."
+      ]
+    },
+    {
+      "id": "deplacements.savoie.2024",
+      "theme": "deplacements",
+      "effet": {
+        "debut": "2024-03-31",
+        "condition": "Lendemain de la publication de l'arrêté d'extension (JO du 30 mars 2024)."
+      },
+      "champ": {
+        "territoire": "Savoie",
+        "activite": "ETAM non sédentaires"
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000049271253",
+          "titre_texte": "Rhône-Alpes Accord du 15 décembre 2023 relatif au barème des indemnités de petits déplacements pour 2024",
+          "article": "KALIARTI000049271256",
+          "num": "1er",
+          "extension": "2024-03-30"
+        },
+        {
+          "texte": "KALITEXT000018926214",
+          "titre_texte": "Convention collective nationale des employés, techniciens et agents de maîtrise des travaux publics du 12 juillet 2006",
+          "article": "KALIARTI000018926420",
+          "num": "7.1.9"
+        }
+      ],
+      "parametres": {
+        "zones": [
+          {
+            "zone": "1",
+            "km_min": 0,
+            "km_max": 10,
+            "trajet": 2.17,
+            "transport": 4.79
+          },
+          {
+            "zone": "2",
+            "km_min": 10,
+            "km_max": 20,
+            "trajet": 4.22,
+            "transport": 9.57
+          },
+          {
+            "zone": "3",
+            "km_min": 20,
+            "km_max": 30,
+            "trajet": 6.51,
+            "transport": 14.36
+          },
+          {
+            "zone": "4",
+            "km_min": 30,
+            "km_max": 40,
+            "trajet": 8.45,
+            "transport": 19.14
+          },
+          {
+            "zone": "5",
+            "km_min": 40,
+            "km_max": 50,
+            "trajet": 10.62,
+            "transport": 23.93
+          }
+        ],
+        "repas": 13.2,
+        "mesure": "zones concentriques autour du point de départ (siège, agence ou bureau)"
+      },
+      "notes": [
+        "Clause « zone montagne » de Savoie maintenue.",
+        "Barème des ouvriers des travaux publics (2024, dernier publié dans KALI), applicable aux ETAM non sédentaires par l'article 7.1.9. Non cumulable avec le grand déplacement."
+      ]
+    },
+    {
+      "id": "deplacements.haute_savoie.2024",
+      "theme": "deplacements",
+      "effet": {
+        "debut": "2024-03-31",
+        "condition": "Lendemain de la publication de l'arrêté d'extension (JO du 30 mars 2024)."
+      },
+      "champ": {
+        "territoire": "Haute-Savoie",
+        "activite": "ETAM non sédentaires"
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000049271253",
+          "titre_texte": "Rhône-Alpes Accord du 15 décembre 2023 relatif au barème des indemnités de petits déplacements pour 2024",
+          "article": "KALIARTI000049271256",
+          "num": "1er",
+          "extension": "2024-03-30"
+        },
+        {
+          "texte": "KALITEXT000018926214",
+          "titre_texte": "Convention collective nationale des employés, techniciens et agents de maîtrise des travaux publics du 12 juillet 2006",
+          "article": "KALIARTI000018926420",
+          "num": "7.1.9"
+        }
+      ],
+      "parametres": {
+        "zones": [
+          {
+            "zone": "1A",
+            "km_min": 0,
+            "km_max": 5,
+            "trajet": 0.95,
+            "transport": 1.93
+          },
+          {
+            "zone": "1B",
+            "km_min": 5,
+            "km_max": 10,
+            "trajet": 1.58,
+            "transport": 2.87
+          },
+          {
+            "zone": "2",
+            "km_min": 10,
+            "km_max": 20,
+            "trajet": 3.13,
+            "transport": 6.67
+          },
+          {
+            "zone": "3",
+            "km_min": 20,
+            "km_max": 30,
+            "trajet": 4.61,
+            "transport": 10.51
+          },
+          {
+            "zone": "4",
+            "km_min": 30,
+            "km_max": 40,
+            "trajet": 5.98,
+            "transport": 14.56
+          },
+          {
+            "zone": "5",
+            "km_min": 40,
+            "km_max": 50,
+            "trajet": 7.65,
+            "transport": 18.44
+          }
+        ],
+        "repas": 13.2,
+        "mesure": "zones concentriques autour du point de départ (siège, agence ou bureau)"
+      },
+      "notes": [
+        "Limites des zones 1A/1B non rappelées : lecture 0-5 / 5-10 km.",
+        "Barème des ouvriers des travaux publics (2024, dernier publié dans KALI), applicable aux ETAM non sédentaires par l'article 7.1.9. Non cumulable avec le grand déplacement."
+      ]
+    },
+    {
+      "id": "deplacements.allier_cantal_haute_loire_puy.2024",
+      "theme": "deplacements",
+      "effet": {
+        "debut": "2024-03-31",
+        "condition": "Lendemain de la publication de l'arrêté d'extension (JO du 30 mars 2024)."
+      },
+      "champ": {
+        "territoire": "Allier, Cantal, Haute-Loire, Puy-de-Dôme",
+        "activite": "ETAM non sédentaires"
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000049271266",
+          "titre_texte": "Auvergne Accord du 15 décembre 2023 relatif au barème des indemnités de petits déplacements pour 2024",
+          "article": "KALIARTI000049271269",
+          "num": "1er",
+          "extension": "2024-03-30"
+        },
+        {
+          "texte": "KALITEXT000018926214",
+          "titre_texte": "Convention collective nationale des employés, techniciens et agents de maîtrise des travaux publics du 12 juillet 2006",
+          "article": "KALIARTI000018926420",
+          "num": "7.1.9"
+        }
+      ],
+      "parametres": {
+        "zones": [
+          {
+            "zone": "1A",
+            "km_min": 0,
+            "km_max": 5,
+            "trajet": 0.92,
+            "transport": 0.93
+          },
+          {
+            "zone": "1B",
+            "km_min": 5,
+            "km_max": 10,
+            "trajet": 2.04,
+            "transport": 2.78
+          },
+          {
+            "zone": "2",
+            "km_min": 10,
+            "km_max": 20,
+            "trajet": 3.32,
+            "transport": 5.59
+          },
+          {
+            "zone": "3",
+            "km_min": 20,
+            "km_max": 30,
+            "trajet": 5.1,
+            "transport": 9.3
+          },
+          {
+            "zone": "4",
+            "km_min": 30,
+            "km_max": 40,
+            "trajet": 6.78,
+            "transport": 13.0
+          },
+          {
+            "zone": "5",
+            "km_min": 40,
+            "km_max": 50,
+            "trajet": 8.6,
+            "transport": 16.75
+          }
+        ],
+        "repas": 13.2,
+        "mesure": "zones concentriques autour du point de départ (siège, agence ou bureau)"
+      },
+      "notes": [
+        "Ancienne région Auvergne.",
+        "Barème des ouvriers des travaux publics (2024, dernier publié dans KALI), applicable aux ETAM non sédentaires par l'article 7.1.9. Non cumulable avec le grand déplacement."
+      ]
+    },
+    {
+      "id": "absences.conv",
+      "theme": "absences",
+      "effet": {
+        "debut": "2006-07-12",
+        "debut_estime": true,
+        "condition": "Convention étendue."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000018926214",
+          "titre_texte": "Convention collective nationale des employés, techniciens et agents de maîtrise des travaux publics du 12 juillet 2006",
+          "article": "KALIARTI000018926282",
+          "num": "5.2"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "evenement": "mariage_pacs",
+            "libelle": "Mariage",
+            "jours": 4,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "autre",
+            "libelle": "PACS (3 jours, inférieur au légal de 4 jours)",
+            "jours": 3,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "mariage_enfant",
+            "libelle": "Mariage d'un enfant",
+            "jours": 1,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_conjoint",
+            "libelle": "Obsèques du conjoint marié ou pacsé",
+            "jours": 3,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_enfant",
+            "libelle": "Obsèques d'un enfant",
+            "jours": 3,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_parent",
+            "libelle": "Obsèques du père, de la mère",
+            "jours": 3,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_beau_parent",
+            "libelle": "Obsèques d'un beau-parent",
+            "jours": 1,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_frere_soeur",
+            "libelle": "Obsèques d'un frère, d'une sœur",
+            "jours": 1,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_grand_parent",
+            "libelle": "Obsèques d'un grand-parent",
+            "jours": 1,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_petit_enfant",
+            "libelle": "Obsèques d'un petit-enfant",
+            "jours": 1,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_autre",
+            "libelle": "Obsèques d'un beau-frère, d'une belle-sœur",
+            "jours": 1,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "naissance",
+            "libelle": "Naissance",
+            "jours": 3,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "adoption",
+            "libelle": "Arrivée d'un enfant en vue d'adoption",
+            "jours": 3,
+            "unite": "ouvrables"
+          }
+        ]
+      },
+      "notes": [
+        "Décès d'un enfant (12 ou 14 jours), des beaux-parents, frères et sœurs (3 jours), PACS (4 jours) et annonce du handicap d'un enfant (10 jours) : les minima légaux, plus élevés, s'appliquent.",
+        "Absences non imputables sur les congés et sans perte de salaire."
+      ]
+    },
+    {
+      "id": "feries.conv",
+      "theme": "feries",
+      "effet": {
+        "debut": "2006-07-12",
+        "debut_estime": true,
+        "condition": "Convention étendue."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000018926214",
+          "titre_texte": "Convention collective nationale des employés, techniciens et agents de maîtrise des travaux publics du 12 juillet 2006",
+          "article": "KALIARTI000018926284",
+          "num": "5.3"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "maintien_salaire",
+            "libelle": "Jours fériés légaux",
+            "valeur": "Indemnisés dans les conditions légales ; leur chômage ne peut pas être récupéré"
+          }
+        ]
+      }
+    },
+    {
+      "id": "conges.anciennete",
+      "theme": "conges",
+      "effet": {
+        "debut": "2006-07-12",
+        "debut_estime": true,
+        "condition": "Convention étendue."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000018926214",
+          "titre_texte": "Convention collective nationale des employés, techniciens et agents de maîtrise des travaux publics du 12 juillet 2006",
+          "article": "KALIARTI000018926272",
+          "num": "5.1.1"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "anciennete",
+            "libelle": "Congés d'ancienneté",
+            "jours": 2,
+            "unite": "ouvrables",
+            "condition": "Plus de 5 ans dans l'entreprise, ou plus de 10 ans dans le BTP"
+          },
+          {
+            "type": "anciennete",
+            "libelle": "Congés d'ancienneté",
+            "jours": 3,
+            "unite": "ouvrables",
+            "condition": "Plus de 10 ans dans l'entreprise, ou plus de 20 ans dans le BTP"
+          }
+        ]
+      },
+      "notes": [
+        "Ancienneté appréciée à la fin de la période de référence (31 mars) ; jours pris hors congé principal sauf accord de l'entreprise.",
+        "Payés par la caisse de congés payés du BTP."
+      ]
+    },
+    {
+      "id": "temps.conv",
+      "theme": "temps_travail",
+      "effet": {
+        "debut": "2007-06-30",
+        "debut_estime": true,
+        "condition": "Accord national BTP du 6 novembre 1998 sur le contingent (arrêté d'extension du 15 juin 2007)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000018926214",
+          "titre_texte": "Convention collective nationale des employés, techniciens et agents de maîtrise des travaux publics du 12 juillet 2006",
+          "article": "KALIARTI000025492958",
+          "num": "Annexe VII, titre II"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "contingent_hs",
+            "libelle": "Contingent d'heures supplémentaires",
+            "heures": 145,
+            "valeur": "145 h par an, 180 h si l'horaire n'est pas annualisé"
+          },
+          {
+            "type": "duree_hebdo",
+            "libelle": "Semaine de travail",
+            "valeur": "5 jours consécutifs au plus ; 2 jours de repos consécutifs dont le dimanche (et le samedi ou le lundi)"
+          },
+          {
+            "type": "autre",
+            "libelle": "Heures supplémentaires exceptionnelles au-delà du contingent",
+            "valeur": "Repos compensateur égal au nombre d'heures (accord de l'inspection du travail requis)"
+          }
+        ]
+      },
+      "notes": [
+        "Extension : contingent apprécié sur 130 heures en cas de modulation."
+      ]
+    },
+    {
+      "id": "nuit.conv",
+      "theme": "nuit",
+      "effet": {
+        "debut": "2006-07-12",
+        "debut_estime": true,
+        "condition": "Convention étendue."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000018926214",
+          "titre_texte": "Convention collective nationale des employés, techniciens et agents de maîtrise des travaux publics du 12 juillet 2006",
+          "article": "KALIARTI000018926398",
+          "num": "4.2.11"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "plage",
+            "libelle": "Travailleur de nuit",
+            "valeur": "3 heures entre 21 h et 6 h au moins 2 fois par semaine, ou 270 heures par an"
+          },
+          {
+            "type": "contrepartie_repos",
+            "libelle": "Repos compensateur",
+            "valeur": "1 jour pour 270 à 349 heures de nuit dans l'année, 2 jours à partir de 350 heures"
+          },
+          {
+            "type": "contrepartie_financiere",
+            "libelle": "Compensation financière",
+            "valeur": "Heures entre 21 h et 6 h : compensation fixée par l'entreprise après consultation du personnel"
+          },
+          {
+            "type": "duree_max",
+            "libelle": "Durées maximales",
+            "valeur": "8 h par jour ; 40 h en moyenne sur 12 semaines (44 h par dérogation)"
+          }
+        ]
+      },
+      "notes": [
+        "Travail exceptionnel de nuit (20 h - 6 h) majoré de 100 % : voir le thème Majorations."
+      ]
+    },
+    {
+      "id": "anciennete-absences",
+      "theme": "anciennete_absences",
+      "effet": {
+        "debut": "2026-11-27",
+        "condition": "Date de relecture de la règle sur Légifrance ; la date d’effet du texte n’a pas été relevée."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-11-27",
+      "source": [
+        {
+          "texte": "KALITEXT000018926214",
+          "titre_texte": "Texte de base : Convention collective nationale des employés, techniciens et agents de maîtrise des travaux publics du 12 juillet 2006",
+          "article": "KALIARTI000018926445",
+          "num": "8.13"
+        }
+      ],
+      "parametres": {
+        "pour": [
+          "indemnite_licenciement"
+        ],
+        "lignes": [
+          {
+            "absence": "maladie",
+            "prise_en_compte": "totale",
+            "article": "art. 8.13"
+          },
+          {
+            "absence": "accident_trajet",
+            "prise_en_compte": "totale",
+            "article": "art. 8.13"
+          }
+        ]
+      },
+      "notes": [
+        "Art. 8.13 : maladies, accidents, maternités, congés payés et congés exceptionnels de courte durée comptés ; fractions d'année prises en compte. Les autres absences suivent le Code du travail. (Relu sur Légifrance le 27/11/2026.)",
+        "Repris de l’outil de calcul d’indemnités de rupture (V4.10), qui applique cette règle à l’ancienneté de l’indemnité. Les absences non citées suivent le Code du travail."
+      ]
+    }
+  ],
+  "sans_disposition": {
+    "anciennete": "Pas de prime d'ancienneté conventionnelle pour les ETAM des travaux publics.",
+    "avantages": "Pas d'avantage en nature conventionnel relevé."
+  }
+}

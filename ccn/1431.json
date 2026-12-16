@@ -1,0 +1,1667 @@
+{
+  "idcc": "1431",
+  "titre": "Convention collective nationale de l'optique-lunetterie de détail du 13 juin 2019",
+  "titre_court": "Optique-lunetterie",
+  "mots_cles": [
+    "optique",
+    "opticien",
+    "lunetterie",
+    "lunettes",
+    "magasin d'optique",
+    "audioprothèse",
+    "optométriste"
+  ],
+  "kali": {
+    "cont": "KALICONT000005635912",
+    "piste": "2026-12-13"
+  },
+  "classifications": [
+    {
+      "id": "collab",
+      "libelle": "Filière collaborateurs (1.1 à 3.6)",
+      "niveaux": [
+        {
+          "id": "c1.1",
+          "libelle": "Collaborateurs, niveau 1.1",
+          "categorie": "employe",
+          "position": "1.1",
+          "alias_dsn": [
+            "\\b1\\.1\\b"
+          ]
+        },
+        {
+          "id": "c1.2",
+          "libelle": "Collaborateurs, niveau 1.2",
+          "categorie": "employe",
+          "position": "1.2",
+          "alias_dsn": [
+            "\\b1\\.2\\b"
+          ]
+        },
+        {
+          "id": "c1.3",
+          "libelle": "Collaborateurs, niveau 1.3",
+          "categorie": "employe",
+          "position": "1.3",
+          "alias_dsn": [
+            "\\b1\\.3\\b"
+          ]
+        },
+        {
+          "id": "c1.4",
+          "libelle": "Collaborateurs, niveau 1.4",
+          "categorie": "employe",
+          "position": "1.4",
+          "alias_dsn": [
+            "\\b1\\.4\\b"
+          ]
+        },
+        {
+          "id": "c1.5",
+          "libelle": "Collaborateurs, niveau 1.5",
+          "categorie": "employe",
+          "position": "1.5",
+          "alias_dsn": [
+            "\\b1\\.5\\b"
+          ]
+        },
+        {
+          "id": "c1.6",
+          "libelle": "Collaborateurs, niveau 1.6",
+          "categorie": "employe",
+          "position": "1.6",
+          "alias_dsn": [
+            "\\b1\\.6\\b"
+          ]
+        },
+        {
+          "id": "c2.1",
+          "libelle": "Collaborateurs, niveau 2.1",
+          "categorie": "agent_maitrise",
+          "position": "2.1",
+          "alias_dsn": [
+            "\\b2\\.1\\b"
+          ]
+        },
+        {
+          "id": "c2.2",
+          "libelle": "Collaborateurs, niveau 2.2",
+          "categorie": "agent_maitrise",
+          "position": "2.2",
+          "alias_dsn": [
+            "\\b2\\.2\\b"
+          ]
+        },
+        {
+          "id": "c2.3",
+          "libelle": "Collaborateurs, niveau 2.3",
+          "categorie": "agent_maitrise",
+          "position": "2.3",
+          "alias_dsn": [
+            "\\b2\\.3\\b"
+          ]
+        },
+        {
+          "id": "c2.4",
+          "libelle": "Collaborateurs, niveau 2.4",
+          "categorie": "agent_maitrise",
+          "position": "2.4",
+          "alias_dsn": [
+            "\\b2\\.4\\b"
+          ]
+        },
+        {
+          "id": "c3.1",
+          "libelle": "Collaborateurs, niveau 3.1",
+          "categorie": "cadre",
+          "position": "3.1",
+          "alias_dsn": [
+            "\\b3\\.1\\b"
+          ]
+        },
+        {
+          "id": "c3.2",
+          "libelle": "Collaborateurs, niveau 3.2",
+          "categorie": "cadre",
+          "position": "3.2",
+          "alias_dsn": [
+            "\\b3\\.2\\b"
+          ]
+        },
+        {
+          "id": "c3.3",
+          "libelle": "Collaborateurs, niveau 3.3",
+          "categorie": "cadre",
+          "position": "3.3",
+          "alias_dsn": [
+            "\\b3\\.3\\b"
+          ]
+        },
+        {
+          "id": "c3.4",
+          "libelle": "Collaborateurs, niveau 3.4",
+          "categorie": "cadre",
+          "position": "3.4",
+          "alias_dsn": [
+            "\\b3\\.4\\b"
+          ]
+        },
+        {
+          "id": "c3.5",
+          "libelle": "Collaborateurs, niveau 3.5",
+          "categorie": "cadre",
+          "position": "3.5",
+          "alias_dsn": [
+            "\\b3\\.5\\b"
+          ]
+        },
+        {
+          "id": "c3.6",
+          "libelle": "Collaborateurs, niveau 3.6",
+          "categorie": "cadre",
+          "position": "3.6",
+          "alias_dsn": [
+            "\\b3\\.6\\b"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sante",
+      "libelle": "Filière professionnels de santé (A à K)",
+      "niveaux": [
+        {
+          "id": "sA",
+          "libelle": "Professionnels de santé, niveau A",
+          "categorie": "employe",
+          "position": "A",
+          "alias_dsn": [
+            "^\\s*A\\s*$",
+            "\\bniv\\w*\\.?\\s*A\\b"
+          ]
+        },
+        {
+          "id": "sB",
+          "libelle": "Professionnels de santé, niveau B",
+          "categorie": "agent_maitrise",
+          "position": "B",
+          "alias_dsn": [
+            "^\\s*B\\s*$",
+            "\\bniv\\w*\\.?\\s*B\\b"
+          ]
+        },
+        {
+          "id": "sC",
+          "libelle": "Professionnels de santé, niveau C",
+          "categorie": "agent_maitrise",
+          "position": "C",
+          "alias_dsn": [
+            "^\\s*C\\s*$",
+            "\\bniv\\w*\\.?\\s*C\\b"
+          ]
+        },
+        {
+          "id": "sD",
+          "libelle": "Professionnels de santé, niveau D",
+          "categorie": "agent_maitrise",
+          "position": "D",
+          "alias_dsn": [
+            "^\\s*D\\s*$",
+            "\\bniv\\w*\\.?\\s*D\\b"
+          ]
+        },
+        {
+          "id": "sE",
+          "libelle": "Professionnels de santé, niveau E",
+          "categorie": "agent_maitrise",
+          "position": "E",
+          "alias_dsn": [
+            "^\\s*E\\s*$",
+            "\\bniv\\w*\\.?\\s*E\\b"
+          ]
+        },
+        {
+          "id": "sF",
+          "libelle": "Professionnels de santé, niveau F",
+          "categorie": "cadre",
+          "position": "F",
+          "alias_dsn": [
+            "^\\s*F\\s*$",
+            "\\bniv\\w*\\.?\\s*F\\b"
+          ]
+        },
+        {
+          "id": "sG",
+          "libelle": "Professionnels de santé, niveau G",
+          "categorie": "cadre",
+          "position": "G",
+          "alias_dsn": [
+            "^\\s*G\\s*$",
+            "\\bniv\\w*\\.?\\s*G\\b"
+          ]
+        },
+        {
+          "id": "sH",
+          "libelle": "Professionnels de santé, niveau H",
+          "categorie": "cadre",
+          "position": "H",
+          "alias_dsn": [
+            "^\\s*H\\s*$",
+            "\\bniv\\w*\\.?\\s*H\\b"
+          ]
+        },
+        {
+          "id": "sI",
+          "libelle": "Professionnels de santé, niveau I",
+          "categorie": "cadre",
+          "position": "I",
+          "alias_dsn": [
+            "^\\s*I\\s*$",
+            "\\bniv\\w*\\.?\\s*I\\b"
+          ]
+        },
+        {
+          "id": "sJ",
+          "libelle": "Professionnels de santé, niveau J",
+          "categorie": "cadre",
+          "position": "J",
+          "alias_dsn": [
+            "^\\s*J\\s*$",
+            "\\bniv\\w*\\.?\\s*J\\b"
+          ]
+        },
+        {
+          "id": "sK",
+          "libelle": "Professionnels de santé, niveau K",
+          "categorie": "cadre",
+          "position": "K",
+          "alias_dsn": [
+            "^\\s*K\\s*$",
+            "\\bniv\\w*\\.?\\s*K\\b"
+          ]
+        }
+      ]
+    }
+  ],
+  "regles": [
+    {
+      "id": "minima.2026",
+      "theme": "minima",
+      "effet": {
+        "debut": "2026-11-01",
+        "condition": "1er jour du mois civil suivant la publication de l'extension (JO du 15 octobre 2026)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000055076743",
+          "titre_texte": "Accord du 9 juillet 2026 relatif aux salaires minima",
+          "article": "KALIARTI000055076748",
+          "num": "2",
+          "extension": "2026-10-15"
+        }
+      ],
+      "parametres": {
+        "unite": "mensuel",
+        "valeurs": [
+          {
+            "niveau": "c1.1",
+            "montant": 1903.0
+          },
+          {
+            "niveau": "c1.2",
+            "montant": 1924.0
+          },
+          {
+            "niveau": "c1.3",
+            "montant": 1945.0
+          },
+          {
+            "niveau": "c1.4",
+            "montant": 1976.0
+          },
+          {
+            "niveau": "c1.5",
+            "montant": 2007.0
+          },
+          {
+            "niveau": "c1.6",
+            "montant": 2028.0
+          },
+          {
+            "niveau": "c2.1",
+            "montant": 2080.0
+          },
+          {
+            "niveau": "c2.2",
+            "montant": 2132.0
+          },
+          {
+            "niveau": "c2.3",
+            "montant": 2184.0
+          },
+          {
+            "niveau": "c2.4",
+            "montant": 2236.0
+          },
+          {
+            "niveau": "c3.1",
+            "montant": 2340.0
+          },
+          {
+            "niveau": "c3.2",
+            "montant": 2408.0
+          },
+          {
+            "niveau": "c3.3",
+            "montant": 2553.0
+          },
+          {
+            "niveau": "c3.4",
+            "montant": 2964.0
+          },
+          {
+            "niveau": "c3.5",
+            "montant": 3240.0
+          },
+          {
+            "niveau": "c3.6",
+            "montant": 3536.0
+          },
+          {
+            "niveau": "sA",
+            "montant": 2024.0
+          },
+          {
+            "niveau": "sB",
+            "montant": 2096.0
+          },
+          {
+            "niveau": "sC",
+            "montant": 2149.0
+          },
+          {
+            "niveau": "sD",
+            "montant": 2227.0
+          },
+          {
+            "niveau": "sE",
+            "montant": 2289.0
+          },
+          {
+            "niveau": "sF",
+            "montant": 2399.0
+          },
+          {
+            "niveau": "sG",
+            "montant": 2503.0
+          },
+          {
+            "niveau": "sH",
+            "montant": 2608.0
+          },
+          {
+            "niveau": "sI",
+            "montant": 3129.0
+          },
+          {
+            "niveau": "sJ",
+            "montant": 3546.0
+          },
+          {
+            "niveau": "sK",
+            "montant": 3859.0
+          }
+        ]
+      },
+      "notes": [
+        "Assiette de comparaison : hors frais, prime de transport, heures supplémentaires, 13e mois, intéressement, participation et prime d'ancienneté.",
+        "Opticien : classé technicien/agent de maîtrise après 2 ans d'exercice."
+      ]
+    },
+    {
+      "id": "anciennete.2019",
+      "theme": "anciennete",
+      "effet": {
+        "debut": "2021-06-10",
+        "debut_estime": true,
+        "condition": "Convention du 13 juin 2019, version en vigueur depuis le 10 juin 2021 (extension)."
+      },
+      "champ": {
+        "categories": [
+          "employe",
+          "agent_maitrise"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000039748471",
+          "titre_texte": "Convention collective nationale de l'optique-lunetterie de détail du 13 juin 2019",
+          "article": "KALIARTI000039748563",
+          "num": "32"
+        }
+      ],
+      "parametres": {
+        "base": "minimum_conventionnel",
+        "paliers": [
+          {
+            "annees": 3,
+            "taux": 3
+          },
+          {
+            "annees": 6,
+            "taux": 6
+          },
+          {
+            "annees": 9,
+            "taux": 9
+          },
+          {
+            "annees": 12,
+            "taux": 12
+          },
+          {
+            "annees": 15,
+            "taux": 15
+          }
+        ],
+        "incluse_dans_minimum": false
+      },
+      "notes": [
+        "Non-cadres seulement ; minimum proratisé à l'horaire, majoré le cas échéant des heures supplémentaires. Exclue de la comparaison au SMIC."
+      ]
+    },
+    {
+      "id": "essai.2019",
+      "theme": "periode_essai",
+      "effet": {
+        "debut": "2021-06-10",
+        "debut_estime": true,
+        "condition": "Convention du 13 juin 2019, version en vigueur depuis le 10 juin 2021 (extension)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000039748471",
+          "titre_texte": "Convention collective nationale de l'optique-lunetterie de détail du 13 juin 2019",
+          "article": "KALIARTI000039748533",
+          "num": "13"
+        }
+      ],
+      "parametres": {
+        "conclu_le": "2019-06-13",
+        "lignes": [
+          {
+            "categories": [
+              "employe",
+              "ouvrier"
+            ],
+            "duree": 1,
+            "unite": "mois",
+            "renouvellement": 1
+          },
+          {
+            "categories": [
+              "agent_maitrise"
+            ],
+            "duree": 2,
+            "unite": "mois",
+            "renouvellement": 2
+          },
+          {
+            "categories": [
+              "cadre"
+            ],
+            "duree": 3,
+            "unite": "mois",
+            "renouvellement": 3
+          }
+        ]
+      },
+      "notes": [
+        "Renouvellement notifié par écrit au plus tard 7 jours, 15 jours ou 3 semaines avant la fin de l'essai initial (1, 2 ou 3 mois)."
+      ]
+    },
+    {
+      "id": "preavis.2019",
+      "theme": "preavis",
+      "effet": {
+        "debut": "2021-06-10",
+        "debut_estime": true,
+        "condition": "Convention du 13 juin 2019, version en vigueur depuis le 10 juin 2021 (extension)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000039748471",
+          "titre_texte": "Convention collective nationale de l'optique-lunetterie de détail du 13 juin 2019",
+          "article": "KALIARTI000039748534",
+          "num": "14"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "motif": "tous",
+            "categories": [
+              "ouvrier",
+              "employe"
+            ],
+            "duree": 2,
+            "unite": "semaines"
+          },
+          {
+            "motif": "tous",
+            "categories": [
+              "ouvrier",
+              "employe"
+            ],
+            "anciennete_min_annees": 0.5,
+            "duree": 1,
+            "unite": "mois"
+          },
+          {
+            "motif": "licenciement",
+            "categories": [
+              "ouvrier",
+              "employe"
+            ],
+            "anciennete_min_annees": 2,
+            "duree": 2,
+            "unite": "mois"
+          },
+          {
+            "motif": "tous",
+            "categories": [
+              "agent_maitrise"
+            ],
+            "duree": 1,
+            "unite": "mois"
+          },
+          {
+            "motif": "tous",
+            "categories": [
+              "agent_maitrise"
+            ],
+            "anciennete_min_annees": 0.5,
+            "duree": 2,
+            "unite": "mois"
+          },
+          {
+            "motif": "tous",
+            "categories": [
+              "cadre"
+            ],
+            "duree": 3,
+            "unite": "mois"
+          }
+        ]
+      }
+    },
+    {
+      "id": "maladie.oe.2019",
+      "theme": "maladie",
+      "effet": {
+        "debut": "2021-06-10",
+        "debut_estime": true,
+        "condition": "Convention du 13 juin 2019, version en vigueur depuis le 10 juin 2021 (extension)."
+      },
+      "champ": {
+        "categories": [
+          "ouvrier",
+          "employe"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-15",
+      "source": [
+        {
+          "texte": "KALITEXT000039748471",
+          "titre_texte": "Convention collective nationale de l'optique-lunetterie de détail du 13 juin 2019",
+          "article": "KALIARTI000039748569",
+          "num": "38"
+        }
+      ],
+      "parametres": {
+        "origine": "non_professionnelle",
+        "carence_jours": 3,
+        "anciennete_min_mois": 12,
+        "deduction_ij": "brutes",
+        "paliers": [
+          {
+            "anciennete_min_annees": 1,
+            "periodes": [
+              {
+                "jours": 30,
+                "taux": 100
+              },
+              {
+                "jours": 15,
+                "taux": 75
+              },
+              {
+                "jours": 15,
+                "taux": 66
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 5,
+            "periodes": [
+              {
+                "jours": 60,
+                "taux": 100
+              },
+              {
+                "jours": 20,
+                "taux": 75
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 8,
+            "periodes": [
+              {
+                "jours": 60,
+                "taux": 100
+              },
+              {
+                "jours": 15,
+                "taux": 75
+              },
+              {
+                "jours": 15,
+                "taux": 66
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 10,
+            "periodes": [
+              {
+                "jours": 60,
+                "taux": 100
+              },
+              {
+                "jours": 60,
+                "taux": 75
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 20,
+            "periodes": [
+              {
+                "jours": 60,
+                "taux": 100
+              },
+              {
+                "jours": 10,
+                "taux": 90
+              },
+              {
+                "jours": 50,
+                "taux": 75
+              },
+              {
+                "jours": 20,
+                "taux": 66
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 25,
+            "periodes": [
+              {
+                "jours": 60,
+                "taux": 100
+              },
+              {
+                "jours": 20,
+                "taux": 90
+              },
+              {
+                "jours": 40,
+                "taux": 75
+              },
+              {
+                "jours": 40,
+                "taux": 66
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 31,
+            "periodes": [
+              {
+                "jours": 60,
+                "taux": 100
+              },
+              {
+                "jours": 30,
+                "taux": 90
+              },
+              {
+                "jours": 30,
+                "taux": 75
+              },
+              {
+                "jours": 40,
+                "taux": 66
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 33,
+            "periodes": [
+              {
+                "jours": 60,
+                "taux": 100
+              },
+              {
+                "jours": 30,
+                "taux": 90
+              },
+              {
+                "jours": 30,
+                "taux": 75
+              },
+              {
+                "jours": 60,
+                "taux": 66
+              }
+            ]
+          }
+        ],
+        "assiette": "non_precise",
+        "plafond_net": false,
+        "salaire_reference": "« rémunération » (sans précision brut ou net)",
+        "decompte": "année civile",
+        "citations": [
+          {
+            "sujet": "reference",
+            "extrait": "100 % de leur rémunération",
+            "num": "38",
+            "article": "KALIARTI000039748569"
+          },
+          {
+            "sujet": "decompte",
+            "extrait": "Si un salarié est malade plusieurs fois au cours d'une année civile, la durée totale des périodes indemnisées ne pourra excéder au cours de cette même année la durée à laquelle son ancienneté lui donne droit",
+            "num": "38",
+            "article": "KALIARTI000039748569"
+          }
+        ]
+      },
+      "notes": [
+        "Durées cumulées sur l'année civile ; 1 demi-mois compté 15 jours. AT, maladie professionnelle et accident de trajet : dès le 1er jour.",
+        "Le texte parle de « rémunération » sans dire brut ou net. Le maintien légal (D1226-1) vise la rémunération brute."
+      ]
+    },
+    {
+      "id": "maladie.oe.at.2019",
+      "theme": "maladie",
+      "effet": {
+        "debut": "2021-06-10",
+        "debut_estime": true,
+        "condition": "Convention du 13 juin 2019, version en vigueur depuis le 10 juin 2021 (extension)."
+      },
+      "champ": {
+        "categories": [
+          "ouvrier",
+          "employe"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-15",
+      "source": [
+        {
+          "texte": "KALITEXT000039748471",
+          "titre_texte": "Convention collective nationale de l'optique-lunetterie de détail du 13 juin 2019",
+          "article": "KALIARTI000039748569",
+          "num": "38"
+        }
+      ],
+      "parametres": {
+        "origine": "professionnelle",
+        "carence_jours": 0,
+        "anciennete_min_mois": 12,
+        "deduction_ij": "brutes",
+        "paliers": [
+          {
+            "anciennete_min_annees": 1,
+            "periodes": [
+              {
+                "jours": 30,
+                "taux": 100
+              },
+              {
+                "jours": 15,
+                "taux": 75
+              },
+              {
+                "jours": 15,
+                "taux": 66
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 5,
+            "periodes": [
+              {
+                "jours": 60,
+                "taux": 100
+              },
+              {
+                "jours": 20,
+                "taux": 75
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 8,
+            "periodes": [
+              {
+                "jours": 60,
+                "taux": 100
+              },
+              {
+                "jours": 15,
+                "taux": 75
+              },
+              {
+                "jours": 15,
+                "taux": 66
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 10,
+            "periodes": [
+              {
+                "jours": 60,
+                "taux": 100
+              },
+              {
+                "jours": 60,
+                "taux": 75
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 20,
+            "periodes": [
+              {
+                "jours": 60,
+                "taux": 100
+              },
+              {
+                "jours": 10,
+                "taux": 90
+              },
+              {
+                "jours": 50,
+                "taux": 75
+              },
+              {
+                "jours": 20,
+                "taux": 66
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 25,
+            "periodes": [
+              {
+                "jours": 60,
+                "taux": 100
+              },
+              {
+                "jours": 20,
+                "taux": 90
+              },
+              {
+                "jours": 40,
+                "taux": 75
+              },
+              {
+                "jours": 40,
+                "taux": 66
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 31,
+            "periodes": [
+              {
+                "jours": 60,
+                "taux": 100
+              },
+              {
+                "jours": 30,
+                "taux": 90
+              },
+              {
+                "jours": 30,
+                "taux": 75
+              },
+              {
+                "jours": 40,
+                "taux": 66
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 33,
+            "periodes": [
+              {
+                "jours": 60,
+                "taux": 100
+              },
+              {
+                "jours": 30,
+                "taux": 90
+              },
+              {
+                "jours": 30,
+                "taux": 75
+              },
+              {
+                "jours": 60,
+                "taux": 66
+              }
+            ]
+          }
+        ],
+        "assiette": "non_precise",
+        "plafond_net": false,
+        "salaire_reference": "« rémunération » (sans précision brut ou net)",
+        "decompte": "année civile",
+        "citations": [
+          {
+            "sujet": "reference",
+            "extrait": "100 % de leur rémunération",
+            "num": "38",
+            "article": "KALIARTI000039748569"
+          },
+          {
+            "sujet": "decompte",
+            "extrait": "Si un salarié est malade plusieurs fois au cours d'une année civile, la durée totale des périodes indemnisées ne pourra excéder au cours de cette même année la durée à laquelle son ancienneté lui donne droit",
+            "num": "38",
+            "article": "KALIARTI000039748569"
+          }
+        ]
+      },
+      "notes": [
+        "Durées cumulées sur l'année civile ; 1 demi-mois compté 15 jours. AT, maladie professionnelle et accident de trajet : dès le 1er jour.",
+        "Le texte parle de « rémunération » sans dire brut ou net. Le maintien légal (D1226-1) vise la rémunération brute."
+      ]
+    },
+    {
+      "id": "maladie.am.2019",
+      "theme": "maladie",
+      "effet": {
+        "debut": "2021-06-10",
+        "debut_estime": true,
+        "condition": "Convention du 13 juin 2019, version en vigueur depuis le 10 juin 2021 (extension)."
+      },
+      "champ": {
+        "categories": [
+          "agent_maitrise"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-15",
+      "source": [
+        {
+          "texte": "KALITEXT000039748471",
+          "titre_texte": "Convention collective nationale de l'optique-lunetterie de détail du 13 juin 2019",
+          "article": "KALIARTI000039748587",
+          "num": "Annexe III, 4"
+        }
+      ],
+      "parametres": {
+        "origine": "non_professionnelle",
+        "carence_jours": 3,
+        "anciennete_min_mois": 12,
+        "deduction_ij": "brutes",
+        "paliers": [
+          {
+            "anciennete_min_annees": 1,
+            "periodes": [
+              {
+                "jours": 30,
+                "taux": 100
+              },
+              {
+                "jours": 15,
+                "taux": 75
+              },
+              {
+                "jours": 15,
+                "taux": 66
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 5,
+            "periodes": [
+              {
+                "jours": 60,
+                "taux": 100
+              },
+              {
+                "jours": 15,
+                "taux": 75
+              },
+              {
+                "jours": 15,
+                "taux": 66
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 10,
+            "periodes": [
+              {
+                "jours": 60,
+                "taux": 100
+              },
+              {
+                "jours": 60,
+                "taux": 75
+              },
+              {
+                "jours": 30,
+                "taux": 66
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 20,
+            "periodes": [
+              {
+                "jours": 70,
+                "taux": 100
+              },
+              {
+                "jours": 60,
+                "taux": 75
+              },
+              {
+                "jours": 30,
+                "taux": 66
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 25,
+            "periodes": [
+              {
+                "jours": 80,
+                "taux": 100
+              },
+              {
+                "jours": 60,
+                "taux": 75
+              },
+              {
+                "jours": 30,
+                "taux": 66
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 31,
+            "periodes": [
+              {
+                "jours": 80,
+                "taux": 100
+              },
+              {
+                "jours": 10,
+                "taux": 90
+              },
+              {
+                "jours": 50,
+                "taux": 75
+              },
+              {
+                "jours": 30,
+                "taux": 66
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 33,
+            "periodes": [
+              {
+                "jours": 90,
+                "taux": 100
+              },
+              {
+                "jours": 60,
+                "taux": 75
+              },
+              {
+                "jours": 30,
+                "taux": 66
+              }
+            ]
+          }
+        ],
+        "assiette": "non_precise",
+        "plafond_net": false,
+        "salaire_reference": "« rémunération » (sans précision brut ou net)",
+        "decompte": "année civile",
+        "citations": [
+          {
+            "sujet": "reference",
+            "extrait": "100 % de leur rémunération",
+            "num": "Annexe III, 4",
+            "article": "KALIARTI000039748587"
+          },
+          {
+            "sujet": "decompte",
+            "extrait": "Si un salarié est malade plusieurs fois au cours d'une année civile, la durée totale des périodes indemnisées ne pourra excéder au cours de cette même année la durée à laquelle son ancienneté lui donne droit",
+            "num": "38",
+            "article": "KALIARTI000039748569"
+          }
+        ]
+      },
+      "notes": [
+        "Durées cumulées sur l'année civile ; 1 demi-mois compté 15 jours. AT, maladie professionnelle et accident de trajet : dès le 1er jour.",
+        "Le texte parle de « rémunération » sans dire brut ou net. Le maintien légal (D1226-1) vise la rémunération brute."
+      ]
+    },
+    {
+      "id": "maladie.am.at.2019",
+      "theme": "maladie",
+      "effet": {
+        "debut": "2021-06-10",
+        "debut_estime": true,
+        "condition": "Convention du 13 juin 2019, version en vigueur depuis le 10 juin 2021 (extension)."
+      },
+      "champ": {
+        "categories": [
+          "agent_maitrise"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-15",
+      "source": [
+        {
+          "texte": "KALITEXT000039748471",
+          "titre_texte": "Convention collective nationale de l'optique-lunetterie de détail du 13 juin 2019",
+          "article": "KALIARTI000039748587",
+          "num": "Annexe III, 4"
+        }
+      ],
+      "parametres": {
+        "origine": "professionnelle",
+        "carence_jours": 0,
+        "anciennete_min_mois": 12,
+        "deduction_ij": "brutes",
+        "paliers": [
+          {
+            "anciennete_min_annees": 1,
+            "periodes": [
+              {
+                "jours": 30,
+                "taux": 100
+              },
+              {
+                "jours": 15,
+                "taux": 75
+              },
+              {
+                "jours": 15,
+                "taux": 66
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 5,
+            "periodes": [
+              {
+                "jours": 60,
+                "taux": 100
+              },
+              {
+                "jours": 15,
+                "taux": 75
+              },
+              {
+                "jours": 15,
+                "taux": 66
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 10,
+            "periodes": [
+              {
+                "jours": 60,
+                "taux": 100
+              },
+              {
+                "jours": 60,
+                "taux": 75
+              },
+              {
+                "jours": 30,
+                "taux": 66
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 20,
+            "periodes": [
+              {
+                "jours": 70,
+                "taux": 100
+              },
+              {
+                "jours": 60,
+                "taux": 75
+              },
+              {
+                "jours": 30,
+                "taux": 66
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 25,
+            "periodes": [
+              {
+                "jours": 80,
+                "taux": 100
+              },
+              {
+                "jours": 60,
+                "taux": 75
+              },
+              {
+                "jours": 30,
+                "taux": 66
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 31,
+            "periodes": [
+              {
+                "jours": 80,
+                "taux": 100
+              },
+              {
+                "jours": 10,
+                "taux": 90
+              },
+              {
+                "jours": 50,
+                "taux": 75
+              },
+              {
+                "jours": 30,
+                "taux": 66
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 33,
+            "periodes": [
+              {
+                "jours": 90,
+                "taux": 100
+              },
+              {
+                "jours": 60,
+                "taux": 75
+              },
+              {
+                "jours": 30,
+                "taux": 66
+              }
+            ]
+          }
+        ],
+        "assiette": "non_precise",
+        "plafond_net": false,
+        "salaire_reference": "« rémunération » (sans précision brut ou net)",
+        "decompte": "année civile",
+        "citations": [
+          {
+            "sujet": "reference",
+            "extrait": "100 % de leur rémunération",
+            "num": "Annexe III, 4",
+            "article": "KALIARTI000039748587"
+          },
+          {
+            "sujet": "decompte",
+            "extrait": "Si un salarié est malade plusieurs fois au cours d'une année civile, la durée totale des périodes indemnisées ne pourra excéder au cours de cette même année la durée à laquelle son ancienneté lui donne droit",
+            "num": "38",
+            "article": "KALIARTI000039748569"
+          }
+        ]
+      },
+      "notes": [
+        "Durées cumulées sur l'année civile ; 1 demi-mois compté 15 jours. AT, maladie professionnelle et accident de trajet : dès le 1er jour.",
+        "Le texte parle de « rémunération » sans dire brut ou net. Le maintien légal (D1226-1) vise la rémunération brute."
+      ]
+    },
+    {
+      "id": "maladie.cadres.2019",
+      "theme": "maladie",
+      "effet": {
+        "debut": "2021-06-10",
+        "debut_estime": true,
+        "condition": "Convention du 13 juin 2019, version en vigueur depuis le 10 juin 2021 (extension)."
+      },
+      "champ": {
+        "categories": [
+          "cadre"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-15",
+      "source": [
+        {
+          "texte": "KALITEXT000039748471",
+          "titre_texte": "Convention collective nationale de l'optique-lunetterie de détail du 13 juin 2019",
+          "article": "KALIARTI000039748599",
+          "num": "Annexe IV, 4"
+        }
+      ],
+      "parametres": {
+        "origine": "non_professionnelle",
+        "carence_jours": 3,
+        "anciennete_min_mois": 12,
+        "deduction_ij": "brutes",
+        "paliers": [
+          {
+            "anciennete_min_annees": 1,
+            "periodes": [
+              {
+                "jours": 60,
+                "taux": 100
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 5,
+            "periodes": [
+              {
+                "jours": 60,
+                "taux": 100
+              },
+              {
+                "jours": 60,
+                "taux": 75
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 10,
+            "periodes": [
+              {
+                "jours": 90,
+                "taux": 100
+              },
+              {
+                "jours": 60,
+                "taux": 75
+              },
+              {
+                "jours": 30,
+                "taux": 50
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 28,
+            "periodes": [
+              {
+                "jours": 90,
+                "taux": 100
+              },
+              {
+                "jours": 60,
+                "taux": 75
+              },
+              {
+                "jours": 30,
+                "taux": 66
+              }
+            ]
+          }
+        ],
+        "assiette": "non_precise",
+        "plafond_net": false,
+        "salaire_reference": "« rémunération » (sans précision brut ou net)",
+        "decompte": "année civile",
+        "citations": [
+          {
+            "sujet": "reference",
+            "extrait": "100 % de leur rémunération",
+            "num": "Annexe IV, 4",
+            "article": "KALIARTI000039748599"
+          },
+          {
+            "sujet": "decompte",
+            "extrait": "Si un salarié est malade plusieurs fois au cours d'une année civile, la durée totale des périodes indemnisées ne pourra excéder au cours de cette même année la durée à laquelle son ancienneté lui donne droit",
+            "num": "38",
+            "article": "KALIARTI000039748569"
+          }
+        ]
+      },
+      "notes": [
+        "Durées cumulées sur l'année civile ; 1 demi-mois compté 15 jours. AT, maladie professionnelle et accident de trajet : dès le 1er jour.",
+        "Le texte parle de « rémunération » sans dire brut ou net. Le maintien légal (D1226-1) vise la rémunération brute."
+      ]
+    },
+    {
+      "id": "maladie.cadres.at.2019",
+      "theme": "maladie",
+      "effet": {
+        "debut": "2021-06-10",
+        "debut_estime": true,
+        "condition": "Convention du 13 juin 2019, version en vigueur depuis le 10 juin 2021 (extension)."
+      },
+      "champ": {
+        "categories": [
+          "cadre"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-15",
+      "source": [
+        {
+          "texte": "KALITEXT000039748471",
+          "titre_texte": "Convention collective nationale de l'optique-lunetterie de détail du 13 juin 2019",
+          "article": "KALIARTI000039748599",
+          "num": "Annexe IV, 4"
+        }
+      ],
+      "parametres": {
+        "origine": "professionnelle",
+        "carence_jours": 0,
+        "anciennete_min_mois": 12,
+        "deduction_ij": "brutes",
+        "paliers": [
+          {
+            "anciennete_min_annees": 1,
+            "periodes": [
+              {
+                "jours": 60,
+                "taux": 100
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 5,
+            "periodes": [
+              {
+                "jours": 60,
+                "taux": 100
+              },
+              {
+                "jours": 60,
+                "taux": 75
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 10,
+            "periodes": [
+              {
+                "jours": 90,
+                "taux": 100
+              },
+              {
+                "jours": 60,
+                "taux": 75
+              },
+              {
+                "jours": 30,
+                "taux": 50
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 28,
+            "periodes": [
+              {
+                "jours": 90,
+                "taux": 100
+              },
+              {
+                "jours": 60,
+                "taux": 75
+              },
+              {
+                "jours": 30,
+                "taux": 66
+              }
+            ]
+          }
+        ],
+        "assiette": "non_precise",
+        "plafond_net": false,
+        "salaire_reference": "« rémunération » (sans précision brut ou net)",
+        "decompte": "année civile",
+        "citations": [
+          {
+            "sujet": "reference",
+            "extrait": "100 % de leur rémunération",
+            "num": "Annexe IV, 4",
+            "article": "KALIARTI000039748599"
+          },
+          {
+            "sujet": "decompte",
+            "extrait": "Si un salarié est malade plusieurs fois au cours d'une année civile, la durée totale des périodes indemnisées ne pourra excéder au cours de cette même année la durée à laquelle son ancienneté lui donne droit",
+            "num": "38",
+            "article": "KALIARTI000039748569"
+          }
+        ]
+      },
+      "notes": [
+        "Durées cumulées sur l'année civile ; 1 demi-mois compté 15 jours. AT, maladie professionnelle et accident de trajet : dès le 1er jour.",
+        "Le texte parle de « rémunération » sans dire brut ou net. Le maintien légal (D1226-1) vise la rémunération brute."
+      ]
+    },
+    {
+      "id": "majorations.2019",
+      "theme": "majorations",
+      "effet": {
+        "debut": "2021-06-10",
+        "debut_estime": true,
+        "condition": "Convention du 13 juin 2019, version en vigueur depuis le 10 juin 2021 (extension)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000039748471",
+          "titre_texte": "Convention collective nationale de l'optique-lunetterie de détail du 13 juin 2019",
+          "article": "KALIARTI000039748578",
+          "num": "40"
+        },
+        {
+          "texte": "KALITEXT000039748471",
+          "titre_texte": "Convention collective nationale de l'optique-lunetterie de détail du 13 juin 2019",
+          "article": "KALIARTI000039748564",
+          "num": "33"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "heures_supplementaires",
+            "de_heure": 36,
+            "a_heure": 43,
+            "taux": 25,
+            "unite": "pourcent"
+          },
+          {
+            "type": "heures_supplementaires",
+            "de_heure": 44,
+            "taux": 50,
+            "unite": "pourcent"
+          },
+          {
+            "type": "jour_ferie",
+            "libelle": "Jour férié travaillé (hors 1er mai) : 1 jour de repos compensateur, ou à défaut 1 journée de salaire en plus",
+            "taux": 100,
+            "unite": "repos_pourcent"
+          }
+        ]
+      },
+      "notes": [
+        "Heures supplémentaires : taux légaux (la convention renvoie à la réglementation)."
+      ]
+    },
+    {
+      "id": "anciennete-absences",
+      "theme": "anciennete_absences",
+      "effet": {
+        "debut": "2026-11-27",
+        "condition": "Date de relecture de la règle sur Légifrance ; la date d’effet du texte n’a pas été relevée."
+      },
+      "statut": "brouillon",
+      "verifie_le": "2026-11-27",
+      "source": [
+        {
+          "num": "art. « Ancienneté »",
+          "url": "https://www.legifrance.gouv.fr/conv_coll/id/KALICONT000005635912"
+        }
+      ],
+      "parametres": {
+        "pour": [
+          "indemnite_licenciement"
+        ],
+        "lignes": [
+          {
+            "absence": "toutes_suspensions",
+            "libelle": "Toutes les périodes de suspension du contrat",
+            "prise_en_compte": "totale",
+            "article": "art. « Ancienneté »"
+          }
+        ]
+      },
+      "notes": [
+        "Présence continue « sans que soient exclues les périodes pendant lesquelles le contrat a été suspendu » : toutes les suspensions comptent. (Relu sur Légifrance le 27/11/2026.)",
+        "Repris de l’outil de calcul d’indemnités de rupture (V4.10), qui applique cette règle à l’ancienneté de l’indemnité. Les absences non citées suivent le Code du travail."
+      ]
+    }
+  ],
+  "sans_disposition": {
+    "primes": "Pas de 13e mois ni de prime de vacances conventionnelle.",
+    "deplacements": "Pas d'indemnité conventionnelle de déplacement relevée : barèmes URSSAF (onglet « Code du travail »)."
+  }
+}

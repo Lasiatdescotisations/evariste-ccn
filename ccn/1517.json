@@ -1,0 +1,764 @@
+{
+  "idcc": "1517",
+  "titre": "Convention collective nationale des commerces de détail non alimentaires du 9 mai 2012",
+  "titre_court": "Commerces de détail non alimentaires",
+  "mots_cles": [
+    "commerce de détail non alimentaire",
+    "CDNA",
+    "bazar",
+    "jouets",
+    "bricolage",
+    "quincaillerie"
+  ],
+  "kali": {
+    "cont": "KALICONT000005635870",
+    "kali_data": "3.539.0"
+  },
+  "classifications": [
+    {
+      "id": "niv",
+      "libelle": "Niveaux I à IX (chapitre XII)",
+      "categorie": "tous",
+      "niveaux": [
+        {
+          "id": "I",
+          "libelle": "Niveau I",
+          "categorie": "employe",
+          "coefficient": 1,
+          "alias_dsn": [
+            "\\bniv\\w*\\.?\\s*(I|1)\\b",
+            "^\\s*(I|1)\\s*$"
+          ]
+        },
+        {
+          "id": "II",
+          "libelle": "Niveau II",
+          "categorie": "employe",
+          "coefficient": 2,
+          "alias_dsn": [
+            "\\bniv\\w*\\.?\\s*(II|2)\\b",
+            "^\\s*(II|2)\\s*$"
+          ]
+        },
+        {
+          "id": "III",
+          "libelle": "Niveau III",
+          "categorie": "employe",
+          "coefficient": 3,
+          "alias_dsn": [
+            "\\bniv\\w*\\.?\\s*(III|3)\\b",
+            "^\\s*(III|3)\\s*$"
+          ]
+        },
+        {
+          "id": "IV",
+          "libelle": "Niveau IV",
+          "categorie": "employe",
+          "coefficient": 4,
+          "alias_dsn": [
+            "\\bniv\\w*\\.?\\s*(IV|4)\\b",
+            "^\\s*(IV|4)\\s*$"
+          ]
+        },
+        {
+          "id": "V",
+          "libelle": "Niveau V",
+          "categorie": "employe",
+          "coefficient": 5,
+          "alias_dsn": [
+            "\\bniv\\w*\\.?\\s*(V|5)\\b",
+            "^\\s*(V|5)\\s*$"
+          ]
+        },
+        {
+          "id": "VI",
+          "libelle": "Niveau VI",
+          "categorie": "agent_maitrise",
+          "coefficient": 6,
+          "alias_dsn": [
+            "\\bniv\\w*\\.?\\s*(VI|6)\\b",
+            "^\\s*(VI|6)\\s*$"
+          ]
+        },
+        {
+          "id": "VII",
+          "libelle": "Niveau VII",
+          "categorie": "cadre",
+          "coefficient": 7,
+          "alias_dsn": [
+            "\\bniv\\w*\\.?\\s*(VII|7)\\b",
+            "^\\s*(VII|7)\\s*$"
+          ]
+        },
+        {
+          "id": "VIII",
+          "libelle": "Niveau VIII",
+          "categorie": "cadre",
+          "coefficient": 8,
+          "alias_dsn": [
+            "\\bniv\\w*\\.?\\s*(VIII|8)\\b",
+            "^\\s*(VIII|8)\\s*$"
+          ]
+        },
+        {
+          "id": "IX",
+          "libelle": "Niveau IX",
+          "categorie": "cadre",
+          "coefficient": 9,
+          "alias_dsn": [
+            "\\bniv\\w*\\.?\\s*(IX|9)\\b",
+            "^\\s*(IX|9)\\s*$"
+          ]
+        }
+      ]
+    }
+  ],
+  "regles": [
+    {
+      "id": "minima.2025",
+      "theme": "minima",
+      "effet": {
+        "debut": "2025-03-01",
+        "fin": "2026-05-31",
+        "condition": "1er jour du mois suivant la publication de l'arrêté d'extension (JO du 14 février 2025)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000051191053",
+          "titre_texte": "Avenant n° 14 du 27 novembre 2024 relatif à la revalorisation de la rémunération minimale",
+          "article": "KALIARTI000051191056",
+          "num": "unique",
+          "extension": "2025-02-14"
+        }
+      ],
+      "parametres": {
+        "unite": "mensuel",
+        "base_horaire_mensuelle": 151.67,
+        "valeurs": [
+          {
+            "niveau": "I",
+            "montant": 1802
+          },
+          {
+            "niveau": "II",
+            "montant": 1809
+          },
+          {
+            "niveau": "III",
+            "montant": 1814
+          },
+          {
+            "niveau": "IV",
+            "montant": 1839
+          },
+          {
+            "niveau": "V",
+            "montant": 1940
+          },
+          {
+            "niveau": "VI",
+            "montant": 2118
+          },
+          {
+            "niveau": "VII",
+            "montant": 2714
+          },
+          {
+            "niveau": "VIII",
+            "montant": 3548
+          },
+          {
+            "niveau": "IX",
+            "montant": 3994
+          }
+        ]
+      },
+      "notes": [
+        "Le niveau I est un niveau débutant, limité à 6 mois de présence (sauf employés de nettoyage)."
+      ]
+    },
+    {
+      "id": "minima.2026",
+      "theme": "minima",
+      "effet": {
+        "debut": "2026-06-01",
+        "condition": "1er jour du mois suivant la publication de l'arrêté d'extension (JO du 10 mai 2026)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000054303837",
+          "titre_texte": "Avenant n° 15 du 6 février 2026 relatif à la revalorisation de la rémunération minimale",
+          "article": "KALIARTI000054303840",
+          "num": "unique",
+          "extension": "2026-05-10"
+        }
+      ],
+      "parametres": {
+        "unite": "mensuel",
+        "base_horaire_mensuelle": 151.67,
+        "valeurs": [
+          {
+            "niveau": "I",
+            "montant": 1829
+          },
+          {
+            "niveau": "II",
+            "montant": 1838
+          },
+          {
+            "niveau": "III",
+            "montant": 1843
+          },
+          {
+            "niveau": "IV",
+            "montant": 1867
+          },
+          {
+            "niveau": "V",
+            "montant": 1967
+          },
+          {
+            "niveau": "VI",
+            "montant": 2146
+          },
+          {
+            "niveau": "VII",
+            "montant": 2741
+          },
+          {
+            "niveau": "VIII",
+            "montant": 3583
+          },
+          {
+            "niveau": "IX",
+            "montant": 4034
+          }
+        ]
+      },
+      "notes": [
+        "Le niveau I est un niveau débutant, limité à 6 mois de présence (sauf employés de nettoyage)."
+      ]
+    },
+    {
+      "id": "essai.2023",
+      "theme": "periode_essai",
+      "effet": {
+        "debut": "2023-12-16",
+        "condition": "Version étendue par arrêté du 8 décembre 2023 (JO du 15 décembre 2023)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000026803629",
+          "titre_texte": "Convention collective nationale des commerces de détail non alimentaires du 9 mai 2012",
+          "article": "KALIARTI000046094726",
+          "num": "V-3",
+          "extension": "2023-12-15"
+        }
+      ],
+      "parametres": {
+        "conclu_le": "2023-04-04",
+        "lignes": [
+          {
+            "niveaux": [
+              "I"
+            ],
+            "duree": 2,
+            "unite": "mois"
+          },
+          {
+            "niveaux": [
+              "II",
+              "III",
+              "IV",
+              "V"
+            ],
+            "duree": 2,
+            "unite": "mois",
+            "renouvellement": 1
+          },
+          {
+            "niveaux": [
+              "VI"
+            ],
+            "duree": 3,
+            "unite": "mois",
+            "renouvellement": 1
+          },
+          {
+            "niveaux": [
+              "VII",
+              "VIII",
+              "IX"
+            ],
+            "duree": 4,
+            "unite": "mois",
+            "renouvellement": 2
+          }
+        ]
+      },
+      "notes": [
+        "Renouvellement une fois, avec l'accord exprès du salarié, s'il est prévu au contrat."
+      ]
+    },
+    {
+      "id": "preavis.2022",
+      "theme": "preavis",
+      "effet": {
+        "debut": "2022-07-14",
+        "condition": "Version étendue par arrêté du 1er juillet 2022 (JO du 13 juillet 2022)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000026803629",
+          "titre_texte": "Convention collective nationale des commerces de détail non alimentaires du 9 mai 2012",
+          "article": "KALIARTI000046093494",
+          "num": "VI-1",
+          "extension": "2022-07-13"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "motif": "tous",
+            "niveaux": [
+              "I",
+              "II",
+              "III",
+              "IV",
+              "V"
+            ],
+            "duree": 1,
+            "unite": "mois"
+          },
+          {
+            "motif": "licenciement",
+            "niveaux": [
+              "I",
+              "II",
+              "III",
+              "IV",
+              "V"
+            ],
+            "anciennete_min_annees": 2,
+            "duree": 2,
+            "unite": "mois"
+          },
+          {
+            "motif": "tous",
+            "niveaux": [
+              "VI"
+            ],
+            "duree": 2,
+            "unite": "mois"
+          },
+          {
+            "motif": "tous",
+            "niveaux": [
+              "VII",
+              "VIII",
+              "IX"
+            ],
+            "duree": 3,
+            "unite": "mois"
+          }
+        ]
+      },
+      "notes": [
+        "Lecture du tableau : démission et licenciement avant 2 ans dans la même colonne (à confirmer sur le texte publié).",
+        "Salarié handicapé : préavis de licenciement doublé, dans la limite de 3 mois.",
+        "2 heures par jour pour chercher un emploi pendant le préavis de licenciement."
+      ]
+    },
+    {
+      "id": "maladie.non_pro.2022",
+      "theme": "maladie",
+      "effet": {
+        "debut": "2022-11-05",
+        "condition": "Version étendue par arrêté du 24 octobre 2022 (JO du 4 novembre 2022)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-14",
+      "source": [
+        {
+          "texte": "KALITEXT000026803629",
+          "titre_texte": "Convention collective nationale des commerces de détail non alimentaires du 9 mai 2012",
+          "article": "KALIARTI000046522198",
+          "num": "VII-1",
+          "extension": "2022-11-04"
+        }
+      ],
+      "parametres": {
+        "origine": "non_professionnelle",
+        "carence_jours": 7,
+        "anciennete_min_mois": 12,
+        "periode_reference_mois": 12,
+        "deduction_ij": "brutes",
+        "paliers": [
+          {
+            "anciennete_min_annees": 1,
+            "periodes": [
+              {
+                "jours": 30,
+                "taux": 90
+              },
+              {
+                "jours": 30,
+                "taux": 70
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 6,
+            "periodes": [
+              {
+                "jours": 40,
+                "taux": 90
+              },
+              {
+                "jours": 40,
+                "taux": 70
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 11,
+            "periodes": [
+              {
+                "jours": 50,
+                "taux": 90
+              },
+              {
+                "jours": 50,
+                "taux": 70
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 16,
+            "periodes": [
+              {
+                "jours": 60,
+                "taux": 90
+              },
+              {
+                "jours": 60,
+                "taux": 70
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 21,
+            "periodes": [
+              {
+                "jours": 70,
+                "taux": 90
+              },
+              {
+                "jours": 70,
+                "taux": 70
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 26,
+            "periodes": [
+              {
+                "jours": 80,
+                "taux": 90
+              },
+              {
+                "jours": 80,
+                "taux": 70
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 31,
+            "periodes": [
+              {
+                "jours": 90,
+                "taux": 90
+              },
+              {
+                "jours": 90,
+                "taux": 70
+              }
+            ]
+          }
+        ],
+        "assiette": "brut",
+        "plafond_net": false,
+        "salaire_reference": "rémunération brute du salarié (le texte ne précise pas de période de référence)",
+        "decompte": "12 mois consécutifs",
+        "citations": [
+          {
+            "sujet": "assiette",
+            "extrait": "90 % de sa rémunération brute pendant les 30 premiers jours calendaires, déduction faite des indemnités journalières de la sécurité sociale",
+            "num": "VII-1",
+            "article": "KALIARTI000046522198"
+          },
+          {
+            "sujet": "decompte",
+            "extrait": "la durée totale de maintien de la rémunération calculée sur une période de 12 mois consécutifs ne peut excéder celle mentionnée plus haut",
+            "num": "VII-1",
+            "article": "KALIARTI000046522198"
+          }
+        ]
+      },
+      "notes": [
+        "Prévoyance déduite pour la seule part financée par l'employeur.",
+        "Pas de plafond au net écrit dans le chapitre VII."
+      ]
+    },
+    {
+      "id": "maladie.pro.2022",
+      "theme": "maladie",
+      "effet": {
+        "debut": "2022-11-05",
+        "condition": "Version étendue par arrêté du 24 octobre 2022 (JO du 4 novembre 2022)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-14",
+      "source": [
+        {
+          "texte": "KALITEXT000026803629",
+          "titre_texte": "Convention collective nationale des commerces de détail non alimentaires du 9 mai 2012",
+          "article": "KALIARTI000046522198",
+          "num": "VII-1",
+          "extension": "2022-11-04"
+        },
+        {
+          "texte": "KALITEXT000026803629",
+          "titre_texte": "Convention collective nationale des commerces de détail non alimentaires du 9 mai 2012",
+          "article": "KALIARTI000046522200",
+          "num": "VII-2",
+          "extension": "2022-11-04"
+        }
+      ],
+      "parametres": {
+        "origine": "professionnelle",
+        "carence_jours": 0,
+        "anciennete_min_mois": 6,
+        "periode_reference_mois": 12,
+        "deduction_ij": "brutes",
+        "paliers": [
+          {
+            "anciennete_min_annees": 0.5,
+            "periodes": [
+              {
+                "jours": 30,
+                "taux": 90
+              },
+              {
+                "jours": 30,
+                "taux": 70
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 6,
+            "periodes": [
+              {
+                "jours": 40,
+                "taux": 90
+              },
+              {
+                "jours": 40,
+                "taux": 70
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 11,
+            "periodes": [
+              {
+                "jours": 50,
+                "taux": 90
+              },
+              {
+                "jours": 50,
+                "taux": 70
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 16,
+            "periodes": [
+              {
+                "jours": 60,
+                "taux": 90
+              },
+              {
+                "jours": 60,
+                "taux": 70
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 21,
+            "periodes": [
+              {
+                "jours": 70,
+                "taux": 90
+              },
+              {
+                "jours": 70,
+                "taux": 70
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 26,
+            "periodes": [
+              {
+                "jours": 80,
+                "taux": 90
+              },
+              {
+                "jours": 80,
+                "taux": 70
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 31,
+            "periodes": [
+              {
+                "jours": 90,
+                "taux": 90
+              },
+              {
+                "jours": 90,
+                "taux": 70
+              }
+            ]
+          }
+        ],
+        "assiette": "brut",
+        "plafond_net": false,
+        "salaire_reference": "rémunération brute du salarié (le texte ne précise pas de période de référence)",
+        "decompte": "12 mois consécutifs",
+        "citations": [
+          {
+            "sujet": "assiette",
+            "extrait": "90 % de sa rémunération brute pendant les 30 premiers jours calendaires, déduction faite des indemnités journalières de la sécurité sociale",
+            "num": "VII-1",
+            "article": "KALIARTI000046522198"
+          },
+          {
+            "sujet": "decompte",
+            "extrait": "la durée totale de maintien de la rémunération calculée sur une période de 12 mois consécutifs ne peut excéder celle mentionnée plus haut",
+            "num": "VII-1",
+            "article": "KALIARTI000046522198"
+          }
+        ]
+      },
+      "notes": [
+        "Dès 6 mois d'ancienneté, indemnisation dès le 1er jour, mêmes montants que la maladie.",
+        "Pas de plafond au net écrit dans le chapitre VII."
+      ]
+    },
+    {
+      "id": "anciennete.2023",
+      "theme": "anciennete",
+      "effet": {
+        "debut": "2023-12-16",
+        "condition": "Version étendue par arrêté du 8 décembre 2023 (JO du 15 décembre 2023)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000026803629",
+          "titre_texte": "Convention collective nationale des commerces de détail non alimentaires du 9 mai 2012",
+          "article": "KALIARTI000047130343",
+          "num": "XIII-2",
+          "extension": "2023-12-15"
+        }
+      ],
+      "parametres": {
+        "base": "minimum_conventionnel",
+        "incluse_dans_minimum": false,
+        "paliers": [
+          {
+            "annees": 3,
+            "taux": 3
+          },
+          {
+            "annees": 6,
+            "taux": 6
+          },
+          {
+            "annees": 9,
+            "taux": 9
+          },
+          {
+            "annees": 12,
+            "taux": 12
+          },
+          {
+            "annees": 15,
+            "taux": 15
+          }
+        ],
+        "formule": "Taux × salaire minimum mensuel du niveau I (quel que soit le niveau du salarié), niveaux I à VI seulement."
+      },
+      "notes": [
+        "Prorata pour le temps partiel et les absences non indemnisées ; congé parental à temps plein compté pour moitié."
+      ]
+    },
+    {
+      "id": "majorations.2023",
+      "theme": "majorations",
+      "effet": {
+        "debut": "2023-03-02",
+        "condition": "Chapitre IX, étendu par arrêté du 3 février 2023 (JO du 1er mars 2023)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000026803629",
+          "titre_texte": "Convention collective nationale des commerces de détail non alimentaires du 9 mai 2012",
+          "article": "KALIARTI000047248687",
+          "num": "IX-I-9",
+          "extension": "2023-03-01"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "heures_supplementaires",
+            "libelle": "Entre 35 et 39 heures en moyenne (aménagement annuel)",
+            "de_heure": 36,
+            "a_heure": 39,
+            "taux": 25,
+            "unite": "pourcent"
+          },
+          {
+            "type": "heures_supplementaires",
+            "libelle": "Au-delà de 39 heures en moyenne",
+            "de_heure": 40,
+            "taux": 50,
+            "unite": "pourcent"
+          }
+        ]
+      },
+      "notes": [
+        "Ces taux visent l'aménagement du temps de travail sur l'année (heures au-delà de 1 607 heures). Contingent : 180 heures."
+      ]
+    }
+  ],
+  "sans_disposition": {
+    "primes": "Pas de 13e mois ni de prime de vacances conventionnelle.",
+    "anciennete_absences": "Code du travail : Paternité, adoption et grossesse assimilées ; congé parental à temps plein pour moitié (comme la loi). (Relu sur Légifrance le 24/11/2026.)"
+  }
+}

@@ -1,0 +1,1188 @@
+{
+  "idcc": "1501",
+  "titre": "Convention collective nationale de la restauration rapide du 18 mars 1988",
+  "titre_court": "Restauration rapide",
+  "mots_cles": [
+    "restauration rapide",
+    "fast-food",
+    "snacking",
+    "RR"
+  ],
+  "kali": {
+    "cont": "KALICONT000005635596",
+    "kali_data": "3.539.0"
+  },
+  "classifications": [
+    {
+      "id": "rr",
+      "libelle": "Grille de la restauration rapide (art. 44)",
+      "niveaux": [
+        {
+          "id": "I-A",
+          "libelle": "Niveau I, échelon A",
+          "categorie": "employe",
+          "position": "I",
+          "alias_dsn": [
+            "\\bniv\\w*\\.?\\s*(I|1)\\b.*\\b[ée]ch\\w*\\.?\\s*A\\b",
+            "^\\s*(I|1)\\s*[-/ ]?\\s*A\\s*$"
+          ]
+        },
+        {
+          "id": "I-B",
+          "libelle": "Niveau I, échelon B",
+          "categorie": "employe",
+          "position": "I",
+          "alias_dsn": [
+            "\\bniv\\w*\\.?\\s*(I|1)\\b.*\\b[ée]ch\\w*\\.?\\s*B\\b",
+            "^\\s*(I|1)\\s*[-/ ]?\\s*B\\s*$"
+          ]
+        },
+        {
+          "id": "II-A",
+          "libelle": "Niveau II, échelon A",
+          "categorie": "employe",
+          "position": "II",
+          "alias_dsn": [
+            "\\bniv\\w*\\.?\\s*(II|2)\\b.*\\b[ée]ch\\w*\\.?\\s*A\\b",
+            "^\\s*(II|2)\\s*[-/ ]?\\s*A\\s*$"
+          ]
+        },
+        {
+          "id": "II-B",
+          "libelle": "Niveau II, échelon B",
+          "categorie": "employe",
+          "position": "II",
+          "alias_dsn": [
+            "\\bniv\\w*\\.?\\s*(II|2)\\b.*\\b[ée]ch\\w*\\.?\\s*B\\b",
+            "^\\s*(II|2)\\s*[-/ ]?\\s*B\\s*$"
+          ]
+        },
+        {
+          "id": "III-A",
+          "libelle": "Niveau III, échelon A",
+          "categorie": "employe",
+          "position": "III",
+          "alias_dsn": [
+            "\\bniv\\w*\\.?\\s*(III|3)\\b.*\\b[ée]ch\\w*\\.?\\s*A\\b",
+            "^\\s*(III|3)\\s*[-/ ]?\\s*A\\s*$"
+          ]
+        },
+        {
+          "id": "III-B",
+          "libelle": "Niveau III, échelon B",
+          "categorie": "employe",
+          "position": "III",
+          "alias_dsn": [
+            "\\bniv\\w*\\.?\\s*(III|3)\\b.*\\b[ée]ch\\w*\\.?\\s*B\\b",
+            "^\\s*(III|3)\\s*[-/ ]?\\s*B\\s*$"
+          ]
+        },
+        {
+          "id": "III-C",
+          "libelle": "Niveau III, échelon C",
+          "categorie": "employe",
+          "position": "III",
+          "alias_dsn": [
+            "\\bniv\\w*\\.?\\s*(III|3)\\b.*\\b[ée]ch\\w*\\.?\\s*C\\b",
+            "^\\s*(III|3)\\s*[-/ ]?\\s*C\\s*$"
+          ]
+        },
+        {
+          "id": "IV-A",
+          "libelle": "Niveau IV, échelon A",
+          "categorie": "agent_maitrise",
+          "position": "IV",
+          "alias_dsn": [
+            "\\bniv\\w*\\.?\\s*(IV|4)\\b.*\\b[ée]ch\\w*\\.?\\s*A\\b",
+            "^\\s*(IV|4)\\s*[-/ ]?\\s*A\\s*$"
+          ]
+        },
+        {
+          "id": "IV-B",
+          "libelle": "Niveau IV, échelon B",
+          "categorie": "agent_maitrise",
+          "position": "IV",
+          "alias_dsn": [
+            "\\bniv\\w*\\.?\\s*(IV|4)\\b.*\\b[ée]ch\\w*\\.?\\s*B\\b",
+            "^\\s*(IV|4)\\s*[-/ ]?\\s*B\\s*$"
+          ]
+        },
+        {
+          "id": "IV-C",
+          "libelle": "Niveau IV, échelon C",
+          "categorie": "agent_maitrise",
+          "position": "IV",
+          "alias_dsn": [
+            "\\bniv\\w*\\.?\\s*(IV|4)\\b.*\\b[ée]ch\\w*\\.?\\s*C\\b",
+            "^\\s*(IV|4)\\s*[-/ ]?\\s*C\\s*$"
+          ]
+        },
+        {
+          "id": "IV-D",
+          "libelle": "Niveau IV, échelon D",
+          "categorie": "agent_maitrise",
+          "position": "IV",
+          "alias_dsn": [
+            "\\bniv\\w*\\.?\\s*(IV|4)\\b.*\\b[ée]ch\\w*\\.?\\s*D\\b",
+            "^\\s*(IV|4)\\s*[-/ ]?\\s*D\\s*$"
+          ]
+        },
+        {
+          "id": "V-A",
+          "libelle": "Niveau V, échelon A",
+          "categorie": "cadre",
+          "position": "V",
+          "alias_dsn": [
+            "\\bniv\\w*\\.?\\s*(V|5)\\b.*\\b[ée]ch\\w*\\.?\\s*A\\b",
+            "^\\s*(V|5)\\s*[-/ ]?\\s*A\\s*$"
+          ]
+        },
+        {
+          "id": "V-B",
+          "libelle": "Niveau V, échelon B",
+          "categorie": "cadre",
+          "position": "V",
+          "alias_dsn": [
+            "\\bniv\\w*\\.?\\s*(V|5)\\b.*\\b[ée]ch\\w*\\.?\\s*B\\b",
+            "^\\s*(V|5)\\s*[-/ ]?\\s*B\\s*$"
+          ]
+        },
+        {
+          "id": "V-C",
+          "libelle": "Niveau V, échelon C",
+          "categorie": "cadre",
+          "position": "V",
+          "alias_dsn": [
+            "\\bniv\\w*\\.?\\s*(V|5)\\b.*\\b[ée]ch\\w*\\.?\\s*C\\b",
+            "^\\s*(V|5)\\s*[-/ ]?\\s*C\\s*$"
+          ]
+        }
+      ]
+    }
+  ],
+  "regles": [
+    {
+      "id": "minima.horaire.2024",
+      "theme": "minima",
+      "effet": {
+        "debut": "2024-08-10",
+        "condition": "Toutes entreprises : lendemain de la publication de l'arrêté d'extension (JO du 9 août 2024). Adhérents des organisations signataires : dès le 1er mai 2024.",
+        "fin": "2025-08-07"
+      },
+      "champ": {
+        "niveaux": [
+          "I-A",
+          "I-B",
+          "II-A",
+          "II-B",
+          "III-A",
+          "III-B",
+          "III-C",
+          "IV-A",
+          "IV-B",
+          "IV-C",
+          "IV-D"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000050051900",
+          "titre_texte": "Avenant n° 67 du 30 avril 2024 relatif aux minima conventionnels",
+          "article": "KALIARTI000050051907",
+          "num": "2",
+          "extension": "2024-08-09"
+        }
+      ],
+      "parametres": {
+        "unite": "horaire",
+        "valeurs": [
+          {
+            "niveau": "I-A",
+            "montant": 11.65
+          },
+          {
+            "niveau": "I-B",
+            "montant": 11.67
+          },
+          {
+            "niveau": "II-A",
+            "montant": 12.02
+          },
+          {
+            "niveau": "II-B",
+            "montant": 12.25
+          },
+          {
+            "niveau": "III-A",
+            "montant": 12.61
+          },
+          {
+            "niveau": "III-B",
+            "montant": 12.72
+          },
+          {
+            "niveau": "III-C",
+            "montant": 13.75
+          },
+          {
+            "niveau": "IV-A",
+            "montant": 14.76
+          },
+          {
+            "niveau": "IV-B",
+            "montant": 15.18
+          },
+          {
+            "niveau": "IV-C",
+            "montant": 15.79
+          },
+          {
+            "niveau": "IV-D",
+            "montant": 17.05
+          }
+        ]
+      }
+    },
+    {
+      "id": "minima.annuel.2024",
+      "theme": "minima",
+      "effet": {
+        "debut": "2024-08-10",
+        "condition": "Toutes entreprises : lendemain de la publication de l'arrêté d'extension (JO du 9 août 2024). Adhérents des organisations signataires : dès le 1er mai 2024.",
+        "fin": "2025-08-07"
+      },
+      "champ": {
+        "niveaux": [
+          "V-A",
+          "V-B",
+          "V-C"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000050051900",
+          "titre_texte": "Avenant n° 67 du 30 avril 2024 relatif aux minima conventionnels",
+          "article": "KALIARTI000050051907",
+          "num": "2",
+          "extension": "2024-08-09"
+        }
+      ],
+      "parametres": {
+        "unite": "annuel",
+        "assiette": "Rémunération annuelle brute tous éléments de salaire confondus.",
+        "valeurs": [
+          {
+            "niveau": "V-A",
+            "montant": 43899.49
+          },
+          {
+            "niveau": "V-B",
+            "montant": 45263.24
+          },
+          {
+            "niveau": "V-C",
+            "montant": 71197.75
+          }
+        ]
+      }
+    },
+    {
+      "id": "minima.horaire.2025",
+      "theme": "minima",
+      "effet": {
+        "debut": "2025-08-08",
+        "condition": "Toutes entreprises : lendemain de la publication de l'arrêté d'extension du 31 juillet 2025 (JO du 7 août 2025). Adhérents des organisations signataires : dès le 1er juin 2025."
+      },
+      "champ": {
+        "niveaux": [
+          "I-A",
+          "I-B",
+          "II-A",
+          "II-B",
+          "III-A",
+          "III-B",
+          "III-C",
+          "IV-A",
+          "IV-B",
+          "IV-C",
+          "IV-D"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000052133132",
+          "titre_texte": "Avenant n° 72 du 5 juin 2025 relatif aux minima conventionnels",
+          "article": "KALIARTI000052133139",
+          "num": "2",
+          "extension": "2025-08-07"
+        }
+      ],
+      "parametres": {
+        "unite": "horaire",
+        "valeurs": [
+          {
+            "niveau": "I-A",
+            "montant": 11.88
+          },
+          {
+            "niveau": "I-B",
+            "montant": 11.9
+          },
+          {
+            "niveau": "II-A",
+            "montant": 12.22
+          },
+          {
+            "niveau": "II-B",
+            "montant": 12.45
+          },
+          {
+            "niveau": "III-A",
+            "montant": 12.82
+          },
+          {
+            "niveau": "III-B",
+            "montant": 12.93
+          },
+          {
+            "niveau": "III-C",
+            "montant": 13.98
+          },
+          {
+            "niveau": "IV-A",
+            "montant": 15.01
+          },
+          {
+            "niveau": "IV-B",
+            "montant": 15.43
+          },
+          {
+            "niveau": "IV-C",
+            "montant": 16.05
+          },
+          {
+            "niveau": "IV-D",
+            "montant": 17.34
+          }
+        ]
+      }
+    },
+    {
+      "id": "minima.annuel.2025",
+      "theme": "minima",
+      "effet": {
+        "debut": "2025-08-08",
+        "condition": "Toutes entreprises : lendemain de la publication de l'arrêté d'extension du 31 juillet 2025 (JO du 7 août 2025). Adhérents des organisations signataires : dès le 1er juin 2025."
+      },
+      "champ": {
+        "niveaux": [
+          "V-A",
+          "V-B",
+          "V-C"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000052133132",
+          "titre_texte": "Avenant n° 72 du 5 juin 2025 relatif aux minima conventionnels",
+          "article": "KALIARTI000052133139",
+          "num": "2",
+          "extension": "2025-08-07"
+        }
+      ],
+      "parametres": {
+        "unite": "annuel",
+        "assiette": "Rémunération annuelle brute tous éléments de salaire confondus.",
+        "valeurs": [
+          {
+            "niveau": "V-A",
+            "montant": 44645.78
+          },
+          {
+            "niveau": "V-B",
+            "montant": 46032.71
+          },
+          {
+            "niveau": "V-C",
+            "montant": 72408.11
+          }
+        ]
+      }
+    },
+    {
+      "id": "essai.2025",
+      "theme": "periode_essai",
+      "effet": {
+        "debut": "2025-09-27",
+        "condition": "Version modifiée en 2025, étendue par arrêté du 18 septembre 2025 (JO du 26 septembre 2025) ; en vigueur dès le 8 février 2025 pour les adhérents."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000005672325",
+          "titre_texte": "Convention collective nationale de la restauration rapide du 18 mars 1988",
+          "article": "KALIARTI000050213492",
+          "num": "9",
+          "extension": "2025-09-26"
+        }
+      ],
+      "parametres": {
+        "conclu_le": "2024-11-08",
+        "lignes": [
+          {
+            "categories": [
+              "employe"
+            ],
+            "duree": 2,
+            "unite": "mois",
+            "renouvellement": 0
+          },
+          {
+            "categories": [
+              "agent_maitrise"
+            ],
+            "duree": 3,
+            "unite": "mois",
+            "renouvellement": 0
+          },
+          {
+            "categories": [
+              "cadre"
+            ],
+            "duree": 4,
+            "unite": "mois",
+            "renouvellement": 2
+          }
+        ]
+      },
+      "notes": [
+        "Renouvellement possible pour les cadres seulement, de la moitié de la durée initiale (6 mois au total)."
+      ]
+    },
+    {
+      "id": "preavis.1988",
+      "theme": "preavis",
+      "effet": {
+        "debut": "1988-12-13",
+        "condition": "Convention étendue par arrêté du 24 novembre 1988 (JO du 13 décembre 1988)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000005672325",
+          "titre_texte": "Convention collective nationale de la restauration rapide du 18 mars 1988",
+          "article": "KALIARTI000005833465",
+          "num": "12"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "motif": "tous",
+            "categories": [
+              "cadre"
+            ],
+            "duree": 3,
+            "unite": "mois"
+          },
+          {
+            "motif": "tous",
+            "categories": [
+              "agent_maitrise"
+            ],
+            "duree": 1,
+            "unite": "mois"
+          },
+          {
+            "motif": "tous",
+            "categories": [
+              "agent_maitrise"
+            ],
+            "anciennete_min_annees": 2,
+            "duree": 2,
+            "unite": "mois"
+          },
+          {
+            "motif": "tous",
+            "categories": [
+              "employe"
+            ],
+            "duree": 8,
+            "unite": "jours"
+          },
+          {
+            "motif": "demission",
+            "categories": [
+              "employe"
+            ],
+            "anciennete_min_annees": 0.5,
+            "duree": 15,
+            "unite": "jours"
+          },
+          {
+            "motif": "demission",
+            "categories": [
+              "employe"
+            ],
+            "anciennete_min_annees": 2,
+            "duree": 1,
+            "unite": "mois"
+          },
+          {
+            "motif": "licenciement",
+            "categories": [
+              "employe"
+            ],
+            "anciennete_min_annees": 0.5,
+            "duree": 1,
+            "unite": "mois"
+          },
+          {
+            "motif": "licenciement",
+            "categories": [
+              "employe"
+            ],
+            "anciennete_min_annees": 2,
+            "duree": 2,
+            "unite": "mois"
+          }
+        ]
+      },
+      "notes": [
+        "Le texte distingue ouvriers et employés : démission de 6 mois à 2 ans, 1 mois pour les ouvriers (15 jours pour les employés). La grille ne distinguant pas les ouvriers, les durées des employés sont retenues."
+      ]
+    },
+    {
+      "id": "maladie.1988",
+      "theme": "maladie",
+      "effet": {
+        "debut": "1988-12-13",
+        "condition": "Convention étendue par arrêté du 24 novembre 1988 (JO du 13 décembre 1988)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-14",
+      "source": [
+        {
+          "texte": "KALITEXT000005672325",
+          "titre_texte": "Convention collective nationale de la restauration rapide du 18 mars 1988",
+          "article": "KALIARTI000005833474",
+          "num": "19"
+        }
+      ],
+      "parametres": {
+        "origine": "non_professionnelle",
+        "carence_jours": 10,
+        "anciennete_min_mois": 36,
+        "periode_reference_mois": 12,
+        "deduction_ij": "brutes",
+        "paliers": [
+          {
+            "anciennete_min_annees": 3,
+            "periodes": [
+              {
+                "jours": 30,
+                "taux": 90
+              },
+              {
+                "jours": 30,
+                "taux": 70
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 8,
+            "periodes": [
+              {
+                "jours": 40,
+                "taux": 90
+              },
+              {
+                "jours": 40,
+                "taux": 70
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 13,
+            "periodes": [
+              {
+                "jours": 50,
+                "taux": 90
+              },
+              {
+                "jours": 50,
+                "taux": 70
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 18,
+            "periodes": [
+              {
+                "jours": 60,
+                "taux": 90
+              },
+              {
+                "jours": 60,
+                "taux": 70
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 23,
+            "periodes": [
+              {
+                "jours": 70,
+                "taux": 90
+              },
+              {
+                "jours": 70,
+                "taux": 70
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 28,
+            "periodes": [
+              {
+                "jours": 80,
+                "taux": 90
+              },
+              {
+                "jours": 80,
+                "taux": 70
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 33,
+            "periodes": [
+              {
+                "jours": 90,
+                "taux": 90
+              },
+              {
+                "jours": 90,
+                "taux": 70
+              }
+            ]
+          }
+        ],
+        "assiette": "brut",
+        "plafond_net": false,
+        "salaire_reference": "rémunération brute qu'il aurait gagnée, correspondant à l'horaire pratiqué pendant l'absence dans l'établissement",
+        "decompte": "12 mois antérieurs",
+        "citations": [
+          {
+            "sujet": "assiette",
+            "extrait": "Pendant 30 jours ils recevront 90 % de la rémunération brute qu'ils auraient gagnée s'ils avaient continué à travailler.",
+            "num": "19 B",
+            "article": "KALIARTI000005833474"
+          },
+          {
+            "sujet": "reference",
+            "extrait": "La rémunération à prendre en considération est celle correspondant à l'horaire pratiqué, pendant l'absence de l'intéressé, dans l'établissement.",
+            "num": "19 B",
+            "article": "KALIARTI000005833474"
+          },
+          {
+            "sujet": "decompte",
+            "extrait": "il sera tenu compte des indemnités déjà perçues par l'intéressé durant les 12 mois antérieurs",
+            "num": "19 B",
+            "article": "KALIARTI000005833474"
+          }
+        ]
+      },
+      "notes": [
+        "Indemnisation à partir du 11e jour d'absence.",
+        "Prévoyance : seule la part financée par l'employeur est déduite.",
+        "Le maintien légal (L1226-1) peut être plus favorable : retenir le plus favorable.",
+        "Pas de plafond au net écrit dans l'article 19."
+      ]
+    },
+    {
+      "id": "majorations.nuit.2026",
+      "theme": "majorations",
+      "effet": {
+        "debut": "2026-03-01",
+        "condition": "Version modifiée par l'accord égalité professionnelle (2025), étendue par arrêté du 6 février 2026."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000005672325",
+          "titre_texte": "Convention collective nationale de la restauration rapide du 18 mars 1988",
+          "article": "KALIARTI000005833506",
+          "num": "36",
+          "extension": "2026-02-12"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "nuit",
+            "libelle": "Heures travaillées entre 2 h et 6 h, salariés des niveaux I et II",
+            "de_heure": 2,
+            "a_heure": 6,
+            "taux": 25,
+            "unite": "pourcent"
+          }
+        ]
+      },
+      "notes": [
+        "Heures supplémentaires : taux légaux (art. 31). Frais de taxi après 22 h sans transport en commun : non modélisés."
+      ]
+    },
+    {
+      "id": "primes.2024",
+      "theme": "primes",
+      "effet": {
+        "debut": "2024-08-10",
+        "condition": "Lendemain de la publication de l'arrêté d'extension (JO du 9 août 2024) ; dès le 1er mai 2024 pour les adhérents."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000050051914",
+          "titre_texte": "Avenant n° 68 du 30 avril 2024 relatif à la prime annuelle conventionnelle",
+          "article": "KALIARTI000050051920",
+          "num": "2",
+          "extension": "2024-08-09"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "annuelle",
+            "libelle": "Prime annuelle conventionnelle, ancienneté 1 à 3 ans",
+            "montant": 215,
+            "anciennete_min_mois": 12,
+            "periodicite": "annuelle"
+          },
+          {
+            "type": "annuelle",
+            "libelle": "Prime annuelle conventionnelle, ancienneté 3 à 5 ans",
+            "montant": 285,
+            "anciennete_min_mois": 36,
+            "periodicite": "annuelle"
+          },
+          {
+            "type": "annuelle",
+            "libelle": "Prime annuelle conventionnelle, ancienneté 5 à 10 ans",
+            "montant": 365,
+            "anciennete_min_mois": 60,
+            "periodicite": "annuelle"
+          },
+          {
+            "type": "annuelle",
+            "libelle": "Prime annuelle conventionnelle, ancienneté 10 à 15 ans",
+            "montant": 475,
+            "anciennete_min_mois": 120,
+            "periodicite": "annuelle"
+          },
+          {
+            "type": "annuelle",
+            "libelle": "Prime annuelle conventionnelle, ancienneté 15 ans et plus",
+            "montant": 525,
+            "anciennete_min_mois": 180,
+            "periodicite": "annuelle"
+          }
+        ]
+      },
+      "notes": [
+        "Montants pour un temps plein ; temps partiel au prorata du temps de travail contractuel.",
+        "Ancienneté continue dans l'entreprise. Conditions de versement : art. 44.1 de la convention."
+      ]
+    },
+    {
+      "id": "absences.conv",
+      "theme": "absences",
+      "effet": {
+        "debut": "1988-10-01",
+        "debut_estime": true,
+        "condition": "Convention étendue."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000005672325",
+          "titre_texte": "Convention collective nationale de la restauration rapide du 18 mars 1988",
+          "article": "KALIARTI000005833514",
+          "num": "39"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "evenement": "mariage_pacs",
+            "libelle": "Mariage",
+            "jours": 4,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "naissance",
+            "libelle": "Naissance",
+            "jours": 3,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "mariage_enfant",
+            "libelle": "Mariage d'un enfant",
+            "jours": 1,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_conjoint",
+            "libelle": "Décès du conjoint",
+            "jours": 3,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_enfant",
+            "libelle": "Décès d'un enfant",
+            "jours": 3,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_parent",
+            "libelle": "Décès du père ou de la mère",
+            "jours": 2,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_beau_parent",
+            "libelle": "Décès des beaux-parents",
+            "jours": 1,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_frere_soeur",
+            "libelle": "Décès d'un frère ou d'une sœur",
+            "jours": 1,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_grand_parent",
+            "libelle": "Décès des grands-parents",
+            "jours": 1,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "demenagement",
+            "libelle": "Déménagement",
+            "jours": 2,
+            "unite": "ouvrables",
+            "condition": "2 jours par tranche de 3 ans, sur justificatif de domicile"
+          },
+          {
+            "evenement": "enfant_malade",
+            "libelle": "Maladie d'un enfant de 16 ans ou moins",
+            "jours": 1,
+            "unite": "ouvrables",
+            "condition": "1 jour par année civile, sur certificat médical"
+          },
+          {
+            "evenement": "enfant_malade",
+            "libelle": "Hospitalisation d'un enfant de 16 ans ou moins",
+            "jours": 3,
+            "unite": "ouvrables",
+            "condition": "3 jours par enfant et par année civile, sur certificat médical"
+          },
+          {
+            "evenement": "autre",
+            "libelle": "Journée défense et citoyenneté",
+            "jours": 1,
+            "unite": "ouvrables"
+          }
+        ]
+      },
+      "notes": [
+        "Sans condition d'ancienneté ; absences payées, à prendre au moment de l'événement.",
+        "Décès d'un enfant, du père ou de la mère, des beaux-parents, frères et sœurs, PACS, adoption et annonce du handicap d'un enfant : les minima légaux, plus élevés ou absents de la convention, s'appliquent."
+      ]
+    },
+    {
+      "id": "feries.conv",
+      "theme": "feries",
+      "effet": {
+        "debut": "1988-10-01",
+        "debut_estime": true,
+        "condition": "Convention étendue."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000005672325",
+          "titre_texte": "Convention collective nationale de la restauration rapide du 18 mars 1988",
+          "article": "KALIARTI000005833515",
+          "num": "40"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "maintien_salaire",
+            "libelle": "Jours fériés légaux (hors 1er mai)",
+            "anciennete_min_mois": 8,
+            "valeur": "Rémunérés ou compensés en temps, au choix de l'employeur",
+            "condition": "Rien n'est dû si le salarié est absent ce jour-là"
+          },
+          {
+            "type": "chomes",
+            "libelle": "1er mai",
+            "valeur": "Régime légal"
+          }
+        ]
+      },
+      "notes": [
+        "Le repos hebdomadaire pris à jour fixe ne peut pas être déplacé sur un jour férié sans l'accord du salarié."
+      ]
+    },
+    {
+      "id": "conges.fractionnement",
+      "theme": "conges",
+      "effet": {
+        "debut": "1988-10-01",
+        "debut_estime": true,
+        "condition": "Convention étendue."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000005672325",
+          "titre_texte": "Convention collective nationale de la restauration rapide du 18 mars 1988",
+          "article": "KALIARTI000005833510",
+          "num": "37"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "fractionnement",
+            "libelle": "Fractionnement",
+            "jours": 2,
+            "unite": "ouvrables",
+            "condition": "Seulement si l'employeur a refusé la prise du congé principal entre le 1er mai et le 31 octobre ; 1 jour pour 3 à 5 jours"
+          }
+        ]
+      },
+      "notes": [
+        "Hors ce cas, la convention écarte les jours de fractionnement légaux."
+      ]
+    },
+    {
+      "id": "avantages.conv",
+      "theme": "avantages",
+      "effet": {
+        "debut": "1988-10-01",
+        "debut_estime": true,
+        "condition": "Convention étendue."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000005672325",
+          "titre_texte": "Convention collective nationale de la restauration rapide du 18 mars 1988",
+          "article": "KALIARTI000005833516",
+          "num": "41"
+        },
+        {
+          "texte": "KALITEXT000005672325",
+          "titre_texte": "Convention collective nationale de la restauration rapide du 18 mars 1988",
+          "article": "KALIARTI000005833469",
+          "num": "14"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "habillage",
+            "libelle": "Indemnité de blanchissage",
+            "valeur": "3,32 % du minimum garanti par heure travaillée (0,15 € avec le MG à 4,39 €), dans la limite de 151,67 heures par mois",
+            "condition": "Si le blanchissage des vêtements de travail fournis est à la charge du salarié"
+          },
+          {
+            "type": "pause",
+            "libelle": "Pause rémunérée des femmes enceintes",
+            "valeur": "15 minutes par jour (2 × 15 minutes si la journée atteint 5 heures)",
+            "condition": "À partir du 5e mois avant la date présumée de l'accouchement"
+          }
+        ]
+      },
+      "notes": [
+        "Repas : pas de disposition conventionnelle relevée ; avantage en nature selon les règles générales (onglet « Code du travail »)."
+      ]
+    },
+    {
+      "id": "temps.2014",
+      "theme": "temps_travail",
+      "effet": {
+        "debut": "2014-01-01",
+        "debut_estime": true,
+        "condition": "Avenant n° 24 modifié par l'avenant n° 47 du 8 janvier 2014 (étendu)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000005672319",
+          "titre_texte": "Avenant n° 24 du 13 novembre 1998 relatif au travail à temps partiel",
+          "article": "KALIARTI000005833407",
+          "num": "4.4"
+        },
+        {
+          "texte": "KALITEXT000005672319",
+          "titre_texte": "Avenant n° 24 du 13 novembre 1998 relatif au travail à temps partiel",
+          "article": "KALIARTI000005833415",
+          "num": "4.11"
+        },
+        {
+          "texte": "KALITEXT000005672319",
+          "titre_texte": "Avenant n° 24 du 13 novembre 1998 relatif au travail à temps partiel",
+          "article": "KALIARTI000005833405",
+          "num": "4.3"
+        },
+        {
+          "texte": "KALITEXT000005672319",
+          "titre_texte": "Avenant n° 24 du 13 novembre 1998 relatif au travail à temps partiel",
+          "article": "KALIARTI000005833420",
+          "num": "5"
+        },
+        {
+          "texte": "KALITEXT000005672325",
+          "titre_texte": "Convention collective nationale de la restauration rapide du 18 mars 1988",
+          "article": "KALIARTI000005833491",
+          "num": "31.2"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "temps_partiel_min",
+            "libelle": "Durée minimale du temps partiel",
+            "heures": 24,
+            "valeur": "24 h par semaine ou 103 h 55 par mois ; 2 heures de travail continu au minimum par jour",
+            "condition": "Dérogation sur demande écrite et motivée du salarié"
+          },
+          {
+            "type": "complementaires_limite",
+            "libelle": "Plafond des heures complémentaires",
+            "valeur": "1/3 de la durée du contrat si le contrat le prévoit (20 % pour un contrat hebdomadaire)"
+          },
+          {
+            "type": "complementaires_taux",
+            "libelle": "Majoration jusqu'à 1/10 du contrat",
+            "taux": 10
+          },
+          {
+            "type": "complementaires_taux",
+            "libelle": "Majoration de 1/10 à 1/3 du contrat",
+            "taux": 25
+          },
+          {
+            "type": "complements_heures",
+            "libelle": "Avenants de complément d'heures",
+            "valeur": "6 par an au plus, 24 semaines au total ; heures au-delà majorées de 25 %"
+          },
+          {
+            "type": "coupure",
+            "libelle": "Coupure",
+            "valeur": "Une seule par jour, 5 heures au plus ; 4 par semaine au plus ; séquences d'au moins 2 heures ; aucune coupure pour les contrats de moins de 12 h par semaine (sauf demande du salarié)"
+          },
+          {
+            "type": "contingent_hs",
+            "libelle": "Contingent d'heures supplémentaires",
+            "heures": 220
+          },
+          {
+            "type": "pause",
+            "libelle": "Pause",
+            "valeur": "20 minutes dès 6 heures de travail"
+          }
+        ]
+      },
+      "notes": [
+        "Avenant n° 44 : durée minimale de 22 heures depuis 2012, remplacée par les 24 heures légales pour les contrats conclus depuis 2014.",
+        "Prime d'interruption pour les coupures : article 5 de l'avenant n° 24 (montant non relevé)."
+      ]
+    },
+    {
+      "id": "nuit.conv",
+      "theme": "nuit",
+      "effet": {
+        "debut": "1988-10-01",
+        "debut_estime": true,
+        "condition": "Convention étendue."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000005672325",
+          "titre_texte": "Convention collective nationale de la restauration rapide du 18 mars 1988",
+          "article": "KALIARTI000005833506",
+          "num": "36"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "plage",
+            "libelle": "Travail de nuit",
+            "valeur": "De 22 h à 7 h (ou de 21 h à 6 h après consultation du CSE)"
+          },
+          {
+            "type": "contrepartie_repos",
+            "libelle": "Repos compensateur des travailleurs de nuit",
+            "taux": 2,
+            "valeur": "2 % par heure de nuit"
+          },
+          {
+            "type": "contrepartie_financiere",
+            "libelle": "Heures entre minuit et 2 h",
+            "taux": 10,
+            "valeur": "Majoration de 10 %"
+          },
+          {
+            "type": "duree_max",
+            "libelle": "Durée moyenne",
+            "heures": 40,
+            "valeur": "40 h en moyenne sur 12 semaines"
+          },
+          {
+            "type": "pause",
+            "libelle": "Pause",
+            "valeur": "20 minutes dès 6 heures"
+          }
+        ]
+      },
+      "notes": [
+        "Avenants n° 48 (2014) et n° 55 (2018) sur le travail de nuit : majorations complémentaires possibles, non relevées."
+      ]
+    }
+  ],
+  "sans_disposition": {
+    "anciennete": "Pas de prime d'ancienneté conventionnelle (la prime annuelle conventionnelle, qui varie avec l'ancienneté, figure au thème Primes).",
+    "anciennete_absences": "Code du travail : Art. 13 et 19 : aucune règle propre. (Relu sur Légifrance le 24/11/2026.)"
+  },
+  "notes": [
+    "Accidents du travail et maladies professionnelles (art. 20) : indemnisation légale, dès 6 mois de présence (AT) ou 1 an (trajet, MP).",
+    "Catégorie du niveau III (employé) à confirmer sur le texte de classification."
+  ]
+}

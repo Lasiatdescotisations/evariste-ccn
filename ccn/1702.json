@@ -1,0 +1,1305 @@
+{
+  "idcc": "1702",
+  "titre": "Convention collective nationale des ouvriers des travaux publics du 15 décembre 1992",
+  "titre_court": "Travaux publics ouvriers",
+  "mots_cles": [
+    "travaux publics",
+    "TP",
+    "ouvrier TP",
+    "BTP",
+    "terrassement",
+    "voirie",
+    "canalisation",
+    "génie civil",
+    "FNTP",
+    "FRTP"
+  ],
+  "kali": {
+    "cont": "KALICONT000005635467",
+    "piste": "2026-12-13"
+  },
+  "classifications": [
+    {
+      "id": "ouv",
+      "libelle": "Ouvriers des travaux publics (niveaux I à IV)",
+      "categorie": "ouvrier",
+      "niveaux": [
+        {
+          "id": "I-1",
+          "libelle": "Niveau I, position 1, coefficient 100",
+          "categorie": "ouvrier",
+          "position": "I",
+          "coefficient": 100,
+          "alias_dsn": [
+            "\\bcoef\\w*\\.?\\s*100\\b",
+            "^\\s*100\\s*$"
+          ]
+        },
+        {
+          "id": "I-2",
+          "libelle": "Niveau I, position 2, coefficient 110",
+          "categorie": "ouvrier",
+          "position": "I",
+          "coefficient": 110,
+          "alias_dsn": [
+            "\\bcoef\\w*\\.?\\s*110\\b",
+            "^\\s*110\\s*$"
+          ]
+        },
+        {
+          "id": "II-1",
+          "libelle": "Niveau II, position 1, coefficient 125",
+          "categorie": "ouvrier",
+          "position": "II",
+          "coefficient": 125,
+          "alias_dsn": [
+            "\\bcoef\\w*\\.?\\s*125\\b",
+            "^\\s*125\\s*$"
+          ]
+        },
+        {
+          "id": "II-2",
+          "libelle": "Niveau II, position 2, coefficient 140",
+          "categorie": "ouvrier",
+          "position": "II",
+          "coefficient": 140,
+          "alias_dsn": [
+            "\\bcoef\\w*\\.?\\s*140\\b",
+            "^\\s*140\\s*$"
+          ]
+        },
+        {
+          "id": "III-1",
+          "libelle": "Niveau III, position 1, coefficient 150",
+          "categorie": "ouvrier",
+          "position": "III",
+          "coefficient": 150,
+          "alias_dsn": [
+            "\\bcoef\\w*\\.?\\s*150\\b",
+            "^\\s*150\\s*$"
+          ]
+        },
+        {
+          "id": "III-2",
+          "libelle": "Niveau III, position 2, coefficient 165",
+          "categorie": "ouvrier",
+          "position": "III",
+          "coefficient": 165,
+          "alias_dsn": [
+            "\\bcoef\\w*\\.?\\s*165\\b",
+            "^\\s*165\\s*$"
+          ]
+        },
+        {
+          "id": "IV",
+          "libelle": "Niveau IV, coefficient 180",
+          "categorie": "ouvrier",
+          "position": "IV",
+          "coefficient": 180,
+          "alias_dsn": [
+            "\\bcoef\\w*\\.?\\s*180\\b",
+            "^\\s*180\\s*$"
+          ]
+        }
+      ]
+    }
+  ],
+  "regles": [
+    {
+      "id": "minima.ara.2024",
+      "theme": "minima",
+      "effet": {
+        "debut": "2024-03-31",
+        "condition": "Lendemain de la publication de l'arrêté d'extension (JO du 30 mars 2024)."
+      },
+      "champ": {
+        "categories": [
+          "ouvrier"
+        ],
+        "territoire": "Auvergne-Rhône-Alpes"
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000049271209",
+          "titre_texte": "Auvergne-Rhône-Alpes Accord du 15 décembre 2023 relatif aux salaires minima hiérarchiques pour 2024",
+          "article": "KALIARTI000049271213",
+          "num": "1er",
+          "extension": "2024-03-30"
+        }
+      ],
+      "parametres": {
+        "unite": "annuel",
+        "valeurs": [
+          {
+            "niveau": "I-1",
+            "montant": 23085.0
+          },
+          {
+            "niveau": "I-2",
+            "montant": 23730.0
+          },
+          {
+            "niveau": "II-1",
+            "montant": 24619.0
+          },
+          {
+            "niveau": "II-2",
+            "montant": 26723.0
+          },
+          {
+            "niveau": "III-1",
+            "montant": 28391.0
+          },
+          {
+            "niveau": "III-2",
+            "montant": 30731.0
+          },
+          {
+            "niveau": "IV",
+            "montant": 33248.0
+          }
+        ]
+      },
+      "notes": [
+        "Dernier accord régional Auvergne-Rhône-Alpes publié dans KALI au 13/12/2026 (grille 2024). Les grilles 2025 et 2026 éventuelles n'y figurent pas : à vérifier auprès de la FRTP."
+      ]
+    },
+    {
+      "id": "essai.2012",
+      "theme": "periode_essai",
+      "effet": {
+        "debut": "2012-01-01",
+        "debut_estime": true,
+        "condition": "Accord du 5 octobre 2010 relatif aux périodes d'essai (étendu), en vigueur au 1er janvier 2012."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000005658951",
+          "titre_texte": "Convention collective nationale des ouvriers des travaux publics du 15 décembre 1992",
+          "article": "KALIARTI000005801751",
+          "num": "2.4"
+        }
+      ],
+      "parametres": {
+        "conclu_le": "2010-10-05",
+        "lignes": [
+          {
+            "categories": [
+              "ouvrier"
+            ],
+            "duree": 2,
+            "unite": "mois"
+          }
+        ]
+      },
+      "notes": [
+        "Pas de renouvellement pour les ouvriers."
+      ]
+    },
+    {
+      "id": "preavis.1993",
+      "theme": "preavis",
+      "effet": {
+        "debut": "1993-06-01",
+        "condition": "Convention étendue (arrêté du 27 mai 1993), en vigueur au 1er juin 1993."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000005658951",
+          "titre_texte": "Convention collective nationale des ouvriers des travaux publics du 15 décembre 1992",
+          "article": "KALIARTI000005801846",
+          "num": "10.1"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "motif": "tous",
+            "categories": [
+              "ouvrier"
+            ],
+            "duree": 2,
+            "unite": "jours"
+          },
+          {
+            "motif": "tous",
+            "categories": [
+              "ouvrier"
+            ],
+            "anciennete_min_annees": 0.25,
+            "duree": 2,
+            "unite": "semaines"
+          },
+          {
+            "motif": "licenciement",
+            "categories": [
+              "ouvrier"
+            ],
+            "anciennete_min_annees": 0.5,
+            "duree": 1,
+            "unite": "mois"
+          },
+          {
+            "motif": "licenciement",
+            "categories": [
+              "ouvrier"
+            ],
+            "anciennete_min_annees": 2,
+            "duree": 2,
+            "unite": "mois"
+          }
+        ]
+      },
+      "notes": [
+        "Démission : 2 jours jusqu'à 3 mois d'ancienneté, 2 semaines au-delà."
+      ]
+    },
+    {
+      "id": "maladie.2003",
+      "theme": "maladie",
+      "effet": {
+        "debut": "2005-01-01",
+        "condition": "Avenant du 24 juillet 2002 (tableaux), en vigueur au 1er janvier 2003 ; carence supprimée au 1er janvier 2005."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-15",
+      "source": [
+        {
+          "texte": "KALITEXT000005658951",
+          "titre_texte": "Convention collective nationale des ouvriers des travaux publics du 15 décembre 1992",
+          "article": "KALIARTI000005801810",
+          "num": "6.3"
+        }
+      ],
+      "parametres": {
+        "origine": "non_professionnelle",
+        "carence_jours": 3,
+        "anciennete_min_mois": 12,
+        "deduction_ij": "nettes",
+        "paliers": [
+          {
+            "anciennete_min_annees": 1,
+            "periodes": [
+              {
+                "jours": 45,
+                "taux": 100
+              },
+              {
+                "jours": 42,
+                "taux": 75
+              }
+            ]
+          }
+        ],
+        "assiette": "net",
+        "plafond_net": true,
+        "salaire_reference": "rémunération nette de l'ouvrier, dans la limite de 100 % du net mensuel",
+        "decompte": "non précisé par le texte (légal : 12 mois, D1226-4)",
+        "citations": [
+          {
+            "sujet": "assiette",
+            "extrait": "l'employeur maintiendra la rémunération nette de l'ouvrier justifiant de son arrêt de travail par la production d'un certificat médical, dans la limite de 100 % du net mensuel",
+            "num": "6.3",
+            "article": "KALIARTI000005801811"
+          },
+          {
+            "sujet": "assiette",
+            "extrait": "Les différents pourcentages figurant ci-dessous s'appliquent sur un salaire net perçu",
+            "num": "6.3",
+            "article": "KALIARTI000005801811"
+          }
+        ]
+      },
+      "notes": [
+        "Du 4e au 48e jour : 100 % du net ; du 49e au 90e : 75 %. Les jours de carence (3) sont eux-mêmes indemnisés à 100 % du net depuis 2005 pour 1 an d'ancienneté.",
+        "Accident de trajet : carence de 3 jours si l'arrêt est de 30 jours ou moins, puis 100 % jusqu'au 30e jour ; au-delà de 30 jours, 100 % du 1er au 90e jour."
+      ]
+    },
+    {
+      "id": "maladie.at.2003",
+      "theme": "maladie",
+      "effet": {
+        "debut": "2003-01-01",
+        "condition": "Avenant du 24 juillet 2002 (tableaux), en vigueur au 1er janvier 2003 ; carence supprimée au 1er janvier 2005."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-15",
+      "source": [
+        {
+          "texte": "KALITEXT000005658951",
+          "titre_texte": "Convention collective nationale des ouvriers des travaux publics du 15 décembre 1992",
+          "article": "KALIARTI000005801810",
+          "num": "6.3"
+        }
+      ],
+      "parametres": {
+        "origine": "professionnelle",
+        "carence_jours": 0,
+        "anciennete_min_mois": 12,
+        "deduction_ij": "nettes",
+        "paliers": [
+          {
+            "anciennete_min_annees": 1,
+            "periodes": [
+              {
+                "jours": 90,
+                "taux": 100
+              }
+            ]
+          }
+        ],
+        "assiette": "net",
+        "plafond_net": true,
+        "salaire_reference": "rémunération nette de l'ouvrier, dans la limite de 100 % du net mensuel",
+        "decompte": "non précisé par le texte (légal : 12 mois, D1226-4)",
+        "citations": [
+          {
+            "sujet": "assiette",
+            "extrait": "l'employeur maintiendra la rémunération nette de l'ouvrier justifiant de son arrêt de travail par la production d'un certificat médical, dans la limite de 100 % du net mensuel",
+            "num": "6.3",
+            "article": "KALIARTI000005801811"
+          },
+          {
+            "sujet": "assiette",
+            "extrait": "Les différents pourcentages figurant ci-dessous s'appliquent sur un salaire net perçu",
+            "num": "6.3",
+            "article": "KALIARTI000005801811"
+          }
+        ]
+      },
+      "notes": [
+        "Arrêt de 30 jours ou moins : 90 % du 1er au 15e jour, 100 % du 16e au 30e. Arrêt de plus de 30 jours : 100 % du 1er au 90e jour."
+      ]
+    },
+    {
+      "id": "primes.vacances",
+      "theme": "primes",
+      "effet": {
+        "debut": "1993-06-01",
+        "condition": "Convention étendue."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000005658951",
+          "titre_texte": "Convention collective nationale des ouvriers des travaux publics du 15 décembre 1992",
+          "article": "KALIARTI000005801804",
+          "num": "5.8"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "vacances",
+            "libelle": "Prime de vacances",
+            "taux": 30,
+            "assiette": "Indemnité de congé correspondant à 24 jours ouvrables",
+            "periodicite": "annuelle",
+            "versement": "Avec l'indemnité de congé (caisse de congés payés BTP)"
+          }
+        ]
+      },
+      "notes": [
+        "Condition : 1 200 heures de travail dans le BTP au cours de l'année de référence (maladie non opposable)."
+      ]
+    },
+    {
+      "id": "majorations.1993",
+      "theme": "majorations",
+      "effet": {
+        "debut": "2003-01-01",
+        "condition": "Convention étendue."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000005658951",
+          "titre_texte": "Convention collective nationale des ouvriers des travaux publics du 15 décembre 1992",
+          "article": "KALIARTI000005801763",
+          "num": "3.8"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "heures_supplementaires",
+            "de_heure": 36,
+            "a_heure": 43,
+            "taux": 25,
+            "unite": "pourcent"
+          },
+          {
+            "type": "heures_supplementaires",
+            "de_heure": 44,
+            "taux": 50,
+            "unite": "pourcent"
+          }
+        ]
+      },
+      "notes": [
+        "Taux légaux (la convention renvoie à la loi)."
+      ]
+    },
+    {
+      "id": "deplacements.ain.2024",
+      "theme": "deplacements",
+      "effet": {
+        "debut": "2024-03-31",
+        "condition": "Lendemain de la publication de l'arrêté d'extension (JO du 30 mars 2024)."
+      },
+      "champ": {
+        "categories": [
+          "ouvrier"
+        ],
+        "territoire": "Ain"
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000049271253",
+          "titre_texte": "Rhône-Alpes Accord du 15 décembre 2023 relatif au barème des indemnités de petits déplacements pour 2024",
+          "article": "KALIARTI000049271256",
+          "num": "1er",
+          "extension": "2024-03-30"
+        }
+      ],
+      "parametres": {
+        "zones": [
+          {
+            "zone": "1A",
+            "km_min": 0,
+            "km_max": 4,
+            "trajet": 0.57,
+            "transport": 0.86
+          },
+          {
+            "zone": "1B",
+            "km_min": 4,
+            "km_max": 10,
+            "trajet": 1.35,
+            "transport": 3.0
+          },
+          {
+            "zone": "2",
+            "km_min": 10,
+            "km_max": 20,
+            "trajet": 2.66,
+            "transport": 6.42
+          },
+          {
+            "zone": "3",
+            "km_min": 20,
+            "km_max": 30,
+            "trajet": 4.04,
+            "transport": 10.53
+          },
+          {
+            "zone": "4",
+            "km_min": 30,
+            "km_max": 40,
+            "trajet": 5.34,
+            "transport": 14.81
+          },
+          {
+            "zone": "5",
+            "km_min": 40,
+            "km_max": 50,
+            "trajet": 6.86,
+            "transport": 19.03
+          }
+        ],
+        "repas": 13.2,
+        "mesure": "zones concentriques autour du point de départ (siège, agence ou bureau)"
+      },
+      "notes": [
+        "Transport et trajet majorés de 25 % en zone de montagne.",
+        "Barème 2024, dernier publié dans KALI. Aussi applicable aux ETAM non sédentaires (repas et transport). Non cumulable avec le grand déplacement."
+      ]
+    },
+    {
+      "id": "deplacements.drome_ardeche.2024",
+      "theme": "deplacements",
+      "effet": {
+        "debut": "2024-03-31",
+        "condition": "Lendemain de la publication de l'arrêté d'extension (JO du 30 mars 2024)."
+      },
+      "champ": {
+        "categories": [
+          "ouvrier"
+        ],
+        "territoire": "Drôme, Ardèche"
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000049271253",
+          "titre_texte": "Rhône-Alpes Accord du 15 décembre 2023 relatif au barème des indemnités de petits déplacements pour 2024",
+          "article": "KALIARTI000049271256",
+          "num": "1er",
+          "extension": "2024-03-30"
+        }
+      ],
+      "parametres": {
+        "zones": [
+          {
+            "zone": "1A",
+            "km_min": 0,
+            "km_max": 5,
+            "trajet": 0.78,
+            "transport": 1.88
+          },
+          {
+            "zone": "1B",
+            "km_min": 5,
+            "km_max": 10,
+            "trajet": 1.4,
+            "transport": 3.2
+          },
+          {
+            "zone": "2",
+            "km_min": 10,
+            "km_max": 20,
+            "trajet": 3.06,
+            "transport": 6.36
+          },
+          {
+            "zone": "3",
+            "km_min": 20,
+            "km_max": 30,
+            "trajet": 4.46,
+            "transport": 10.18
+          },
+          {
+            "zone": "4",
+            "km_min": 30,
+            "km_max": 40,
+            "trajet": 6.07,
+            "transport": 14.3
+          },
+          {
+            "zone": "5",
+            "km_min": 40,
+            "km_max": 50,
+            "trajet": 7.44,
+            "transport": 18.22
+          }
+        ],
+        "repas": 13.2,
+        "mesure": "zones concentriques autour du point de départ (siège, agence ou bureau)"
+      },
+      "notes": [
+        "Barème 2024, dernier publié dans KALI. Aussi applicable aux ETAM non sédentaires (repas et transport). Non cumulable avec le grand déplacement."
+      ]
+    },
+    {
+      "id": "deplacements.isere.2024",
+      "theme": "deplacements",
+      "effet": {
+        "debut": "2024-03-31",
+        "condition": "Lendemain de la publication de l'arrêté d'extension (JO du 30 mars 2024)."
+      },
+      "champ": {
+        "categories": [
+          "ouvrier"
+        ],
+        "territoire": "Isère"
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000049271253",
+          "titre_texte": "Rhône-Alpes Accord du 15 décembre 2023 relatif au barème des indemnités de petits déplacements pour 2024",
+          "article": "KALIARTI000049271256",
+          "num": "1er",
+          "extension": "2024-03-30"
+        }
+      ],
+      "parametres": {
+        "zones": [
+          {
+            "zone": "1A",
+            "km_min": 0,
+            "km_max": 5,
+            "trajet": 0.69,
+            "transport": 1.16
+          },
+          {
+            "zone": "1B",
+            "km_min": 5,
+            "km_max": 10,
+            "trajet": 1.97,
+            "transport": 3.5
+          },
+          {
+            "zone": "2",
+            "km_min": 10,
+            "km_max": 20,
+            "trajet": 3.81,
+            "transport": 6.87
+          },
+          {
+            "zone": "3",
+            "km_min": 20,
+            "km_max": 30,
+            "trajet": 5.89,
+            "transport": 11.23
+          },
+          {
+            "zone": "4",
+            "km_min": 30,
+            "km_max": 40,
+            "trajet": 7.97,
+            "transport": 15.55
+          },
+          {
+            "zone": "5",
+            "km_min": 40,
+            "km_max": 50,
+            "trajet": 9.93,
+            "transport": 19.62
+          }
+        ],
+        "repas": 13.2,
+        "mesure": "zones concentriques autour du point de départ (siège, agence ou bureau)"
+      },
+      "notes": [
+        "Repas de nuit : 13,97 €. Clause « panier » propre à l'Isère maintenue.",
+        "Barème 2024, dernier publié dans KALI. Aussi applicable aux ETAM non sédentaires (repas et transport). Non cumulable avec le grand déplacement."
+      ]
+    },
+    {
+      "id": "deplacements.loire.2024",
+      "theme": "deplacements",
+      "effet": {
+        "debut": "2024-03-31",
+        "condition": "Lendemain de la publication de l'arrêté d'extension (JO du 30 mars 2024)."
+      },
+      "champ": {
+        "categories": [
+          "ouvrier"
+        ],
+        "territoire": "Loire"
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000049271253",
+          "titre_texte": "Rhône-Alpes Accord du 15 décembre 2023 relatif au barème des indemnités de petits déplacements pour 2024",
+          "article": "KALIARTI000049271256",
+          "num": "1er",
+          "extension": "2024-03-30"
+        }
+      ],
+      "parametres": {
+        "zones": [
+          {
+            "zone": "1",
+            "km_min": 0,
+            "km_max": 10,
+            "trajet": 1.62,
+            "transport": 3.34
+          },
+          {
+            "zone": "2",
+            "km_min": 10,
+            "km_max": 20,
+            "trajet": 3.33,
+            "transport": 6.8
+          },
+          {
+            "zone": "3",
+            "km_min": 20,
+            "km_max": 30,
+            "trajet": 4.95,
+            "transport": 11.05
+          },
+          {
+            "zone": "4",
+            "km_min": 30,
+            "km_max": 40,
+            "trajet": 6.7,
+            "transport": 15.51
+          },
+          {
+            "zone": "5",
+            "km_min": 40,
+            "km_max": 50,
+            "trajet": 8.64,
+            "transport": 20.2
+          }
+        ],
+        "repas": 13.2,
+        "mesure": "zones concentriques autour du point de départ (siège, agence ou bureau)"
+      },
+      "notes": [
+        "Limites des zones non rappelées par l'accord : lecture 0-10, 10-20… km.",
+        "Barème 2024, dernier publié dans KALI. Aussi applicable aux ETAM non sédentaires (repas et transport). Non cumulable avec le grand déplacement."
+      ]
+    },
+    {
+      "id": "deplacements.rhone_entreprises_situees_hors.2024",
+      "theme": "deplacements",
+      "effet": {
+        "debut": "2024-03-31",
+        "condition": "Lendemain de la publication de l'arrêté d'extension (JO du 30 mars 2024)."
+      },
+      "champ": {
+        "categories": [
+          "ouvrier"
+        ],
+        "territoire": "Rhône (entreprises situées hors de la métropole de Lyon)"
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000049271253",
+          "titre_texte": "Rhône-Alpes Accord du 15 décembre 2023 relatif au barème des indemnités de petits déplacements pour 2024",
+          "article": "KALIARTI000049271256",
+          "num": "1er",
+          "extension": "2024-03-30"
+        }
+      ],
+      "parametres": {
+        "zones": [
+          {
+            "zone": "1A",
+            "km_min": 0,
+            "km_max": 4,
+            "trajet": 1.06,
+            "transport": 3.71
+          },
+          {
+            "zone": "1B",
+            "km_min": 4,
+            "km_max": 10,
+            "trajet": 1.78,
+            "transport": 4.65
+          },
+          {
+            "zone": "2",
+            "km_min": 10,
+            "km_max": 20,
+            "trajet": 3.3,
+            "transport": 8.91
+          },
+          {
+            "zone": "3",
+            "km_min": 20,
+            "km_max": 30,
+            "trajet": 4.76,
+            "transport": 13.84
+          },
+          {
+            "zone": "4",
+            "km_min": 30,
+            "km_max": 40,
+            "trajet": 6.22,
+            "transport": 19.18
+          },
+          {
+            "zone": "5",
+            "km_min": 40,
+            "km_max": 50,
+            "trajet": 7.58,
+            "transport": 24.21
+          }
+        ],
+        "repas": 13.2,
+        "mesure": "zones concentriques autour du point de départ (siège, agence ou bureau)"
+      },
+      "notes": [
+        "Barème 2024, dernier publié dans KALI. Aussi applicable aux ETAM non sédentaires (repas et transport). Non cumulable avec le grand déplacement."
+      ]
+    },
+    {
+      "id": "deplacements.rhone_entreprises_situees_dans.2024",
+      "theme": "deplacements",
+      "effet": {
+        "debut": "2024-03-31",
+        "condition": "Lendemain de la publication de l'arrêté d'extension (JO du 30 mars 2024)."
+      },
+      "champ": {
+        "categories": [
+          "ouvrier"
+        ],
+        "territoire": "Rhône (entreprises situées dans la métropole de Lyon)"
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000049271253",
+          "titre_texte": "Rhône-Alpes Accord du 15 décembre 2023 relatif au barème des indemnités de petits déplacements pour 2024",
+          "article": "KALIARTI000049271256",
+          "num": "1er",
+          "extension": "2024-03-30"
+        }
+      ],
+      "parametres": {
+        "zones": [
+          {
+            "zone": "1",
+            "km_min": 0,
+            "km_max": 10,
+            "trajet": 1.78,
+            "transport": 4.65
+          },
+          {
+            "zone": "2",
+            "km_min": 10,
+            "km_max": 20,
+            "trajet": 3.3,
+            "transport": 8.91
+          },
+          {
+            "zone": "3",
+            "km_min": 20,
+            "km_max": 30,
+            "trajet": 4.76,
+            "transport": 13.84
+          },
+          {
+            "zone": "4",
+            "km_min": 30,
+            "km_max": 40,
+            "trajet": 6.22,
+            "transport": 19.18
+          },
+          {
+            "zone": "5",
+            "km_min": 40,
+            "km_max": 50,
+            "trajet": 7.58,
+            "transport": 24.21
+          }
+        ],
+        "repas": 13.2,
+        "mesure": "zones concentriques autour du point de départ (siège, agence ou bureau)"
+      },
+      "notes": [
+        "Siège, agence ou bureau dans la métropole de Lyon : zone 1 de 0 à 10 km ; zones suivantes lues comme celles du Rhône.",
+        "Barème 2024, dernier publié dans KALI. Aussi applicable aux ETAM non sédentaires (repas et transport). Non cumulable avec le grand déplacement."
+      ]
+    },
+    {
+      "id": "deplacements.savoie.2024",
+      "theme": "deplacements",
+      "effet": {
+        "debut": "2024-03-31",
+        "condition": "Lendemain de la publication de l'arrêté d'extension (JO du 30 mars 2024)."
+      },
+      "champ": {
+        "categories": [
+          "ouvrier"
+        ],
+        "territoire": "Savoie"
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000049271253",
+          "titre_texte": "Rhône-Alpes Accord du 15 décembre 2023 relatif au barème des indemnités de petits déplacements pour 2024",
+          "article": "KALIARTI000049271256",
+          "num": "1er",
+          "extension": "2024-03-30"
+        }
+      ],
+      "parametres": {
+        "zones": [
+          {
+            "zone": "1",
+            "km_min": 0,
+            "km_max": 10,
+            "trajet": 2.17,
+            "transport": 4.79
+          },
+          {
+            "zone": "2",
+            "km_min": 10,
+            "km_max": 20,
+            "trajet": 4.22,
+            "transport": 9.57
+          },
+          {
+            "zone": "3",
+            "km_min": 20,
+            "km_max": 30,
+            "trajet": 6.51,
+            "transport": 14.36
+          },
+          {
+            "zone": "4",
+            "km_min": 30,
+            "km_max": 40,
+            "trajet": 8.45,
+            "transport": 19.14
+          },
+          {
+            "zone": "5",
+            "km_min": 40,
+            "km_max": 50,
+            "trajet": 10.62,
+            "transport": 23.93
+          }
+        ],
+        "repas": 13.2,
+        "mesure": "zones concentriques autour du point de départ (siège, agence ou bureau)"
+      },
+      "notes": [
+        "Clause « zone montagne » de Savoie maintenue.",
+        "Barème 2024, dernier publié dans KALI. Aussi applicable aux ETAM non sédentaires (repas et transport). Non cumulable avec le grand déplacement."
+      ]
+    },
+    {
+      "id": "deplacements.haute_savoie.2024",
+      "theme": "deplacements",
+      "effet": {
+        "debut": "2024-03-31",
+        "condition": "Lendemain de la publication de l'arrêté d'extension (JO du 30 mars 2024)."
+      },
+      "champ": {
+        "categories": [
+          "ouvrier"
+        ],
+        "territoire": "Haute-Savoie"
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000049271253",
+          "titre_texte": "Rhône-Alpes Accord du 15 décembre 2023 relatif au barème des indemnités de petits déplacements pour 2024",
+          "article": "KALIARTI000049271256",
+          "num": "1er",
+          "extension": "2024-03-30"
+        }
+      ],
+      "parametres": {
+        "zones": [
+          {
+            "zone": "1A",
+            "km_min": 0,
+            "km_max": 5,
+            "trajet": 0.95,
+            "transport": 1.93
+          },
+          {
+            "zone": "1B",
+            "km_min": 5,
+            "km_max": 10,
+            "trajet": 1.58,
+            "transport": 2.87
+          },
+          {
+            "zone": "2",
+            "km_min": 10,
+            "km_max": 20,
+            "trajet": 3.13,
+            "transport": 6.67
+          },
+          {
+            "zone": "3",
+            "km_min": 20,
+            "km_max": 30,
+            "trajet": 4.61,
+            "transport": 10.51
+          },
+          {
+            "zone": "4",
+            "km_min": 30,
+            "km_max": 40,
+            "trajet": 5.98,
+            "transport": 14.56
+          },
+          {
+            "zone": "5",
+            "km_min": 40,
+            "km_max": 50,
+            "trajet": 7.65,
+            "transport": 18.44
+          }
+        ],
+        "repas": 13.2,
+        "mesure": "zones concentriques autour du point de départ (siège, agence ou bureau)"
+      },
+      "notes": [
+        "Limites des zones 1A/1B non rappelées : lecture 0-5 / 5-10 km.",
+        "Barème 2024, dernier publié dans KALI. Aussi applicable aux ETAM non sédentaires (repas et transport). Non cumulable avec le grand déplacement."
+      ]
+    },
+    {
+      "id": "deplacements.allier_cantal_haute_loire_puy.2024",
+      "theme": "deplacements",
+      "effet": {
+        "debut": "2024-03-31",
+        "condition": "Lendemain de la publication de l'arrêté d'extension (JO du 30 mars 2024)."
+      },
+      "champ": {
+        "categories": [
+          "ouvrier"
+        ],
+        "territoire": "Allier, Cantal, Haute-Loire, Puy-de-Dôme"
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000049271266",
+          "titre_texte": "Auvergne Accord du 15 décembre 2023 relatif au barème des indemnités de petits déplacements pour 2024",
+          "article": "KALIARTI000049271269",
+          "num": "1er",
+          "extension": "2024-03-30"
+        }
+      ],
+      "parametres": {
+        "zones": [
+          {
+            "zone": "1A",
+            "km_min": 0,
+            "km_max": 5,
+            "trajet": 0.92,
+            "transport": 0.93
+          },
+          {
+            "zone": "1B",
+            "km_min": 5,
+            "km_max": 10,
+            "trajet": 2.04,
+            "transport": 2.78
+          },
+          {
+            "zone": "2",
+            "km_min": 10,
+            "km_max": 20,
+            "trajet": 3.32,
+            "transport": 5.59
+          },
+          {
+            "zone": "3",
+            "km_min": 20,
+            "km_max": 30,
+            "trajet": 5.1,
+            "transport": 9.3
+          },
+          {
+            "zone": "4",
+            "km_min": 30,
+            "km_max": 40,
+            "trajet": 6.78,
+            "transport": 13.0
+          },
+          {
+            "zone": "5",
+            "km_min": 40,
+            "km_max": 50,
+            "trajet": 8.6,
+            "transport": 16.75
+          }
+        ],
+        "repas": 13.2,
+        "mesure": "zones concentriques autour du point de départ (siège, agence ou bureau)"
+      },
+      "notes": [
+        "Ancienne région Auvergne.",
+        "Barème 2024, dernier publié dans KALI. Aussi applicable aux ETAM non sédentaires (repas et transport). Non cumulable avec le grand déplacement."
+      ]
+    },
+    {
+      "id": "absences.conv",
+      "theme": "absences",
+      "effet": {
+        "debut": "2013-01-01",
+        "debut_estime": true,
+        "condition": "Convention étendue."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000005658951",
+          "titre_texte": "Convention collective nationale des ouvriers des travaux publics du 15 décembre 1992",
+          "article": "KALIARTI000005801796",
+          "num": "5.2"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "evenement": "mariage_pacs",
+            "libelle": "Mariage",
+            "jours": 4,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "autre",
+            "libelle": "PACS (3 jours, inférieur au légal de 4 jours)",
+            "jours": 3,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "mariage_enfant",
+            "libelle": "Mariage d'un enfant",
+            "jours": 1,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_conjoint",
+            "libelle": "Obsèques du conjoint marié ou pacsé",
+            "jours": 3,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_enfant",
+            "libelle": "Obsèques d'un enfant",
+            "jours": 3,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_parent",
+            "libelle": "Obsèques du père, de la mère",
+            "jours": 3,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_beau_parent",
+            "libelle": "Obsèques d'un beau-parent",
+            "jours": 1,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_frere_soeur",
+            "libelle": "Obsèques d'un frère, d'une sœur",
+            "jours": 1,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_grand_parent",
+            "libelle": "Obsèques d'un grand-parent",
+            "jours": 1,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_petit_enfant",
+            "libelle": "Obsèques d'un petit-enfant",
+            "jours": 1,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_autre",
+            "libelle": "Obsèques d'un beau-frère, d'une belle-sœur",
+            "jours": 1,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "naissance",
+            "libelle": "Naissance",
+            "jours": 3,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "adoption",
+            "libelle": "Arrivée d'un enfant en vue d'adoption",
+            "jours": 3,
+            "unite": "ouvrables"
+          }
+        ]
+      },
+      "notes": [
+        "Décès d'un enfant (12 ou 14 jours), des beaux-parents, frères et sœurs (3 jours), PACS (4 jours) et annonce du handicap d'un enfant (10 jours) : les minima légaux, plus élevés, s'appliquent.",
+        "Absences non imputables sur les congés et sans perte de salaire."
+      ]
+    },
+    {
+      "id": "feries.conv",
+      "theme": "feries",
+      "effet": {
+        "debut": "1993-06-01",
+        "debut_estime": true,
+        "condition": "Convention étendue."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000005658951",
+          "titre_texte": "Convention collective nationale des ouvriers des travaux publics du 15 décembre 1992",
+          "article": "KALIARTI000005801795",
+          "num": "5.1"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "maintien_salaire",
+            "libelle": "Jours fériés légaux (11 jours)",
+            "valeur": "Payés comme le 1er mai, y compris pendant le chômage-intempéries ou les congés",
+            "condition": "200 heures de travail dans le BTP au cours des 2 mois précédents ; présence la veille et le lendemain (sauf absence autorisée ou maladie)"
+          },
+          {
+            "type": "autre",
+            "libelle": "Récupération",
+            "valeur": "Le chômage des jours fériés ne peut pas être récupéré"
+          }
+        ]
+      }
+    },
+    {
+      "id": "anciennete-absences",
+      "theme": "anciennete_absences",
+      "effet": {
+        "debut": "2026-11-27",
+        "condition": "Date de relecture de la règle sur Légifrance ; la date d’effet du texte n’a pas été relevée."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-11-27",
+      "source": [
+        {
+          "texte": "KALITEXT000005658951",
+          "titre_texte": "Texte de base : Convention collective nationale des ouvriers des travaux publics du 15 décembre 1992",
+          "article": "KALIARTI000005801850",
+          "num": "10.4"
+        }
+      ],
+      "parametres": {
+        "pour": [
+          "indemnite_licenciement"
+        ],
+        "lignes": [
+          {
+            "absence": "maladie",
+            "prise_en_compte": "totale",
+            "article": "art. 10.4"
+          },
+          {
+            "absence": "accident_trajet",
+            "prise_en_compte": "totale",
+            "article": "art. 10.4"
+          }
+        ]
+      },
+      "notes": [
+        "Art. 10.4 : sont comptées les interruptions pour maladie, accident et maternité, les congés payés et les absences exceptionnelles autorisées (même règle que le bâtiment). Les autres absences suivent le Code du travail. (Relu sur Légifrance le 27/11/2026.)",
+        "Repris de l’outil de calcul d’indemnités de rupture (V4.10), qui applique cette règle à l’ancienneté de l’indemnité. Les absences non citées suivent le Code du travail."
+      ]
+    }
+  ],
+  "sans_disposition": {
+    "anciennete": "Pas de prime d'ancienneté nationale pour les ouvriers des travaux publics.",
+    "conges": "Pas de congé d'ancienneté conventionnel pour les ouvriers : 30 jours ouvrables (5e semaine prise du 1er novembre au 31 mars à défaut d'accord, sans jours de fractionnement).",
+    "avantages": "Indemnité de repas : voir le thème Déplacements."
+  }
+}

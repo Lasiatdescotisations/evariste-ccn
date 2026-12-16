@@ -1,0 +1,819 @@
+{
+  "idcc": "2420",
+  "titre": "Convention collective nationale des cadres du bâtiment du 1er juin 2004",
+  "titre_court": "Bâtiment cadres",
+  "mots_cles": [
+    "cadres du bâtiment",
+    "BTP",
+    "bâtiment"
+  ],
+  "kali": {
+    "cont": "KALICONT000017941839",
+    "kali_data": "3.539.0"
+  },
+  "classifications": [
+    {
+      "id": "cadres",
+      "libelle": "Hiérarchie des cadres (coefficients 60 à 162)",
+      "categorie": "cadre",
+      "niveaux": [
+        {
+          "id": "60",
+          "libelle": "Coefficient 60",
+          "categorie": "cadre",
+          "coefficient": 60,
+          "alias_dsn": [
+            "\\b60\\b"
+          ]
+        },
+        {
+          "id": "65",
+          "libelle": "Coefficient 65",
+          "categorie": "cadre",
+          "coefficient": 65,
+          "alias_dsn": [
+            "\\b65\\b"
+          ]
+        },
+        {
+          "id": "70",
+          "libelle": "Coefficient 70",
+          "categorie": "cadre",
+          "coefficient": 70,
+          "alias_dsn": [
+            "\\b70\\b"
+          ]
+        },
+        {
+          "id": "75",
+          "libelle": "Coefficient 75",
+          "categorie": "cadre",
+          "coefficient": 75,
+          "alias_dsn": [
+            "\\b75\\b"
+          ]
+        },
+        {
+          "id": "80",
+          "libelle": "Coefficient 80",
+          "categorie": "cadre",
+          "coefficient": 80,
+          "alias_dsn": [
+            "\\b80\\b"
+          ]
+        },
+        {
+          "id": "85",
+          "libelle": "Coefficient 85",
+          "categorie": "cadre",
+          "coefficient": 85,
+          "alias_dsn": [
+            "\\b85\\b"
+          ]
+        },
+        {
+          "id": "90",
+          "libelle": "Coefficient 90",
+          "categorie": "cadre",
+          "coefficient": 90,
+          "alias_dsn": [
+            "\\b90\\b"
+          ]
+        },
+        {
+          "id": "95",
+          "libelle": "Coefficient 95",
+          "categorie": "cadre",
+          "coefficient": 95,
+          "alias_dsn": [
+            "\\b95\\b"
+          ]
+        },
+        {
+          "id": "100",
+          "libelle": "Coefficient 100",
+          "categorie": "cadre",
+          "coefficient": 100,
+          "alias_dsn": [
+            "\\b100\\b"
+          ]
+        },
+        {
+          "id": "103",
+          "libelle": "Coefficient 103",
+          "categorie": "cadre",
+          "coefficient": 103,
+          "alias_dsn": [
+            "\\b103\\b"
+          ]
+        },
+        {
+          "id": "108",
+          "libelle": "Coefficient 108",
+          "categorie": "cadre",
+          "coefficient": 108,
+          "alias_dsn": [
+            "\\b108\\b"
+          ]
+        },
+        {
+          "id": "120",
+          "libelle": "Coefficient 120",
+          "categorie": "cadre",
+          "coefficient": 120,
+          "alias_dsn": [
+            "\\b120\\b"
+          ]
+        },
+        {
+          "id": "130",
+          "libelle": "Coefficient 130",
+          "categorie": "cadre",
+          "coefficient": 130,
+          "alias_dsn": [
+            "\\b130\\b"
+          ]
+        },
+        {
+          "id": "162",
+          "libelle": "Coefficient 162",
+          "categorie": "cadre",
+          "coefficient": 162,
+          "alias_dsn": [
+            "\\b162\\b"
+          ]
+        }
+      ]
+    }
+  ],
+  "regles": [
+    {
+      "id": "minima.2023",
+      "theme": "minima",
+      "effet": {
+        "debut": "2023-02-01",
+        "fin": "2026-01-31",
+        "condition": "Avenant non étendu, en vigueur le 1er février 2023 pour les adhérents."
+      },
+      "champ": {
+        "adherents": [
+          "Organisations patronales signataires"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000047416384",
+          "titre_texte": "Avenant n° 75 du 25 janvier 2023 relatif aux appointements minimaux",
+          "article": "KALIARTI000047416388",
+          "num": "1er"
+        }
+      ],
+      "parametres": {
+        "unite": "mensuel",
+        "base_horaire_mensuelle": 169,
+        "valeurs": [
+          {
+            "niveau": "60",
+            "montant": 2212
+          },
+          {
+            "niveau": "65",
+            "montant": 2396
+          },
+          {
+            "niveau": "70",
+            "montant": 2573
+          },
+          {
+            "niveau": "75",
+            "montant": 2680
+          },
+          {
+            "niveau": "80",
+            "montant": 2853
+          },
+          {
+            "niveau": "85",
+            "montant": 3004
+          },
+          {
+            "niveau": "90",
+            "montant": 3150
+          },
+          {
+            "niveau": "95",
+            "montant": 3293
+          },
+          {
+            "niveau": "100",
+            "montant": 3404
+          },
+          {
+            "niveau": "103",
+            "montant": 3477
+          },
+          {
+            "niveau": "108",
+            "montant": 3607
+          },
+          {
+            "niveau": "120",
+            "montant": 3944
+          },
+          {
+            "niveau": "130",
+            "montant": 4198
+          },
+          {
+            "niveau": "162",
+            "montant": 5208
+          }
+        ]
+      },
+      "notes": [
+        "Montants pour 39 heures hebdomadaires, toutes zones. Avenants 2024 et 2025 absents de KALI : historique incomplet."
+      ]
+    },
+    {
+      "id": "minima.2026",
+      "theme": "minima",
+      "effet": {
+        "debut": "2026-02-01",
+        "condition": "Avenant n° 78 du 19 janvier 2026, non étendu ; signé côté employeurs par la FFB (la CAPEB n'est pas signataire)."
+      },
+      "champ": {
+        "adherents": [
+          "FFB"
+        ]
+      },
+      "statut": "brouillon",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "num": "Avenant n° 78",
+          "titre_texte": "Avenant n° 78 du 19 janvier 2026 relatif aux salaires des ingénieurs et cadres du bâtiment",
+          "url": "https://www.juristique.org/conventionnel/salaires-ingenieurs-cadres-batiment-2026"
+        },
+        {
+          "num": "Actualité",
+          "url": "https://www.editions-tissot.fr/actualite/droit-du-travail/salaires-minimaux-des-cadres-du-batiment-nouveaux-montants-au-1er-fevrier"
+        }
+      ],
+      "parametres": {
+        "unite": "mensuel",
+        "base_horaire_mensuelle": 169,
+        "valeurs": [
+          {
+            "niveau": "60",
+            "montant": 2356
+          },
+          {
+            "niveau": "65",
+            "montant": 2553
+          },
+          {
+            "niveau": "70",
+            "montant": 2740
+          },
+          {
+            "niveau": "75",
+            "montant": 2853
+          },
+          {
+            "niveau": "80",
+            "montant": 3036
+          },
+          {
+            "niveau": "85",
+            "montant": 3197
+          },
+          {
+            "niveau": "90",
+            "montant": 3353
+          },
+          {
+            "niveau": "95",
+            "montant": 3504
+          },
+          {
+            "niveau": "100",
+            "montant": 3622
+          },
+          {
+            "niveau": "103",
+            "montant": 3693
+          },
+          {
+            "niveau": "108",
+            "montant": 3827
+          },
+          {
+            "niveau": "120",
+            "montant": 4145
+          },
+          {
+            "niveau": "130",
+            "montant": 4411
+          },
+          {
+            "niveau": "162",
+            "montant": 5472
+          }
+        ]
+      },
+      "notes": [
+        "Texte absent de KALI : montants relevés sur une source secondaire, à confirmer sur l'avenant.",
+        "Cadres au forfait jours : minima majorés de 10 % (accord du 11 décembre 2012).",
+        "Nord et Pas-de-Calais : majoration de 2,78 %."
+      ]
+    },
+    {
+      "id": "essai.2004",
+      "theme": "periode_essai",
+      "effet": {
+        "debut": "2004-06-01",
+        "debut_estime": true,
+        "condition": "Convention non étendue : s'applique aux entreprises adhérentes d'une organisation patronale signataire."
+      },
+      "champ": {
+        "adherents": [
+          "Organisations patronales signataires"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000017941844",
+          "titre_texte": "Convention collective nationale des cadres du bâtiment du 1er juin 2004",
+          "article": "KALIARTI000017941870",
+          "num": "2.3"
+        }
+      ],
+      "parametres": {
+        "conclu_le": "2004-06-01",
+        "lignes": [
+          {
+            "categories": [
+              "cadre"
+            ],
+            "duree": 3,
+            "unite": "mois",
+            "renouvellement": 3
+          }
+        ]
+      }
+    },
+    {
+      "id": "preavis.2004",
+      "theme": "preavis",
+      "effet": {
+        "debut": "2004-06-01",
+        "debut_estime": true,
+        "condition": "Convention non étendue : s'applique aux entreprises adhérentes d'une organisation patronale signataire."
+      },
+      "champ": {
+        "adherents": [
+          "Organisations patronales signataires"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000017941844",
+          "titre_texte": "Convention collective nationale des cadres du bâtiment du 1er juin 2004",
+          "article": "KALIARTI000017941893",
+          "num": "7.1"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "motif": "tous",
+            "categories": [
+              "cadre"
+            ],
+            "duree": 2,
+            "unite": "mois"
+          },
+          {
+            "motif": "tous",
+            "categories": [
+              "cadre"
+            ],
+            "anciennete_min_annees": 2,
+            "duree": 3,
+            "unite": "mois"
+          }
+        ]
+      }
+    },
+    {
+      "id": "maladie.2004",
+      "theme": "maladie",
+      "effet": {
+        "debut": "2004-06-01",
+        "debut_estime": true,
+        "condition": "Convention non étendue : s'applique aux entreprises adhérentes d'une organisation patronale signataire."
+      },
+      "champ": {
+        "adherents": [
+          "Organisations patronales signataires"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-14",
+      "source": [
+        {
+          "texte": "KALITEXT000017941844",
+          "titre_texte": "Convention collective nationale des cadres du bâtiment du 1er juin 2004",
+          "article": "KALIARTI000017941886",
+          "num": "5.3"
+        }
+      ],
+      "parametres": {
+        "origine": "non_professionnelle",
+        "carence_jours": 0,
+        "anciennete_min_mois": 12,
+        "deduction_ij": "brutes",
+        "paliers": [
+          {
+            "anciennete_min_annees": 1,
+            "periodes": [
+              {
+                "jours": 90,
+                "taux": 100
+              }
+            ]
+          }
+        ],
+        "assiette": "non_precise",
+        "plafond_net": true,
+        "salaire_reference": "intégralité des appointements mensuels pendant 90 jours, sous reversement des IJSS",
+        "decompte": "non précisé par la CCN (90 premiers jours de l'arrêt) ; à défaut, le légal décompte sur 12 mois (D1226-4)",
+        "citations": [
+          {
+            "sujet": "reference",
+            "extrait": "l'employeur versera au cadre l'intégralité de ses appointements mensuels, sous réserve de reversement, par l'intéressé, des indemnités journalières qu'il percevra de la sécurité sociale",
+            "num": "5.3",
+            "article": "KALIARTI000017941886"
+          },
+          {
+            "sujet": "plafond",
+            "extrait": "ne pourra avoir pour effet d'excéder la rémunération qui aurait été perçue par le cadre s'il avait travaillé. Il sera tenu compte à cet effet de toutes les cotisations sociales et contributions sur salaire incombant au cadre concerné.",
+            "num": "5.3",
+            "article": "KALIARTI000017941886"
+          }
+        ]
+      },
+      "notes": [
+        "Ou 5 ans de service dans le BTP. Au-delà de 90 jours : prévoyance.",
+        "Assiette : « appointements mensuels », sans précision brut/net ; plafond tenant compte des cotisations salariales, donc au net."
+      ]
+    },
+    {
+      "id": "maladie.pro.2004",
+      "theme": "maladie",
+      "effet": {
+        "debut": "2004-06-01",
+        "debut_estime": true,
+        "condition": "Convention non étendue : s'applique aux entreprises adhérentes d'une organisation patronale signataire."
+      },
+      "champ": {
+        "adherents": [
+          "Organisations patronales signataires"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-14",
+      "source": [
+        {
+          "texte": "KALITEXT000017941844",
+          "titre_texte": "Convention collective nationale des cadres du bâtiment du 1er juin 2004",
+          "article": "KALIARTI000017941886",
+          "num": "5.3"
+        }
+      ],
+      "parametres": {
+        "origine": "professionnelle",
+        "carence_jours": 0,
+        "anciennete_min_mois": 0,
+        "deduction_ij": "brutes",
+        "paliers": [
+          {
+            "anciennete_min_annees": 0,
+            "periodes": [
+              {
+                "jours": 90,
+                "taux": 100
+              }
+            ]
+          }
+        ],
+        "assiette": "non_precise",
+        "plafond_net": true,
+        "salaire_reference": "intégralité des appointements mensuels pendant 90 jours, sous reversement des IJSS",
+        "decompte": "non précisé par la CCN (90 premiers jours de l'arrêt) ; à défaut, le légal décompte sur 12 mois (D1226-4)",
+        "citations": [
+          {
+            "sujet": "reference",
+            "extrait": "l'employeur versera au cadre l'intégralité de ses appointements mensuels, sous réserve de reversement, par l'intéressé, des indemnités journalières qu'il percevra de la sécurité sociale",
+            "num": "5.3",
+            "article": "KALIARTI000017941886"
+          },
+          {
+            "sujet": "plafond",
+            "extrait": "ne pourra avoir pour effet d'excéder la rémunération qui aurait été perçue par le cadre s'il avait travaillé. Il sera tenu compte à cet effet de toutes les cotisations sociales et contributions sur salaire incombant au cadre concerné.",
+            "num": "5.3",
+            "article": "KALIARTI000017941886"
+          }
+        ]
+      },
+      "notes": [
+        "Assiette : « appointements mensuels », sans précision brut/net ; plafond tenant compte des cotisations salariales, donc au net."
+      ]
+    },
+    {
+      "id": "absences.conv",
+      "theme": "absences",
+      "effet": {
+        "debut": "2004-06-01",
+        "debut_estime": true,
+        "condition": "Convention non étendue : s'applique aux entreprises adhérentes d'une organisation patronale signataire."
+      },
+      "champ": {
+        "adherents": [
+          "Organisations patronales signataires"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000017941844",
+          "titre_texte": "Convention collective nationale des cadres du bâtiment du 1er juin 2004",
+          "article": "KALIARTI000017941881",
+          "num": "4.2"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "evenement": "mariage_pacs",
+            "libelle": "Mariage",
+            "jours": 4,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "autre",
+            "libelle": "PACS (3 jours, inférieur au légal de 4 jours)",
+            "jours": 3,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "mariage_enfant",
+            "libelle": "Mariage d'un enfant",
+            "jours": 1,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_conjoint",
+            "libelle": "Obsèques du conjoint marié ou pacsé",
+            "jours": 3,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_enfant",
+            "libelle": "Obsèques d'un enfant",
+            "jours": 3,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_parent",
+            "libelle": "Obsèques du père, de la mère",
+            "jours": 3,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_beau_parent",
+            "libelle": "Obsèques d'un beau-parent",
+            "jours": 1,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_frere_soeur",
+            "libelle": "Obsèques d'un frère, d'une sœur",
+            "jours": 1,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_grand_parent",
+            "libelle": "Obsèques d'un grand-parent",
+            "jours": 1,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_petit_enfant",
+            "libelle": "Obsèques d'un petit-enfant",
+            "jours": 1,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_autre",
+            "libelle": "Obsèques d'un beau-frère, d'une belle-sœur",
+            "jours": 1,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "naissance",
+            "libelle": "Naissance",
+            "jours": 3,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "adoption",
+            "libelle": "Arrivée d'un enfant en vue d'adoption",
+            "jours": 3,
+            "unite": "ouvrables"
+          }
+        ]
+      },
+      "notes": [
+        "Décès d'un enfant (12 ou 14 jours), des beaux-parents, frères et sœurs (3 jours), PACS (4 jours) et annonce du handicap d'un enfant (10 jours) : les minima légaux, plus élevés, s'appliquent.",
+        "Absences non imputables sur les congés et sans perte de salaire."
+      ]
+    },
+    {
+      "id": "feries.conv",
+      "theme": "feries",
+      "effet": {
+        "debut": "2004-06-01",
+        "debut_estime": true,
+        "condition": "Convention non étendue : s'applique aux entreprises adhérentes d'une organisation patronale signataire."
+      },
+      "champ": {
+        "adherents": [
+          "Organisations patronales signataires"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000017941844",
+          "titre_texte": "Convention collective nationale des cadres du bâtiment du 1er juin 2004",
+          "article": "KALIARTI000017941883",
+          "num": "4.3"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "maintien_salaire",
+            "libelle": "Jours fériés légaux",
+            "valeur": "Indemnisés dans les conditions légales ; leur chômage ne peut pas être récupéré"
+          }
+        ]
+      }
+    },
+    {
+      "id": "conges.anciennete",
+      "theme": "conges",
+      "effet": {
+        "debut": "2004-06-01",
+        "debut_estime": true,
+        "condition": "Convention non étendue : s'applique aux entreprises adhérentes d'une organisation patronale signataire."
+      },
+      "champ": {
+        "adherents": [
+          "Organisations patronales signataires"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000017941844",
+          "titre_texte": "Convention collective nationale des cadres du bâtiment du 1er juin 2004",
+          "article": "KALIARTI000017941875",
+          "num": "4.1"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "anciennete",
+            "libelle": "Congés d'ancienneté",
+            "jours": 2,
+            "unite": "ouvrables",
+            "condition": "Plus de 5 ans dans l'entreprise, ou plus de 10 ans dans le BTP"
+          },
+          {
+            "type": "anciennete",
+            "libelle": "Congés d'ancienneté",
+            "jours": 3,
+            "unite": "ouvrables",
+            "condition": "Plus de 10 ans dans l'entreprise, ou plus de 20 ans dans le BTP"
+          }
+        ]
+      },
+      "notes": [
+        "Ancienneté appréciée à la fin de la période de référence (31 mars) ; jours pris hors congé principal sauf accord de l'entreprise.",
+        "Payés par la caisse de congés payés du BTP."
+      ]
+    },
+    {
+      "id": "primes.vacances.2004",
+      "theme": "primes",
+      "effet": {
+        "debut": "2004-06-01",
+        "debut_estime": true,
+        "condition": "Convention non étendue : s'applique aux entreprises adhérentes d'une organisation patronale signataire."
+      },
+      "champ": {
+        "adherents": [
+          "Organisations patronales signataires"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-15",
+      "source": [
+        {
+          "texte": "KALITEXT000017941844",
+          "titre_texte": "Convention collective nationale des cadres du bâtiment du 1er juin 2004",
+          "article": "KALIARTI000017941875",
+          "num": "4.1.2"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "vacances",
+            "libelle": "Prime de vacances : 30 % de l'indemnité de congés des 24 jours ouvrables",
+            "taux": 30,
+            "assiette": "Indemnité de congés correspondant aux 24 jours ouvrables (2 jours par mois de travail)",
+            "periodicite": "annuelle",
+            "versement": "En même temps que l'indemnité de congé (caisse de congés payés)",
+            "anciennete_min_mois": 6,
+            "categories": [
+              "cadre"
+            ]
+          }
+        ]
+      },
+      "notes": [
+        "Condition : 6 mois de présence dans une ou plusieurs entreprises relevant d'une caisse de congés payés du bâtiment ou des travaux publics.",
+        "Ne se cumule pas avec les versements ayant le même objet."
+      ]
+    },
+    {
+      "id": "anciennete-absences",
+      "theme": "anciennete_absences",
+      "effet": {
+        "debut": "2026-11-24",
+        "condition": "Date de relecture de la règle sur Légifrance ; la date d’effet du texte n’a pas été relevée."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-11-24",
+      "source": [
+        {
+          "texte": "KALITEXT000017941844",
+          "titre_texte": "Texte de base : Convention collective nationale des cadres du bâtiment du 1er juin 2004",
+          "article": "KALIARTI000017941946",
+          "num": "7.13"
+        }
+      ],
+      "parametres": {
+        "pour": [
+          "indemnite_licenciement"
+        ],
+        "lignes": [
+          {
+            "absence": "maladie",
+            "prise_en_compte": "totale",
+            "article": "art. 7.13"
+          },
+          {
+            "absence": "accident_trajet",
+            "prise_en_compte": "totale",
+            "article": "art. 7.13"
+          }
+        ]
+      },
+      "notes": [
+        "Art. 7.13 (non étendu, comme le barème) : même rédaction que l'art. 8.13 des ETAM, maladie et accidents comptés. Fractions d'année arrondies au douzième le plus proche (non modélisé). Les autres absences suivent le Code du travail. (Relu sur Légifrance le 24/11/2026.)",
+        "Repris de l’outil de calcul d’indemnités de rupture (V4.10), qui applique cette règle à l’ancienneté de l’indemnité. Les absences non citées suivent le Code du travail."
+      ]
+    }
+  ],
+  "notes": [
+    "Convention et avenants de salaires non étendus : ils ne s'imposent qu'aux adhérents des organisations patronales signataires (FFB notamment).",
+    "Prime de vacances et majorations : non relevées à ce stade."
+  ],
+  "sans_disposition": {
+    "avantages": "Pas d'avantage en nature conventionnel relevé."
+  }
+}

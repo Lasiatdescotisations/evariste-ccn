@@ -1,0 +1,845 @@
+{
+  "idcc": "2332",
+  "titre": "Convention collective nationale des entreprises d'architecture du 27 février 2003",
+  "titre_court": "Architecture",
+  "mots_cles": [
+    "architecture",
+    "architecte",
+    "cabinet d'architecte",
+    "agence d'architecture",
+    "dessinateur",
+    "maître d'œuvre",
+    "économiste de la construction"
+  ],
+  "kali": {
+    "cont": "KALICONT000005635365",
+    "piste": "2026-12-13"
+  },
+  "classifications": [
+    {
+      "id": "arch",
+      "libelle": "Grille commune aux 5 filières (coefficients 200 à 600)",
+      "niveaux": [
+        {
+          "id": "200",
+          "libelle": "Catégorie 1, niveau 1, coefficient 200",
+          "categorie": "etam",
+          "position": "1-1",
+          "coefficient": 200,
+          "alias_dsn": [
+            "\\bcoef\\w*\\.?\\s*200\\b",
+            "^\\s*200\\s*$"
+          ]
+        },
+        {
+          "id": "220",
+          "libelle": "Catégorie 1, niveau 1, coefficient 220",
+          "categorie": "etam",
+          "position": "1-1",
+          "coefficient": 220,
+          "alias_dsn": [
+            "\\bcoef\\w*\\.?\\s*220\\b",
+            "^\\s*220\\s*$"
+          ]
+        },
+        {
+          "id": "240",
+          "libelle": "Catégorie 1, niveau 1, coefficient 240",
+          "categorie": "etam",
+          "position": "1-1",
+          "coefficient": 240,
+          "alias_dsn": [
+            "\\bcoef\\w*\\.?\\s*240\\b",
+            "^\\s*240\\s*$"
+          ]
+        },
+        {
+          "id": "260",
+          "libelle": "Catégorie 2, niveau 1, coefficient 260",
+          "categorie": "etam",
+          "position": "2-1",
+          "coefficient": 260,
+          "alias_dsn": [
+            "\\bcoef\\w*\\.?\\s*260\\b",
+            "^\\s*260\\s*$"
+          ]
+        },
+        {
+          "id": "280",
+          "libelle": "Catégorie 2, niveau 1, coefficient 280",
+          "categorie": "etam",
+          "position": "2-1",
+          "coefficient": 280,
+          "alias_dsn": [
+            "\\bcoef\\w*\\.?\\s*280\\b",
+            "^\\s*280\\s*$"
+          ]
+        },
+        {
+          "id": "300",
+          "libelle": "Catégorie 2, niveau 1, coefficient 300",
+          "categorie": "etam",
+          "position": "2-1",
+          "coefficient": 300,
+          "alias_dsn": [
+            "\\bcoef\\w*\\.?\\s*300\\b",
+            "^\\s*300\\s*$"
+          ]
+        },
+        {
+          "id": "320",
+          "libelle": "Catégorie 2, niveau 2, coefficient 320",
+          "categorie": "etam",
+          "position": "2-2",
+          "coefficient": 320,
+          "alias_dsn": [
+            "\\bcoef\\w*\\.?\\s*320\\b",
+            "^\\s*320\\s*$"
+          ]
+        },
+        {
+          "id": "340",
+          "libelle": "Catégorie 2, niveau 2, coefficient 340",
+          "categorie": "etam",
+          "position": "2-2",
+          "coefficient": 340,
+          "alias_dsn": [
+            "\\bcoef\\w*\\.?\\s*340\\b",
+            "^\\s*340\\s*$"
+          ]
+        },
+        {
+          "id": "360",
+          "libelle": "Catégorie 2, niveau 2, coefficient 360",
+          "categorie": "etam",
+          "position": "2-2",
+          "coefficient": 360,
+          "alias_dsn": [
+            "\\bcoef\\w*\\.?\\s*360\\b",
+            "^\\s*360\\s*$"
+          ]
+        },
+        {
+          "id": "380",
+          "libelle": "Catégorie 3, niveau 1, coefficient 380",
+          "categorie": "etam",
+          "position": "3-1",
+          "coefficient": 380,
+          "alias_dsn": [
+            "\\bcoef\\w*\\.?\\s*380\\b",
+            "^\\s*380\\s*$"
+          ]
+        },
+        {
+          "id": "400",
+          "libelle": "Catégorie 3, niveau 1, coefficient 400",
+          "categorie": "etam",
+          "position": "3-1",
+          "coefficient": 400,
+          "alias_dsn": [
+            "\\bcoef\\w*\\.?\\s*400\\b",
+            "^\\s*400\\s*$"
+          ]
+        },
+        {
+          "id": "420",
+          "libelle": "Catégorie 3, niveau 1, coefficient 420",
+          "categorie": "etam",
+          "position": "3-1",
+          "coefficient": 420,
+          "alias_dsn": [
+            "\\bcoef\\w*\\.?\\s*420\\b",
+            "^\\s*420\\s*$"
+          ]
+        },
+        {
+          "id": "440",
+          "libelle": "Catégorie 3, niveau 2, coefficient 440",
+          "categorie": "cadre",
+          "position": "3-2",
+          "coefficient": 440,
+          "alias_dsn": [
+            "\\bcoef\\w*\\.?\\s*440\\b",
+            "^\\s*440\\s*$"
+          ]
+        },
+        {
+          "id": "460",
+          "libelle": "Catégorie 3, niveau 2, coefficient 460",
+          "categorie": "cadre",
+          "position": "3-2",
+          "coefficient": 460,
+          "alias_dsn": [
+            "\\bcoef\\w*\\.?\\s*460\\b",
+            "^\\s*460\\s*$"
+          ]
+        },
+        {
+          "id": "480",
+          "libelle": "Catégorie 3, niveau 2, coefficient 480",
+          "categorie": "cadre",
+          "position": "3-2",
+          "coefficient": 480,
+          "alias_dsn": [
+            "\\bcoef\\w*\\.?\\s*480\\b",
+            "^\\s*480\\s*$"
+          ]
+        },
+        {
+          "id": "500",
+          "libelle": "Catégorie 4, niveau 1, coefficient 500",
+          "categorie": "cadre",
+          "position": "4-1",
+          "coefficient": 500,
+          "alias_dsn": [
+            "\\bcoef\\w*\\.?\\s*500\\b",
+            "^\\s*500\\s*$"
+          ]
+        },
+        {
+          "id": "520",
+          "libelle": "Catégorie 4, niveau 1, coefficient 520",
+          "categorie": "cadre",
+          "position": "4-1",
+          "coefficient": 520,
+          "alias_dsn": [
+            "\\bcoef\\w*\\.?\\s*520\\b",
+            "^\\s*520\\s*$"
+          ]
+        },
+        {
+          "id": "540",
+          "libelle": "Catégorie 4, niveau 1, coefficient 540",
+          "categorie": "cadre",
+          "position": "4-1",
+          "coefficient": 540,
+          "alias_dsn": [
+            "\\bcoef\\w*\\.?\\s*540\\b",
+            "^\\s*540\\s*$"
+          ]
+        },
+        {
+          "id": "560",
+          "libelle": "Catégorie 4, niveau 2, coefficient 560",
+          "categorie": "cadre",
+          "position": "4-2",
+          "coefficient": 560,
+          "alias_dsn": [
+            "\\bcoef\\w*\\.?\\s*560\\b",
+            "^\\s*560\\s*$"
+          ]
+        },
+        {
+          "id": "580",
+          "libelle": "Catégorie 4, niveau 2, coefficient 580",
+          "categorie": "cadre",
+          "position": "4-2",
+          "coefficient": 580,
+          "alias_dsn": [
+            "\\bcoef\\w*\\.?\\s*580\\b",
+            "^\\s*580\\s*$"
+          ]
+        },
+        {
+          "id": "600",
+          "libelle": "Catégorie 4, niveau 2, coefficient 600",
+          "categorie": "cadre",
+          "position": "4-2",
+          "coefficient": 600,
+          "alias_dsn": [
+            "\\bcoef\\w*\\.?\\s*600\\b",
+            "^\\s*600\\s*$"
+          ]
+        }
+      ]
+    }
+  ],
+  "regles": [
+    {
+      "id": "minima.rhone_alpes_z1.2026",
+      "theme": "minima",
+      "effet": {
+        "debut": "2026-06-01",
+        "condition": "1er jour du mois suivant la publication de l'arrêté d'extension (JO du 29 mai 2026)."
+      },
+      "champ": {
+        "territoire": "Rhône-Alpes zone 1 : Ain, Isère, Rhône, Savoie, Haute-Savoie"
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000054337579",
+          "titre_texte": "Rhône-Alpes Accord du 3 février 2026 relatif aux salaires et à la valeur du point",
+          "article": "KALIARTI000054337582",
+          "num": "1er",
+          "extension": "2026-05-29"
+        }
+      ],
+      "parametres": {
+        "unite": "mensuel",
+        "valeur_point": 9.21,
+        "valeurs": [
+          {
+            "niveau": "200",
+            "montant": 1842.0
+          },
+          {
+            "niveau": "220",
+            "montant": 2026.2
+          },
+          {
+            "niveau": "240",
+            "montant": 2210.4
+          },
+          {
+            "niveau": "260",
+            "montant": 2394.6
+          },
+          {
+            "niveau": "280",
+            "montant": 2578.8
+          },
+          {
+            "niveau": "300",
+            "montant": 2763.0
+          },
+          {
+            "niveau": "320",
+            "montant": 2947.2
+          },
+          {
+            "niveau": "340",
+            "montant": 3131.4
+          },
+          {
+            "niveau": "360",
+            "montant": 3315.6
+          },
+          {
+            "niveau": "380",
+            "montant": 3499.8
+          },
+          {
+            "niveau": "400",
+            "montant": 3684.0
+          },
+          {
+            "niveau": "420",
+            "montant": 3868.2
+          },
+          {
+            "niveau": "440",
+            "montant": 4052.4
+          },
+          {
+            "niveau": "460",
+            "montant": 4236.6
+          },
+          {
+            "niveau": "480",
+            "montant": 4420.8
+          },
+          {
+            "niveau": "500",
+            "montant": 4605.0
+          },
+          {
+            "niveau": "520",
+            "montant": 4789.2
+          },
+          {
+            "niveau": "540",
+            "montant": 4973.4
+          },
+          {
+            "niveau": "560",
+            "montant": 5157.6
+          },
+          {
+            "niveau": "580",
+            "montant": 5341.8
+          },
+          {
+            "niveau": "600",
+            "montant": 5526.0
+          }
+        ]
+      },
+      "notes": [
+        "Salaire brut mensuel minimum = coefficient × valeur du point, pour 35 heures hebdomadaires.",
+        "Aucun salaire ne peut être inférieur au SMIC (art. 3 de l'accord).",
+        "Zones définies par l'accord du 11 février 2025 : zone 1 = 01, 38, 69, 73, 74."
+      ]
+    },
+    {
+      "id": "minima.rhone_alpes_z2.2026",
+      "theme": "minima",
+      "effet": {
+        "debut": "2026-06-01",
+        "condition": "1er jour du mois suivant la publication de l'arrêté d'extension (JO du 29 mai 2026)."
+      },
+      "champ": {
+        "territoire": "Rhône-Alpes zone 2 : Ardèche, Drôme, Loire"
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000054337579",
+          "titre_texte": "Rhône-Alpes Accord du 3 février 2026 relatif aux salaires et à la valeur du point",
+          "article": "KALIARTI000054337582",
+          "num": "1er",
+          "extension": "2026-05-29"
+        }
+      ],
+      "parametres": {
+        "unite": "mensuel",
+        "valeur_point": 9.1,
+        "valeurs": [
+          {
+            "niveau": "200",
+            "montant": 1820.0
+          },
+          {
+            "niveau": "220",
+            "montant": 2002.0
+          },
+          {
+            "niveau": "240",
+            "montant": 2184.0
+          },
+          {
+            "niveau": "260",
+            "montant": 2366.0
+          },
+          {
+            "niveau": "280",
+            "montant": 2548.0
+          },
+          {
+            "niveau": "300",
+            "montant": 2730.0
+          },
+          {
+            "niveau": "320",
+            "montant": 2912.0
+          },
+          {
+            "niveau": "340",
+            "montant": 3094.0
+          },
+          {
+            "niveau": "360",
+            "montant": 3276.0
+          },
+          {
+            "niveau": "380",
+            "montant": 3458.0
+          },
+          {
+            "niveau": "400",
+            "montant": 3640.0
+          },
+          {
+            "niveau": "420",
+            "montant": 3822.0
+          },
+          {
+            "niveau": "440",
+            "montant": 4004.0
+          },
+          {
+            "niveau": "460",
+            "montant": 4186.0
+          },
+          {
+            "niveau": "480",
+            "montant": 4368.0
+          },
+          {
+            "niveau": "500",
+            "montant": 4550.0
+          },
+          {
+            "niveau": "520",
+            "montant": 4732.0
+          },
+          {
+            "niveau": "540",
+            "montant": 4914.0
+          },
+          {
+            "niveau": "560",
+            "montant": 5096.0
+          },
+          {
+            "niveau": "580",
+            "montant": 5278.0
+          },
+          {
+            "niveau": "600",
+            "montant": 5460.0
+          }
+        ]
+      },
+      "notes": [
+        "Salaire brut mensuel minimum = coefficient × valeur du point, pour 35 heures hebdomadaires.",
+        "Aucun salaire ne peut être inférieur au SMIC (art. 3 de l'accord).",
+        "Zones définies par l'accord du 11 février 2025 : zone 2 = 07, 26, 42."
+      ]
+    },
+    {
+      "id": "minima.auvergne.2026",
+      "theme": "minima",
+      "effet": {
+        "debut": "2026-04-01",
+        "condition": "1er jour du mois suivant la publication de l'arrêté d'extension (JO du 28 mars 2026)."
+      },
+      "champ": {
+        "territoire": "Auvergne : Allier, Cantal, Haute-Loire, Puy-de-Dôme"
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000054040553",
+          "titre_texte": "Auvergne Accord du 10 décembre 2025 relatif à la valeur du point",
+          "article": "KALIARTI000054040556",
+          "num": "1er",
+          "extension": "2026-03-28"
+        }
+      ],
+      "parametres": {
+        "unite": "mensuel",
+        "valeur_point": 9.2,
+        "valeurs": [
+          {
+            "niveau": "200",
+            "montant": 1840.0
+          },
+          {
+            "niveau": "220",
+            "montant": 2024.0
+          },
+          {
+            "niveau": "240",
+            "montant": 2208.0
+          },
+          {
+            "niveau": "260",
+            "montant": 2392.0
+          },
+          {
+            "niveau": "280",
+            "montant": 2576.0
+          },
+          {
+            "niveau": "300",
+            "montant": 2760.0
+          },
+          {
+            "niveau": "320",
+            "montant": 2944.0
+          },
+          {
+            "niveau": "340",
+            "montant": 3128.0
+          },
+          {
+            "niveau": "360",
+            "montant": 3312.0
+          },
+          {
+            "niveau": "380",
+            "montant": 3496.0
+          },
+          {
+            "niveau": "400",
+            "montant": 3680.0
+          },
+          {
+            "niveau": "420",
+            "montant": 3864.0
+          },
+          {
+            "niveau": "440",
+            "montant": 4048.0
+          },
+          {
+            "niveau": "460",
+            "montant": 4232.0
+          },
+          {
+            "niveau": "480",
+            "montant": 4416.0
+          },
+          {
+            "niveau": "500",
+            "montant": 4600.0
+          },
+          {
+            "niveau": "520",
+            "montant": 4784.0
+          },
+          {
+            "niveau": "540",
+            "montant": 4968.0
+          },
+          {
+            "niveau": "560",
+            "montant": 5152.0
+          },
+          {
+            "niveau": "580",
+            "montant": 5336.0
+          },
+          {
+            "niveau": "600",
+            "montant": 5520.0
+          }
+        ]
+      },
+      "notes": [
+        "Salaire brut mensuel minimum = coefficient × valeur du point, pour 35 heures hebdomadaires.",
+        "Aucun salaire ne peut être inférieur au SMIC (art. 3 de l'accord)."
+      ]
+    },
+    {
+      "id": "essai.2026",
+      "theme": "periode_essai",
+      "effet": {
+        "debut": "2026-03-06",
+        "condition": "Accord du 19 décembre 2024 de mise à jour de la convention, étendu par arrêté du 24 février 2026 (JO du 5 mars 2026)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000005662356",
+          "titre_texte": "Convention collective nationale des entreprises d'architecture du 27 février 2003",
+          "article": "KALIARTI000005808157",
+          "num": "III.3",
+          "extension": "2026-03-05"
+        }
+      ],
+      "parametres": {
+        "conclu_le": "2024-12-19",
+        "lignes": [
+          {
+            "categories": [
+              "etam"
+            ],
+            "duree": 2,
+            "unite": "mois"
+          },
+          {
+            "categories": [
+              "cadre"
+            ],
+            "duree": 4,
+            "unite": "mois"
+          }
+        ]
+      },
+      "notes": [
+        "La convention renvoie au code du travail (art. L1221-19) : 2 mois pour les employés, 3 mois pour les techniciens et agents de maîtrise, 4 mois pour les cadres.",
+        "Pas de renouvellement : la convention ne le prévoit pas (art. L1221-21)."
+      ]
+    },
+    {
+      "id": "preavis.2026",
+      "theme": "preavis",
+      "effet": {
+        "debut": "2026-03-06",
+        "condition": "Accord du 19 décembre 2024 de mise à jour de la convention, étendu par arrêté du 24 février 2026 (JO du 5 mars 2026)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000005662356",
+          "titre_texte": "Convention collective nationale des entreprises d'architecture du 27 février 2003",
+          "article": "KALIARTI000005808213",
+          "num": "IV.1.1",
+          "extension": "2026-03-05"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "motif": "licenciement",
+            "categories": [
+              "etam"
+            ],
+            "duree": 2,
+            "unite": "semaines"
+          },
+          {
+            "motif": "licenciement",
+            "categories": [
+              "etam"
+            ],
+            "anciennete_min_annees": 0.5,
+            "duree": 1,
+            "unite": "mois"
+          },
+          {
+            "motif": "licenciement",
+            "categories": [
+              "etam"
+            ],
+            "anciennete_min_annees": 2,
+            "duree": 2,
+            "unite": "mois"
+          },
+          {
+            "motif": "licenciement",
+            "categories": [
+              "cadre"
+            ],
+            "duree": 1,
+            "unite": "mois"
+          },
+          {
+            "motif": "licenciement",
+            "categories": [
+              "cadre"
+            ],
+            "anciennete_min_annees": 0.5,
+            "duree": 2,
+            "unite": "mois"
+          },
+          {
+            "motif": "licenciement",
+            "categories": [
+              "cadre"
+            ],
+            "anciennete_min_annees": 2,
+            "duree": 3,
+            "unite": "mois"
+          },
+          {
+            "motif": "demission",
+            "categories": [
+              "etam"
+            ],
+            "duree": 1,
+            "unite": "semaines"
+          },
+          {
+            "motif": "demission",
+            "categories": [
+              "etam"
+            ],
+            "anciennete_min_annees": 0.5,
+            "duree": 2,
+            "unite": "semaines"
+          },
+          {
+            "motif": "demission",
+            "categories": [
+              "etam"
+            ],
+            "anciennete_min_annees": 2,
+            "duree": 1,
+            "unite": "mois"
+          },
+          {
+            "motif": "demission",
+            "categories": [
+              "cadre"
+            ],
+            "duree": 2,
+            "unite": "semaines"
+          },
+          {
+            "motif": "demission",
+            "categories": [
+              "cadre"
+            ],
+            "anciennete_min_annees": 0.5,
+            "duree": 1,
+            "unite": "mois"
+          },
+          {
+            "motif": "demission",
+            "categories": [
+              "cadre"
+            ],
+            "anciennete_min_annees": 2,
+            "duree": 2,
+            "unite": "mois"
+          }
+        ]
+      },
+      "notes": [
+        "Le préavis court à partir de la première présentation de la lettre recommandée.",
+        "Travailleurs handicapés : durées légales (doublement, art. L5213-9)."
+      ]
+    },
+    {
+      "id": "majorations.2026",
+      "theme": "majorations",
+      "effet": {
+        "debut": "2026-03-06",
+        "condition": "Accord du 19 décembre 2024 de mise à jour de la convention, étendu par arrêté du 24 février 2026 (JO du 5 mars 2026)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000005662356",
+          "titre_texte": "Convention collective nationale des entreprises d'architecture du 27 février 2003",
+          "article": "KALIARTI000005808726",
+          "num": "VII.2.4.4",
+          "extension": "2026-03-05"
+        },
+        {
+          "texte": "KALITEXT000005662356",
+          "titre_texte": "Convention collective nationale des entreprises d'architecture du 27 février 2003",
+          "article": "KALIARTI000005808972",
+          "num": "VIII.1",
+          "extension": "2026-03-05"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "heures_supplementaires",
+            "de_heure": 36,
+            "a_heure": 43,
+            "taux": 25,
+            "unite": "pourcent"
+          },
+          {
+            "type": "heures_supplementaires",
+            "de_heure": 44,
+            "taux": 50,
+            "unite": "pourcent"
+          },
+          {
+            "type": "jour_ferie",
+            "taux": 100,
+            "unite": "pourcent",
+            "libelle": "Jour férié exceptionnellement travaillé (hors 1er mai)"
+          }
+        ]
+      },
+      "notes": [
+        "Jour férié travaillé : indemnité de 100 % du salaire horaire contractuel, qui inclut les majorations d'heures supplémentaires.",
+        "Pas de majoration conventionnelle de nuit ou de dimanche : régime légal."
+      ]
+    }
+  ],
+  "notes": [
+    "Statut cadre acquis à partir du coefficient 440 ; possible sur demande à partir de 380 (art. V.1.6). La catégorie « cadre » est donc appliquée ici à partir de 440."
+  ],
+  "sans_disposition": {
+    "anciennete": "Pas de prime d'ancienneté conventionnelle.",
+    "maladie": "La convention renvoie au régime de prévoyance de branche (chapitre X) sans maintien de salaire propre à l'employeur : application du maintien légal (L1226-1 : 1 an d'ancienneté, carence 7 jours, 90 % puis 66,66 %) ; base : rémunération brute que le salarié aurait perçue (D1226-1), décompte sur 12 mois (D1226-4).",
+    "primes": "Pas de 13e mois ni de prime de vacances conventionnelle.",
+    "deplacements": "Frais de déplacement remboursés sur justificatifs (art. IX), sans barème chiffré : barèmes URSSAF (onglet « Code du travail »).",
+    "anciennete_absences": "Code du travail : Aucune règle propre. (Relu sur Légifrance le 27/11/2026.)"
+  }
+}

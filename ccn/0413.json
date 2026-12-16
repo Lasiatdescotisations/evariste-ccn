@@ -1,0 +1,510 @@
+{
+  "idcc": "0413",
+  "titre": "Convention collective nationale de travail des établissements et services pour personnes inadaptées et handicapées du 15 mars 1966",
+  "titre_court": "CCN 66 (handicap)",
+  "mots_cles": [
+    "CCN 66",
+    "CCNT 66",
+    "handicap",
+    "handicapés",
+    "inadaptées",
+    "médico-social",
+    "IME",
+    "ESAT",
+    "foyer",
+    "éducateur spécialisé",
+    "Nexem",
+    "association"
+  ],
+  "kali": {
+    "cont": "KALICONT000005635407",
+    "piste": "2026-12-13"
+  },
+  "classifications": [
+    {
+      "id": "smg",
+      "libelle": "Salaire minimum garanti",
+      "niveaux": [
+        {
+          "id": "smg",
+          "libelle": "Salaire minimum garanti (indice 371)",
+          "categorie": "tous",
+          "coefficient": 371
+        },
+        {
+          "id": "smg-int",
+          "libelle": "Salaire minimum garanti avec surclassement internat (indice 381)",
+          "categorie": "tous",
+          "coefficient": 381
+        }
+      ]
+    }
+  ],
+  "regles": [
+    {
+      "id": "minima.2021",
+      "theme": "minima",
+      "effet": {
+        "debut": "2021-02-01",
+        "condition": "Convention non étendue ; avenants soumis à agrément (art. L. 314-6 CASF), opposables aux établissements qui appliquent la CCN 66. Valeur du point 3,82 € (avenant 361, agréé, JO du 18 août 2021)."
+      },
+      "champ": {
+        "adherents": [
+          "Nexem (ou établissement appliquant volontairement la CCN 66)"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000044201828",
+          "titre_texte": "Avenant n° 361 du 9 juin 2021 relatif aux mesures salariales pour l'année 2021",
+          "article": "KALIARTI000044201832",
+          "num": "1"
+        },
+        {
+          "texte": "KALITEXT000043457976",
+          "titre_texte": "Avenant n° 345 du 20 juillet 2018 relatif au salaire minimum garanti",
+          "article": "KALIARTI000043457982",
+          "num": "3"
+        }
+      ],
+      "parametres": {
+        "unite": "mensuel",
+        "valeur_point": 3.82,
+        "valeurs": [
+          {
+            "niveau": "smg",
+            "montant": 1417.22
+          },
+          {
+            "niveau": "smg-int",
+            "montant": 1455.42
+          }
+        ]
+      },
+      "notes": [
+        "Salaire = coefficient de la grille du métier (annexes 2 à 10, majoré de l'ancienneté) × valeur du point ; les grilles par métier ne sont pas relevées ici.",
+        "Indice 371 × 3,82 € = 1 417,22 €, très inférieur au SMIC : une indemnité différentielle porte la rémunération au SMIC.",
+        "Nexem a recommandé à ses adhérents un point à 3,93 € au 1er juillet 2022 (recommandation patronale, hors KALI)."
+      ]
+    },
+    {
+      "id": "anciennete.1989",
+      "theme": "anciennete",
+      "effet": {
+        "debut": "1989-07-01",
+        "debut_estime": true,
+        "condition": "Convention non étendue ; avenants soumis à agrément (art. L. 314-6 CASF), opposables aux établissements qui appliquent la CCN 66."
+      },
+      "champ": {
+        "adherents": [
+          "Nexem (ou établissement appliquant volontairement la CCN 66)"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000022192697",
+          "titre_texte": "Convention collective nationale de travail des établissements et services pour personnes inadaptées et handicapées du 15 mars 1966",
+          "article": "KALIARTI000005863155",
+          "num": "39"
+        }
+      ],
+      "parametres": {
+        "base": "valeur_point",
+        "incluse_dans_minimum": true
+      },
+      "notes": [
+        "L'ancienneté est intégrée à la grille de chaque métier (coefficients « après 1 an, 3 ans… »). Durée d'un échelon réductible d'1 an (échelon de 3 ans) ou d'1 an et demi (échelon de 4 ans).",
+        "Cadres : progression de 28 % en 28 ans, un échelon tous les 3 ans (annexe 6, art. 11.3)."
+      ]
+    },
+    {
+      "id": "essai.1976",
+      "theme": "periode_essai",
+      "effet": {
+        "debut": "1976-09-15",
+        "debut_estime": true,
+        "condition": "Convention non étendue ; avenants soumis à agrément (art. L. 314-6 CASF), opposables aux établissements qui appliquent la CCN 66."
+      },
+      "champ": {
+        "adherents": [
+          "Nexem (ou établissement appliquant volontairement la CCN 66)"
+        ],
+        "categories": [
+          "ouvrier",
+          "employe",
+          "technicien",
+          "agent_maitrise"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000022192697",
+          "titre_texte": "Convention collective nationale de travail des établissements et services pour personnes inadaptées et handicapées du 15 mars 1966",
+          "article": "KALIARTI000005863122",
+          "num": "13 bis"
+        }
+      ],
+      "parametres": {
+        "conclu_le": "1966-03-15",
+        "lignes": [
+          {
+            "categories": [
+              "ouvrier",
+              "employe",
+              "technicien",
+              "agent_maitrise"
+            ],
+            "duree": 1,
+            "unite": "mois"
+          }
+        ]
+      }
+    },
+    {
+      "id": "essai.cadres",
+      "theme": "periode_essai",
+      "effet": {
+        "debut": "1976-09-15",
+        "debut_estime": true,
+        "condition": "Convention non étendue ; avenants soumis à agrément (art. L. 314-6 CASF), opposables aux établissements qui appliquent la CCN 66."
+      },
+      "champ": {
+        "adherents": [
+          "Nexem (ou établissement appliquant volontairement la CCN 66)"
+        ],
+        "categories": [
+          "cadre"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000005684719",
+          "titre_texte": "Annexe n° 6 - Dispositions spéciales aux cadres",
+          "article": "KALIARTI000022837385",
+          "num": "5"
+        }
+      ],
+      "parametres": {
+        "conclu_le": "1966-03-15",
+        "lignes": [
+          {
+            "categories": [
+              "cadre"
+            ],
+            "duree": 6,
+            "unite": "mois"
+          }
+        ]
+      },
+      "notes": [
+        "6 mois dépasse le maximum légal (4 mois, art. L. 1221-19) : les durées conventionnelles plus longues issues d'accords antérieurs au 26/06/2008 ont cessé de s'appliquer le 30 juin 2009. Retenir 4 mois au plus."
+      ]
+    },
+    {
+      "id": "preavis.1976",
+      "theme": "preavis",
+      "effet": {
+        "debut": "1976-09-15",
+        "debut_estime": true,
+        "condition": "Convention non étendue ; avenants soumis à agrément (art. L. 314-6 CASF), opposables aux établissements qui appliquent la CCN 66."
+      },
+      "champ": {
+        "adherents": [
+          "Nexem (ou établissement appliquant volontairement la CCN 66)"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000022192697",
+          "titre_texte": "Convention collective nationale de travail des établissements et services pour personnes inadaptées et handicapées du 15 mars 1966",
+          "article": "KALIARTI000005863125",
+          "num": "16"
+        },
+        {
+          "texte": "KALITEXT000005684719",
+          "titre_texte": "Annexe n° 6 - Dispositions spéciales aux cadres",
+          "article": "KALIARTI000022837394",
+          "num": "9"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "motif": "tous",
+            "categories": [
+              "ouvrier",
+              "employe",
+              "technicien",
+              "agent_maitrise"
+            ],
+            "duree": 1,
+            "unite": "mois"
+          },
+          {
+            "motif": "licenciement",
+            "categories": [
+              "ouvrier",
+              "employe",
+              "technicien",
+              "agent_maitrise"
+            ],
+            "anciennete_min_annees": 2,
+            "duree": 2,
+            "unite": "mois"
+          },
+          {
+            "motif": "demission",
+            "categories": [
+              "cadre"
+            ],
+            "duree": 2,
+            "unite": "mois"
+          },
+          {
+            "motif": "licenciement",
+            "categories": [
+              "cadre"
+            ],
+            "duree": 4,
+            "unite": "mois"
+          }
+        ]
+      },
+      "notes": [
+        "Directeurs (généraux, d'établissement ou de service, de centre de formation) avec plus de 2 ans d'ancienneté : 3 mois (démission), 6 mois (licenciement).",
+        "Recherche d'emploi : 2 heures par jour (non-cadres), 50 heures par mois (cadres), payées en cas de licenciement."
+      ]
+    },
+    {
+      "id": "maladie.1989",
+      "theme": "maladie",
+      "effet": {
+        "debut": "1989-05-10",
+        "debut_estime": true,
+        "condition": "Convention non étendue ; avenants soumis à agrément (art. L. 314-6 CASF), opposables aux établissements qui appliquent la CCN 66."
+      },
+      "champ": {
+        "adherents": [
+          "Nexem (ou établissement appliquant volontairement la CCN 66)"
+        ],
+        "categories": [
+          "ouvrier",
+          "employe",
+          "technicien",
+          "agent_maitrise"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-15",
+      "source": [
+        {
+          "texte": "KALITEXT000022192697",
+          "titre_texte": "Convention collective nationale de travail des établissements et services pour personnes inadaptées et handicapées du 15 mars 1966",
+          "article": "KALIARTI000005863140",
+          "num": "26"
+        }
+      ],
+      "parametres": {
+        "origine": "non_professionnelle",
+        "carence_jours": 0,
+        "anciennete_min_mois": 12,
+        "periode_reference_mois": 12,
+        "deduction_ij": "nettes",
+        "paliers": [
+          {
+            "anciennete_min_annees": 1,
+            "periodes": [
+              {
+                "jours": 90,
+                "taux": 100
+              },
+              {
+                "jours": 90,
+                "taux": 50
+              }
+            ]
+          }
+        ],
+        "assiette": "net",
+        "plafond_net": true,
+        "salaire_reference": "salaire net qu'ils auraient perçu normalement sans interruption d'activité (demi-salaire net ensuite)",
+        "decompte": "12 mois consécutifs précédant l'arrêt",
+        "citations": [
+          {
+            "sujet": "assiette",
+            "extrait": "pendant les 3 premiers mois : le salaire net qu'ils auraient perçu normalement sans interruption d'activité",
+            "num": "26",
+            "article": "KALIARTI000005863140"
+          },
+          {
+            "sujet": "decompte",
+            "extrait": "La période de référence pour l'appréciation des droits définis ci-dessus n'est pas l'année civile mais la période de 12 mois consécutifs précédant l'arrêt de travail en cause.",
+            "num": "26",
+            "article": "KALIARTI000005863140"
+          }
+        ]
+      },
+      "notes": [
+        "Sous déduction des IJSS et de la prévoyance ; 3 mois à plein salaire net puis 3 mois à demi-salaire net.",
+        "Après 6 mois indemnisés sur 12 mois, 6 mois de reprise effective sont nécessaires pour de nouveaux droits."
+      ]
+    },
+    {
+      "id": "maladie.at.1989",
+      "theme": "maladie",
+      "effet": {
+        "debut": "1989-12-07",
+        "debut_estime": true,
+        "condition": "Convention non étendue ; avenants soumis à agrément (art. L. 314-6 CASF), opposables aux établissements qui appliquent la CCN 66."
+      },
+      "champ": {
+        "adherents": [
+          "Nexem (ou établissement appliquant volontairement la CCN 66)"
+        ],
+        "categories": [
+          "ouvrier",
+          "employe",
+          "technicien",
+          "agent_maitrise"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-15",
+      "source": [
+        {
+          "texte": "KALITEXT000022192697",
+          "titre_texte": "Convention collective nationale de travail des établissements et services pour personnes inadaptées et handicapées du 15 mars 1966",
+          "article": "KALIARTI000005863142",
+          "num": "27"
+        }
+      ],
+      "parametres": {
+        "origine": "professionnelle",
+        "carence_jours": 0,
+        "anciennete_min_mois": 0,
+        "deduction_ij": "nettes",
+        "paliers": [
+          {
+            "anciennete_min_annees": 0,
+            "periodes": [
+              {
+                "jours": 90,
+                "taux": 100
+              },
+              {
+                "jours": 90,
+                "taux": 50
+              }
+            ]
+          }
+        ],
+        "assiette": "net",
+        "plafond_net": true,
+        "salaire_reference": "salaire net qu'ils auraient perçu normalement sans interruption d'activité (demi-salaire net ensuite)",
+        "decompte": "par arrêt et par rechute (article 27 muet sur une période de cumul)",
+        "citations": [
+          {
+            "sujet": "assiette",
+            "extrait": "pendant les 3 premiers mois : le salaire net qu'ils auraient perçu normalement sans interruption d'activité ; - pendant les 3 mois suivants : le demi-salaire net correspondant à leur activité normale",
+            "num": "27",
+            "article": "KALIARTI000005863142"
+          }
+        ]
+      },
+      "notes": [
+        "Sous déduction des IJSS et de la prévoyance ; 3 mois à plein salaire net puis 3 mois à demi-salaire net.",
+        "Après 6 mois indemnisés sur 12 mois, 6 mois de reprise effective sont nécessaires pour de nouveaux droits."
+      ]
+    },
+    {
+      "id": "maladie.cadres",
+      "theme": "maladie",
+      "effet": {
+        "debut": "1976-09-15",
+        "debut_estime": true,
+        "condition": "Convention non étendue ; avenants soumis à agrément (art. L. 314-6 CASF), opposables aux établissements qui appliquent la CCN 66."
+      },
+      "champ": {
+        "adherents": [
+          "Nexem (ou établissement appliquant volontairement la CCN 66)"
+        ],
+        "categories": [
+          "cadre"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-15",
+      "source": [
+        {
+          "texte": "KALITEXT000005684719",
+          "titre_texte": "Annexe n° 6 - Dispositions spéciales aux cadres",
+          "article": "KALIARTI000022837389",
+          "num": "6"
+        }
+      ],
+      "parametres": {
+        "origine": "toutes",
+        "carence_jours": 0,
+        "anciennete_min_mois": 12,
+        "periode_reference_mois": 12,
+        "deduction_ij": "nettes",
+        "paliers": [
+          {
+            "anciennete_min_annees": 1,
+            "periodes": [
+              {
+                "jours": 180,
+                "taux": 100
+              },
+              {
+                "jours": 180,
+                "taux": 50
+              }
+            ]
+          }
+        ],
+        "assiette": "net",
+        "plafond_net": true,
+        "salaire_reference": "salaire net qu'ils auraient perçu normalement sans interruption d'activité (demi-salaire net ensuite)",
+        "decompte": "12 mois consécutifs précédant l'arrêt",
+        "citations": [
+          {
+            "sujet": "assiette",
+            "extrait": "pendant les 6 premiers mois : le salaire net qu'ils auraient perçu normalement sans interruption d'activité",
+            "num": "Annexe 6 (cadres)",
+            "article": "KALIARTI000022837389"
+          },
+          {
+            "sujet": "decompte",
+            "extrait": "La période de référence pour l'appréciation des droits définis ci-dessus n'est pas l'année civile mais la période de 12 mois consécutifs précédant l'arrêt de travail en cause.",
+            "num": "26",
+            "article": "KALIARTI000005863140"
+          }
+        ]
+      },
+      "notes": [
+        "Maladie et accident du travail : 6 mois à plein salaire net puis 6 mois à demi-salaire, sous réserve de l'article 26 (1 an de présence pour la maladie)."
+      ]
+    }
+  ],
+  "notes": [
+    "Convention non étendue : elle s'impose aux adhérents de Nexem et aux établissements qui l'appliquent ; ses avenants entrent en vigueur après agrément ministériel (art. L. 314-6 CASF). Cochez « entreprise adhérente » pour afficher les règles.",
+    "Grilles par métier (annexes 2 à 10) non détaillées : coefficient × valeur du point."
+  ],
+  "sans_disposition": {
+    "majorations": "Pas de majoration conventionnelle d'heures supplémentaires relevée : taux légaux. Indemnités de sujétion (internat, nuit) prévues par les annexes, non détaillées.",
+    "primes": "Pas de 13e mois. Indemnité de sujétion spéciale (9,21 %) selon les emplois, non détaillée.",
+    "deplacements": "Frais professionnels : remboursement selon l'article 41, non chiffré.",
+    "anciennete_absences": "Code du travail : Reprises d'ancienneté pour la carrière seulement. (Relu sur Légifrance le 27/11/2026.)"
+  }
+}

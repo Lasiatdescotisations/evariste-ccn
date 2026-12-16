@@ -1,0 +1,779 @@
+{
+  "idcc": "2596",
+  "titre": "Convention collective nationale de la coiffure et des professions connexes du 10 juillet 2006",
+  "titre_court": "Coiffure",
+  "mots_cles": [
+    "coiffure",
+    "coiffeur",
+    "esthétique",
+    "salon de coiffure"
+  ],
+  "kali": {
+    "cont": "KALICONT000018563755",
+    "kali_data": "3.539.0"
+  },
+  "classifications": [
+    {
+      "id": "tech",
+      "libelle": "Filière technique de la coiffure",
+      "categorie": "employe",
+      "niveaux": [
+        {
+          "id": "1-1",
+          "libelle": "Niveau 1, échelon 1 : coiffeur débutant",
+          "categorie": "employe",
+          "coefficient": 11,
+          "alias_dsn": [
+            "\\bniv\\w*\\.?\\s*1\\b.*\\b[ée]ch\\w*\\.?\\s*1\\b"
+          ]
+        },
+        {
+          "id": "1-2",
+          "libelle": "Niveau 1, échelon 2 : coiffeur",
+          "categorie": "employe",
+          "coefficient": 12,
+          "alias_dsn": [
+            "\\bniv\\w*\\.?\\s*1\\b.*\\b[ée]ch\\w*\\.?\\s*2\\b"
+          ]
+        },
+        {
+          "id": "1-3",
+          "libelle": "Niveau 1, échelon 3 : coiffeur confirmé",
+          "categorie": "employe",
+          "coefficient": 13,
+          "alias_dsn": [
+            "\\bniv\\w*\\.?\\s*1\\b.*\\b[ée]ch\\w*\\.?\\s*3\\b"
+          ]
+        },
+        {
+          "id": "2-1",
+          "libelle": "Niveau 2, échelon 1 : coiffeur qualifié ou technicien",
+          "categorie": "employe",
+          "coefficient": 21,
+          "alias_dsn": [
+            "\\bniv\\w*\\.?\\s*2\\b.*\\b[ée]ch\\w*\\.?\\s*1\\b"
+          ]
+        },
+        {
+          "id": "2-2",
+          "libelle": "Niveau 2, échelon 2 : coiffeur hautement qualifié ou technicien qualifié",
+          "categorie": "employe",
+          "coefficient": 22,
+          "alias_dsn": [
+            "\\bniv\\w*\\.?\\s*2\\b.*\\b[ée]ch\\w*\\.?\\s*2\\b"
+          ]
+        },
+        {
+          "id": "2-3",
+          "libelle": "Niveau 2, échelon 3 : coiffeur très hautement qualifié, assistant manager ou technicien hautement qualifié",
+          "categorie": "employe",
+          "coefficient": 23,
+          "alias_dsn": [
+            "\\bniv\\w*\\.?\\s*2\\b.*\\b[ée]ch\\w*\\.?\\s*3\\b"
+          ]
+        },
+        {
+          "id": "3-1",
+          "libelle": "Niveau 3, échelon 1 : manager",
+          "categorie": "agent_maitrise",
+          "coefficient": 31,
+          "alias_dsn": [
+            "\\bniv\\w*\\.?\\s*3\\b.*\\b[ée]ch\\w*\\.?\\s*1\\b"
+          ]
+        },
+        {
+          "id": "3-2",
+          "libelle": "Niveau 3, échelon 2 : manager confirmé",
+          "categorie": "agent_maitrise",
+          "coefficient": 32,
+          "alias_dsn": [
+            "\\bniv\\w*\\.?\\s*3\\b.*\\b[ée]ch\\w*\\.?\\s*2\\b"
+          ]
+        },
+        {
+          "id": "3-2-ar",
+          "libelle": "Niveau 3, échelon 2 : animateur de réseau",
+          "categorie": "cadre",
+          "coefficient": 32.5,
+          "alias_dsn": [
+            "\\bniv\\w*\\.?\\s*3\\b.*\\b[ée]ch\\w*\\.?\\s*2\\b",
+            "animat"
+          ]
+        },
+        {
+          "id": "3-3",
+          "libelle": "Niveau 3, échelon 3 : manager hautement qualifié",
+          "categorie": "agent_maitrise",
+          "coefficient": 33,
+          "alias_dsn": [
+            "\\bniv\\w*\\.?\\s*3\\b.*\\b[ée]ch\\w*\\.?\\s*3\\b"
+          ]
+        },
+        {
+          "id": "3-3-ar",
+          "libelle": "Niveau 3, échelon 3 : animateur de réseau confirmé",
+          "categorie": "cadre",
+          "coefficient": 33.5,
+          "alias_dsn": [
+            "\\bniv\\w*\\.?\\s*3\\b.*\\b[ée]ch\\w*\\.?\\s*3\\b",
+            "animat"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "esth",
+      "libelle": "Filière esthétique-cosmétique",
+      "categorie": "employe",
+      "niveaux": [
+        {
+          "id": "esth-105",
+          "libelle": "Esthétique-cosmétique, coefficient 105",
+          "categorie": "employe",
+          "coefficient": 105,
+          "alias_dsn": [
+            "\\b105\\b"
+          ]
+        },
+        {
+          "id": "esth-115",
+          "libelle": "Esthétique-cosmétique, coefficient 115",
+          "categorie": "employe",
+          "coefficient": 115,
+          "alias_dsn": [
+            "\\b115\\b"
+          ]
+        },
+        {
+          "id": "esth-125",
+          "libelle": "Esthétique-cosmétique, coefficient 125",
+          "categorie": "employe",
+          "coefficient": 125,
+          "alias_dsn": [
+            "\\b125\\b"
+          ]
+        },
+        {
+          "id": "esth-135",
+          "libelle": "Esthétique-cosmétique, coefficient 135",
+          "categorie": "employe",
+          "coefficient": 135,
+          "alias_dsn": [
+            "\\b135\\b"
+          ]
+        },
+        {
+          "id": "esth-145",
+          "libelle": "Esthétique-cosmétique, coefficient 145",
+          "categorie": "employe",
+          "coefficient": 145,
+          "alias_dsn": [
+            "\\b145\\b"
+          ]
+        },
+        {
+          "id": "esth-155",
+          "libelle": "Esthétique-cosmétique, coefficient 155",
+          "categorie": "employe",
+          "coefficient": 155,
+          "alias_dsn": [
+            "\\b155\\b"
+          ]
+        },
+        {
+          "id": "esth-165",
+          "libelle": "Esthétique-cosmétique, coefficient 165",
+          "categorie": "employe",
+          "coefficient": 165,
+          "alias_dsn": [
+            "\\b165\\b"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nt",
+      "libelle": "Filière des emplois non techniques",
+      "categorie": "employe",
+      "niveaux": [
+        {
+          "id": "nt-100",
+          "libelle": "Emploi non technique, coefficient 100",
+          "categorie": "employe",
+          "coefficient": 100,
+          "alias_dsn": [
+            "\\b100\\b"
+          ]
+        },
+        {
+          "id": "nt-110",
+          "libelle": "Emploi non technique, coefficient 110",
+          "categorie": "employe",
+          "coefficient": 110,
+          "alias_dsn": [
+            "\\b110\\b"
+          ]
+        },
+        {
+          "id": "nt-120",
+          "libelle": "Emploi non technique, coefficient 120",
+          "categorie": "employe",
+          "coefficient": 120,
+          "alias_dsn": [
+            "\\b120\\b"
+          ]
+        },
+        {
+          "id": "nt-130",
+          "libelle": "Emploi non technique, coefficient 130",
+          "categorie": "employe",
+          "coefficient": 130,
+          "alias_dsn": [
+            "\\b130\\b"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "adm",
+      "libelle": "Filière administrative",
+      "categorie": "tous",
+      "niveaux": [
+        {
+          "id": "adm-230",
+          "libelle": "Filière administrative, coefficient 230",
+          "categorie": "tous",
+          "coefficient": 230,
+          "alias_dsn": [
+            "\\b230\\b"
+          ]
+        },
+        {
+          "id": "adm-240",
+          "libelle": "Filière administrative, coefficient 240",
+          "categorie": "tous",
+          "coefficient": 240,
+          "alias_dsn": [
+            "\\b240\\b"
+          ]
+        },
+        {
+          "id": "adm-250",
+          "libelle": "Filière administrative, coefficient 250",
+          "categorie": "tous",
+          "coefficient": 250,
+          "alias_dsn": [
+            "\\b250\\b"
+          ]
+        },
+        {
+          "id": "adm-285",
+          "libelle": "Filière administrative, coefficient 285",
+          "categorie": "tous",
+          "coefficient": 285,
+          "alias_dsn": [
+            "\\b285\\b"
+          ]
+        },
+        {
+          "id": "adm-295",
+          "libelle": "Filière administrative, coefficient 295",
+          "categorie": "tous",
+          "coefficient": 295,
+          "alias_dsn": [
+            "\\b295\\b"
+          ]
+        },
+        {
+          "id": "adm-305",
+          "libelle": "Filière administrative, coefficient 305",
+          "categorie": "tous",
+          "coefficient": 305,
+          "alias_dsn": [
+            "\\b305\\b"
+          ]
+        },
+        {
+          "id": "adm-330",
+          "libelle": "Filière administrative, coefficient 330",
+          "categorie": "tous",
+          "coefficient": 330,
+          "alias_dsn": [
+            "\\b330\\b"
+          ]
+        },
+        {
+          "id": "adm-330p",
+          "libelle": "Filière administrative, coefficient au-dessus de 330",
+          "categorie": "tous",
+          "coefficient": 331,
+          "alias_dsn": [
+            "\\b(3[4-9]\\d|[4-9]\\d\\d)\\b"
+          ]
+        }
+      ]
+    }
+  ],
+  "regles": [
+    {
+      "id": "minima.tech.2026",
+      "theme": "minima",
+      "effet": {
+        "debut": "2026-03-01",
+        "condition": "1er jour du mois suivant la publication de l'arrêté d'extension (JO du 24 février 2026)."
+      },
+      "champ": {
+        "grille": "tech"
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000053721692",
+          "titre_texte": "Avenant n° 51 du 3 décembre 2025 relatif aux rémunérations minimales et à la prime d'ancienneté",
+          "article": "KALIARTI000053721696",
+          "num": "1er",
+          "extension": "2026-02-24"
+        }
+      ],
+      "parametres": {
+        "unite": "mensuel",
+        "base_horaire_mensuelle": 151.67,
+        "valeurs": [
+          {
+            "niveau": "1-1",
+            "montant": 1843
+          },
+          {
+            "niveau": "1-2",
+            "montant": 1843
+          },
+          {
+            "niveau": "1-3",
+            "montant": 1845
+          },
+          {
+            "niveau": "2-1",
+            "montant": 1869
+          },
+          {
+            "niveau": "2-2",
+            "montant": 1944
+          },
+          {
+            "niveau": "2-3",
+            "montant": 2055
+          },
+          {
+            "niveau": "3-1",
+            "montant": 2183
+          },
+          {
+            "niveau": "3-2",
+            "montant": 2623
+          },
+          {
+            "niveau": "3-2-ar",
+            "montant": 3122
+          },
+          {
+            "niveau": "3-3",
+            "montant": 3271
+          },
+          {
+            "niveau": "3-3-ar",
+            "montant": 3367
+          }
+        ]
+      }
+    },
+    {
+      "id": "minima.esth.2026",
+      "theme": "minima",
+      "effet": {
+        "debut": "2026-03-01",
+        "condition": "1er jour du mois suivant la publication de l'arrêté d'extension (JO du 24 février 2026)."
+      },
+      "champ": {
+        "grille": "esth"
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000053721692",
+          "titre_texte": "Avenant n° 51 du 3 décembre 2025 relatif aux rémunérations minimales et à la prime d'ancienneté",
+          "article": "KALIARTI000053721698",
+          "num": "2.1",
+          "extension": "2026-02-24"
+        }
+      ],
+      "parametres": {
+        "unite": "mensuel",
+        "base_horaire_mensuelle": 151.67,
+        "valeurs": [
+          {
+            "niveau": "esth-105",
+            "montant": 1843
+          },
+          {
+            "niveau": "esth-115",
+            "montant": 1843
+          },
+          {
+            "niveau": "esth-125",
+            "montant": 1845
+          },
+          {
+            "niveau": "esth-135",
+            "montant": 1855
+          },
+          {
+            "niveau": "esth-145",
+            "montant": 1871
+          },
+          {
+            "niveau": "esth-155",
+            "montant": 1944
+          },
+          {
+            "niveau": "esth-165",
+            "montant": 2055
+          }
+        ]
+      }
+    },
+    {
+      "id": "minima.nt.2026",
+      "theme": "minima",
+      "effet": {
+        "debut": "2026-03-01",
+        "condition": "1er jour du mois suivant la publication de l'arrêté d'extension (JO du 24 février 2026)."
+      },
+      "champ": {
+        "grille": "nt"
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000053721692",
+          "titre_texte": "Avenant n° 51 du 3 décembre 2025 relatif aux rémunérations minimales et à la prime d'ancienneté",
+          "article": "KALIARTI000053721699",
+          "num": "2.2",
+          "extension": "2026-02-24"
+        }
+      ],
+      "parametres": {
+        "unite": "mensuel",
+        "base_horaire_mensuelle": 151.67,
+        "valeurs": [
+          {
+            "niveau": "nt-100",
+            "montant": 1843
+          },
+          {
+            "niveau": "nt-110",
+            "montant": 1843
+          },
+          {
+            "niveau": "nt-120",
+            "montant": 1845
+          },
+          {
+            "niveau": "nt-130",
+            "montant": 1855
+          }
+        ]
+      }
+    },
+    {
+      "id": "minima.adm.2026",
+      "theme": "minima",
+      "effet": {
+        "debut": "2026-03-01",
+        "condition": "1er jour du mois suivant la publication de l'arrêté d'extension (JO du 24 février 2026)."
+      },
+      "champ": {
+        "grille": "adm"
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000053721692",
+          "titre_texte": "Avenant n° 51 du 3 décembre 2025 relatif aux rémunérations minimales et à la prime d'ancienneté",
+          "article": "KALIARTI000053721700",
+          "num": "2.3",
+          "extension": "2026-02-24"
+        }
+      ],
+      "parametres": {
+        "unite": "mensuel",
+        "base_horaire_mensuelle": 151.67,
+        "valeurs": [
+          {
+            "niveau": "adm-230",
+            "montant": 1919
+          },
+          {
+            "niveau": "adm-240",
+            "montant": 1919
+          },
+          {
+            "niveau": "adm-250",
+            "montant": 1952
+          },
+          {
+            "niveau": "adm-285",
+            "montant": 2220
+          },
+          {
+            "niveau": "adm-295",
+            "montant": 2251
+          },
+          {
+            "niveau": "adm-305",
+            "montant": 2363
+          },
+          {
+            "niveau": "adm-330",
+            "montant": 2477
+          },
+          {
+            "niveau": "adm-330p",
+            "montant": 2806
+          }
+        ]
+      }
+    },
+    {
+      "id": "anciennete.2026",
+      "theme": "anciennete",
+      "effet": {
+        "debut": "2026-03-01",
+        "condition": "1er jour du mois suivant la publication de l'arrêté d'extension (JO du 24 février 2026)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000053721692",
+          "titre_texte": "Avenant n° 51 du 3 décembre 2025 relatif aux rémunérations minimales et à la prime d'ancienneté",
+          "article": "KALIARTI000053721701",
+          "num": "3",
+          "extension": "2026-02-24"
+        }
+      ],
+      "parametres": {
+        "base": "montant_fixe",
+        "incluse_dans_minimum": false,
+        "paliers": [
+          {
+            "annees": 5,
+            "taux": 36
+          },
+          {
+            "annees": 7,
+            "taux": 49
+          },
+          {
+            "annees": 9,
+            "taux": 64
+          },
+          {
+            "annees": 12,
+            "taux": 82
+          },
+          {
+            "annees": 15,
+            "taux": 99
+          },
+          {
+            "annees": 20,
+            "taux": 117
+          }
+        ]
+      },
+      "notes": [
+        "Montant mensuel en euros, au prorata du temps de travail pour les temps partiels.",
+        "S'ajoute au SMIC quand un complément au SMIC est versé (art. 2 du chapitre III).",
+        "Ancienneté : années entières et consécutives dans le même établissement."
+      ]
+    },
+    {
+      "id": "essai.2009",
+      "theme": "periode_essai",
+      "effet": {
+        "debut": "2009-10-18",
+        "condition": "Version modifiée en 2009, étendue par arrêté du 8 octobre 2009 (JO du 17 octobre 2009)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000018563760",
+          "titre_texte": "Convention collective nationale de la coiffure et des professions connexes du 10 juillet 2006",
+          "article": "KALIARTI000018563840",
+          "num": "7.3",
+          "extension": "2009-10-17"
+        }
+      ],
+      "parametres": {
+        "conclu_le": "2009-03-18",
+        "lignes": [
+          {
+            "categories": [
+              "employe"
+            ],
+            "duree": 2,
+            "unite": "mois",
+            "renouvellement": 1
+          },
+          {
+            "categories": [
+              "agent_maitrise"
+            ],
+            "duree": 2,
+            "unite": "mois",
+            "renouvellement": 1
+          },
+          {
+            "categories": [
+              "cadre"
+            ],
+            "duree": 3,
+            "unite": "mois",
+            "renouvellement": 3
+          }
+        ]
+      },
+      "notes": [
+        "Renouvellement une fois, s'il est prévu au contrat."
+      ]
+    },
+    {
+      "id": "preavis.2007",
+      "theme": "preavis",
+      "effet": {
+        "debut": "2007-04-18",
+        "condition": "Texte de base, étendu par arrêté du 3 avril 2007 (JO du 17 avril 2007)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000018563760",
+          "titre_texte": "Convention collective nationale de la coiffure et des professions connexes du 10 juillet 2006",
+          "article": "KALIARTI000018563843",
+          "num": "7.4.1",
+          "extension": "2007-04-17"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "motif": "tous",
+            "categories": [
+              "employe"
+            ],
+            "duree": 1,
+            "unite": "semaines"
+          },
+          {
+            "motif": "tous",
+            "categories": [
+              "employe"
+            ],
+            "anciennete_min_annees": 0.5,
+            "duree": 1,
+            "unite": "mois"
+          },
+          {
+            "motif": "licenciement",
+            "categories": [
+              "employe"
+            ],
+            "anciennete_min_annees": 2,
+            "duree": 2,
+            "unite": "mois"
+          },
+          {
+            "motif": "tous",
+            "categories": [
+              "agent_maitrise",
+              "cadre"
+            ],
+            "duree": 3,
+            "unite": "mois"
+          }
+        ]
+      },
+      "notes": [
+        "Ancienneté = présence dans l'entreprise, période d'essai comprise."
+      ]
+    },
+    {
+      "id": "majorations.2007",
+      "theme": "majorations",
+      "effet": {
+        "debut": "2007-04-18",
+        "condition": "Texte de base, étendu par arrêté du 3 avril 2007 (JO du 17 avril 2007)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000018563760",
+          "titre_texte": "Convention collective nationale de la coiffure et des professions connexes du 10 juillet 2006",
+          "article": "KALIARTI000018563865",
+          "num": "8.1.5",
+          "extension": "2007-04-17"
+        },
+        {
+          "texte": "KALITEXT000018563760",
+          "titre_texte": "Convention collective nationale de la coiffure et des professions connexes du 10 juillet 2006",
+          "article": "KALIARTI000018563928",
+          "num": "14",
+          "extension": "2007-04-17"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "heures_supplementaires",
+            "de_heure": 36,
+            "a_heure": 43,
+            "taux": 25,
+            "unite": "pourcent"
+          },
+          {
+            "type": "heures_supplementaires",
+            "de_heure": 44,
+            "taux": 50,
+            "unite": "pourcent"
+          },
+          {
+            "type": "jour_ferie",
+            "libelle": "Jour férié travaillé (4 au plus parmi 8) : 100 % ou un jour de repos compensateur",
+            "taux": 100,
+            "unite": "pourcent"
+          }
+        ]
+      },
+      "notes": [
+        "Le taux réduit de 10 % (entreprises de 1 à 20 salariés) a pris fin le 31 décembre 2008.",
+        "Contingent : 200 heures par an (80 heures en cas de modulation)."
+      ]
+    }
+  ],
+  "sans_disposition": {
+    "maladie": "Pas de maintien de salaire conventionnel dans la convention (art. 17 : formalités seulement) ; le maintien légal s'applique, complété le cas échéant par le régime de prévoyance. Maintien légal (L1226-1, D1226-1) : 90 % puis 2/3 de la rémunération brute que le salarié aurait perçue, décompte sur 12 mois (D1226-4).",
+    "primes": "Pas de 13e mois ni de prime de vacances conventionnelle.",
+    "anciennete_absences": "Code du travail : Aucune règle propre. (Relu sur Légifrance le 24/11/2026.)"
+  },
+  "notes": [
+    "Catégorie des niveaux 3 de la filière technique (manager, animateur de réseau) et de la filière administrative à confirmer selon le statut du salarié.",
+    "Grille de l'avenant n° 48 (2024) non reprise : l'avenant n° 51 l'annule et la remplace."
+  ]
+}

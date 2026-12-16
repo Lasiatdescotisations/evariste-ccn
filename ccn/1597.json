@@ -1,0 +1,1427 @@
+{
+  "idcc": "1597",
+  "titre": "Convention collective nationale des ouvriers employés par les entreprises du bâtiment non visées par le décret du 1er mars 1962 (c'est-à-dire occupant plus de 10 salariés) du 8 octobre 1990",
+  "titre_court": "Bâtiment ouvriers > 10 sal.",
+  "mots_cles": [
+    "bâtiment",
+    "BTP",
+    "ouvriers du bâtiment",
+    "maçon",
+    "plus de 10 salariés"
+  ],
+  "kali": {
+    "cont": "KALICONT000005635220",
+    "kali_data": "3.539.0"
+  },
+  "classifications": [
+    {
+      "id": "ouvriers",
+      "libelle": "Classification des ouvriers du bâtiment (niveaux I à IV)",
+      "categorie": "ouvrier",
+      "niveaux": [
+        {
+          "id": "I-1",
+          "libelle": "Niveau I, position 1, coefficient 150",
+          "categorie": "ouvrier",
+          "coefficient": 150,
+          "alias_dsn": [
+            "\\b150\\b"
+          ]
+        },
+        {
+          "id": "I-2",
+          "libelle": "Niveau I, position 2, coefficient 170",
+          "categorie": "ouvrier",
+          "coefficient": 170,
+          "alias_dsn": [
+            "\\b170\\b"
+          ]
+        },
+        {
+          "id": "II",
+          "libelle": "Niveau II, coefficient 185",
+          "categorie": "ouvrier",
+          "coefficient": 185,
+          "alias_dsn": [
+            "\\b185\\b"
+          ]
+        },
+        {
+          "id": "III-1",
+          "libelle": "Niveau III, position 1, coefficient 210",
+          "categorie": "ouvrier",
+          "coefficient": 210,
+          "alias_dsn": [
+            "\\b210\\b"
+          ]
+        },
+        {
+          "id": "III-2",
+          "libelle": "Niveau III, position 2, coefficient 230",
+          "categorie": "ouvrier",
+          "coefficient": 230,
+          "alias_dsn": [
+            "\\b230\\b"
+          ]
+        },
+        {
+          "id": "IV-1",
+          "libelle": "Niveau IV, position 1, coefficient 250",
+          "categorie": "ouvrier",
+          "coefficient": 250,
+          "alias_dsn": [
+            "\\b250\\b"
+          ]
+        },
+        {
+          "id": "IV-2",
+          "libelle": "Niveau IV, position 2, coefficient 270",
+          "categorie": "ouvrier",
+          "coefficient": 270,
+          "alias_dsn": [
+            "\\b270\\b"
+          ]
+        }
+      ]
+    }
+  ],
+  "regles": [
+    {
+      "id": "minima.ara.2024",
+      "theme": "minima",
+      "effet": {
+        "debut": "2024-03-31",
+        "fin": "2026-04-17",
+        "condition": "Toutes entreprises : lendemain de la publication de l'arrêté d'extension (JO du 30 mars 2024) ; adhérents : dès le 1er janvier 2024."
+      },
+      "champ": {
+        "territoire": "Auvergne-Rhône-Alpes"
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000049300538",
+          "titre_texte": "Auvergne-Rhône-Alpes : accord régional du 11 décembre 2023 relatif aux salaires",
+          "article": "KALIARTI000049300542",
+          "num": "1er",
+          "extension": "2024-03-30"
+        }
+      ],
+      "parametres": {
+        "unite": "mensuel",
+        "base_horaire_mensuelle": 151.67,
+        "valeurs": [
+          {
+            "niveau": "I-1",
+            "montant": 1780
+          },
+          {
+            "niveau": "I-2",
+            "montant": 1820
+          },
+          {
+            "niveau": "II",
+            "montant": 1865
+          },
+          {
+            "niveau": "III-1",
+            "montant": 2060
+          },
+          {
+            "niveau": "III-2",
+            "montant": 2235
+          },
+          {
+            "niveau": "IV-1",
+            "montant": 2403.6
+          },
+          {
+            "niveau": "IV-2",
+            "montant": 2548.7
+          }
+        ]
+      },
+      "notes": [
+        "Aucun accord régional 2025 dans KALI : la grille 2024 reste applicable jusqu'à l'extension de celle de 2026."
+      ]
+    },
+    {
+      "id": "minima.ara.2026",
+      "theme": "minima",
+      "effet": {
+        "debut": "2026-04-18",
+        "condition": "Toutes entreprises : lendemain de la publication de l'arrêté d'extension (JO du 17 avril 2026) ; adhérents : dès le 1er janvier 2026."
+      },
+      "champ": {
+        "territoire": "Auvergne-Rhône-Alpes"
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000054066628",
+          "titre_texte": "Auvergne-Rhône-Alpes : accord du 14 janvier 2026 relatif aux salaires",
+          "article": "KALIARTI000054066632",
+          "num": "1er",
+          "extension": "2026-04-17"
+        }
+      ],
+      "parametres": {
+        "unite": "mensuel",
+        "base_horaire_mensuelle": 151.67,
+        "fixe": 150,
+        "valeurs": [
+          {
+            "niveau": "I-1",
+            "montant": 1824
+          },
+          {
+            "niveau": "I-2",
+            "montant": 1864
+          },
+          {
+            "niveau": "II",
+            "montant": 1909
+          },
+          {
+            "niveau": "III-1",
+            "montant": 2099.14
+          },
+          {
+            "niveau": "III-2",
+            "montant": 2277.47
+          },
+          {
+            "niveau": "IV-1",
+            "montant": 2449.27
+          },
+          {
+            "niveau": "IV-2",
+            "montant": 2597.13
+          }
+        ]
+      },
+      "notes": [
+        "Minimum = partie fixe de 150 € + coefficient × valeur du point propre à chaque coefficient (11,16 € pour 150 … 9,06343 € pour 270)."
+      ]
+    },
+    {
+      "id": "essai.1990",
+      "theme": "periode_essai",
+      "effet": {
+        "debut": "1990-10-08",
+        "debut_estime": true,
+        "condition": "Texte de base de 1990 ; date d'effet de l'extension à relever."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000005645150",
+          "titre_texte": "Convention collective nationale des ouvriers du bâtiment (plus de 10 salariés) du 8 octobre 1990",
+          "article": "KALIARTI000005776769",
+          "num": "2.4"
+        }
+      ],
+      "parametres": {
+        "conclu_le": "1990-10-08",
+        "lignes": [
+          {
+            "categories": [
+              "ouvrier"
+            ],
+            "duree": 3,
+            "unite": "semaines",
+            "renouvellement": 0
+          }
+        ]
+      },
+      "notes": [
+        "Durée fixée par les usages locaux, dans la limite de 3 semaines."
+      ]
+    },
+    {
+      "id": "preavis.1990",
+      "theme": "preavis",
+      "effet": {
+        "debut": "1990-10-08",
+        "debut_estime": true,
+        "condition": "Texte de base de 1990 ; date d'effet de l'extension à relever."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000005645150",
+          "titre_texte": "Convention collective nationale des ouvriers du bâtiment (plus de 10 salariés) du 8 octobre 1990",
+          "article": "KALIARTI000005776855",
+          "num": "10.1"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "motif": "tous",
+            "categories": [
+              "ouvrier"
+            ],
+            "duree": 2,
+            "unite": "jours"
+          },
+          {
+            "motif": "licenciement",
+            "categories": [
+              "ouvrier"
+            ],
+            "anciennete_min_annees": 0.25,
+            "duree": 2,
+            "unite": "semaines"
+          },
+          {
+            "motif": "licenciement",
+            "categories": [
+              "ouvrier"
+            ],
+            "anciennete_min_annees": 0.5,
+            "duree": 1,
+            "unite": "mois"
+          },
+          {
+            "motif": "licenciement",
+            "categories": [
+              "ouvrier"
+            ],
+            "anciennete_min_annees": 2,
+            "duree": 2,
+            "unite": "mois"
+          },
+          {
+            "motif": "demission",
+            "categories": [
+              "ouvrier"
+            ],
+            "anciennete_min_annees": 0.25,
+            "duree": 2,
+            "unite": "semaines"
+          }
+        ]
+      }
+    },
+    {
+      "id": "maladie.non_pro.1990",
+      "theme": "maladie",
+      "effet": {
+        "debut": "1990-10-08",
+        "debut_estime": true,
+        "condition": "Texte de base de 1990 ; date d'effet de l'extension à relever."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-14",
+      "source": [
+        {
+          "texte": "KALITEXT000005645150",
+          "titre_texte": "Convention collective nationale des ouvriers du bâtiment (plus de 10 salariés) du 8 octobre 1990",
+          "article": "KALIARTI000005776819",
+          "num": "6.12"
+        },
+        {
+          "texte": "KALITEXT000005645150",
+          "titre_texte": "Convention collective nationale des ouvriers du bâtiment (plus de 10 salariés) du 8 octobre 1990",
+          "article": "KALIARTI000005776820",
+          "num": "6.13"
+        },
+        {
+          "texte": "KALITEXT000005645150",
+          "titre_texte": "Convention collective nationale des ouvriers du bâtiment (plus de 10 salariés) du 8 octobre 1990",
+          "article": "KALIARTI000005776821",
+          "num": "6.14"
+        }
+      ],
+      "parametres": {
+        "origine": "non_professionnelle",
+        "carence_jours": 3,
+        "anciennete_min_mois": 3,
+        "deduction_ij": "brutes",
+        "paliers": [
+          {
+            "anciennete_min_annees": 0.25,
+            "periodes": [
+              {
+                "jours": 45,
+                "taux": 100
+              },
+              {
+                "jours": 42,
+                "taux": 75
+              }
+            ]
+          }
+        ],
+        "assiette": "non_precise",
+        "plafond_net": false,
+        "salaire_reference": "1/30 du dernier salaire mensuel précédant l'arrêt, par jour d'arrêt (ouvrable ou non), tous éléments du salaire hors remboursements de frais",
+        "decompte": "année civile (90 jours maximum)",
+        "citations": [
+          {
+            "sujet": "reference",
+            "extrait": "L'indemnité est calculée sur la base de 1/30 du dernier salaire mensuel précédant l'arrêt de travail, pour chaque jour, ouvrable ou non, d'arrêt de travail. Le salaire mensuel pris en considération comprend tous les éléments constitutifs du salaire, à l'exclusion des indemnités ayant le caractère d'un remboursement de frais.",
+            "num": "6.13 (6.132)",
+            "article": "KALIARTI000005776820"
+          },
+          {
+            "sujet": "decompte",
+            "extrait": "à plusieurs reprises au cours d'une même année civile, il ne peut exiger d'être indemnisé pendant une période supérieure aux durées fixées à l'alinéa 6.133 […] ne peut en aucun cas excéder 90 jours au cours d'une même année civile.",
+            "num": "6.14",
+            "article": "KALIARTI000005776821"
+          }
+        ]
+      },
+      "notes": [
+        "Ancienneté requise : 1 mois avant 25 ans (et apprentis), sinon 3 mois (ou 1 mois avec 750 points CNRO sur 10 ans).",
+        "100 % du 4e au 48e jour, 75 % du 49e au 90e jour.",
+        "CCN muette sur brut/net : le maintien légal (C. trav., D1226-1) vise la rémunération brute que le salarié aurait perçue s'il avait continué à travailler. Le texte parle du « salaire » sans dire brut ou net ni plafonner au net."
+      ]
+    },
+    {
+      "id": "maladie.pro.1990",
+      "theme": "maladie",
+      "effet": {
+        "debut": "1990-10-08",
+        "debut_estime": true,
+        "condition": "Texte de base de 1990 ; date d'effet de l'extension à relever."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-14",
+      "source": [
+        {
+          "texte": "KALITEXT000005645150",
+          "titre_texte": "Convention collective nationale des ouvriers du bâtiment (plus de 10 salariés) du 8 octobre 1990",
+          "article": "KALIARTI000005776820",
+          "num": "6.13"
+        },
+        {
+          "texte": "KALITEXT000005645150",
+          "titre_texte": "Convention collective nationale des ouvriers du bâtiment (plus de 10 salariés) du 8 octobre 1990",
+          "article": "KALIARTI000005776821",
+          "num": "6.14"
+        }
+      ],
+      "parametres": {
+        "origine": "professionnelle",
+        "carence_jours": 0,
+        "anciennete_min_mois": 3,
+        "deduction_ij": "brutes",
+        "paliers": [
+          {
+            "anciennete_min_annees": 0.25,
+            "periodes": [
+              {
+                "jours": 15,
+                "taux": 90
+              },
+              {
+                "jours": 15,
+                "taux": 100
+              }
+            ]
+          }
+        ],
+        "assiette": "non_precise",
+        "plafond_net": false,
+        "salaire_reference": "1/30 du dernier salaire mensuel précédant l'arrêt, par jour d'arrêt (ouvrable ou non), tous éléments du salaire hors remboursements de frais",
+        "decompte": "année civile (90 jours maximum)",
+        "citations": [
+          {
+            "sujet": "reference",
+            "extrait": "L'indemnité est calculée sur la base de 1/30 du dernier salaire mensuel précédant l'arrêt de travail, pour chaque jour, ouvrable ou non, d'arrêt de travail. Le salaire mensuel pris en considération comprend tous les éléments constitutifs du salaire, à l'exclusion des indemnités ayant le caractère d'un remboursement de frais.",
+            "num": "6.13 (6.132)",
+            "article": "KALIARTI000005776820"
+          },
+          {
+            "sujet": "decompte",
+            "extrait": "à plusieurs reprises au cours d'une même année civile, il ne peut exiger d'être indemnisé pendant une période supérieure aux durées fixées à l'alinéa 6.133 […] ne peut en aucun cas excéder 90 jours au cours d'une même année civile.",
+            "num": "6.14",
+            "article": "KALIARTI000005776821"
+          }
+        ]
+      },
+      "notes": [
+        "Arrêt de plus de 30 jours : 100 % du 1er au 90e jour, sans condition d'ancienneté.",
+        "Accident de trajet : 3 jours de carence si l'arrêt dure 30 jours ou moins, puis 100 % jusqu'au 30e jour.",
+        "CCN muette sur brut/net : le maintien légal (C. trav., D1226-1) vise la rémunération brute que le salarié aurait perçue s'il avait continué à travailler. Le texte parle du « salaire » sans dire brut ou net ni plafonner au net."
+      ]
+    },
+    {
+      "id": "majorations.1990",
+      "theme": "majorations",
+      "effet": {
+        "debut": "1990-10-08",
+        "debut_estime": true,
+        "condition": "Texte de base de 1990 ; date d'effet de l'extension à relever."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000005645150",
+          "titre_texte": "Convention collective nationale des ouvriers du bâtiment (plus de 10 salariés) du 8 octobre 1990",
+          "article": "KALIARTI000005776781",
+          "num": "3.17"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "heures_supplementaires",
+            "de_heure": 36,
+            "a_heure": 43,
+            "taux": 25,
+            "unite": "pourcent"
+          },
+          {
+            "type": "heures_supplementaires",
+            "de_heure": 44,
+            "taux": 50,
+            "unite": "pourcent"
+          }
+        ]
+      }
+    },
+    {
+      "id": "primes.1990",
+      "theme": "primes",
+      "effet": {
+        "debut": "1990-10-08",
+        "debut_estime": true,
+        "condition": "Texte de base de 1990 ; date d'effet de l'extension à relever."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000005645150",
+          "titre_texte": "Convention collective nationale des ouvriers du bâtiment (plus de 10 salariés) du 8 octobre 1990",
+          "article": "KALIARTI000005776815",
+          "num": "5.25"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "vacances",
+            "libelle": "Prime de vacances : 30 % de l'indemnité de congé (24 jours ouvrables), versée par la caisse de congés payés",
+            "taux": 30,
+            "assiette": "Indemnité de congés payés des 24 jours ouvrables légaux",
+            "periodicite": "annuelle",
+            "versement": "Avec l'indemnité de congés, par la caisse"
+          }
+        ]
+      },
+      "notes": [
+        "Condition : au moins 1 675 heures de travail dans le BTP sur l'année de référence (sauf maladie)."
+      ]
+    },
+    {
+      "id": "deplacements.allier_cantal_haute_loire_puy.2026",
+      "theme": "deplacements",
+      "effet": {
+        "debut": "2026-05-30",
+        "condition": "Toutes entreprises : lendemain de la publication de l'arrêté d'extension (JO du 29/05/2026) ; adhérents : dès le 1er avril 2026."
+      },
+      "champ": {
+        "categories": [
+          "ouvrier"
+        ],
+        "territoire": "Allier, Cantal, Haute-Loire, Puy-de-Dôme"
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000054177336",
+          "titre_texte": "Auvergne-Rhône-Alpes Accord du 10 février 2026 relatif aux indemnités de petits déplacements à compter du 1er avril 2026",
+          "article": "KALIARTI000054177341",
+          "num": "2",
+          "extension": "2026-05-29"
+        }
+      ],
+      "parametres": {
+        "zones": [
+          {
+            "zone": "1A",
+            "km_min": 0,
+            "km_max": 5,
+            "trajet": 0.66,
+            "transport": 0.86
+          },
+          {
+            "zone": "1B",
+            "km_min": 5,
+            "km_max": 10,
+            "trajet": 1.4,
+            "transport": 1.96
+          },
+          {
+            "zone": "2",
+            "km_min": 10,
+            "km_max": 20,
+            "trajet": 2.73,
+            "transport": 5.77
+          },
+          {
+            "zone": "3",
+            "km_min": 20,
+            "km_max": 30,
+            "trajet": 3.97,
+            "transport": 9.1
+          },
+          {
+            "zone": "4",
+            "km_min": 30,
+            "km_max": 40,
+            "trajet": 5.03,
+            "transport": 12.58
+          },
+          {
+            "zone": "5",
+            "km_min": 40,
+            "km_max": 50,
+            "trajet": 6.57,
+            "transport": 15.9
+          }
+        ],
+        "repas": 12.0,
+        "mesure": "vol d'oiseau (zones concentriques de 10 km, art. VIII-13)"
+      },
+      "notes": [
+        "Ouvriers non sédentaires, pour les petits déplacements quotidiens vers le chantier (titre VIII, chapitre 1)."
+      ]
+    },
+    {
+      "id": "deplacements.rhone_entreprises_situees_dans.2026",
+      "theme": "deplacements",
+      "effet": {
+        "debut": "2026-03-07",
+        "condition": "Toutes entreprises : lendemain de la publication de l'arrêté d'extension (JO du 06/03/2026) ; adhérents : dès le 1er janvier 2026."
+      },
+      "champ": {
+        "categories": [
+          "ouvrier"
+        ],
+        "territoire": "Rhône (entreprises situées dans la métropole de Lyon)"
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000053748283",
+          "titre_texte": "Rhône Accord du 1er décembre 2025 relatif aux indemnités de petits déplacements au 1er janvier 2026",
+          "article": "KALIARTI000053748288",
+          "num": "3",
+          "extension": "2026-03-06"
+        }
+      ],
+      "parametres": {
+        "zones": [
+          {
+            "zone": "1",
+            "km_min": 0,
+            "km_max": 10,
+            "trajet": 1.6,
+            "transport": 4.45
+          },
+          {
+            "zone": "2",
+            "km_min": 10,
+            "km_max": 20,
+            "trajet": 2.94,
+            "transport": 8.01
+          },
+          {
+            "zone": "3",
+            "km_min": 20,
+            "km_max": 30,
+            "trajet": 4.22,
+            "transport": 12.13
+          },
+          {
+            "zone": "4",
+            "km_min": 30,
+            "km_max": 40,
+            "trajet": 5.5,
+            "transport": 16.59
+          },
+          {
+            "zone": "5",
+            "km_min": 40,
+            "km_max": 50,
+            "trajet": 6.7,
+            "transport": 20.8
+          }
+        ],
+        "repas": 12.35,
+        "mesure": "vol d'oiseau (zones concentriques de 10 km, art. VIII-13)"
+      },
+      "notes": [
+        "Tableau A : siège, agence ou bureau dans la métropole de Lyon.",
+        "Ouvriers non sédentaires, pour les petits déplacements quotidiens vers le chantier (titre VIII, chapitre 1)."
+      ]
+    },
+    {
+      "id": "deplacements.rhone_entreprises_situees_hors.2026",
+      "theme": "deplacements",
+      "effet": {
+        "debut": "2026-03-07",
+        "condition": "Toutes entreprises : lendemain de la publication de l'arrêté d'extension (JO du 06/03/2026) ; adhérents : dès le 1er janvier 2026."
+      },
+      "champ": {
+        "categories": [
+          "ouvrier"
+        ],
+        "territoire": "Rhône (entreprises situées hors de la métropole de Lyon)"
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000053748283",
+          "titre_texte": "Rhône Accord du 1er décembre 2025 relatif aux indemnités de petits déplacements au 1er janvier 2026",
+          "article": "KALIARTI000053748288",
+          "num": "3",
+          "extension": "2026-03-06"
+        }
+      ],
+      "parametres": {
+        "zones": [
+          {
+            "zone": "1A",
+            "km_min": 0,
+            "km_max": 4,
+            "trajet": 0.98,
+            "transport": 3.67
+          },
+          {
+            "zone": "1B",
+            "km_min": 4,
+            "km_max": 10,
+            "trajet": 1.6,
+            "transport": 4.45
+          },
+          {
+            "zone": "2",
+            "km_min": 10,
+            "km_max": 20,
+            "trajet": 2.94,
+            "transport": 8.01
+          },
+          {
+            "zone": "3",
+            "km_min": 20,
+            "km_max": 30,
+            "trajet": 4.22,
+            "transport": 12.13
+          },
+          {
+            "zone": "4",
+            "km_min": 30,
+            "km_max": 40,
+            "trajet": 5.5,
+            "transport": 16.59
+          },
+          {
+            "zone": "5",
+            "km_min": 40,
+            "km_max": 50,
+            "trajet": 6.7,
+            "transport": 20.8
+          }
+        ],
+        "repas": 12.35,
+        "mesure": "vol d'oiseau (zones concentriques de 10 km, art. VIII-13)"
+      },
+      "notes": [
+        "Tableau B : siège, agence ou bureau hors de la métropole de Lyon.",
+        "Ouvriers non sédentaires, pour les petits déplacements quotidiens vers le chantier (titre VIII, chapitre 1)."
+      ]
+    },
+    {
+      "id": "deplacements.isere.2026",
+      "theme": "deplacements",
+      "effet": {
+        "debut": "2026-03-20",
+        "condition": "Toutes entreprises : lendemain de la publication de l'arrêté d'extension (JO du 19/03/2026) ; adhérents : dès le 1er janvier 2026."
+      },
+      "champ": {
+        "categories": [
+          "ouvrier"
+        ],
+        "territoire": "Isère"
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000053914168",
+          "titre_texte": "Isère Accord du 15 décembre 2025 relatif aux indemnités de petits déplacements au 1er janvier 2026",
+          "article": "KALIARTI000053914174",
+          "num": "3",
+          "extension": "2026-03-19"
+        }
+      ],
+      "parametres": {
+        "zones": [
+          {
+            "zone": "1A",
+            "km_min": 0,
+            "km_max": 5,
+            "trajet": 0.69,
+            "transport": 1.12
+          },
+          {
+            "zone": "1B",
+            "km_min": 5,
+            "km_max": 10,
+            "trajet": 2.02,
+            "transport": 3.4
+          },
+          {
+            "zone": "2",
+            "km_min": 10,
+            "km_max": 20,
+            "trajet": 3.72,
+            "transport": 6.66
+          },
+          {
+            "zone": "3",
+            "km_min": 20,
+            "km_max": 30,
+            "trajet": 5.75,
+            "transport": 10.89
+          },
+          {
+            "zone": "4",
+            "km_min": 30,
+            "km_max": 40,
+            "trajet": 7.78,
+            "transport": 15.11
+          },
+          {
+            "zone": "5",
+            "km_min": 40,
+            "km_max": 50,
+            "trajet": 9.71,
+            "transport": 19.04
+          }
+        ],
+        "repas": 12.06,
+        "mesure": "kilomètres réels, trajet le plus court"
+      },
+      "notes": [
+        "Ouvriers non sédentaires, pour les petits déplacements quotidiens vers le chantier (titre VIII, chapitre 1)."
+      ]
+    },
+    {
+      "id": "deplacements.haute_savoie.2026",
+      "theme": "deplacements",
+      "effet": {
+        "debut": "2026-03-21",
+        "condition": "Toutes entreprises : lendemain de la publication de l'arrêté d'extension (JO du 20/03/2026) ; adhérents : dès le 1er janvier 2026."
+      },
+      "champ": {
+        "categories": [
+          "ouvrier"
+        ],
+        "territoire": "Haute-Savoie"
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000053973304",
+          "titre_texte": "Haute-Savoie Accord du 16 décembre 2025 relatif aux indemnités de petits déplacements au 1er janvier 2026",
+          "article": "KALIARTI000053973309",
+          "num": "2",
+          "extension": "2026-03-20"
+        }
+      ],
+      "parametres": {
+        "zones": [
+          {
+            "zone": "1A",
+            "km_min": 0,
+            "km_max": 5,
+            "trajet": 0.92,
+            "transport": 1.9
+          },
+          {
+            "zone": "1B",
+            "km_min": 5,
+            "km_max": 10,
+            "trajet": 1.52,
+            "transport": 2.84
+          },
+          {
+            "zone": "2",
+            "km_min": 10,
+            "km_max": 20,
+            "trajet": 3.01,
+            "transport": 6.59
+          },
+          {
+            "zone": "3",
+            "km_min": 20,
+            "km_max": 30,
+            "trajet": 4.42,
+            "transport": 10.39
+          },
+          {
+            "zone": "4",
+            "km_min": 30,
+            "km_max": 40,
+            "trajet": 5.75,
+            "transport": 14.4
+          },
+          {
+            "zone": "5",
+            "km_min": 40,
+            "km_max": 50,
+            "trajet": 7.35,
+            "transport": 18.23
+          }
+        ],
+        "repas": 12.88,
+        "mesure": "vol d'oiseau (zones concentriques de 10 km, art. VIII-13)"
+      },
+      "notes": [
+        "Ouvriers non sédentaires, pour les petits déplacements quotidiens vers le chantier (titre VIII, chapitre 1)."
+      ]
+    },
+    {
+      "id": "deplacements.savoie.2026",
+      "theme": "deplacements",
+      "effet": {
+        "debut": "2026-02-25",
+        "condition": "Toutes entreprises : lendemain de la publication de l'arrêté d'extension (JO du 24/02/2026) ; adhérents : dès le 1er janvier 2026."
+      },
+      "champ": {
+        "categories": [
+          "ouvrier"
+        ],
+        "territoire": "Savoie"
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000054033876",
+          "titre_texte": "Savoie Accord du 16 décembre 2025 relatif aux indemnités de petits déplacements au 1er janvier 2026",
+          "article": "KALIARTI000054033880",
+          "num": "2",
+          "extension": "2026-02-24"
+        }
+      ],
+      "parametres": {
+        "zones": [
+          {
+            "zone": "1",
+            "km_min": 0,
+            "km_max": 10,
+            "trajet": 1.97,
+            "transport": 4.33
+          },
+          {
+            "zone": "2",
+            "km_min": 10,
+            "km_max": 20,
+            "trajet": 3.83,
+            "transport": 8.67
+          },
+          {
+            "zone": "3",
+            "km_min": 20,
+            "km_max": 30,
+            "trajet": 5.91,
+            "transport": 13.0
+          },
+          {
+            "zone": "4",
+            "km_min": 30,
+            "km_max": 40,
+            "trajet": 7.67,
+            "transport": 17.34
+          },
+          {
+            "zone": "5",
+            "km_min": 40,
+            "km_max": 50,
+            "trajet": 9.65,
+            "transport": 21.67
+          }
+        ],
+        "mesure": "vol d'oiseau, ou kilomètres réels quand ils sont supérieurs"
+      },
+      "notes": [
+        "Indemnité de repas : non fixée par les accords départementaux présents dans KALI ; à relever.",
+        "Ouvriers non sédentaires, pour les petits déplacements quotidiens vers le chantier (titre VIII, chapitre 1)."
+      ]
+    },
+    {
+      "id": "deplacements.loire.2026",
+      "theme": "deplacements",
+      "effet": {
+        "debut": "2026-05-30",
+        "condition": "Toutes entreprises : lendemain de la publication de l'arrêté d'extension (JO du 29/05/2026) ; adhérents : dès le 1er janvier 2026."
+      },
+      "champ": {
+        "categories": [
+          "ouvrier"
+        ],
+        "territoire": "Loire"
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000054177325",
+          "titre_texte": "Loire Accord du 15 janvier 2026 relatif aux indemnités de petits déplacements à compter du 1er avril 2026",
+          "article": "KALIARTI000054177329",
+          "num": "2",
+          "extension": "2026-05-29"
+        }
+      ],
+      "parametres": {
+        "zones": [
+          {
+            "zone": "1A",
+            "km_min": 0,
+            "km_max": 5,
+            "trajet": 1.54,
+            "transport": 3.34
+          },
+          {
+            "zone": "1B",
+            "km_min": 5,
+            "km_max": 10,
+            "trajet": 1.54,
+            "transport": 3.34
+          },
+          {
+            "zone": "2",
+            "km_min": 10,
+            "km_max": 20,
+            "trajet": 3.14,
+            "transport": 6.78
+          },
+          {
+            "zone": "3",
+            "km_min": 20,
+            "km_max": 30,
+            "trajet": 4.68,
+            "transport": 11.04
+          },
+          {
+            "zone": "4",
+            "km_min": 30,
+            "km_max": 40,
+            "trajet": 6.32,
+            "transport": 15.5
+          },
+          {
+            "zone": "5",
+            "km_min": 40,
+            "km_max": 50,
+            "trajet": 8.15,
+            "transport": 20.2
+          }
+        ],
+        "repas": 12.11,
+        "mesure": "vol d'oiseau (zones concentriques de 10 km, art. VIII-13)"
+      },
+      "notes": [
+        "Ouvriers non sédentaires, pour les petits déplacements quotidiens vers le chantier (titre VIII, chapitre 1)."
+      ]
+    },
+    {
+      "id": "deplacements.drome_ardeche.2026",
+      "theme": "deplacements",
+      "effet": {
+        "debut": "2026-05-30",
+        "condition": "Toutes entreprises : lendemain de la publication de l'arrêté d'extension (JO du 29/05/2026) ; adhérents : dès le 1er janvier 2026."
+      },
+      "champ": {
+        "categories": [
+          "ouvrier"
+        ],
+        "territoire": "Drôme, Ardèche"
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000054370756",
+          "titre_texte": "Drôme-Ardèche Accord du 10 décembre 2025 relatif au barème d'indemnités de petits déplacements",
+          "article": "KALIARTI000054370759",
+          "num": "2",
+          "extension": "2026-05-29"
+        }
+      ],
+      "parametres": {
+        "zones": [
+          {
+            "zone": "1A",
+            "km_min": 0,
+            "km_max": 5,
+            "trajet": 0.85,
+            "transport": 1.9
+          },
+          {
+            "zone": "1B",
+            "km_min": 5,
+            "km_max": 10,
+            "trajet": 1.49,
+            "transport": 3.2
+          },
+          {
+            "zone": "2",
+            "km_min": 10,
+            "km_max": 20,
+            "trajet": 2.96,
+            "transport": 6.03
+          },
+          {
+            "zone": "3",
+            "km_min": 20,
+            "km_max": 30,
+            "trajet": 4.27,
+            "transport": 9.68
+          },
+          {
+            "zone": "4",
+            "km_min": 30,
+            "km_max": 40,
+            "trajet": 5.8,
+            "transport": 13.57
+          },
+          {
+            "zone": "5",
+            "km_min": 40,
+            "km_max": 50,
+            "trajet": 7.1,
+            "transport": 17.3
+          }
+        ],
+        "repas": 12.0,
+        "mesure": "vol d'oiseau (zones concentriques de 10 km, art. VIII-13)"
+      },
+      "notes": [
+        "Ouvriers non sédentaires, pour les petits déplacements quotidiens vers le chantier (titre VIII, chapitre 1)."
+      ]
+    },
+    {
+      "id": "deplacements.ain.2026",
+      "theme": "deplacements",
+      "effet": {
+        "debut": "2026-05-09",
+        "condition": "Toutes entreprises : lendemain de la publication de l'arrêté d'extension (JO du 08/05/2026) ; adhérents : dès le 1er avril 2026."
+      },
+      "champ": {
+        "categories": [
+          "ouvrier"
+        ],
+        "territoire": "Ain"
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000054254038",
+          "titre_texte": "Ain Accord du 21 janvier 2026 relatif aux indemnités de petits déplacements au 1er avril 2026",
+          "article": "KALIARTI000054254043",
+          "num": "3",
+          "extension": "2026-05-08"
+        }
+      ],
+      "parametres": {
+        "zones": [
+          {
+            "zone": "1A",
+            "km_min": 0,
+            "km_max": 4,
+            "trajet": 0.54,
+            "transport": 0.86
+          },
+          {
+            "zone": "1B",
+            "km_min": 4,
+            "km_max": 10,
+            "trajet": 1.28,
+            "transport": 3.0
+          },
+          {
+            "zone": "2",
+            "km_min": 10,
+            "km_max": 20,
+            "trajet": 2.53,
+            "transport": 6.32
+          },
+          {
+            "zone": "3",
+            "km_min": 20,
+            "km_max": 30,
+            "trajet": 3.84,
+            "transport": 10.58
+          },
+          {
+            "zone": "4",
+            "km_min": 30,
+            "km_max": 40,
+            "trajet": 5.09,
+            "transport": 14.84
+          },
+          {
+            "zone": "5",
+            "km_min": 40,
+            "km_max": 50,
+            "trajet": 6.54,
+            "transport": 19.08
+          }
+        ],
+        "repas": 12.06,
+        "mesure": "vol d'oiseau (zones concentriques de 10 km, art. VIII-13)"
+      },
+      "notes": [
+        "Chantiers dans les 130 communes classées en zone de montagne : trajet et transport majorés de 25 %.",
+        "Ouvriers non sédentaires, pour les petits déplacements quotidiens vers le chantier (titre VIII, chapitre 1)."
+      ]
+    },
+    {
+      "id": "absences.conv",
+      "theme": "absences",
+      "effet": {
+        "debut": "1990-10-08",
+        "debut_estime": true,
+        "condition": "Convention étendue."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000005645150",
+          "titre_texte": "Convention collective nationale des ouvriers du bâtiment (plus de 10 salariés) du 8 octobre 1990",
+          "article": "KALIARTI000005776807",
+          "num": "5.12"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "evenement": "mariage_pacs",
+            "libelle": "Mariage",
+            "jours": 4,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "mariage_enfant",
+            "libelle": "Mariage d'un enfant",
+            "jours": 1,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_conjoint",
+            "libelle": "Obsèques du conjoint",
+            "jours": 3,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_enfant",
+            "libelle": "Obsèques d'un enfant",
+            "jours": 3,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_parent",
+            "libelle": "Obsèques du père, de la mère",
+            "jours": 3,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_beau_parent",
+            "libelle": "Obsèques d'un beau-parent",
+            "jours": 1,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_frere_soeur",
+            "libelle": "Obsèques d'un frère, d'une sœur",
+            "jours": 1,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_grand_parent",
+            "libelle": "Obsèques d'un grand-parent",
+            "jours": 1,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_petit_enfant",
+            "libelle": "Obsèques d'un petit-enfant",
+            "jours": 1,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_autre",
+            "libelle": "Obsèques d'un beau-frère, d'une belle-sœur",
+            "jours": 1,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "naissance",
+            "libelle": "Naissance",
+            "jours": 3,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "adoption",
+            "libelle": "Arrivée d'un enfant en vue d'adoption",
+            "jours": 3,
+            "unite": "ouvrables"
+          }
+        ]
+      },
+      "notes": [
+        "Décès d'un enfant (12 ou 14 jours), des beaux-parents, frères et sœurs (3 jours), PACS (4 jours) et annonce du handicap d'un enfant (10 jours) : les minima légaux, plus élevés, s'appliquent.",
+        "Absences non imputables sur les congés et sans perte de salaire."
+      ]
+    },
+    {
+      "id": "feries.conv",
+      "theme": "feries",
+      "effet": {
+        "debut": "1990-10-08",
+        "debut_estime": true,
+        "condition": "Convention étendue."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000005645150",
+          "titre_texte": "Convention collective nationale des ouvriers du bâtiment (plus de 10 salariés) du 8 octobre 1990",
+          "article": "KALIARTI000005776806",
+          "num": "5.11"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "maintien_salaire",
+            "libelle": "Jours fériés légaux (11 jours)",
+            "valeur": "Payés comme le 1er mai, y compris pendant le chômage-intempéries ou les congés",
+            "condition": "200 heures de travail dans le BTP au cours des 2 mois précédents ; présence la veille et le lendemain (sauf absence autorisée ou maladie)"
+          },
+          {
+            "type": "autre",
+            "libelle": "Récupération",
+            "valeur": "Le chômage des jours fériés ne peut pas être récupéré"
+          }
+        ]
+      }
+    },
+    {
+      "id": "temps.conv",
+      "theme": "temps_travail",
+      "effet": {
+        "debut": "2007-06-30",
+        "debut_estime": true,
+        "condition": "Accord national BTP du 6 novembre 1998 sur le contingent (arrêté d'extension du 15 juin 2007)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000005645150",
+          "titre_texte": "Convention collective nationale des ouvriers du bâtiment (plus de 10 salariés) du 8 octobre 1990",
+          "article": "KALIARTI000005776776",
+          "num": "3.13"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "contingent_hs",
+            "libelle": "Contingent d'heures supplémentaires",
+            "heures": 145,
+            "valeur": "145 h par an, 180 h si l'horaire n'est pas annualisé"
+          },
+          {
+            "type": "duree_hebdo",
+            "libelle": "Semaine de travail",
+            "valeur": "5 jours consécutifs au plus ; 2 jours de repos consécutifs dont le dimanche (et le samedi ou le lundi)"
+          },
+          {
+            "type": "autre",
+            "libelle": "Heures supplémentaires exceptionnelles au-delà du contingent",
+            "valeur": "Repos compensateur égal au nombre d'heures (accord de l'inspection du travail requis)"
+          },
+          {
+            "type": "autre",
+            "libelle": "Travail le samedi (ou le lundi)",
+            "valeur": "Repos compensateur égal aux heures faites au-delà de 5 jours, à prendre dans les 5 semaines"
+          }
+        ]
+      },
+      "notes": [
+        "Extension : contingent apprécié sur 130 heures en cas de modulation."
+      ]
+    },
+    {
+      "id": "anciennete-absences",
+      "theme": "anciennete_absences",
+      "effet": {
+        "debut": "2026-11-24",
+        "condition": "Date de relecture de la règle sur Légifrance ; la date d’effet du texte n’a pas été relevée."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-11-24",
+      "source": [
+        {
+          "texte": "KALITEXT000005645150",
+          "titre_texte": "Texte de base : Convention collective nationale des ouvriers employés par les entreprises du bâtiment non visées par le décret du 1er mars 1962 (c'est-à-dire occupant plus de 10 salariés) du 8 octobre 1990. Etendue par arrêté du 8 février 1991 JORF 12 février 1991.",
+          "article": "KALIARTI000005776858",
+          "num": "10.4"
+        }
+      ],
+      "parametres": {
+        "pour": [
+          "indemnite_licenciement"
+        ],
+        "lignes": [
+          {
+            "absence": "maladie",
+            "prise_en_compte": "totale",
+            "article": "art. 10.4"
+          },
+          {
+            "absence": "accident_trajet",
+            "prise_en_compte": "totale",
+            "article": "art. 10.4"
+          }
+        ]
+      },
+      "notes": [
+        "Art. 10.4 (même rédaction que la CCN 1596) : maladie, accident, maternité, congés payés et absences exceptionnelles comptés. Les autres absences suivent le Code du travail. (Relu sur Légifrance le 24/11/2026.)",
+        "Repris de l’outil de calcul d’indemnités de rupture (V4.10), qui applique cette règle à l’ancienneté de l’indemnité. Les absences non citées suivent le Code du travail."
+      ]
+    }
+  ],
+  "sans_disposition": {
+    "anciennete": "Pas de prime d'ancienneté conventionnelle nationale.",
+    "conges": "Pas de congé d'ancienneté conventionnel pour les ouvriers : 30 jours ouvrables (5e semaine prise du 1er novembre au 31 mars à défaut d'accord, sans jours de fractionnement).",
+    "avantages": "Indemnité de repas : voir le thème Déplacements."
+  },
+  "notes": [
+    "Minima régionaux : seule la région Auvergne-Rhône-Alpes est modélisée (région test).",
+    "Indemnités de petits déplacements : relevées pour la région Auvergne-Rhône-Alpes (accords départementaux et régionaux en vigueur en 2026)."
+  ]
+}

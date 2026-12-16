@@ -1,0 +1,599 @@
+{
+  "idcc": "0787",
+  "titre": "Convention collective nationale des cabinets d'experts-comptables et de commissaires aux comptes du 9 décembre 1974",
+  "titre_court": "Experts-comptables et commissaires aux comptes",
+  "mots_cles": [
+    "expert-comptable",
+    "expertise comptable",
+    "cabinet comptable",
+    "commissaire aux comptes",
+    "CAC",
+    "comptabilité",
+    "audit"
+  ],
+  "kali": {
+    "cont": "KALICONT000005635826",
+    "kali_data": "3.539.0"
+  },
+  "classifications": [
+    {
+      "id": "coef",
+      "libelle": "Grille générale des emplois (annexe A, postes de référence) et membres de l'Ordre (annexe B)",
+      "categorie": "tous",
+      "niveaux": [
+        {
+          "id": "170",
+          "libelle": "Emplois généraux sans qualification ou sans expérience, coefficient 170 (N.5)",
+          "categorie": "employe",
+          "position": "N.5",
+          "coefficient": 170,
+          "alias_dsn": [
+            "\\bcoef\\w*\\.?\\s*170\\b",
+            "^\\s*170\\s*$"
+          ]
+        },
+        {
+          "id": "175",
+          "libelle": "Employé, coefficient 175 (N.5)",
+          "categorie": "employe",
+          "position": "N.5",
+          "coefficient": 175,
+          "alias_dsn": [
+            "\\bcoef\\w*\\.?\\s*175\\b",
+            "^\\s*175\\s*$"
+          ]
+        },
+        {
+          "id": "180",
+          "libelle": "Employé confirmé, coefficient 180 (N.5)",
+          "categorie": "employe",
+          "position": "N.5",
+          "coefficient": 180,
+          "alias_dsn": [
+            "\\bcoef\\w*\\.?\\s*180\\b",
+            "^\\s*180\\s*$"
+          ]
+        },
+        {
+          "id": "200",
+          "libelle": "Employé principal, coefficient 200 (N.5)",
+          "categorie": "employe",
+          "position": "N.5",
+          "coefficient": 200,
+          "alias_dsn": [
+            "\\bcoef\\w*\\.?\\s*200\\b",
+            "^\\s*200\\s*$"
+          ]
+        },
+        {
+          "id": "220",
+          "libelle": "Assistant, coefficient 220 (N.4)",
+          "categorie": "employe",
+          "position": "N.4",
+          "coefficient": 220,
+          "alias_dsn": [
+            "\\bcoef\\w*\\.?\\s*220\\b",
+            "^\\s*220\\s*$"
+          ]
+        },
+        {
+          "id": "260",
+          "libelle": "Assistant confirmé, coefficient 260 (N.4)",
+          "categorie": "employe",
+          "position": "N.4",
+          "coefficient": 260,
+          "alias_dsn": [
+            "\\bcoef\\w*\\.?\\s*260\\b",
+            "^\\s*260\\s*$"
+          ]
+        },
+        {
+          "id": "280",
+          "libelle": "Assistant principal, coefficient 280 (N.4)",
+          "categorie": "employe",
+          "position": "N.4",
+          "coefficient": 280,
+          "alias_dsn": [
+            "\\bcoef\\w*\\.?\\s*280\\b",
+            "^\\s*280\\s*$"
+          ]
+        },
+        {
+          "id": "330",
+          "libelle": "Cadre, coefficient 330 (N.3)",
+          "categorie": "cadre",
+          "position": "N.3",
+          "coefficient": 330,
+          "alias_dsn": [
+            "\\bcoef\\w*\\.?\\s*330\\b",
+            "^\\s*330\\s*$"
+          ]
+        },
+        {
+          "id": "385",
+          "libelle": "Cadre confirmé, coefficient 385 (N.3)",
+          "categorie": "cadre",
+          "position": "N.3",
+          "coefficient": 385,
+          "alias_dsn": [
+            "\\bcoef\\w*\\.?\\s*385\\b",
+            "^\\s*385\\s*$"
+          ]
+        },
+        {
+          "id": "450",
+          "libelle": "Cadre principal, coefficient 450 (N.2)",
+          "categorie": "cadre",
+          "position": "N.2",
+          "coefficient": 450,
+          "alias_dsn": [
+            "\\bcoef\\w*\\.?\\s*450\\b",
+            "^\\s*450\\s*$"
+          ]
+        },
+        {
+          "id": "500",
+          "libelle": "Chef de service, coefficient 500 (N.2)",
+          "categorie": "cadre",
+          "position": "N.2",
+          "coefficient": 500,
+          "alias_dsn": [
+            "\\bcoef\\w*\\.?\\s*500\\b",
+            "^\\s*500\\s*$"
+          ]
+        },
+        {
+          "id": "600",
+          "libelle": "Cadre de direction, coefficient 600 (N.1)",
+          "categorie": "cadre",
+          "position": "N.1",
+          "coefficient": 600,
+          "alias_dsn": [
+            "\\bcoef\\w*\\.?\\s*600\\b",
+            "^\\s*600\\s*$"
+          ]
+        },
+        {
+          "id": "ordre_40",
+          "libelle": "Membre de l'Ordre ou de la Compagnie, indice 40 (annexe B)",
+          "categorie": "cadre",
+          "coefficient": 1000,
+          "alias_dsn": [
+            "expert.comptable\\s+inscrit|commissaire aux comptes|indice\\s*40"
+          ]
+        }
+      ]
+    }
+  ],
+  "regles": [
+    {
+      "id": "minima.2024",
+      "theme": "minima",
+      "effet": {
+        "debut": "2024-01-01",
+        "fin": "2026-02-28",
+        "condition": "1er janvier 2024 (extension publiée au JO du 14 décembre 2023)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000048638263",
+          "titre_texte": "Accord n° 47 du 5 octobre 2023 relatif aux salaires",
+          "article": "KALIARTI000048638266",
+          "num": "unique",
+          "extension": "2023-12-14"
+        }
+      ],
+      "parametres": {
+        "unite": "annuel",
+        "assiette": "Rémunération annuelle minimale pour 35 h, hors prime d'ancienneté (à ajouter). Coefficient = poste de référence + points de la grille d'adaptation ; minimum = 164 × valeur de base + (coefficient − 164) × valeur hiérarchique.",
+        "valeurs": [
+          {
+            "niveau": "170",
+            "montant": 21429.72
+          },
+          {
+            "niveau": "175",
+            "montant": 21817.72
+          },
+          {
+            "niveau": "180",
+            "montant": 22205.72
+          },
+          {
+            "niveau": "200",
+            "montant": 23757.72
+          },
+          {
+            "niveau": "220",
+            "montant": 25309.72
+          },
+          {
+            "niveau": "260",
+            "montant": 28413.72
+          },
+          {
+            "niveau": "280",
+            "montant": 29965.72
+          },
+          {
+            "niveau": "330",
+            "montant": 33845.72
+          },
+          {
+            "niveau": "385",
+            "montant": 38113.72
+          },
+          {
+            "niveau": "450",
+            "montant": 43157.72
+          },
+          {
+            "niveau": "500",
+            "montant": 47037.72
+          },
+          {
+            "niveau": "600",
+            "montant": 54797.72
+          },
+          {
+            "niveau": "ordre_40",
+            "montant": 46454
+          }
+        ]
+      },
+      "notes": [
+        "Valeur de base 127,83 € ; valeur hiérarchique 77,60 €."
+      ]
+    },
+    {
+      "id": "minima.2026",
+      "theme": "minima",
+      "effet": {
+        "debut": "2026-03-01",
+        "condition": "1er jour du mois civil suivant la publication de l'arrêté d'extension (JO du 10 février 2026)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000053576549",
+          "titre_texte": "Accord n° 48 du 5 décembre 2025 relatif aux salaires",
+          "article": "KALIARTI000053576552",
+          "num": "unique",
+          "extension": "2026-02-10"
+        }
+      ],
+      "parametres": {
+        "unite": "annuel",
+        "assiette": "Rémunération annuelle minimale pour 35 h, hors prime d'ancienneté (à ajouter). Coefficient = poste de référence + points de la grille d'adaptation ; minimum = 164 × valeur de base + (coefficient − 164) × valeur hiérarchique.",
+        "valeurs": [
+          {
+            "niveau": "170",
+            "montant": 22051.66
+          },
+          {
+            "niveau": "175",
+            "montant": 22450.91
+          },
+          {
+            "niveau": "180",
+            "montant": 22850.16
+          },
+          {
+            "niveau": "200",
+            "montant": 24447.16
+          },
+          {
+            "niveau": "220",
+            "montant": 26044.16
+          },
+          {
+            "niveau": "260",
+            "montant": 29238.16
+          },
+          {
+            "niveau": "280",
+            "montant": 30835.16
+          },
+          {
+            "niveau": "330",
+            "montant": 34827.66
+          },
+          {
+            "niveau": "385",
+            "montant": 39219.41
+          },
+          {
+            "niveau": "450",
+            "montant": 44409.66
+          },
+          {
+            "niveau": "500",
+            "montant": 48402.16
+          },
+          {
+            "niveau": "600",
+            "montant": 56387.16
+          },
+          {
+            "niveau": "ordre_40",
+            "montant": 47801
+          }
+        ]
+      },
+      "notes": [
+        "Valeur de base 131,54 € ; valeur hiérarchique 79,85 €.",
+        "Le minimum conventionnel ne peut être inférieur au SMIC (art. 5.1.1.1)."
+      ]
+    },
+    {
+      "id": "anciennete.2026",
+      "theme": "anciennete",
+      "effet": {
+        "debut": "2026-03-01",
+        "condition": "Montants recalculés avec la valeur de base du 1er mars 2026."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000005674852",
+          "titre_texte": "Convention collective nationale des cabinets d'experts-comptables et de commissaires aux comptes du 9 décembre 1974",
+          "article": "KALIARTI000005839417",
+          "num": "5.1.2",
+          "extension": "2016-03-02"
+        },
+        {
+          "texte": "KALITEXT000053576549",
+          "titre_texte": "Accord n° 48 du 5 décembre 2025 relatif aux salaires",
+          "article": "KALIARTI000053576552",
+          "num": "unique",
+          "extension": "2026-02-10"
+        }
+      ],
+      "parametres": {
+        "base": "montant_fixe",
+        "paliers": [
+          {
+            "annees": 3,
+            "taux": 394.62
+          },
+          {
+            "annees": 6,
+            "taux": 789.24
+          },
+          {
+            "annees": 9,
+            "taux": 1183.86
+          },
+          {
+            "annees": 12,
+            "taux": 1578.48
+          },
+          {
+            "annees": 15,
+            "taux": 1973.1
+          }
+        ],
+        "incluse_dans_minimum": false,
+        "formule": "Prime annuelle = 3, 6, 9, 12 ou 15 fois la valeur du point de base après 3, 6, 9, 12 ou 15 ans ; versée par douzièmes, proratisée à temps partiel."
+      },
+      "notes": [
+        "Montants annuels (valeur de base 131,54 €)."
+      ]
+    },
+    {
+      "id": "essai.2009",
+      "theme": "periode_essai",
+      "effet": {
+        "debut": "2009-10-31",
+        "condition": "Article 6.1 (avenant du 14 novembre 2008), étendu (JO du 30 octobre 2009)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000005674852",
+          "titre_texte": "Convention collective nationale des cabinets d'experts-comptables et de commissaires aux comptes du 9 décembre 1974",
+          "article": "KALIARTI000005839439",
+          "num": "6.1",
+          "extension": "2009-10-30"
+        }
+      ],
+      "parametres": {
+        "conclu_le": "2008-11-14",
+        "lignes": [
+          {
+            "categories": [
+              "employe"
+            ],
+            "duree": 2,
+            "unite": "mois",
+            "renouvellement": 2,
+            "condition": "coefficient inférieur à 330"
+          },
+          {
+            "categories": [
+              "cadre"
+            ],
+            "duree": 3,
+            "unite": "mois",
+            "renouvellement": 3
+          },
+          {
+            "niveaux": [
+              "ordre_40"
+            ],
+            "duree": 4,
+            "unite": "mois",
+            "renouvellement": 4
+          }
+        ]
+      },
+      "notes": [
+        "Renouvellement à prévoir au contrat.",
+        "Le salarié qui trouve un emploi peut partir sans délai de prévenance."
+      ]
+    },
+    {
+      "id": "preavis.2025",
+      "theme": "preavis",
+      "effet": {
+        "debut": "2025-03-19",
+        "condition": "Article 6.2 (avenant du 8 novembre 2024), étendu (JO du 18 mars 2025)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000005674852",
+          "titre_texte": "Convention collective nationale des cabinets d'experts-comptables et de commissaires aux comptes du 9 décembre 1974",
+          "article": "KALIARTI000005839443",
+          "num": "6.2.0",
+          "extension": "2025-03-18"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "motif": "tous",
+            "categories": [
+              "employe"
+            ],
+            "duree": 1,
+            "unite": "mois"
+          },
+          {
+            "motif": "licenciement",
+            "categories": [
+              "employe"
+            ],
+            "anciennete_min_annees": 2,
+            "duree": 2,
+            "unite": "mois"
+          },
+          {
+            "motif": "tous",
+            "categories": [
+              "cadre"
+            ],
+            "duree": 3,
+            "unite": "mois"
+          }
+        ]
+      },
+      "notes": [
+        "2 heures par journée d'ouverture pour chercher un emploi (payées en cas de licenciement, ou de démission après 5 ans)."
+      ]
+    },
+    {
+      "id": "maladie.1974",
+      "theme": "maladie",
+      "effet": {
+        "debut": "1974-12-09",
+        "debut_estime": true,
+        "condition": "Texte de base étendu (date de publication de l'extension à relever)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-14",
+      "source": [
+        {
+          "texte": "KALITEXT000005674852",
+          "titre_texte": "Convention collective nationale des cabinets d'experts-comptables et de commissaires aux comptes du 9 décembre 1974",
+          "article": "KALIARTI000005839454",
+          "num": "7.3"
+        }
+      ],
+      "parametres": {
+        "origine": "toutes",
+        "carence_jours": 3,
+        "anciennete_min_mois": 12,
+        "deduction_ij": "nettes",
+        "paliers": [
+          {
+            "anciennete_min_annees": 1,
+            "periodes": [
+              {
+                "jours": 27,
+                "taux": 100
+              }
+            ]
+          }
+        ],
+        "assiette": "net",
+        "plafond_net": true,
+        "salaire_reference": "salaire net qu'il aurait perçu sur la même période ; rémunération proportionnelle : moyenne nette des 12 derniers mois précédant le mois de l'arrêt",
+        "decompte": "année civile (30 jours calendaires, carence comprise)",
+        "citations": [
+          {
+            "sujet": "assiette",
+            "extrait": "L'indemnité nette sera calculée pour compléter, à compter du quatrième jour calendaire d'absence, les indemnités journalières de la sécurité sociale jusqu'à concurrence du salaire net qu'aurait perçu l'intéressé s'il avait travaillé pendant la même période",
+            "num": "7.3",
+            "article": "KALIARTI000005839454"
+          },
+          {
+            "sujet": "reference",
+            "extrait": "Pour le personnel rémunéré proportionnellement, l'indemnité […] sera calculée sur la base d'un salaire net correspondant à la rémunération nette moyenne des 12 derniers mois de travail précédant le mois de l'arrêt de travail.",
+            "num": "7.3",
+            "article": "KALIARTI000005839454"
+          },
+          {
+            "sujet": "decompte",
+            "extrait": "Si plusieurs congés de maladie ou d'accident du travail […] interviennent au cours d'une même année civile, la durée totale d'indemnisation ne pourra excéder 30 jours calendaires",
+            "num": "7.3",
+            "article": "KALIARTI000005839454"
+          }
+        ]
+      },
+      "notes": [
+        "Complément à partir du 4e jour ; 30 jours calendaires au plus par arrêt, carence comprise, et par année civile.",
+        "Ensuite : régime de prévoyance (art. 7.4)."
+      ]
+    },
+    {
+      "id": "majorations.2016",
+      "theme": "majorations",
+      "effet": {
+        "debut": "2016-03-03",
+        "condition": "Article actualisé (avenant du 11 juillet 2014), étendu par arrêté du 23 février 2016 (JO du 2 mars 2016)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000005674852",
+          "titre_texte": "Convention collective nationale des cabinets d'experts-comptables et de commissaires aux comptes du 9 décembre 1974",
+          "article": "KALIARTI000005839513",
+          "num": "8.2.3.2",
+          "extension": "2016-03-02"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "heures_supplementaires",
+            "libelle": "Heures de la 36e à la 39e (horaire collectif répété)",
+            "taux": 10,
+            "unite": "pourcent"
+          },
+          {
+            "type": "heures_supplementaires",
+            "libelle": "Au-delà de 39 heures : majoration légale",
+            "taux": 25,
+            "unite": "pourcent"
+          }
+        ]
+      },
+      "notes": [
+        "Paiement remplacé par un repos de remplacement de durée équivalente (art. 8.2.3.2).",
+        "Au-delà de 43 h : 50 % (taux légal)."
+      ]
+    }
+  ],
+  "sans_disposition": {
+    "primes": "Pas de 13e mois ni de prime de vacances conventionnelle.",
+    "anciennete_absences": "Code du travail : Indemnité légale, aucune règle propre. (Relu sur Légifrance le 24/11/2026.)"
+  }
+}

@@ -1,0 +1,1034 @@
+{
+  "idcc": "3032",
+  "titre": "Convention collective nationale de l'esthétique-cosmétique et de l'enseignement technique et professionnel lié aux métiers de l'esthétique et de la parfumerie du 24 juin 2011",
+  "titre_court": "Esthétique, parfumerie",
+  "mots_cles": [
+    "esthétique",
+    "esthéticienne",
+    "institut de beauté",
+    "spa",
+    "parfumerie",
+    "cosmétique",
+    "onglerie",
+    "prothésiste ongulaire",
+    "école d'esthétique",
+    "CNEP"
+  ],
+  "kali": {
+    "cont": "KALICONT000027065067",
+    "piste": "2026-12-13"
+  },
+  "classifications": [
+    {
+      "id": "instituts",
+      "libelle": "Instituts de beauté et services généraux (coefficients 135 à 300)",
+      "niveaux": [
+        {
+          "id": "i135",
+          "libelle": "Coefficient 135",
+          "categorie": "employe",
+          "coefficient": 135,
+          "alias_dsn": [
+            "\\bcoef\\w*\\.?\\s*135\\b",
+            "^\\s*135\\s*$"
+          ]
+        },
+        {
+          "id": "i150",
+          "libelle": "Coefficient 150",
+          "categorie": "employe",
+          "coefficient": 150,
+          "alias_dsn": [
+            "\\bcoef\\w*\\.?\\s*150\\b",
+            "^\\s*150\\s*$"
+          ]
+        },
+        {
+          "id": "i160",
+          "libelle": "Coefficient 160",
+          "categorie": "employe",
+          "coefficient": 160,
+          "alias_dsn": [
+            "\\bcoef\\w*\\.?\\s*160\\b",
+            "^\\s*160\\s*$"
+          ]
+        },
+        {
+          "id": "i175",
+          "libelle": "Coefficient 175",
+          "categorie": "employe",
+          "coefficient": 175,
+          "alias_dsn": [
+            "\\bcoef\\w*\\.?\\s*175\\b",
+            "^\\s*175\\s*$"
+          ]
+        },
+        {
+          "id": "i180",
+          "libelle": "Coefficient 180",
+          "categorie": "employe",
+          "coefficient": 180,
+          "alias_dsn": [
+            "\\bcoef\\w*\\.?\\s*180\\b",
+            "^\\s*180\\s*$"
+          ]
+        },
+        {
+          "id": "i200",
+          "libelle": "Coefficient 200",
+          "categorie": "employe",
+          "coefficient": 200,
+          "alias_dsn": [
+            "\\bcoef\\w*\\.?\\s*200\\b",
+            "^\\s*200\\s*$"
+          ]
+        },
+        {
+          "id": "i230",
+          "libelle": "Coefficient 230",
+          "categorie": "agent_maitrise",
+          "coefficient": 230,
+          "alias_dsn": [
+            "\\bcoef\\w*\\.?\\s*230\\b",
+            "^\\s*230\\s*$"
+          ]
+        },
+        {
+          "id": "i250",
+          "libelle": "Coefficient 250",
+          "categorie": "agent_maitrise",
+          "coefficient": 250,
+          "alias_dsn": [
+            "\\bcoef\\w*\\.?\\s*250\\b",
+            "^\\s*250\\s*$"
+          ]
+        },
+        {
+          "id": "i270",
+          "libelle": "Coefficient 270",
+          "categorie": "cadre",
+          "coefficient": 270,
+          "alias_dsn": [
+            "\\bcoef\\w*\\.?\\s*270\\b",
+            "^\\s*270\\s*$"
+          ]
+        },
+        {
+          "id": "i300",
+          "libelle": "Coefficient 300",
+          "categorie": "cadre",
+          "coefficient": 300,
+          "alias_dsn": [
+            "\\bcoef\\w*\\.?\\s*300\\b",
+            "^\\s*300\\s*$"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ecoles",
+      "libelle": "Écoles d'esthétique (coefficients 135 à 300, échelons A et B)",
+      "niveaux": [
+        {
+          "id": "e135-A",
+          "libelle": "Coefficient 135, échelon A",
+          "categorie": "employe",
+          "coefficient": 135,
+          "position": "A",
+          "alias_dsn": [
+            "\\bcoef\\w*\\.?\\s*135\\b.*\\bA\\b"
+          ]
+        },
+        {
+          "id": "e135-B",
+          "libelle": "Coefficient 135, échelon B",
+          "categorie": "employe",
+          "coefficient": 135,
+          "position": "B",
+          "alias_dsn": [
+            "\\bcoef\\w*\\.?\\s*135\\b.*\\bB\\b"
+          ]
+        },
+        {
+          "id": "e150-A",
+          "libelle": "Coefficient 150, échelon A",
+          "categorie": "employe",
+          "coefficient": 150,
+          "position": "A",
+          "alias_dsn": [
+            "\\bcoef\\w*\\.?\\s*150\\b.*\\bA\\b"
+          ]
+        },
+        {
+          "id": "e150-B",
+          "libelle": "Coefficient 150, échelon B",
+          "categorie": "employe",
+          "coefficient": 150,
+          "position": "B",
+          "alias_dsn": [
+            "\\bcoef\\w*\\.?\\s*150\\b.*\\bB\\b"
+          ]
+        },
+        {
+          "id": "e200-A",
+          "libelle": "Coefficient 200, échelon A",
+          "categorie": "employe",
+          "coefficient": 200,
+          "position": "A",
+          "alias_dsn": [
+            "\\bcoef\\w*\\.?\\s*200\\b.*\\bA\\b"
+          ]
+        },
+        {
+          "id": "e200-B",
+          "libelle": "Coefficient 200, échelon B",
+          "categorie": "employe",
+          "coefficient": 200,
+          "position": "B",
+          "alias_dsn": [
+            "\\bcoef\\w*\\.?\\s*200\\b.*\\bB\\b"
+          ]
+        },
+        {
+          "id": "e230-A",
+          "libelle": "Coefficient 230, échelon A",
+          "categorie": "agent_maitrise",
+          "coefficient": 230,
+          "position": "A",
+          "alias_dsn": [
+            "\\bcoef\\w*\\.?\\s*230\\b.*\\bA\\b"
+          ]
+        },
+        {
+          "id": "e230-B",
+          "libelle": "Coefficient 230, échelon B",
+          "categorie": "agent_maitrise",
+          "coefficient": 230,
+          "position": "B",
+          "alias_dsn": [
+            "\\bcoef\\w*\\.?\\s*230\\b.*\\bB\\b"
+          ]
+        },
+        {
+          "id": "e240-A",
+          "libelle": "Coefficient 240, échelon A",
+          "categorie": "agent_maitrise",
+          "coefficient": 240,
+          "position": "A",
+          "alias_dsn": [
+            "\\bcoef\\w*\\.?\\s*240\\b.*\\bA\\b"
+          ]
+        },
+        {
+          "id": "e240-B",
+          "libelle": "Coefficient 240, échelon B",
+          "categorie": "agent_maitrise",
+          "coefficient": 240,
+          "position": "B",
+          "alias_dsn": [
+            "\\bcoef\\w*\\.?\\s*240\\b.*\\bB\\b"
+          ]
+        },
+        {
+          "id": "e245-A",
+          "libelle": "Coefficient 245, échelon A",
+          "categorie": "agent_maitrise",
+          "coefficient": 245,
+          "position": "A",
+          "alias_dsn": [
+            "\\bcoef\\w*\\.?\\s*245\\b.*\\bA\\b"
+          ]
+        },
+        {
+          "id": "e245-B",
+          "libelle": "Coefficient 245, échelon B",
+          "categorie": "agent_maitrise",
+          "coefficient": 245,
+          "position": "B",
+          "alias_dsn": [
+            "\\bcoef\\w*\\.?\\s*245\\b.*\\bB\\b"
+          ]
+        },
+        {
+          "id": "e250-A",
+          "libelle": "Coefficient 250, échelon A",
+          "categorie": "agent_maitrise",
+          "coefficient": 250,
+          "position": "A",
+          "alias_dsn": [
+            "\\bcoef\\w*\\.?\\s*250\\b.*\\bA\\b"
+          ]
+        },
+        {
+          "id": "e250-B",
+          "libelle": "Coefficient 250, échelon B",
+          "categorie": "agent_maitrise",
+          "coefficient": 250,
+          "position": "B",
+          "alias_dsn": [
+            "\\bcoef\\w*\\.?\\s*250\\b.*\\bB\\b"
+          ]
+        },
+        {
+          "id": "e270-A",
+          "libelle": "Coefficient 270, échelon A",
+          "categorie": "cadre",
+          "coefficient": 270,
+          "position": "A",
+          "alias_dsn": [
+            "\\bcoef\\w*\\.?\\s*270\\b.*\\bA\\b"
+          ]
+        },
+        {
+          "id": "e270-B",
+          "libelle": "Coefficient 270, échelon B",
+          "categorie": "cadre",
+          "coefficient": 270,
+          "position": "B",
+          "alias_dsn": [
+            "\\bcoef\\w*\\.?\\s*270\\b.*\\bB\\b"
+          ]
+        },
+        {
+          "id": "e300-A",
+          "libelle": "Coefficient 300, échelon A",
+          "categorie": "cadre",
+          "coefficient": 300,
+          "position": "A",
+          "alias_dsn": [
+            "\\bcoef\\w*\\.?\\s*300\\b.*\\bA\\b"
+          ]
+        },
+        {
+          "id": "e300-B",
+          "libelle": "Coefficient 300, échelon B",
+          "categorie": "cadre",
+          "coefficient": 300,
+          "position": "B",
+          "alias_dsn": [
+            "\\bcoef\\w*\\.?\\s*300\\b.*\\bB\\b"
+          ]
+        }
+      ]
+    }
+  ],
+  "regles": [
+    {
+      "id": "minima.instituts.2026",
+      "theme": "minima",
+      "effet": {
+        "debut": "2026-12-01",
+        "condition": "1er jour du mois suivant l'extension (arrêté publié au JO du 24 novembre 2026)."
+      },
+      "champ": {
+        "grille": "instituts"
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000055221750",
+          "titre_texte": "Avenant n° 44 du 3 septembre 2026 relatif aux salaires minima",
+          "article": "KALIARTI000055221760",
+          "num": "1",
+          "extension": "2026-11-24"
+        }
+      ],
+      "parametres": {
+        "unite": "mensuel",
+        "valeurs": [
+          {
+            "niveau": "i135",
+            "montant": 1885.0
+          },
+          {
+            "niveau": "i150",
+            "montant": 1898.0
+          },
+          {
+            "niveau": "i160",
+            "montant": 1915.0
+          },
+          {
+            "niveau": "i175",
+            "montant": 1933.0
+          },
+          {
+            "niveau": "i180",
+            "montant": 1955.0
+          },
+          {
+            "niveau": "i200",
+            "montant": 2035.0
+          },
+          {
+            "niveau": "i230",
+            "montant": 2113.0
+          },
+          {
+            "niveau": "i250",
+            "montant": 2346.0
+          },
+          {
+            "niveau": "i270",
+            "montant": 2891.0
+          },
+          {
+            "niveau": "i300",
+            "montant": 3953.0
+          }
+        ]
+      },
+      "notes": [
+        "Clause de revoyure : renégociation dans les 2 mois si le SMIC dépasse le minimum du coefficient 135."
+      ]
+    },
+    {
+      "id": "minima.ecoles.2026",
+      "theme": "minima",
+      "effet": {
+        "debut": "2026-12-01",
+        "condition": "1er jour du mois suivant l'extension (arrêté publié au JO du 24 novembre 2026)."
+      },
+      "champ": {
+        "grille": "ecoles"
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000055221750",
+          "titre_texte": "Avenant n° 44 du 3 septembre 2026 relatif aux salaires minima",
+          "article": "KALIARTI000055221760",
+          "num": "1",
+          "extension": "2026-11-24"
+        }
+      ],
+      "parametres": {
+        "unite": "mensuel",
+        "valeurs": [
+          {
+            "niveau": "e135-A",
+            "montant": 1885.0
+          },
+          {
+            "niveau": "e150-A",
+            "montant": 1898.0
+          },
+          {
+            "niveau": "e200-A",
+            "montant": 2035.0
+          },
+          {
+            "niveau": "e230-A",
+            "montant": 2113.0
+          },
+          {
+            "niveau": "e240-A",
+            "montant": 2164.0
+          },
+          {
+            "niveau": "e245-A",
+            "montant": 2202.0
+          },
+          {
+            "niveau": "e250-A",
+            "montant": 2346.0
+          },
+          {
+            "niveau": "e270-A",
+            "montant": 2891.0
+          },
+          {
+            "niveau": "e300-A",
+            "montant": 3953.0
+          },
+          {
+            "niveau": "e135-B",
+            "montant": 1923.0
+          },
+          {
+            "niveau": "e150-B",
+            "montant": 1937.0
+          },
+          {
+            "niveau": "e200-B",
+            "montant": 2076.0
+          },
+          {
+            "niveau": "e230-B",
+            "montant": 2156.0
+          },
+          {
+            "niveau": "e240-B",
+            "montant": 2208.0
+          },
+          {
+            "niveau": "e245-B",
+            "montant": 2247.0
+          },
+          {
+            "niveau": "e250-B",
+            "montant": 2393.0
+          },
+          {
+            "niveau": "e270-B",
+            "montant": 2949.0
+          },
+          {
+            "niveau": "e300-B",
+            "montant": 4032.0
+          }
+        ]
+      }
+    },
+    {
+      "id": "anciennete.2026",
+      "theme": "anciennete",
+      "effet": {
+        "debut": "2026-12-01",
+        "condition": "1er jour du mois suivant l'extension (arrêté publié au JO du 24 novembre 2026)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000055221750",
+          "titre_texte": "Avenant n° 44 du 3 septembre 2026 relatif aux salaires minima",
+          "article": "KALIARTI000055221761",
+          "num": "2",
+          "extension": "2026-11-24"
+        }
+      ],
+      "parametres": {
+        "base": "montant_fixe",
+        "paliers": [
+          {
+            "annees": 3,
+            "taux": 44
+          },
+          {
+            "annees": 6,
+            "taux": 75
+          },
+          {
+            "annees": 9,
+            "taux": 111
+          },
+          {
+            "annees": 12,
+            "taux": 143
+          },
+          {
+            "annees": 15,
+            "taux": 179
+          },
+          {
+            "annees": 20,
+            "taux": 190
+          },
+          {
+            "annees": 25,
+            "taux": 206
+          }
+        ],
+        "incluse_dans_minimum": false
+      },
+      "notes": [
+        "Montants mensuels, en sus du salaire de base, sur une ligne distincte ; proratisés pour le temps partiel."
+      ]
+    },
+    {
+      "id": "essai.2024",
+      "theme": "periode_essai",
+      "effet": {
+        "debut": "2024-10-09",
+        "condition": "Version en vigueur depuis le 9 octobre 2024 (extension publiée le 8 octobre 2024)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000027036235",
+          "titre_texte": "Convention collective nationale de l'esthétique-cosmétique et de l'enseignement technique et professionnel lié aux métiers de l'esthétique et de la parfumerie du 24 juin 2011",
+          "article": "KALIARTI000027036254",
+          "num": "7.1"
+        }
+      ],
+      "parametres": {
+        "conclu_le": "2011-06-24",
+        "lignes": [
+          {
+            "categories": [
+              "employe"
+            ],
+            "duree": 2,
+            "unite": "mois",
+            "renouvellement": 1,
+            "condition": "entreprises hors écoles"
+          },
+          {
+            "categories": [
+              "agent_maitrise"
+            ],
+            "duree": 3,
+            "unite": "mois",
+            "renouvellement": 1,
+            "condition": "entreprises hors écoles"
+          },
+          {
+            "categories": [
+              "cadre"
+            ],
+            "duree": 4,
+            "unite": "mois",
+            "renouvellement": 2,
+            "condition": "entreprises hors écoles"
+          },
+          {
+            "categories": [
+              "employe"
+            ],
+            "duree": 2,
+            "unite": "mois",
+            "renouvellement": 1,
+            "condition": "écoles : enseignants et services généraux (renouvellement jusqu'à 4 mois au total pour les enseignants)"
+          },
+          {
+            "categories": [
+              "agent_maitrise"
+            ],
+            "duree": 3,
+            "unite": "mois",
+            "renouvellement": 2,
+            "condition": "écoles : coordinateurs en enseignement professionnel"
+          },
+          {
+            "categories": [
+              "cadre"
+            ],
+            "duree": 4,
+            "unite": "mois",
+            "renouvellement": 2,
+            "condition": "écoles : personnel de direction"
+          }
+        ]
+      },
+      "notes": [
+        "Les suspensions du contrat (maladie, congés) prolongent l'essai d'autant.",
+        "Date de l'accord : celle de la convention (24 juin 2011), le texte actuel ayant été repris depuis."
+      ]
+    },
+    {
+      "id": "preavis.2024",
+      "theme": "preavis",
+      "effet": {
+        "debut": "2024-10-09",
+        "condition": "Version en vigueur depuis le 9 octobre 2024 (extension publiée le 8 octobre 2024)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000027036235",
+          "titre_texte": "Convention collective nationale de l'esthétique-cosmétique et de l'enseignement technique et professionnel lié aux métiers de l'esthétique et de la parfumerie du 24 juin 2011",
+          "article": "KALIARTI000027036257",
+          "num": "8"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "motif": "tous",
+            "categories": [
+              "tous"
+            ],
+            "duree": 7,
+            "unite": "jours"
+          },
+          {
+            "motif": "demission",
+            "categories": [
+              "tous"
+            ],
+            "anciennete_min_annees": 0.5,
+            "duree": 1,
+            "unite": "mois"
+          },
+          {
+            "motif": "demission",
+            "categories": [
+              "agent_maitrise",
+              "cadre"
+            ],
+            "anciennete_min_annees": 1,
+            "duree": 2,
+            "unite": "mois"
+          },
+          {
+            "motif": "licenciement",
+            "categories": [
+              "tous"
+            ],
+            "anciennete_min_annees": 0.5,
+            "duree": 1,
+            "unite": "mois"
+          },
+          {
+            "motif": "licenciement",
+            "categories": [
+              "tous"
+            ],
+            "anciennete_min_annees": 2,
+            "duree": 2,
+            "unite": "mois"
+          }
+        ]
+      },
+      "notes": [
+        "Moins de 6 mois : 7 jours calendaires.",
+        "Démission des employés : 1 mois au-delà de 6 mois.",
+        "Absences pour recherche d'emploi pendant le préavis de licenciement, sans perte de salaire."
+      ]
+    },
+    {
+      "id": "maladie.2024",
+      "theme": "maladie",
+      "effet": {
+        "debut": "2024-10-09",
+        "condition": "Version en vigueur depuis le 9 octobre 2024 (extension publiée le 8 octobre 2024)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-15",
+      "source": [
+        {
+          "texte": "KALITEXT000027036235",
+          "titre_texte": "Convention collective nationale de l'esthétique-cosmétique et de l'enseignement technique et professionnel lié aux métiers de l'esthétique et de la parfumerie du 24 juin 2011",
+          "article": "KALIARTI000050327248",
+          "num": "12"
+        }
+      ],
+      "parametres": {
+        "origine": "non_professionnelle",
+        "carence_jours": 7,
+        "anciennete_min_mois": 12,
+        "deduction_ij": "brutes",
+        "paliers": [
+          {
+            "anciennete_min_annees": 1,
+            "periodes": [
+              {
+                "jours": 30,
+                "taux": 90
+              },
+              {
+                "jours": 30,
+                "taux": 80
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 6,
+            "periodes": [
+              {
+                "jours": 40,
+                "taux": 90
+              },
+              {
+                "jours": 40,
+                "taux": 80
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 11,
+            "periodes": [
+              {
+                "jours": 50,
+                "taux": 90
+              },
+              {
+                "jours": 50,
+                "taux": 80
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 16,
+            "periodes": [
+              {
+                "jours": 60,
+                "taux": 90
+              },
+              {
+                "jours": 60,
+                "taux": 80
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 21,
+            "periodes": [
+              {
+                "jours": 70,
+                "taux": 90
+              },
+              {
+                "jours": 70,
+                "taux": 80
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 26,
+            "periodes": [
+              {
+                "jours": 80,
+                "taux": 90
+              },
+              {
+                "jours": 80,
+                "taux": 80
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 31,
+            "periodes": [
+              {
+                "jours": 90,
+                "taux": 90
+              },
+              {
+                "jours": 90,
+                "taux": 80
+              }
+            ]
+          }
+        ],
+        "assiette": "brut",
+        "plafond_net": false,
+        "salaire_reference": "salaire brut, sous déduction des indemnités journalières brutes",
+        "decompte": "12 mois appréciés de date à date pour chaque jour d'arrêt",
+        "citations": [
+          {
+            "sujet": "assiette",
+            "extrait": "90 % du salaire brut moins les indemnités journalières de sécurité sociale brutes",
+            "num": "12",
+            "article": "KALIARTI000050327248"
+          },
+          {
+            "sujet": "decompte",
+            "extrait": "La période des 12 mois de versement des indemnités s'apprécie, pour chaque jour d'arrêt de travail, de date à date",
+            "num": "12",
+            "article": "KALIARTI000050327248"
+          }
+        ]
+      },
+      "notes": [
+        "Au-delà, complément versé par le régime de prévoyance.",
+        "Pas de plafond au net écrit dans l'article 12."
+      ]
+    },
+    {
+      "id": "maladie.at.2024",
+      "theme": "maladie",
+      "effet": {
+        "debut": "2024-10-09",
+        "condition": "Version en vigueur depuis le 9 octobre 2024 (extension publiée le 8 octobre 2024)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-15",
+      "source": [
+        {
+          "texte": "KALITEXT000027036235",
+          "titre_texte": "Convention collective nationale de l'esthétique-cosmétique et de l'enseignement technique et professionnel lié aux métiers de l'esthétique et de la parfumerie du 24 juin 2011",
+          "article": "KALIARTI000050327248",
+          "num": "12"
+        }
+      ],
+      "parametres": {
+        "origine": "professionnelle",
+        "carence_jours": 0,
+        "anciennete_min_mois": 12,
+        "deduction_ij": "brutes",
+        "paliers": [
+          {
+            "anciennete_min_annees": 1,
+            "periodes": [
+              {
+                "jours": 30,
+                "taux": 90
+              },
+              {
+                "jours": 30,
+                "taux": 80
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 6,
+            "periodes": [
+              {
+                "jours": 40,
+                "taux": 90
+              },
+              {
+                "jours": 40,
+                "taux": 80
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 11,
+            "periodes": [
+              {
+                "jours": 50,
+                "taux": 90
+              },
+              {
+                "jours": 50,
+                "taux": 80
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 16,
+            "periodes": [
+              {
+                "jours": 60,
+                "taux": 90
+              },
+              {
+                "jours": 60,
+                "taux": 80
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 21,
+            "periodes": [
+              {
+                "jours": 70,
+                "taux": 90
+              },
+              {
+                "jours": 70,
+                "taux": 80
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 26,
+            "periodes": [
+              {
+                "jours": 80,
+                "taux": 90
+              },
+              {
+                "jours": 80,
+                "taux": 80
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 31,
+            "periodes": [
+              {
+                "jours": 90,
+                "taux": 90
+              },
+              {
+                "jours": 90,
+                "taux": 80
+              }
+            ]
+          }
+        ],
+        "assiette": "brut",
+        "plafond_net": false,
+        "salaire_reference": "salaire brut, sous déduction des indemnités journalières brutes",
+        "decompte": "12 mois appréciés de date à date pour chaque jour d'arrêt",
+        "citations": [
+          {
+            "sujet": "assiette",
+            "extrait": "90 % du salaire brut moins les indemnités journalières de sécurité sociale brutes",
+            "num": "12",
+            "article": "KALIARTI000050327248"
+          },
+          {
+            "sujet": "decompte",
+            "extrait": "La période des 12 mois de versement des indemnités s'apprécie, pour chaque jour d'arrêt de travail, de date à date",
+            "num": "12",
+            "article": "KALIARTI000050327248"
+          }
+        ]
+      },
+      "notes": [
+        "Au-delà, complément versé par le régime de prévoyance.",
+        "Pas de plafond au net écrit dans l'article 12."
+      ]
+    },
+    {
+      "id": "majorations.2022",
+      "theme": "majorations",
+      "effet": {
+        "debut": "2022-11-01",
+        "condition": "Version de l'article 10 en vigueur depuis le 1er novembre 2022."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000027036235",
+          "titre_texte": "Convention collective nationale de l'esthétique-cosmétique et de l'enseignement technique et professionnel lié aux métiers de l'esthétique et de la parfumerie du 24 juin 2011",
+          "article": "KALIARTI000027036259",
+          "num": "10"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "heures_supplementaires",
+            "de_heure": 36,
+            "a_heure": 43,
+            "taux": 25,
+            "unite": "pourcent"
+          },
+          {
+            "type": "heures_supplementaires",
+            "de_heure": 44,
+            "taux": 50,
+            "unite": "pourcent"
+          },
+          {
+            "type": "jour_ferie",
+            "libelle": "Heures effectuées un jour férié légal (3 jours fériés travaillés au plus)",
+            "taux": 50,
+            "unite": "pourcent"
+          },
+          {
+            "type": "dimanche",
+            "libelle": "Heures effectuées le dimanche (au moins le double)",
+            "taux": 100,
+            "unite": "pourcent"
+          },
+          {
+            "type": "heures_complementaires",
+            "libelle": "Contrats d'enseignants de moins de 24 h (coef. 200 à 250) : taux horaire majoré",
+            "taux": 32,
+            "unite": "pourcent"
+          }
+        ]
+      },
+      "notes": [
+        "Contingent annuel : 200 heures."
+      ]
+    }
+  ],
+  "sans_disposition": {
+    "primes": "Pas de 13e mois ni de prime de vacances conventionnelle relevés.",
+    "deplacements": "Pas d'indemnité de déplacement conventionnelle relevée : barèmes URSSAF (onglet « Code du travail »).",
+    "anciennete_absences": "Code du travail : Ancienneté = occupation continue, sans règle sur les absences. (Relu sur Légifrance le 27/11/2026.)"
+  }
+}

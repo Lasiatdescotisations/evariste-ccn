@@ -1,0 +1,1037 @@
+{
+  "idcc": "1266",
+  "titre": "Convention collective nationale du personnel des entreprises de restauration de collectivités du 20 juin 1983",
+  "titre_court": "Restauration de collectivités",
+  "mots_cles": [
+    "restauration collective",
+    "restauration de collectivités",
+    "cantine",
+    "self",
+    "cuisine centrale",
+    "Sodexo",
+    "Elior",
+    "Compass",
+    "SNRC"
+  ],
+  "kali": {
+    "cont": "KALICONT000005635418",
+    "kali_data": "3.539.0"
+  },
+  "classifications": [
+    {
+      "id": "av47",
+      "libelle": "Classification de l'avenant n° 47 (niveaux I à IX)",
+      "niveaux": [
+        {
+          "id": "I",
+          "libelle": "Niveau I",
+          "categorie": "employe",
+          "position": "I",
+          "coefficient": 1,
+          "alias_dsn": [
+            "\\bniv\\w*\\.?\\s*(I|1)\\b",
+            "^\\s*(I|1)\\s*$"
+          ]
+        },
+        {
+          "id": "II",
+          "libelle": "Niveau II",
+          "categorie": "employe",
+          "position": "II",
+          "coefficient": 2,
+          "alias_dsn": [
+            "\\bniv\\w*\\.?\\s*(II|2)\\b",
+            "^\\s*(II|2)\\s*$"
+          ]
+        },
+        {
+          "id": "III",
+          "libelle": "Niveau III",
+          "categorie": "employe",
+          "position": "III",
+          "coefficient": 3,
+          "alias_dsn": [
+            "\\bniv\\w*\\.?\\s*(III|3)\\b",
+            "^\\s*(III|3)\\s*$"
+          ]
+        },
+        {
+          "id": "IV",
+          "libelle": "Niveau IV",
+          "categorie": "employe",
+          "position": "IV",
+          "coefficient": 4,
+          "alias_dsn": [
+            "\\bniv\\w*\\.?\\s*(IV|4)\\b",
+            "^\\s*(IV|4)\\s*$"
+          ]
+        },
+        {
+          "id": "V",
+          "libelle": "Niveau V",
+          "categorie": "employe",
+          "position": "V",
+          "coefficient": 5,
+          "alias_dsn": [
+            "\\bniv\\w*\\.?\\s*(V|5)\\b",
+            "^\\s*(V|5)\\s*$"
+          ]
+        },
+        {
+          "id": "VI",
+          "libelle": "Niveau VI",
+          "categorie": "agent_maitrise",
+          "position": "VI",
+          "coefficient": 6,
+          "alias_dsn": [
+            "\\bniv\\w*\\.?\\s*(VI|6)\\b",
+            "^\\s*(VI|6)\\s*$"
+          ]
+        },
+        {
+          "id": "VII",
+          "libelle": "Niveau VII",
+          "categorie": "agent_maitrise",
+          "position": "VII",
+          "coefficient": 7,
+          "alias_dsn": [
+            "\\bniv\\w*\\.?\\s*(VII|7)\\b",
+            "^\\s*(VII|7)\\s*$"
+          ]
+        },
+        {
+          "id": "VIII",
+          "libelle": "Niveau VIII",
+          "categorie": "agent_maitrise",
+          "position": "VIII",
+          "coefficient": 8,
+          "alias_dsn": [
+            "\\bniv\\w*\\.?\\s*(VIII|8)\\b",
+            "^\\s*(VIII|8)\\s*$"
+          ]
+        },
+        {
+          "id": "IX",
+          "libelle": "Niveau IX",
+          "categorie": "cadre",
+          "position": "IX",
+          "coefficient": 9,
+          "alias_dsn": [
+            "\\bniv\\w*\\.?\\s*(IX|9)\\b",
+            "^\\s*(IX|9)\\s*$"
+          ]
+        }
+      ]
+    }
+  ],
+  "regles": [
+    {
+      "id": "minima.2025",
+      "theme": "minima",
+      "effet": {
+        "debut": "2025-07-01",
+        "condition": "Avenant n° 68 étendu par arrêté du 30 avril 2025 (JO du 13 juin 2025) : applicable à toutes les entreprises le 1er juillet 2025 (adhérents des organisations signataires : dès le 1er mars 2025)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-15",
+      "source": [
+        {
+          "texte": "KALITEXT000051694275",
+          "titre_texte": "Avenant n° 68 du 14 février 2025 relatif aux minima conventionnels, à la prime d'intermittence et à la prime d'activité continue",
+          "article": "KALIARTI000051694282",
+          "num": "2",
+          "extension": "2025-06-13"
+        },
+        {
+          "texte": "KALITEXT000051694275",
+          "titre_texte": "Avenant n° 68 du 14 février 2025 relatif aux minima conventionnels, à la prime d'intermittence et à la prime d'activité continue",
+          "article": "KALIARTI000051694283",
+          "num": "3",
+          "extension": "2025-06-13"
+        }
+      ],
+      "parametres": {
+        "unite": "horaire",
+        "valeurs": [
+          {
+            "niveau": "I",
+            "montant": 11.89
+          },
+          {
+            "niveau": "II",
+            "montant": 11.95
+          },
+          {
+            "niveau": "III",
+            "montant": 12.1
+          },
+          {
+            "niveau": "IV",
+            "montant": 12.3
+          },
+          {
+            "niveau": "V",
+            "montant": 12.96
+          },
+          {
+            "niveau": "VI",
+            "montant": 13.46
+          },
+          {
+            "niveau": "VII",
+            "montant": 14.3
+          },
+          {
+            "niveau": "VIII",
+            "montant": 15.02
+          },
+          {
+            "niveau": "IX",
+            "montant": 19.31
+          }
+        ]
+      },
+      "notes": [
+        "Dernier avenant salaires publié dans KALI au 15/12/2026 : avenant n° 68 (2025). Un barème 2026 éventuel n'y figure pas.",
+        "Revenu minimum annuel garanti après 1 an d'ancienneté continue (inclut le 13e mois) : voir la règle minima.rma.2025.",
+        "Salaire minimum mensuel (151,67 h) : I 1803,32 €, II 1812,42 €, III 1835,17 €, IV 1865,5 €, V 1965,6 €, VI 2041,43 €, VII 2168,83 €, VIII 2278,03 €, IX 2928,68 €."
+      ]
+    },
+    {
+      "id": "minima.rma.2025",
+      "theme": "minima",
+      "effet": {
+        "debut": "2025-07-01",
+        "condition": "Avenant n° 68 étendu par arrêté du 30 avril 2025 (JO du 13 juin 2025) : applicable à toutes les entreprises le 1er juillet 2025 (adhérents des organisations signataires : dès le 1er mars 2025)."
+      },
+      "champ": {
+        "activite": "Salariés justifiant d'1 an d'ancienneté continue et révolue (temps plein, 151,67 h sur 12 mois)"
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-15",
+      "source": [
+        {
+          "texte": "KALITEXT000051694275",
+          "titre_texte": "Avenant n° 68 du 14 février 2025 relatif aux minima conventionnels, à la prime d'intermittence et à la prime d'activité continue",
+          "article": "KALIARTI000051694284",
+          "num": "4",
+          "extension": "2025-06-13"
+        }
+      ],
+      "parametres": {
+        "unite": "annuel",
+        "valeurs": [
+          {
+            "niveau": "I",
+            "montant": 23443.16
+          },
+          {
+            "niveau": "II",
+            "montant": 23561.46
+          },
+          {
+            "niveau": "III",
+            "montant": 23857.21
+          },
+          {
+            "niveau": "IV",
+            "montant": 24251.5
+          },
+          {
+            "niveau": "V",
+            "montant": 25552.8
+          },
+          {
+            "niveau": "VI",
+            "montant": 26538.59
+          },
+          {
+            "niveau": "VII",
+            "montant": 28194.79
+          },
+          {
+            "niveau": "VIII",
+            "montant": 29614.39
+          },
+          {
+            "niveau": "IX",
+            "montant": 38072.84
+          }
+        ]
+      },
+      "notes": [
+        "Dernier avenant salaires publié dans KALI au 15/12/2026 : avenant n° 68 (2025). Un barème 2026 éventuel n'y figure pas."
+      ]
+    },
+    {
+      "id": "anciennete.2008",
+      "theme": "anciennete",
+      "effet": {
+        "debut": "2008-05-31",
+        "debut_estime": true,
+        "condition": "Article 11 modifié par l'avenant n° 43 (arrêté d'extension du 5 mai 2008)."
+      },
+      "champ": {
+        "categories": [
+          "employe"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-15",
+      "source": [
+        {
+          "texte": "KALITEXT000005640427",
+          "titre_texte": "Convention collective nationale du personnel des entreprises de restauration de collectivités du 20 juin 1983",
+          "article": "KALIARTI000018649438",
+          "num": "11"
+        }
+      ],
+      "parametres": {
+        "base": "minimum_conventionnel",
+        "paliers": [
+          {
+            "annees": 5,
+            "taux": 1
+          },
+          {
+            "annees": 10,
+            "taux": 2
+          },
+          {
+            "annees": 15,
+            "taux": 3
+          },
+          {
+            "annees": 20,
+            "taux": 4
+          }
+        ],
+        "incluse_dans_minimum": false
+      },
+      "notes": [
+        "Calculée sur le salaire minimum mensuel ; réservée aux salariés de statut employé."
+      ]
+    },
+    {
+      "id": "essai.2010",
+      "theme": "periode_essai",
+      "effet": {
+        "debut": "2010-06-01",
+        "debut_estime": true,
+        "condition": "Article 12 issu de l'avenant de transposition de la loi de modernisation du marché du travail (arrêté d'extension du 17 mai 2010)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-15",
+      "source": [
+        {
+          "texte": "KALITEXT000005640427",
+          "titre_texte": "Convention collective nationale du personnel des entreprises de restauration de collectivités du 20 juin 1983",
+          "article": "KALIARTI000021822339",
+          "num": "12"
+        }
+      ],
+      "parametres": {
+        "conclu_le": "2009-01-01",
+        "lignes": [
+          {
+            "categories": [
+              "employe"
+            ],
+            "duree": 2,
+            "unite": "mois",
+            "renouvellement": 0
+          },
+          {
+            "categories": [
+              "agent_maitrise"
+            ],
+            "duree": 3,
+            "unite": "mois",
+            "renouvellement": 1
+          },
+          {
+            "categories": [
+              "cadre"
+            ],
+            "duree": 4,
+            "unite": "mois",
+            "renouvellement": 2
+          }
+        ]
+      },
+      "notes": [
+        "Cadres supérieurs (au sens de l'avenant n° 25) : 4 mois renouvelables 4 mois.",
+        "Renouvellement : prévu au contrat et accord écrit des deux parties avant la fin de la période initiale.",
+        "Accord conclu après le 26/06/2008 (date exacte à confirmer) : durées applicables (L1221-22)."
+      ]
+    },
+    {
+      "id": "preavis.2008",
+      "theme": "preavis",
+      "effet": {
+        "debut": "2008-05-31",
+        "debut_estime": true,
+        "condition": "Article 13 modifié par l'avenant n° 43 (arrêté d'extension du 5 mai 2008)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-15",
+      "source": [
+        {
+          "texte": "KALITEXT000005640427",
+          "titre_texte": "Convention collective nationale du personnel des entreprises de restauration de collectivités du 20 juin 1983",
+          "article": "KALIARTI000018649420",
+          "num": "13"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "motif": "tous",
+            "categories": [
+              "cadre"
+            ],
+            "duree": 3,
+            "unite": "mois"
+          },
+          {
+            "motif": "tous",
+            "categories": [
+              "agent_maitrise"
+            ],
+            "duree": 1,
+            "unite": "mois"
+          },
+          {
+            "motif": "tous",
+            "categories": [
+              "agent_maitrise"
+            ],
+            "anciennete_min_annees": 2,
+            "duree": 2,
+            "unite": "mois"
+          },
+          {
+            "motif": "tous",
+            "categories": [
+              "employe"
+            ],
+            "duree": 8,
+            "unite": "jours"
+          },
+          {
+            "motif": "tous",
+            "categories": [
+              "employe"
+            ],
+            "anciennete_min_annees": 0.5,
+            "duree": 1,
+            "unite": "mois"
+          },
+          {
+            "motif": "licenciement",
+            "categories": [
+              "employe"
+            ],
+            "anciennete_min_annees": 2,
+            "duree": 2,
+            "unite": "mois"
+          }
+        ]
+      },
+      "notes": [
+        "Cadres : 3 mois sauf stipulation contractuelle particulière.",
+        "Licenciement : 2 heures d'absence rémunérées par jour pour rechercher un emploi pendant le préavis.",
+        "Tableau : « plus de 2 ans » lu comme 2 ans et plus."
+      ]
+    },
+    {
+      "id": "maladie.2010",
+      "theme": "maladie",
+      "effet": {
+        "debut": "2010-06-01",
+        "debut_estime": true,
+        "condition": "Article 25 modifié (arrêté d'extension du 17 mai 2010)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-15",
+      "source": [
+        {
+          "texte": "KALITEXT000005640427",
+          "titre_texte": "Convention collective nationale du personnel des entreprises de restauration de collectivités du 20 juin 1983",
+          "article": "KALIARTI000021822348",
+          "num": "25"
+        }
+      ],
+      "parametres": {
+        "origine": "non_professionnelle",
+        "carence_jours": 7,
+        "anciennete_min_mois": 12,
+        "periode_reference_mois": 12,
+        "deduction_ij": "brutes",
+        "assiette": "brut",
+        "plafond_net": false,
+        "salaire_reference": "salaire brut qui aurait été effectivement perçu s'il avait travaillé",
+        "decompte": "12 mois antérieurs",
+        "citations": [
+          {
+            "sujet": "assiette",
+            "extrait": "Les pourcentages d'indemnisation s'appliquent sur la base du salaire brut qui aurait été effectivement perçu par le salarié s'il avait assuré son travail.",
+            "num": "25 C",
+            "article": "KALIARTI000021822348"
+          },
+          {
+            "sujet": "decompte",
+            "extrait": "il sera tenu compte des indemnités déjà perçues par l'intéressé durant les 12 mois antérieurs",
+            "num": "25 C",
+            "article": "KALIARTI000021822348"
+          },
+          {
+            "sujet": "plafond",
+            "extrait": "En aucun cas, l'intéressé ne pourra percevoir une rémunération supérieure à celle perçue s'il avait travaillé normalement.",
+            "num": "25 C",
+            "article": "KALIARTI000021822348"
+          }
+        ],
+        "paliers": [
+          {
+            "anciennete_min_annees": 1,
+            "periodes": [
+              {
+                "jours": 30,
+                "taux": 90
+              },
+              {
+                "jours": 30,
+                "taux": 66
+              },
+              {
+                "jours": 116,
+                "taux": 60
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 2,
+            "periodes": [
+              {
+                "jours": 30,
+                "taux": 90
+              },
+              {
+                "jours": 146,
+                "taux": 70
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 3,
+            "periodes": [
+              {
+                "jours": 33,
+                "taux": 90
+              },
+              {
+                "jours": 143,
+                "taux": 70
+              }
+            ]
+          }
+        ]
+      },
+      "notes": [
+        "Indemnisation du 8e au 183e jour d'arrêt, IJSS comprises.",
+        "Plafond : rémunération qu'il aurait perçue en travaillant normalement (le texte ne dit pas brut ou net).",
+        "Dès 1 an d'ancienneté, le palier de 1 à 2 ans (60 % du 68e au 183e jour) peut être moins favorable que le légal sur la 2e période : à comparer."
+      ]
+    },
+    {
+      "id": "maladie.at.2010",
+      "theme": "maladie",
+      "effet": {
+        "debut": "2010-06-01",
+        "debut_estime": true,
+        "condition": "Article 26 modifié (arrêté d'extension du 17 mai 2010)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-15",
+      "source": [
+        {
+          "texte": "KALITEXT000005640427",
+          "titre_texte": "Convention collective nationale du personnel des entreprises de restauration de collectivités du 20 juin 1983",
+          "article": "KALIARTI000021822353",
+          "num": "26"
+        }
+      ],
+      "parametres": {
+        "origine": "professionnelle",
+        "carence_jours": 0,
+        "anciennete_min_mois": 7,
+        "deduction_ij": "brutes",
+        "assiette": "brut",
+        "plafond_net": false,
+        "salaire_reference": "salaire brut qui aurait été effectivement perçu s'il avait travaillé",
+        "decompte": "par arrêt (pas de cumul sur une période fixé par le texte)",
+        "citations": [
+          {
+            "sujet": "assiette",
+            "extrait": "Les pourcentages d'indemnisation s'appliquent sur la base du salaire brut qui aurait été effectivement perçu par le salarié s'il avait assuré son travail.",
+            "num": "26 C",
+            "article": "KALIARTI000021822353"
+          }
+        ],
+        "paliers": [
+          {
+            "anciennete_min_annees": 0.58,
+            "periodes": [
+              {
+                "jours": 91,
+                "taux": 80
+              },
+              {
+                "jours": 92,
+                "taux": 85
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 1,
+            "periodes": [
+              {
+                "jours": 30,
+                "taux": 90
+              },
+              {
+                "jours": 61,
+                "taux": 80
+              },
+              {
+                "jours": 92,
+                "taux": 85
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 2,
+            "periodes": [
+              {
+                "jours": 30,
+                "taux": 90
+              },
+              {
+                "jours": 153,
+                "taux": 85
+              }
+            ]
+          }
+        ]
+      },
+      "notes": [
+        "Accident du travail, de trajet ou maladie professionnelle, dès 7 mois d'ancienneté, du 1er au 183e jour."
+      ]
+    },
+    {
+      "id": "majorations.2017",
+      "theme": "majorations",
+      "effet": {
+        "debut": "2017-09-01",
+        "debut_estime": true,
+        "condition": "Avenant n° 52 (temps partiel), étendu."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-15",
+      "source": [
+        {
+          "texte": "KALITEXT000005640427",
+          "titre_texte": "Convention collective nationale du personnel des entreprises de restauration de collectivités du 20 juin 1983",
+          "article": "KALIARTI000051705066",
+          "num": "15"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "heures_complementaires",
+            "libelle": "Heures complémentaires jusqu'à 1/10 du contrat",
+            "taux": 10,
+            "unite": "pourcent"
+          },
+          {
+            "type": "heures_complementaires",
+            "libelle": "Heures complémentaires au-delà de 1/10 (limite 25 % du contrat)",
+            "taux": 25,
+            "unite": "pourcent"
+          },
+          {
+            "type": "heures_complementaires",
+            "libelle": "Heures au-delà d'un avenant « complément d'heures »",
+            "taux": 25,
+            "unite": "pourcent"
+          }
+        ]
+      },
+      "notes": [
+        "Heures supplémentaires : clauses conventionnelles annulées (accord-cadre du 15 janvier 1999) : taux légaux.",
+        "Dimanche : pas de majoration ; la prime d'activité continue (thème Primes) couvre le travail 7 jours sur 7."
+      ]
+    },
+    {
+      "id": "primes.2025",
+      "theme": "primes",
+      "effet": {
+        "debut": "2025-07-01",
+        "debut_estime": true,
+        "condition": "Avenant n° 68 étendu par arrêté du 30 avril 2025 (JO du 13 juin 2025) : applicable à toutes les entreprises le 1er juillet 2025 (adhérents des organisations signataires : dès le 1er mars 2025)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-15",
+      "source": [
+        {
+          "texte": "KALITEXT000005640427",
+          "titre_texte": "Convention collective nationale du personnel des entreprises de restauration de collectivités du 20 juin 1983",
+          "article": "KALIARTI000033555311",
+          "num": "16.3"
+        },
+        {
+          "texte": "KALITEXT000005640427",
+          "titre_texte": "Convention collective nationale du personnel des entreprises de restauration de collectivités du 20 juin 1983",
+          "article": "KALIARTI000051704912",
+          "num": "36.1"
+        },
+        {
+          "texte": "KALITEXT000005640427",
+          "titre_texte": "Convention collective nationale du personnel des entreprises de restauration de collectivités du 20 juin 1983",
+          "article": "KALIARTI000026606520",
+          "num": "36.2"
+        },
+        {
+          "texte": "KALITEXT000051694275",
+          "titre_texte": "Avenant n° 68 du 14 février 2025 relatif aux minima conventionnels, à la prime d'intermittence et à la prime d'activité continue",
+          "article": "KALIARTI000051694285",
+          "num": "5",
+          "extension": "2025-06-13"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "treizieme_mois",
+            "libelle": "13e mois : 1/12 du salaire de base de l'année civile",
+            "assiette": "Salaire de base réellement perçu sur l'année civile (hors ancienneté, PAC, service minimum)",
+            "periodicite": "annuelle",
+            "versement": "En une ou plusieurs fois, au plus tard avec la paie de janvier N+1",
+            "anciennete_min_mois": 12,
+            "categories": [
+              "tous"
+            ],
+            "incluse_dans_minimum": true
+          },
+          {
+            "type": "autre",
+            "libelle": "Prime d'activité continue (établissements ouverts 7 jours sur 7, travail le dimanche)",
+            "montant": 53,
+            "periodicite": "mensuelle",
+            "versement": "Au prorata du temps de travail effectif, au moins 50 % à temps partiel pour un mois complet"
+          },
+          {
+            "type": "autre",
+            "libelle": "Prime de service minimum (convives dépendants)",
+            "montant": 22.5,
+            "periodicite": "mensuelle",
+            "versement": "Au prorata du temps de travail effectif, au moins 50 % à temps partiel"
+          },
+          {
+            "type": "annuelle",
+            "libelle": "Prime d'intermittence (secteur scolaire) : 2 % du salaire annuel de base, 3,5 % sous 1 000 h par an",
+            "taux": 3.5,
+            "assiette": "Salaire annuel de base du contrat intermittent",
+            "periodicite": "annuelle",
+            "versement": "Au plus tard avec la paie de septembre",
+            "anciennete_min_mois": 6
+          }
+        ]
+      },
+      "notes": [
+        "13e mois : acquis après 1 an d'ancienneté continue, au prorata du temps de travail effectif ; il n'entre pas dans l'indemnité de congés payés.",
+        "Le 13e mois entre dans le revenu minimum annuel (RMA) ; la PAC et la prime de service minimum n'y entrent pas.",
+        "Prime de service minimum : 22,50 € depuis l'avenant de 2012 (dernier montant relevé)."
+      ]
+    },
+    {
+      "id": "conges.anciennete",
+      "theme": "conges",
+      "effet": {
+        "debut": "1984-02-17",
+        "debut_estime": true,
+        "condition": "Convention étendue (arrêté du 2 février 1984, JO du 17 février 1984)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-15",
+      "source": [
+        {
+          "texte": "KALITEXT000005640427",
+          "titre_texte": "Convention collective nationale du personnel des entreprises de restauration de collectivités du 20 juin 1983",
+          "article": "KALIARTI000020546224",
+          "num": "17"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "anciennete",
+            "libelle": "Congé d'ancienneté",
+            "jours": 2,
+            "unite": "ouvrables",
+            "anciennete_min_annees": 10,
+            "categories": [
+              "employe"
+            ],
+            "condition": "Plus de 10 ans de présence dans l'entreprise"
+          }
+        ]
+      },
+      "notes": [
+        "Le texte dit « 2 jours de congé supplémentaire » sans préciser ouvrables ou ouvrés."
+      ]
+    },
+    {
+      "id": "absences.conv",
+      "theme": "absences",
+      "effet": {
+        "debut": "1984-02-17",
+        "condition": "Convention étendue (arrêté du 2 février 1984, JO du 17 février 1984)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-15",
+      "source": [
+        {
+          "texte": "KALITEXT000005640427",
+          "titre_texte": "Convention collective nationale du personnel des entreprises de restauration de collectivités du 20 juin 1983",
+          "article": "KALIARTI000005767313",
+          "num": "19"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "evenement": "mariage_pacs",
+            "libelle": "Mariage du salarié",
+            "jours": 5,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "naissance",
+            "libelle": "Naissance ou adoption",
+            "jours": 3,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "adoption",
+            "libelle": "Adoption",
+            "jours": 3,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "deces_conjoint",
+            "libelle": "Décès du conjoint",
+            "jours": 3,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "deces_enfant",
+            "libelle": "Décès d'un enfant",
+            "jours": 3,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "deces_parent",
+            "libelle": "Décès du père ou de la mère",
+            "jours": 2,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "deces_beau_parent",
+            "libelle": "Décès d'un beau-parent",
+            "jours": 2,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "deces_grand_parent",
+            "libelle": "Décès d'un grand-parent",
+            "jours": 2,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "deces_frere_soeur",
+            "libelle": "Décès d'un frère, d'une sœur, d'un beau-frère ou d'une belle-sœur",
+            "jours": 1,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "mariage_enfant",
+            "libelle": "Mariage d'un enfant",
+            "jours": 1,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "demenagement",
+            "libelle": "Déménagement du fait de l'employeur",
+            "jours": 1,
+            "unite": "ouvres"
+          }
+        ]
+      },
+      "notes": [
+        "Sans condition d'ancienneté ; à prendre au moment de l'événement.",
+        "Événement à plus de 300 km : autorisation d'absence non rémunérée en plus."
+      ]
+    },
+    {
+      "id": "feries.conv",
+      "theme": "feries",
+      "effet": {
+        "debut": "1984-02-17",
+        "condition": "Convention étendue (arrêté du 2 février 1984, JO du 17 février 1984)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-15",
+      "source": [
+        {
+          "texte": "KALITEXT000005640427",
+          "titre_texte": "Convention collective nationale du personnel des entreprises de restauration de collectivités du 20 juin 1983",
+          "article": "KALIARTI000005767315",
+          "num": "21"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "maintien_salaire",
+            "libelle": "Fériés chômés par l'entreprise cliente",
+            "valeur": "Observés sans perte de salaire (11 jours listés, dont le lundi de Pentecôte)",
+            "condition": "Le personnel suit les changements d'horaire décidés par l'entreprise cliente"
+          }
+        ]
+      }
+    },
+    {
+      "id": "avantages.repas",
+      "theme": "avantages",
+      "effet": {
+        "debut": "1984-02-17",
+        "condition": "Convention étendue (arrêté du 2 février 1984, JO du 17 février 1984)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-15",
+      "source": [
+        {
+          "texte": "KALITEXT000005640427",
+          "titre_texte": "Convention collective nationale du personnel des entreprises de restauration de collectivités du 20 juin 1983",
+          "article": "KALIARTI000005767316",
+          "num": "22"
+        },
+        {
+          "texte": "KALITEXT000005640427",
+          "titre_texte": "Convention collective nationale du personnel des entreprises de restauration de collectivités du 20 juin 1983",
+          "article": "KALIARTI000033555311",
+          "num": "16.1"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "repas",
+            "libelle": "Repas gratuit",
+            "valeur": "Nourriture gratuite du personnel de service présent au moment des repas",
+            "condition": "Personnel des bureaux et sièges : participation au repas pris au restaurant d'entreprise"
+          },
+          {
+            "type": "repas",
+            "libelle": "Évaluation de l'avantage en nature",
+            "valeur": "Forfait de 21 minimums garantis par mois pour 151,67 h, quel que soit le nombre de repas"
+          },
+          {
+            "type": "pause",
+            "libelle": "Pause repas",
+            "valeur": "30 à 45 minutes ; repas interrompu à la demande de la hiérarchie sans 30 minutes consécutives = temps de travail effectif"
+          }
+        ]
+      },
+      "notes": [
+        "Pas de déduction des abattements D3231-9 et D3231-13 (art. 16.1)."
+      ]
+    },
+    {
+      "id": "temps.2017",
+      "theme": "temps_travail",
+      "effet": {
+        "debut": "2017-09-01",
+        "debut_estime": true,
+        "condition": "Avenant n° 52 du 11 mars 2016 (temps partiel), étendu ; article 4.2 modifié par l'avenant n° 68."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-15",
+      "source": [
+        {
+          "texte": "KALITEXT000005640427",
+          "titre_texte": "Convention collective nationale du personnel des entreprises de restauration de collectivités du 20 juin 1983",
+          "article": "KALIARTI000051705066",
+          "num": "15"
+        },
+        {
+          "texte": "KALITEXT000005640427",
+          "titre_texte": "Convention collective nationale du personnel des entreprises de restauration de collectivités du 20 juin 1983",
+          "article": "KALIARTI000005767295",
+          "num": "10"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "temps_partiel_min",
+            "libelle": "Durée minimale du temps partiel",
+            "heures": 24,
+            "valeur": "24 h par semaine ou équivalent",
+            "condition": "Dérogation sur demande écrite et motivée du salarié ; de droit pour les étudiants de moins de 26 ans"
+          },
+          {
+            "type": "complementaires_limite",
+            "libelle": "Plafond des heures complémentaires",
+            "valeur": "25 % de la durée du contrat"
+          },
+          {
+            "type": "complementaires_taux",
+            "libelle": "Majoration jusqu'à 1/10 du contrat",
+            "taux": 10
+          },
+          {
+            "type": "complementaires_taux",
+            "libelle": "Majoration au-delà de 1/10",
+            "taux": 25
+          },
+          {
+            "type": "complements_heures",
+            "libelle": "Avenants « complément d'heures »",
+            "valeur": "6 par an au plus, 24 semaines au total ; heures au-delà majorées de 25 %"
+          },
+          {
+            "type": "coupure",
+            "libelle": "Coupure de plus de 2 heures",
+            "valeur": "Amplitude de 12 h au plus, repos quotidien de 12 h, séquences de 2 h 30 minimum, contrat de 25 h par semaine au moins si permanent ; indemnité de 57 % du MG par coupure"
+          },
+          {
+            "type": "autre",
+            "libelle": "Repos hebdomadaire (établissements 7 j/7)",
+            "valeur": "4 jours de repos par quatorzaine, 1 dimanche sur 3, 2 fois 2 jours accolés par mois"
+          }
+        ]
+      },
+      "notes": [
+        "Délai de prévenance des heures complémentaires : 7 jours."
+      ]
+    }
+  ],
+  "sans_disposition": {
+    "nuit": "Pas de disposition conventionnelle sur le travail de nuit relevée : régime légal (L3122-1 et suivants).",
+    "anciennete_absences": "Code du travail : Aucune règle propre. (Relu sur Légifrance le 27/11/2026.)"
+  }
+}

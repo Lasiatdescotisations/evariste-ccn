@@ -1,0 +1,494 @@
+{
+  "idcc": "7024",
+  "titre": "Convention collective nationale de la production agricole et CUMA du 15 septembre 2020",
+  "titre_court": "Production agricole et CUMA",
+  "mots_cles": [
+    "production agricole",
+    "CUMA",
+    "agriculture",
+    "exploitation agricole",
+    "maraîchage",
+    "viticulture",
+    "agricole"
+  ],
+  "kali": {
+    "cont": "KALICONT000043036630",
+    "piste": "2026-12-13"
+  },
+  "classifications": [
+    {
+      "id": "paliers",
+      "libelle": "Grille nationale (paliers 1 à 12)",
+      "niveaux": [
+        {
+          "id": "1",
+          "libelle": "Palier 1",
+          "coefficient": 1,
+          "alias_dsn": [
+            "\\bpalier\\s*1\\b",
+            "^\\s*1\\s*$"
+          ]
+        },
+        {
+          "id": "2",
+          "libelle": "Palier 2",
+          "coefficient": 2,
+          "alias_dsn": [
+            "\\bpalier\\s*2\\b",
+            "^\\s*2\\s*$"
+          ]
+        },
+        {
+          "id": "3",
+          "libelle": "Palier 3",
+          "coefficient": 3,
+          "alias_dsn": [
+            "\\bpalier\\s*3\\b",
+            "^\\s*3\\s*$"
+          ]
+        },
+        {
+          "id": "4",
+          "libelle": "Palier 4",
+          "coefficient": 4,
+          "alias_dsn": [
+            "\\bpalier\\s*4\\b",
+            "^\\s*4\\s*$"
+          ]
+        },
+        {
+          "id": "5",
+          "libelle": "Palier 5",
+          "coefficient": 5,
+          "alias_dsn": [
+            "\\bpalier\\s*5\\b",
+            "^\\s*5\\s*$"
+          ]
+        },
+        {
+          "id": "6",
+          "libelle": "Palier 6",
+          "coefficient": 6,
+          "alias_dsn": [
+            "\\bpalier\\s*6\\b",
+            "^\\s*6\\s*$"
+          ]
+        },
+        {
+          "id": "7",
+          "libelle": "Palier 7",
+          "coefficient": 7,
+          "alias_dsn": [
+            "\\bpalier\\s*7\\b",
+            "^\\s*7\\s*$"
+          ]
+        },
+        {
+          "id": "8",
+          "libelle": "Palier 8",
+          "coefficient": 8,
+          "alias_dsn": [
+            "\\bpalier\\s*8\\b",
+            "^\\s*8\\s*$"
+          ]
+        },
+        {
+          "id": "9",
+          "libelle": "Palier 9",
+          "coefficient": 9,
+          "alias_dsn": [
+            "\\bpalier\\s*9\\b",
+            "^\\s*9\\s*$"
+          ]
+        },
+        {
+          "id": "10",
+          "libelle": "Palier 10",
+          "coefficient": 10,
+          "alias_dsn": [
+            "\\bpalier\\s*10\\b",
+            "^\\s*10\\s*$"
+          ]
+        },
+        {
+          "id": "11",
+          "libelle": "Palier 11",
+          "coefficient": 11,
+          "alias_dsn": [
+            "\\bpalier\\s*11\\b",
+            "^\\s*11\\s*$"
+          ]
+        },
+        {
+          "id": "12",
+          "libelle": "Palier 12",
+          "coefficient": 12,
+          "alias_dsn": [
+            "\\bpalier\\s*12\\b",
+            "^\\s*12\\s*$"
+          ]
+        }
+      ]
+    }
+  ],
+  "regles": [
+    {
+      "id": "minima.2026-05",
+      "theme": "minima",
+      "effet": {
+        "debut": "2026-05-01",
+        "fin": "2026-09-30",
+        "condition": "1er jour du mois suivant la publication de l'arrêté d'extension (JO du 4 avril 2026)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000054162294",
+          "titre_texte": "Avenant n° 10 du 20 janvier 2026 relatif aux salaires",
+          "article": "KALIARTI000054162299",
+          "num": "1er",
+          "extension": "2026-04-04"
+        }
+      ],
+      "parametres": {
+        "unite": "horaire",
+        "valeurs": [
+          {
+            "niveau": "1",
+            "montant": 12.02
+          },
+          {
+            "niveau": "2",
+            "montant": 12.11
+          },
+          {
+            "niveau": "3",
+            "montant": 12.28
+          },
+          {
+            "niveau": "4",
+            "montant": 12.55
+          },
+          {
+            "niveau": "5",
+            "montant": 13.08
+          },
+          {
+            "niveau": "6",
+            "montant": 13.7
+          },
+          {
+            "niveau": "7",
+            "montant": 14.5
+          },
+          {
+            "niveau": "8",
+            "montant": 15.5
+          },
+          {
+            "niveau": "9",
+            "montant": 16.78
+          },
+          {
+            "niveau": "10",
+            "montant": 18.58
+          },
+          {
+            "niveau": "11",
+            "montant": 21.15
+          },
+          {
+            "niveau": "12",
+            "montant": 24.16
+          }
+        ]
+      }
+    },
+    {
+      "id": "minima.2026-10",
+      "theme": "minima",
+      "effet": {
+        "debut": "2026-10-01",
+        "condition": "1er jour du mois suivant la publication de l'arrêté d'extension (JO du 5 septembre 2026)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000055046390",
+          "titre_texte": "Avenant n° 11 du 2 juillet 2026",
+          "article": "KALIARTI000055046395",
+          "num": "1er",
+          "extension": "2026-09-05"
+        }
+      ],
+      "parametres": {
+        "unite": "horaire",
+        "valeurs": [
+          {
+            "niveau": "1",
+            "montant": 12.31
+          },
+          {
+            "niveau": "2",
+            "montant": 12.4
+          },
+          {
+            "niveau": "3",
+            "montant": 12.57
+          },
+          {
+            "niveau": "4",
+            "montant": 12.84
+          },
+          {
+            "niveau": "5",
+            "montant": 13.37
+          },
+          {
+            "niveau": "6",
+            "montant": 13.99
+          },
+          {
+            "niveau": "7",
+            "montant": 14.79
+          },
+          {
+            "niveau": "8",
+            "montant": 15.79
+          },
+          {
+            "niveau": "9",
+            "montant": 17.07
+          },
+          {
+            "niveau": "10",
+            "montant": 18.87
+          },
+          {
+            "niveau": "11",
+            "montant": 21.44
+          },
+          {
+            "niveau": "12",
+            "montant": 24.45
+          }
+        ]
+      },
+      "notes": [
+        "Grille nationale plancher : un accord territorial ou sectoriel peut fixer une grille plus élevée (art. 5.1).",
+        "Moins de 18 ans : 80 % (16-17 ans) ou 90 % (17-18 ans) pendant 6 mois."
+      ]
+    },
+    {
+      "id": "essai.2021",
+      "theme": "periode_essai",
+      "effet": {
+        "debut": "2021-04-01",
+        "condition": "Entrée en vigueur de la convention le 1er avril 2021 (étendue par arrêté du 2 décembre 2020)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000042949839",
+          "titre_texte": "Convention collective nationale de la production agricole et CUMA du 15 septembre 2020",
+          "article": "KALIARTI000042949936",
+          "num": "7.2",
+          "extension": "2021-01-10"
+        }
+      ],
+      "parametres": {
+        "conclu_le": "2020-09-15",
+        "lignes": [
+          {
+            "categories": [
+              "ouvrier",
+              "employe",
+              "technicien"
+            ],
+            "duree": 2,
+            "unite": "mois",
+            "renouvellement": 2
+          },
+          {
+            "categories": [
+              "agent_maitrise"
+            ],
+            "duree": 3,
+            "unite": "mois",
+            "renouvellement": 3
+          },
+          {
+            "categories": [
+              "cadre"
+            ],
+            "duree": 4,
+            "unite": "mois",
+            "renouvellement": 4
+          }
+        ]
+      },
+      "notes": [
+        "Rattachement des paliers aux catégories (non-cadres, agents de maîtrise, cadres) à relever au chapitre 4."
+      ]
+    },
+    {
+      "id": "preavis.2021",
+      "theme": "preavis",
+      "effet": {
+        "debut": "2021-04-01",
+        "condition": "Entrée en vigueur de la convention le 1er avril 2021 (étendue par arrêté du 2 décembre 2020)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000042949839",
+          "titre_texte": "Convention collective nationale de la production agricole et CUMA du 15 septembre 2020",
+          "article": "KALIARTI000042949949",
+          "num": "9.1",
+          "extension": "2021-01-10"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "motif": "demission",
+            "duree": 1,
+            "unite": "mois"
+          },
+          {
+            "motif": "demission",
+            "categories": [
+              "technicien",
+              "agent_maitrise"
+            ],
+            "duree": 2,
+            "unite": "mois"
+          },
+          {
+            "motif": "demission",
+            "categories": [
+              "cadre"
+            ],
+            "duree": 3,
+            "unite": "mois"
+          },
+          {
+            "motif": "licenciement",
+            "duree": 1,
+            "unite": "mois"
+          },
+          {
+            "motif": "licenciement",
+            "anciennete_min_annees": 2,
+            "duree": 2,
+            "unite": "mois"
+          },
+          {
+            "motif": "licenciement",
+            "categories": [
+              "cadre"
+            ],
+            "duree": 3,
+            "unite": "mois"
+          }
+        ]
+      }
+    },
+    {
+      "id": "majorations.2021",
+      "theme": "majorations",
+      "effet": {
+        "debut": "2021-04-01",
+        "condition": "Entrée en vigueur de la convention le 1er avril 2021 (étendue par arrêté du 2 décembre 2020)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000042949839",
+          "titre_texte": "Convention collective nationale de la production agricole et CUMA du 15 septembre 2020",
+          "article": "KALIARTI000042949947",
+          "num": "8.2",
+          "extension": "2021-01-10"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "nuit",
+            "libelle": "Travailleur de nuit : au moins 20 %, sous forme de repos compensateur",
+            "taux": 20,
+            "unite": "repos_pourcent"
+          },
+          {
+            "type": "nuit",
+            "libelle": "Travail exceptionnel de nuit (repos ou salaire)",
+            "taux": 25,
+            "unite": "pourcent"
+          }
+        ]
+      },
+      "notes": [
+        "Heures supplémentaires : régime agricole (taux légaux), non repris ici."
+      ]
+    },
+    {
+      "id": "avantages.2021",
+      "theme": "avantages",
+      "effet": {
+        "debut": "2021-04-01",
+        "condition": "Convention étendue, en vigueur au 1er avril 2021."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000042949839",
+          "titre_texte": "Convention collective nationale de la production agricole et CUMA du 15 septembre 2020",
+          "article": "KALIARTI000042949929",
+          "num": "5.2"
+        },
+        {
+          "texte": "KALITEXT000042949839",
+          "titre_texte": "Convention collective nationale de la production agricole et CUMA du 15 septembre 2020",
+          "article": "KALIARTI000042949946",
+          "num": "8.1"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "repas",
+            "libelle": "Nourriture et logement fournis",
+            "valeur": "Gratuits : avantage en nature au barème forfaitaire légal ; payants : prestation en nature déduite du net, au barème conventionnel (accords territoriaux)"
+          },
+          {
+            "type": "autre",
+            "libelle": "Indemnité d'éloignement",
+            "valeur": "5 minimum garantis par nuit d'absence du domicile (21,95 € avec le MG à 4,39 €)",
+            "condition": "Chantier ou travail ne permettant pas le retour quotidien ; hébergement et repas à la charge de l'employeur"
+          }
+        ]
+      },
+      "notes": [
+        "Le logement mis à disposition doit être libéré à la sortie des effectifs à défaut d'accord (art. 9.5)."
+      ]
+    }
+  ],
+  "sans_disposition": {
+    "anciennete": "Pas de prime d'ancienneté nationale ; plusieurs accords territoriaux en prévoient (Bretagne, Gers…).",
+    "maladie": "Complément d'indemnisation renvoyé au régime de prévoyance (chapitre 6) : non modélisé. À défaut, maintien légal (L1226-1, D1226-1) : 90 % puis 2/3 de la rémunération brute que le salarié aurait perçue, décompte sur 12 mois (D1226-4).",
+    "absences": "La convention nationale ne fixe pas de durées propres pour les événements familiaux (renvoi aux accords territoriaux, non relevés).",
+    "conges": "Pas de congé supplémentaire dans la convention nationale (accords territoriaux non relevés).",
+    "feries": "Pas de disposition propre dans la convention nationale (accords territoriaux non relevés).",
+    "anciennete_absences": "Code du travail : Texte de base : aucune règle propre ; les textes territoriaux ne traitent que de la prime d'ancienneté (relu le 28/11/2026). (Relu sur Légifrance le 24/11/2026.)"
+  },
+  "notes": [
+    "Source : API Légifrance (PISTE), la convention étant absente de l'export kali-data.",
+    "Nombreux accords territoriaux (salaires, primes, ancienneté) : non modélisés."
+  ]
+}

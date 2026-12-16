@@ -1,0 +1,857 @@
+{
+  "idcc": "3212",
+  "titre": "Convention collective nationale des cadres des travaux publics du 20 novembre 2015",
+  "titre_court": "Travaux publics (cadres)",
+  "mots_cles": [
+    "travaux publics",
+    "TP",
+    "cadres TP",
+    "BTP cadres",
+    "génie civil",
+    "terrassement",
+    "routes",
+    "canalisations"
+  ],
+  "kali": {
+    "cont": "KALICONT000032437525",
+    "legifrance": "2026-12-15"
+  },
+  "classifications": [
+    {
+      "id": "cl2017",
+      "libelle": "Classification des cadres (annexe V, avenant n° 1 du 5 septembre 2017)",
+      "niveaux": [
+        {
+          "id": "A1",
+          "libelle": "Cadres A 1",
+          "categorie": "cadre",
+          "position": "A1",
+          "coefficient": 1,
+          "alias_dsn": [
+            "\\b(pos\\w*\\.?\\s*)?A\\s*-?\\s*1\\b",
+            "^\\s*A1\\s*$"
+          ]
+        },
+        {
+          "id": "A2",
+          "libelle": "Cadres A 2",
+          "categorie": "cadre",
+          "position": "A2",
+          "coefficient": 2,
+          "alias_dsn": [
+            "\\b(pos\\w*\\.?\\s*)?A\\s*-?\\s*2\\b",
+            "^\\s*A2\\s*$"
+          ]
+        },
+        {
+          "id": "B",
+          "libelle": "Cadres B",
+          "categorie": "cadre",
+          "position": "B",
+          "coefficient": 3,
+          "alias_dsn": [
+            "\\bpos\\w*\\.?\\s*B\\b",
+            "^\\s*B\\s*$"
+          ]
+        },
+        {
+          "id": "B1",
+          "libelle": "Cadres B 1",
+          "categorie": "cadre",
+          "position": "B1",
+          "coefficient": 4,
+          "alias_dsn": [
+            "\\b(pos\\w*\\.?\\s*)?B\\s*-?\\s*1\\b",
+            "^\\s*B1\\s*$"
+          ]
+        },
+        {
+          "id": "B2",
+          "libelle": "Cadres B 2",
+          "categorie": "cadre",
+          "position": "B2",
+          "coefficient": 5,
+          "alias_dsn": [
+            "\\b(pos\\w*\\.?\\s*)?B\\s*-?\\s*2\\b",
+            "^\\s*B2\\s*$"
+          ]
+        },
+        {
+          "id": "B3",
+          "libelle": "Cadres B 3",
+          "categorie": "cadre",
+          "position": "B3",
+          "coefficient": 6,
+          "alias_dsn": [
+            "\\b(pos\\w*\\.?\\s*)?B\\s*-?\\s*3\\b",
+            "^\\s*B3\\s*$"
+          ]
+        },
+        {
+          "id": "B4",
+          "libelle": "Cadres B 4",
+          "categorie": "cadre",
+          "position": "B4",
+          "coefficient": 7,
+          "alias_dsn": [
+            "\\b(pos\\w*\\.?\\s*)?B\\s*-?\\s*4\\b",
+            "^\\s*B4\\s*$"
+          ]
+        },
+        {
+          "id": "C1",
+          "libelle": "Cadres C 1",
+          "categorie": "cadre",
+          "position": "C1",
+          "coefficient": 8,
+          "alias_dsn": [
+            "\\b(pos\\w*\\.?\\s*)?C\\s*-?\\s*1\\b",
+            "^\\s*C1\\s*$"
+          ]
+        },
+        {
+          "id": "C2",
+          "libelle": "Cadres C 2",
+          "categorie": "cadre",
+          "position": "C2",
+          "coefficient": 9,
+          "alias_dsn": [
+            "\\b(pos\\w*\\.?\\s*)?C\\s*-?\\s*2\\b",
+            "^\\s*C2\\s*$"
+          ]
+        },
+        {
+          "id": "D",
+          "libelle": "Cadres D",
+          "categorie": "cadre",
+          "position": "D",
+          "coefficient": 10,
+          "alias_dsn": [
+            "\\bpos\\w*\\.?\\s*D\\b",
+            "^\\s*D\\s*$"
+          ]
+        }
+      ]
+    }
+  ],
+  "regles": [
+    {
+      "id": "minima.2024",
+      "theme": "minima",
+      "effet": {
+        "debut": "2024-01-01",
+        "condition": "Accord étendu par arrêté du 21 février 2024 (JO du 16 mars 2024), en vigueur au 1er janvier 2024."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-15",
+      "source": [
+        {
+          "texte": "KALITEXT000049150748",
+          "titre_texte": "Accord du 14 novembre 2023 relatif aux salaires minima hiérarchiques des cadres pour 2024",
+          "article": "KALIARTI000049150752",
+          "num": "1er",
+          "extension": "2024-03-16"
+        }
+      ],
+      "parametres": {
+        "unite": "annuel",
+        "assiette": "Tous éléments bruts de l'année civile, y compris congés payés, prime de vacances et éléments permanents ; hors intéressement, participation, frais, heures supplémentaires, régularisations N-1 et primes aléatoires (classification, art. 4.2)",
+        "valeurs": [
+          {
+            "niveau": "A1",
+            "montant": 33257.0
+          },
+          {
+            "niveau": "A2",
+            "montant": 36066.0
+          },
+          {
+            "niveau": "B",
+            "montant": 37627.0
+          },
+          {
+            "niveau": "B1",
+            "montant": 40566.0
+          },
+          {
+            "niveau": "B2",
+            "montant": 43269.0
+          },
+          {
+            "niveau": "B3",
+            "montant": 44368.0
+          },
+          {
+            "niveau": "B4",
+            "montant": 47430.0
+          },
+          {
+            "niveau": "C1",
+            "montant": 49414.0
+          },
+          {
+            "niveau": "C2",
+            "montant": 57592.0
+          }
+        ]
+      },
+      "notes": [
+        "Barème annuel pour 35 h par semaine ; au prorata en cas d'entrée, de départ, d'absence ou de temps partiel.",
+        "Contrôle en fin d'année civile, régularisation au plus tard fin janvier.",
+        "Position D : pas de minimum fixé.",
+        "Aucun accord de salaires postérieur à celui du 14 novembre 2023 n'apparaît en vigueur dans KALI au 15/12/2026 : vérifier un éventuel barème 2025-2026 non étendu ou non publié."
+      ]
+    },
+    {
+      "id": "minima.forfait_jours.2024",
+      "theme": "minima",
+      "effet": {
+        "debut": "2024-01-01",
+        "condition": "Accord étendu par arrêté du 21 février 2024 (JO du 16 mars 2024), en vigueur au 1er janvier 2024."
+      },
+      "champ": {
+        "niveaux": [
+          "A1",
+          "A2",
+          "B",
+          "B1",
+          "B2",
+          "B3",
+          "B4",
+          "C1",
+          "C2"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-15",
+      "source": [
+        {
+          "texte": "KALITEXT000049150748",
+          "titre_texte": "Accord du 14 novembre 2023 relatif aux salaires minima hiérarchiques des cadres pour 2024",
+          "article": "KALIARTI000049150753",
+          "num": "2",
+          "extension": "2024-03-16"
+        }
+      ],
+      "parametres": {
+        "unite": "annuel",
+        "assiette": "Cadres en convention de forfait en jours sur l'année ; Tous éléments bruts de l'année civile, y compris congés payés, prime de vacances et éléments permanents ; hors intéressement, participation, frais, heures supplémentaires, régularisations N-1 et primes aléatoires (classification, art. 4.2)",
+        "valeurs": [
+          {
+            "niveau": "A1",
+            "montant": 38245.0
+          },
+          {
+            "niveau": "A2",
+            "montant": 41476.0
+          },
+          {
+            "niveau": "B",
+            "montant": 43271.0
+          },
+          {
+            "niveau": "B1",
+            "montant": 46651.0
+          },
+          {
+            "niveau": "B2",
+            "montant": 49759.0
+          },
+          {
+            "niveau": "B3",
+            "montant": 51023.0
+          },
+          {
+            "niveau": "B4",
+            "montant": 54544.0
+          },
+          {
+            "niveau": "C1",
+            "montant": 56826.0
+          },
+          {
+            "niveau": "C2",
+            "montant": 66230.0
+          }
+        ]
+      },
+      "notes": [
+        "Forfait jours possible à partir de la position B (art. 3.3.1).",
+        "Aucun accord de salaires postérieur à celui du 14 novembre 2023 n'apparaît en vigueur dans KALI au 15/12/2026 : vérifier un éventuel barème 2025-2026 non étendu ou non publié."
+      ]
+    },
+    {
+      "id": "essai.2016",
+      "theme": "periode_essai",
+      "effet": {
+        "debut": "2020-07-01",
+        "debut_estime": true,
+        "condition": "Convention étendue par arrêté du 5 juin 2020 (date d'effet pour toutes les entreprises estimée)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-15",
+      "source": [
+        {
+          "texte": "KALITEXT000032426775",
+          "titre_texte": "Convention collective nationale des cadres des travaux publics du 20 novembre 2015",
+          "article": "KALIARTI000032426805",
+          "num": "2.3"
+        }
+      ],
+      "parametres": {
+        "conclu_le": "2015-11-20",
+        "lignes": [
+          {
+            "niveaux": [
+              "A1",
+              "A2",
+              "B",
+              "B1",
+              "B2",
+              "B3",
+              "B4",
+              "C1",
+              "C2",
+              "D"
+            ],
+            "duree": 3,
+            "unite": "mois",
+            "renouvellement": 3
+          }
+        ]
+      },
+      "notes": [
+        "Renouvelable une fois, à prévoir expressément au contrat ; durée inférieure possible par accord des parties.",
+        "Stage de dernière année déduit (dans la limite de la moitié)."
+      ]
+    },
+    {
+      "id": "preavis.2016",
+      "theme": "preavis",
+      "effet": {
+        "debut": "2020-07-01",
+        "debut_estime": true,
+        "condition": "Convention étendue par arrêté du 5 juin 2020 (date d'effet pour toutes les entreprises estimée)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-15",
+      "source": [
+        {
+          "texte": "KALITEXT000032426775",
+          "titre_texte": "Convention collective nationale des cadres des travaux publics du 20 novembre 2015",
+          "article": "KALIARTI000032426832",
+          "num": "7.1"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "motif": "tous",
+            "niveaux": [
+              "A1",
+              "A2",
+              "B",
+              "B1",
+              "B2",
+              "B3",
+              "B4",
+              "C1",
+              "C2",
+              "D"
+            ],
+            "duree": 2,
+            "unite": "mois"
+          },
+          {
+            "motif": "tous",
+            "niveaux": [
+              "A1",
+              "A2",
+              "B",
+              "B1",
+              "B2",
+              "B3",
+              "B4",
+              "C1",
+              "C2",
+              "D"
+            ],
+            "anciennete_min_annees": 2,
+            "duree": 3,
+            "unite": "mois"
+          }
+        ]
+      },
+      "notes": [
+        "Démission : même durée, sauf accord pour une durée inférieure.",
+        "Licenciement : 5 journées ou 10 demi-journées par mois d'absence rémunérée pour recherche d'emploi (art. 7.3)."
+      ]
+    },
+    {
+      "id": "maladie.2016",
+      "theme": "maladie",
+      "effet": {
+        "debut": "2020-07-01",
+        "debut_estime": true,
+        "condition": "Convention étendue par arrêté du 5 juin 2020 (date d'effet pour toutes les entreprises estimée)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-15",
+      "source": [
+        {
+          "texte": "KALITEXT000032426775",
+          "titre_texte": "Convention collective nationale des cadres des travaux publics du 20 novembre 2015",
+          "article": "KALIARTI000032426826",
+          "num": "5.4"
+        },
+        {
+          "texte": "KALITEXT000032426775",
+          "titre_texte": "Convention collective nationale des cadres des travaux publics du 20 novembre 2015",
+          "article": "KALIARTI000032426825",
+          "num": "5.3"
+        }
+      ],
+      "parametres": {
+        "deduction_ij": "brutes",
+        "assiette": "brut",
+        "plafond_net": true,
+        "salaire_reference": "Intégralité des appointements mensuels",
+        "citations": [
+          {
+            "sujet": "assiette",
+            "extrait": "l'employeur versera au cadre l'intégralité de ses appointements mensuels",
+            "num": "5.4",
+            "article": "KALIARTI000032426826"
+          },
+          {
+            "sujet": "plafond",
+            "extrait": "ne pourra avoir pour effet d'excéder la rémunération qui aurait été perçue par le cadre s'il avait travaillé",
+            "num": "5.3",
+            "article": "KALIARTI000032426825"
+          }
+        ],
+        "paliers": [
+          {
+            "anciennete_min_annees": 0,
+            "periodes": [
+              {
+                "jours": 90,
+                "taux": 100
+              }
+            ]
+          }
+        ],
+        "origine": "non_professionnelle",
+        "carence_jours": 0,
+        "anciennete_min_mois": 12
+      },
+      "notes": [
+        "À partir du 91e jour : indemnités journalières du régime de prévoyance des cadres (BTP), versées directement par l'employeur à défaut d'adhésion.",
+        "Total des prestations limité à la rémunération qu'aurait perçue le cadre, cotisations salariales déduites (art. 5.3) : lu comme un plafond en net.",
+        "Exclus : accidents de sport non professionnels entraînant plus d'un mois d'arrêt.",
+        "Condition : 1 an de présence dans l'entreprise ou 5 ans dans des entreprises du BTP (caisse de congés payés)."
+      ]
+    },
+    {
+      "id": "maladie.at.2016",
+      "theme": "maladie",
+      "effet": {
+        "debut": "2020-07-01",
+        "debut_estime": true,
+        "condition": "Convention étendue par arrêté du 5 juin 2020 (date d'effet pour toutes les entreprises estimée)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-15",
+      "source": [
+        {
+          "texte": "KALITEXT000032426775",
+          "titre_texte": "Convention collective nationale des cadres des travaux publics du 20 novembre 2015",
+          "article": "KALIARTI000032426826",
+          "num": "5.4"
+        },
+        {
+          "texte": "KALITEXT000032426775",
+          "titre_texte": "Convention collective nationale des cadres des travaux publics du 20 novembre 2015",
+          "article": "KALIARTI000032426825",
+          "num": "5.3"
+        }
+      ],
+      "parametres": {
+        "deduction_ij": "brutes",
+        "assiette": "brut",
+        "plafond_net": true,
+        "salaire_reference": "Intégralité des appointements mensuels",
+        "citations": [
+          {
+            "sujet": "assiette",
+            "extrait": "l'employeur versera au cadre l'intégralité de ses appointements mensuels",
+            "num": "5.4",
+            "article": "KALIARTI000032426826"
+          },
+          {
+            "sujet": "plafond",
+            "extrait": "ne pourra avoir pour effet d'excéder la rémunération qui aurait été perçue par le cadre s'il avait travaillé",
+            "num": "5.3",
+            "article": "KALIARTI000032426825"
+          }
+        ],
+        "paliers": [
+          {
+            "anciennete_min_annees": 0,
+            "periodes": [
+              {
+                "jours": 90,
+                "taux": 100
+              }
+            ]
+          }
+        ],
+        "origine": "professionnelle",
+        "carence_jours": 0,
+        "anciennete_min_mois": 0
+      },
+      "notes": [
+        "À partir du 91e jour : indemnités journalières du régime de prévoyance des cadres (BTP), versées directement par l'employeur à défaut d'adhésion.",
+        "Total des prestations limité à la rémunération qu'aurait perçue le cadre, cotisations salariales déduites (art. 5.3) : lu comme un plafond en net.",
+        "Exclus : accidents de sport non professionnels entraînant plus d'un mois d'arrêt.",
+        "Sans condition d'ancienneté."
+      ]
+    },
+    {
+      "id": "primes.vacances.2016",
+      "theme": "primes",
+      "effet": {
+        "debut": "2020-07-01",
+        "debut_estime": true,
+        "condition": "Convention étendue par arrêté du 5 juin 2020 (date d'effet pour toutes les entreprises estimée)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-15",
+      "source": [
+        {
+          "texte": "KALITEXT000032426775",
+          "titre_texte": "Convention collective nationale des cadres des travaux publics du 20 novembre 2015",
+          "article": "KALIARTI000032426815",
+          "num": "4.1.2"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "vacances",
+            "libelle": "Prime de vacances : 30 % de l'indemnité de congés des 24 jours ouvrables",
+            "taux": 30,
+            "assiette": "Indemnité de congés correspondant aux 24 jours ouvrables (2 jours par mois de travail)",
+            "periodicite": "annuelle",
+            "versement": "En même temps que l'indemnité de congé (caisse de congés payés)",
+            "anciennete_min_mois": 6,
+            "categories": [
+              "cadre"
+            ]
+          }
+        ]
+      },
+      "notes": [
+        "Condition : 6 mois de présence dans une ou plusieurs entreprises relevant d'une caisse de congés payés du BTP.",
+        "Ne se cumule pas avec les versements ayant le même objet ; incluse dans le minimum annuel."
+      ]
+    },
+    {
+      "id": "conges.2016",
+      "theme": "conges",
+      "effet": {
+        "debut": "2020-07-01",
+        "debut_estime": true,
+        "condition": "Convention étendue par arrêté du 5 juin 2020 (date d'effet pour toutes les entreprises estimée)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-15",
+      "source": [
+        {
+          "texte": "KALITEXT000032426775",
+          "titre_texte": "Convention collective nationale des cadres des travaux publics du 20 novembre 2015",
+          "article": "KALIARTI000032426814",
+          "num": "4.1.1"
+        },
+        {
+          "texte": "KALITEXT000032426775",
+          "titre_texte": "Convention collective nationale des cadres des travaux publics du 20 novembre 2015",
+          "article": "KALIARTI000032426810",
+          "num": "4.1"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "anciennete",
+            "libelle": "Congé d'ancienneté",
+            "jours": 2,
+            "unite": "ouvrables",
+            "anciennete_min_annees": 5,
+            "condition": "Plus de 5 ans dans l'entreprise, ou plus de 10 ans dans des entreprises du BTP"
+          },
+          {
+            "type": "anciennete",
+            "libelle": "Congé d'ancienneté",
+            "jours": 3,
+            "unite": "ouvrables",
+            "anciennete_min_annees": 10,
+            "condition": "Plus de 10 ans dans l'entreprise, ou plus de 20 ans dans des entreprises du BTP"
+          }
+        ]
+      },
+      "notes": [
+        "Ancienneté appréciée à la fin de la période de référence (1er avril - 31 mars) ; congés versés par la caisse de congés payés.",
+        "Jours au-delà de 24 ouvrables : pas de jours de fractionnement."
+      ]
+    },
+    {
+      "id": "absences.2016",
+      "theme": "absences",
+      "effet": {
+        "debut": "2020-07-01",
+        "debut_estime": true,
+        "condition": "Convention étendue par arrêté du 5 juin 2020 (date d'effet pour toutes les entreprises estimée)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-15",
+      "source": [
+        {
+          "texte": "KALITEXT000032426775",
+          "titre_texte": "Convention collective nationale des cadres des travaux publics du 20 novembre 2015",
+          "article": "KALIARTI000032426820",
+          "num": "4.2"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "evenement": "mariage_pacs",
+            "libelle": "Mariage ou PACS",
+            "jours": 4,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "mariage_enfant",
+            "libelle": "Mariage d'un enfant",
+            "jours": 1,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_conjoint",
+            "libelle": "Obsèques du conjoint marié ou pacsé",
+            "jours": 3,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_enfant",
+            "libelle": "Obsèques d'un enfant",
+            "jours": 3,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_parent",
+            "libelle": "Obsèques du père ou de la mère",
+            "jours": 3,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_grand_parent",
+            "libelle": "Obsèques d'un grand-parent",
+            "jours": 1,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_beau_parent",
+            "libelle": "Obsèques d'un beau-parent",
+            "jours": 1,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_frere_soeur",
+            "libelle": "Obsèques d'un frère, d'une sœur, d'un beau-frère ou d'une belle-sœur",
+            "jours": 1,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_petit_enfant",
+            "libelle": "Obsèques d'un petit-enfant",
+            "jours": 1,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "naissance",
+            "libelle": "Naissance ou arrivée d'un enfant adopté",
+            "jours": 3,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "adoption",
+            "libelle": "Adoption",
+            "jours": 3,
+            "unite": "ouvrables"
+          }
+        ]
+      },
+      "notes": [
+        "Unité non précisée (« jours ») : lue en jours ouvrables.",
+        "Le minimum légal L3142-4 s'applique quand il est plus favorable (décès d'un enfant, d'un frère ou d'une sœur, handicap d'un enfant)."
+      ]
+    },
+    {
+      "id": "feries.2016",
+      "theme": "feries",
+      "effet": {
+        "debut": "2020-07-01",
+        "debut_estime": true,
+        "condition": "Convention étendue par arrêté du 5 juin 2020 (date d'effet pour toutes les entreprises estimée)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-15",
+      "source": [
+        {
+          "texte": "KALITEXT000032426775",
+          "titre_texte": "Convention collective nationale des cadres des travaux publics du 20 novembre 2015",
+          "article": "KALIARTI000032426822",
+          "num": "4.3"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "autre",
+            "libelle": "Chômage des jours fériés légaux",
+            "valeur": "Indemnisé dans les conditions légales ; ne peut être récupéré"
+          }
+        ]
+      }
+    },
+    {
+      "id": "temps.2016",
+      "theme": "temps_travail",
+      "effet": {
+        "debut": "2020-07-01",
+        "debut_estime": true,
+        "condition": "Convention étendue par arrêté du 5 juin 2020 (date d'effet pour toutes les entreprises estimée)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-15",
+      "source": [
+        {
+          "texte": "KALITEXT000032426775",
+          "titre_texte": "Convention collective nationale des cadres des travaux publics du 20 novembre 2015",
+          "article": "KALIARTI000044262756",
+          "num": "3.3"
+        },
+        {
+          "texte": "KALITEXT000032426775",
+          "titre_texte": "Convention collective nationale des cadres des travaux publics du 20 novembre 2015",
+          "article": "KALIARTI000032426884",
+          "num": "3.2"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "forfait_jours",
+            "libelle": "Forfait annuel en jours",
+            "valeur": "À partir de la position B, à défaut d'accord d'entreprise ; plafond légal de 218 jours réduit à 216 jours (plus de 5 ans dans l'entreprise ou 10 ans dans le BTP) et au-delà selon l'ancienneté"
+          },
+          {
+            "type": "temps_partiel_min",
+            "libelle": "Temps partiel",
+            "valeur": "Durée légale ; priorité de retour à temps plein"
+          }
+        ]
+      },
+      "notes": [
+        "Article 3.3 modifié par avenant (version en vigueur lue sur Légifrance) ; minimum annuel majoré pour les cadres au forfait jours (barème distinct)."
+      ]
+    },
+    {
+      "id": "nuit.2016",
+      "theme": "nuit",
+      "effet": {
+        "debut": "2020-07-01",
+        "debut_estime": true,
+        "condition": "Convention étendue par arrêté du 5 juin 2020 (date d'effet pour toutes les entreprises estimée)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-15",
+      "source": [
+        {
+          "texte": "KALITEXT000032426775",
+          "titre_texte": "Convention collective nationale des cadres des travaux publics du 20 novembre 2015",
+          "article": "KALIARTI000032426889",
+          "num": "3.4"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "travailleur_nuit",
+            "libelle": "Travailleur de nuit",
+            "valeur": "Au moins 2 fois par semaine 3 h entre 21 h et 6 h, ou 270 h sur 12 mois consécutifs"
+          },
+          {
+            "type": "plage",
+            "libelle": "Plage de nuit",
+            "valeur": "21 h - 6 h (autre période de 9 h entre 21 h et 7 h par accord)"
+          },
+          {
+            "type": "duree_max",
+            "libelle": "Durée maximale",
+            "valeur": "8 h par jour (12 h pour certaines activités, avec repos équivalent) ; 40 h en moyenne sur 12 semaines"
+          }
+        ]
+      },
+      "notes": [
+        "Contreparties (repos, compensation) : suite de l'article 3.4, non relevée en détail."
+      ]
+    },
+    {
+      "id": "anciennete-absences",
+      "theme": "anciennete_absences",
+      "effet": {
+        "debut": "2026-11-27",
+        "condition": "Date de relecture de la règle sur Légifrance ; la date d’effet du texte n’a pas été relevée."
+      },
+      "statut": "brouillon",
+      "verifie_le": "2026-11-27",
+      "source": [
+        {
+          "num": "art. 7.11",
+          "url": "https://www.legifrance.gouv.fr/conv_coll/id/KALICONT000032437525"
+        }
+      ],
+      "parametres": {
+        "pour": [
+          "indemnite_licenciement"
+        ],
+        "lignes": [
+          {
+            "absence": "maladie",
+            "prise_en_compte": "totale",
+            "article": "art. 7.11"
+          },
+          {
+            "absence": "accident_trajet",
+            "prise_en_compte": "totale",
+            "article": "art. 7.11"
+          }
+        ]
+      },
+      "notes": [
+        "Art. 7.11 : maladie, accident, maternité, congés payés et congés exceptionnels de courte durée comptés. Les autres absences suivent le Code du travail. (Relu sur Légifrance le 27/11/2026.)",
+        "Repris de l’outil de calcul d’indemnités de rupture (V4.10), qui applique cette règle à l’ancienneté de l’indemnité. Les absences non citées suivent le Code du travail."
+      ]
+    }
+  ],
+  "sans_disposition": {
+    "anciennete": "Pas de prime d'ancienneté conventionnelle pour les cadres.",
+    "majorations": "Pas de majoration conventionnelle relevée (heures supplémentaires : taux légaux)."
+  },
+  "notes": [
+    "Classification : avenant n° 1 du 5 septembre 2017 (KALITEXT000036504478)."
+  ]
+}

@@ -1,0 +1,1762 @@
+{
+  "idcc": "3043",
+  "titre": "Convention collective nationale des entreprises de propreté et services associés du 26 juillet 2011",
+  "titre_court": "Propreté",
+  "mots_cles": [
+    "propreté",
+    "nettoyage",
+    "ménage",
+    "entreprise de nettoyage",
+    "agent de service",
+    "agent de propreté",
+    "FEP",
+    "services associés"
+  ],
+  "kali": {
+    "cont": "KALICONT000027172335",
+    "kali_data": "3.539.0"
+  },
+  "classifications": [
+    {
+      "id": "exploit",
+      "libelle": "Filières exploitation et administrative (taux horaires) et cadres CA1 à CA6",
+      "categorie": "tous",
+      "niveaux": [
+        {
+          "id": "asp_a",
+          "libelle": "Agent de service ASP (propreté ou prestations associées)",
+          "categorie": "ouvrier",
+          "coefficient": 1,
+          "alias_dsn": [
+            "\\bASP\\b"
+          ]
+        },
+        {
+          "id": "asp_b",
+          "libelle": "Agent de service ASP (propreté et prestations associées)",
+          "categorie": "ouvrier",
+          "coefficient": 2,
+          "alias_dsn": [
+            "\\bASP\\b"
+          ]
+        },
+        {
+          "id": "asc_a",
+          "libelle": "Agent de service ASC (A)",
+          "categorie": "ouvrier",
+          "coefficient": 3,
+          "alias_dsn": [
+            "\\bASC\\b"
+          ]
+        },
+        {
+          "id": "asc_b",
+          "libelle": "Agent de service ASC (B)",
+          "categorie": "ouvrier",
+          "coefficient": 4,
+          "alias_dsn": [
+            "\\bASC\\b"
+          ]
+        },
+        {
+          "id": "ascs_a",
+          "libelle": "Agent de service ASCS (A)",
+          "categorie": "ouvrier",
+          "coefficient": 5,
+          "alias_dsn": [
+            "\\bASCS\\b"
+          ]
+        },
+        {
+          "id": "ascs_b",
+          "libelle": "Agent de service ASCS (B)",
+          "categorie": "ouvrier",
+          "coefficient": 6,
+          "alias_dsn": [
+            "\\bASCS\\b"
+          ]
+        },
+        {
+          "id": "aqs1_a",
+          "libelle": "Agent qualifié de service AQS 1 (A)",
+          "categorie": "ouvrier",
+          "coefficient": 7,
+          "alias_dsn": [
+            "\\bAQS\\s*-?\\s*1\\b"
+          ]
+        },
+        {
+          "id": "aqs1_b",
+          "libelle": "AQS 1 (B)",
+          "categorie": "ouvrier",
+          "coefficient": 8,
+          "alias_dsn": [
+            "\\bAQS\\s*-?\\s*1\\b"
+          ]
+        },
+        {
+          "id": "aqs2_a",
+          "libelle": "AQS 2 (A)",
+          "categorie": "ouvrier",
+          "coefficient": 9,
+          "alias_dsn": [
+            "\\bAQS\\s*-?\\s*2\\b"
+          ]
+        },
+        {
+          "id": "aqs2_b",
+          "libelle": "AQS 2 (B)",
+          "categorie": "ouvrier",
+          "coefficient": 10,
+          "alias_dsn": [
+            "\\bAQS\\s*-?\\s*2\\b"
+          ]
+        },
+        {
+          "id": "aqs3_a",
+          "libelle": "AQS 3 (A)",
+          "categorie": "ouvrier",
+          "coefficient": 11,
+          "alias_dsn": [
+            "\\bAQS\\s*-?\\s*3\\b"
+          ]
+        },
+        {
+          "id": "aqs3_b",
+          "libelle": "AQS 3 (B)",
+          "categorie": "ouvrier",
+          "coefficient": 12,
+          "alias_dsn": [
+            "\\bAQS\\s*-?\\s*3\\b"
+          ]
+        },
+        {
+          "id": "atqs1_a",
+          "libelle": "Agent très qualifié de service ATQS 1 (A)",
+          "categorie": "ouvrier",
+          "coefficient": 13,
+          "alias_dsn": [
+            "\\bATQS\\s*-?\\s*1\\b"
+          ]
+        },
+        {
+          "id": "atqs1_b",
+          "libelle": "ATQS 1 (B)",
+          "categorie": "ouvrier",
+          "coefficient": 14,
+          "alias_dsn": [
+            "\\bATQS\\s*-?\\s*1\\b"
+          ]
+        },
+        {
+          "id": "atqs2_a",
+          "libelle": "ATQS 2 (A)",
+          "categorie": "ouvrier",
+          "coefficient": 15,
+          "alias_dsn": [
+            "\\bATQS\\s*-?\\s*2\\b"
+          ]
+        },
+        {
+          "id": "atqs2_b",
+          "libelle": "ATQS 2 (B)",
+          "categorie": "ouvrier",
+          "coefficient": 16,
+          "alias_dsn": [
+            "\\bATQS\\s*-?\\s*2\\b"
+          ]
+        },
+        {
+          "id": "atqs3_a",
+          "libelle": "ATQS 3 (A)",
+          "categorie": "ouvrier",
+          "coefficient": 17,
+          "alias_dsn": [
+            "\\bATQS\\s*-?\\s*3\\b"
+          ]
+        },
+        {
+          "id": "atqs3_b",
+          "libelle": "ATQS 3 (B)",
+          "categorie": "ouvrier",
+          "coefficient": 18,
+          "alias_dsn": [
+            "\\bATQS\\s*-?\\s*3\\b"
+          ]
+        },
+        {
+          "id": "ce1",
+          "libelle": "Chef d'équipe CE 1",
+          "categorie": "agent_maitrise",
+          "coefficient": 19,
+          "alias_dsn": [
+            "\\bCE\\s*-?\\s*1\\b"
+          ]
+        },
+        {
+          "id": "ce2",
+          "libelle": "Chef d'équipe CE 2",
+          "categorie": "agent_maitrise",
+          "coefficient": 20,
+          "alias_dsn": [
+            "\\bCE\\s*-?\\s*2\\b"
+          ]
+        },
+        {
+          "id": "ce3",
+          "libelle": "Chef d'équipe CE 3",
+          "categorie": "agent_maitrise",
+          "coefficient": 21,
+          "alias_dsn": [
+            "\\bCE\\s*-?\\s*3\\b"
+          ]
+        },
+        {
+          "id": "mp1",
+          "libelle": "Maîtrise d'exploitation MP1",
+          "categorie": "agent_maitrise",
+          "coefficient": 22,
+          "alias_dsn": [
+            "\\bMP\\s*-?\\s*1\\b"
+          ]
+        },
+        {
+          "id": "mp2",
+          "libelle": "MP2",
+          "categorie": "agent_maitrise",
+          "coefficient": 23,
+          "alias_dsn": [
+            "\\bMP\\s*-?\\s*2\\b"
+          ]
+        },
+        {
+          "id": "mp3",
+          "libelle": "MP3",
+          "categorie": "agent_maitrise",
+          "coefficient": 24,
+          "alias_dsn": [
+            "\\bMP\\s*-?\\s*3\\b"
+          ]
+        },
+        {
+          "id": "mp4",
+          "libelle": "MP4 (assimilé cadre)",
+          "categorie": "agent_maitrise",
+          "coefficient": 25,
+          "alias_dsn": [
+            "\\bMP\\s*-?\\s*4\\b"
+          ]
+        },
+        {
+          "id": "mp5",
+          "libelle": "MP5 (assimilé cadre)",
+          "categorie": "agent_maitrise",
+          "coefficient": 26,
+          "alias_dsn": [
+            "\\bMP\\s*-?\\s*5\\b"
+          ]
+        },
+        {
+          "id": "ea1",
+          "libelle": "Employé administratif EA1",
+          "categorie": "employe",
+          "coefficient": 27,
+          "alias_dsn": [
+            "\\bEA\\s*-?\\s*1\\b"
+          ]
+        },
+        {
+          "id": "ea2",
+          "libelle": "EA2",
+          "categorie": "employe",
+          "coefficient": 28,
+          "alias_dsn": [
+            "\\bEA\\s*-?\\s*2\\b"
+          ]
+        },
+        {
+          "id": "ea3",
+          "libelle": "EA3",
+          "categorie": "employe",
+          "coefficient": 29,
+          "alias_dsn": [
+            "\\bEA\\s*-?\\s*3\\b"
+          ]
+        },
+        {
+          "id": "ea4",
+          "libelle": "EA4",
+          "categorie": "employe",
+          "coefficient": 30,
+          "alias_dsn": [
+            "\\bEA\\s*-?\\s*4\\b"
+          ]
+        },
+        {
+          "id": "ma1",
+          "libelle": "Maîtrise administrative MA1",
+          "categorie": "agent_maitrise",
+          "coefficient": 31,
+          "alias_dsn": [
+            "\\bMA\\s*-?\\s*1\\b"
+          ]
+        },
+        {
+          "id": "ma2",
+          "libelle": "MA2",
+          "categorie": "agent_maitrise",
+          "coefficient": 32,
+          "alias_dsn": [
+            "\\bMA\\s*-?\\s*2\\b"
+          ]
+        },
+        {
+          "id": "ma3",
+          "libelle": "MA3 (assimilé cadre)",
+          "categorie": "agent_maitrise",
+          "coefficient": 33,
+          "alias_dsn": [
+            "\\bMA\\s*-?\\s*3\\b"
+          ]
+        },
+        {
+          "id": "ca1",
+          "libelle": "Cadre CA1",
+          "categorie": "cadre",
+          "coefficient": 50,
+          "alias_dsn": [
+            "\\bCA\\s*-?\\s*1\\b"
+          ]
+        },
+        {
+          "id": "ca2",
+          "libelle": "Cadre CA2",
+          "categorie": "cadre",
+          "coefficient": 51,
+          "alias_dsn": [
+            "\\bCA\\s*-?\\s*2\\b"
+          ]
+        },
+        {
+          "id": "ca3",
+          "libelle": "Cadre CA3",
+          "categorie": "cadre",
+          "coefficient": 52,
+          "alias_dsn": [
+            "\\bCA\\s*-?\\s*3\\b"
+          ]
+        },
+        {
+          "id": "ca4",
+          "libelle": "Cadre CA4",
+          "categorie": "cadre",
+          "coefficient": 53,
+          "alias_dsn": [
+            "\\bCA\\s*-?\\s*4\\b"
+          ]
+        },
+        {
+          "id": "ca5",
+          "libelle": "Cadre CA5",
+          "categorie": "cadre",
+          "coefficient": 54,
+          "alias_dsn": [
+            "\\bCA\\s*-?\\s*5\\b"
+          ]
+        },
+        {
+          "id": "ca6",
+          "libelle": "Cadre CA6",
+          "categorie": "cadre",
+          "coefficient": 55,
+          "alias_dsn": [
+            "\\bCA\\s*-?\\s*6\\b"
+          ]
+        }
+      ]
+    }
+  ],
+  "regles": [
+    {
+      "id": "minima.2025",
+      "theme": "minima",
+      "effet": {
+        "debut": "2025-06-01",
+        "fin": "2026-03-31",
+        "condition": "1er jour du mois suivant la publication de l'arrêté d'extension (JO du 3 mai 2025)."
+      },
+      "champ": {
+        "categories": [
+          "ouvrier",
+          "employe",
+          "agent_maitrise"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000051694382",
+          "titre_texte": "Avenant n° 26 du 5 mars 2025 à l'accord du 25 juin 2002 relatif aux classifications",
+          "article": "KALIARTI000051694391",
+          "num": "3",
+          "extension": "2025-05-03"
+        }
+      ],
+      "parametres": {
+        "unite": "horaire",
+        "valeurs": [
+          {
+            "niveau": "asp_a",
+            "montant": 12.37
+          },
+          {
+            "niveau": "asp_b",
+            "montant": 12.56
+          },
+          {
+            "niveau": "asc_a",
+            "montant": 12.41
+          },
+          {
+            "niveau": "asc_b",
+            "montant": 12.64
+          },
+          {
+            "niveau": "ascs_a",
+            "montant": 12.48
+          },
+          {
+            "niveau": "ascs_b",
+            "montant": 12.71
+          },
+          {
+            "niveau": "aqs1_a",
+            "montant": 12.55
+          },
+          {
+            "niveau": "aqs1_b",
+            "montant": 12.76
+          },
+          {
+            "niveau": "aqs2_a",
+            "montant": 12.66
+          },
+          {
+            "niveau": "aqs2_b",
+            "montant": 12.89
+          },
+          {
+            "niveau": "aqs3_a",
+            "montant": 12.77
+          },
+          {
+            "niveau": "aqs3_b",
+            "montant": 13.01
+          },
+          {
+            "niveau": "atqs1_a",
+            "montant": 13.02
+          },
+          {
+            "niveau": "atqs1_b",
+            "montant": 13.23
+          },
+          {
+            "niveau": "atqs2_a",
+            "montant": 13.75
+          },
+          {
+            "niveau": "atqs2_b",
+            "montant": 13.99
+          },
+          {
+            "niveau": "atqs3_a",
+            "montant": 14.78
+          },
+          {
+            "niveau": "atqs3_b",
+            "montant": 15.09
+          },
+          {
+            "niveau": "ce1",
+            "montant": 14.26
+          },
+          {
+            "niveau": "ce2",
+            "montant": 15.09
+          },
+          {
+            "niveau": "ce3",
+            "montant": 15.26
+          },
+          {
+            "niveau": "mp1",
+            "montant": 15.33
+          },
+          {
+            "niveau": "mp2",
+            "montant": 16.2
+          },
+          {
+            "niveau": "mp3",
+            "montant": 17.96
+          },
+          {
+            "niveau": "mp4",
+            "montant": 20.01
+          },
+          {
+            "niveau": "mp5",
+            "montant": 21.63
+          },
+          {
+            "niveau": "ea1",
+            "montant": 12.47
+          },
+          {
+            "niveau": "ea2",
+            "montant": 13.37
+          },
+          {
+            "niveau": "ea3",
+            "montant": 14.72
+          },
+          {
+            "niveau": "ea4",
+            "montant": 16.1
+          },
+          {
+            "niveau": "ma1",
+            "montant": 17.89
+          },
+          {
+            "niveau": "ma2",
+            "montant": 20.32
+          },
+          {
+            "niveau": "ma3",
+            "montant": 21.42
+          }
+        ]
+      },
+      "notes": [
+        "A : propreté ou prestations associées ; B : propreté et prestations associées (exercice continu pendant 3 mois, hors remplacement).",
+        "Non applicable à Mayotte (grille spécifique)."
+      ]
+    },
+    {
+      "id": "minima.2026",
+      "theme": "minima",
+      "effet": {
+        "debut": "2026-04-01",
+        "condition": "1er jour du mois suivant la publication de l'arrêté d'extension (JO du 5 mars 2026)."
+      },
+      "champ": {
+        "categories": [
+          "ouvrier",
+          "employe",
+          "agent_maitrise"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000053748392",
+          "titre_texte": "Avenant n° 27 du 18 décembre 2025 à l'accord du 25 juin 2002 relatif aux classifications et aux salaires",
+          "article": "KALIARTI000053748401",
+          "num": "3",
+          "extension": "2026-03-05"
+        }
+      ],
+      "parametres": {
+        "unite": "horaire",
+        "valeurs": [
+          {
+            "niveau": "asp_a",
+            "montant": 12.52
+          },
+          {
+            "niveau": "asp_b",
+            "montant": 12.71
+          },
+          {
+            "niveau": "asc_a",
+            "montant": 12.57
+          },
+          {
+            "niveau": "asc_b",
+            "montant": 12.79
+          },
+          {
+            "niveau": "ascs_a",
+            "montant": 12.64
+          },
+          {
+            "niveau": "ascs_b",
+            "montant": 12.86
+          },
+          {
+            "niveau": "aqs1_a",
+            "montant": 12.7
+          },
+          {
+            "niveau": "aqs1_b",
+            "montant": 12.91
+          },
+          {
+            "niveau": "aqs2_a",
+            "montant": 12.81
+          },
+          {
+            "niveau": "aqs2_b",
+            "montant": 13.05
+          },
+          {
+            "niveau": "aqs3_a",
+            "montant": 12.92
+          },
+          {
+            "niveau": "aqs3_b",
+            "montant": 13.16
+          },
+          {
+            "niveau": "atqs1_a",
+            "montant": 13.17
+          },
+          {
+            "niveau": "atqs1_b",
+            "montant": 13.39
+          },
+          {
+            "niveau": "atqs2_a",
+            "montant": 13.91
+          },
+          {
+            "niveau": "atqs2_b",
+            "montant": 14.16
+          },
+          {
+            "niveau": "atqs3_a",
+            "montant": 14.95
+          },
+          {
+            "niveau": "atqs3_b",
+            "montant": 15.27
+          },
+          {
+            "niveau": "ce1",
+            "montant": 14.43
+          },
+          {
+            "niveau": "ce2",
+            "montant": 15.27
+          },
+          {
+            "niveau": "ce3",
+            "montant": 15.44
+          },
+          {
+            "niveau": "mp1",
+            "montant": 15.52
+          },
+          {
+            "niveau": "mp2",
+            "montant": 16.39
+          },
+          {
+            "niveau": "mp3",
+            "montant": 18.18
+          },
+          {
+            "niveau": "mp4",
+            "montant": 20.25
+          },
+          {
+            "niveau": "mp5",
+            "montant": 21.9
+          },
+          {
+            "niveau": "ea1",
+            "montant": 12.63
+          },
+          {
+            "niveau": "ea2",
+            "montant": 13.54
+          },
+          {
+            "niveau": "ea3",
+            "montant": 14.89
+          },
+          {
+            "niveau": "ea4",
+            "montant": 16.29
+          },
+          {
+            "niveau": "ma1",
+            "montant": 18.11
+          },
+          {
+            "niveau": "ma2",
+            "montant": 20.56
+          },
+          {
+            "niveau": "ma3",
+            "montant": 21.68
+          }
+        ]
+      },
+      "notes": [
+        "A : propreté ou prestations associées ; B : propreté et prestations associées (exercice continu pendant 3 mois, hors remplacement).",
+        "Non applicable à Mayotte (grille spécifique).",
+        "Minimum mensuel = taux horaire × 151,67."
+      ]
+    },
+    {
+      "id": "minima.cadres.2025",
+      "theme": "minima",
+      "effet": {
+        "debut": "2025-06-01",
+        "fin": "2026-03-31",
+        "condition": "1er jour du mois suivant la publication de l'arrêté d'extension (JO du 3 mai 2025)."
+      },
+      "champ": {
+        "categories": [
+          "cadre"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000051694382",
+          "titre_texte": "Avenant n° 26 du 5 mars 2025 à l'accord du 25 juin 2002 relatif aux classifications",
+          "article": "KALIARTI000051694391",
+          "num": "3",
+          "extension": "2025-05-03"
+        }
+      ],
+      "parametres": {
+        "unite": "mensuel",
+        "valeurs": [
+          {
+            "niveau": "ca1",
+            "montant": 3240.86
+          },
+          {
+            "niveau": "ca2",
+            "montant": 3823.05
+          },
+          {
+            "niveau": "ca3",
+            "montant": 4272.46
+          },
+          {
+            "niveau": "ca4",
+            "montant": 4938.88
+          },
+          {
+            "niveau": "ca5",
+            "montant": 5241.68
+          },
+          {
+            "niveau": "ca6",
+            "montant": 5727.03
+          }
+        ]
+      }
+    },
+    {
+      "id": "minima.cadres.2026",
+      "theme": "minima",
+      "effet": {
+        "debut": "2026-04-01",
+        "condition": "1er jour du mois suivant la publication de l'arrêté d'extension (JO du 5 mars 2026)."
+      },
+      "champ": {
+        "categories": [
+          "cadre"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000053748392",
+          "titre_texte": "Avenant n° 27 du 18 décembre 2025 à l'accord du 25 juin 2002 relatif aux classifications et aux salaires",
+          "article": "KALIARTI000053748401",
+          "num": "3",
+          "extension": "2026-03-05"
+        }
+      ],
+      "parametres": {
+        "unite": "mensuel",
+        "valeurs": [
+          {
+            "niveau": "ca1",
+            "montant": 3279.71
+          },
+          {
+            "niveau": "ca2",
+            "montant": 3868.89
+          },
+          {
+            "niveau": "ca3",
+            "montant": 4323.69
+          },
+          {
+            "niveau": "ca4",
+            "montant": 4998.1
+          },
+          {
+            "niveau": "ca5",
+            "montant": 5304.54
+          },
+          {
+            "niveau": "ca6",
+            "montant": 5795.71
+          }
+        ]
+      }
+    },
+    {
+      "id": "anciennete.2012",
+      "theme": "anciennete",
+      "effet": {
+        "debut": "2012-07-29",
+        "condition": "Convention étendue par arrêté du 23 juillet 2012 (JO du 28 juillet 2012)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000027172340",
+          "titre_texte": "Convention collective nationale des entreprises de propreté et services associés du 26 juillet 2011",
+          "article": "KALIARTI000027172413",
+          "num": "4.7.6",
+          "extension": "2026-06-10"
+        }
+      ],
+      "parametres": {
+        "base": "minimum_conventionnel",
+        "paliers": [
+          {
+            "annees": 4,
+            "taux": 2
+          },
+          {
+            "annees": 6,
+            "taux": 3
+          },
+          {
+            "annees": 8,
+            "taux": 4
+          },
+          {
+            "annees": 10,
+            "taux": 5
+          },
+          {
+            "annees": 15,
+            "taux": 5.5
+          },
+          {
+            "annees": 20,
+            "taux": 6
+          },
+          {
+            "annees": 25,
+            "taux": 7
+          }
+        ],
+        "incluse_dans_minimum": false
+      },
+      "notes": [
+        "Prime d'expérience : l'expérience s'apprécie dans la branche (interruption de 12 mois au plus entre deux contrats).",
+        "Calculée sur la rémunération minimale hiérarchique du coefficient, dans la limite d'un temps plein."
+      ]
+    },
+    {
+      "id": "essai.2012",
+      "theme": "periode_essai",
+      "effet": {
+        "debut": "2012-07-29",
+        "condition": "Convention étendue par arrêté du 23 juillet 2012 (JO du 28 juillet 2012)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000027172340",
+          "titre_texte": "Convention collective nationale des entreprises de propreté et services associés du 26 juillet 2011",
+          "article": "KALIARTI000027172402",
+          "num": "4.1.2",
+          "extension": "2012-07-28"
+        }
+      ],
+      "parametres": {
+        "conclu_le": "2011-07-26",
+        "lignes": [
+          {
+            "categories": [
+              "ouvrier"
+            ],
+            "duree": 1,
+            "unite": "mois",
+            "renouvellement": 1,
+            "condition": "agents de service et chefs d'équipe"
+          },
+          {
+            "categories": [
+              "employe"
+            ],
+            "duree": 1,
+            "unite": "mois",
+            "renouvellement": 1
+          },
+          {
+            "categories": [
+              "agent_maitrise",
+              "technicien"
+            ],
+            "duree": 3,
+            "unite": "mois",
+            "renouvellement": 3
+          },
+          {
+            "categories": [
+              "cadre"
+            ],
+            "duree": 3,
+            "unite": "mois",
+            "renouvellement": 3
+          }
+        ]
+      },
+      "notes": [
+        "Renouvellement prévu au contrat, en cas de nécessité technique et avec l'accord écrit des parties."
+      ]
+    },
+    {
+      "id": "preavis.2012",
+      "theme": "preavis",
+      "effet": {
+        "debut": "2012-07-29",
+        "condition": "Convention étendue par arrêté du 23 juillet 2012 (JO du 28 juillet 2012)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000027172340",
+          "titre_texte": "Convention collective nationale des entreprises de propreté et services associés du 26 juillet 2011",
+          "article": "KALIARTI000027172424",
+          "num": "4.11.2",
+          "extension": "2012-07-28"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "motif": "licenciement",
+            "categories": [
+              "ouvrier"
+            ],
+            "anciennete_min_annees": 0.08333333333333333,
+            "duree": 1,
+            "unite": "semaines"
+          },
+          {
+            "motif": "demission",
+            "categories": [
+              "ouvrier"
+            ],
+            "anciennete_min_annees": 0.08333333333333333,
+            "duree": 2,
+            "unite": "jours"
+          },
+          {
+            "motif": "licenciement",
+            "categories": [
+              "ouvrier"
+            ],
+            "anciennete_min_annees": 0.5,
+            "duree": 1,
+            "unite": "mois"
+          },
+          {
+            "motif": "demission",
+            "categories": [
+              "ouvrier"
+            ],
+            "anciennete_min_annees": 0.5,
+            "duree": 1,
+            "unite": "semaines"
+          },
+          {
+            "motif": "licenciement",
+            "categories": [
+              "ouvrier"
+            ],
+            "anciennete_min_annees": 2,
+            "duree": 2,
+            "unite": "mois"
+          },
+          {
+            "motif": "tous",
+            "categories": [
+              "employe"
+            ],
+            "anciennete_min_annees": 0.08333333333333333,
+            "duree": 1,
+            "unite": "mois"
+          },
+          {
+            "motif": "licenciement",
+            "categories": [
+              "employe"
+            ],
+            "anciennete_min_annees": 2,
+            "duree": 2,
+            "unite": "mois"
+          },
+          {
+            "motif": "tous",
+            "categories": [
+              "agent_maitrise",
+              "technicien"
+            ],
+            "anciennete_min_annees": 0.16666666666666666,
+            "duree": 1,
+            "unite": "mois"
+          },
+          {
+            "motif": "tous",
+            "categories": [
+              "agent_maitrise",
+              "technicien"
+            ],
+            "anciennete_min_annees": 2,
+            "duree": 2,
+            "unite": "mois"
+          },
+          {
+            "motif": "tous",
+            "categories": [
+              "cadre"
+            ],
+            "duree": 3,
+            "unite": "mois"
+          }
+        ]
+      },
+      "notes": [
+        "Agents de propreté (ici « ouvriers ») : préavis du salarié de 2 jours, puis 1 semaine.",
+        "2 heures par jour pour chercher un emploi (payées en cas de licenciement)."
+      ]
+    },
+    {
+      "id": "maladie.agents.2012",
+      "theme": "maladie",
+      "effet": {
+        "debut": "2012-07-29",
+        "condition": "Convention étendue par arrêté du 23 juillet 2012 (JO du 28 juillet 2012)."
+      },
+      "champ": {
+        "categories": [
+          "ouvrier"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-14",
+      "source": [
+        {
+          "texte": "KALITEXT000027172340",
+          "titre_texte": "Convention collective nationale des entreprises de propreté et services associés du 26 juillet 2011",
+          "article": "KALIARTI000027172420",
+          "num": "4.9.1",
+          "extension": "2012-07-28"
+        }
+      ],
+      "parametres": {
+        "origine": "non_professionnelle",
+        "carence_jours": 7,
+        "anciennete_min_mois": 12,
+        "periode_reference_mois": 12,
+        "deduction_ij": "brutes",
+        "paliers": [
+          {
+            "anciennete_min_annees": 1,
+            "periodes": [
+              {
+                "jours": 30,
+                "taux": 90
+              },
+              {
+                "jours": 30,
+                "taux": 66.67
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 6,
+            "periodes": [
+              {
+                "jours": 40,
+                "taux": 90
+              },
+              {
+                "jours": 40,
+                "taux": 66.67
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 10,
+            "periodes": [
+              {
+                "jours": 50,
+                "taux": 90
+              },
+              {
+                "jours": 50,
+                "taux": 66.67
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 15,
+            "periodes": [
+              {
+                "jours": 60,
+                "taux": 90
+              },
+              {
+                "jours": 60,
+                "taux": 66.67
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 20,
+            "periodes": [
+              {
+                "jours": 80,
+                "taux": 90
+              },
+              {
+                "jours": 80,
+                "taux": 66.67
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 25,
+            "periodes": [
+              {
+                "jours": 90,
+                "taux": 90
+              },
+              {
+                "jours": 90,
+                "taux": 66.67
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 30,
+            "periodes": [
+              {
+                "jours": 100,
+                "taux": 90
+              },
+              {
+                "jours": 100,
+                "taux": 66.67
+              }
+            ]
+          }
+        ],
+        "assiette": "brut",
+        "plafond_net": true,
+        "salaire_reference": "salaire brut de référence déclaré pour le calcul des IJSS, corrigé des augmentations conventionnelles",
+        "decompte": "12 derniers mois",
+        "citations": [
+          {
+            "sujet": "assiette",
+            "extrait": "Ils recevront, pendant 30 jours, 90 % de la rémunération brute définie à l'alinéa 10 du présent article",
+            "num": "4.9.1",
+            "article": "KALIARTI000027172420"
+          },
+          {
+            "sujet": "plafond",
+            "extrait": "Ces garanties ne doivent pas conduire à verser à l'intéressé un montant supérieur à la rémunération nette qu'il aurait effectivement perçue s'il avait continué à travailler.",
+            "num": "4.9.1",
+            "article": "KALIARTI000027172420"
+          },
+          {
+            "sujet": "reference",
+            "extrait": "La rémunération à prendre en considération est le salaire brut de référence déclaré pour le calcul des indemnités journalières servies par la sécurité sociale, corrigé en cas d'augmentation conventionnelle du salaire.",
+            "num": "4.9.1",
+            "article": "KALIARTI000027172420"
+          },
+          {
+            "sujet": "decompte",
+            "extrait": "il sera tenu compte, lors de chaque arrêt, des indemnités versées au cours des 12 derniers mois",
+            "num": "4.9.1",
+            "article": "KALIARTI000027172420"
+          }
+        ]
+      }
+    },
+    {
+      "id": "maladie.etam.2012",
+      "theme": "maladie",
+      "effet": {
+        "debut": "2012-07-29",
+        "condition": "Convention étendue par arrêté du 23 juillet 2012 (JO du 28 juillet 2012)."
+      },
+      "champ": {
+        "categories": [
+          "employe",
+          "agent_maitrise",
+          "technicien"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-14",
+      "source": [
+        {
+          "texte": "KALITEXT000027172340",
+          "titre_texte": "Convention collective nationale des entreprises de propreté et services associés du 26 juillet 2011",
+          "article": "KALIARTI000027172420",
+          "num": "4.9.1",
+          "extension": "2012-07-28"
+        }
+      ],
+      "parametres": {
+        "origine": "non_professionnelle",
+        "carence_jours": 3,
+        "anciennete_min_mois": 12,
+        "periode_reference_mois": 12,
+        "deduction_ij": "brutes",
+        "paliers": [
+          {
+            "anciennete_min_annees": 1,
+            "periodes": [
+              {
+                "jours": 30,
+                "taux": 90
+              },
+              {
+                "jours": 30,
+                "taux": 66.67
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 6,
+            "periodes": [
+              {
+                "jours": 40,
+                "taux": 90
+              },
+              {
+                "jours": 40,
+                "taux": 66.67
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 10,
+            "periodes": [
+              {
+                "jours": 50,
+                "taux": 90
+              },
+              {
+                "jours": 50,
+                "taux": 66.67
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 15,
+            "periodes": [
+              {
+                "jours": 60,
+                "taux": 90
+              },
+              {
+                "jours": 60,
+                "taux": 66.67
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 20,
+            "periodes": [
+              {
+                "jours": 80,
+                "taux": 90
+              },
+              {
+                "jours": 80,
+                "taux": 66.67
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 25,
+            "periodes": [
+              {
+                "jours": 90,
+                "taux": 90
+              },
+              {
+                "jours": 90,
+                "taux": 66.67
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 30,
+            "periodes": [
+              {
+                "jours": 100,
+                "taux": 90
+              },
+              {
+                "jours": 100,
+                "taux": 66.67
+              }
+            ]
+          }
+        ],
+        "assiette": "brut",
+        "plafond_net": true,
+        "salaire_reference": "salaire brut de référence déclaré pour le calcul des IJSS, corrigé des augmentations conventionnelles",
+        "decompte": "12 derniers mois",
+        "citations": [
+          {
+            "sujet": "assiette",
+            "extrait": "Ils recevront, pendant 30 jours, 90 % de la rémunération brute définie à l'alinéa 10 du présent article",
+            "num": "4.9.1",
+            "article": "KALIARTI000027172420"
+          },
+          {
+            "sujet": "plafond",
+            "extrait": "Ces garanties ne doivent pas conduire à verser à l'intéressé un montant supérieur à la rémunération nette qu'il aurait effectivement perçue s'il avait continué à travailler.",
+            "num": "4.9.1",
+            "article": "KALIARTI000027172420"
+          },
+          {
+            "sujet": "reference",
+            "extrait": "La rémunération à prendre en considération est le salaire brut de référence déclaré pour le calcul des indemnités journalières servies par la sécurité sociale, corrigé en cas d'augmentation conventionnelle du salaire.",
+            "num": "4.9.1",
+            "article": "KALIARTI000027172420"
+          },
+          {
+            "sujet": "decompte",
+            "extrait": "il sera tenu compte, lors de chaque arrêt, des indemnités versées au cours des 12 derniers mois",
+            "num": "4.9.1",
+            "article": "KALIARTI000027172420"
+          }
+        ]
+      }
+    },
+    {
+      "id": "maladie.at.2012",
+      "theme": "maladie",
+      "effet": {
+        "debut": "2012-07-29",
+        "condition": "Convention étendue par arrêté du 23 juillet 2012 (JO du 28 juillet 2012)."
+      },
+      "champ": {
+        "categories": [
+          "ouvrier",
+          "employe",
+          "agent_maitrise",
+          "technicien"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-14",
+      "source": [
+        {
+          "texte": "KALITEXT000027172340",
+          "titre_texte": "Convention collective nationale des entreprises de propreté et services associés du 26 juillet 2011",
+          "article": "KALIARTI000027172420",
+          "num": "4.9.1",
+          "extension": "2012-07-28"
+        }
+      ],
+      "parametres": {
+        "origine": "professionnelle",
+        "carence_jours": 0,
+        "anciennete_min_mois": 12,
+        "periode_reference_mois": 12,
+        "deduction_ij": "brutes",
+        "paliers": [
+          {
+            "anciennete_min_annees": 1,
+            "periodes": [
+              {
+                "jours": 30,
+                "taux": 90
+              },
+              {
+                "jours": 30,
+                "taux": 66.67
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 6,
+            "periodes": [
+              {
+                "jours": 40,
+                "taux": 90
+              },
+              {
+                "jours": 40,
+                "taux": 66.67
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 10,
+            "periodes": [
+              {
+                "jours": 50,
+                "taux": 90
+              },
+              {
+                "jours": 50,
+                "taux": 66.67
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 15,
+            "periodes": [
+              {
+                "jours": 60,
+                "taux": 90
+              },
+              {
+                "jours": 60,
+                "taux": 66.67
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 20,
+            "periodes": [
+              {
+                "jours": 80,
+                "taux": 90
+              },
+              {
+                "jours": 80,
+                "taux": 66.67
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 25,
+            "periodes": [
+              {
+                "jours": 90,
+                "taux": 90
+              },
+              {
+                "jours": 90,
+                "taux": 66.67
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 30,
+            "periodes": [
+              {
+                "jours": 100,
+                "taux": 90
+              },
+              {
+                "jours": 100,
+                "taux": 66.67
+              }
+            ]
+          }
+        ],
+        "assiette": "brut",
+        "plafond_net": true,
+        "salaire_reference": "salaire brut de référence déclaré pour le calcul des IJSS, corrigé des augmentations conventionnelles",
+        "decompte": "12 derniers mois",
+        "citations": [
+          {
+            "sujet": "assiette",
+            "extrait": "Ils recevront, pendant 30 jours, 90 % de la rémunération brute définie à l'alinéa 10 du présent article",
+            "num": "4.9.1",
+            "article": "KALIARTI000027172420"
+          },
+          {
+            "sujet": "plafond",
+            "extrait": "Ces garanties ne doivent pas conduire à verser à l'intéressé un montant supérieur à la rémunération nette qu'il aurait effectivement perçue s'il avait continué à travailler.",
+            "num": "4.9.1",
+            "article": "KALIARTI000027172420"
+          },
+          {
+            "sujet": "reference",
+            "extrait": "La rémunération à prendre en considération est le salaire brut de référence déclaré pour le calcul des indemnités journalières servies par la sécurité sociale, corrigé en cas d'augmentation conventionnelle du salaire.",
+            "num": "4.9.1",
+            "article": "KALIARTI000027172420"
+          },
+          {
+            "sujet": "decompte",
+            "extrait": "il sera tenu compte, lors de chaque arrêt, des indemnités versées au cours des 12 derniers mois",
+            "num": "4.9.1",
+            "article": "KALIARTI000027172420"
+          }
+        ]
+      },
+      "notes": [
+        "AT et maladie professionnelle : indemnisation dès le 1er jour."
+      ]
+    },
+    {
+      "id": "maladie.cadres.2012",
+      "theme": "maladie",
+      "effet": {
+        "debut": "2012-07-29",
+        "condition": "Convention étendue par arrêté du 23 juillet 2012 (JO du 28 juillet 2012)."
+      },
+      "champ": {
+        "categories": [
+          "cadre"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-14",
+      "source": [
+        {
+          "texte": "KALITEXT000027172340",
+          "titre_texte": "Convention collective nationale des entreprises de propreté et services associés du 26 juillet 2011",
+          "article": "KALIARTI000027172420",
+          "num": "4.9.1",
+          "extension": "2012-07-28"
+        }
+      ],
+      "parametres": {
+        "origine": "toutes",
+        "carence_jours": 0,
+        "anciennete_min_mois": 12,
+        "periode_reference_mois": 12,
+        "deduction_ij": "brutes",
+        "paliers": [
+          {
+            "anciennete_min_annees": 1,
+            "periodes": [
+              {
+                "jours": 70,
+                "taux": 100
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 10,
+            "periodes": [
+              {
+                "jours": 90,
+                "taux": 100
+              }
+            ]
+          }
+        ],
+        "assiette": "non_precise",
+        "plafond_net": false,
+        "salaire_reference": "« maintien du salaire » (sans précision brut ou net)",
+        "decompte": "12 derniers mois",
+        "citations": [
+          {
+            "sujet": "reference",
+            "extrait": "1 à 10 ans d'ancienneté, maintien du salaire pendant 70 jours ; plus de 10 ans d'ancienneté, maintien du salaire pendant 90 jours",
+            "num": "4.9.1 (cadres)",
+            "article": "KALIARTI000027172420"
+          },
+          {
+            "sujet": "decompte",
+            "extrait": "en tenant compte lors de chaque arrêt des indemnités versées au cours des 12 derniers mois précédents",
+            "num": "4.9.1 (cadres)",
+            "article": "KALIARTI000027172420"
+          }
+        ]
+      },
+      "notes": [
+        "Dès le 1er jour ; « plus de 10 ans » lu comme « à partir de 10 ans ».",
+        "Cadres : le texte parle de « maintien du salaire » sans dire brut ou net. Le maintien légal (D1226-1) vise la rémunération brute."
+      ]
+    },
+    {
+      "id": "majorations.2026",
+      "theme": "majorations",
+      "effet": {
+        "debut": "2026-07-01",
+        "condition": "Article 4.7 modifié (jours fériés), en vigueur au 1er juillet 2026 (extension publiée au JO du 10 juin 2026)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000027172340",
+          "titre_texte": "Convention collective nationale des entreprises de propreté et services associés du 26 juillet 2011",
+          "article": "KALIARTI000027172413",
+          "num": "4.7",
+          "extension": "2026-06-10"
+        },
+        {
+          "texte": "KALITEXT000027172340",
+          "titre_texte": "Convention collective nationale des entreprises de propreté et services associés du 26 juillet 2011",
+          "article": "KALIARTI000027172495",
+          "num": "6.3",
+          "extension": "2012-07-28"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "heures_supplementaires",
+            "libelle": "8 premières heures",
+            "taux": 25,
+            "unite": "pourcent"
+          },
+          {
+            "type": "heures_supplementaires",
+            "libelle": "Au-delà",
+            "taux": 50,
+            "unite": "pourcent"
+          },
+          {
+            "type": "dimanche",
+            "libelle": "Dimanche prévu au planning ou au contrat",
+            "taux": 25,
+            "unite": "pourcent"
+          },
+          {
+            "type": "dimanche",
+            "libelle": "Dimanche exceptionnel",
+            "taux": 100,
+            "unite": "pourcent"
+          },
+          {
+            "type": "jour_ferie",
+            "libelle": "Jour férié prévu au planning (hors 1er janvier, 1er mai, 14 juillet, 25 décembre)",
+            "taux": 50,
+            "unite": "pourcent"
+          },
+          {
+            "type": "jour_ferie",
+            "libelle": "Jour férié exceptionnel, ou 1er janvier, 1er mai, 14 juillet, 25 décembre",
+            "taux": 100,
+            "unite": "pourcent"
+          },
+          {
+            "type": "nuit",
+            "libelle": "Nuit (21 h – 5 h, 21 h – 6 h pour les travailleurs de nuit), travaux réguliers",
+            "de_heure": 21,
+            "a_heure": 6,
+            "taux": 20,
+            "unite": "pourcent"
+          },
+          {
+            "type": "nuit",
+            "libelle": "Nuit, travaux occasionnels",
+            "de_heure": 21,
+            "a_heure": 6,
+            "taux": 100,
+            "unite": "pourcent"
+          }
+        ]
+      },
+      "notes": [
+        "Travailleurs de nuit : repos compensateur de 2 % des heures accomplies entre 21 h et 6 h (art. 6.3).",
+        "Contingent de 190 heures supplémentaires par an."
+      ]
+    },
+    {
+      "id": "primes.panier_nuit",
+      "theme": "primes",
+      "effet": {
+        "debut": "2012-07-28",
+        "condition": "Texte de base étendu ; version de l'article 6.3 issue de l'avenant n° 13 (arrêté du 17 février 2020)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-15",
+      "source": [
+        {
+          "texte": "KALITEXT000027172340",
+          "titre_texte": "Convention collective nationale des entreprises de propreté et services associés du 26 juillet 2011",
+          "article": "KALIARTI000041641808",
+          "num": "6.3.6",
+          "extension": "2020-02-17"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "panier",
+            "libelle": "Prime de panier de nuit : 2 fois le minimum garanti (8,78 € avec le MG à 4,39 € depuis le 1er décembre 2026)",
+            "montant": 8.78,
+            "assiette": "2 × minimum garanti",
+            "periodicite": "par_jour",
+            "versement": "Par vacation de nuit d'au moins 6 h 30"
+          }
+        ]
+      },
+      "notes": [
+        "Personnel de nuit effectuant au moins 6 h 30 au cours de la vacation ; pause de 20 minutes prise sur le temps de travail.",
+        "Montant indexé sur le minimum garanti : à recalculer à chaque revalorisation du MG (onglet « Code du travail »)."
+      ]
+    },
+    {
+      "id": "anciennete-absences",
+      "theme": "anciennete_absences",
+      "effet": {
+        "debut": "2026-11-24",
+        "condition": "Date de relecture de la règle sur Légifrance ; la date d’effet du texte n’a pas été relevée."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-11-24",
+      "source": [
+        {
+          "texte": "KALITEXT000027172340",
+          "titre_texte": "Texte de base : Convention collective nationale des entreprises de propreté et services associés du 26 juillet 2011",
+          "article": "KALIARTI000027172405",
+          "num": "4.2"
+        }
+      ],
+      "parametres": {
+        "pour": [
+          "indemnite_licenciement"
+        ],
+        "lignes": [
+          {
+            "absence": "toutes_suspensions",
+            "libelle": "Toutes les périodes de suspension du contrat",
+            "prise_en_compte": "totale",
+            "article": "art. 4.2"
+          }
+        ]
+      },
+      "notes": [
+        "Art. 4.2 : ancienneté calculée sans exclure les périodes de suspension du contrat : toutes les suspensions comptent. (Relu sur Légifrance le 24/11/2026.)",
+        "Repris de l’outil de calcul d’indemnités de rupture (V4.10), qui applique cette règle à l’ancienneté de l’indemnité. Les absences non citées suivent le Code du travail."
+      ]
+    }
+  ],
+  "sans_disposition": {
+    "primes": "Indemnité de transport : accord du 23 janvier 2002 (non relevé). Pas de 13e mois conventionnel."
+  }
+}

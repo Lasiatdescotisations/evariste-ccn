@@ -1,0 +1,662 @@
+{
+  "idcc": "1518",
+  "titre": "Convention collective nationale des métiers de l'éducation, de la culture, des loisirs et de l'animation agissant pour l'utilité sociale et environnementale, au service des territoires (ÉCLAT) du 28 juin 1988",
+  "titre_court": "Animation (ÉCLAT)",
+  "mots_cles": [
+    "animation",
+    "ÉCLAT",
+    "éducation populaire",
+    "centre social",
+    "MJC",
+    "centre de loisirs",
+    "périscolaire",
+    "association culturelle",
+    "animateur",
+    "loisirs"
+  ],
+  "kali": {
+    "cont": "KALICONT000005635177",
+    "kali_data": "3.539.0"
+  },
+  "classifications": [
+    {
+      "id": "grp",
+      "libelle": "Groupes A à I de la grille générale (annexe I, art. 1.5)",
+      "categorie": "tous",
+      "niveaux": [
+        {
+          "id": "a",
+          "libelle": "Groupe A (coefficient 257)",
+          "categorie": "employe",
+          "position": "A",
+          "coefficient": 257,
+          "alias_dsn": [
+            "\\bgroupe\\s*A\\b",
+            "^\\s*A\\s*$",
+            "\\bcoef\\w*\\.?\\s*257\\b"
+          ]
+        },
+        {
+          "id": "b",
+          "libelle": "Groupe B (coefficient 265)",
+          "categorie": "employe",
+          "position": "B",
+          "coefficient": 265,
+          "alias_dsn": [
+            "\\bgroupe\\s*B\\b",
+            "^\\s*B\\s*$",
+            "\\bcoef\\w*\\.?\\s*265\\b"
+          ]
+        },
+        {
+          "id": "c",
+          "libelle": "Groupe C (coefficient 285)",
+          "categorie": "agent_maitrise",
+          "position": "C",
+          "coefficient": 285,
+          "alias_dsn": [
+            "\\bgroupe\\s*C\\b",
+            "^\\s*C\\s*$",
+            "\\bcoef\\w*\\.?\\s*285\\b"
+          ]
+        },
+        {
+          "id": "d",
+          "libelle": "Groupe D (coefficient 305)",
+          "categorie": "agent_maitrise",
+          "position": "D",
+          "coefficient": 305,
+          "alias_dsn": [
+            "\\bgroupe\\s*D\\b",
+            "^\\s*D\\s*$",
+            "\\bcoef\\w*\\.?\\s*305\\b"
+          ]
+        },
+        {
+          "id": "e",
+          "libelle": "Groupe E (coefficient 325)",
+          "categorie": "agent_maitrise",
+          "position": "E",
+          "coefficient": 325,
+          "alias_dsn": [
+            "\\bgroupe\\s*E\\b",
+            "^\\s*E\\s*$",
+            "\\bcoef\\w*\\.?\\s*325\\b"
+          ]
+        },
+        {
+          "id": "f",
+          "libelle": "Groupe F (coefficient 350)",
+          "categorie": "agent_maitrise",
+          "position": "F",
+          "coefficient": 350,
+          "alias_dsn": [
+            "\\bgroupe\\s*F\\b",
+            "^\\s*F\\s*$",
+            "\\bcoef\\w*\\.?\\s*350\\b"
+          ]
+        },
+        {
+          "id": "g",
+          "libelle": "Groupe G (coefficient 375)",
+          "categorie": "cadre",
+          "position": "G",
+          "coefficient": 375,
+          "alias_dsn": [
+            "\\bgroupe\\s*G\\b",
+            "^\\s*G\\s*$",
+            "\\bcoef\\w*\\.?\\s*375\\b"
+          ]
+        },
+        {
+          "id": "h",
+          "libelle": "Groupe H (coefficient 400)",
+          "categorie": "cadre",
+          "position": "H",
+          "coefficient": 400,
+          "alias_dsn": [
+            "\\bgroupe\\s*H\\b",
+            "^\\s*H\\s*$",
+            "\\bcoef\\w*\\.?\\s*400\\b"
+          ]
+        },
+        {
+          "id": "i",
+          "libelle": "Groupe I (coefficient 450)",
+          "categorie": "cadre",
+          "position": "I",
+          "coefficient": 450,
+          "alias_dsn": [
+            "\\bgroupe\\s*I\\b",
+            "^\\s*I\\s*$",
+            "\\bcoef\\w*\\.?\\s*450\\b"
+          ]
+        }
+      ]
+    }
+  ],
+  "regles": [
+    {
+      "id": "minima.2026",
+      "theme": "minima",
+      "effet": {
+        "debut": "2026-01-01",
+        "condition": "1er janvier 2026 (avenant étendu, JO du 26 décembre 2025)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000005681230",
+          "titre_texte": "Annexe I - Classifications et salaires (avenant n° 46 du 2 juillet 1998)",
+          "article": "KALIARTI000005854531",
+          "num": "1.7.1",
+          "extension": "2025-12-26"
+        }
+      ],
+      "parametres": {
+        "unite": "mensuel",
+        "assiette": "Salaire conventionnel brut temps plein = 257 × V1 + (coefficient − 257) × V2 ; hors points d'ancienneté et primes.",
+        "valeurs": [
+          {
+            "niveau": "a",
+            "montant": 1858.11
+          },
+          {
+            "niveau": "b",
+            "montant": 1912.59
+          },
+          {
+            "niveau": "c",
+            "montant": 2048.79
+          },
+          {
+            "niveau": "d",
+            "montant": 2184.99
+          },
+          {
+            "niveau": "e",
+            "montant": 2321.19
+          },
+          {
+            "niveau": "f",
+            "montant": 2491.44
+          },
+          {
+            "niveau": "g",
+            "montant": 2661.69
+          },
+          {
+            "niveau": "h",
+            "montant": 2831.94
+          },
+          {
+            "niveau": "i",
+            "montant": 3172.44
+          }
+        ]
+      },
+      "notes": [
+        "V1 = 7,23 € ; V2 = 6,81 € (1er janvier 2026).",
+        "Groupe C : + 10 points si le poste comporte la coordination de quelques personnes.",
+        "Grille spécifique (animateurs techniciens et professeurs, niveaux 1 et 2, art. 1.4) non relevée."
+      ]
+    },
+    {
+      "id": "anciennete.2022",
+      "theme": "anciennete",
+      "effet": {
+        "debut": "2022-01-01",
+        "condition": "Annexe I révisée (avenant n° 182), système de rémunération en vigueur au 1er janvier 2022."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000005681230",
+          "titre_texte": "Annexe I - Classifications et salaires (avenant n° 46 du 2 juillet 1998)",
+          "article": "KALIARTI000005854531",
+          "num": "1.7.2",
+          "extension": "2025-12-26"
+        }
+      ],
+      "parametres": {
+        "base": "valeur_point",
+        "paliers": [
+          {
+            "annees": 1,
+            "taux": 2
+          },
+          {
+            "annees": 2,
+            "taux": 4
+          },
+          {
+            "annees": 3,
+            "taux": 6
+          },
+          {
+            "annees": 4,
+            "taux": 8
+          },
+          {
+            "annees": 5,
+            "taux": 10
+          },
+          {
+            "annees": 6,
+            "taux": 12
+          },
+          {
+            "annees": 7,
+            "taux": 14
+          },
+          {
+            "annees": 8,
+            "taux": 16
+          },
+          {
+            "annees": 9,
+            "taux": 18
+          },
+          {
+            "annees": 10,
+            "taux": 20
+          },
+          {
+            "annees": 11,
+            "taux": 22
+          },
+          {
+            "annees": 12,
+            "taux": 24
+          },
+          {
+            "annees": 13,
+            "taux": 26
+          },
+          {
+            "annees": 14,
+            "taux": 28
+          },
+          {
+            "annees": 15,
+            "taux": 30
+          },
+          {
+            "annees": 16,
+            "taux": 32
+          },
+          {
+            "annees": 17,
+            "taux": 34
+          },
+          {
+            "annees": 18,
+            "taux": 36
+          },
+          {
+            "annees": 19,
+            "taux": 38
+          },
+          {
+            "annees": 20,
+            "taux": 40
+          },
+          {
+            "annees": 21,
+            "taux": 42
+          },
+          {
+            "annees": 22,
+            "taux": 44
+          },
+          {
+            "annees": 23,
+            "taux": 46
+          },
+          {
+            "annees": 24,
+            "taux": 48
+          },
+          {
+            "annees": 25,
+            "taux": 50
+          },
+          {
+            "annees": 26,
+            "taux": 52
+          },
+          {
+            "annees": 27,
+            "taux": 54
+          },
+          {
+            "annees": 28,
+            "taux": 56
+          },
+          {
+            "annees": 29,
+            "taux": 58
+          },
+          {
+            "annees": 30,
+            "taux": 60
+          },
+          {
+            "annees": 31,
+            "taux": 62
+          },
+          {
+            "annees": 32,
+            "taux": 64
+          },
+          {
+            "annees": 33,
+            "taux": 66
+          },
+          {
+            "annees": 34,
+            "taux": 68
+          },
+          {
+            "annees": 35,
+            "taux": 70
+          },
+          {
+            "annees": 36,
+            "taux": 72
+          },
+          {
+            "annees": 37,
+            "taux": 74
+          },
+          {
+            "annees": 38,
+            "taux": 76
+          },
+          {
+            "annees": 39,
+            "taux": 78
+          },
+          {
+            "annees": 40,
+            "taux": 80
+          }
+        ],
+        "incluse_dans_minimum": false,
+        "formule": "2 points V1 après chaque période de 12 mois de travail effectif (ou assimilé), soit 14,46 € par tranche en 2026 ; proratisés à temps partiel."
+      },
+      "notes": [
+        "Paliers affichés jusqu'à 40 ans, sans plafond dans le texte.",
+        "Reconstitution de carrière à l'embauche : 2 points par année d'ancienneté de branche, 40 points au plus (art. 1.7.5)."
+      ]
+    },
+    {
+      "id": "essai.2022",
+      "theme": "periode_essai",
+      "effet": {
+        "debut": "2022-01-01",
+        "condition": "Article 4.4 révisé (avenant du 14 juin 2021), étendu (JO du 11 février 2022), en vigueur au 1er janvier 2022."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000005681198",
+          "titre_texte": "Convention collective nationale des métiers de l'éducation, de la culture, des loisirs et de l'animation agissant pour l'utilité sociale et environnementale, au service des territoires (ÉCLAT) du 28 juin 1988",
+          "article": "KALIARTI000018072833",
+          "num": "4.4",
+          "extension": "2022-02-11"
+        }
+      ],
+      "parametres": {
+        "conclu_le": "2021-06-14",
+        "lignes": [
+          {
+            "categories": [
+              "employe",
+              "ouvrier"
+            ],
+            "duree": 1,
+            "unite": "mois"
+          },
+          {
+            "categories": [
+              "agent_maitrise",
+              "technicien"
+            ],
+            "duree": 2,
+            "unite": "mois"
+          },
+          {
+            "categories": [
+              "cadre"
+            ],
+            "duree": 3,
+            "unite": "mois"
+          }
+        ]
+      },
+      "notes": [
+        "Animateurs techniciens et professeurs : 2 mois.",
+        "Renouvellement exceptionnel, motivé et écrit (durée non fixée)."
+      ]
+    },
+    {
+      "id": "preavis.2022",
+      "theme": "preavis",
+      "effet": {
+        "debut": "2022-01-01",
+        "condition": "Article 4.4 révisé (avenant du 14 juin 2021), étendu (JO du 11 février 2022), en vigueur au 1er janvier 2022."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000005681198",
+          "titre_texte": "Convention collective nationale des métiers de l'éducation, de la culture, des loisirs et de l'animation agissant pour l'utilité sociale et environnementale, au service des territoires (ÉCLAT) du 28 juin 1988",
+          "article": "KALIARTI000018072833",
+          "num": "4.4",
+          "extension": "2022-02-11"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "motif": "tous",
+            "categories": [
+              "employe",
+              "ouvrier"
+            ],
+            "duree": 1,
+            "unite": "mois"
+          },
+          {
+            "motif": "tous",
+            "categories": [
+              "agent_maitrise",
+              "technicien"
+            ],
+            "duree": 2,
+            "unite": "mois"
+          },
+          {
+            "motif": "tous",
+            "categories": [
+              "cadre"
+            ],
+            "duree": 3,
+            "unite": "mois"
+          },
+          {
+            "motif": "licenciement",
+            "categories": [
+              "employe",
+              "ouvrier"
+            ],
+            "anciennete_min_annees": 2,
+            "duree": 2,
+            "unite": "mois"
+          }
+        ]
+      },
+      "notes": [
+        "Délai-congé égal à la durée de la période d'essai ; 2 mois minimum en cas de licenciement après 2 ans."
+      ]
+    },
+    {
+      "id": "maladie.2022",
+      "theme": "maladie",
+      "effet": {
+        "debut": "2022-01-01",
+        "condition": "Article 4.4 révisé (avenant du 14 juin 2021), étendu (JO du 11 février 2022), en vigueur au 1er janvier 2022."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-14",
+      "source": [
+        {
+          "texte": "KALITEXT000005681198",
+          "titre_texte": "Convention collective nationale des métiers de l'éducation, de la culture, des loisirs et de l'animation agissant pour l'utilité sociale et environnementale, au service des territoires (ÉCLAT) du 28 juin 1988",
+          "article": "KALIARTI000018072833",
+          "num": "4.4",
+          "extension": "2022-02-11"
+        }
+      ],
+      "parametres": {
+        "origine": "non_professionnelle",
+        "carence_jours": 3,
+        "anciennete_min_mois": 6,
+        "deduction_ij": "nettes",
+        "paliers": [
+          {
+            "anciennete_min_annees": 0.5,
+            "periodes": [
+              {
+                "jours": 87,
+                "taux": 100
+              }
+            ]
+          }
+        ],
+        "assiette": "net",
+        "plafond_net": true,
+        "salaire_reference": "salaire net, avantages en nature exclus",
+        "decompte": "période débutant 12 mois avant le 1er jour de l'arrêt et finissant à la fin du mois précédant la paie (90 jours au plus)",
+        "citations": [
+          {
+            "sujet": "assiette",
+            "extrait": "bénéficie du maintien de son salaire net (avantage en nature exclus) du 4e au 90e jour d'arrêt maladie",
+            "num": "4.4",
+            "article": "KALIARTI000018072833"
+          },
+          {
+            "sujet": "decompte",
+            "extrait": "il est tenu compte des indemnités déjà perçues par le salarié au cours de la période débutant 12 mois avant le 1er jour de l'arrêt maladie et se terminant à la fin du mois précédant la période de paie",
+            "num": "4.4",
+            "article": "KALIARTI000018072833"
+          }
+        ]
+      },
+      "notes": [
+        "Du 4e au 90e jour ; dès le 1er jour si le salarié a plus de 50 ans, en cas d'hospitalisation, d'arrêt de plus de 15 jours, ou pour le premier arrêt de moins de 15 jours de l'année (moins de 5 ans d'ancienneté).",
+        "Une révision non étendue (avenant n° 212 du 18 juin 2026) étend ce maintien à toutes les structures du champ au 1er janvier 2027 : à surveiller."
+      ]
+    },
+    {
+      "id": "maladie.at.2022",
+      "theme": "maladie",
+      "effet": {
+        "debut": "2022-01-01",
+        "condition": "Article 4.4 révisé (avenant du 14 juin 2021), étendu (JO du 11 février 2022), en vigueur au 1er janvier 2022."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-14",
+      "source": [
+        {
+          "texte": "KALITEXT000005681198",
+          "titre_texte": "Convention collective nationale des métiers de l'éducation, de la culture, des loisirs et de l'animation agissant pour l'utilité sociale et environnementale, au service des territoires (ÉCLAT) du 28 juin 1988",
+          "article": "KALIARTI000018072833",
+          "num": "4.4",
+          "extension": "2022-02-11"
+        }
+      ],
+      "parametres": {
+        "origine": "professionnelle",
+        "carence_jours": 0,
+        "anciennete_min_mois": 0,
+        "deduction_ij": "nettes",
+        "paliers": [
+          {
+            "anciennete_min_annees": 0,
+            "periodes": [
+              {
+                "jours": 180,
+                "taux": 100
+              }
+            ]
+          }
+        ],
+        "assiette": "net",
+        "plafond_net": true,
+        "salaire_reference": "salaire net, avantages en nature exclus",
+        "decompte": "période débutant 12 mois avant le 1er jour de l'arrêt et finissant à la fin du mois précédant la paie (90 jours au plus)",
+        "citations": [
+          {
+            "sujet": "assiette",
+            "extrait": "bénéficie du maintien de son salaire net (avantage en nature exclus) du 4e au 90e jour d'arrêt maladie",
+            "num": "4.4",
+            "article": "KALIARTI000018072833"
+          },
+          {
+            "sujet": "decompte",
+            "extrait": "il est tenu compte des indemnités déjà perçues par le salarié au cours de la période débutant 12 mois avant le 1er jour de l'arrêt maladie et se terminant à la fin du mois précédant la période de paie",
+            "num": "4.4",
+            "article": "KALIARTI000018072833"
+          }
+        ]
+      },
+      "notes": [
+        "AT, trajet, maladie professionnelle : sans condition d'ancienneté, 6 mois d'indemnisation."
+      ]
+    },
+    {
+      "id": "anciennete-absences",
+      "theme": "anciennete_absences",
+      "effet": {
+        "debut": "2026-11-24",
+        "condition": "Date de relecture de la règle sur Légifrance ; la date d’effet du texte n’a pas été relevée."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-11-24",
+      "source": [
+        {
+          "texte": "KALITEXT000005681198",
+          "titre_texte": "Texte de base : Convention collective nationale des métiers de l'éducation, de la culture, des loisirs et de l'animation agissant pour l'utilité sociale et environnementale, au service des territoires (ÉCLAT) du 28 juin 1988. Étendue par arrêté du 10 janvier 1989 JORF 13 janvier 1989",
+          "article": "KALIARTI000027717742",
+          "num": "6.3.4"
+        }
+      ],
+      "parametres": {
+        "pour": [
+          "indemnite_licenciement"
+        ],
+        "lignes": [
+          {
+            "absence": "conge_parental_temps_plein",
+            "prise_en_compte": "totale",
+            "article": "art. 6.3.4"
+          }
+        ]
+      },
+      "notes": [
+        "Art. 6.3.4 : le congé parental d'éducation est intégralement pris en compte. Rien sur la maladie. Les autres absences suivent le Code du travail. (Relu sur Légifrance le 24/11/2026.)",
+        "Repris de l’outil de calcul d’indemnités de rupture (V4.10), qui applique cette règle à l’ancienneté de l’indemnité. Les absences non citées suivent le Code du travail."
+      ]
+    }
+  ],
+  "sans_disposition": {
+    "majorations": "Travail exceptionnel (dimanche, jours fériés, nuit) : voir art. 5.4, non chiffré ici.",
+    "primes": "Primes de coupure et de maîtrise professionnelle (art. 1.7.3) non chiffrées ici."
+  }
+}

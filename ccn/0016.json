@@ -1,0 +1,2753 @@
+{
+  "idcc": "0016",
+  "titre": "Convention collective nationale des transports routiers et activités auxiliaires du transport du 21 décembre 1950",
+  "titre_court": "Transports routiers",
+  "mots_cles": [
+    "transports routiers",
+    "TRM",
+    "TRV",
+    "transport de marchandises",
+    "transport de voyageurs",
+    "logistique",
+    "déménagement",
+    "ambulances",
+    "chauffeur",
+    "routier"
+  ],
+  "kali": {
+    "cont": "KALICONT000005635624",
+    "kali_data": "3.539.0"
+  },
+  "classifications": [
+    {
+      "id": "ouv",
+      "libelle": "Ouvriers (annexe I) : coefficients 110 à 155",
+      "categorie": "ouvrier",
+      "niveaux": [
+        {
+          "id": "o-110",
+          "libelle": "Ouvrier, coefficient 110",
+          "categorie": "ouvrier",
+          "coefficient": 110,
+          "alias_dsn": [
+            "\\b110\\b"
+          ]
+        },
+        {
+          "id": "o-115",
+          "libelle": "Ouvrier, coefficient 115",
+          "categorie": "ouvrier",
+          "coefficient": 115,
+          "alias_dsn": [
+            "\\b115\\b"
+          ]
+        },
+        {
+          "id": "o-118",
+          "libelle": "Ouvrier, coefficient 118",
+          "categorie": "ouvrier",
+          "coefficient": 118,
+          "alias_dsn": [
+            "\\b118\\b"
+          ]
+        },
+        {
+          "id": "o-120",
+          "libelle": "Ouvrier, coefficient 120",
+          "categorie": "ouvrier",
+          "coefficient": 120,
+          "alias_dsn": [
+            "\\b120\\b"
+          ]
+        },
+        {
+          "id": "o-123",
+          "libelle": "Ouvrier, coefficient 123",
+          "categorie": "ouvrier",
+          "coefficient": 123,
+          "alias_dsn": [
+            "\\b123\\b"
+          ]
+        },
+        {
+          "id": "o-128",
+          "libelle": "Ouvrier, coefficient 128",
+          "categorie": "ouvrier",
+          "coefficient": 128,
+          "alias_dsn": [
+            "\\b128\\b"
+          ]
+        },
+        {
+          "id": "o-131",
+          "libelle": "Ouvrier, coefficient 131",
+          "categorie": "ouvrier",
+          "coefficient": 131,
+          "alias_dsn": [
+            "\\b131\\b"
+          ]
+        },
+        {
+          "id": "o-136",
+          "libelle": "Ouvrier, coefficient 136",
+          "categorie": "ouvrier",
+          "coefficient": 136,
+          "alias_dsn": [
+            "\\b136\\b"
+          ]
+        },
+        {
+          "id": "o-137",
+          "libelle": "Ouvrier, coefficient 137",
+          "categorie": "ouvrier",
+          "coefficient": 137,
+          "alias_dsn": [
+            "\\b137\\b"
+          ]
+        },
+        {
+          "id": "o-138",
+          "libelle": "Ouvrier, coefficient 138",
+          "categorie": "ouvrier",
+          "coefficient": 138,
+          "alias_dsn": [
+            "\\b138\\b"
+          ]
+        },
+        {
+          "id": "o-140",
+          "libelle": "Ouvrier, coefficient 140",
+          "categorie": "ouvrier",
+          "coefficient": 140,
+          "alias_dsn": [
+            "\\b140\\b"
+          ]
+        },
+        {
+          "id": "o-142",
+          "libelle": "Ouvrier, coefficient 142",
+          "categorie": "ouvrier",
+          "coefficient": 142,
+          "alias_dsn": [
+            "\\b142\\b"
+          ]
+        },
+        {
+          "id": "o-145",
+          "libelle": "Ouvrier, coefficient 145",
+          "categorie": "ouvrier",
+          "coefficient": 145,
+          "alias_dsn": [
+            "\\b145\\b"
+          ]
+        },
+        {
+          "id": "o-150",
+          "libelle": "Ouvrier, coefficient 150",
+          "categorie": "ouvrier",
+          "coefficient": 150,
+          "alias_dsn": [
+            "\\b150\\b"
+          ]
+        },
+        {
+          "id": "o-155",
+          "libelle": "Ouvrier, coefficient 155",
+          "categorie": "ouvrier",
+          "coefficient": 155,
+          "alias_dsn": [
+            "\\b155\\b"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "emp",
+      "libelle": "Employés (annexe II) : coefficients 105 à 148,5",
+      "categorie": "employe",
+      "niveaux": [
+        {
+          "id": "e-105",
+          "libelle": "Employé, coefficient 105",
+          "categorie": "employe",
+          "coefficient": 105,
+          "alias_dsn": [
+            "\\b105\\b"
+          ]
+        },
+        {
+          "id": "e-110",
+          "libelle": "Employé, coefficient 110",
+          "categorie": "employe",
+          "coefficient": 110,
+          "alias_dsn": [
+            "\\b110\\b"
+          ]
+        },
+        {
+          "id": "e-115",
+          "libelle": "Employé, coefficient 115",
+          "categorie": "employe",
+          "coefficient": 115,
+          "alias_dsn": [
+            "\\b115\\b"
+          ]
+        },
+        {
+          "id": "e-120",
+          "libelle": "Employé, coefficient 120",
+          "categorie": "employe",
+          "coefficient": 120,
+          "alias_dsn": [
+            "\\b120\\b"
+          ]
+        },
+        {
+          "id": "e-125",
+          "libelle": "Employé, coefficient 125",
+          "categorie": "employe",
+          "coefficient": 125,
+          "alias_dsn": [
+            "\\b125\\b"
+          ]
+        },
+        {
+          "id": "e-132_5",
+          "libelle": "Employé, coefficient 132,5",
+          "categorie": "employe",
+          "coefficient": 132.5,
+          "alias_dsn": [
+            "\\b132[,.]5\\b"
+          ]
+        },
+        {
+          "id": "e-140",
+          "libelle": "Employé, coefficient 140",
+          "categorie": "employe",
+          "coefficient": 140,
+          "alias_dsn": [
+            "\\b140\\b"
+          ]
+        },
+        {
+          "id": "e-148_5",
+          "libelle": "Employé, coefficient 148,5",
+          "categorie": "employe",
+          "coefficient": 148.5,
+          "alias_dsn": [
+            "\\b148[,.]5\\b"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tam",
+      "libelle": "Techniciens et agents de maîtrise (annexe III) : groupes 1 à 8",
+      "categorie": "agent_maitrise",
+      "niveaux": [
+        {
+          "id": "t-150",
+          "libelle": "TAM, coefficient 150 (groupe 1)",
+          "categorie": "agent_maitrise",
+          "coefficient": 150,
+          "alias_dsn": [
+            "\\b150\\b"
+          ]
+        },
+        {
+          "id": "t-157_5",
+          "libelle": "TAM, coefficient 157,5 (groupe 2)",
+          "categorie": "agent_maitrise",
+          "coefficient": 157.5,
+          "alias_dsn": [
+            "\\b157[,.]5\\b"
+          ]
+        },
+        {
+          "id": "t-165",
+          "libelle": "TAM, coefficient 165 (groupe 3)",
+          "categorie": "agent_maitrise",
+          "coefficient": 165,
+          "alias_dsn": [
+            "\\b165\\b"
+          ]
+        },
+        {
+          "id": "t-175",
+          "libelle": "TAM, coefficient 175 (groupe 4)",
+          "categorie": "agent_maitrise",
+          "coefficient": 175,
+          "alias_dsn": [
+            "\\b175\\b"
+          ]
+        },
+        {
+          "id": "t-185",
+          "libelle": "TAM, coefficient 185 (groupe 5)",
+          "categorie": "agent_maitrise",
+          "coefficient": 185,
+          "alias_dsn": [
+            "\\b185\\b"
+          ]
+        },
+        {
+          "id": "t-200",
+          "libelle": "TAM, coefficient 200 (groupe 6)",
+          "categorie": "agent_maitrise",
+          "coefficient": 200,
+          "alias_dsn": [
+            "\\b200\\b"
+          ]
+        },
+        {
+          "id": "t-215",
+          "libelle": "TAM, coefficient 215 (groupe 7)",
+          "categorie": "agent_maitrise",
+          "coefficient": 215,
+          "alias_dsn": [
+            "\\b215\\b"
+          ]
+        },
+        {
+          "id": "t-225",
+          "libelle": "TAM, coefficient 225 (groupe 8)",
+          "categorie": "agent_maitrise",
+          "coefficient": 225,
+          "alias_dsn": [
+            "\\b225\\b"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cad",
+      "libelle": "Ingénieurs et cadres (annexe IV) : groupes 1 à 6",
+      "categorie": "cadre",
+      "niveaux": [
+        {
+          "id": "c-100",
+          "libelle": "Cadre, coefficient 100 (groupe 1)",
+          "categorie": "cadre",
+          "coefficient": 100,
+          "alias_dsn": [
+            "\\b100\\b"
+          ]
+        },
+        {
+          "id": "c-106_5",
+          "libelle": "Cadre, coefficient 106,5 (groupe 2)",
+          "categorie": "cadre",
+          "coefficient": 106.5,
+          "alias_dsn": [
+            "\\b106[,.]5\\b"
+          ]
+        },
+        {
+          "id": "c-113",
+          "libelle": "Cadre, coefficient 113 (groupe 3)",
+          "categorie": "cadre",
+          "coefficient": 113,
+          "alias_dsn": [
+            "\\b113\\b"
+          ]
+        },
+        {
+          "id": "c-119",
+          "libelle": "Cadre, coefficient 119 (groupe 4)",
+          "categorie": "cadre",
+          "coefficient": 119,
+          "alias_dsn": [
+            "\\b119\\b"
+          ]
+        },
+        {
+          "id": "c-132",
+          "libelle": "Cadre, coefficient 132 (groupe 5)",
+          "categorie": "cadre",
+          "coefficient": 132,
+          "alias_dsn": [
+            "\\b132\\b"
+          ]
+        },
+        {
+          "id": "c-145",
+          "libelle": "Cadre, coefficient 145 (groupe 6)",
+          "categorie": "cadre",
+          "coefficient": 145,
+          "alias_dsn": [
+            "\\b145\\b"
+          ]
+        }
+      ]
+    }
+  ],
+  "regles": [
+    {
+      "id": "minima.ouv.trm.2023",
+      "theme": "minima",
+      "effet": {
+        "debut": "2023-12-23",
+        "condition": "Accord applicable au 1er décembre 2023 ; toutes entreprises : lendemain de la publication de l'arrêté d'extension (JO du 22 décembre 2023). Dernière grille TRM présente dans KALI au 13/12/2026."
+      },
+      "champ": {
+        "grille": "ouv",
+        "activite": "Transport routier de marchandises et activités auxiliaires"
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000049067154",
+          "titre_texte": "Accord du 11 octobre 2023 relatif à la revalorisation des rémunérations (TRM)",
+          "article": "KALIARTI000049067165",
+          "num": "Annexe",
+          "extension": "2023-12-22"
+        }
+      ],
+      "parametres": {
+        "unite": "horaire",
+        "valeurs": [
+          {
+            "niveau": "o-110",
+            "montant": 12.09
+          },
+          {
+            "niveau": "o-115",
+            "montant": 12.09
+          },
+          {
+            "niveau": "o-118",
+            "montant": 12.09
+          },
+          {
+            "niveau": "o-120",
+            "montant": 12.09
+          },
+          {
+            "niveau": "o-128",
+            "montant": 12.12
+          },
+          {
+            "niveau": "o-138",
+            "montant": 12.14
+          },
+          {
+            "niveau": "o-150",
+            "montant": 12.43
+          }
+        ]
+      },
+      "notes": [
+        "Taux horaire à l'embauche, ouvriers roulants et sédentaires. Coefficients M (marchandises)."
+      ]
+    },
+    {
+      "id": "minima.emp.trm.2023",
+      "theme": "minima",
+      "effet": {
+        "debut": "2023-12-23",
+        "condition": "Accord applicable au 1er décembre 2023 ; toutes entreprises : lendemain de la publication de l'arrêté d'extension (JO du 22 décembre 2023). Dernière grille TRM présente dans KALI au 13/12/2026."
+      },
+      "champ": {
+        "grille": "emp",
+        "activite": "Transport routier de marchandises et activités auxiliaires"
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000049067154",
+          "titre_texte": "Accord du 11 octobre 2023 relatif à la revalorisation des rémunérations (TRM)",
+          "article": "KALIARTI000049067165",
+          "num": "Annexe",
+          "extension": "2023-12-22"
+        }
+      ],
+      "parametres": {
+        "unite": "horaire",
+        "valeurs": [
+          {
+            "niveau": "e-105",
+            "montant": 12.09
+          },
+          {
+            "niveau": "e-110",
+            "montant": 12.09
+          },
+          {
+            "niveau": "e-115",
+            "montant": 12.09
+          },
+          {
+            "niveau": "e-120",
+            "montant": 12.09
+          },
+          {
+            "niveau": "e-125",
+            "montant": 12.1
+          },
+          {
+            "niveau": "e-132_5",
+            "montant": 12.12
+          },
+          {
+            "niveau": "e-140",
+            "montant": 12.15
+          },
+          {
+            "niveau": "e-148_5",
+            "montant": 12.43
+          }
+        ]
+      },
+      "notes": [
+        "Taux horaire à l'embauche."
+      ]
+    },
+    {
+      "id": "minima.tam.trm.2023",
+      "theme": "minima",
+      "effet": {
+        "debut": "2023-12-23",
+        "condition": "Accord applicable au 1er décembre 2023 ; toutes entreprises : lendemain de la publication de l'arrêté d'extension (JO du 22 décembre 2023). Dernière grille TRM présente dans KALI au 13/12/2026."
+      },
+      "champ": {
+        "grille": "tam",
+        "activite": "Transport routier de marchandises et activités auxiliaires"
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000049067154",
+          "titre_texte": "Accord du 11 octobre 2023 relatif à la revalorisation des rémunérations (TRM)",
+          "article": "KALIARTI000049067165",
+          "num": "Annexe",
+          "extension": "2023-12-22"
+        }
+      ],
+      "parametres": {
+        "unite": "horaire",
+        "valeurs": [
+          {
+            "niveau": "t-150",
+            "montant": 12.6
+          },
+          {
+            "niveau": "t-157_5",
+            "montant": 12.73
+          },
+          {
+            "niveau": "t-165",
+            "montant": 13.34
+          },
+          {
+            "niveau": "t-175",
+            "montant": 14.17
+          },
+          {
+            "niveau": "t-185",
+            "montant": 14.94
+          },
+          {
+            "niveau": "t-200",
+            "montant": 16.17
+          },
+          {
+            "niveau": "t-215",
+            "montant": 17.37
+          },
+          {
+            "niveau": "t-225",
+            "montant": 18.21
+          }
+        ]
+      },
+      "notes": [
+        "Taux horaire à l'embauche."
+      ]
+    },
+    {
+      "id": "minima.cad.trm.2023",
+      "theme": "minima",
+      "effet": {
+        "debut": "2023-12-23",
+        "condition": "Accord applicable au 1er décembre 2023 ; toutes entreprises : lendemain de la publication de l'arrêté d'extension (JO du 22 décembre 2023). Dernière grille TRM présente dans KALI au 13/12/2026."
+      },
+      "champ": {
+        "grille": "cad",
+        "activite": "Transport routier de marchandises et activités auxiliaires"
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000049067154",
+          "titre_texte": "Accord du 11 octobre 2023 relatif à la revalorisation des rémunérations (TRM)",
+          "article": "KALIARTI000049067165",
+          "num": "Annexe",
+          "extension": "2023-12-22"
+        }
+      ],
+      "parametres": {
+        "unite": "annuel",
+        "valeurs": [
+          {
+            "niveau": "c-100",
+            "montant": 34957.27
+          },
+          {
+            "niveau": "c-106_5",
+            "montant": 37226.07
+          },
+          {
+            "niveau": "c-113",
+            "montant": 39495.36
+          },
+          {
+            "niveau": "c-119",
+            "montant": 41588.71
+          },
+          {
+            "niveau": "c-132",
+            "montant": 46126.6
+          },
+          {
+            "niveau": "c-145",
+            "montant": 50664.72
+          }
+        ],
+        "assiette": "Rémunération annuelle garantie (jusqu'à 5 ans d'ancienneté dans le groupe), pour 151,67 h par mois."
+      },
+      "notes": [
+        "Majoration de 10 % en région parisienne (art. 5 § 2 de l'annexe IV)."
+      ]
+    },
+    {
+      "id": "minima.ouv.trv.2026",
+      "theme": "minima",
+      "effet": {
+        "debut": "2026-04-11",
+        "condition": "Avenants du 27 novembre 2025 applicables au 1er janvier 2026 ; toutes entreprises : lendemain de la publication de l'arrêté d'extension (JO du 10 avril 2026)."
+      },
+      "champ": {
+        "grille": "ouv",
+        "activite": "Transport routier de voyageurs"
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000053914012",
+          "titre_texte": "Avenant n° 120 du 27 novembre 2025 (ouvriers, voyageurs)",
+          "article": "KALIARTI000053914022",
+          "num": "Annexe",
+          "extension": "2026-04-10"
+        }
+      ],
+      "parametres": {
+        "unite": "horaire",
+        "valeurs": [
+          {
+            "niveau": "o-110",
+            "montant": 12.427
+          },
+          {
+            "niveau": "o-115",
+            "montant": 12.427
+          },
+          {
+            "niveau": "o-120",
+            "montant": 12.427
+          },
+          {
+            "niveau": "o-123",
+            "montant": 12.427
+          },
+          {
+            "niveau": "o-128",
+            "montant": 12.427
+          },
+          {
+            "niveau": "o-131",
+            "montant": 12.6159
+          },
+          {
+            "niveau": "o-136",
+            "montant": 12.7241
+          },
+          {
+            "niveau": "o-137",
+            "montant": 12.7647
+          },
+          {
+            "niveau": "o-138",
+            "montant": 13.1197
+          },
+          {
+            "niveau": "o-140",
+            "montant": 13.2156
+          },
+          {
+            "niveau": "o-142",
+            "montant": 13.3478
+          },
+          {
+            "niveau": "o-145",
+            "montant": 13.489
+          },
+          {
+            "niveau": "o-150",
+            "montant": 13.8167
+          },
+          {
+            "niveau": "o-155",
+            "montant": 14.5091
+          }
+        ]
+      },
+      "notes": [
+        "Taux horaire à l'embauche. Coefficients V (voyageurs). Majoration de 3 % pour la qualification de mécanicien ou d'encaisseur."
+      ]
+    },
+    {
+      "id": "minima.emp.trv.2026",
+      "theme": "minima",
+      "effet": {
+        "debut": "2026-04-11",
+        "condition": "Avenants du 27 novembre 2025 applicables au 1er janvier 2026 ; toutes entreprises : lendemain de la publication de l'arrêté d'extension (JO du 10 avril 2026)."
+      },
+      "champ": {
+        "grille": "emp",
+        "activite": "Transport routier de voyageurs"
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000053914023",
+          "titre_texte": "Avenant n° 102 du 27 novembre 2025 (employés, voyageurs)",
+          "article": "KALIARTI000053914034",
+          "num": "Annexe",
+          "extension": "2026-04-10"
+        }
+      ],
+      "parametres": {
+        "unite": "horaire",
+        "valeurs": [
+          {
+            "niveau": "e-105",
+            "montant": 12.6622
+          },
+          {
+            "niveau": "e-110",
+            "montant": 12.6622
+          },
+          {
+            "niveau": "e-115",
+            "montant": 12.6658
+          },
+          {
+            "niveau": "e-120",
+            "montant": 12.6676
+          },
+          {
+            "niveau": "e-125",
+            "montant": 12.6689
+          },
+          {
+            "niveau": "e-132_5",
+            "montant": 12.7903
+          },
+          {
+            "niveau": "e-140",
+            "montant": 12.9055
+          },
+          {
+            "niveau": "e-148_5",
+            "montant": 13.6923
+          }
+        ]
+      },
+      "notes": [
+        "Taux horaire à l'embauche."
+      ]
+    },
+    {
+      "id": "minima.tam.trv.2026",
+      "theme": "minima",
+      "effet": {
+        "debut": "2026-04-11",
+        "condition": "Avenants du 27 novembre 2025 applicables au 1er janvier 2026 ; toutes entreprises : lendemain de la publication de l'arrêté d'extension (JO du 10 avril 2026)."
+      },
+      "champ": {
+        "grille": "tam",
+        "activite": "Transport routier de voyageurs"
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000053914046",
+          "titre_texte": "Avenant n° 100 du 27 novembre 2025 (TAM, voyageurs)",
+          "article": "KALIARTI000053914057",
+          "num": "Annexe",
+          "extension": "2026-04-10"
+        }
+      ],
+      "parametres": {
+        "unite": "horaire",
+        "valeurs": [
+          {
+            "niveau": "t-150",
+            "montant": 13.8338
+          },
+          {
+            "niveau": "t-157_5",
+            "montant": 14.5219
+          },
+          {
+            "niveau": "t-165",
+            "montant": 15.2186
+          },
+          {
+            "niveau": "t-175",
+            "montant": 16.1469
+          },
+          {
+            "niveau": "t-185",
+            "montant": 17.055
+          },
+          {
+            "niveau": "t-200",
+            "montant": 18.4367
+          },
+          {
+            "niveau": "t-215",
+            "montant": 19.8183
+          },
+          {
+            "niveau": "t-225",
+            "montant": 20.7463
+          }
+        ]
+      },
+      "notes": [
+        "Taux horaire à l'embauche."
+      ]
+    },
+    {
+      "id": "minima.cad.trv.2026",
+      "theme": "minima",
+      "effet": {
+        "debut": "2026-04-11",
+        "condition": "Avenants du 27 novembre 2025 applicables au 1er janvier 2026 ; toutes entreprises : lendemain de la publication de l'arrêté d'extension (JO du 10 avril 2026)."
+      },
+      "champ": {
+        "grille": "cad",
+        "activite": "Transport routier de voyageurs"
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000053914035",
+          "titre_texte": "Avenant n° 93 du 27 novembre 2025 (ingénieurs et cadres, voyageurs)",
+          "article": "KALIARTI000053914045",
+          "num": "Annexe",
+          "extension": "2026-04-10"
+        }
+      ],
+      "parametres": {
+        "unite": "annuel",
+        "valeurs": [
+          {
+            "niveau": "c-100",
+            "montant": 38884.61
+          },
+          {
+            "niveau": "c-106_5",
+            "montant": 41412.53
+          },
+          {
+            "niveau": "c-113",
+            "montant": 43939.44
+          },
+          {
+            "niveau": "c-119",
+            "montant": 46271.81
+          },
+          {
+            "niveau": "c-132",
+            "montant": 51327.09
+          },
+          {
+            "niveau": "c-145",
+            "montant": 56382.1
+          }
+        ],
+        "assiette": "Rémunération annuelle garantie (jusqu'à 5 ans d'ancienneté dans le groupe), pour 151,67 h par mois."
+      }
+    },
+    {
+      "id": "anciennete.ouv.trm.2023",
+      "theme": "anciennete",
+      "effet": {
+        "debut": "2023-12-23",
+        "condition": "Accord applicable au 1er décembre 2023 ; toutes entreprises : lendemain de la publication de l'arrêté d'extension (JO du 22 décembre 2023). Dernière grille TRM présente dans KALI au 13/12/2026."
+      },
+      "champ": {
+        "categories": [
+          "ouvrier"
+        ],
+        "activite": "Transport routier de marchandises et activités auxiliaires"
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000049067154",
+          "titre_texte": "Accord du 11 octobre 2023 relatif à la revalorisation des rémunérations (TRM)",
+          "article": "KALIARTI000049067165",
+          "num": "Annexe",
+          "extension": "2023-12-22"
+        }
+      ],
+      "parametres": {
+        "base": "minimum_conventionnel",
+        "incluse_dans_minimum": true,
+        "paliers": [
+          {
+            "annees": 2,
+            "taux": 2
+          },
+          {
+            "annees": 5,
+            "taux": 4
+          },
+          {
+            "annees": 10,
+            "taux": 6
+          },
+          {
+            "annees": 15,
+            "taux": 8
+          }
+        ],
+        "formule": "Le minimum à l'embauche est majoré du taux selon l'ancienneté : c'est un minimum garanti, pas une prime séparée."
+      }
+    },
+    {
+      "id": "anciennete.emp_tam.trm.2023",
+      "theme": "anciennete",
+      "effet": {
+        "debut": "2023-12-23",
+        "condition": "Accord applicable au 1er décembre 2023 ; toutes entreprises : lendemain de la publication de l'arrêté d'extension (JO du 22 décembre 2023). Dernière grille TRM présente dans KALI au 13/12/2026."
+      },
+      "champ": {
+        "categories": [
+          "employe",
+          "agent_maitrise"
+        ],
+        "activite": "Transport routier de marchandises et activités auxiliaires"
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000049067154",
+          "titre_texte": "Accord du 11 octobre 2023 relatif à la revalorisation des rémunérations (TRM)",
+          "article": "KALIARTI000049067165",
+          "num": "Annexe",
+          "extension": "2023-12-22"
+        }
+      ],
+      "parametres": {
+        "base": "minimum_conventionnel",
+        "incluse_dans_minimum": true,
+        "paliers": [
+          {
+            "annees": 3,
+            "taux": 3
+          },
+          {
+            "annees": 6,
+            "taux": 6
+          },
+          {
+            "annees": 9,
+            "taux": 9
+          },
+          {
+            "annees": 12,
+            "taux": 12
+          },
+          {
+            "annees": 15,
+            "taux": 15
+          }
+        ],
+        "formule": "Le minimum à l'embauche est majoré du taux selon l'ancienneté : c'est un minimum garanti, pas une prime séparée."
+      }
+    },
+    {
+      "id": "anciennete.cad.trm.2023",
+      "theme": "anciennete",
+      "effet": {
+        "debut": "2023-12-23",
+        "condition": "Accord applicable au 1er décembre 2023 ; toutes entreprises : lendemain de la publication de l'arrêté d'extension (JO du 22 décembre 2023). Dernière grille TRM présente dans KALI au 13/12/2026."
+      },
+      "champ": {
+        "categories": [
+          "cadre"
+        ],
+        "activite": "Transport routier de marchandises et activités auxiliaires"
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000049067154",
+          "titre_texte": "Accord du 11 octobre 2023 relatif à la revalorisation des rémunérations (TRM)",
+          "article": "KALIARTI000049067165",
+          "num": "Annexe",
+          "extension": "2023-12-22"
+        }
+      ],
+      "parametres": {
+        "base": "minimum_conventionnel",
+        "incluse_dans_minimum": true,
+        "paliers": [
+          {
+            "annees": 5,
+            "taux": 5
+          },
+          {
+            "annees": 10,
+            "taux": 10
+          },
+          {
+            "annees": 15,
+            "taux": 15
+          }
+        ],
+        "formule": "Le minimum à l'embauche est majoré du taux selon l'ancienneté : c'est un minimum garanti, pas une prime séparée."
+      }
+    },
+    {
+      "id": "anciennete.ouv.trv.2026",
+      "theme": "anciennete",
+      "effet": {
+        "debut": "2026-04-11",
+        "condition": "Avenants du 27 novembre 2025 applicables au 1er janvier 2026 ; toutes entreprises : lendemain de la publication de l'arrêté d'extension (JO du 10 avril 2026)."
+      },
+      "champ": {
+        "categories": [
+          "ouvrier"
+        ],
+        "activite": "Transport routier de voyageurs"
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000053914012",
+          "titre_texte": "Avenant n° 120 du 27 novembre 2025 (ouvriers, voyageurs)",
+          "article": "KALIARTI000053914022",
+          "num": "Annexe",
+          "extension": "2026-04-10"
+        }
+      ],
+      "parametres": {
+        "base": "minimum_conventionnel",
+        "incluse_dans_minimum": true,
+        "paliers": [
+          {
+            "annees": 1,
+            "taux": 2
+          },
+          {
+            "annees": 5,
+            "taux": 6
+          },
+          {
+            "annees": 10,
+            "taux": 8
+          },
+          {
+            "annees": 15,
+            "taux": 10
+          },
+          {
+            "annees": 20,
+            "taux": 14
+          },
+          {
+            "annees": 25,
+            "taux": 17
+          },
+          {
+            "annees": 30,
+            "taux": 20
+          }
+        ],
+        "formule": "Le minimum à l'embauche est majoré du taux selon l'ancienneté : c'est un minimum garanti, pas une prime séparée."
+      }
+    },
+    {
+      "id": "anciennete.emp_tam.trv.2026",
+      "theme": "anciennete",
+      "effet": {
+        "debut": "2026-04-11",
+        "condition": "Avenants du 27 novembre 2025 applicables au 1er janvier 2026 ; toutes entreprises : lendemain de la publication de l'arrêté d'extension (JO du 10 avril 2026)."
+      },
+      "champ": {
+        "categories": [
+          "employe",
+          "agent_maitrise"
+        ],
+        "activite": "Transport routier de voyageurs"
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000053914023",
+          "titre_texte": "Avenant n° 102 du 27 novembre 2025 (employés, voyageurs)",
+          "article": "KALIARTI000053914034",
+          "num": "Annexe",
+          "extension": "2026-04-10"
+        }
+      ],
+      "parametres": {
+        "base": "minimum_conventionnel",
+        "incluse_dans_minimum": true,
+        "paliers": [
+          {
+            "annees": 3,
+            "taux": 3
+          },
+          {
+            "annees": 6,
+            "taux": 6
+          },
+          {
+            "annees": 9,
+            "taux": 9
+          },
+          {
+            "annees": 12,
+            "taux": 12
+          },
+          {
+            "annees": 15,
+            "taux": 15
+          },
+          {
+            "annees": 20,
+            "taux": 17
+          },
+          {
+            "annees": 25,
+            "taux": 18.5
+          },
+          {
+            "annees": 30,
+            "taux": 20
+          }
+        ],
+        "formule": "Le minimum à l'embauche est majoré du taux selon l'ancienneté : c'est un minimum garanti, pas une prime séparée."
+      }
+    },
+    {
+      "id": "anciennete.cad.trv.2026",
+      "theme": "anciennete",
+      "effet": {
+        "debut": "2026-04-11",
+        "condition": "Avenants du 27 novembre 2025 applicables au 1er janvier 2026 ; toutes entreprises : lendemain de la publication de l'arrêté d'extension (JO du 10 avril 2026)."
+      },
+      "champ": {
+        "categories": [
+          "cadre"
+        ],
+        "activite": "Transport routier de voyageurs"
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000053914035",
+          "titre_texte": "Avenant n° 93 du 27 novembre 2025 (ingénieurs et cadres, voyageurs)",
+          "article": "KALIARTI000053914045",
+          "num": "Annexe",
+          "extension": "2026-04-10"
+        }
+      ],
+      "parametres": {
+        "base": "minimum_conventionnel",
+        "incluse_dans_minimum": true,
+        "paliers": [
+          {
+            "annees": 5,
+            "taux": 5
+          },
+          {
+            "annees": 10,
+            "taux": 10
+          },
+          {
+            "annees": 15,
+            "taux": 15
+          },
+          {
+            "annees": 20,
+            "taux": 17
+          },
+          {
+            "annees": 25,
+            "taux": 18.5
+          },
+          {
+            "annees": 30,
+            "taux": 20
+          }
+        ],
+        "formule": "Le minimum à l'embauche est majoré du taux selon l'ancienneté : c'est un minimum garanti, pas une prime séparée."
+      }
+    },
+    {
+      "id": "essai.ouvriers",
+      "theme": "periode_essai",
+      "effet": {
+        "debut": "1961-06-16",
+        "debut_estime": true,
+        "condition": "Texte d'origine de l'annexe I ; date d'effet à relever."
+      },
+      "champ": {
+        "categories": [
+          "ouvrier"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000005678895",
+          "titre_texte": "Accord du 16 juin 1961 relatif aux ouvriers (annexe I)",
+          "article": "KALIARTI000005849362",
+          "num": "3"
+        }
+      ],
+      "parametres": {
+        "conclu_le": "1961-06-16",
+        "lignes": [
+          {
+            "categories": [
+              "ouvrier"
+            ],
+            "duree": 2,
+            "unite": "semaines",
+            "renouvellement": 0
+          },
+          {
+            "categories": [
+              "ouvrier"
+            ],
+            "condition": "personnel de conduite",
+            "duree": 1,
+            "unite": "mois"
+          }
+        ]
+      },
+      "notes": [
+        "Durées antérieures à la loi de 2008 : elles restent applicables car plus courtes que les maximums légaux."
+      ]
+    },
+    {
+      "id": "essai.emp_tam_cad",
+      "theme": "periode_essai",
+      "effet": {
+        "debut": "1951-02-27",
+        "debut_estime": true,
+        "condition": "Texte d'origine de l'annexe (1951), modifié depuis ; date d'effet à relever."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000005678903",
+          "titre_texte": "Accord du 27 février 1951 relatif aux employés (annexe II)",
+          "article": "KALIARTI000005849506",
+          "num": "11"
+        },
+        {
+          "texte": "KALITEXT000005678889",
+          "titre_texte": "Accord du 30 mars 1951 relatif aux techniciens et agents de maîtrise (annexe III)",
+          "article": "KALIARTI000005849254",
+          "num": "11"
+        },
+        {
+          "texte": "KALITEXT000005678909",
+          "titre_texte": "Accord du 30 octobre 1951 relatif aux ingénieurs et cadres (annexe IV)",
+          "article": "KALIARTI000005849559",
+          "num": "8"
+        }
+      ],
+      "parametres": {
+        "conclu_le": "1951-02-27",
+        "lignes": [
+          {
+            "categories": [
+              "employe"
+            ],
+            "duree": 1,
+            "unite": "mois"
+          },
+          {
+            "niveaux": [
+              "t-150",
+              "t-157_5",
+              "t-165",
+              "t-175",
+              "t-185"
+            ],
+            "duree": 1,
+            "unite": "mois",
+            "renouvellement": 1,
+            "conclu_le": "1951-03-30"
+          },
+          {
+            "niveaux": [
+              "t-200",
+              "t-215",
+              "t-225"
+            ],
+            "duree": 2,
+            "unite": "mois",
+            "renouvellement": 1,
+            "conclu_le": "1951-03-30"
+          },
+          {
+            "categories": [
+              "cadre"
+            ],
+            "duree": 3,
+            "unite": "mois",
+            "renouvellement": 3,
+            "conclu_le": "1951-10-30"
+          }
+        ]
+      },
+      "notes": [
+        "Cadres : préavis d'une semaine pendant les 2 derniers mois de l'essai.",
+        "Durées antérieures à la loi de 2008, inférieures aux plafonds légaux : elles restent applicables."
+      ]
+    },
+    {
+      "id": "preavis.ouvriers",
+      "theme": "preavis",
+      "effet": {
+        "debut": "1961-06-16",
+        "debut_estime": true,
+        "condition": "Texte d'origine de l'annexe I, modifié depuis ; date d'effet à relever."
+      },
+      "champ": {
+        "categories": [
+          "ouvrier"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000005678895",
+          "titre_texte": "Accord du 16 juin 1961 relatif aux ouvriers (annexe I)",
+          "article": "KALIARTI000005849372",
+          "num": "5"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "motif": "demission",
+            "categories": [
+              "ouvrier"
+            ],
+            "duree": 1,
+            "unite": "semaines"
+          },
+          {
+            "motif": "licenciement",
+            "categories": [
+              "ouvrier"
+            ],
+            "duree": 1,
+            "unite": "semaines"
+          },
+          {
+            "motif": "licenciement",
+            "categories": [
+              "ouvrier"
+            ],
+            "anciennete_min_annees": 0.5,
+            "duree": 1,
+            "unite": "mois"
+          },
+          {
+            "motif": "licenciement",
+            "categories": [
+              "ouvrier"
+            ],
+            "anciennete_min_annees": 2,
+            "duree": 2,
+            "unite": "mois"
+          }
+        ]
+      },
+      "notes": [
+        "Transport routier de marchandises et activités auxiliaires : démission, 2 semaines."
+      ]
+    },
+    {
+      "id": "preavis.emp_tam_cad",
+      "theme": "preavis",
+      "effet": {
+        "debut": "1951-02-27",
+        "debut_estime": true,
+        "condition": "Texte d'origine de l'annexe (1951), modifié depuis ; date d'effet à relever."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000005678903",
+          "titre_texte": "Accord du 27 février 1951 relatif aux employés (annexe II)",
+          "article": "KALIARTI000005849509",
+          "num": "13"
+        },
+        {
+          "texte": "KALITEXT000005678889",
+          "titre_texte": "Accord du 30 mars 1951 relatif aux techniciens et agents de maîtrise (annexe III)",
+          "article": "KALIARTI000005849262",
+          "num": "17"
+        },
+        {
+          "texte": "KALITEXT000005678909",
+          "titre_texte": "Accord du 30 octobre 1951 relatif aux ingénieurs et cadres (annexe IV)",
+          "article": "KALIARTI000005849568",
+          "num": "15"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "motif": "tous",
+            "categories": [
+              "employe"
+            ],
+            "duree": 1,
+            "unite": "mois"
+          },
+          {
+            "motif": "licenciement",
+            "categories": [
+              "employe"
+            ],
+            "anciennete_min_annees": 2,
+            "duree": 2,
+            "unite": "mois"
+          },
+          {
+            "motif": "tous",
+            "niveaux": [
+              "t-150",
+              "t-157_5",
+              "t-165",
+              "t-175",
+              "t-185"
+            ],
+            "duree": 1,
+            "unite": "mois"
+          },
+          {
+            "motif": "licenciement",
+            "niveaux": [
+              "t-150",
+              "t-157_5",
+              "t-165",
+              "t-175",
+              "t-185"
+            ],
+            "anciennete_min_annees": 2,
+            "duree": 2,
+            "unite": "mois"
+          },
+          {
+            "motif": "tous",
+            "niveaux": [
+              "t-200",
+              "t-215",
+              "t-225"
+            ],
+            "duree": 2,
+            "unite": "mois"
+          },
+          {
+            "motif": "tous",
+            "categories": [
+              "cadre"
+            ],
+            "duree": 3,
+            "unite": "mois"
+          }
+        ]
+      },
+      "notes": [
+        "Licenciement avant 1 mois d'ancienneté : pas de disposition, application du préavis légal (aucun préavis légal avant 6 mois).",
+        "2 heures par jour pour chercher un emploi pendant le préavis."
+      ]
+    },
+    {
+      "id": "maladie.ouv_emp.2024",
+      "theme": "maladie",
+      "effet": {
+        "debut": "2024-11-01",
+        "condition": "Version étendue par arrêté du 24 septembre 2024 (JO du 31 octobre 2024)."
+      },
+      "champ": {
+        "categories": [
+          "ouvrier",
+          "employe"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-14",
+      "source": [
+        {
+          "texte": "KALITEXT000005678895",
+          "titre_texte": "Accord du 16 juin 1961 relatif aux ouvriers (annexe I)",
+          "article": "KALIARTI000005849391",
+          "num": "10 ter",
+          "extension": "2024-10-31"
+        },
+        {
+          "texte": "KALITEXT000005678903",
+          "titre_texte": "Accord du 27 février 1951 relatif aux employés (annexe II)",
+          "article": "KALIARTI000005849518",
+          "num": "17 bis",
+          "extension": "2024-10-31"
+        }
+      ],
+      "parametres": {
+        "origine": "non_professionnelle",
+        "carence_jours": 5,
+        "anciennete_min_mois": 36,
+        "deduction_ij": "brutes",
+        "paliers": [
+          {
+            "anciennete_min_annees": 3,
+            "periodes": [
+              {
+                "jours": 35,
+                "taux": 100
+              },
+              {
+                "jours": 30,
+                "taux": 75
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 5,
+            "periodes": [
+              {
+                "jours": 65,
+                "taux": 100
+              },
+              {
+                "jours": 60,
+                "taux": 75
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 10,
+            "periodes": [
+              {
+                "jours": 95,
+                "taux": 100
+              },
+              {
+                "jours": 90,
+                "taux": 75
+              }
+            ]
+          }
+        ],
+        "assiette": "non_precise",
+        "plafond_net": true,
+        "salaire_reference": "rémunération qui aurait été perçue en continuant à travailler, part variable comprise (hors remboursements de frais)",
+        "decompte": "période quelconque de 12 mois consécutifs",
+        "periode_reference_mois": 12,
+        "citations": [
+          {
+            "sujet": "reference",
+            "extrait": "Les pourcentages d'indemnisation s'appliquent sur la base de la rémunération qui aurait été perçue si ce personnel avait continué à travailler.",
+            "num": "10 ter (2 a)",
+            "article": "KALIARTI000005849391"
+          },
+          {
+            "sujet": "plafond",
+            "extrait": "un montant supérieur à la rémunération nette qu'il aurait effectivement perçue s'il avait continué à travailler",
+            "num": "10 ter (3)",
+            "article": "KALIARTI000005849391"
+          },
+          {
+            "sujet": "decompte",
+            "extrait": "la durée totale d'indemnisation au cours d'une période quelconque de 12 mois consécutifs ne peut excéder les durées fixées",
+            "num": "10 ter (2 d)",
+            "article": "KALIARTI000005849391"
+          }
+        ]
+      },
+      "notes": [
+        "Franchise de 5 jours par arrêt (3 jours en cas d'hospitalisation dans le transport de marchandises).",
+        "Hospitalisation : période à 75 % prolongée de 30 jours.",
+        "Avant 3 ans d'ancienneté (maladie) ou 1 an (accident du travail) : pas de disposition conventionnelle, application du maintien légal (L1226-1, 1 an d'ancienneté, carence 7 jours).",
+        "Le texte ne dit pas brut ou net ; il plafonne au net. CCN muette sur brut/net : le maintien légal (C. trav., D1226-1) vise la rémunération brute que le salarié aurait perçue s'il avait continué à travailler."
+      ]
+    },
+    {
+      "id": "maladie.ouv_emp.at.2024",
+      "theme": "maladie",
+      "effet": {
+        "debut": "2024-11-01",
+        "condition": "Version étendue par arrêté du 24 septembre 2024 (JO du 31 octobre 2024)."
+      },
+      "champ": {
+        "categories": [
+          "ouvrier",
+          "employe"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-14",
+      "source": [
+        {
+          "texte": "KALITEXT000005678895",
+          "titre_texte": "Accord du 16 juin 1961 relatif aux ouvriers (annexe I)",
+          "article": "KALIARTI000005849391",
+          "num": "10 ter",
+          "extension": "2024-10-31"
+        },
+        {
+          "texte": "KALITEXT000005678903",
+          "titre_texte": "Accord du 27 février 1951 relatif aux employés (annexe II)",
+          "article": "KALIARTI000005849518",
+          "num": "17 bis",
+          "extension": "2024-10-31"
+        }
+      ],
+      "parametres": {
+        "origine": "professionnelle",
+        "carence_jours": 0,
+        "anciennete_min_mois": 12,
+        "deduction_ij": "brutes",
+        "paliers": [
+          {
+            "anciennete_min_annees": 1,
+            "periodes": [
+              {
+                "jours": 30,
+                "taux": 100
+              },
+              {
+                "jours": 60,
+                "taux": 75
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 5,
+            "periodes": [
+              {
+                "jours": 60,
+                "taux": 100
+              },
+              {
+                "jours": 90,
+                "taux": 75
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 10,
+            "periodes": [
+              {
+                "jours": 90,
+                "taux": 100
+              },
+              {
+                "jours": 120,
+                "taux": 75
+              }
+            ]
+          }
+        ],
+        "assiette": "non_precise",
+        "plafond_net": true,
+        "salaire_reference": "rémunération qui aurait été perçue en continuant à travailler, part variable comprise (hors remboursements de frais)",
+        "decompte": "période quelconque de 12 mois consécutifs",
+        "periode_reference_mois": 12,
+        "citations": [
+          {
+            "sujet": "reference",
+            "extrait": "Les pourcentages d'indemnisation s'appliquent sur la base de la rémunération qui aurait été perçue si ce personnel avait continué à travailler.",
+            "num": "10 ter (2 a)",
+            "article": "KALIARTI000005849391"
+          },
+          {
+            "sujet": "plafond",
+            "extrait": "un montant supérieur à la rémunération nette qu'il aurait effectivement perçue s'il avait continué à travailler",
+            "num": "10 ter (3)",
+            "article": "KALIARTI000005849391"
+          },
+          {
+            "sujet": "decompte",
+            "extrait": "la durée totale d'indemnisation au cours d'une période quelconque de 12 mois consécutifs ne peut excéder les durées fixées",
+            "num": "10 ter (2 d)",
+            "article": "KALIARTI000005849391"
+          }
+        ]
+      },
+      "notes": [
+        "Accident du travail hors trajet ; de 1 à 5 ans, condition d'hospitalisation d'au moins 3 jours ou d'arrêt d'au moins 28 jours (entre 1 et 3 ans selon la lecture du texte).",
+        "Avant 3 ans d'ancienneté (maladie) ou 1 an (accident du travail) : pas de disposition conventionnelle, application du maintien légal (L1226-1, 1 an d'ancienneté, carence 7 jours).",
+        "Le texte ne dit pas brut ou net ; il plafonne au net. CCN muette sur brut/net : le maintien légal (C. trav., D1226-1) vise la rémunération brute que le salarié aurait perçue s'il avait continué à travailler."
+      ]
+    },
+    {
+      "id": "maladie.tam15.2024",
+      "theme": "maladie",
+      "effet": {
+        "debut": "2024-11-01",
+        "condition": "Version étendue par arrêté du 24 septembre 2024 (JO du 31 octobre 2024)."
+      },
+      "champ": {
+        "niveaux": [
+          "t-150",
+          "t-157_5",
+          "t-165",
+          "t-175",
+          "t-185"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-14",
+      "source": [
+        {
+          "texte": "KALITEXT000005678889",
+          "titre_texte": "Accord du 30 mars 1951 relatif aux techniciens et agents de maîtrise (annexe III)",
+          "article": "KALIARTI000005849272",
+          "num": "21 bis",
+          "extension": "2024-10-31"
+        }
+      ],
+      "parametres": {
+        "origine": "non_professionnelle",
+        "carence_jours": 0,
+        "anciennete_min_mois": 36,
+        "periode_reference_mois": 12,
+        "deduction_ij": "brutes",
+        "paliers": [
+          {
+            "anciennete_min_annees": 3,
+            "periodes": [
+              {
+                "jours": 30,
+                "taux": 100
+              },
+              {
+                "jours": 30,
+                "taux": 75
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 5,
+            "periodes": [
+              {
+                "jours": 60,
+                "taux": 100
+              },
+              {
+                "jours": 60,
+                "taux": 75
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 10,
+            "periodes": [
+              {
+                "jours": 90,
+                "taux": 100
+              },
+              {
+                "jours": 90,
+                "taux": 75
+              }
+            ]
+          }
+        ],
+        "assiette": "non_precise",
+        "plafond_net": true,
+        "salaire_reference": "rémunération qui aurait été perçue en continuant à travailler, part variable comprise (hors remboursements de frais)",
+        "decompte": "période quelconque de 12 mois consécutifs",
+        "citations": [
+          {
+            "sujet": "reference",
+            "extrait": "Les pourcentages d'indemnisation s'appliquent sur la base de la rémunération qui aurait été perçue si ce personnel avait continué à travailler.",
+            "num": "21 bis (2 a)",
+            "article": "KALIARTI000005849272"
+          },
+          {
+            "sujet": "plafond",
+            "extrait": "un montant supérieur à la rémunération nette qu'il aurait effectivement perçue s'il avait continué à travailler",
+            "num": "21 bis (3)",
+            "article": "KALIARTI000005849272"
+          },
+          {
+            "sujet": "decompte",
+            "extrait": "la durée totale d'indemnisation au cours d'une période quelconque de 12 mois consécutifs ne peut excéder les durées fixées",
+            "num": "21 bis (2 d)",
+            "article": "KALIARTI000005849272"
+          }
+        ]
+      },
+      "notes": [
+        "Hospitalisation : périodes à 75 % prolongées de 30 jours.",
+        "Avant le seuil d'ancienneté conventionnel : pas de disposition, application du maintien légal (L1226-1).",
+        "Le texte ne dit pas brut ou net ; il plafonne au net. CCN muette sur brut/net : le maintien légal (C. trav., D1226-1) vise la rémunération brute que le salarié aurait perçue s'il avait continué à travailler."
+      ]
+    },
+    {
+      "id": "maladie.tam68.2024",
+      "theme": "maladie",
+      "effet": {
+        "debut": "2024-11-01",
+        "condition": "Version étendue par arrêté du 24 septembre 2024 (JO du 31 octobre 2024)."
+      },
+      "champ": {
+        "niveaux": [
+          "t-200",
+          "t-215",
+          "t-225"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-14",
+      "source": [
+        {
+          "texte": "KALITEXT000005678889",
+          "titre_texte": "Accord du 30 mars 1951 relatif aux techniciens et agents de maîtrise (annexe III)",
+          "article": "KALIARTI000005849272",
+          "num": "21 bis",
+          "extension": "2024-10-31"
+        }
+      ],
+      "parametres": {
+        "origine": "non_professionnelle",
+        "carence_jours": 0,
+        "anciennete_min_mois": 36,
+        "periode_reference_mois": 12,
+        "deduction_ij": "brutes",
+        "paliers": [
+          {
+            "anciennete_min_annees": 3,
+            "periodes": [
+              {
+                "jours": 60,
+                "taux": 100
+              },
+              {
+                "jours": 60,
+                "taux": 75
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 5,
+            "periodes": [
+              {
+                "jours": 90,
+                "taux": 100
+              },
+              {
+                "jours": 90,
+                "taux": 75
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 10,
+            "periodes": [
+              {
+                "jours": 120,
+                "taux": 100
+              },
+              {
+                "jours": 120,
+                "taux": 75
+              }
+            ]
+          }
+        ],
+        "assiette": "non_precise",
+        "plafond_net": true,
+        "salaire_reference": "rémunération qui aurait été perçue en continuant à travailler, part variable comprise (hors remboursements de frais)",
+        "decompte": "période quelconque de 12 mois consécutifs",
+        "citations": [
+          {
+            "sujet": "reference",
+            "extrait": "Les pourcentages d'indemnisation s'appliquent sur la base de la rémunération qui aurait été perçue si ce personnel avait continué à travailler.",
+            "num": "21 bis (2 a)",
+            "article": "KALIARTI000005849272"
+          },
+          {
+            "sujet": "plafond",
+            "extrait": "un montant supérieur à la rémunération nette qu'il aurait effectivement perçue s'il avait continué à travailler",
+            "num": "21 bis (3)",
+            "article": "KALIARTI000005849272"
+          },
+          {
+            "sujet": "decompte",
+            "extrait": "la durée totale d'indemnisation au cours d'une période quelconque de 12 mois consécutifs ne peut excéder les durées fixées",
+            "num": "21 bis (2 d)",
+            "article": "KALIARTI000005849272"
+          }
+        ]
+      },
+      "notes": [
+        "Hospitalisation : périodes à 75 % prolongées de 30 jours.",
+        "Avant le seuil d'ancienneté conventionnel : pas de disposition, application du maintien légal (L1226-1).",
+        "Le texte ne dit pas brut ou net ; il plafonne au net. CCN muette sur brut/net : le maintien légal (C. trav., D1226-1) vise la rémunération brute que le salarié aurait perçue s'il avait continué à travailler."
+      ]
+    },
+    {
+      "id": "maladie.tam15.at.2024",
+      "theme": "maladie",
+      "effet": {
+        "debut": "2024-11-01",
+        "condition": "Version étendue par arrêté du 24 septembre 2024 (JO du 31 octobre 2024)."
+      },
+      "champ": {
+        "niveaux": [
+          "t-150",
+          "t-157_5",
+          "t-165",
+          "t-175",
+          "t-185"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-14",
+      "source": [
+        {
+          "texte": "KALITEXT000005678889",
+          "titre_texte": "Accord du 30 mars 1951 relatif aux techniciens et agents de maîtrise (annexe III)",
+          "article": "KALIARTI000005849272",
+          "num": "21 bis",
+          "extension": "2024-10-31"
+        }
+      ],
+      "parametres": {
+        "origine": "professionnelle",
+        "carence_jours": 0,
+        "anciennete_min_mois": 12,
+        "periode_reference_mois": 12,
+        "deduction_ij": "brutes",
+        "paliers": [
+          {
+            "anciennete_min_annees": 1,
+            "periodes": [
+              {
+                "jours": 30,
+                "taux": 100
+              },
+              {
+                "jours": 60,
+                "taux": 75
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 5,
+            "periodes": [
+              {
+                "jours": 60,
+                "taux": 100
+              },
+              {
+                "jours": 90,
+                "taux": 75
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 10,
+            "periodes": [
+              {
+                "jours": 90,
+                "taux": 100
+              },
+              {
+                "jours": 120,
+                "taux": 75
+              }
+            ]
+          }
+        ],
+        "assiette": "non_precise",
+        "plafond_net": true,
+        "salaire_reference": "rémunération qui aurait été perçue en continuant à travailler, part variable comprise (hors remboursements de frais)",
+        "decompte": "période quelconque de 12 mois consécutifs",
+        "citations": [
+          {
+            "sujet": "reference",
+            "extrait": "Les pourcentages d'indemnisation s'appliquent sur la base de la rémunération qui aurait été perçue si ce personnel avait continué à travailler.",
+            "num": "21 bis (2 a)",
+            "article": "KALIARTI000005849272"
+          },
+          {
+            "sujet": "plafond",
+            "extrait": "un montant supérieur à la rémunération nette qu'il aurait effectivement perçue s'il avait continué à travailler",
+            "num": "21 bis (3)",
+            "article": "KALIARTI000005849272"
+          },
+          {
+            "sujet": "decompte",
+            "extrait": "la durée totale d'indemnisation au cours d'une période quelconque de 12 mois consécutifs ne peut excéder les durées fixées",
+            "num": "21 bis (2 d)",
+            "article": "KALIARTI000005849272"
+          }
+        ]
+      },
+      "notes": [
+        "Après 1 an : seulement si hospitalisation d'au moins 3 jours ou arrêt d'au moins 28 jours.",
+        "Accident de trajet exclu.",
+        "Avant le seuil d'ancienneté conventionnel : pas de disposition, application du maintien légal (L1226-1).",
+        "Le texte ne dit pas brut ou net ; il plafonne au net. CCN muette sur brut/net : le maintien légal (C. trav., D1226-1) vise la rémunération brute que le salarié aurait perçue s'il avait continué à travailler."
+      ]
+    },
+    {
+      "id": "maladie.cad.2024",
+      "theme": "maladie",
+      "effet": {
+        "debut": "2024-11-01",
+        "condition": "Version étendue par arrêté du 24 septembre 2024 (JO du 31 octobre 2024)."
+      },
+      "champ": {
+        "categories": [
+          "cadre"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-14",
+      "source": [
+        {
+          "texte": "KALITEXT000005678909",
+          "titre_texte": "Accord du 30 octobre 1951 relatif aux ingénieurs et cadres (annexe IV)",
+          "article": "KALIARTI000005849580",
+          "num": "21 bis",
+          "extension": "2024-10-31"
+        }
+      ],
+      "parametres": {
+        "origine": "non_professionnelle",
+        "carence_jours": 0,
+        "anciennete_min_mois": 36,
+        "periode_reference_mois": 12,
+        "deduction_ij": "brutes",
+        "paliers": [
+          {
+            "anciennete_min_annees": 3,
+            "periodes": [
+              {
+                "jours": 60,
+                "taux": 100
+              },
+              {
+                "jours": 60,
+                "taux": 75
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 5,
+            "periodes": [
+              {
+                "jours": 90,
+                "taux": 100
+              },
+              {
+                "jours": 90,
+                "taux": 75
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 10,
+            "periodes": [
+              {
+                "jours": 120,
+                "taux": 100
+              },
+              {
+                "jours": 120,
+                "taux": 75
+              }
+            ]
+          }
+        ],
+        "assiette": "non_precise",
+        "plafond_net": true,
+        "salaire_reference": "rémunération qui aurait été perçue en continuant à travailler, part variable comprise (hors remboursements de frais)",
+        "decompte": "période quelconque de 12 mois consécutifs",
+        "citations": [
+          {
+            "sujet": "reference",
+            "extrait": "Les pourcentages d'indemnisation s'appliquent sur la base de la rémunération qui aurait été perçue si ce personnel avait continué à travailler.",
+            "num": "21 bis (2 a)",
+            "article": "KALIARTI000005849580"
+          },
+          {
+            "sujet": "plafond",
+            "extrait": "un montant supérieur à la rémunération nette qu'il aurait effectivement perçue s'il avait continué à travailler",
+            "num": "21 bis (3)",
+            "article": "KALIARTI000005849580"
+          },
+          {
+            "sujet": "decompte",
+            "extrait": "la durée totale d'indemnisation au cours d'une période quelconque de 12 mois consécutifs ne peut excéder les durées fixées",
+            "num": "21 bis (2 d)",
+            "article": "KALIARTI000005849580"
+          }
+        ]
+      },
+      "notes": [
+        "Avant le seuil d'ancienneté conventionnel : pas de disposition, application du maintien légal (L1226-1).",
+        "Le texte ne dit pas brut ou net ; il plafonne au net. CCN muette sur brut/net : le maintien légal (C. trav., D1226-1) vise la rémunération brute que le salarié aurait perçue s'il avait continué à travailler."
+      ]
+    },
+    {
+      "id": "maladie.cad.at.2024",
+      "theme": "maladie",
+      "effet": {
+        "debut": "2024-11-01",
+        "condition": "Version étendue par arrêté du 24 septembre 2024 (JO du 31 octobre 2024)."
+      },
+      "champ": {
+        "categories": [
+          "cadre"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-14",
+      "source": [
+        {
+          "texte": "KALITEXT000005678909",
+          "titre_texte": "Accord du 30 octobre 1951 relatif aux ingénieurs et cadres (annexe IV)",
+          "article": "KALIARTI000005849580",
+          "num": "21 bis",
+          "extension": "2024-10-31"
+        }
+      ],
+      "parametres": {
+        "origine": "professionnelle",
+        "carence_jours": 0,
+        "anciennete_min_mois": 12,
+        "periode_reference_mois": 12,
+        "deduction_ij": "brutes",
+        "paliers": [
+          {
+            "anciennete_min_annees": 1,
+            "periodes": [
+              {
+                "jours": 60,
+                "taux": 100
+              },
+              {
+                "jours": 90,
+                "taux": 75
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 5,
+            "periodes": [
+              {
+                "jours": 90,
+                "taux": 100
+              },
+              {
+                "jours": 120,
+                "taux": 75
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 10,
+            "periodes": [
+              {
+                "jours": 120,
+                "taux": 100
+              },
+              {
+                "jours": 150,
+                "taux": 75
+              }
+            ]
+          }
+        ],
+        "assiette": "non_precise",
+        "plafond_net": true,
+        "salaire_reference": "rémunération qui aurait été perçue en continuant à travailler, part variable comprise (hors remboursements de frais)",
+        "decompte": "période quelconque de 12 mois consécutifs",
+        "citations": [
+          {
+            "sujet": "reference",
+            "extrait": "Les pourcentages d'indemnisation s'appliquent sur la base de la rémunération qui aurait été perçue si ce personnel avait continué à travailler.",
+            "num": "21 bis (2 a)",
+            "article": "KALIARTI000005849580"
+          },
+          {
+            "sujet": "plafond",
+            "extrait": "un montant supérieur à la rémunération nette qu'il aurait effectivement perçue s'il avait continué à travailler",
+            "num": "21 bis (3)",
+            "article": "KALIARTI000005849580"
+          },
+          {
+            "sujet": "decompte",
+            "extrait": "la durée totale d'indemnisation au cours d'une période quelconque de 12 mois consécutifs ne peut excéder les durées fixées",
+            "num": "21 bis (2 d)",
+            "article": "KALIARTI000005849580"
+          }
+        ]
+      },
+      "notes": [
+        "Après 1 an : seulement si hospitalisation d'au moins 3 jours ou arrêt d'au moins 28 jours.",
+        "Accident de trajet exclu.",
+        "Avant le seuil d'ancienneté conventionnel : pas de disposition, application du maintien légal (L1226-1).",
+        "Le texte ne dit pas brut ou net ; il plafonne au net. CCN muette sur brut/net : le maintien légal (C. trav., D1226-1) vise la rémunération brute que le salarié aurait perçue s'il avait continué à travailler."
+      ]
+    },
+    {
+      "id": "majorations.trm.2023",
+      "theme": "majorations",
+      "effet": {
+        "debut": "2023-12-23",
+        "condition": "Accord applicable au 1er décembre 2023 ; toutes entreprises : lendemain de la publication de l'arrêté d'extension (JO du 22 décembre 2023). Dernière grille TRM présente dans KALI au 13/12/2026."
+      },
+      "champ": {
+        "categories": [
+          "ouvrier"
+        ],
+        "activite": "Transport routier de marchandises et activités auxiliaires"
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000049067154",
+          "titre_texte": "Accord du 11 octobre 2023 relatif à la revalorisation des rémunérations (TRM)",
+          "article": "KALIARTI000049067165",
+          "num": "Annexe",
+          "extension": "2023-12-22"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "dimanche",
+            "libelle": "Dimanche ou jour férié travaillé, moins de 3 heures (ouvriers)",
+            "taux": 12.45,
+            "unite": "euros"
+          },
+          {
+            "type": "dimanche",
+            "libelle": "Dimanche ou jour férié travaillé, 3 heures ou plus (ouvriers)",
+            "taux": 28.94,
+            "unite": "euros"
+          }
+        ]
+      },
+      "notes": [
+        "Heures supplémentaires et nuit : pas de taux conventionnel propre dans KALI pour le TRM ; application des taux légaux (25 % puis 50 %)."
+      ]
+    },
+    {
+      "id": "majorations.trv.2026",
+      "theme": "majorations",
+      "effet": {
+        "debut": "2026-04-11",
+        "condition": "Avenants du 27 novembre 2025 applicables au 1er janvier 2026 ; toutes entreprises : lendemain de la publication de l'arrêté d'extension (JO du 10 avril 2026)."
+      },
+      "champ": {
+        "categories": [
+          "ouvrier",
+          "employe",
+          "agent_maitrise"
+        ],
+        "activite": "Transport routier de voyageurs"
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000053914012",
+          "titre_texte": "Avenant n° 120 du 27 novembre 2025 (ouvriers, voyageurs)",
+          "article": "KALIARTI000053914022",
+          "num": "Annexe",
+          "extension": "2026-04-10"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "dimanche",
+            "libelle": "Dimanche travaillé, quel que soit le nombre d'heures",
+            "taux": 48.85,
+            "unite": "euros"
+          },
+          {
+            "type": "jour_ferie",
+            "libelle": "Jour férié travaillé (hors 1er mai), quel que soit le nombre d'heures",
+            "taux": 48.85,
+            "unite": "euros"
+          }
+        ]
+      },
+      "notes": [
+        "Montant identique pour les ouvriers, employés et TAM du transport de voyageurs (avenants n° 120, 102 et 100).",
+        "Heures supplémentaires : taux légaux."
+      ]
+    },
+    {
+      "id": "absences.ouvriers",
+      "theme": "absences",
+      "effet": {
+        "debut": "1992-11-20",
+        "debut_estime": true,
+        "condition": "Annexe étendue."
+      },
+      "champ": {
+        "categories": [
+          "ouvrier"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000005678895",
+          "titre_texte": "Accord du 16 juin 1961 relatif aux ouvriers (annexe I)",
+          "article": "KALIARTI000005849384",
+          "num": "8"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "evenement": "mariage_pacs",
+            "libelle": "Mariage",
+            "jours": 4,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "mariage_enfant",
+            "libelle": "Mariage d'un enfant",
+            "jours": 1,
+            "unite": "ouvrables",
+            "condition": "2 jours après 3 mois de présence"
+          },
+          {
+            "evenement": "naissance",
+            "libelle": "Naissance ou adoption",
+            "jours": 3,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "adoption",
+            "libelle": "Adoption",
+            "jours": 3,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_conjoint",
+            "libelle": "Décès du conjoint",
+            "jours": 2,
+            "unite": "ouvrables",
+            "condition": "3 jours après 3 mois de présence"
+          },
+          {
+            "evenement": "deces_enfant",
+            "libelle": "Décès d'un enfant",
+            "jours": 2,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_parent",
+            "libelle": "Décès du père ou de la mère",
+            "jours": 1,
+            "unite": "ouvrables",
+            "condition": "2 jours après 3 mois de présence"
+          },
+          {
+            "evenement": "deces_frere_soeur",
+            "libelle": "Décès d'un frère ou d'une sœur",
+            "jours": 1,
+            "unite": "ouvrables",
+            "anciennete_min_mois": 3
+          },
+          {
+            "evenement": "deces_beau_parent",
+            "libelle": "Décès d'un beau-parent",
+            "jours": 1,
+            "unite": "ouvrables",
+            "anciennete_min_mois": 3
+          }
+        ]
+      },
+      "notes": [
+        "Décès d'un enfant, du conjoint, des parents, beaux-parents, frères et sœurs, et annonce du handicap d'un enfant : les minima légaux, plus élevés ou absents de l'annexe, s'appliquent.",
+        "Jours ouvrables habituellement travaillés ; congé pris en une seule fois au moment de l'événement."
+      ]
+    },
+    {
+      "id": "absences.employes",
+      "theme": "absences",
+      "effet": {
+        "debut": "1951-02-27",
+        "debut_estime": true,
+        "condition": "Annexe étendue."
+      },
+      "champ": {
+        "categories": [
+          "employe"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000005678903",
+          "titre_texte": "Accord du 27 février 1951 relatif aux employés (annexe II)",
+          "article": "KALIARTI000005849516",
+          "num": "17"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "evenement": "mariage_pacs",
+            "libelle": "Mariage",
+            "jours": 4,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "mariage_enfant",
+            "libelle": "Mariage d'un enfant",
+            "jours": 2,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "naissance",
+            "libelle": "Naissance ou adoption",
+            "jours": 3,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "adoption",
+            "libelle": "Adoption",
+            "jours": 3,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_conjoint",
+            "libelle": "Décès du conjoint",
+            "jours": 3,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_parent",
+            "libelle": "Décès d'un ascendant",
+            "jours": 2,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_enfant",
+            "libelle": "Décès d'un descendant",
+            "jours": 2,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_frere_soeur",
+            "libelle": "Décès d'un frère ou d'une sœur",
+            "jours": 1,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_beau_parent",
+            "libelle": "Décès d'un beau-parent",
+            "jours": 1,
+            "unite": "ouvrables"
+          }
+        ]
+      },
+      "notes": [
+        "Décès d'un enfant, du conjoint, des parents, beaux-parents, frères et sœurs, et annonce du handicap d'un enfant : les minima légaux, plus élevés ou absents de l'annexe, s'appliquent.",
+        "Jours ouvrables habituellement travaillés ; congé pris en une seule fois au moment de l'événement."
+      ]
+    },
+    {
+      "id": "absences.tam",
+      "theme": "absences",
+      "effet": {
+        "debut": "1991-12-06",
+        "condition": "Avenant n° 66, applicable à compter du 6 décembre 1991."
+      },
+      "champ": {
+        "categories": [
+          "technicien",
+          "agent_maitrise"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000005678889",
+          "titre_texte": "Accord du 30 mars 1951 relatif aux techniciens et agents de maîtrise (annexe III)",
+          "article": "KALIARTI000005849270",
+          "num": "21"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "evenement": "mariage_pacs",
+            "libelle": "Mariage",
+            "jours": 4,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "mariage_enfant",
+            "libelle": "Mariage d'un enfant",
+            "jours": 2,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "naissance",
+            "libelle": "Naissance ou adoption",
+            "jours": 3,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "adoption",
+            "libelle": "Adoption",
+            "jours": 3,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_conjoint",
+            "libelle": "Décès du conjoint",
+            "jours": 3,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_parent",
+            "libelle": "Décès d'un ascendant",
+            "jours": 2,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_enfant",
+            "libelle": "Décès d'un descendant",
+            "jours": 2,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_frere_soeur",
+            "libelle": "Décès d'un frère ou d'une sœur",
+            "jours": 1,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_beau_parent",
+            "libelle": "Décès d'un beau-parent",
+            "jours": 1,
+            "unite": "ouvrables"
+          }
+        ]
+      },
+      "notes": [
+        "Décès d'un enfant, du conjoint, des parents, beaux-parents, frères et sœurs, et annonce du handicap d'un enfant : les minima légaux, plus élevés ou absents de l'annexe, s'appliquent.",
+        "Jours ouvrables habituellement travaillés ; congé pris en une seule fois au moment de l'événement."
+      ]
+    },
+    {
+      "id": "absences.cadres",
+      "theme": "absences",
+      "effet": {
+        "debut": "1951-10-30",
+        "debut_estime": true,
+        "condition": "Annexe étendue."
+      },
+      "champ": {
+        "categories": [
+          "cadre"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000005678909",
+          "titre_texte": "Accord du 30 octobre 1951 relatif aux ingénieurs et cadres (annexe IV)",
+          "article": "KALIARTI000005849579",
+          "num": "21"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "evenement": "mariage_pacs",
+            "libelle": "Mariage",
+            "jours": 4,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "mariage_enfant",
+            "libelle": "Mariage d'un enfant",
+            "jours": 2,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "naissance",
+            "libelle": "Naissance ou adoption",
+            "jours": 3,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "adoption",
+            "libelle": "Adoption",
+            "jours": 3,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_conjoint",
+            "libelle": "Décès du conjoint",
+            "jours": 3,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_parent",
+            "libelle": "Décès d'un ascendant",
+            "jours": 2,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_enfant",
+            "libelle": "Décès d'un descendant",
+            "jours": 2,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_frere_soeur",
+            "libelle": "Décès d'un frère ou d'une sœur",
+            "jours": 1,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_beau_parent",
+            "libelle": "Décès d'un beau-parent",
+            "jours": 1,
+            "unite": "ouvrables"
+          }
+        ]
+      },
+      "notes": [
+        "Décès d'un enfant, du conjoint, des parents, beaux-parents, frères et sœurs, et annonce du handicap d'un enfant : les minima légaux, plus élevés ou absents de l'annexe, s'appliquent.",
+        "Jours ouvrables habituellement travaillés ; congé pris en une seule fois au moment de l'événement."
+      ]
+    },
+    {
+      "id": "feries.ouvriers",
+      "theme": "feries",
+      "effet": {
+        "debut": "1993-12-01",
+        "debut_estime": true,
+        "condition": "Annexe étendue."
+      },
+      "champ": {
+        "categories": [
+          "ouvrier"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000005678895",
+          "titre_texte": "Accord du 16 juin 1961 relatif aux ouvriers (annexe I)",
+          "article": "KALIARTI000005849377",
+          "num": "7 bis"
+        },
+        {
+          "texte": "KALITEXT000005678895",
+          "titre_texte": "Accord du 16 juin 1961 relatif aux ouvriers (annexe I)",
+          "article": "KALIARTI000005849379",
+          "num": "7 ter"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "garantis",
+            "libelle": "Jours fériés payés (hors 1er mai)",
+            "jours": 5,
+            "anciennete_min_mois": 6,
+            "valeur": "Payés même s'ils tombent un jour de repos ; à défaut de choix de l'employeur : lundi de Pâques, lundi de Pentecôte, 14 juillet, Toussaint, Noël",
+            "condition": "Avoir travaillé la veille et le lendemain"
+          },
+          {
+            "type": "travaille",
+            "libelle": "L'un de ces 5 jours travaillé",
+            "valeur": "Indemnité complémentaire calculée comme pour le 1er mai (salaire doublé)",
+            "anciennete_min_mois": 6
+          },
+          {
+            "type": "autre",
+            "libelle": "Moins de 6 mois d'ancienneté",
+            "valeur": "Indemnité forfaitaire si travail de moins de 3 heures un jour férié (montant de 1993 en francs, non actualisé)"
+          }
+        ]
+      },
+      "notes": [
+        "Les autres salariés relèvent de la mensualisation légale (art. L3133-3)."
+      ]
+    }
+  ],
+  "notes": [
+    "Deux secteurs ont des grilles distinctes : transport de marchandises et activités auxiliaires (TRM, dernière grille étendue : décembre 2023) et transport de voyageurs (TRV, janvier 2026). Déménagement, logistique et ambulances : grilles propres, non modélisées.",
+    "Toutes les grilles TRM de décembre 2023 sont sous le SMIC actuel au bas de l'échelle : le SMIC s'applique.",
+    "Les minima sont donnés à l'embauche ; les majorations d'ancienneté figurent dans le thème Ancienneté.",
+    "Quand la convention ne prévoit rien (ancienneté insuffisante pour le maintien de salaire, heures supplémentaires TRM…), le légal s'applique : c'est indiqué dans la note de la règle concernée."
+  ],
+  "sans_disposition": {
+    "primes": "Pas de 13e mois ni de prime de vacances conventionnelle : rien au-delà du légal (indemnités de déplacement des ouvriers : protocole frais de déplacement, non modélisé).",
+    "conges": "Pas de congé supplémentaire conventionnel : 30 jours ouvrables légaux, dont 24 jours sur demande entre le 1er juin (1er mai pour les employés et TAM) et le 31 octobre.",
+    "anciennete_absences": "Code du travail : Texte de base et annexes I à IV (ouvriers, employés, TAM, cadres) : pas de règle sur les absences pour l'indemnité (relu le 28/11/2026). (Relu sur Légifrance le 24/11/2026.)"
+  }
+}

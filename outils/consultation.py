@@ -1,0 +1,38 @@
+#!/usr/bin/env python3
+"""Génère la page de consultation autonome des fichiers ccn/*.json.
+
+  python3 outils/consultation.py                      -> consultation.html (page privée)
+  python3 outils/consultation.py --site DEPOT [SORTIE] -> page publique Évariste CCN avec liens d'édition GitHub
+                                                         (DEPOT = propriétaire/dépôt ; SORTIE par défaut site/index.html)
+"""
+import glob, json, os, re, sys
+R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+
+def charger(f):
+    txt = open(f, encoding="utf-8").read()
+    c = json.loads(txt)
+    lignes = txt.split("\n")
+    for r in c.get("regles", []):  # ligne de la règle dans le fichier, pour le lien « Voir la règle »
+        cle = '"id": ' + json.dumps(r["id"], ensure_ascii=False)
+        r["_l"] = next((i + 1 for i, l in enumerate(lignes) if l.strip().startswith(cle)), None)
+    return c
+
+data = [charger(f) for f in sorted(glob.glob(os.path.join(R, "ccn", "*.json")))]
+site = None
+if "--site" in sys.argv:
+    i = sys.argv.index("--site")
+    site = {"depot": sys.argv[i + 1], "branche": "main", "titre": "Évariste CCN", "sous_titre": "Convention collective exécutable",
+            "licence_donnees": "Licence Ouverte 2.0 (Etalab)", "licence_code": "licence MIT"}
+    out = sys.argv[i + 2] if len(sys.argv) > i + 2 else os.path.join(R, "site", "index.html")
+else:
+    out = os.path.join(R, "consultation.html")
+blob = json.dumps(data, ensure_ascii=False).replace("</", "<\\/")
+lire = lambda *p: json.dumps(json.load(open(os.path.join(R, *p), encoding="utf-8")), ensure_ascii=False)
+html = (open(os.path.join(R, "outils", "consultation.tpl.html"), encoding="utf-8").read()
+        .replace("/*DATA*/[]", blob).replace("/*CT*/null", lire("reference", "code-travail.json"))
+        .replace("/*SMIC*/null", lire("reference", "smic.json")).replace("/*SITE*/null", json.dumps(site, ensure_ascii=False)))
+if site:
+    html = re.sub(r"<title>.*?</title>", "<title>Évariste CCN · Convention collective exécutable</title>", html, count=1)
+os.makedirs(os.path.dirname(out), exist_ok=True)
+open(out, "w", encoding="utf-8").write(html)
+print(out, len(html))

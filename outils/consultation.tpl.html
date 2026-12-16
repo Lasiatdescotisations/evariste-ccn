@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Conventions collectives exécutables</title>
+<meta name="claude:search" content="Page de consultation d'une base de conventions collectives modélisées. On choisit une convention, puis un thème (minima, ancienneté, maladie, majorations, préavis, période d'essai) pour lire ses règles, leurs périodes d'effet, leur statut et leurs articles sources. Trois habillages au choix dans l'onglet Paramètres : recueil juridique par défaut (serif, accent bordeaux), registre de paie (chiffres en chasse fixe, lignes réglées) administratif sobre (bandeau bleu, tableaux zébrés) ou thème d'origine (bandeau vert menthe).">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&family=Source+Sans+3:wght@400;600&family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Sans+Condensed:wght@500;700&family=IBM+Plex+Mono:wght@400;500&family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* Thème C, registre de paie (par défaut) */
+:root{color-scheme:light dark;--bg:light-dark(#fbfbf8,#141414);--ink:light-dark(#1e1e1e,#ececea);--mut:light-dark(#555,#a9a9a4);--line:light-dark(#dde5ee,#2a323b);--rule:var(--ink);--soft:light-dark(#efeee8,#1f1f1f);--card:light-dark(#fff,#1a1a1a);
+ --hd:var(--bg);--hd-ink:var(--ink);--hd-mut:var(--mut);--hd-line:var(--ink);--hd-in:light-dark(#fff,#1a1a1a);
+ --acc:light-dark(#c0281c,#ff6b5e);--on:var(--ink);--on-ink:var(--bg);--sous-bg:light-dark(#fde8e6,#3a1714);--sous:light-dark(#a1271b,#ff9a90);--warn-bg:light-dark(#fff1cc,#33280e);--warn:light-dark(#6b4a00,#f0c66a);--ok-bg:var(--soft);
+ --f:"IBM Plex Sans",system-ui,sans-serif;--fh:"IBM Plex Sans Condensed","IBM Plex Sans",sans-serif;--fn:"IBM Plex Mono",ui-monospace,monospace;--rad:0;--fs:15px}
+/* Thème A, recueil juridique */
+:root[data-da=a]{--bg:light-dark(#fff,#16171a);--ink:light-dark(#1c1d21,#ece8e1);--mut:light-dark(#5c5c5c,#a8a49c);--line:light-dark(#e5e2dd,#2c2c30);--soft:light-dark(#f6f4f1,#1f2024);--card:var(--bg);--hd-in:transparent;
+ --acc:light-dark(#7d1d2c,#e08a97);--sous-bg:light-dark(#f8e9eb,#3a1a20);--sous:light-dark(#7d1d2c,#f2a5b0);
+ --f:"Source Sans 3",system-ui,sans-serif;--fh:"Source Serif 4",Georgia,serif;--fn:"Source Sans 3",system-ui,sans-serif;--fs:16px}
+/* Thème B, administratif sobre */
+:root[data-da=b]{--bg:light-dark(#f4f6f9,#0f1722);--ink:light-dark(#1a2433,#e6ebf2);--mut:light-dark(#4d5c70,#9fb0c4);--line:light-dark(#e3e8ee,#24324a);--soft:light-dark(#eef2f7,#1a2538);--card:light-dark(#fff,#162131);
+ --hd:light-dark(#123f73,#0b2a4d);--hd-ink:#fff;--hd-mut:#cfe0f5;--hd-line:#8fb1d9;--hd-in:#fff;
+ --acc:light-dark(#123f73,#8fb8ea);--on:light-dark(#123f73,#8fb8ea);--on-ink:light-dark(#fff,#0f1722);--sous-bg:light-dark(#fde8e6,#3a1714);--sous:light-dark(#a1271b,#ff9a90);
+ --f:"IBM Plex Sans",system-ui,sans-serif;--fh:"IBM Plex Sans",system-ui,sans-serif;--fn:"IBM Plex Sans",system-ui,sans-serif;--rad:2px}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:var(--fs)/1.55 var(--f);overflow-x:clip}
+h1,h2,h3{font-family:var(--fh);line-height:1.1;margin:0}
+h1{font-size:clamp(30px,4.6vw,44px);font-weight:700}h2{font-size:24px}h3{font-size:19px;font-weight:700}
+.top{background:var(--hd);color:var(--hd-ink);padding:26px max(5vw,16px) 22px;border-bottom:2px solid var(--rule)}
+.top p{margin:6px 0 16px;max-width:70ch;color:var(--hd-mut)}
+.ccns{display:flex;flex-wrap:wrap;gap:6px}
+button{font:inherit;cursor:pointer;min-height:44px;border-radius:var(--rad);padding:8px 16px;border:1px solid currentColor;background:transparent;color:inherit}
+button:focus-visible,input:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.ccns button{font-family:var(--fn);font-size:14px;border-color:var(--hd-line)}
+.ccns button[aria-pressed=true],.vues button[aria-pressed=true],.favb[aria-pressed=true],.rech button[aria-pressed=true]{background:var(--hd-ink);color:var(--hd);border-color:var(--hd-ink)}
+.kpi{display:flex;flex-wrap:wrap;gap:6px 28px;margin-top:20px}
+.kpi b{display:block;font:500 24px/1.1 var(--fn)}
+.kpi span{font-size:13px;color:var(--hd-mut)}
+main{padding:22px max(5vw,16px) 48px;max-width:1240px}
+.themes{display:flex;gap:0;overflow-x:auto;margin-bottom:0}
+.themes button{flex:none;margin-right:-1px;border:1px solid var(--rule);border-bottom:0;background:var(--soft);font-family:var(--fh);font-weight:500;min-height:40px}
+.themes button[aria-pressed=true]{background:var(--card);font-weight:700}
+.themes small{opacity:.7;margin-left:6px;font-family:var(--fn)}
+.themes.wrap{flex-wrap:wrap;overflow:visible}
+#regles{background:var(--card);border:1px solid var(--rule);padding:4px 16px 8px}
+.rule,.ctsec{border-top:1px solid var(--rule);padding:16px 0 22px}
+#regles>.rule:first-child,#regles>.ctsec:first-child,#regles>.cond:first-child{border-top:0}
+.rule.old{opacity:.62}
+.meta{display:flex;flex-wrap:wrap;gap:8px 16px;color:var(--mut);font-size:13px;margin:6px 0 12px;font-family:var(--fn)}
+.tag{font-size:13px;padding:1px 8px;border-radius:var(--rad);background:var(--soft);color:var(--ink);font-family:var(--f)}
+.tag.relu{background:var(--soft);color:var(--ink);border:1px solid var(--line)}.tag.valide{background:var(--ink);color:var(--bg)}
+.tag.adhr{background:var(--ink);color:var(--bg)}
+.tag.sous{background:var(--sous-bg);color:var(--sous);font-weight:600;white-space:nowrap}
+.tag.warn{background:var(--warn-bg);color:var(--warn);white-space:nowrap}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:var(--fs)}
+th,td{text-align:left;padding:7px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font:700 13px/1.3 var(--fh);color:var(--ink);border-bottom:2px solid var(--rule)}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}td.n{font-family:var(--fn)}
+td.sm{font-size:14px}
+ul{margin:10px 0 0;padding-left:20px;color:var(--mut);font-size:15px}
+.gh{display:flex;flex-wrap:wrap;gap:.4rem 1rem;margin-top:8px;font-size:13px}.gh a{color:inherit}.sig{margin:.1rem 0 .4rem;font-size:15px;letter-spacing:.02em;opacity:.85}footer.pied{max-width:1100px;margin:2rem auto;padding:0 1rem;font-size:13px;color:var(--mut)}footer.pied a{color:inherit}
+.src{font-size:13px;margin-top:10px;font-family:var(--fn);color:var(--mut)}
+.src a,.cit a,.ct .src a,.note a,.cond a{color:var(--ink)}
+.none{padding:16px;background:var(--soft);border-radius:var(--rad)}
+.adh{display:flex;align-items:center;gap:10px;margin-top:16px;min-height:44px;font-weight:500}.adh input{width:22px;height:22px;accent-color:var(--acc)}
+.cond{font-size:14px;color:var(--mut);margin:0 0 10px}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mut)}.stack td:empty{display:none}#regles{padding:4px 12px 8px}}
+.rech{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:0 0 12px}.rech input{flex:1 1 280px;max-width:560px;font:16px var(--fn);padding:9px 12px;border:1px solid var(--hd-line);border-radius:var(--rad);background:var(--hd-in);color:var(--ink)}#qn{font-size:13px;color:var(--hd-mut)}
+.rech button,.favb,.vues button{border-color:var(--hd-line)}
+.note{font-size:13px;color:var(--mut);margin:.4rem 0 0}
+.vues{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 14px}
+.ct td:first-child{font-weight:500;width:28%}.ct td.v{width:40%}.ct .src{margin:0;font-size:13px}.ct .note{margin:.3rem 0 0}
+ul.syn{margin:.4rem 0 0;padding-left:1.1rem;color:var(--ink)}ul.syn li{margin:.25rem 0;line-height:1.45}
+ul.syn li.m-sous{list-style:none;margin-left:-1.1rem;padding:4px 10px;border-left:4px solid var(--sous);background:var(--sous-bg)}
+ul.syn li.m-warn{list-style:none;margin-left:-1.1rem;padding:4px 10px;border-left:4px solid #d08a00;background:var(--warn-bg)}
+.leg{display:flex;flex-wrap:wrap;gap:8px 16px;font-size:13px;color:var(--mut);margin:0 0 6px}.leg i{display:inline-block;width:12px;height:12px;margin-right:6px;vertical-align:-1px}
+.calc{margin:12px 0 0;font-size:15px}.calc td:first-child{width:12em;color:var(--mut)}
+.cit{font-size:14px;color:var(--mut)}.cit q{font-style:italic}
+.favb{min-height:36px;padding:4px 14px;font-size:15px;margin:0 0 14px}
+.rech button{min-height:40px;padding:4px 14px;white-space:nowrap}
+/* Paramètres */
+.par{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:14px;margin:14px 0 6px}
+.par label{display:block;border:1px solid var(--line);padding:14px;cursor:pointer;background:var(--bg);border-radius:var(--rad)}
+.par label:has(input:checked){border:2px solid var(--acc);padding:13px}
+.par input{width:20px;height:20px;accent-color:var(--acc);vertical-align:-4px;margin:0 8px 0 0}
+.par b{font-size:17px}.par p{margin:6px 0 10px;color:var(--mut);font-size:14px}
+.par .sw{display:flex;gap:4px}.par .sw i{flex:1;height:22px;border:1px solid #0002}
+/* A : serif, double filet, accent bordeaux */
+:root[data-da=a] .top{border-bottom:3px double var(--ink)}
+:root[data-da=a] .top p{font:italic 17px/1.5 "Source Serif 4",serif}
+:root[data-da=a] body{font-family:"Source Serif 4",Georgia,serif}
+:root[data-da=a] table,:root[data-da=a] .meta,:root[data-da=a] .src,:root[data-da=a] .rech,:root[data-da=a] button,:root[data-da=a] .kpi span{font-family:"Source Sans 3",sans-serif}
+:root[data-da=a] .kpi b{font:600 26px/1 "Source Serif 4",serif}
+:root[data-da=a] .rech input{border:0;border-bottom:1px solid var(--ink);padding-left:0}
+:root[data-da=a] .ccns button{border:0;border-bottom:2px solid transparent;padding:6px 2px;margin-right:12px;font-size:15px}
+:root[data-da=a] .ccns button[aria-pressed=true]{background:none;color:var(--acc);border-color:var(--acc);font-weight:600}
+:root[data-da=a] .themes{border-bottom:1px solid var(--line);margin-bottom:6px}
+:root[data-da=a] .themes button{border:0;background:none;font-family:"Source Sans 3",sans-serif;font-weight:400}
+:root[data-da=a] .themes button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+:root[data-da=a] #regles{border:0;padding:0;background:none}
+:root[data-da=a] .rule,:root[data-da=a] .ctsec{border-top:1px solid var(--acc)}
+:root[data-da=a] .rule h3,:root[data-da=a] .ctsec h3{font-weight:600;font-size:21px}
+:root[data-da=a] .src{font:italic 14px "Source Serif 4",serif}:root[data-da=a] .src a{color:var(--acc)}
+:root[data-da=a] th{font-family:"Source Sans 3",sans-serif;font-weight:600;color:var(--mut);border-bottom:1px solid var(--ink)}
+/* B : bandeau bleu, onglets soulignés, cartes, tableaux zébrés */
+:root[data-da=b] .top{border-bottom:0}
+:root[data-da=b] .ccns button,:root[data-da=b] .rech input{font-family:var(--f)}:root[data-da=b] .rech input{color:#1a2433;border-color:#fff}
+:root[data-da=b] .kpi b{font-weight:600}
+:root[data-da=b] .themes{border-bottom:2px solid var(--line);margin-bottom:16px}
+:root[data-da=b] .themes button{border:0;border-bottom:3px solid transparent;margin:0 0 -2px;background:none;color:var(--mut)}
+:root[data-da=b] .themes button[aria-pressed=true]{border-color:var(--acc);color:var(--acc);font-weight:600;background:none}
+:root[data-da=b] #regles{background:none;border:0;padding:0}
+:root[data-da=b] .rule,:root[data-da=b] .ctsec{background:var(--card);border:1px solid var(--line);padding:16px 18px;margin-bottom:14px}
+:root[data-da=b] th{background:var(--soft);border-bottom:0;font-family:var(--f);font-weight:600;color:var(--mut)}
+:root[data-da=b] tbody tr:nth-child(even) td{background:light-dark(#fafbfc,#18243a)}
+:root[data-da=b] .src{font-family:var(--f)}:root[data-da=b] .src a{color:var(--acc)}
+:root[data-da=b] .tag.relu{background:light-dark(#e4ecf6,#1f3352);color:var(--acc);border:0}
+/* O : thème d'origine (menthe) */
+:root[data-da=o]{--bg:light-dark(#fff,#0b0b0b);--ink:light-dark(#0b0b0b,#f2f2f2);--mut:light-dark(#555,#a8a8a8);--line:light-dark(#e3e3e3,#2a2a2a);--soft:light-dark(#f5f5f5,#161616);--card:var(--bg);
+ --hd:#b8f5d0;--hd-ink:#0b0b0b;--hd-mut:#0b0b0b;--hd-line:#0b0b0b;--hd-in:#fff;--acc:light-dark(#0b0b0b,#b8f5d0);
+ --sous-bg:#ffd7d2;--sous:#8a1c0f;--f:Inter,system-ui,sans-serif;--fh:"Space Grotesk",Inter,sans-serif;--fn:Inter,system-ui,sans-serif;--rad:999px;--fs:16px}
+:root[data-da=o] .top{border-bottom:0}
+:root[data-da=o] button{border-width:2px}
+:root[data-da=o] .ccns button[aria-pressed=true],:root[data-da=o] .vues button[aria-pressed=true],:root[data-da=o] .favb[aria-pressed=true],:root[data-da=o] .rech button[aria-pressed=true]{color:#b8f5d0}
+:root[data-da=o] .rech input{border-radius:6px;color:#0b0b0b}
+:root[data-da=o] .kpi b{font:700 32px/1 "Space Grotesk",sans-serif}
+:root[data-da=o] .themes{gap:8px;padding-bottom:6px;margin-bottom:20px}
+:root[data-da=o] .themes button{margin:0;border:2px solid var(--line);background:none;font-family:Inter,sans-serif;font-weight:400}
+:root[data-da=o] .themes button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+:root[data-da=o] #regles{border:0;padding:0;background:none}
+:root[data-da=o] .rule,:root[data-da=o] .ctsec{border-top:2px solid var(--ink)}
+:root[data-da=o] th{font-family:Inter,sans-serif;font-weight:600;color:var(--mut);border-bottom:1px solid var(--line)}
+:root[data-da=o] .tag.relu{background:#b8f5d0;color:#0b0b0b;border:0}
+:root[data-da=o] .par label{border-radius:8px}
+</style>
+<script>{let d="a";try{d=localStorage.getItem("ccnx_da")||"a"}catch(_){}if(d==="a"||d==="b"||d==="o")document.documentElement.dataset.da=d}</script>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+<header class="top">
+<h1 id="titre">Conventions collectives exécutables</h1>
+<p id="sig" class="sig" hidden></p>
+<p id="sous">Règles conventionnelles sourcées article par article, avec leurs périodes d'effet.</p>
+<button id="favb" class="favb" type="button" aria-pressed="false" hidden>☆ Ajouter à mes favoris</button>
+<div class="vues" id="vues" role="group" aria-label="Vue"><button data-v="ccn">Conventions</button><button data-v="ct">Code du travail</button><button data-v="par">Paramètres</button></div>
+<div class="rech" id="rech"><input id="q" type="search" placeholder="Rechercher une convention : IDCC, nom, abréviation, métier (ex. 1486, syntec, coiffeur, HCR)" aria-label="Rechercher une convention" autocomplete="off"><button id="favf" type="button" aria-pressed="false">★ Mes favoris</button><span id="qn"></span></div>
+<div class="ccns" id="ccns" role="group" aria-label="Convention"></div>
+<label id="adhl" class="adh" hidden><input type="checkbox" id="adh"> Entreprise adhérente à une organisation signataire des textes non étendus</label>
+<div class="kpi" id="kpi"></div>
+</header>
+<main>
+<div class="themes" id="themes" role="group" aria-label="Thème"></div>
+<div id="regles"></div>
+</main>
+<footer class="pied" id="pied" hidden></footer>
+<script>
+{
+const D=/*DATA*/[];
+const SM=/*SMIC*/null;
+const CT=/*CT*/null;
+const SITE=/*SITE*/null;
+const GH=SITE?"https://github.com/"+SITE.depot:null;
+if(SITE){document.title=SITE.titre+" · "+SITE.sous_titre;document.getElementById("titre").textContent=SITE.titre;const g=document.getElementById("sig");g.textContent=SITE.sous_titre;g.hidden=false;const f=document.getElementById("pied");f.hidden=false;f.innerHTML=`${SITE.titre} est une base ouverte et sourcée : chaque règle renvoie à son article sur Légifrance. Données sous ${SITE.licence_donnees}, code sous ${SITE.licence_code}. <a href="${GH}" target="_blank" rel="noopener">Code et données sur GitHub</a> · <a href="${GH}/blob/${SITE.branche}/CONTRIBUTING.md" target="_blank" rel="noopener">Contribuer</a> · <a href="${GH}/issues/new" target="_blank" rel="noopener">Signaler une erreur</a>. Ne remplace pas la lecture du texte officiel.`}
+function ghLiens(c,r){if(!GH)return "";const f=`ccn/${c.idcc}.json`,b=SITE.branche;const t=encodeURIComponent(`IDCC ${c.idcc} · ${r?r.id:"convention"} : `),bd=encodeURIComponent(`Convention : ${c.titre} (IDCC ${c.idcc})\nRègle : ${r?r.id+" ("+r.theme+")":"—"}\nFichier : ${f}${r?._l?"#L"+r._l:""}\n\nCe qui est faux ou manquant :\n\nSource (article, lien Légifrance) :\n`);
+ return `<div class="gh"><a href="${GH}/edit/${b}/${f}" target="_blank" rel="noopener">✎ Modifier sur GitHub</a>${r?._l?`<a href="${GH}/blob/${b}/${f}#L${r._l}" target="_blank" rel="noopener">Voir la règle dans le fichier</a>`:""}<a href="${GH}/issues/new?title=${t}&body=${bd}" target="_blank" rel="noopener">Signaler une erreur</a></div>`}
+const mois=l=>l.duree*({mois:1,semaines:7/30.4,jours:1/30.4,jours_ouvres:1/21.7}[l.unite]||1);
+const catsDe=(c,l)=>{const cs=(l.categories||[]).filter(x=>x!=="tous");if(cs.length)return cs;const ns=(l.niveaux||[]).map(id=>c.classifications.flatMap(g=>g.niveaux).find(n=>n.id===id)?.categorie).filter(x=>x&&x!=="tous");return [...new Set(ns)]};
+function essaiLegal(c,p,l){if(!CT)return null;const cs=catsDe(c,l),D=CT.essai.duree_max_mois;const v=cs.map(x=>D[x]).filter(x=>x);if(!v.length)return null;const lg=Math.min(...v),cl=l.conclu_le||p.conclu_le;
+ if(mois(l)>=lg-0.01)return {lg,txt:"",cls:""};
+ if(cl&&cl<CT.essai.accords_courts_valables_apres)return {lg,cls:"sous",txt:`Accord du ${fd(cl)}, antérieur au 26/06/2008 : la durée légale (${lg} mois) peut s'appliquer (art. L. 1221-22)`};
+ return {lg,cls:"",txt:cl?`Accord du ${fd(cl)}, postérieur au 26/06/2008 : la durée conventionnelle plus courte s'impose (art. L. 1221-22)`:"Date de l'accord inconnue"}}
+const smicAu=d=>SM?SM.periodes.filter(p=>p.debut<=d).pop():null;
+const eqv=(p,h)=>{let b=p.base_horaire_mensuelle??151.67;if(Math.abs(b-151.67)<0.02)b=35*52/12;return Math.round(h*({horaire:1,mensuel:b,annuel:b*12}[p.unite])*100)/100};
+const TH=[["synthese","Synthèse"],["minima","Minima"],["anciennete","Ancienneté"],["maladie","Maladie"],["majorations","Majorations"],["preavis","Préavis"],["periode_essai","Période d'essai"],["primes","Primes"],["deplacements","Déplacements"],["conges","Congés supp."],["absences","Absences rémunérées"],["feries","Jours fériés"],["avantages","Avantages, pauses"],["temps_travail","Temps de travail"],["nuit","Travail de nuit"],["anciennete_absences","Absences et ancienneté"]];
+const ABL={maladie:"Maladie non professionnelle",accident_trajet:"Accident de trajet",accident_travail:"Accident du travail",maladie_professionnelle:"Maladie professionnelle",maternite:"Congé de maternité",paternite:"Congé de paternité",adoption:"Congé d'adoption",conge_parental_temps_plein:"Congé parental à temps plein",conge_parental_temps_partiel:"Congé parental à temps partiel",presence_parentale:"Congé de présence parentale",proche_aidant:"Congé de proche aidant",solidarite_familiale:"Congé de solidarité familiale",conge_sans_solde:"Congé sans solde",conge_sabbatique:"Congé sabbatique",creation_entreprise:"Congé pour création d'entreprise",greve:"Grève",mise_a_pied:"Mise à pied disciplinaire",service_national:"Service national, réserve",formation:"Formation",conges_payes:"Congés payés",absences_autorisees:"Absences autorisées",activite_partielle:"Activité partielle",absence_injustifiee:"Absence injustifiée",toutes_suspensions:"Toutes les suspensions du contrat",autre:"Autre"};
+const PEC={totale:"Comptée",moitie:"Comptée pour moitié",limitee:"Comptée dans une limite",aucune:"Non comptée (déduite)"};
+const POUR={tous:"tous les droits liés à l'ancienneté",prime_anciennete:"prime d'ancienneté",indemnite_licenciement:"indemnité de licenciement",preavis:"préavis",maladie:"maintien de salaire maladie",conges:"congés"};
+const RANG={aucune:0,limitee:1,moitie:1,totale:2};
+const lgAnc=k=>CT?.anciennete_absences?.[k];
+const dur=j=>j===366?"1 an":j%365===0?j/365+" an"+(j>365?"s":""):j%30===0?j/30+" mois":j+" jours";
+function pecTxt(l){let t=PEC[l.prise_en_compte];if(l.prise_en_compte!=="limitee")return t;const lim=l.limite_par_anciennete?l.limite_par_anciennete.map(x=>dur(x.jours)+" dès "+x.annees+" an"+(x.annees>1?"s":"")).join(", "):dur(l.limite_jours);
+ return l.mode==="excedent"?`Comptée jusqu'à ${lim}, seul l'excédent est ${l.reste==="moitie"?"compté pour moitié":"déduit"}`:l.mode==="plafond_cumule"?`Comptée dans la limite de ${lim} cumulés`:l.mode==="seuil"?`Comptée si l'absence continue ne dépasse pas ${lim}, sinon déduite`:t+" ("+lim+")"}
+function ancLegalTab(sd){const L=CT?.anciennete_absences;if(!L)return "";return `<p class="none">${sd?"":"Convention pas encore relevée sur ce point. "}Règle légale (absences non visées par la convention) :</p><table class="stack"><thead><tr><th>Absence</th><th>Code du travail</th><th>Source</th></tr></thead><tbody>${Object.entries(L).map(([k,v])=>`<tr><td>${e(ABL[k]||k)}</td><td>${e(PEC[v.prise_en_compte])} : ${e(v.texte)}</td><td>${v.url?`<a href="${e(v.url)}" target="_blank" rel="noopener">${e(v.source)}</a>`:e(v.source||"")}</td></tr>`).join("")}</tbody></table>`}
+const CAT={ouvrier:"Ouvriers",employe:"Employés",technicien:"Techniciens",agent_maitrise:"Agents de maîtrise",etam:"ETAM",cadre:"Cadres",tous:"Tous"};
+const MOT={licenciement:"Licenciement",demission:"Démission",tous:"Licenciement et démission"};
+const ORI={toutes:"Toutes origines",non_professionnelle:"Maladie, accident non professionnel",professionnelle:"AT, maladie professionnelle"};
+const UN={mois:"mois",jours:"jours",jours_ouvres:"jours ouvrés",semaines:"semaines"};
+const e=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const fd=d=>d?d.split("-").reverse().join("/"):"";
+const t=new Date(),today=`${t.getFullYear()}-${String(t.getMonth()+1).padStart(2,"0")}-${String(t.getDate()).padStart(2,"0")}`;
+const eur=(v,u)=>v.toLocaleString("fr-FR",{minimumFractionDigits:2,maximumFractionDigits:2})+" €"+(u==="horaire"?" / h":u==="annuel"?" / an":" / mois");
+
+const nrm=x=>String(x??"").toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g,"").replace(/[^a-z0-9]+/g," ").trim();
+const lev=(a,b)=>{if(Math.abs(a.length-b.length)>2)return 9;let p=[...Array(b.length+1).keys()];for(let i=1;i<=a.length;i++){const q=[i];for(let j=1;j<=b.length;j++)q[j]=Math.min(p[j]+1,q[j-1]+1,p[j-1]+(a[i-1]===b[j-1]?0:1));p=q}return p[b.length]};
+const IX=D.map(c=>{const txt=nrm([c.titre,c.titre_court,...(c.mots_cles||[]),...c.regles.map(r=>r.champ?.activite||"")].join(" "));return {c,txt,mots:[...new Set(txt.split(" "))]}});
+function score(ix,q){const toks=nrm(q).split(" ").filter(Boolean);if(!toks.length)return 1;let s=0;
+ for(const t of toks){let b=0;
+  if(/^\d+$/.test(t)){const id=ix.c.idcc,tt=t.replace(/^0+/,"");if(id===t.padStart(4,"0"))b=10;else if(id.startsWith(t)||id.replace(/^0+/,"").startsWith(tt))b=6}
+  if(!b&&ix.txt.includes(t))b=t.length>2?5:3;
+  if(!b)for(const m of ix.mots){if(m.startsWith(t)&&t.length>1){b=Math.max(b,4)}else if(t.length>=4){const k=t.length>=7?2:1;const d=Math.min(lev(t,m),m.length>t.length?lev(t,m.slice(0,t.length)):9);if(d<=k)b=Math.max(b,3-d)}}
+  if(!b)return 0;s+=b}
+ return s}
+let q="",favOnly=false,fav=new Set();
+try{fav=new Set(JSON.parse(localStorage.getItem("ccnx_fav")||"[]"))}catch(_){}
+const saveFav=()=>{try{localStorage.setItem("ccnx_fav",JSON.stringify([...fav]))}catch(_){}};
+let cur=D[0]?.idcc,th="synthese",adh=false,vue="ccn",cts=CT?.sections?.[0]?.id;
+try{const s=JSON.parse(localStorage.getItem("ccnx")||"{}");if(D.some(c=>c.idcc===s.c))cur=s.c;if(s.t)th=s.t;adh=!!s.a;if(s.v==="ct"&&CT?.sections?.length)vue="ct";if(CT?.sections?.some(x=>x.id===s.s))cts=s.s}catch(_){}
+const lib=(c,id)=>{for(const g of c.classifications)for(const n of g.niveaux)if(n.id===id)return n.libelle;return id};
+const champ=(c,l)=>([...(l.categories||[]).map(x=>CAT[x]||x),...(l.niveaux||[]).map(n=>lib(c,n))].join(", ")||"Tous")+(l.condition?" ("+l.condition+")":"");
+const okAdh=r=>adh||!r.champ?.adherents;
+const enCours=r=>okAdh(r)&&r.effet.debut<=today&&(!r.effet.fin||r.effet.fin>=today);
+const EVL={mariage_pacs:"Mariage ou PACS du salarié",mariage_enfant:"Mariage d'un enfant",naissance:"Naissance",adoption:"Arrivée d'un enfant en vue d'adoption",deces_enfant:"Décès d'un enfant",deces_conjoint:"Décès du conjoint, partenaire de PACS, concubin",deces_parent:"Décès du père ou de la mère",deces_beau_parent:"Décès du beau-père ou de la belle-mère",deces_frere_soeur:"Décès d'un frère ou d'une sœur",deces_grand_parent:"Décès d'un grand-parent",deces_petit_enfant:"Décès d'un petit-enfant",deces_autre:"Autre décès",handicap_enfant:"Annonce d'un handicap, d'une pathologie chronique ou d'un cancer chez un enfant",enfant_malade:"Enfant malade",demenagement:"Déménagement",autre:"Autre"};
+const UJ={ouvrables:"jours ouvrables",ouvres:"jours ouvrés",calendaires:"jours calendaires",heures:"heures"};
+const UJ1={ouvrables:"jour ouvrable",ouvres:"jour ouvré",calendaires:"jour calendaire",heures:"heure"};
+const jr=l=>l.jours!=null?(String(l.jours).replace(".",",")+" "+(l.jours<=1?(UJ1[l.unite]||"jour"):(UJ[l.unite]||"jours"))):"";
+const lgAbs=k=>CT?.absences?.[k];
+function absLegal(sd){if(!CT?.absences)return "";return `<p class="none">${sd?"":"Convention pas encore relevée sur ce point. "}Minimum légal applicable (art. L. 3142-4, jours ouvrables) :</p><table class="stack"><thead><tr><th>Événement</th><th>Minimum légal</th></tr></thead><tbody>${Object.entries(CT.absences).map(([k,v])=>`<tr><td>${e(EVL[k])}</td><td>${e(v)} jour${v>1?"s":""}</td></tr>`).join("")}</tbody></table>`}
+function gen(c,lignes,lab){return `<table class="stack"><thead><tr><th>${e(lab)}</th><th>Valeur</th><th>Conditions</th></tr></thead><tbody>${lignes.map(l=>`<tr><td>${e(l.libelle)}</td><td>${e([jr(l),l.heures!=null?String(l.heures).replace(".",",")+" h":"",l.taux!=null?String(l.taux).replace(".",",")+" %":"",l.montant!=null?l.montant.toLocaleString("fr-FR",{minimumFractionDigits:2})+" €"+(l.unite?" "+l.unite:""):"",l.valeur].filter(Boolean).join(" · "))}</td><td>${e([l.anciennete_min_annees?l.anciennete_min_annees+" ans d'ancienneté":"",l.anciennete_min_mois?l.anciennete_min_mois+" mois d'ancienneté":"",l.categories?l.categories.map(x=>CAT[x]).join(", "):"",l.condition].filter(Boolean).join(" · "))}</td></tr>`).join("")}</tbody></table>`}
+const n2f=v=>Number(v).toLocaleString("fr-FR",{maximumFractionDigits:2});
+const H35=151.67,m35=v=>Math.round(v*H35*100)/100;
+const ASS={brut:"En brut",net:"En net",non_precise:"Non précisé par la convention (le maintien légal, art. D. 1226-1, vise la rémunération brute)"};
+const ASSc={brut:"en brut",net:"en net",non_precise:"brut ou net non précisé"};
+const SUJ={assiette:"Brut ou net",plafond:"Plafond",reference:"Salaire de référence",decompte:"Décompte"};
+function maintienCalc(p){const dec=p.decompte||(p.periode_reference_mois?p.periode_reference_mois+" mois glissants":"");const ref=p.salaire_reference||p.base;
+ if(!p.assiette&&!ref&&!dec)return "";
+ const rows=[["Brut ou net",p.assiette?ASS[p.assiette]+(p.plafond_net?" · plafonné au net qu'aurait perçu le salarié":p.assiette!=="net"?" · pas de plafond au net écrit":""):"Non relevé"],["Salaire de référence",ref||"Non précisé par la convention (légal : rémunération que le salarié aurait perçue s'il avait continué à travailler)"],["Décompte des droits",dec||"Non précisé par la convention (légal : 12 mois antérieurs, art. D. 1226-4)"]];
+ return `<table class="stack calc"><tbody>${rows.map(([a,b])=>`<tr><td>${e(a)}</td><td>${e(b)}</td></tr>`).join("")}</tbody></table>${p.citations?.length?`<ul class="cit">${p.citations.map(x=>`<li>${e(SUJ[x.sujet]||x.sujet)} : <q>${e(x.extrait)}</q> (${x.article?`<a href="https://www.legifrance.gouv.fr/conv_coll/id/${e(x.article)}" target="_blank" rel="noopener">art. ${e(x.num)}</a>`:"art. "+e(x.num)})</li>`).join("")}</ul>`:""}`}
+const PRV={licenciement:1,tous:1};
+function alertes(c,r){const p=r.parametres,A=[];
+ if(r.theme==="minima"){const sp=smicAu(today);if(sp){const eq=eqv(p,sp.horaire),n=p.valeurs.filter(v=>v.montant<eq).length;if(n)A.push(["sous",`${n} niveau${n>1?"x":""} sous le SMIC (${eur(eq,p.unite)}) : le SMIC s'applique`])}}
+ if(r.theme==="absences")(p.lignes||[]).forEach((l,i)=>{const g=lgAbs(l.evenement);if(g!=null&&l.jours!=null&&l.jours<g&&l.unite!=="heures")A.push(["sous","Le légal s'applique",i])});
+ if(r.theme==="anciennete_absences")(p.lignes||[]).forEach((l,i)=>{const g=lgAnc(l.absence);if(g&&RANG[l.prise_en_compte]<RANG[g.prise_en_compte])A.push(["sous","Le légal s'applique : "+PEC[g.prise_en_compte].toLowerCase(),i])});
+ if(r.theme==="periode_essai")(p.lignes||[]).forEach((l,i)=>{const g=essaiLegal(c,p,l);if(g?.cls==="sous")A.push(["warn",g.txt,i])});
+ if(r.theme==="preavis")for(const l of p.lignes||[]){if(!PRV[l.motif||"tous"])continue;const a=l.anciennete_min_annees||0,lg=a>=2?2:a>=0.5?1:null;if(lg&&mois(l)<lg-0.01)A.push(["sous",`Préavis de licenciement ${champ(c,l)} dès ${a} an(s) : ${l.duree} ${UN[l.unite]}, le préavis légal de ${lg} mois s'applique (art. L. 1234-1)`])}
+ if(r.theme==="maladie"){const am=p.anciennete_min_mois??0,ca=p.carence_jours??0,w=[];if(am>12)w.push(`ancienneté requise ${n2f(am/12)} ans (légal : 1 an)`);if(ca>7&&p.origine!=="professionnelle")w.push(`carence ${ca} j (légal : 7 j)`);if(w.length)A.push(["warn",`Maintien légal plus favorable dans certains cas : ${w.join(", ")} ; comparer et retenir le plus favorable`])}
+ return A}
+const TYM={heures_supplementaires:"Heures supplémentaires",heures_complementaires:"Heures complémentaires",nuit:"Nuit",dimanche:"Dimanche",jour_ferie:"Jour férié",astreinte:"Astreinte",autre:"Autre"};
+function resume(c,r){const p=r.parametres,L=p.lignes||[];const lg=l=>[l.libelle||"",[jr(l),l.heures!=null?n2f(l.heures)+" h":"",l.taux!=null?n2f(l.taux)+" %":"",l.montant!=null?n2f(l.montant)+" €"+(l.unite&&r.theme==="avantages"?" "+l.unite:""):"",l.valeur||""].filter(Boolean).join(", ")].filter(Boolean).join(" : ")+(l.anciennete_min_annees?` (${l.anciennete_min_annees} ans d'ancienneté)`:"")+(l.anciennete_min_mois?` (${l.anciennete_min_mois} mois d'ancienneté)`:"")+(l.condition?` (${l.condition})`:"");
+ switch(r.theme){
+ case "minima":{const v=p.valeurs.map(x=>x.montant);return [`Salaires minima de ${eur(Math.min(...v),p.unite)} à ${eur(Math.max(...v),p.unite)} (${v.length} niveaux)`+(p.unite==="horaire"?`, soit ${eur(m35(Math.min(...v)),"mensuel")} à ${eur(m35(Math.max(...v)),"mensuel")} pour un temps plein (151,67 h)`:"")]}
+ case "anciennete":return [`Prime d'ancienneté : ${(p.paliers||[]).map(x=>`${p.base==="montant_fixe"?n2f(x.taux)+" €":n2f(x.taux)+" %"} après ${x.annees} ans`).join(", ")}${p.base==="minimum_conventionnel"?" (du minimum conventionnel)":p.base==="salaire_reel"?" (du salaire réel)":""}`];
+ case "maladie":return [`Maintien de salaire${p.origine==="professionnelle"?" (AT/MP)":p.origine==="non_professionnelle"?" (maladie)":""} : ${(p.paliers||[]).map(x=>`${x.anciennete_min_annees} an(s) → ${x.periodes.map(q=>q.jours+" j à "+n2f(q.taux)+" %").join(" puis ")}`).join(" ; ")}, carence ${p.carence_jours??0} j${p.assiette?", "+ASSc[p.assiette]+(p.plafond_net&&p.assiette!=="net"?" plafonné au net":""):""}${p.decompte?", décompte : "+p.decompte:""}`];
+ case "majorations":return L.map(l=>`${TYM[l.type]||l.type}${l.libelle?" ("+l.libelle+")":l.de_heure?` (${l.de_heure}e heure${l.a_heure?" à "+l.a_heure+"e":" et +"})`:""} : ${n2f(l.taux)}${l.unite==="euros"?" €":l.unite==="repos_pourcent"?" % en repos":" %"}`);
+ case "preavis":{const d=[...L].sort((a,b)=>mois(a)-mois(b)).map(l=>l.duree+" "+UN[l.unite]);return [`Préavis : de ${d[0]} à ${d[d.length-1]}`+` selon la catégorie et l'ancienneté`]}
+ case "periode_essai":return L.map(l=>`Période d'essai ${champ(c,l)} : ${l.duree} ${UN[l.unite]}${l.renouvellement?", renouvelable "+l.renouvellement+" "+UN[l.unite]:""}`);
+ case "primes":return L.map(l=>`${l.libelle} : ${l.montant!=null?n2f(l.montant)+" €":l.taux!=null?n2f(l.taux)+" %"+(l.assiette?" de "+l.assiette.toLowerCase():""):""}${l.periodicite?" ("+l.periodicite+")":""}`);
+ case "deplacements":return [`Indemnités de petits déplacements : ${p.zones.length} zones${p.repas!=null?", repas "+n2f(p.repas)+" €":""}`];
+ case "anciennete_absences":return L.map(l=>`${ABL[l.absence]||l.absence}${l.condition&&!l.mode?" ("+l.condition+")":""} : ${pecTxt(l).toLowerCase()}`);
+ case "absences":return L.map(l=>{const g=lgAbs(l.evenement);return lg(l)+(g!=null&&l.jours!=null&&l.jours<g&&l.unite!=="heures"?` → minimum légal de ${g} jours`:"")});
+ default:return L.map(lg)}}
+function synthese(c){const T=TH.filter(([k])=>k!=="synthese");let h="";
+ for(const [k,lab] of T){const rs=c.regles.filter(r=>r.theme===k&&enCours(r));if(!rs.length)continue;
+  h+=`<section class="rule"><h3>${e(lab)}</h3><ul class="syn">${rs.map(r=>{const tg=[r.champ?.categories?.map(x=>CAT[x]).join(", "),r.champ?.territoire,r.champ?.activite].filter(Boolean).join(" · ");const al=alertes(c,r);return resume(c,r).map((t,i)=>{const a=al.filter(x=>x[2]===i||(x[2]==null&&i===0)),cl=a.some(x=>x[0]==="sous")?"m-sous":a.length?"m-warn":"";return `<li class="${cl}">${tg?`<b>${e(tg)}</b> : `:""}${e(t)}${a.map(x=>` <span class="tag ${x[0]}">${e(x[1])}</span>`).join("")}</li>`}).join("")}).join("")}</ul></section>`}
+ return `<p class="cond">Toutes les règles conventionnelles en vigueur aujourd'hui${adh?"":" (hors textes réservés aux entreprises adhérentes)"}. Détail et sources dans chaque rubrique.</p><p class="leg"><span><i style="background:#c2341f"></i>Le légal est plus favorable : il s'applique</span><span><i style="background:#d08a00"></i>Le légal peut être plus favorable selon le cas : à comparer</span></p>`+(h||`<p class="none">Aucune règle en vigueur.</p>`)}
+function corps(c,r){
+ const p=r.parametres;
+ if(r.theme==="absences"){const vus=new Set(p.lignes.map(l=>l.evenement));const manq=CT?.absences?Object.keys(CT.absences).filter(k=>!vus.has(k)):[];
+  return `<table class="stack"><thead><tr><th>Événement</th><th>Convention</th><th>Minimum légal</th><th>Conditions</th></tr></thead><tbody>${p.lignes.map(l=>{const g=lgAbs(l.evenement);const sous=g!=null&&l.jours!=null&&l.jours<g&&l.unite!=="heures";return `<tr><td>${e(l.libelle||EVL[l.evenement])}</td><td>${e(jr(l))}${sous?` <span class="tag sous">Inférieur au légal : ${e(g)} jours ouvrables s'appliquent</span>`:""}</td><td>${g!=null?e(g+" j"):""}</td><td>${e([l.anciennete_min_mois?l.anciennete_min_mois+" mois d'ancienneté":"",l.categories?l.categories.map(x=>CAT[x]).join(", "):"",l.condition].filter(Boolean).join(" · "))}</td></tr>`}).join("")}${manq.map(k=>`<tr><td>${e(EVL[k])}</td><td><i>Rien dans la convention</i></td><td>${e(CT.absences[k]+" j")}</td><td>Minimum légal</td></tr>`).join("")}</tbody></table>`}
+
+ if(r.theme==="anciennete_absences")return `<p class="cond">Ancienneté retenue pour : ${e((p.pour||["tous"]).map(x=>POUR[x]).join(", "))}</p><table class="stack"><thead><tr><th>Absence</th><th>Convention</th><th>Code du travail</th><th>Conditions</th></tr></thead><tbody>${p.lignes.map(l=>{const g=lgAnc(l.absence),sous=g&&RANG[l.prise_en_compte]<RANG[g.prise_en_compte];return `<tr><td>${e(l.libelle||ABL[l.absence]||l.absence)}</td><td>${e(pecTxt(l))}${sous?` <span class="tag sous">Le légal s'applique</span>`:""}</td><td>${g?e(PEC[g.prise_en_compte]):""}</td><td>${e([l.article,l.mode?l.condition:l.condition].filter(Boolean).join(" · "))}</td></tr>`}).join("")}</tbody></table>`+ancLegalTab(true);
+ if(r.theme==="temps_travail")return gen(c,p.lignes,"Règle");
+ if(r.theme==="nuit")return gen(c,p.lignes,"Règle");
+ if(r.theme==="conges")return gen(c,p.lignes,"Congé");
+ if(r.theme==="feries")return gen(c,p.lignes,"Règle");
+ if(r.theme==="avantages")return gen(c,p.lignes,"Avantage");
+ if(r.theme==="minima"){
+  const rd=r.effet.fin&&r.effet.fin<today?r.effet.fin:r.effet.debut>today?r.effet.debut:today,sp=smicAu(rd),eq=sp?eqv(p,sp.horaire):null;
+  return `<div class="scroll"><table><thead><tr><th>Niveau</th><th>Catégorie</th><th class="n">Minimum</th>${p.unite==="horaire"?`<th class="n">Mensuel temps plein (151,67 h)</th>`:""}${sp?`<th class="n">SMIC en vigueur depuis le ${e(fd(sp.debut))}</th>`:""}</tr></thead><tbody>${p.valeurs.map(v=>{const n=c.classifications.flatMap(g=>g.niveaux).find(x=>x.id===v.niveau);return `<tr><td>${e(n?.libelle||v.niveau)}</td><td>${e(CAT[n?.categorie]||"")}</td><td class="n">${e(eur(v.montant,p.unite))}</td>${p.unite==="horaire"?`<td class="n">${e(eur(m35(v.montant),"mensuel"))}</td>`:""}${sp?`<td class="n">${v.montant<eq?`<span class="tag sous" title="Minimum conventionnel inférieur au SMIC de ${e(eur(Math.round((eq-v.montant)*100)/100,p.unite))}">${e(eur(eq,p.unite))}</span>`:""}</td>`:""}</tr>`}).join("")}</tbody></table></div>${p.assiette?`<p class="cond">Assiette : ${e(p.assiette)}</p>`:""}${sp?`<p class="cond">SMIC légal en vigueur depuis le ${e(fd(sp.debut))} : ${e(eur(sp.horaire,"horaire"))}${p.unite!=="horaire"?", soit "+e(eur(eq,p.unite))+" pour "+e(String(p.base_horaire_mensuelle??151.67).replace(".",","))+" h par mois":""} (${sp.url?`<a href="${e(sp.url)}" target="_blank" rel="noopener">${e(sp.texte)}</a>`:e(sp.texte)}). Un minimum inférieur ne s'applique pas : le salarié a droit au SMIC, indiqué en rouge dans la grille. Comparaison brute, sans tenir compte des différences d'assiette.</p>`:""}`}
+ if(r.theme==="periode_essai"){const rows=p.lignes.map(l=>{const g=essaiLegal(c,p,l);return `<tr><td>${e(champ(c,l))}</td><td>${e(l.duree+" "+UN[l.unite])}</td><td>${e(l.renouvellement?l.renouvellement+" "+UN[l.unite]:"Non")}</td><td>${g?`${e(g.lg+" mois")}${g.txt?` <span class="tag ${g.cls}" title="${e(CT.essai.regle)}">${e(g.txt)}</span>`:""}`:""}</td></tr>`}).join("");
+  return `<table class="stack"><thead><tr><th>Salariés</th><th>Durée</th><th>Renouvellement</th><th>Durée légale maximale</th></tr></thead><tbody>${rows}</tbody></table>`+(p.conclu_le?`<p class="note">Durée fixée par un accord conclu le ${e(fd(p.conclu_le))}.</p>`:"");}
+ if(r.theme==="preavis")return `<table class="stack"><thead><tr><th>Rupture</th><th>Salariés</th><th>Ancienneté</th><th>Durée</th></tr></thead><tbody>${p.lignes.map(l=>`<tr><td>${e(MOT[l.motif||"tous"])}</td><td>${e(champ(c,l))}</td><td>${e(l.anciennete_min_annees?(l.anciennete_min_annees<1?l.anciennete_min_annees*12+" mois":l.anciennete_min_annees+" ans")+" et plus":"Dès l'embauche")}</td><td>${e(l.duree+" "+UN[l.unite])}</td></tr>`).join("")}</tbody></table>`;
+ if(r.theme==="maladie")return `<p class="cond">${e(ORI[p.origine||"toutes"])} · carence ${e(p.carence_jours??0)} jour(s) · ancienneté requise ${e((p.anciennete_min_mois??0)/12)} an(s)</p><table class="stack"><thead><tr><th>Ancienneté</th><th>Indemnisation</th></tr></thead><tbody>${p.paliers.map(x=>`<tr><td>${e(x.anciennete_min_annees)} ans et plus</td><td>${e(x.periodes.map(q=>q.jours+" j à "+String(q.taux).replace(".",",")+" %").join(", puis "))}${x.carence_jours!=null?" (carence "+e(x.carence_jours)+" j)":""}</td></tr>`).join("")}</tbody></table>${maintienCalc(p)}${alertes(c,r).map(a=>`<p class="cond"><span class="tag ${a[0]}">${e(a[1])}</span></p>`).join("")}`;
+ if(r.theme==="majorations")return `<table class="stack"><thead><tr><th>Type</th><th>Détail</th><th>Taux</th></tr></thead><tbody>${p.lignes.map(l=>`<tr><td>${e({heures_supplementaires:"Heures supplémentaires",heures_complementaires:"Heures complémentaires",nuit:"Nuit",dimanche:"Dimanche, jour férié",jour_ferie:"Jour férié",astreinte:"Astreinte",autre:"Autre"}[l.type])}</td><td>${e(l.libelle||(l.de_heure?`De la ${l.de_heure}e heure${l.a_heure?" à la "+l.a_heure+"e":" et au-delà"}`:""))}</td><td>${e(l.taux+(l.unite==="euros"?" €":l.unite==="repos_pourcent"?" % en repos":" %"))}</td></tr>`).join("")}</tbody></table>`;
+ if(r.theme==="primes")return `<table class="stack"><thead><tr><th>Prime</th><th>Montant</th><th>Conditions</th></tr></thead><tbody>${p.lignes.map(l=>`<tr><td>${e(l.libelle)}</td><td>${e(l.montant!=null?l.montant.toLocaleString("fr-FR",{minimumFractionDigits:2})+" €":l.taux!=null?l.taux+" %"+(l.assiette?" de "+l.assiette.toLowerCase():""):"")}</td><td>${e([l.periodicite,l.versement,l.categories&&l.categories.map(x=>CAT[x]).join(", ")].filter(Boolean).join(" · "))}</td></tr>`).join("")}</tbody></table>`;
+ if(r.theme==="deplacements"){const f=v=>v==null?"":v.toLocaleString("fr-FR",{minimumFractionDigits:2})+" €";const km=z=>z.km_min!=null?`${z.km_min} à ${z.km_max} km`:"";return `<p class="cond">${p.repas!=null?"Indemnité de repas : "+e(f(p.repas))+" par jour":"Indemnité de repas : non fixée par le texte"}${p.mesure?" · distances : "+e(p.mesure):""}</p><div class="scroll"><table><thead><tr><th>Zone</th><th>Distance</th><th class="n">Trajet</th><th class="n">Transport</th></tr></thead><tbody>${p.zones.map(z=>`<tr><td>${e(z.zone)}</td><td>${e(km(z))}</td><td class="n">${e(f(z.trajet))}</td><td class="n">${e(f(z.transport))}</td></tr>`).join("")}</tbody></table></div>`}
+ if(r.theme==="anciennete")return `<p class="cond">${e(p.formule||"")}${p.parametre_externe?" · "+e(p.parametre_externe):""}</p>${p.taux_par_niveau?`<div class="scroll"><table><thead><tr><th>Niveau</th><th class="n">Taux par année</th></tr></thead><tbody>${p.taux_par_niveau.map(x=>`<tr><td>${e(lib(c,x.niveau))}</td><td class="n">${e(String(x.taux).replace(".",","))} %</td></tr>`).join("")}</tbody></table></div>`:""}${p.paliers?`<table><tbody>${p.paliers.map(x=>`<tr><td>${e(x.annees)} ans</td><td>${e(x.taux)} %</td></tr>`).join("")}</tbody></table>`:""}`;
+ return `<pre>${e(JSON.stringify(p,null,1))}</pre>`;
+}
+const smicM=h=>Math.round(h*151.67*100)/100;
+const n2=v=>v.toLocaleString("fr-FR",{minimumFractionDigits:2,maximumFractionDigits:2});
+function drawCT(){
+ const sp=smicAu(today),S=CT.sections,sec=S.find(x=>x.id===cts)||S[0];
+ document.getElementById("sous").textContent="Règles légales et barèmes en vigueur, sourcés (Code du travail, Sécurité sociale, URSSAF).";
+ document.getElementById("kpi").innerHTML=(sp?[[n2(sp.horaire)+" €","SMIC horaire depuis le "+fd(sp.debut)],[n2(smicM(sp.horaire))+" €","SMIC mensuel (151,67 h)"]]:[]).concat([[S.reduce((a,x)=>a+x.items.length,0),"règles"],[fd(CT.verifie_le),"vérifiées le"]]).map(([n,l])=>`<div><b>${e(n)}</b><span>${e(l)}</span></div>`).join("");
+ document.getElementById("themes").innerHTML=S.map(x=>`<button aria-pressed="${x.id===sec.id}" data-s="${e(x.id)}">${e(x.titre)}</button>`).join("");
+ let items=sec.items.map(it=>it.suivant&&it.suivant.depuis<=today?{...it,...it.suivant,suivant:null,note:null}:it);
+ if(sec.auto_smic&&sp)items=[{libelle:"SMIC horaire brut",valeur:n2(sp.horaire)+" € (Mayotte : "+n2(sp.mayotte)+" €)",depuis:sp.debut,source:sp.texte,url:sp.url},{libelle:"SMIC mensuel brut (35 h)",valeur:n2(smicM(sp.horaire))+" €",depuis:sp.debut,source:"SMIC horaire × 151,67 h"}].concat(items);
+ const calc=it=>{if(!sp)return"";const m=smicM(sp.horaire);if(it.pct_smic)return "Avec le SMIC du "+fd(sp.debut)+" : "+it.pct_smic.map(p=>n2(Math.round(m*p)/100)+" €").join(" / ")+" par mois";if(it.pct_smic_mensuel)return "Avec le SMIC du "+fd(sp.debut)+" : "+n2(Math.round(m*it.pct_smic_mensuel)/100)+" € par an";return""};
+ document.getElementById("regles").innerHTML=`<section class="ctsec"><h3>${e(sec.titre)}</h3><div class="scroll"><table class="stack ct"><thead><tr><th>Règle</th><th>Valeur</th><th>Depuis</th><th>Source</th></tr></thead><tbody>${items.map(it=>{const k=calc(it);return `<tr><td>${e(it.libelle)}</td><td class="v">${e(it.valeur)}${k?`<p class="note">${e(k)}</p>`:""}${it.note?`<p class="note">${e(it.note)}</p>`:""}${it.suivant?`<p class="note"><span class="tag relu">À partir du ${e(fd(it.suivant.depuis))}</span> ${e(it.suivant.valeur)}${it.suivant.source?` (${it.suivant.url?`<a href="${e(it.suivant.url)}" target="_blank" rel="noopener">${e(it.suivant.source)}</a>`:e(it.suivant.source)})`:""}</p>`:""}</td><td>${e(fd(it.depuis))}</td><td><p class="src">${it.url?`<a href="${e(it.url)}" target="_blank" rel="noopener">${e(it.source)}</a>`:e(it.source)}</p></td></tr>`}).join("")}</tbody></table></div>${sec.essai?`<p class="note">${e(CT.essai.regle)}</p>`:""}</section>`;
+}
+const DA=[["a","Recueil juridique","Serif de lecture, double filet, accent bordeaux. Par défaut.",["#ffffff","#1c1d21","#e5e2dd","#7d1d2c"]],["c","Registre de paie","Chiffres en chasse fixe, lignes réglées, onglets de classeur.",["#fbfbf8","#1e1e1e","#dde5ee","#c0281c"]],["b","Administratif sobre","Bandeau bleu, onglets soulignés, tableaux zébrés.",["#123f73","#ffffff","#f4f6f9","#a1271b"]],["o","Thème d'origine","Bandeau vert menthe, boutons arrondis, Space Grotesk.",["#b8f5d0","#0b0b0b","#ffffff","#ffd7d2"]]];
+const daCur=()=>document.documentElement.dataset.da||"c";
+function drawPar(){
+ document.getElementById("sous").textContent="Apparence de la page, mémorisée sur cet appareil.";
+ document.getElementById("kpi").innerHTML="";
+ document.getElementById("regles").innerHTML=`<section class="ctsec"><h3>Thème d'affichage</h3><div class="par" role="radiogroup" aria-label="Thème d'affichage">${DA.map(([k,n,d,c])=>`<label><input type="radio" name="da" id="da-${k}" value="${k}"${k===daCur()?" checked":""}><b>${n}</b><p>${d}</p><span class="sw">${c.map(x=>`<i style="background:${x}"></i>`).join("")}</span></label>`).join("")}</div><p class="cond">Le mode clair ou sombre suit le réglage de votre navigateur.</p></section>`}
+document.getElementById("regles").addEventListener("change",ev=>{if(ev.target.name!=="da")return;const k=ev.target.value;if(k==="c")delete document.documentElement.dataset.da;else document.documentElement.dataset.da=k;try{localStorage.setItem("ccnx_da",k)}catch(_){}});
+function draw(){
+ try{localStorage.setItem("ccnx",JSON.stringify({c:cur,t:th,a:adh,v:vue,s:cts}))}catch(_){}
+ for(const b of document.querySelectorAll("#vues button"))b.setAttribute("aria-pressed",b.dataset.v===vue);
+ document.getElementById("themes").classList.add("wrap");
+ document.getElementById("themes").hidden=vue==="par";
+ if(vue==="par"){for(const id of ["rech","ccns","adhl","favb"])document.getElementById(id).hidden=true;document.getElementById("vues").hidden=false;return drawPar()}
+ for(const id of ["rech","ccns"])document.getElementById(id).hidden=vue!=="ccn";
+ document.querySelector('#vues [data-v=ct]').hidden=!CT?.sections?.length;
+ if(vue==="ct"){document.getElementById("adhl").hidden=true;document.getElementById("favb").hidden=true;document.getElementById("themes").setAttribute("aria-label","Rubrique");return drawCT()}
+ document.getElementById("themes").setAttribute("aria-label","Thème");
+ const c=D.find(x=>x.idcc===cur);
+ let L=IX.map(ix=>[ix.c,score(ix,q)]).filter(x=>x[1]>0);if(favOnly)L=L.filter(([x])=>fav.has(x.idcc));if(q.trim())L.sort((a,b)=>b[1]-a[1]);else L.sort((a,b)=>fav.has(b[0].idcc)-fav.has(a[0].idcc));
+ document.getElementById("qn").textContent=q.trim()?(L.length?`${L.length} convention${L.length>1?"s":""}`:"Aucune convention trouvée"):`${D.length} conventions`+(fav.size?` dont ${fav.size} en favoris`:"");
+ const fb=document.getElementById("favb"),ff=document.getElementById("favf");fb.hidden=false;fb.setAttribute("aria-pressed",fav.has(cur));fb.textContent=fav.has(cur)?"★ Dans mes favoris (retirer)":"☆ Ajouter à mes favoris";ff.setAttribute("aria-pressed",favOnly);ff.textContent=`★ Mes favoris${fav.size?" ("+fav.size+")":""}`;
+ if(favOnly&&!L.length)document.getElementById("qn").textContent="Aucune convention en favoris : choisissez-en une puis « Ajouter à mes favoris »";
+ document.getElementById("ccns").innerHTML=L.map(([x])=>`<button aria-pressed="${x.idcc===cur}" data-c="${e(x.idcc)}">${fav.has(x.idcc)?"★ ":""}${e(x.titre_court||x.idcc)} · ${e(x.idcc)}</button>`).join("");
+ const hasA=c.regles.some(r=>r.champ?.adherents);document.getElementById("adhl").hidden=!hasA;document.getElementById("adh").checked=adh;
+ const st=s=>c.regles.filter(r=>r.statut===s).length;
+ document.getElementById("sous").textContent=c.titre;
+ document.getElementById("kpi").innerHTML=[[c.regles.length,"règles"],[c.regles.filter(enCours).length,"en vigueur aujourd'hui"],[st("relu"),"relues"],[st("valide"),"validées"]].map(([n,l])=>`<div><b>${n}</b><span>${l}</span></div>`).join("");
+ const THc=TH.filter(([k])=>k==="synthese"||c.regles.some(r=>r.theme===k)||(k==="anciennete_absences"&&c.sans_disposition?.[k]));if(!THc.some(([k])=>k===th))th="synthese";
+ document.getElementById("themes").innerHTML=THc.map(([k,l])=>`<button aria-pressed="${k===th}" data-t="${k}">${l}${k==="synthese"||!c.regles.some(r=>r.theme===k)?"":`<small>${c.regles.filter(r=>r.theme===k).length}</small>`}</button>`).join("");
+ const rs=c.regles.filter(r=>r.theme===th).sort((a,b)=>b.effet.debut.localeCompare(a.effet.debut));
+ const sd=c.sans_disposition?.[th];
+ if(th==="synthese"){document.getElementById("regles").innerHTML=synthese(c)+ghLiens(c,null);return}
+ document.getElementById("regles").innerHTML=(rs.length?rs.map(r=>{
+  const cours=enCours(r),fut=okAdh(r)&&r.effet.debut>today;
+  return `<section class="rule${cours||fut?"":" old"}"><h3>${e(r.champ?.categories?r.champ.categories.map(x=>CAT[x]).join(", "):r.champ?.grille?c.classifications.find(g=>g.id===r.champ.grille)?.libelle:r.champ?.niveaux?"Niveaux "+[...new Set(r.champ.niveaux.map(n=>n.split("-")[0]))].join(", "):"Tous les salariés")}${r.parametres.origine?" · "+e(ORI[r.parametres.origine]):""}${r.champ?.territoire?" · "+e(r.champ.territoire):""}${r.champ?.activite?" · "+e(r.champ.activite):""}</h3>
+  <div class="meta"><span>${cours?"En vigueur":fut?"À venir":"Historique"} · du ${e(fd(r.effet.debut))}${r.effet.debut_estime?" (date du texte)":""}${r.effet.fin?" au "+e(fd(r.effet.fin)):""}</span>${r.champ?.adherents?`<span class="tag adhr">Adhérents seulement : ${e(r.champ.adherents.join(", "))}</span>`:""}<span class="tag ${e(r.statut)}">${e({brouillon:"Brouillon",relu:"Relu",valide:"Validé"}[r.statut])}${r.verifie_le?" le "+e(fd(r.verifie_le)):""}</span></div>
+  ${r.effet.condition?`<p class="cond">${e(r.effet.condition)}</p>`:""}
+  ${corps(c,r)}
+  <div class="src">Sources : ${r.source.map(s=>(s.article?`<a href="https://www.legifrance.gouv.fr/conv_coll/id/${e(s.article)}" target="_blank" rel="noopener">art. ${e(s.num)}</a>`:`<a href="${e(s.url)}" target="_blank" rel="noopener">${e(s.num)} (source secondaire)</a>`)+` ${e(s.titre_texte||"")}${s.extension?" (extension publiée le "+e(fd(s.extension))+")":""}`).join(" ; ")}</div>
+  ${r.notes?.length?`<ul>${r.notes.map(n=>`<li>${e(n)}</li>`).join("")}</ul>`:""}${ghLiens(c,r)}</section>`}).join(""):"")+(sd?`<p class="none">${e(sd)}</p>`:"")+(!rs.length&&th==="absences"?absLegal(sd):"")+(!rs.length&&th==="anciennete_absences"?ancLegalTab(sd):"")+(!rs.length&&!sd&&th!=="absences"&&th!=="anciennete_absences"?`<p class="none">Thème pas encore relevé pour cette convention.</p>`:"")+(!rs.length?ghLiens(c,null):"")+(c.notes?.length&&th==="minima"?`<ul>${c.notes.map(n=>`<li>${e(n)}</li>`).join("")}</ul>`:"");
+}
+document.getElementById("q").addEventListener("input",ev=>{q=ev.target.value;const L=IX.map(ix=>[ix.c,score(ix,q)]).filter(x=>x[1]>0).sort((a,b)=>b[1]-a[1]);if(q.trim()&&L.length&&!L.some(([c])=>c.idcc===cur))cur=L[0][0].idcc;draw()});
+document.getElementById("q").addEventListener("keydown",ev=>{if(ev.key==="Enter"){const b=document.querySelector("#ccns button");if(b){cur=b.dataset.c;draw()}}});
+document.getElementById("ccns").addEventListener("click",ev=>{const b=ev.target.closest("button");if(b){cur=b.dataset.c;draw()}});
+document.getElementById("themes").addEventListener("click",ev=>{const b=ev.target.closest("button");if(!b)return;if(b.dataset.s)cts=b.dataset.s;else th=b.dataset.t;draw()});
+document.getElementById("vues").addEventListener("click",ev=>{const b=ev.target.closest("button");if(b){vue=b.dataset.v;draw()}});
+document.getElementById("adh").addEventListener("change",ev=>{adh=ev.target.checked;draw()});
+document.getElementById("favb").addEventListener("click",()=>{fav.has(cur)?fav.delete(cur):fav.add(cur);saveFav();draw()});
+document.getElementById("favf").addEventListener("click",()=>{favOnly=!favOnly;if(favOnly&&fav.size&&!fav.has(cur))cur=[...fav].find(i=>D.some(c=>c.idcc===i))||cur;draw()});
+draw();
+}
+</script>
+</body>
+</html>

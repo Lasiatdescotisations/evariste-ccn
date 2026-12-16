@@ -1,0 +1,1689 @@
+{
+  "idcc": "1090",
+  "titre": "Convention collective nationale du commerce et de la réparation de l'automobile, du cycle et du motocycle et des activités connexes, ainsi que du contrôle technique automobile du 15 janvier 1981",
+  "titre_court": "Services de l'automobile",
+  "mots_cles": [
+    "services de l'automobile",
+    "garage",
+    "carrosserie",
+    "concession",
+    "CNPA",
+    "mobilités",
+    "auto"
+  ],
+  "kali": {
+    "cont": "KALICONT000005635191",
+    "kali_data": "3.539.0"
+  },
+  "classifications": [
+    {
+      "id": "oe",
+      "libelle": "Ouvriers et employés",
+      "categorie": "employe",
+      "niveaux": [
+        {
+          "id": "1",
+          "libelle": "Échelon 1",
+          "categorie": "employe",
+          "coefficient": 1.0,
+          "alias_dsn": [
+            "\\b[ée]ch\\w*\\.?\\s*1\\b",
+            "^\\s*1\\s*$"
+          ]
+        },
+        {
+          "id": "2",
+          "libelle": "Échelon 2",
+          "categorie": "employe",
+          "coefficient": 2.0,
+          "alias_dsn": [
+            "\\b[ée]ch\\w*\\.?\\s*2\\b",
+            "^\\s*2\\s*$"
+          ]
+        },
+        {
+          "id": "3",
+          "libelle": "Échelon 3",
+          "categorie": "employe",
+          "coefficient": 3.0,
+          "alias_dsn": [
+            "\\b[ée]ch\\w*\\.?\\s*3\\b",
+            "^\\s*3\\s*$"
+          ]
+        },
+        {
+          "id": "4",
+          "libelle": "Échelon 4",
+          "categorie": "employe",
+          "coefficient": 4.0,
+          "alias_dsn": [
+            "\\b[ée]ch\\w*\\.?\\s*4\\b",
+            "^\\s*4\\s*$"
+          ]
+        },
+        {
+          "id": "5",
+          "libelle": "Échelon 5",
+          "categorie": "employe",
+          "coefficient": 5.0,
+          "alias_dsn": [
+            "\\b[ée]ch\\w*\\.?\\s*5\\b",
+            "^\\s*5\\s*$"
+          ]
+        },
+        {
+          "id": "6",
+          "libelle": "Échelon 6",
+          "categorie": "employe",
+          "coefficient": 6.0,
+          "alias_dsn": [
+            "\\b[ée]ch\\w*\\.?\\s*6\\b",
+            "^\\s*6\\s*$"
+          ]
+        },
+        {
+          "id": "7",
+          "libelle": "Échelon 7",
+          "categorie": "employe",
+          "coefficient": 7.0,
+          "alias_dsn": [
+            "\\b[ée]ch\\w*\\.?\\s*7\\b",
+            "^\\s*7\\s*$"
+          ]
+        },
+        {
+          "id": "8",
+          "libelle": "Échelon 8",
+          "categorie": "employe",
+          "coefficient": 8.0,
+          "alias_dsn": [
+            "\\b[ée]ch\\w*\\.?\\s*8\\b",
+            "^\\s*8\\s*$"
+          ]
+        },
+        {
+          "id": "9",
+          "libelle": "Échelon 9",
+          "categorie": "employe",
+          "coefficient": 9.0,
+          "alias_dsn": [
+            "\\b[ée]ch\\w*\\.?\\s*9\\b",
+            "^\\s*9\\s*$"
+          ]
+        },
+        {
+          "id": "10",
+          "libelle": "Échelon 10",
+          "categorie": "employe",
+          "coefficient": 10.0,
+          "alias_dsn": [
+            "\\b[ée]ch\\w*\\.?\\s*10\\b",
+            "^\\s*10\\s*$"
+          ]
+        },
+        {
+          "id": "11",
+          "libelle": "Échelon 11",
+          "categorie": "employe",
+          "coefficient": 11.0,
+          "alias_dsn": [
+            "\\b[ée]ch\\w*\\.?\\s*11\\b",
+            "^\\s*11\\s*$"
+          ]
+        },
+        {
+          "id": "12",
+          "libelle": "Échelon 12",
+          "categorie": "employe",
+          "coefficient": 12.0,
+          "alias_dsn": [
+            "\\b[ée]ch\\w*\\.?\\s*12\\b",
+            "^\\s*12\\s*$"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "maitrise",
+      "libelle": "Maîtrise",
+      "categorie": "agent_maitrise",
+      "niveaux": [
+        {
+          "id": "17",
+          "libelle": "Échelon 17",
+          "categorie": "agent_maitrise",
+          "coefficient": 17.0,
+          "alias_dsn": [
+            "\\b[ée]ch\\w*\\.?\\s*17\\b",
+            "^\\s*17\\s*$"
+          ]
+        },
+        {
+          "id": "18",
+          "libelle": "Échelon 18",
+          "categorie": "agent_maitrise",
+          "coefficient": 18.0,
+          "alias_dsn": [
+            "\\b[ée]ch\\w*\\.?\\s*18\\b",
+            "^\\s*18\\s*$"
+          ]
+        },
+        {
+          "id": "19",
+          "libelle": "Échelon 19",
+          "categorie": "agent_maitrise",
+          "coefficient": 19.0,
+          "alias_dsn": [
+            "\\b[ée]ch\\w*\\.?\\s*19\\b",
+            "^\\s*19\\s*$"
+          ]
+        },
+        {
+          "id": "20",
+          "libelle": "Échelon 20",
+          "categorie": "agent_maitrise",
+          "coefficient": 20.0,
+          "alias_dsn": [
+            "\\b[ée]ch\\w*\\.?\\s*20\\b",
+            "^\\s*20\\s*$"
+          ]
+        },
+        {
+          "id": "21",
+          "libelle": "Échelon 21",
+          "categorie": "agent_maitrise",
+          "coefficient": 21.0,
+          "alias_dsn": [
+            "\\b[ée]ch\\w*\\.?\\s*21\\b",
+            "^\\s*21\\s*$"
+          ]
+        },
+        {
+          "id": "22",
+          "libelle": "Échelon 22",
+          "categorie": "agent_maitrise",
+          "coefficient": 22.0,
+          "alias_dsn": [
+            "\\b[ée]ch\\w*\\.?\\s*22\\b",
+            "^\\s*22\\s*$"
+          ]
+        },
+        {
+          "id": "23",
+          "libelle": "Échelon 23",
+          "categorie": "agent_maitrise",
+          "coefficient": 23.0,
+          "alias_dsn": [
+            "\\b[ée]ch\\w*\\.?\\s*23\\b",
+            "^\\s*23\\s*$"
+          ]
+        },
+        {
+          "id": "24",
+          "libelle": "Échelon 24",
+          "categorie": "agent_maitrise",
+          "coefficient": 24.0,
+          "alias_dsn": [
+            "\\b[ée]ch\\w*\\.?\\s*24\\b",
+            "^\\s*24\\s*$"
+          ]
+        },
+        {
+          "id": "25",
+          "libelle": "Échelon 25",
+          "categorie": "agent_maitrise",
+          "coefficient": 25.0,
+          "alias_dsn": [
+            "\\b[ée]ch\\w*\\.?\\s*25\\b",
+            "^\\s*25\\s*$"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cadres",
+      "libelle": "Cadres",
+      "categorie": "cadre",
+      "niveaux": [
+        {
+          "id": "I-A",
+          "libelle": "Cadre niveau I, degré A",
+          "categorie": "cadre",
+          "position": "I",
+          "alias_dsn": [
+            "\\b(niv\\w*\\.?\\s*)?I\\s*[-/ ]?\\s*A\\b"
+          ]
+        },
+        {
+          "id": "I-B",
+          "libelle": "Cadre niveau I, degré B",
+          "categorie": "cadre",
+          "position": "I",
+          "alias_dsn": [
+            "\\b(niv\\w*\\.?\\s*)?I\\s*[-/ ]?\\s*B\\b"
+          ]
+        },
+        {
+          "id": "I-C",
+          "libelle": "Cadre niveau I, degré C",
+          "categorie": "cadre",
+          "position": "I",
+          "alias_dsn": [
+            "\\b(niv\\w*\\.?\\s*)?I\\s*[-/ ]?\\s*C\\b"
+          ]
+        },
+        {
+          "id": "II-A",
+          "libelle": "Cadre niveau II, degré A",
+          "categorie": "cadre",
+          "position": "II",
+          "alias_dsn": [
+            "\\b(niv\\w*\\.?\\s*)?II\\s*[-/ ]?\\s*A\\b"
+          ]
+        },
+        {
+          "id": "II-B",
+          "libelle": "Cadre niveau II, degré B",
+          "categorie": "cadre",
+          "position": "II",
+          "alias_dsn": [
+            "\\b(niv\\w*\\.?\\s*)?II\\s*[-/ ]?\\s*B\\b"
+          ]
+        },
+        {
+          "id": "II-C",
+          "libelle": "Cadre niveau II, degré C",
+          "categorie": "cadre",
+          "position": "II",
+          "alias_dsn": [
+            "\\b(niv\\w*\\.?\\s*)?II\\s*[-/ ]?\\s*C\\b"
+          ]
+        },
+        {
+          "id": "III-A",
+          "libelle": "Cadre niveau III, degré A",
+          "categorie": "cadre",
+          "position": "III",
+          "alias_dsn": [
+            "\\b(niv\\w*\\.?\\s*)?III\\s*[-/ ]?\\s*A\\b"
+          ]
+        },
+        {
+          "id": "III-B",
+          "libelle": "Cadre niveau III, degré B",
+          "categorie": "cadre",
+          "position": "III",
+          "alias_dsn": [
+            "\\b(niv\\w*\\.?\\s*)?III\\s*[-/ ]?\\s*B\\b"
+          ]
+        },
+        {
+          "id": "III-C",
+          "libelle": "Cadre niveau III, degré C",
+          "categorie": "cadre",
+          "position": "III",
+          "alias_dsn": [
+            "\\b(niv\\w*\\.?\\s*)?III\\s*[-/ ]?\\s*C\\b"
+          ]
+        },
+        {
+          "id": "IV-A",
+          "libelle": "Cadre niveau IV, degré A",
+          "categorie": "cadre",
+          "position": "IV",
+          "alias_dsn": [
+            "\\b(niv\\w*\\.?\\s*)?IV\\s*[-/ ]?\\s*A\\b"
+          ]
+        },
+        {
+          "id": "IV-B",
+          "libelle": "Cadre niveau IV, degré B",
+          "categorie": "cadre",
+          "position": "IV",
+          "alias_dsn": [
+            "\\b(niv\\w*\\.?\\s*)?IV\\s*[-/ ]?\\s*B\\b"
+          ]
+        },
+        {
+          "id": "IV-C",
+          "libelle": "Cadre niveau IV, degré C",
+          "categorie": "cadre",
+          "position": "IV",
+          "alias_dsn": [
+            "\\b(niv\\w*\\.?\\s*)?IV\\s*[-/ ]?\\s*C\\b"
+          ]
+        },
+        {
+          "id": "V",
+          "libelle": "Cadre niveau V",
+          "categorie": "cadre",
+          "position": "V",
+          "alias_dsn": [
+            "\\bniv\\w*\\.?\\s*V\\b"
+          ]
+        }
+      ]
+    }
+  ],
+  "regles": [
+    {
+      "id": "minima.oe.2025",
+      "theme": "minima",
+      "effet": {
+        "debut": "2025-10-01",
+        "fin": "2026-04-30",
+        "condition": "1er jour du mois suivant la publication de l'arrêté d'extension (JO du 2 septembre 2025)."
+      },
+      "champ": {
+        "grille": "oe"
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000052288856",
+          "titre_texte": "Avenant n° 109 du 3 juillet 2025 relatif aux salaires minima",
+          "article": "KALIARTI000052288861",
+          "num": "1er",
+          "extension": "2025-09-02"
+        }
+      ],
+      "parametres": {
+        "unite": "mensuel",
+        "base_horaire_mensuelle": 151.67,
+        "valeurs": [
+          {
+            "niveau": "1",
+            "montant": 1830
+          },
+          {
+            "niveau": "2",
+            "montant": 1847
+          },
+          {
+            "niveau": "3",
+            "montant": 1865
+          },
+          {
+            "niveau": "4",
+            "montant": 1888
+          },
+          {
+            "niveau": "5",
+            "montant": 1905
+          },
+          {
+            "niveau": "6",
+            "montant": 1941
+          },
+          {
+            "niveau": "7",
+            "montant": 1974
+          },
+          {
+            "niveau": "8",
+            "montant": 2020
+          },
+          {
+            "niveau": "9",
+            "montant": 2080
+          },
+          {
+            "niveau": "10",
+            "montant": 2126
+          },
+          {
+            "niveau": "11",
+            "montant": 2178
+          },
+          {
+            "niveau": "12",
+            "montant": 2231
+          }
+        ]
+      }
+    },
+    {
+      "id": "minima.oe.2026",
+      "theme": "minima",
+      "effet": {
+        "debut": "2026-05-01",
+        "condition": "1er jour du mois suivant la publication de l'arrêté d'extension (JO du 16 avril 2026)."
+      },
+      "champ": {
+        "grille": "oe"
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000054161858",
+          "titre_texte": "Avenant n° 110 du 22 janvier 2026 relatif aux salaires minima",
+          "article": "KALIARTI000054161863",
+          "num": "1er",
+          "extension": "2026-04-16"
+        }
+      ],
+      "parametres": {
+        "unite": "mensuel",
+        "base_horaire_mensuelle": 151.67,
+        "valeurs": [
+          {
+            "niveau": "1",
+            "montant": 1853
+          },
+          {
+            "niveau": "2",
+            "montant": 1870
+          },
+          {
+            "niveau": "3",
+            "montant": 1888
+          },
+          {
+            "niveau": "4",
+            "montant": 1912
+          },
+          {
+            "niveau": "5",
+            "montant": 1929
+          },
+          {
+            "niveau": "6",
+            "montant": 1965
+          },
+          {
+            "niveau": "7",
+            "montant": 1999
+          },
+          {
+            "niveau": "8",
+            "montant": 2045
+          },
+          {
+            "niveau": "9",
+            "montant": 2106
+          },
+          {
+            "niveau": "10",
+            "montant": 2153
+          },
+          {
+            "niveau": "11",
+            "montant": 2205
+          },
+          {
+            "niveau": "12",
+            "montant": 2259
+          }
+        ]
+      },
+      "notes": [
+        "Minima garantis pour 35 heures. Le salaire minimal intègre aussi la valeur du point de formation-qualification (3,47 € en 2026, art. 2.05), non modélisée."
+      ]
+    },
+    {
+      "id": "minima.maitrise.2025",
+      "theme": "minima",
+      "effet": {
+        "debut": "2025-10-01",
+        "fin": "2026-04-30",
+        "condition": "1er jour du mois suivant la publication de l'arrêté d'extension (JO du 2 septembre 2025)."
+      },
+      "champ": {
+        "grille": "maitrise"
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000052288856",
+          "titre_texte": "Avenant n° 109 du 3 juillet 2025 relatif aux salaires minima",
+          "article": "KALIARTI000052288861",
+          "num": "1er",
+          "extension": "2025-09-02"
+        }
+      ],
+      "parametres": {
+        "unite": "mensuel",
+        "base_horaire_mensuelle": 151.67,
+        "valeurs": [
+          {
+            "niveau": "17",
+            "montant": 2209
+          },
+          {
+            "niveau": "18",
+            "montant": 2219
+          },
+          {
+            "niveau": "19",
+            "montant": 2226
+          },
+          {
+            "niveau": "20",
+            "montant": 2231
+          },
+          {
+            "niveau": "21",
+            "montant": 2295
+          },
+          {
+            "niveau": "22",
+            "montant": 2370
+          },
+          {
+            "niveau": "23",
+            "montant": 2510
+          },
+          {
+            "niveau": "24",
+            "montant": 2652
+          },
+          {
+            "niveau": "25",
+            "montant": 2796
+          }
+        ]
+      }
+    },
+    {
+      "id": "minima.maitrise.2026",
+      "theme": "minima",
+      "effet": {
+        "debut": "2026-05-01",
+        "condition": "1er jour du mois suivant la publication de l'arrêté d'extension (JO du 16 avril 2026)."
+      },
+      "champ": {
+        "grille": "maitrise"
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000054161858",
+          "titre_texte": "Avenant n° 110 du 22 janvier 2026 relatif aux salaires minima",
+          "article": "KALIARTI000054161863",
+          "num": "1er",
+          "extension": "2026-04-16"
+        }
+      ],
+      "parametres": {
+        "unite": "mensuel",
+        "base_horaire_mensuelle": 151.67,
+        "valeurs": [
+          {
+            "niveau": "17",
+            "montant": 2241
+          },
+          {
+            "niveau": "18",
+            "montant": 2249
+          },
+          {
+            "niveau": "19",
+            "montant": 2255
+          },
+          {
+            "niveau": "20",
+            "montant": 2259
+          },
+          {
+            "niveau": "21",
+            "montant": 2324
+          },
+          {
+            "niveau": "22",
+            "montant": 2400
+          },
+          {
+            "niveau": "23",
+            "montant": 2541
+          },
+          {
+            "niveau": "24",
+            "montant": 2685
+          },
+          {
+            "niveau": "25",
+            "montant": 2831
+          }
+        ]
+      }
+    },
+    {
+      "id": "minima.cadres.2025",
+      "theme": "minima",
+      "effet": {
+        "debut": "2025-10-01",
+        "fin": "2026-04-30",
+        "condition": "1er jour du mois suivant la publication de l'arrêté d'extension (JO du 2 septembre 2025)."
+      },
+      "champ": {
+        "grille": "cadres"
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000052288856",
+          "titre_texte": "Avenant n° 109 du 3 juillet 2025 relatif aux salaires minima",
+          "article": "KALIARTI000052288861",
+          "num": "1er",
+          "extension": "2025-09-02"
+        }
+      ],
+      "parametres": {
+        "unite": "mensuel",
+        "base_horaire_mensuelle": 151.67,
+        "valeurs": [
+          {
+            "niveau": "I-A",
+            "montant": 2510
+          },
+          {
+            "niveau": "I-B",
+            "montant": 2652
+          },
+          {
+            "niveau": "I-C",
+            "montant": 2796
+          },
+          {
+            "niveau": "II-A",
+            "montant": 2941
+          },
+          {
+            "niveau": "II-B",
+            "montant": 3227
+          },
+          {
+            "niveau": "II-C",
+            "montant": 3516
+          },
+          {
+            "niveau": "III-A",
+            "montant": 3804
+          },
+          {
+            "niveau": "III-B",
+            "montant": 4093
+          },
+          {
+            "niveau": "III-C",
+            "montant": 4383
+          },
+          {
+            "niveau": "IV-A",
+            "montant": 4673
+          },
+          {
+            "niveau": "IV-B",
+            "montant": 4960
+          },
+          {
+            "niveau": "IV-C",
+            "montant": 5250
+          },
+          {
+            "niveau": "V",
+            "montant": 5831
+          }
+        ]
+      }
+    },
+    {
+      "id": "minima.cadres.2026",
+      "theme": "minima",
+      "effet": {
+        "debut": "2026-05-01",
+        "condition": "1er jour du mois suivant la publication de l'arrêté d'extension (JO du 16 avril 2026)."
+      },
+      "champ": {
+        "grille": "cadres"
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000054161858",
+          "titre_texte": "Avenant n° 110 du 22 janvier 2026 relatif aux salaires minima",
+          "article": "KALIARTI000054161863",
+          "num": "1er",
+          "extension": "2026-04-16"
+        }
+      ],
+      "parametres": {
+        "unite": "mensuel",
+        "base_horaire_mensuelle": 151.67,
+        "valeurs": [
+          {
+            "niveau": "I-A",
+            "montant": 2541
+          },
+          {
+            "niveau": "I-B",
+            "montant": 2685
+          },
+          {
+            "niveau": "I-C",
+            "montant": 2831
+          },
+          {
+            "niveau": "II-A",
+            "montant": 2978
+          },
+          {
+            "niveau": "II-B",
+            "montant": 3267
+          },
+          {
+            "niveau": "II-C",
+            "montant": 3560
+          },
+          {
+            "niveau": "III-A",
+            "montant": 3852
+          },
+          {
+            "niveau": "III-B",
+            "montant": 4144
+          },
+          {
+            "niveau": "III-C",
+            "montant": 4438
+          },
+          {
+            "niveau": "IV-A",
+            "montant": 4731
+          },
+          {
+            "niveau": "IV-B",
+            "montant": 5022
+          },
+          {
+            "niveau": "IV-C",
+            "montant": 5316
+          },
+          {
+            "niveau": "V",
+            "montant": 5904
+          }
+        ]
+      }
+    },
+    {
+      "id": "essai.2020",
+      "theme": "periode_essai",
+      "effet": {
+        "debut": "2020-11-15",
+        "condition": "Version actualisée, étendue par arrêté du 6 novembre 2020 (JO du 14 novembre 2020)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000005685156",
+          "titre_texte": "Convention collective nationale des services de l'automobile du 15 janvier 1981",
+          "article": "KALIARTI000005865015",
+          "num": "2.03",
+          "extension": "2020-11-14"
+        },
+        {
+          "texte": "KALITEXT000005685156",
+          "titre_texte": "Convention collective nationale des services de l'automobile du 15 janvier 1981",
+          "article": "KALIARTI000005865196",
+          "num": "4.03",
+          "extension": "2020-11-14"
+        }
+      ],
+      "parametres": {
+        "conclu_le": "2016-06-22",
+        "lignes": [
+          {
+            "categories": [
+              "employe"
+            ],
+            "duree": 2,
+            "unite": "mois",
+            "renouvellement": 2
+          },
+          {
+            "categories": [
+              "agent_maitrise"
+            ],
+            "duree": 3,
+            "unite": "mois",
+            "renouvellement": 3
+          },
+          {
+            "categories": [
+              "cadre"
+            ],
+            "duree": 4,
+            "unite": "mois",
+            "renouvellement": 4
+          }
+        ]
+      },
+      "notes": [
+        "Renouvellement une fois, s'il est prévu à la signature du contrat."
+      ]
+    },
+    {
+      "id": "preavis.2012",
+      "theme": "preavis",
+      "effet": {
+        "debut": "2012-03-04",
+        "condition": "Version modifiée en 2011, étendue par arrêté du 27 février 2012 (JO du 3 mars 2012)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000005685156",
+          "titre_texte": "Convention collective nationale des services de l'automobile du 15 janvier 1981",
+          "article": "KALIARTI000005865064",
+          "num": "2.12",
+          "extension": "2012-03-03"
+        },
+        {
+          "texte": "KALITEXT000005685156",
+          "titre_texte": "Convention collective nationale des services de l'automobile du 15 janvier 1981",
+          "article": "KALIARTI000005865234",
+          "num": "4.10",
+          "extension": "2012-03-03"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "motif": "licenciement",
+            "niveaux": [
+              "1",
+              "2"
+            ],
+            "duree": 2,
+            "unite": "semaines"
+          },
+          {
+            "motif": "licenciement",
+            "niveaux": [
+              "1",
+              "2"
+            ],
+            "anciennete_min_annees": 0.5,
+            "duree": 1,
+            "unite": "mois"
+          },
+          {
+            "motif": "demission",
+            "niveaux": [
+              "1",
+              "2"
+            ],
+            "duree": 2,
+            "unite": "semaines"
+          },
+          {
+            "motif": "tous",
+            "niveaux": [
+              "3",
+              "4",
+              "5",
+              "6",
+              "7",
+              "8",
+              "9",
+              "10",
+              "11",
+              "12"
+            ],
+            "duree": 1,
+            "unite": "mois"
+          },
+          {
+            "motif": "licenciement",
+            "niveaux": [
+              "1",
+              "2",
+              "3",
+              "4",
+              "5",
+              "6",
+              "7",
+              "8",
+              "9",
+              "10",
+              "11",
+              "12"
+            ],
+            "anciennete_min_annees": 2,
+            "duree": 2,
+            "unite": "mois"
+          },
+          {
+            "motif": "tous",
+            "niveaux": [
+              "17",
+              "18",
+              "19"
+            ],
+            "duree": 2,
+            "unite": "mois"
+          },
+          {
+            "motif": "tous",
+            "niveaux": [
+              "20",
+              "21",
+              "22",
+              "23",
+              "24",
+              "25"
+            ],
+            "duree": 3,
+            "unite": "mois"
+          },
+          {
+            "motif": "tous",
+            "categories": [
+              "cadre"
+            ],
+            "duree": 3,
+            "unite": "mois"
+          }
+        ]
+      }
+    },
+    {
+      "id": "maladie.oe_maitrise.2020",
+      "theme": "maladie",
+      "effet": {
+        "debut": "2020-11-15",
+        "condition": "Version actualisée, étendue par arrêté du 6 novembre 2020 (JO du 14 novembre 2020)."
+      },
+      "champ": {
+        "categories": [
+          "employe",
+          "agent_maitrise"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-14",
+      "source": [
+        {
+          "texte": "KALITEXT000005685156",
+          "titre_texte": "Convention collective nationale des services de l'automobile du 15 janvier 1981",
+          "article": "KALIARTI000005865049",
+          "num": "2.10",
+          "extension": "2020-11-14"
+        },
+        {
+          "texte": "KALITEXT000005685156",
+          "titre_texte": "Convention collective nationale des services de l'automobile du 15 janvier 1981",
+          "article": "KALIARTI000005865221",
+          "num": "4.08",
+          "extension": "2020-11-14"
+        }
+      ],
+      "parametres": {
+        "carence_jours": 0,
+        "anciennete_min_mois": 12,
+        "periode_reference_mois": 12,
+        "deduction_ij": "brutes",
+        "paliers": [
+          {
+            "anciennete_min_annees": 1,
+            "periodes": [
+              {
+                "jours": 45,
+                "taux": 100
+              }
+            ]
+          }
+        ],
+        "assiette": "net",
+        "plafond_net": true,
+        "salaire_reference": "rémunération nette que le salarié aurait effectivement perçue s'il avait continué de travailler, sous déduction des IJSS brutes",
+        "decompte": "année civile (45 jours calendaires)",
+        "citations": [
+          {
+            "sujet": "assiette",
+            "extrait": "la rémunération nette que le salarié aurait effectivement perçue s'il avait continué de travailler sera maintenue par l'employeur sous déduction du montant brut des indemnités journalières de la sécurité sociale",
+            "num": "2.10 a)",
+            "article": "KALIARTI000005865049"
+          },
+          {
+            "sujet": "decompte",
+            "extrait": "Au cours d'une même année civile et dans la limite de 45 jours calendaires d'indisponibilité atteints consécutivement ou non",
+            "num": "2.10 a)",
+            "article": "KALIARTI000005865049"
+          }
+        ]
+      },
+      "notes": [
+        "45 jours calendaires d'indisponibilité par année civile (et non sur 12 mois glissants).",
+        "Ensuite, relais du régime de prévoyance (art. 1.26)."
+      ]
+    },
+    {
+      "id": "maladie.cadres.2020",
+      "theme": "maladie",
+      "effet": {
+        "debut": "2020-11-15",
+        "condition": "Version actualisée, étendue par arrêté du 6 novembre 2020 (JO du 14 novembre 2020)."
+      },
+      "champ": {
+        "categories": [
+          "cadre"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-14",
+      "source": [
+        {
+          "texte": "KALITEXT000005685156",
+          "titre_texte": "Convention collective nationale des services de l'automobile du 15 janvier 1981",
+          "article": "KALIARTI000005865221",
+          "num": "4.08",
+          "extension": "2020-11-14"
+        }
+      ],
+      "parametres": {
+        "carence_jours": 0,
+        "anciennete_min_mois": 12,
+        "periode_reference_mois": 12,
+        "deduction_ij": "brutes",
+        "paliers": [
+          {
+            "anciennete_min_annees": 1,
+            "periodes": [
+              {
+                "jours": 90,
+                "taux": 100
+              }
+            ]
+          }
+        ],
+        "assiette": "net",
+        "plafond_net": true,
+        "salaire_reference": "rémunération nette que le cadre aurait effectivement perçue s'il avait continué de travailler, sous déduction des IJSS brutes",
+        "decompte": "année civile (90 jours calendaires)",
+        "citations": [
+          {
+            "sujet": "assiette",
+            "extrait": "la rémunération nette que le salarié aurait effectivement perçue s'il avait continué de travailler sera maintenue par l'employeur sous déduction du montant brut des indemnités journalières de la sécurité sociale",
+            "num": "4.08 b)",
+            "article": "KALIARTI000005865221"
+          },
+          {
+            "sujet": "decompte",
+            "extrait": "Au cours d'une même année civile et dans la limite de 90 jours calendaires d'indisponibilité atteints consécutivement ou non",
+            "num": "4.08 b)",
+            "article": "KALIARTI000005865221"
+          }
+        ]
+      },
+      "notes": [
+        "90 jours calendaires par année civile."
+      ]
+    },
+    {
+      "id": "majorations.2020",
+      "theme": "majorations",
+      "effet": {
+        "debut": "2020-11-15",
+        "condition": "Articles 1.09 bis (étendu le 6 février 2020) et 1.10 (étendu le 14 novembre 2020)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000005685156",
+          "titre_texte": "Convention collective nationale des services de l'automobile du 15 janvier 1981",
+          "article": "KALIARTI000005864837",
+          "num": "1.09 bis",
+          "extension": "2020-02-06"
+        },
+        {
+          "texte": "KALITEXT000005685156",
+          "titre_texte": "Convention collective nationale des services de l'automobile du 15 janvier 1981",
+          "article": "KALIARTI000005864841",
+          "num": "1.10",
+          "extension": "2020-11-14"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "heures_supplementaires",
+            "libelle": "8 premières heures supplémentaires",
+            "de_heure": 36,
+            "a_heure": 43,
+            "taux": 25,
+            "unite": "pourcent"
+          },
+          {
+            "type": "heures_supplementaires",
+            "de_heure": 44,
+            "taux": 50,
+            "unite": "pourcent"
+          },
+          {
+            "type": "dimanche",
+            "libelle": "Dimanche travaillé sur dérogation préfectorale ou municipale",
+            "taux": 100,
+            "unite": "pourcent"
+          },
+          {
+            "type": "jour_ferie",
+            "libelle": "Jour férié exceptionnellement travaillé (ou jour de repos)",
+            "taux": 100,
+            "unite": "pourcent"
+          },
+          {
+            "type": "autre",
+            "libelle": "Suspension du repos hebdomadaire pour travaux urgents",
+            "taux": 50,
+            "unite": "pourcent"
+          }
+        ]
+      },
+      "notes": [
+        "Heures supplémentaires choisies : 30 % au lieu de 25 %.",
+        "Les majorations dimanche s'ajoutent à celles des heures supplémentaires."
+      ]
+    },
+    {
+      "id": "primes.2026",
+      "theme": "primes",
+      "effet": {
+        "debut": "2026-05-01",
+        "condition": "Valeurs de l'avenant n° 110, en vigueur au 1er jour du mois suivant l'arrêté d'extension (JO du 16 avril 2026)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000054161858",
+          "titre_texte": "Avenant n° 110 du 22 janvier 2026 relatif aux salaires minima",
+          "article": "KALIARTI000054161864",
+          "num": "2",
+          "extension": "2026-04-16"
+        },
+        {
+          "texte": "KALITEXT000054161858",
+          "titre_texte": "Avenant n° 110 du 22 janvier 2026 relatif aux salaires minima",
+          "article": "KALIARTI000054161865",
+          "num": "3",
+          "extension": "2026-04-16"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "autre",
+            "libelle": "Prime de formation-qualification : nombre de points de la qualification × valeur du point (art. 2.05)",
+            "montant": 3.47,
+            "periodicite": "mensuelle",
+            "categories": [
+              "employe"
+            ]
+          },
+          {
+            "type": "panier",
+            "libelle": "Indemnité de panier (art. 1.10 d 6 et 8)",
+            "montant": 6.09,
+            "periodicite": "par_evenement"
+          }
+        ]
+      },
+      "notes": [
+        "Le montant indiqué pour la prime de formation-qualification est la valeur du point ; le nombre de points dépend de la certification détenue.",
+        "L'indemnité de panier est un remboursement de frais, mentionné ici car il figure dans l'annexe Salaires."
+      ]
+    },
+    {
+      "id": "absences.ouv_emp.2024",
+      "theme": "absences",
+      "effet": {
+        "debut": "2024-11-17",
+        "condition": "Avenant étendu, en vigueur au 17 novembre 2024 (lendemain de la publication de l'arrêté d'extension)."
+      },
+      "champ": {
+        "categories": [
+          "ouvrier",
+          "employe"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000005685156",
+          "titre_texte": "Convention collective nationale des services de l'automobile du 15 janvier 1981",
+          "article": "KALIARTI000005865045",
+          "num": "2.09"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "evenement": "mariage_pacs",
+            "libelle": "Mariage ou PACS",
+            "jours": 4,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "naissance",
+            "libelle": "Naissance ou adoption",
+            "jours": 3,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "adoption",
+            "libelle": "Adoption",
+            "jours": 3,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "mariage_enfant",
+            "libelle": "Mariage d'un enfant",
+            "jours": 1,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "handicap_enfant",
+            "libelle": "Annonce d'un handicap, d'une pathologie chronique ou d'un cancer chez un enfant",
+            "jours": 5,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "deces_conjoint",
+            "libelle": "Décès du conjoint, partenaire de PACS, concubin",
+            "jours": 4,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "deces_enfant",
+            "libelle": "Décès d'un enfant",
+            "jours": 12,
+            "unite": "ouvres",
+            "condition": "14 jours ouvrés si moins de 25 ans, enfant lui-même parent ou personne de moins de 25 ans à charge"
+          },
+          {
+            "evenement": "deces_parent",
+            "libelle": "Décès du père ou de la mère",
+            "jours": 3,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "deces_frere_soeur",
+            "libelle": "Décès d'un frère ou d'une sœur",
+            "jours": 3,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "deces_grand_parent",
+            "libelle": "Décès d'un grand-parent",
+            "jours": 1,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "deces_beau_parent",
+            "libelle": "Décès d'un beau-parent",
+            "jours": 3,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "autre",
+            "libelle": "Démarches de reconnaissance de travailleur handicapé (RQTH) et soins liés",
+            "jours": 1,
+            "unite": "ouvres",
+            "condition": "Sécable en deux demi-journées"
+          }
+        ]
+      },
+      "notes": [
+        "Annonce du handicap d'un enfant : 5 jours ouvrés dans la convention, 10 jours ouvrables depuis le 14 juin 2026 dans la loi ; la convention prévoit elle-même que les dispositions légales plus favorables s'y substituent.",
+        "Absences assimilées à du travail effectif pour les congés payés, sans perte de salaire."
+      ]
+    },
+    {
+      "id": "absences.maitrise_cadres.2024",
+      "theme": "absences",
+      "effet": {
+        "debut": "2024-11-17",
+        "condition": "Avenant étendu, en vigueur au 17 novembre 2024 (lendemain de la publication de l'arrêté d'extension)."
+      },
+      "champ": {
+        "categories": [
+          "agent_maitrise",
+          "cadre"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000005685156",
+          "titre_texte": "Convention collective nationale des services de l'automobile du 15 janvier 1981",
+          "article": "KALIARTI000005865217",
+          "num": "4.07"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "evenement": "mariage_pacs",
+            "libelle": "Mariage ou PACS",
+            "jours": 4,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "naissance",
+            "libelle": "Naissance ou adoption",
+            "jours": 3,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "adoption",
+            "libelle": "Adoption",
+            "jours": 3,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "mariage_enfant",
+            "libelle": "Mariage d'un enfant",
+            "jours": 1,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "handicap_enfant",
+            "libelle": "Annonce d'un handicap, d'une pathologie chronique ou d'un cancer chez un enfant",
+            "jours": 5,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "deces_conjoint",
+            "libelle": "Décès du conjoint, partenaire de PACS, concubin",
+            "jours": 4,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "deces_enfant",
+            "libelle": "Décès d'un enfant",
+            "jours": 12,
+            "unite": "ouvres",
+            "condition": "14 jours ouvrés si moins de 25 ans, enfant lui-même parent ou personne de moins de 25 ans à charge"
+          },
+          {
+            "evenement": "deces_parent",
+            "libelle": "Décès du père ou de la mère",
+            "jours": 3,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "deces_frere_soeur",
+            "libelle": "Décès d'un frère ou d'une sœur",
+            "jours": 3,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "deces_grand_parent",
+            "libelle": "Décès d'un grand-parent",
+            "jours": 1,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "deces_beau_parent",
+            "libelle": "Décès d'un beau-parent",
+            "jours": 3,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "autre",
+            "libelle": "Démarches de reconnaissance de travailleur handicapé (RQTH) et soins liés",
+            "jours": 1,
+            "unite": "ouvres",
+            "condition": "Sécable en deux demi-journées"
+          }
+        ]
+      },
+      "notes": [
+        "Annonce du handicap d'un enfant : 5 jours ouvrés dans la convention, 10 jours ouvrables depuis le 14 juin 2026 dans la loi ; la convention prévoit elle-même que les dispositions légales plus favorables s'y substituent.",
+        "Absences assimilées à du travail effectif pour les congés payés, sans perte de salaire."
+      ]
+    },
+    {
+      "id": "conges.anciennete",
+      "theme": "conges",
+      "effet": {
+        "debut": "2020-11-15",
+        "debut_estime": true,
+        "condition": "Convention étendue."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000005685156",
+          "titre_texte": "Convention collective nationale des services de l'automobile du 15 janvier 1981",
+          "article": "KALIARTI000005864874",
+          "num": "1.15"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "anciennete",
+            "libelle": "Congé d'ancienneté",
+            "jours": 1,
+            "unite": "ouvrables",
+            "anciennete_min_annees": 20
+          },
+          {
+            "type": "anciennete",
+            "libelle": "Congé d'ancienneté",
+            "jours": 2,
+            "unite": "ouvrables",
+            "anciennete_min_annees": 25
+          },
+          {
+            "type": "anciennete",
+            "libelle": "Congé d'ancienneté",
+            "jours": 3,
+            "unite": "ouvrables",
+            "anciennete_min_annees": 30
+          }
+        ]
+      },
+      "notes": [
+        "Services continus ou non dans la même entreprise ; total limité à 33 jours ouvrables.",
+        "Salariés de moins d'un an au 1er juin : complément de congé non payé jusqu'à 30 jours ouvrables."
+      ]
+    },
+    {
+      "id": "avantages.habillage",
+      "theme": "avantages",
+      "effet": {
+        "debut": "2020-11-15",
+        "debut_estime": true,
+        "condition": "Convention étendue."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000005685156",
+          "titre_texte": "Convention collective nationale des services de l'automobile du 15 janvier 1981",
+          "article": "KALIARTI000005864828",
+          "num": "1.09"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "habillage",
+            "libelle": "Temps d'habillage et de déshabillage",
+            "valeur": "Prime d'habillage, ou temps assimilé à du travail",
+            "condition": "Tenue imposée pour l'hygiène ou la sécurité, ou tenue spécifique fournie par l'employeur et imposée"
+          }
+        ]
+      }
+    },
+    {
+      "id": "temps.conv",
+      "theme": "temps_travail",
+      "effet": {
+        "debut": "2020-11-15",
+        "debut_estime": true,
+        "condition": "Convention étendue."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000005685156",
+          "titre_texte": "Convention collective nationale des services de l'automobile du 15 janvier 1981",
+          "article": "KALIARTI000005864852",
+          "num": "1.11"
+        },
+        {
+          "texte": "KALITEXT000005685156",
+          "titre_texte": "Convention collective nationale des services de l'automobile du 15 janvier 1981",
+          "article": "KALIARTI000005864837",
+          "num": "1.09 bis"
+        },
+        {
+          "texte": "KALITEXT000005685156",
+          "titre_texte": "Convention collective nationale des services de l'automobile du 15 janvier 1981",
+          "article": "KALIARTI000005864841",
+          "num": "1.10"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "temps_partiel_min",
+            "libelle": "Durée minimale du temps partiel",
+            "heures": 24,
+            "condition": "Dérogations : demande écrite et motivée du salarié, étudiants de moins de 26 ans, etc."
+          },
+          {
+            "type": "complementaires_limite",
+            "libelle": "Plafond des heures complémentaires",
+            "valeur": "1/4 de la durée du contrat, sans atteindre la durée légale"
+          },
+          {
+            "type": "complementaires_taux",
+            "libelle": "Majoration jusqu'à 1/10 du contrat",
+            "taux": 10
+          },
+          {
+            "type": "complementaires_taux",
+            "libelle": "Majoration au-delà de 1/10 du contrat",
+            "taux": 25
+          },
+          {
+            "type": "coupure",
+            "libelle": "Coupure (temps partiel)",
+            "valeur": "Pause de 2 heures au plus par jour, sauf demande du salarié ; journée continue possible jusqu'à 6 heures à la demande du salarié"
+          },
+          {
+            "type": "contingent_hs",
+            "libelle": "Contingent d'heures supplémentaires",
+            "heures": 220
+          },
+          {
+            "type": "forfait_heures",
+            "libelle": "Forfait annuel en heures",
+            "valeur": "1 600 h normales majorées de 20 % au plus ; salaire d'au moins le minimum majoré de 10 % ou plus"
+          }
+        ]
+      }
+    },
+    {
+      "id": "nuit.conv",
+      "theme": "nuit",
+      "effet": {
+        "debut": "2020-11-15",
+        "debut_estime": true,
+        "condition": "Convention étendue."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000005685156",
+          "titre_texte": "Convention collective nationale des services de l'automobile du 15 janvier 1981",
+          "article": "KALIARTI000005864841",
+          "num": "1.10 d"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "plage",
+            "libelle": "Travail de nuit",
+            "valeur": "De 21 h à 6 h (ou 22 h - 7 h après consultation)"
+          },
+          {
+            "type": "travailleur_nuit",
+            "libelle": "Travailleur de nuit",
+            "valeur": "3 heures au moins 2 fois par semaine, ou 270 heures par an"
+          },
+          {
+            "type": "contrepartie_repos",
+            "libelle": "Repos compensateur",
+            "taux": 1.66,
+            "valeur": "1,66 % par heure de nuit"
+          },
+          {
+            "type": "duree_max",
+            "libelle": "Durées maximales",
+            "valeur": "8 h par jour ; 40 h en moyenne sur 12 semaines"
+          }
+        ]
+      }
+    },
+    {
+      "id": "anciennete-absences",
+      "theme": "anciennete_absences",
+      "effet": {
+        "debut": "2026-11-24",
+        "condition": "Date de relecture de la règle sur Légifrance ; la date d’effet du texte n’a pas été relevée."
+      },
+      "statut": "brouillon",
+      "verifie_le": "2026-11-24",
+      "source": [
+        {
+          "num": "Convention",
+          "url": "https://www.legifrance.gouv.fr/conv_coll/id/KALICONT000005635191"
+        }
+      ],
+      "parametres": {
+        "pour": [
+          "indemnite_licenciement"
+        ],
+        "lignes": [
+          {
+            "absence": "maladie",
+            "prise_en_compte": "limitee",
+            "mode": "plafond_cumule",
+            "limite_jours": 180
+          }
+        ]
+      },
+      "notes": [
+        "Maladie retenue dans la limite de 180 jours cumulés (cf. arbitrage). Les autres absences suivent le Code du travail. (Relu sur Légifrance le 24/11/2026.)",
+        "Repris de l’outil de calcul d’indemnités de rupture (V4.10), qui applique cette règle à l’ancienneté de l’indemnité. Les absences non citées suivent le Code du travail."
+      ]
+    }
+  ],
+  "sans_disposition": {
+    "anciennete": "Pas de prime d'ancienneté conventionnelle : l'ancienneté (art. 1.13) sert au préavis, à la maladie et aux indemnités.",
+    "feries": "Pas de disposition conventionnelle sur les jours fériés au-delà de la loi."
+  }
+}

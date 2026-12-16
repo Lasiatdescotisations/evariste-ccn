@@ -1,0 +1,1325 @@
+{
+  "idcc": "1539",
+  "titre": "Convention collective nationale des entreprises du bureau et du numérique (commerces et services) du 15 décembre 1988",
+  "titre_court": "Bureau et numérique (commerces et services)",
+  "mots_cles": [
+    "commerce de bureau",
+    "fournitures de bureau",
+    "papeterie",
+    "mobilier de bureau",
+    "bureautique",
+    "informatique",
+    "reprographie",
+    "équipement de bureau",
+    "numérique"
+  ],
+  "kali": {
+    "cont": "KALICONT000005635434",
+    "legifrance": "2026-12-15"
+  },
+  "classifications": [
+    {
+      "id": "cl-abc",
+      "libelle": "Niveaux A (employés), B (agents de maîtrise), C (cadres) et coefficients",
+      "niveaux": [
+        {
+          "id": "A1",
+          "libelle": "Niveau A1, coefficient 140",
+          "categorie": "employe",
+          "position": "A",
+          "coefficient": 140,
+          "alias_dsn": [
+            "\\bA\\s*-?\\s*1\\b",
+            "\\bcoef\\w*\\.?\\s*140\\b"
+          ]
+        },
+        {
+          "id": "A2",
+          "libelle": "Niveau A2, coefficient 150",
+          "categorie": "employe",
+          "position": "A",
+          "coefficient": 150,
+          "alias_dsn": [
+            "\\bA\\s*-?\\s*2\\b",
+            "\\bcoef\\w*\\.?\\s*150\\b"
+          ]
+        },
+        {
+          "id": "A3",
+          "libelle": "Niveau A3, coefficient 170",
+          "categorie": "employe",
+          "position": "A",
+          "coefficient": 170,
+          "alias_dsn": [
+            "\\bA\\s*-?\\s*3\\b",
+            "\\bcoef\\w*\\.?\\s*170\\b"
+          ]
+        },
+        {
+          "id": "A4",
+          "libelle": "Niveau A4, coefficient 190",
+          "categorie": "employe",
+          "position": "A",
+          "coefficient": 190,
+          "alias_dsn": [
+            "\\bA\\s*-?\\s*4\\b",
+            "\\bcoef\\w*\\.?\\s*190\\b"
+          ]
+        },
+        {
+          "id": "A5",
+          "libelle": "Niveau A5, coefficient 220",
+          "categorie": "employe",
+          "position": "A",
+          "coefficient": 220,
+          "alias_dsn": [
+            "\\bA\\s*-?\\s*5\\b",
+            "\\bcoef\\w*\\.?\\s*220\\b"
+          ]
+        },
+        {
+          "id": "B1",
+          "libelle": "Niveau B1, coefficient 240",
+          "categorie": "agent_maitrise",
+          "position": "B",
+          "coefficient": 240,
+          "alias_dsn": [
+            "\\bB\\s*-?\\s*1\\b",
+            "\\bcoef\\w*\\.?\\s*240\\b"
+          ]
+        },
+        {
+          "id": "B2",
+          "libelle": "Niveau B2, coefficient 260",
+          "categorie": "agent_maitrise",
+          "position": "B",
+          "coefficient": 260,
+          "alias_dsn": [
+            "\\bB\\s*-?\\s*2\\b",
+            "\\bcoef\\w*\\.?\\s*260\\b"
+          ]
+        },
+        {
+          "id": "B3",
+          "libelle": "Niveau B3, coefficient 280",
+          "categorie": "agent_maitrise",
+          "position": "B",
+          "coefficient": 280,
+          "alias_dsn": [
+            "\\bB\\s*-?\\s*3\\b",
+            "\\bcoef\\w*\\.?\\s*280\\b"
+          ]
+        },
+        {
+          "id": "C1",
+          "libelle": "Niveau C1, coefficient 300",
+          "categorie": "cadre",
+          "position": "C",
+          "coefficient": 300,
+          "alias_dsn": [
+            "\\bC\\s*-?\\s*1\\b",
+            "\\bcoef\\w*\\.?\\s*300\\b"
+          ]
+        },
+        {
+          "id": "C2",
+          "libelle": "Niveau C2, coefficient 360",
+          "categorie": "cadre",
+          "position": "C",
+          "coefficient": 360,
+          "alias_dsn": [
+            "\\bC\\s*-?\\s*2\\b",
+            "\\bcoef\\w*\\.?\\s*360\\b"
+          ]
+        },
+        {
+          "id": "C3",
+          "libelle": "Niveau C3, coefficient 450",
+          "categorie": "cadre",
+          "position": "C",
+          "coefficient": 450,
+          "alias_dsn": [
+            "\\bC\\s*-?\\s*3\\b",
+            "\\bcoef\\w*\\.?\\s*450\\b"
+          ]
+        },
+        {
+          "id": "C4",
+          "libelle": "Niveau C4, coefficient 500",
+          "categorie": "cadre",
+          "position": "C",
+          "coefficient": 500,
+          "alias_dsn": [
+            "\\bC\\s*-?\\s*4\\b",
+            "\\bcoef\\w*\\.?\\s*500\\b"
+          ]
+        }
+      ]
+    }
+  ],
+  "regles": [
+    {
+      "id": "minima.2025",
+      "theme": "minima",
+      "effet": {
+        "debut": "2025-09-01",
+        "condition": "Accord étendu par arrêté du 31 juillet 2025 (JO du 7 août 2025), en vigueur le 1er jour du mois suivant."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-15",
+      "source": [
+        {
+          "texte": "KALITEXT000052119136",
+          "titre_texte": "Accord du 2 avril 2025 relatif au barème des salaires minima",
+          "article": "KALIARTI000052119140",
+          "num": "2",
+          "extension": "2025-08-07"
+        }
+      ],
+      "parametres": {
+        "unite": "mensuel",
+        "base_horaire_mensuelle": 151.67,
+        "valeurs": [
+          {
+            "niveau": "A1",
+            "montant": 1835.0
+          },
+          {
+            "niveau": "A2",
+            "montant": 1855.0
+          },
+          {
+            "niveau": "A3",
+            "montant": 1875.0
+          },
+          {
+            "niveau": "A4",
+            "montant": 1905.0
+          },
+          {
+            "niveau": "A5",
+            "montant": 1970.0
+          },
+          {
+            "niveau": "B1",
+            "montant": 2075.0
+          },
+          {
+            "niveau": "B2",
+            "montant": 2185.0
+          },
+          {
+            "niveau": "B3",
+            "montant": 2385.0
+          },
+          {
+            "niveau": "C1",
+            "montant": 2530.0
+          },
+          {
+            "niveau": "C2",
+            "montant": 3280.0
+          },
+          {
+            "niveau": "C3",
+            "montant": 4020.0
+          },
+          {
+            "niveau": "C4",
+            "montant": 4720.0
+          }
+        ]
+      },
+      "notes": [
+        "Après un an d'ancienneté, un salarié classé A1 perçoit au moins le minimum de A2 (art. 3).",
+        "Aucun barème postérieur au 2 avril 2025 n'apparaît dans KALI au 15/12/2026.",
+        "Classification A (employés), B (agents de maîtrise), C (cadres) ; accord de classification du 4 décembre 2024 non relevé."
+      ]
+    },
+    {
+      "id": "essai.2009",
+      "theme": "periode_essai",
+      "effet": {
+        "debut": "2009-06-01",
+        "debut_estime": true,
+        "condition": "Convention étendue (arrêté du 14 décembre 1989) ; article dans sa version en vigueur (date d'effet pour toutes les entreprises estimée)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-15",
+      "source": [
+        {
+          "texte": "KALITEXT000005644275",
+          "titre_texte": "Convention collective nationale des entreprises du bureau et du numérique (commerces et services) du 15 décembre 1988",
+          "article": "KALIARTI000020601387",
+          "num": "3.2"
+        },
+        {
+          "texte": "KALITEXT000005644275",
+          "titre_texte": "Convention collective nationale des entreprises du bureau et du numérique (commerces et services) du 15 décembre 1988",
+          "article": "KALIARTI000020601389",
+          "num": "5.3"
+        }
+      ],
+      "parametres": {
+        "conclu_le": "2008-07-01",
+        "lignes": [
+          {
+            "niveaux": [
+              "A1",
+              "A2",
+              "A3",
+              "A4"
+            ],
+            "duree": 2,
+            "unite": "mois",
+            "renouvellement": 2
+          },
+          {
+            "niveaux": [
+              "A5",
+              "B1",
+              "B2",
+              "B3"
+            ],
+            "duree": 3,
+            "unite": "mois",
+            "renouvellement": 3
+          },
+          {
+            "niveaux": [
+              "C1",
+              "C2",
+              "C3",
+              "C4"
+            ],
+            "duree": 4,
+            "unite": "mois",
+            "renouvellement": 4
+          }
+        ]
+      },
+      "notes": [
+        "Le texte vise les anciens niveaux I à IV (2 mois) et V et VI (3 mois) : correspondance avec la grille A/B/C lue par les coefficients (I à IV = 140 à 190), à confirmer pour B3.",
+        "Renouvellement une fois, accepté par écrit par le salarié."
+      ]
+    },
+    {
+      "id": "preavis.2009",
+      "theme": "preavis",
+      "effet": {
+        "debut": "2009-06-01",
+        "debut_estime": true,
+        "condition": "Convention étendue (arrêté du 14 décembre 1989) ; article dans sa version en vigueur (date d'effet pour toutes les entreprises estimée)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-15",
+      "source": [
+        {
+          "texte": "KALITEXT000005644275",
+          "titre_texte": "Convention collective nationale des entreprises du bureau et du numérique (commerces et services) du 15 décembre 1988",
+          "article": "KALIARTI000020601379",
+          "num": "3.6"
+        },
+        {
+          "texte": "KALITEXT000005644275",
+          "titre_texte": "Convention collective nationale des entreprises du bureau et du numérique (commerces et services) du 15 décembre 1988",
+          "article": "KALIARTI000005775046",
+          "num": "5.13"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "motif": "tous",
+            "niveaux": [
+              "A1",
+              "A2",
+              "A3",
+              "A4",
+              "A5",
+              "B1",
+              "B2",
+              "B3"
+            ],
+            "duree": 2,
+            "unite": "semaines"
+          },
+          {
+            "motif": "tous",
+            "niveaux": [
+              "A1",
+              "A2",
+              "A3",
+              "A4",
+              "A5",
+              "B1",
+              "B2",
+              "B3"
+            ],
+            "anciennete_min_annees": 0.5,
+            "duree": 1,
+            "unite": "mois"
+          },
+          {
+            "motif": "licenciement",
+            "niveaux": [
+              "A1",
+              "A2",
+              "A3",
+              "A4",
+              "A5",
+              "B1",
+              "B2",
+              "B3"
+            ],
+            "anciennete_min_annees": 2,
+            "duree": 2,
+            "unite": "mois"
+          },
+          {
+            "motif": "tous",
+            "niveaux": [
+              "C1",
+              "C2",
+              "C3",
+              "C4"
+            ],
+            "duree": 3,
+            "unite": "mois"
+          }
+        ]
+      },
+      "notes": [
+        "Recherche d'emploi : 2 heures par jour dans la limite de 40 heures (non-cadres) ; 2 heures par jour, regroupables jusqu'à 60 heures (cadres)."
+      ]
+    },
+    {
+      "id": "maladie.nc.2009",
+      "theme": "maladie",
+      "effet": {
+        "debut": "2009-06-01",
+        "debut_estime": true,
+        "condition": "Convention étendue (arrêté du 14 décembre 1989) ; article dans sa version en vigueur (date d'effet pour toutes les entreprises estimée)."
+      },
+      "champ": {
+        "niveaux": [
+          "A1",
+          "A2",
+          "A3",
+          "A4",
+          "A5",
+          "B1",
+          "B2",
+          "B3"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-15",
+      "source": [
+        {
+          "texte": "KALITEXT000005644275",
+          "titre_texte": "Convention collective nationale des entreprises du bureau et du numérique (commerces et services) du 15 décembre 1988",
+          "article": "KALIARTI000020601395",
+          "num": "3.13"
+        }
+      ],
+      "parametres": {
+        "deduction_ij": "brutes",
+        "assiette": "brut",
+        "salaire_reference": "Rémunération brute qu'il aurait gagnée s'il avait continué à travailler",
+        "decompte": "12 mois antérieurs",
+        "periode_reference_mois": 12,
+        "citations": [
+          {
+            "sujet": "assiette",
+            "extrait": "90 % de la rémunération brute qu'ils auraient gagnée s'ils avaient continué à travailler",
+            "num": "3.13",
+            "article": "KALIARTI000020601395"
+          },
+          {
+            "sujet": "decompte",
+            "extrait": "il doit être tenu compte des indemnités déjà perçues par l'intéressé durant les douze mois antérieurs",
+            "num": "3.13",
+            "article": "KALIARTI000020601395"
+          }
+        ],
+        "origine": "non_professionnelle",
+        "carence_jours": 7,
+        "anciennete_min_mois": 12,
+        "paliers": [
+          {
+            "anciennete_min_annees": 1,
+            "periodes": [
+              {
+                "jours": 30,
+                "taux": 90
+              },
+              {
+                "jours": 30,
+                "taux": 66
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 6,
+            "periodes": [
+              {
+                "jours": 40,
+                "taux": 90
+              },
+              {
+                "jours": 40,
+                "taux": 66
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 11,
+            "periodes": [
+              {
+                "jours": 50,
+                "taux": 90
+              },
+              {
+                "jours": 50,
+                "taux": 66
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 16,
+            "periodes": [
+              {
+                "jours": 60,
+                "taux": 90
+              },
+              {
+                "jours": 60,
+                "taux": 66
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 21,
+            "periodes": [
+              {
+                "jours": 70,
+                "taux": 90
+              },
+              {
+                "jours": 70,
+                "taux": 66
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 26,
+            "periodes": [
+              {
+                "jours": 80,
+                "taux": 90
+              },
+              {
+                "jours": 80,
+                "taux": 66
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 31,
+            "periodes": [
+              {
+                "jours": 90,
+                "taux": 90
+              },
+              {
+                "jours": 90,
+                "taux": 66
+              }
+            ]
+          }
+        ]
+      },
+      "notes": [
+        "30 jours à 90 % puis 30 jours à 66 %, augmentés de 10 jours par période entière de 5 ans au-delà de la 1re année, 90 jours au plus chacun.",
+        "Indemnisation à partir du 8e jour d'arrêt."
+      ]
+    },
+    {
+      "id": "maladie.at.nc.1989",
+      "theme": "maladie",
+      "effet": {
+        "debut": "1989-12-24",
+        "debut_estime": true,
+        "condition": "Convention étendue (arrêté du 14 décembre 1989) ; article dans sa version en vigueur (date d'effet pour toutes les entreprises estimée)."
+      },
+      "champ": {
+        "niveaux": [
+          "A1",
+          "A2",
+          "A3",
+          "A4",
+          "A5",
+          "B1",
+          "B2",
+          "B3"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-15",
+      "source": [
+        {
+          "texte": "KALITEXT000005644275",
+          "titre_texte": "Convention collective nationale des entreprises du bureau et du numérique (commerces et services) du 15 décembre 1988",
+          "article": "KALIARTI000005775021",
+          "num": "3.14"
+        }
+      ],
+      "parametres": {
+        "deduction_ij": "brutes",
+        "assiette": "brut",
+        "salaire_reference": "Rémunération brute qu'il aurait gagnée s'il avait continué à travailler",
+        "decompte": "12 mois antérieurs",
+        "periode_reference_mois": 12,
+        "citations": [
+          {
+            "sujet": "assiette",
+            "extrait": "90 % de la rémunération brute qu'ils auraient gagnée s'ils avaient continué à travailler",
+            "num": "3.13",
+            "article": "KALIARTI000020601395"
+          },
+          {
+            "sujet": "decompte",
+            "extrait": "il doit être tenu compte des indemnités déjà perçues par l'intéressé durant les douze mois antérieurs",
+            "num": "3.13",
+            "article": "KALIARTI000020601395"
+          }
+        ],
+        "origine": "professionnelle",
+        "carence_jours": 0,
+        "anciennete_min_mois": 0,
+        "paliers": [
+          {
+            "anciennete_min_annees": 1,
+            "periodes": [
+              {
+                "jours": 30,
+                "taux": 90
+              },
+              {
+                "jours": 30,
+                "taux": 66
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 6,
+            "periodes": [
+              {
+                "jours": 40,
+                "taux": 90
+              },
+              {
+                "jours": 40,
+                "taux": 66
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 11,
+            "periodes": [
+              {
+                "jours": 50,
+                "taux": 90
+              },
+              {
+                "jours": 50,
+                "taux": 66
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 16,
+            "periodes": [
+              {
+                "jours": 60,
+                "taux": 90
+              },
+              {
+                "jours": 60,
+                "taux": 66
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 21,
+            "periodes": [
+              {
+                "jours": 70,
+                "taux": 90
+              },
+              {
+                "jours": 70,
+                "taux": 66
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 26,
+            "periodes": [
+              {
+                "jours": 80,
+                "taux": 90
+              },
+              {
+                "jours": 80,
+                "taux": 66
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 31,
+            "periodes": [
+              {
+                "jours": 90,
+                "taux": 90
+              },
+              {
+                "jours": 90,
+                "taux": 66
+              }
+            ]
+          }
+        ]
+      },
+      "notes": [
+        "Accident du travail ou de trajet : sans condition d'ancienneté, dès le 1er jour ; durées de l'article 3.13 (ancienneté de 0 à 5 ans lue comme le 1er palier)."
+      ]
+    },
+    {
+      "id": "maladie.cadres.1989",
+      "theme": "maladie",
+      "effet": {
+        "debut": "1989-12-24",
+        "debut_estime": true,
+        "condition": "Convention étendue (arrêté du 14 décembre 1989) ; article dans sa version en vigueur (date d'effet pour toutes les entreprises estimée)."
+      },
+      "champ": {
+        "niveaux": [
+          "C1",
+          "C2",
+          "C3",
+          "C4"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-15",
+      "source": [
+        {
+          "texte": "KALITEXT000005644275",
+          "titre_texte": "Convention collective nationale des entreprises du bureau et du numérique (commerces et services) du 15 décembre 1988",
+          "article": "KALIARTI000005775041",
+          "num": "5.8"
+        }
+      ],
+      "parametres": {
+        "deduction_ij": "brutes",
+        "assiette": "brut",
+        "salaire_reference": "Rémunération brute qu'il aurait gagnée s'il avait continué à travailler",
+        "decompte": "12 mois antérieurs",
+        "periode_reference_mois": 12,
+        "citations": [
+          {
+            "sujet": "assiette",
+            "extrait": "90 % de la rémunération brute qu'ils auraient gagnée s'ils avaient continué à travailler",
+            "num": "3.13",
+            "article": "KALIARTI000020601395"
+          },
+          {
+            "sujet": "decompte",
+            "extrait": "il doit être tenu compte des indemnités déjà perçues par l'intéressé durant les douze mois antérieurs",
+            "num": "3.13",
+            "article": "KALIARTI000020601395"
+          }
+        ],
+        "origine": "non_professionnelle",
+        "carence_jours": 0,
+        "anciennete_min_mois": 12,
+        "paliers": [
+          {
+            "anciennete_min_annees": 1,
+            "periodes": [
+              {
+                "jours": 30,
+                "taux": 90
+              },
+              {
+                "jours": 30,
+                "taux": 66
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 3,
+            "periodes": [
+              {
+                "jours": 90,
+                "taux": 90
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 10,
+            "periodes": [
+              {
+                "jours": 90,
+                "taux": 90
+              },
+              {
+                "jours": 60,
+                "taux": 66
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 15,
+            "periodes": [
+              {
+                "jours": 90,
+                "taux": 90
+              },
+              {
+                "jours": 90,
+                "taux": 66
+              }
+            ]
+          }
+        ]
+      },
+      "notes": [
+        "De 1 à 3 ans : régime des non-cadres (3.13.2), donc après 7 jours de carence.",
+        "À partir de 3 ans : indemnisation dès le 1er jour."
+      ]
+    },
+    {
+      "id": "maladie.at.cadres.1989",
+      "theme": "maladie",
+      "effet": {
+        "debut": "1989-12-24",
+        "debut_estime": true,
+        "condition": "Convention étendue (arrêté du 14 décembre 1989) ; article dans sa version en vigueur (date d'effet pour toutes les entreprises estimée)."
+      },
+      "champ": {
+        "niveaux": [
+          "C1",
+          "C2",
+          "C3",
+          "C4"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-15",
+      "source": [
+        {
+          "texte": "KALITEXT000005644275",
+          "titre_texte": "Convention collective nationale des entreprises du bureau et du numérique (commerces et services) du 15 décembre 1988",
+          "article": "KALIARTI000005775042",
+          "num": "5.9"
+        }
+      ],
+      "parametres": {
+        "deduction_ij": "brutes",
+        "assiette": "brut",
+        "salaire_reference": "Rémunération brute qu'il aurait gagnée s'il avait continué à travailler",
+        "decompte": "12 mois antérieurs",
+        "periode_reference_mois": 12,
+        "citations": [
+          {
+            "sujet": "assiette",
+            "extrait": "90 % de la rémunération brute qu'ils auraient gagnée s'ils avaient continué à travailler",
+            "num": "3.13",
+            "article": "KALIARTI000020601395"
+          },
+          {
+            "sujet": "decompte",
+            "extrait": "il doit être tenu compte des indemnités déjà perçues par l'intéressé durant les douze mois antérieurs",
+            "num": "3.13",
+            "article": "KALIARTI000020601395"
+          }
+        ],
+        "origine": "professionnelle",
+        "carence_jours": 0,
+        "anciennete_min_mois": 0,
+        "paliers": [
+          {
+            "anciennete_min_annees": 0,
+            "periodes": [
+              {
+                "jours": 30,
+                "taux": 90
+              },
+              {
+                "jours": 30,
+                "taux": 66
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 3,
+            "periodes": [
+              {
+                "jours": 90,
+                "taux": 90
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 10,
+            "periodes": [
+              {
+                "jours": 90,
+                "taux": 90
+              },
+              {
+                "jours": 60,
+                "taux": 66
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 15,
+            "periodes": [
+              {
+                "jours": 90,
+                "taux": 90
+              },
+              {
+                "jours": 90,
+                "taux": 66
+              }
+            ]
+          }
+        ]
+      },
+      "notes": [
+        "Sans condition d'un an de présence, dès le 1er jour ; les arrêts AT ne réduisent pas les droits maladie."
+      ]
+    },
+    {
+      "id": "anciennete.2012",
+      "theme": "anciennete",
+      "effet": {
+        "debut": "2012-09-01",
+        "condition": "Accord du 21 mars 2012 étendu par arrêté du 7 août 2012 (JO du 17 août 2012)."
+      },
+      "champ": {
+        "niveaux": [
+          "A1",
+          "A2",
+          "A3",
+          "A4",
+          "A5",
+          "B1",
+          "B2",
+          "B3"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-15",
+      "source": [
+        {
+          "texte": "KALITEXT000026167488",
+          "titre_texte": "Accord du 21 mars 2012 relatif aux salaires et aux primes d'ancienneté",
+          "article": "KALIARTI000026167493",
+          "num": "3",
+          "extension": "2012-08-17"
+        },
+        {
+          "texte": "KALITEXT000005644275",
+          "titre_texte": "Convention collective nationale des entreprises du bureau et du numérique (commerces et services) du 15 décembre 1988",
+          "article": "KALIARTI000005775053",
+          "num": "6.3"
+        }
+      ],
+      "parametres": {
+        "base": "montant_fixe",
+        "annees_min": 3,
+        "paliers": [
+          {
+            "annees": 3,
+            "taux": 24
+          },
+          {
+            "annees": 6,
+            "taux": 42
+          },
+          {
+            "annees": 9,
+            "taux": 50
+          },
+          {
+            "annees": 12,
+            "taux": 65
+          },
+          {
+            "annees": 15,
+            "taux": 80
+          }
+        ],
+        "incluse_dans_minimum": false
+      },
+      "notes": [
+        "Non-cadres seulement ; mentionnée à part sur le bulletin.",
+        "Dernier barème en euros relevé (2012) : les accords de salaires suivants ne le modifient pas."
+      ]
+    },
+    {
+      "id": "conges.2009",
+      "theme": "conges",
+      "effet": {
+        "debut": "2009-06-01",
+        "debut_estime": true,
+        "condition": "Convention étendue (arrêté du 14 décembre 1989) ; article dans sa version en vigueur (date d'effet pour toutes les entreprises estimée)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-15",
+      "source": [
+        {
+          "texte": "KALITEXT000005644275",
+          "titre_texte": "Convention collective nationale des entreprises du bureau et du numérique (commerces et services) du 15 décembre 1988",
+          "article": "KALIARTI000020601383",
+          "num": "3.9"
+        },
+        {
+          "texte": "KALITEXT000005644275",
+          "titre_texte": "Convention collective nationale des entreprises du bureau et du numérique (commerces et services) du 15 décembre 1988",
+          "article": "KALIARTI000005775043",
+          "num": "5.10"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "anciennete",
+            "libelle": "Congé d'ancienneté (non-cadres)",
+            "jours": 1,
+            "unite": "ouvrables",
+            "anciennete_min_annees": 20
+          },
+          {
+            "type": "anciennete",
+            "libelle": "Congé d'ancienneté (non-cadres)",
+            "jours": 2,
+            "unite": "ouvrables",
+            "anciennete_min_annees": 25
+          },
+          {
+            "type": "anciennete",
+            "libelle": "Congé d'ancienneté (non-cadres)",
+            "jours": 3,
+            "unite": "ouvrables",
+            "anciennete_min_annees": 30
+          },
+          {
+            "type": "cadre",
+            "libelle": "Congé d'ancienneté des cadres",
+            "jours": 1,
+            "unite": "ouvrables",
+            "anciennete_min_annees": 10
+          },
+          {
+            "type": "cadre",
+            "libelle": "Congé d'ancienneté des cadres",
+            "jours": 2,
+            "unite": "ouvrables",
+            "anciennete_min_annees": 20
+          },
+          {
+            "type": "cadre",
+            "libelle": "Congé d'ancienneté des cadres",
+            "jours": 3,
+            "unite": "ouvrables",
+            "anciennete_min_annees": 25
+          },
+          {
+            "type": "cadre",
+            "libelle": "Congé d'ancienneté des cadres",
+            "jours": 4,
+            "unite": "ouvrables",
+            "anciennete_min_annees": 30
+          }
+        ]
+      },
+      "notes": [
+        "Congé simultané pour les conjoints travaillant dans la même entreprise.",
+        "Absences maladie indemnisées et congés familiaux sans réduction des congés payés."
+      ]
+    },
+    {
+      "id": "absences.2024",
+      "theme": "absences",
+      "effet": {
+        "debut": "2025-01-01",
+        "debut_estime": true,
+        "condition": "Convention étendue (arrêté du 14 décembre 1989) ; article dans sa version en vigueur (date d'effet pour toutes les entreprises estimée)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-15",
+      "source": [
+        {
+          "texte": "KALITEXT000005644275",
+          "titre_texte": "Convention collective nationale des entreprises du bureau et du numérique (commerces et services) du 15 décembre 1988",
+          "article": "KALIARTI000050828471",
+          "num": "3.10"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "evenement": "mariage_pacs",
+            "libelle": "Mariage ou PACS",
+            "jours": 5,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "mariage_enfant",
+            "libelle": "Mariage d'un enfant",
+            "jours": 2,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "autre",
+            "libelle": "Mariage du père ou de la mère",
+            "jours": 2,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "naissance",
+            "libelle": "Naissance d'un enfant",
+            "jours": 4,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "adoption",
+            "libelle": "Adoption d'un enfant",
+            "jours": 4,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "handicap_enfant",
+            "libelle": "Survenue d'un handicap chez l'enfant",
+            "jours": 6,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_enfant",
+            "libelle": "Décès d'un enfant",
+            "jours": 12,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_conjoint",
+            "libelle": "Décès du conjoint, partenaire de PACS ou concubin",
+            "jours": 6,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "deces_parent",
+            "libelle": "Décès du père ou de la mère",
+            "jours": 6,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "deces_frere_soeur",
+            "libelle": "Décès d'un frère ou d'une sœur",
+            "jours": 5,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "deces_beau_parent",
+            "libelle": "Décès du beau-père ou de la belle-mère",
+            "jours": 5,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "deces_grand_parent",
+            "libelle": "Décès d'un grand-parent",
+            "jours": 2,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "deces_autre",
+            "libelle": "Décès d'un beau-frère ou d'une belle-sœur",
+            "jours": 1,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "autre",
+            "libelle": "Interruption spontanée de grossesse (salariée et conjoint)",
+            "jours": 1,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "enfant_malade",
+            "libelle": "Maladie d'un enfant de moins de 14 ans",
+            "jours": 4,
+            "unite": "ouvrables",
+            "anciennete_min_mois": 12,
+            "condition": "4 jours au plus par maladie, 6 jours par an, sur certificat"
+          },
+          {
+            "evenement": "demenagement",
+            "libelle": "Déménagement",
+            "jours": 2,
+            "unite": "ouvrables",
+            "anciennete_min_mois": 36,
+            "condition": "Une fois tous les 3 ans"
+          }
+        ]
+      },
+      "notes": [
+        "Rentrée scolaire d'un enfant jusqu'à la 6e : 2 heures d'absence par an ; PMA : absences pour les examens.",
+        "Extension sous réserve de L3142-1-1 et L3142-4 : le congé de deuil (8 jours) et le minimum légal pour le décès d'un enfant de moins de 25 ans (14 jours) s'appliquent.",
+        "Unité de l'absence enfant malade et du déménagement non précisée : lue en jours ouvrables."
+      ]
+    },
+    {
+      "id": "feries.1989",
+      "theme": "feries",
+      "effet": {
+        "debut": "1989-12-24",
+        "debut_estime": true,
+        "condition": "Convention étendue (arrêté du 14 décembre 1989) ; article dans sa version en vigueur (date d'effet pour toutes les entreprises estimée)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-15",
+      "source": [
+        {
+          "texte": "KALITEXT000005644275",
+          "titre_texte": "Convention collective nationale des entreprises du bureau et du numérique (commerces et services) du 15 décembre 1988",
+          "article": "KALIARTI000005775015",
+          "num": "3.11"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "chomes",
+            "libelle": "1er mai et au moins 5 autres jours fériés",
+            "valeur": "Chômés sans perte de salaire ; jours choisis par l'employeur et annoncés dès janvier"
+          },
+          {
+            "type": "maintien_salaire",
+            "libelle": "Condition de paiement",
+            "valeur": "Présence la veille et le lendemain, sauf absence autorisée"
+          },
+          {
+            "type": "travaille",
+            "libelle": "Travail un jour férié",
+            "valeur": "Majoration de 50 % ; distribution de presse : 50 % ou repos équivalent"
+          }
+        ]
+      }
+    },
+    {
+      "id": "majorations.1989",
+      "theme": "majorations",
+      "effet": {
+        "debut": "1989-12-24",
+        "debut_estime": true,
+        "condition": "Convention étendue (arrêté du 14 décembre 1989) ; article dans sa version en vigueur (date d'effet pour toutes les entreprises estimée)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-15",
+      "source": [
+        {
+          "texte": "KALITEXT000005644275",
+          "titre_texte": "Convention collective nationale des entreprises du bureau et du numérique (commerces et services) du 15 décembre 1988",
+          "article": "KALIARTI000005775015",
+          "num": "3.11"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "jour_ferie",
+            "libelle": "Heures travaillées un jour de fête légale",
+            "taux": 50,
+            "unite": "pourcent"
+          }
+        ]
+      },
+      "notes": [
+        "Heures supplémentaires : taux légaux (avenant ARTT du 13 juillet 2001 non relevé)."
+      ]
+    },
+    {
+      "id": "temps.1989",
+      "theme": "temps_travail",
+      "effet": {
+        "debut": "1989-12-24",
+        "debut_estime": true,
+        "condition": "Convention étendue (arrêté du 14 décembre 1989) ; article dans sa version en vigueur (date d'effet pour toutes les entreprises estimée)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-15",
+      "source": [
+        {
+          "texte": "KALITEXT000005644275",
+          "titre_texte": "Convention collective nationale des entreprises du bureau et du numérique (commerces et services) du 15 décembre 1988",
+          "article": "KALIARTI000005775026",
+          "num": "3.18"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "temps_partiel_min",
+            "libelle": "Temps partiel",
+            "valeur": "Conditions légales ; priorité pour un emploi à temps plein"
+          }
+        ]
+      }
+    },
+    {
+      "id": "anciennete-absences",
+      "theme": "anciennete_absences",
+      "effet": {
+        "debut": "2026-11-27",
+        "condition": "Date de relecture de la règle sur Légifrance ; la date d’effet du texte n’a pas été relevée."
+      },
+      "statut": "brouillon",
+      "verifie_le": "2026-11-27",
+      "source": [
+        {
+          "num": "art. 3.3",
+          "url": "https://www.legifrance.gouv.fr/conv_coll/id/KALICONT000005635434"
+        }
+      ],
+      "parametres": {
+        "pour": [
+          "indemnite_licenciement"
+        ],
+        "lignes": [
+          {
+            "absence": "toutes_suspensions",
+            "libelle": "Toutes les périodes de suspension du contrat",
+            "prise_en_compte": "totale",
+            "article": "art. 3.3"
+          }
+        ]
+      },
+      "notes": [
+        "Art. 3.3 : présence continue « en y incluant les périodes pendant lesquelles le contrat a été seulement suspendu » ; pour l'indemnité de licenciement, seul le contrat en cours compte. Toutes les suspensions comptent. (Relu sur Légifrance le 27/11/2026.)",
+        "Repris de l’outil de calcul d’indemnités de rupture (V4.10), qui applique cette règle à l’ancienneté de l’indemnité. Les absences non citées suivent le Code du travail."
+      ]
+    }
+  ],
+  "sans_disposition": {
+    "primes": "Pas de 13e mois ni de prime de vacances conventionnelle relevée.",
+    "nuit": "Pas de disposition sur le travail de nuit relevée : régime légal."
+  },
+  "notes": [
+    "IDCC 1539, également désigné CCN n° 3252 ; texte lu section par section."
+  ]
+}

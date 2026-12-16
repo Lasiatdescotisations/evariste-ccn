@@ -1,0 +1,1090 @@
+{
+  "idcc": "1486",
+  "titre": "Convention collective nationale des bureaux d'études techniques, des cabinets d'ingénieurs-conseils et des sociétés de conseils",
+  "titre_court": "Syntec",
+  "mots_cles": [
+    "Syntec",
+    "bureaux d'études",
+    "BET",
+    "ingénierie",
+    "conseil",
+    "informatique",
+    "ESN",
+    "SSII",
+    "Cinov"
+  ],
+  "kali": {
+    "cont": "KALICONT000005635173",
+    "kali_data": "3.539.0"
+  },
+  "classifications": [
+    {
+      "id": "etam",
+      "libelle": "ETAM",
+      "categorie": "etam",
+      "niveaux": [
+        {
+          "id": "1.1-240",
+          "libelle": "Position 1.1, coefficient 240",
+          "categorie": "etam",
+          "position": "1.1",
+          "coefficient": 240,
+          "alias_dsn": [
+            "\\b1\\.1\\b.*\\b240\\b",
+            "\\b240\\b.*\\b1\\.1\\b"
+          ]
+        },
+        {
+          "id": "1.2-250",
+          "libelle": "Position 1.2, coefficient 250",
+          "categorie": "etam",
+          "position": "1.2",
+          "coefficient": 250,
+          "alias_dsn": [
+            "\\b1\\.2\\b.*\\b250\\b",
+            "\\b250\\b.*\\b1\\.2\\b"
+          ]
+        },
+        {
+          "id": "2.1-275",
+          "libelle": "Position 2.1, coefficient 275",
+          "categorie": "etam",
+          "position": "2.1",
+          "coefficient": 275,
+          "alias_dsn": [
+            "\\b2\\.1\\b.*\\b275\\b",
+            "\\b275\\b.*\\b2\\.1\\b"
+          ]
+        },
+        {
+          "id": "2.2-310",
+          "libelle": "Position 2.2, coefficient 310",
+          "categorie": "etam",
+          "position": "2.2",
+          "coefficient": 310,
+          "alias_dsn": [
+            "\\b2\\.2\\b.*\\b310\\b",
+            "\\b310\\b.*\\b2\\.2\\b"
+          ]
+        },
+        {
+          "id": "2.3-355",
+          "libelle": "Position 2.3, coefficient 355",
+          "categorie": "etam",
+          "position": "2.3",
+          "coefficient": 355,
+          "alias_dsn": [
+            "\\b2\\.3\\b.*\\b355\\b",
+            "\\b355\\b.*\\b2\\.3\\b"
+          ]
+        },
+        {
+          "id": "3.1-400",
+          "libelle": "Position 3.1, coefficient 400",
+          "categorie": "etam",
+          "position": "3.1",
+          "coefficient": 400,
+          "alias_dsn": [
+            "\\b3\\.1\\b.*\\b400\\b",
+            "\\b400\\b.*\\b3\\.1\\b"
+          ]
+        },
+        {
+          "id": "3.2-450",
+          "libelle": "Position 3.2, coefficient 450",
+          "categorie": "etam",
+          "position": "3.2",
+          "coefficient": 450,
+          "alias_dsn": [
+            "\\b3\\.2\\b.*\\b450\\b",
+            "\\b450\\b.*\\b3\\.2\\b"
+          ]
+        },
+        {
+          "id": "3.3-500",
+          "libelle": "Position 3.3, coefficient 500",
+          "categorie": "etam",
+          "position": "3.3",
+          "coefficient": 500,
+          "alias_dsn": [
+            "\\b3\\.3\\b.*\\b500\\b",
+            "\\b500\\b.*\\b3\\.3\\b"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ic",
+      "libelle": "Ingénieurs et cadres",
+      "categorie": "cadre",
+      "niveaux": [
+        {
+          "id": "1.1-95",
+          "libelle": "Position 1.1, coefficient 95",
+          "categorie": "cadre",
+          "position": "1.1",
+          "coefficient": 95,
+          "alias_dsn": [
+            "\\b1\\.1\\b.*\\b95\\b",
+            "\\b95\\b.*\\b1\\.1\\b"
+          ]
+        },
+        {
+          "id": "1.2-100",
+          "libelle": "Position 1.2, coefficient 100",
+          "categorie": "cadre",
+          "position": "1.2",
+          "coefficient": 100,
+          "alias_dsn": [
+            "\\b1\\.2\\b.*\\b100\\b",
+            "\\b100\\b.*\\b1\\.2\\b"
+          ]
+        },
+        {
+          "id": "2.1-105",
+          "libelle": "Position 2.1, coefficient 105",
+          "categorie": "cadre",
+          "position": "2.1",
+          "coefficient": 105,
+          "alias_dsn": [
+            "\\b2\\.1\\b.*\\b105\\b",
+            "\\b105\\b.*\\b2\\.1\\b"
+          ]
+        },
+        {
+          "id": "2.1-115",
+          "libelle": "Position 2.1, coefficient 115",
+          "categorie": "cadre",
+          "position": "2.1",
+          "coefficient": 115,
+          "alias_dsn": [
+            "\\b2\\.1\\b.*\\b115\\b",
+            "\\b115\\b.*\\b2\\.1\\b"
+          ]
+        },
+        {
+          "id": "2.2-130",
+          "libelle": "Position 2.2, coefficient 130",
+          "categorie": "cadre",
+          "position": "2.2",
+          "coefficient": 130,
+          "alias_dsn": [
+            "\\b2\\.2\\b.*\\b130\\b",
+            "\\b130\\b.*\\b2\\.2\\b"
+          ]
+        },
+        {
+          "id": "2.3-150",
+          "libelle": "Position 2.3, coefficient 150",
+          "categorie": "cadre",
+          "position": "2.3",
+          "coefficient": 150,
+          "alias_dsn": [
+            "\\b2\\.3\\b.*\\b150\\b",
+            "\\b150\\b.*\\b2\\.3\\b"
+          ]
+        },
+        {
+          "id": "3.1-170",
+          "libelle": "Position 3.1, coefficient 170",
+          "categorie": "cadre",
+          "position": "3.1",
+          "coefficient": 170,
+          "alias_dsn": [
+            "\\b3\\.1\\b.*\\b170\\b",
+            "\\b170\\b.*\\b3\\.1\\b"
+          ]
+        },
+        {
+          "id": "3.2-210",
+          "libelle": "Position 3.2, coefficient 210",
+          "categorie": "cadre",
+          "position": "3.2",
+          "coefficient": 210,
+          "alias_dsn": [
+            "\\b3\\.2\\b.*\\b210\\b",
+            "\\b210\\b.*\\b3\\.2\\b"
+          ]
+        },
+        {
+          "id": "3.3-270",
+          "libelle": "Position 3.3, coefficient 270",
+          "categorie": "cadre",
+          "position": "3.3",
+          "coefficient": 270,
+          "alias_dsn": [
+            "\\b3\\.3\\b.*\\b270\\b",
+            "\\b270\\b.*\\b3\\.3\\b"
+          ]
+        }
+      ]
+    }
+  ],
+  "regles": [
+    {
+      "id": "minima.etam.2025",
+      "theme": "minima",
+      "effet": {
+        "debut": "2025-01-01",
+        "condition": "Arrêté d'extension du 8 novembre 2024 (JO du 27 novembre 2024) ; effet au plus tôt le 1er janvier 2025 (art. 3 de l'accord)."
+      },
+      "champ": {
+        "grille": "etam"
+      },
+      "statut": "relu",
+      "source": [
+        {
+          "texte": "KALITEXT000050228699",
+          "titre_texte": "Accord du 26 juin 2024 relatif aux salaires minimaux (Annexe III)",
+          "article": "KALIARTI000050228718",
+          "num": "Annexe",
+          "extension": "2024-11-27"
+        },
+        {
+          "texte": "KALITEXT000050228699",
+          "article": "KALIARTI000050228709",
+          "num": "3"
+        }
+      ],
+      "parametres": {
+        "unite": "mensuel",
+        "base_horaire_mensuelle": 151.67,
+        "assiette": "Éléments définis à l'article 7.1 de la convention (renvoi de l'art. 1er de l'accord).",
+        "valeurs": [
+          {
+            "niveau": "1.1-240",
+            "montant": 1815
+          },
+          {
+            "niveau": "1.2-250",
+            "montant": 1845
+          },
+          {
+            "niveau": "2.1-275",
+            "montant": 1875
+          },
+          {
+            "niveau": "2.2-310",
+            "montant": 1905
+          },
+          {
+            "niveau": "2.3-355",
+            "montant": 2045
+          },
+          {
+            "niveau": "3.1-400",
+            "montant": 2185
+          },
+          {
+            "niveau": "3.2-450",
+            "montant": 2340
+          },
+          {
+            "niveau": "3.3-500",
+            "montant": 2490
+          }
+        ]
+      },
+      "verifie_le": "2026-12-13",
+      "notes": [
+        "Grille la plus récente présente dans KALI au 13/12/2026 (kali-data 3.539.0)."
+      ]
+    },
+    {
+      "id": "minima.ic.2025",
+      "theme": "minima",
+      "effet": {
+        "debut": "2025-01-01",
+        "condition": "Arrêté d'extension du 8 novembre 2024 (JO du 27 novembre 2024) ; effet au plus tôt le 1er janvier 2025 (art. 3 de l'accord)."
+      },
+      "champ": {
+        "grille": "ic"
+      },
+      "statut": "relu",
+      "source": [
+        {
+          "texte": "KALITEXT000050228699",
+          "titre_texte": "Accord du 26 juin 2024 relatif aux salaires minimaux (Annexe III)",
+          "article": "KALIARTI000050228718",
+          "num": "Annexe",
+          "extension": "2024-11-27"
+        }
+      ],
+      "parametres": {
+        "unite": "mensuel",
+        "base_horaire_mensuelle": 151.67,
+        "valeurs": [
+          {
+            "niveau": "1.1-95",
+            "montant": 2135
+          },
+          {
+            "niveau": "1.2-100",
+            "montant": 2240
+          },
+          {
+            "niveau": "2.1-105",
+            "montant": 2315
+          },
+          {
+            "niveau": "2.1-115",
+            "montant": 2530
+          },
+          {
+            "niveau": "2.2-130",
+            "montant": 2850
+          },
+          {
+            "niveau": "2.3-150",
+            "montant": 3275
+          },
+          {
+            "niveau": "3.1-170",
+            "montant": 3650
+          },
+          {
+            "niveau": "3.2-210",
+            "montant": 4495
+          },
+          {
+            "niveau": "3.3-270",
+            "montant": 5755
+          }
+        ]
+      },
+      "verifie_le": "2026-12-13"
+    },
+    {
+      "id": "essai.2023",
+      "theme": "periode_essai",
+      "effet": {
+        "debut": "2023-05-01",
+        "condition": "Version issue des avenants n° 1 et 2 à l'avenant 46, étendus par arrêté du 5 avril 2023 (JO du 28 avril 2023)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000044253019",
+          "titre_texte": "Convention collective du 15 décembre 1987 mise à jour par avenant n° 46 du 16 juillet 2021",
+          "article": "KALIARTI000044253063",
+          "num": "3.4",
+          "extension": "2023-04-28"
+        }
+      ],
+      "parametres": {
+        "conclu_le": "2022-10-27",
+        "lignes": [
+          {
+            "niveaux": [
+              "1.1-240",
+              "1.2-250"
+            ],
+            "duree": 2,
+            "unite": "mois",
+            "renouvellement": 2
+          },
+          {
+            "niveaux": [
+              "2.1-275",
+              "2.2-310",
+              "2.3-355",
+              "3.1-400",
+              "3.2-450",
+              "3.3-500"
+            ],
+            "duree": 3,
+            "unite": "mois",
+            "renouvellement": 3
+          },
+          {
+            "categories": [
+              "cadre"
+            ],
+            "duree": 4,
+            "unite": "mois",
+            "renouvellement": 4
+          }
+        ]
+      },
+      "notes": [
+        "Le texte vise les coefficients ETAM 230 à 250 ; la grille de salaires minimaux commence à 240.",
+        "Renouvellement exceptionnel, avec accord écrit du salarié.",
+        "Délais de prévenance propres à la convention (jusqu'à 6 semaines à l'initiative de l'employeur) : non modélisés."
+      ]
+    },
+    {
+      "id": "preavis.2023",
+      "theme": "preavis",
+      "effet": {
+        "debut": "2023-05-01",
+        "condition": "Version issue des avenants n° 1 et 2 à l'avenant 46, étendus par arrêté du 5 avril 2023 (JO du 28 avril 2023)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000044253019",
+          "titre_texte": "Convention collective du 15 décembre 1987 mise à jour par avenant n° 46 du 16 juillet 2021",
+          "article": "KALIARTI000044253070",
+          "num": "4.2",
+          "extension": "2023-04-28"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "motif": "tous",
+            "categories": [
+              "etam"
+            ],
+            "duree": 1,
+            "unite": "mois"
+          },
+          {
+            "motif": "tous",
+            "categories": [
+              "etam"
+            ],
+            "anciennete_min_annees": 2,
+            "duree": 2,
+            "unite": "mois"
+          },
+          {
+            "motif": "tous",
+            "niveaux": [
+              "3.1-400",
+              "3.2-450",
+              "3.3-500"
+            ],
+            "duree": 2,
+            "unite": "mois"
+          },
+          {
+            "motif": "tous",
+            "categories": [
+              "cadre"
+            ],
+            "duree": 3,
+            "unite": "mois"
+          }
+        ]
+      },
+      "notes": [
+        "Mêmes durées pour le licenciement et la démission. Le texte dit « plus de 2 ans »."
+      ]
+    },
+    {
+      "id": "maladie.etam.2023",
+      "theme": "maladie",
+      "effet": {
+        "debut": "2023-05-01",
+        "condition": "Version issue des avenants n° 1 et 2 à l'avenant 46, étendus par arrêté du 5 avril 2023 (JO du 28 avril 2023)."
+      },
+      "champ": {
+        "categories": [
+          "etam"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-14",
+      "source": [
+        {
+          "texte": "KALITEXT000044253019",
+          "titre_texte": "Convention collective du 15 décembre 1987 mise à jour par avenant n° 46 du 16 juillet 2021",
+          "article": "KALIARTI000044253118",
+          "num": "9.2",
+          "extension": "2023-04-28"
+        }
+      ],
+      "parametres": {
+        "carence_jours": 0,
+        "anciennete_min_mois": 12,
+        "periode_reference_mois": 12,
+        "deduction_ij": "brutes",
+        "paliers": [
+          {
+            "anciennete_min_annees": 1,
+            "periodes": [
+              {
+                "jours": 30,
+                "taux": 100
+              },
+              {
+                "jours": 60,
+                "taux": 80
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 5,
+            "periodes": [
+              {
+                "jours": 60,
+                "taux": 100
+              },
+              {
+                "jours": 30,
+                "taux": 80
+              }
+            ]
+          }
+        ],
+        "assiette": "brut",
+        "plafond_net": true,
+        "salaire_reference": "ce que le salarié aurait perçu en travaillant (temps plein ou partiel), hors primes et gratifications",
+        "decompte": "12 mois consécutifs (90 jours maximum)",
+        "citations": [
+          {
+            "sujet": "assiette",
+            "extrait": "30 jours à 100 % du salaire brut et les 60 jours suivants : 80 % du salaire brut",
+            "num": "9.2",
+            "article": "KALIARTI000044253118"
+          },
+          {
+            "sujet": "plafond",
+            "extrait": "ne peut en aucun cas conduire le salarié à recevoir un montant supérieur à la rémunération nette qui aurait été perçue s'il avait travaillé",
+            "num": "9.2",
+            "article": "KALIARTI000044253118"
+          },
+          {
+            "sujet": "reference",
+            "extrait": "jusqu'à concurrence de ce que celui-ci aurait perçu, net de toute cotisation, en cas de travail à temps plein ou à temps partiel, non compris les primes et gratifications",
+            "num": "9.2",
+            "article": "KALIARTI000044253118"
+          },
+          {
+            "sujet": "decompte",
+            "extrait": "d'une durée consécutive ou non de 90 jours au maximum, sur une période de 12 mois consécutifs",
+            "num": "9.2",
+            "article": "KALIARTI000044253118"
+          }
+        ]
+      },
+      "notes": [
+        "Accident du travail ou maladie professionnelle : droit acquis dès le premier jour de présence (pas de condition d'ancienneté).",
+        "Au-delà de 90 jours : relais par le régime de prévoyance (accord du 27 mars 1997)."
+      ]
+    },
+    {
+      "id": "maladie.ic.2023",
+      "theme": "maladie",
+      "effet": {
+        "debut": "2023-05-01",
+        "condition": "Version issue des avenants n° 1 et 2 à l'avenant 46, étendus par arrêté du 5 avril 2023 (JO du 28 avril 2023)."
+      },
+      "champ": {
+        "categories": [
+          "cadre"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-14",
+      "source": [
+        {
+          "texte": "KALITEXT000044253019",
+          "titre_texte": "Convention collective du 15 décembre 1987 mise à jour par avenant n° 46 du 16 juillet 2021",
+          "article": "KALIARTI000044253118",
+          "num": "9.2",
+          "extension": "2023-04-28"
+        }
+      ],
+      "parametres": {
+        "carence_jours": 0,
+        "anciennete_min_mois": 12,
+        "periode_reference_mois": 12,
+        "deduction_ij": "brutes",
+        "paliers": [
+          {
+            "anciennete_min_annees": 1,
+            "periodes": [
+              {
+                "jours": 90,
+                "taux": 100
+              }
+            ]
+          }
+        ],
+        "assiette": "brut",
+        "plafond_net": true,
+        "salaire_reference": "ce que le salarié aurait perçu en travaillant (temps plein ou partiel), hors primes et gratifications",
+        "decompte": "12 mois consécutifs (90 jours maximum)",
+        "citations": [
+          {
+            "sujet": "assiette",
+            "extrait": "30 jours à 100 % du salaire brut et les 60 jours suivants : 80 % du salaire brut",
+            "num": "9.2",
+            "article": "KALIARTI000044253118"
+          },
+          {
+            "sujet": "plafond",
+            "extrait": "ne peut en aucun cas conduire le salarié à recevoir un montant supérieur à la rémunération nette qui aurait été perçue s'il avait travaillé",
+            "num": "9.2",
+            "article": "KALIARTI000044253118"
+          },
+          {
+            "sujet": "reference",
+            "extrait": "jusqu'à concurrence de ce que celui-ci aurait perçu, net de toute cotisation, en cas de travail à temps plein ou à temps partiel, non compris les primes et gratifications",
+            "num": "9.2",
+            "article": "KALIARTI000044253118"
+          },
+          {
+            "sujet": "decompte",
+            "extrait": "d'une durée consécutive ou non de 90 jours au maximum, sur une période de 12 mois consécutifs",
+            "num": "9.2",
+            "article": "KALIARTI000044253118"
+          }
+        ]
+      },
+      "notes": [
+        "AT/MP : droit dès le premier jour de présence."
+      ]
+    },
+    {
+      "id": "majorations.2023",
+      "theme": "majorations",
+      "effet": {
+        "debut": "2023-05-01",
+        "condition": "Version issue des avenants n° 1 et 2 à l'avenant 46, étendus par arrêté du 5 avril 2023 (JO du 28 avril 2023)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000044253019",
+          "titre_texte": "Convention collective du 15 décembre 1987 mise à jour par avenant n° 46 du 16 juillet 2021",
+          "article": "KALIARTI000044253094",
+          "num": "6.3",
+          "extension": "2023-04-28"
+        },
+        {
+          "texte": "KALITEXT000044253019",
+          "titre_texte": "Convention collective du 15 décembre 1987 mise à jour par avenant n° 46 du 16 juillet 2021",
+          "article": "KALIARTI000044253102",
+          "num": "6.4",
+          "extension": "2023-04-28"
+        },
+        {
+          "texte": "KALITEXT000044253019",
+          "titre_texte": "Convention collective du 15 décembre 1987 mise à jour par avenant n° 46 du 16 juillet 2021",
+          "article": "KALIARTI000044253092",
+          "num": "6.2",
+          "extension": "2023-04-28"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "dimanche",
+            "libelle": "Dimanche ou jour férié exceptionnel (15 premiers de l'année civile)",
+            "taux": 100,
+            "unite": "pourcent"
+          },
+          {
+            "type": "dimanche",
+            "libelle": "Dimanche ou jour férié habituel (à partir du 16e de l'année civile)",
+            "taux": 25,
+            "unite": "pourcent"
+          },
+          {
+            "type": "nuit",
+            "libelle": "Travail de nuit habituel (période d'au moins 6 h consécutives), sur le taux horaire du salaire minimal hiérarchique",
+            "taux": 25,
+            "unite": "pourcent"
+          },
+          {
+            "type": "heures_supplementaires",
+            "libelle": "Taux légaux (25 % puis 50 %)",
+            "de_heure": 36,
+            "a_heure": 43,
+            "taux": 25,
+            "unite": "pourcent"
+          },
+          {
+            "type": "heures_supplementaires",
+            "libelle": "Taux légaux",
+            "de_heure": 44,
+            "taux": 50,
+            "unite": "pourcent"
+          }
+        ]
+      },
+      "notes": [
+        "Les majorations dimanche et jour férié s'ajoutent à celles des heures supplémentaires et ne se cumulent pas entre elles (férié tombant un dimanche).",
+        "Forfait jours : majoration de la rémunération journalière aux mêmes taux."
+      ]
+    },
+    {
+      "id": "primes.2023",
+      "theme": "primes",
+      "effet": {
+        "debut": "2023-05-01",
+        "condition": "Version étendue par arrêté du 5 avril 2023 (JO du 28 avril 2023)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000044253019",
+          "titre_texte": "Convention collective du 15 décembre 1987 mise à jour par avenant n° 46 du 16 juillet 2021",
+          "article": "KALIARTI000044253107",
+          "num": "7.3",
+          "extension": "2023-04-28"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "vacances",
+            "libelle": "Prime de vacances : enveloppe d'au moins 10 % de la masse globale des indemnités de congés payés",
+            "taux": 10,
+            "assiette": "Masse globale des indemnités de congés payés conventionnels de l'entreprise",
+            "periodicite": "annuelle",
+            "versement": "Au moins en partie entre le 1er mai et le 31 octobre (si d'autres primes en tiennent lieu)"
+          }
+        ]
+      },
+      "notes": [
+        "Répartition libre (égalitaire, au prorata du salaire, ou +10 % de l'indemnité de congés payés de chacun).",
+        "Ne peuvent en tenir lieu : un 13e mois, une prime d'objectifs contractuelle, l'indemnité de précarité des enquêteurs vacataires.",
+        "Extension sous réserve des articles L. 2253-1 à L. 2253-3 (un accord d'entreprise peut prévaloir)."
+      ]
+    },
+    {
+      "id": "absences.2026",
+      "theme": "absences",
+      "effet": {
+        "debut": "2026-05-01",
+        "condition": "Accord du 22 octobre 2025 (parentalité et événements familiaux), étendu par arrêté du 26 mars 2026 (JO du 4 avril 2026), en vigueur au 1er mai 2026."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000044253019",
+          "titre_texte": "Convention collective du 15 décembre 1987 mise à jour par avenant n° 46 du 16 juillet 2021",
+          "article": "KALIARTI000044253085",
+          "num": "5.7",
+          "extension": "2026-04-04"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "evenement": "mariage_pacs",
+            "libelle": "Mariage ou PACS",
+            "jours": 4,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "mariage_enfant",
+            "libelle": "Mariage d'un enfant",
+            "jours": 1,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "naissance",
+            "libelle": "Naissance",
+            "jours": 3,
+            "unite": "ouvres",
+            "condition": "Consécutifs, à partir du jour de la naissance ou du 1er jour ouvré suivant"
+          },
+          {
+            "evenement": "adoption",
+            "libelle": "Adoption",
+            "jours": 3,
+            "unite": "ouvres",
+            "condition": "Consécutifs, dans les 7 jours précédant l'arrivée de l'enfant ou à partir de l'arrivée"
+          },
+          {
+            "evenement": "enfant_malade",
+            "libelle": "Maladie ou accident d'un enfant (non rémunéré)",
+            "jours": 3,
+            "unite": "ouvrables",
+            "condition": "5 jours si l'enfant a moins d'un an ou si le salarié a 3 enfants ou plus de moins de 16 ans ; certificat médical"
+          },
+          {
+            "evenement": "handicap_enfant",
+            "libelle": "Annonce d'un handicap, d'une pathologie chronique ou d'un cancer chez un enfant",
+            "jours": 5,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_conjoint",
+            "libelle": "Obsèques du conjoint, partenaire de PACS, concubin",
+            "jours": 3,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "deces_enfant",
+            "libelle": "Obsèques d'un enfant",
+            "jours": 12,
+            "unite": "ouvres",
+            "condition": "14 jours ouvrés si l'enfant avait moins de 25 ans, était lui-même parent, ou personne de moins de 25 ans à charge ; plus congé de deuil de 8 jours ouvrables"
+          },
+          {
+            "evenement": "deces_parent",
+            "libelle": "Obsèques du père ou de la mère",
+            "jours": 3,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "deces_frere_soeur",
+            "libelle": "Obsèques d'un frère ou d'une sœur",
+            "jours": 3,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "deces_beau_parent",
+            "libelle": "Obsèques du beau-père ou de la belle-mère",
+            "jours": 3,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "deces_grand_parent",
+            "libelle": "Obsèques d'autres ascendants",
+            "jours": 2,
+            "unite": "ouvres"
+          }
+        ]
+      },
+      "notes": [
+        "Annonce d'un handicap chez un enfant : la convention prévoit 5 jours, le minimum légal est de 10 jours ouvrables depuis le 14 juin 2026 : le légal s'applique.",
+        "Décès du conjoint ou d'un parent ou enfant pendant un déplacement : frais de voyage pris en charge (art. 11.4)."
+      ]
+    },
+    {
+      "id": "conges.2023",
+      "theme": "conges",
+      "effet": {
+        "debut": "2023-04-29",
+        "condition": "Convention mise à jour, étendue par arrêté du 5 avril 2023 (JO du 28 avril 2023)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000044253019",
+          "titre_texte": "Convention collective du 15 décembre 1987 mise à jour par avenant n° 46 du 16 juillet 2021",
+          "article": "KALIARTI000044253077",
+          "num": "5.1",
+          "extension": "2023-04-28"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "anciennete",
+            "libelle": "Congés d'ancienneté",
+            "jours": 1,
+            "unite": "ouvres",
+            "anciennete_min_annees": 5
+          },
+          {
+            "type": "anciennete",
+            "libelle": "Congés d'ancienneté",
+            "jours": 2,
+            "unite": "ouvres",
+            "anciennete_min_annees": 10
+          },
+          {
+            "type": "anciennete",
+            "libelle": "Congés d'ancienneté",
+            "jours": 3,
+            "unite": "ouvres",
+            "anciennete_min_annees": 15
+          },
+          {
+            "type": "anciennete",
+            "libelle": "Congés d'ancienneté",
+            "jours": 4,
+            "unite": "ouvres",
+            "anciennete_min_annees": 20
+          },
+          {
+            "type": "fractionnement",
+            "libelle": "Fractionnement",
+            "jours": 2,
+            "unite": "ouvres",
+            "condition": "5 jours ouvrés ou plus pris hors du 1er mai au 31 octobre (hors 5e semaine) ; 1 jour pour 3 ou 4 jours"
+          }
+        ]
+      },
+      "notes": [
+        "Ancienneté appréciée au 1er jour de la période de prise des congés (1er mai à défaut).",
+        "Enfants à charge : congés supplémentaires légaux (art. L3141-8)."
+      ]
+    },
+    {
+      "id": "temps.1999",
+      "theme": "temps_travail",
+      "effet": {
+        "debut": "1999-12-22",
+        "debut_estime": true,
+        "condition": "Accord étendu par arrêté du 21 décembre 1999."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000005679936",
+          "titre_texte": "Accord du 22 juin 1999 relatif à la durée du travail (application de la loi du 13 juin 1998)",
+          "article": "KALIARTI000005851652",
+          "num": "Chap. IX"
+        },
+        {
+          "texte": "KALITEXT000005679936",
+          "titre_texte": "Accord du 22 juin 1999 relatif à la durée du travail (application de la loi du 13 juin 1998)",
+          "article": "KALIARTI000005851637",
+          "num": "2"
+        },
+        {
+          "texte": "KALITEXT000005679936",
+          "titre_texte": "Accord du 22 juin 1999 relatif à la durée du travail (application de la loi du 13 juin 1998)",
+          "article": "KALIARTI000005851638",
+          "num": "3"
+        },
+        {
+          "texte": "KALITEXT000044253019",
+          "titre_texte": "Convention collective du 15 décembre 1987 mise à jour par avenant n° 46 du 16 juillet 2021",
+          "article": "KALIARTI000044253092",
+          "num": "6.2"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "coupure",
+            "libelle": "Interruption d'activité (temps partiel)",
+            "valeur": "Une seule par jour, d'une heure au plus"
+          },
+          {
+            "type": "autre",
+            "libelle": "Modification des horaires (temps partiel)",
+            "valeur": "Délai de prévenance d'au moins 3 jours"
+          },
+          {
+            "type": "duree_hebdo",
+            "libelle": "Modalités standard",
+            "heures": 35,
+            "valeur": "35 h par semaine, 1 610 h par an"
+          },
+          {
+            "type": "forfait_heures",
+            "libelle": "Réalisation de missions",
+            "valeur": "Forfait horaire avec dépassement jusqu'à 10 %, 219 jours au plus, rémunération d'au moins 115 % du minimum et du plafond de la Sécurité sociale",
+            "categories": [
+              "cadre"
+            ]
+          },
+          {
+            "type": "forfait_jours",
+            "libelle": "Autonomie complète (forfait jours)",
+            "jours": 218,
+            "valeur": "Rémunération d'au moins 120 % ou 122 % du minimum de la catégorie",
+            "categories": [
+              "cadre"
+            ]
+          },
+          {
+            "type": "contingent_hs",
+            "libelle": "Contingent d'heures supplémentaires (ETAM)",
+            "heures": 130,
+            "categories": [
+              "etam"
+            ]
+          }
+        ]
+      },
+      "notes": [
+        "Heures complémentaires portées à 33 % : clause exclue de l'extension ; limite légale (1/10) et majorations légales (10 % puis 25 %).",
+        "Durée minimale du temps partiel : 24 heures légales, pas de dérogation de branche relevée.",
+        "Forfait jours : 218 jours par an, journée de solidarité incluse (art. 4.3, avenant du 1er avril 2014)."
+      ]
+    },
+    {
+      "id": "nuit.2023",
+      "theme": "nuit",
+      "effet": {
+        "debut": "2023-04-29",
+        "condition": "Convention mise à jour, étendue par arrêté du 5 avril 2023."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000044253019",
+          "titre_texte": "Convention collective du 15 décembre 1987 mise à jour par avenant n° 46 du 16 juillet 2021",
+          "article": "KALIARTI000044253102",
+          "num": "6.4"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "plage",
+            "libelle": "Travail de nuit",
+            "valeur": "De 21 h à 7 h (un accord d'entreprise peut la préciser dans ces limites)"
+          },
+          {
+            "type": "contrepartie_financiere",
+            "libelle": "Travail habituel de nuit (ETAM)",
+            "taux": 25,
+            "valeur": "Majoration de 25 % du taux horaire du salaire minimal, pour des périodes d'au moins 6 heures consécutives",
+            "categories": [
+              "etam"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "anciennete-absences",
+      "theme": "anciennete_absences",
+      "effet": {
+        "debut": "2026-11-24",
+        "condition": "Date de relecture de la règle sur Légifrance ; la date d’effet du texte n’a pas été relevée."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-11-24",
+      "source": [
+        {
+          "texte": "KALITEXT000044253019",
+          "titre_texte": "Texte de base : Convention collective nationale des bureaux d'études techniques, des cabinets d'ingénieurs-conseils et des sociétés de conseils du 15 décembre 1987 mise à jour par avenant n° 46 du 16 juillet 2021 ",
+          "article": "KALIARTI000047513829",
+          "num": "3.7"
+        }
+      ],
+      "parametres": {
+        "pour": [
+          "indemnite_licenciement"
+        ],
+        "lignes": [
+          {
+            "absence": "maladie",
+            "prise_en_compte": "limitee",
+            "mode": "excedent",
+            "limite_jours": 180,
+            "article": "art. 3.7"
+          },
+          {
+            "absence": "accident_trajet",
+            "prise_en_compte": "limitee",
+            "mode": "excedent",
+            "limite_jours": 180,
+            "article": "art. 3.7"
+          }
+        ]
+      },
+      "notes": [
+        "Art. 3.7 : maladie et accidents comptés si la suspension est inférieure à 6 mois ininterrompus (lecture retenue : seul l'excédent est déduit, cf. arbitrage) ; maternité, adoption, formation, congés comptés. Les autres absences suivent le Code du travail. (Relu sur Légifrance le 24/11/2026.)",
+        "Repris de l’outil de calcul d’indemnités de rupture (V4.10), qui applique cette règle à l’ancienneté de l’indemnité. Les absences non citées suivent le Code du travail."
+      ]
+    }
+  ],
+  "sans_disposition": {
+    "anciennete": "Pas de prime d'ancienneté conventionnelle (l'ancienneté, art. 3.7, sert au préavis, au maintien maladie et aux indemnités).",
+    "feries": "Pas de jour férié chômé conventionnel au-delà de la loi ; travail des jours fériés : majorations au thème Majorations (art. 6.3).",
+    "avantages": "Pas d'avantage en nature conventionnel ; ceux convenus au contrat entrent dans la comparaison aux minima (art. 7.1)."
+  }
+}

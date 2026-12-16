@@ -1,0 +1,795 @@
+{
+  "idcc": "2609",
+  "titre": "Convention collective nationale des employés, techniciens et agents de maîtrise du bâtiment du 12 juillet 2006",
+  "titre_court": "Bâtiment ETAM",
+  "mots_cles": [
+    "ETAM du bâtiment",
+    "BTP",
+    "bâtiment",
+    "employés techniciens agents de maîtrise"
+  ],
+  "kali": {
+    "cont": "KALICONT000018773893",
+    "kali_data": "3.539.0"
+  },
+  "classifications": [
+    {
+      "id": "etam",
+      "libelle": "Classification des ETAM du bâtiment (niveaux A à H)",
+      "niveaux": [
+        {
+          "id": "A",
+          "libelle": "Niveau A",
+          "categorie": "employe",
+          "position": "A",
+          "alias_dsn": [
+            "\\bniv\\w*\\.?\\s*A\\b",
+            "^\\s*A\\s*$"
+          ]
+        },
+        {
+          "id": "B",
+          "libelle": "Niveau B",
+          "categorie": "employe",
+          "position": "B",
+          "alias_dsn": [
+            "\\bniv\\w*\\.?\\s*B\\b",
+            "^\\s*B\\s*$"
+          ]
+        },
+        {
+          "id": "C",
+          "libelle": "Niveau C",
+          "categorie": "employe",
+          "position": "C",
+          "alias_dsn": [
+            "\\bniv\\w*\\.?\\s*C\\b",
+            "^\\s*C\\s*$"
+          ]
+        },
+        {
+          "id": "D",
+          "libelle": "Niveau D",
+          "categorie": "employe",
+          "position": "D",
+          "alias_dsn": [
+            "\\bniv\\w*\\.?\\s*D\\b",
+            "^\\s*D\\s*$"
+          ]
+        },
+        {
+          "id": "E",
+          "libelle": "Niveau E (techniciens et agents de maîtrise)",
+          "categorie": "etam",
+          "position": "E",
+          "alias_dsn": [
+            "\\bniv\\w*\\.?\\s*E\\b",
+            "^\\s*E\\s*$"
+          ]
+        },
+        {
+          "id": "F",
+          "libelle": "Niveau F (techniciens et agents de maîtrise)",
+          "categorie": "etam",
+          "position": "F",
+          "alias_dsn": [
+            "\\bniv\\w*\\.?\\s*F\\b",
+            "^\\s*F\\s*$"
+          ]
+        },
+        {
+          "id": "G",
+          "libelle": "Niveau G (techniciens et agents de maîtrise)",
+          "categorie": "etam",
+          "position": "G",
+          "alias_dsn": [
+            "\\bniv\\w*\\.?\\s*G\\b",
+            "^\\s*G\\s*$"
+          ]
+        },
+        {
+          "id": "H",
+          "libelle": "Niveau H (techniciens et agents de maîtrise)",
+          "categorie": "etam",
+          "position": "H",
+          "alias_dsn": [
+            "\\bniv\\w*\\.?\\s*H\\b",
+            "^\\s*H\\s*$"
+          ]
+        }
+      ],
+      "source": {
+        "texte": "KALITEXT000018613461",
+        "titre_texte": "Avenant n° 1 du 26 septembre 2007 relatif à la classification des emplois",
+        "article": "KALIARTI000018613487",
+        "num": "Annexe I",
+        "extension": "2008-03-01"
+      }
+    }
+  ],
+  "regles": [
+    {
+      "id": "minima.ara.2024",
+      "theme": "minima",
+      "effet": {
+        "debut": "2024-03-31",
+        "fin": "2026-04-17",
+        "condition": "Toutes entreprises : après l'extension (JO du 30 mars 2024) ; adhérents : dès le 1er janvier 2024."
+      },
+      "champ": {
+        "territoire": "Auvergne-Rhône-Alpes"
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000049300784",
+          "titre_texte": "Auvergne-Rhône-Alpes : accord régional du 11 décembre 2023 relatif aux salaires",
+          "article": "KALIARTI000049300788",
+          "num": "1er",
+          "extension": "2024-03-30"
+        }
+      ],
+      "parametres": {
+        "unite": "mensuel",
+        "base_horaire_mensuelle": 151.67,
+        "valeurs": [
+          {
+            "niveau": "A",
+            "montant": 1790
+          },
+          {
+            "niveau": "B",
+            "montant": 1840
+          },
+          {
+            "niveau": "C",
+            "montant": 1957
+          },
+          {
+            "niveau": "D",
+            "montant": 2091
+          },
+          {
+            "niveau": "E",
+            "montant": 2333
+          },
+          {
+            "niveau": "F",
+            "montant": 2672.9
+          },
+          {
+            "niveau": "G",
+            "montant": 2937.7
+          },
+          {
+            "niveau": "H",
+            "montant": 3279.5
+          }
+        ]
+      }
+    },
+    {
+      "id": "minima.ara.2026",
+      "theme": "minima",
+      "effet": {
+        "debut": "2026-04-18",
+        "condition": "Toutes entreprises : après l'extension (JO du 17 avril 2026) ; adhérents : dès le 1er janvier 2026."
+      },
+      "champ": {
+        "territoire": "Auvergne-Rhône-Alpes"
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000054066750",
+          "titre_texte": "Auvergne-Rhône-Alpes : accord du 14 janvier 2026 relatif aux salaires",
+          "article": "KALIARTI000054066754",
+          "num": "1er",
+          "extension": "2026-04-17"
+        }
+      ],
+      "parametres": {
+        "unite": "mensuel",
+        "base_horaire_mensuelle": 151.67,
+        "valeurs": [
+          {
+            "niveau": "A",
+            "montant": 1834
+          },
+          {
+            "niveau": "B",
+            "montant": 1884
+          },
+          {
+            "niveau": "C",
+            "montant": 1994.18
+          },
+          {
+            "niveau": "D",
+            "montant": 2130.73
+          },
+          {
+            "niveau": "E",
+            "montant": 2377.33
+          },
+          {
+            "niveau": "F",
+            "montant": 2723.69
+          },
+          {
+            "niveau": "G",
+            "montant": 2993.52
+          },
+          {
+            "niveau": "H",
+            "montant": 3341.81
+          }
+        ]
+      }
+    },
+    {
+      "id": "essai.2006",
+      "theme": "periode_essai",
+      "effet": {
+        "debut": "2006-07-12",
+        "debut_estime": true,
+        "condition": "Texte de base, étendu par arrêté du 5 juin 2007 ; date d'effet exacte à relever."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000018773681",
+          "titre_texte": "Convention collective nationale des ETAM du bâtiment du 12 juillet 2006",
+          "article": "KALIARTI000018773723",
+          "num": "2.3"
+        }
+      ],
+      "parametres": {
+        "conclu_le": "2006-06-12",
+        "lignes": [
+          {
+            "categories": [
+              "employe"
+            ],
+            "duree": 2,
+            "unite": "mois",
+            "renouvellement": 2
+          },
+          {
+            "categories": [
+              "etam"
+            ],
+            "duree": 3,
+            "unite": "mois",
+            "renouvellement": 3
+          }
+        ]
+      },
+      "notes": [
+        "Renouvelable une fois, délai de prévenance de 8 jours.",
+        "Niveaux A à D : employés ; niveau E et au-delà : techniciens et agents de maîtrise (annexe I de l'avenant n° 1 du 26 septembre 2007)."
+      ]
+    },
+    {
+      "id": "preavis.2006",
+      "theme": "preavis",
+      "effet": {
+        "debut": "2006-07-12",
+        "debut_estime": true,
+        "condition": "Texte de base, étendu par arrêté du 5 juin 2007 ; date d'effet exacte à relever."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000018773681",
+          "titre_texte": "Convention collective nationale des ETAM du bâtiment du 12 juillet 2006",
+          "article": "KALIARTI000018773769",
+          "num": "8.1"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "motif": "tous",
+            "duree": 1,
+            "unite": "mois"
+          },
+          {
+            "motif": "tous",
+            "anciennete_min_annees": 2,
+            "duree": 2,
+            "unite": "mois"
+          }
+        ]
+      },
+      "notes": [
+        "Licenciement avec 15 ans d'ancienneté et plus de 55 ans : 3 mois (critère d'âge non modélisé)."
+      ]
+    },
+    {
+      "id": "maladie.2006",
+      "theme": "maladie",
+      "effet": {
+        "debut": "2006-07-12",
+        "debut_estime": true,
+        "condition": "Texte de base, étendu par arrêté du 5 juin 2007 ; date d'effet exacte à relever."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-14",
+      "source": [
+        {
+          "texte": "KALITEXT000018773681",
+          "titre_texte": "Convention collective nationale des ETAM du bâtiment du 12 juillet 2006",
+          "article": "KALIARTI000018773759",
+          "num": "6.5"
+        },
+        {
+          "texte": "KALITEXT000018773681",
+          "titre_texte": "Convention collective nationale des ETAM du bâtiment du 12 juillet 2006",
+          "article": "KALIARTI000018773758",
+          "num": "6.4"
+        }
+      ],
+      "parametres": {
+        "origine": "non_professionnelle",
+        "carence_jours": 0,
+        "anciennete_min_mois": 12,
+        "deduction_ij": "brutes",
+        "paliers": [
+          {
+            "anciennete_min_annees": 1,
+            "periodes": [
+              {
+                "jours": 90,
+                "taux": 100
+              }
+            ]
+          }
+        ],
+        "assiette": "non_precise",
+        "plafond_net": true,
+        "salaire_reference": "appointements mensuels (maintien intégral pendant 90 jours)",
+        "decompte": "année civile (90 jours à plein tarif)",
+        "citations": [
+          {
+            "sujet": "reference",
+            "extrait": "Pendant les 90 premiers jours à compter du jour de l'arrêt de travail, l'employeur maintiendra à l'ETAM ses appointements mensuels, dans les conditions de l'article 6.4",
+            "num": "6.5",
+            "article": "KALIARTI000018773759"
+          },
+          {
+            "sujet": "plafond",
+            "extrait": "ne pourra avoir pour effet d'excéder la rémunération qui aurait été perçue par l'ETAM s'il avait travaillé. Il sera tenu compte à cet effet de toutes les cotisations sociales et contributions sur salaire incombant à l'ETAM concerné.",
+            "num": "6.4",
+            "article": "KALIARTI000018773758"
+          },
+          {
+            "sujet": "decompte",
+            "extrait": "Si l'ETAM est indisponible à plusieurs reprises […] pendant la même année civile, il ne peut exiger que le total du temps rémunéré à plein tarif excède la durée prévue",
+            "num": "6.5",
+            "article": "KALIARTI000018773759"
+          }
+        ]
+      },
+      "notes": [
+        "Ou 5 ans de services dans le BTP.",
+        "Au-delà de 90 jours : régime de prévoyance des ETAM. Plafond de 90 jours à plein tarif par année civile.",
+        "Assiette : « appointements mensuels », sans précision brut/net ; le plafond (6.4) tient compte des cotisations salariales, ce qui revient à plafonner au net."
+      ]
+    },
+    {
+      "id": "maladie.pro.2006",
+      "theme": "maladie",
+      "effet": {
+        "debut": "2006-07-12",
+        "debut_estime": true,
+        "condition": "Texte de base, étendu par arrêté du 5 juin 2007 ; date d'effet exacte à relever."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-14",
+      "source": [
+        {
+          "texte": "KALITEXT000018773681",
+          "titre_texte": "Convention collective nationale des ETAM du bâtiment du 12 juillet 2006",
+          "article": "KALIARTI000018773759",
+          "num": "6.5"
+        },
+        {
+          "texte": "KALITEXT000018773681",
+          "titre_texte": "Convention collective nationale des ETAM du bâtiment du 12 juillet 2006",
+          "article": "KALIARTI000018773758",
+          "num": "6.4"
+        }
+      ],
+      "parametres": {
+        "origine": "professionnelle",
+        "carence_jours": 0,
+        "anciennete_min_mois": 0,
+        "deduction_ij": "brutes",
+        "paliers": [
+          {
+            "anciennete_min_annees": 0,
+            "periodes": [
+              {
+                "jours": 90,
+                "taux": 100
+              }
+            ]
+          }
+        ],
+        "assiette": "non_precise",
+        "plafond_net": true,
+        "salaire_reference": "appointements mensuels (maintien intégral pendant 90 jours)",
+        "decompte": "année civile (90 jours à plein tarif)",
+        "citations": [
+          {
+            "sujet": "reference",
+            "extrait": "Pendant les 90 premiers jours à compter du jour de l'arrêt de travail, l'employeur maintiendra à l'ETAM ses appointements mensuels, dans les conditions de l'article 6.4",
+            "num": "6.5",
+            "article": "KALIARTI000018773759"
+          },
+          {
+            "sujet": "plafond",
+            "extrait": "ne pourra avoir pour effet d'excéder la rémunération qui aurait été perçue par l'ETAM s'il avait travaillé. Il sera tenu compte à cet effet de toutes les cotisations sociales et contributions sur salaire incombant à l'ETAM concerné.",
+            "num": "6.4",
+            "article": "KALIARTI000018773758"
+          },
+          {
+            "sujet": "decompte",
+            "extrait": "Si l'ETAM est indisponible à plusieurs reprises […] pendant la même année civile, il ne peut exiger que le total du temps rémunéré à plein tarif excède la durée prévue",
+            "num": "6.5",
+            "article": "KALIARTI000018773759"
+          }
+        ]
+      },
+      "notes": [
+        "Assiette : « appointements mensuels », sans précision brut/net ; le plafond (6.4) tient compte des cotisations salariales, ce qui revient à plafonner au net."
+      ]
+    },
+    {
+      "id": "primes.2006",
+      "theme": "primes",
+      "effet": {
+        "debut": "2006-07-12",
+        "debut_estime": true,
+        "condition": "Texte de base, étendu par arrêté du 5 juin 2007 ; date d'effet exacte à relever."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000018773681",
+          "titre_texte": "Convention collective nationale des ETAM du bâtiment du 12 juillet 2006",
+          "article": "KALIARTI000018773740",
+          "num": "5.1.2"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "vacances",
+            "libelle": "Prime de vacances : 30 % de l'indemnité de congés des 24 jours ouvrables",
+            "taux": 30,
+            "assiette": "Indemnité de congés payés des 24 jours ouvrables légaux",
+            "periodicite": "annuelle",
+            "anciennete_min_mois": 6,
+            "versement": "Avec l'indemnité de congés"
+          }
+        ]
+      },
+      "notes": [
+        "6 mois de présence dans une ou plusieurs entreprises relevant d'une caisse de congés payés du BTP."
+      ]
+    },
+    {
+      "id": "absences.conv",
+      "theme": "absences",
+      "effet": {
+        "debut": "2006-07-12",
+        "debut_estime": true,
+        "condition": "Convention étendue."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000018773681",
+          "titre_texte": "Convention collective nationale des ETAM du bâtiment du 12 juillet 2006",
+          "article": "KALIARTI000018773748",
+          "num": "5.2"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "evenement": "mariage_pacs",
+            "libelle": "Mariage",
+            "jours": 4,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "autre",
+            "libelle": "PACS (3 jours, inférieur au légal de 4 jours)",
+            "jours": 3,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "mariage_enfant",
+            "libelle": "Mariage d'un enfant",
+            "jours": 1,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_conjoint",
+            "libelle": "Obsèques du conjoint marié ou pacsé",
+            "jours": 3,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_enfant",
+            "libelle": "Obsèques d'un enfant",
+            "jours": 3,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_parent",
+            "libelle": "Obsèques du père, de la mère",
+            "jours": 3,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_beau_parent",
+            "libelle": "Obsèques d'un beau-parent",
+            "jours": 1,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_frere_soeur",
+            "libelle": "Obsèques d'un frère, d'une sœur",
+            "jours": 1,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_grand_parent",
+            "libelle": "Obsèques d'un grand-parent",
+            "jours": 1,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_petit_enfant",
+            "libelle": "Obsèques d'un petit-enfant",
+            "jours": 1,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_autre",
+            "libelle": "Obsèques d'un beau-frère, d'une belle-sœur",
+            "jours": 1,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "naissance",
+            "libelle": "Naissance",
+            "jours": 3,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "adoption",
+            "libelle": "Arrivée d'un enfant en vue d'adoption",
+            "jours": 3,
+            "unite": "ouvrables"
+          }
+        ]
+      },
+      "notes": [
+        "Décès d'un enfant (12 ou 14 jours), des beaux-parents, frères et sœurs (3 jours), PACS (4 jours) et annonce du handicap d'un enfant (10 jours) : les minima légaux, plus élevés, s'appliquent.",
+        "Absences non imputables sur les congés et sans perte de salaire."
+      ]
+    },
+    {
+      "id": "feries.conv",
+      "theme": "feries",
+      "effet": {
+        "debut": "2006-07-12",
+        "debut_estime": true,
+        "condition": "Convention étendue."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000018773681",
+          "titre_texte": "Convention collective nationale des ETAM du bâtiment du 12 juillet 2006",
+          "article": "KALIARTI000018773750",
+          "num": "5.3"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "maintien_salaire",
+            "libelle": "Jours fériés légaux",
+            "valeur": "Indemnisés dans les conditions légales ; leur chômage ne peut pas être récupéré"
+          }
+        ]
+      }
+    },
+    {
+      "id": "conges.anciennete",
+      "theme": "conges",
+      "effet": {
+        "debut": "2006-07-12",
+        "debut_estime": true,
+        "condition": "Convention étendue."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000018773681",
+          "titre_texte": "Convention collective nationale des ETAM du bâtiment du 12 juillet 2006",
+          "article": "KALIARTI000018773739",
+          "num": "5.1.1"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "anciennete",
+            "libelle": "Congés d'ancienneté",
+            "jours": 2,
+            "unite": "ouvrables",
+            "condition": "Plus de 5 ans dans l'entreprise, ou plus de 10 ans dans le BTP"
+          },
+          {
+            "type": "anciennete",
+            "libelle": "Congés d'ancienneté",
+            "jours": 3,
+            "unite": "ouvrables",
+            "condition": "Plus de 10 ans dans l'entreprise, ou plus de 20 ans dans le BTP"
+          }
+        ]
+      },
+      "notes": [
+        "Ancienneté appréciée à la fin de la période de référence (31 mars) ; jours pris hors congé principal sauf accord de l'entreprise.",
+        "Payés par la caisse de congés payés du BTP."
+      ]
+    },
+    {
+      "id": "temps.conv",
+      "theme": "temps_travail",
+      "effet": {
+        "debut": "2007-06-30",
+        "debut_estime": true,
+        "condition": "Accord national BTP du 6 novembre 1998 sur le contingent (arrêté d'extension du 15 juin 2007)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000018773681",
+          "titre_texte": "Convention collective nationale des ETAM du bâtiment du 12 juillet 2006",
+          "article": "KALIARTI000018773797",
+          "num": "4.1.2"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "contingent_hs",
+            "libelle": "Contingent d'heures supplémentaires",
+            "heures": 145,
+            "valeur": "145 h par an, 180 h si l'horaire n'est pas annualisé"
+          },
+          {
+            "type": "duree_hebdo",
+            "libelle": "Semaine de travail",
+            "valeur": "5 jours consécutifs au plus ; 2 jours de repos consécutifs dont le dimanche (et le samedi ou le lundi)"
+          },
+          {
+            "type": "autre",
+            "libelle": "Heures supplémentaires exceptionnelles au-delà du contingent",
+            "valeur": "Repos compensateur égal au nombre d'heures (accord de l'inspection du travail requis)"
+          }
+        ]
+      },
+      "notes": [
+        "Extension : contingent apprécié sur 130 heures en cas de modulation."
+      ]
+    },
+    {
+      "id": "nuit.conv",
+      "theme": "nuit",
+      "effet": {
+        "debut": "2006-07-12",
+        "debut_estime": true,
+        "condition": "Convention étendue."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000018773681",
+          "titre_texte": "Convention collective nationale des ETAM du bâtiment du 12 juillet 2006",
+          "article": "KALIARTI000018773835",
+          "num": "4.2.10"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "plage",
+            "libelle": "Travailleur de nuit",
+            "valeur": "3 heures entre 21 h et 6 h au moins 2 fois par semaine, ou 270 heures par an"
+          },
+          {
+            "type": "contrepartie_repos",
+            "libelle": "Repos compensateur",
+            "valeur": "1 jour pour 270 à 349 heures de nuit dans l'année, 2 jours à partir de 350 heures"
+          },
+          {
+            "type": "contrepartie_financiere",
+            "libelle": "Compensation financière",
+            "valeur": "Heures entre 21 h et 6 h : compensation fixée par l'entreprise après consultation du personnel"
+          },
+          {
+            "type": "duree_max",
+            "libelle": "Durées maximales",
+            "valeur": "8 h par jour ; 40 h en moyenne sur 12 semaines (44 h par dérogation)"
+          }
+        ]
+      }
+    },
+    {
+      "id": "anciennete-absences",
+      "theme": "anciennete_absences",
+      "effet": {
+        "debut": "2026-11-24",
+        "condition": "Date de relecture de la règle sur Légifrance ; la date d’effet du texte n’a pas été relevée."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-11-24",
+      "source": [
+        {
+          "texte": "KALITEXT000018773681",
+          "titre_texte": "Texte de base : Convention collective nationale des employés, techniciens et agents de maîtrise du bâtiment du 12 juillet 2006",
+          "article": "KALIARTI000018773880",
+          "num": "8.13"
+        }
+      ],
+      "parametres": {
+        "pour": [
+          "indemnite_licenciement"
+        ],
+        "lignes": [
+          {
+            "absence": "maladie",
+            "prise_en_compte": "totale",
+            "article": "art. 8.13"
+          },
+          {
+            "absence": "accident_trajet",
+            "prise_en_compte": "totale",
+            "article": "art. 8.13"
+          }
+        ]
+      },
+      "notes": [
+        "Art. 8.13 : maladies, accidents, maternités, congés payés et congés exceptionnels de courte durée comptés. Fractions d'année arrondies au douzième le plus proche (non modélisé : mois complets retenus). Les autres absences suivent le Code du travail. (Relu sur Légifrance le 24/11/2026.)",
+        "Repris de l’outil de calcul d’indemnités de rupture (V4.10), qui applique cette règle à l’ancienneté de l’indemnité. Les absences non citées suivent le Code du travail."
+      ]
+    }
+  ],
+  "sans_disposition": {
+    "anciennete": "Pas de prime d'ancienneté conventionnelle nationale.",
+    "majorations": "Heures supplémentaires majorées selon les dispositions légales (art. 4.1.2).",
+    "avantages": "Pas d'avantage en nature conventionnel relevé."
+  },
+  "notes": [
+    "Minima régionaux : seule la région Auvergne-Rhône-Alpes est modélisée (région test)."
+  ]
+}

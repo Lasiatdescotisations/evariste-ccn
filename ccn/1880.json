@@ -1,0 +1,1533 @@
+{
+  "idcc": "1880",
+  "titre": "Convention collective nationale du négoce de l'ameublement du 31 mai 1995",
+  "titre_court": "Négoce de l'ameublement",
+  "mots_cles": [
+    "ameublement",
+    "meubles",
+    "magasin de meubles",
+    "literie",
+    "décoration",
+    "CNEF",
+    "négoce"
+  ],
+  "kali": {
+    "cont": "KALICONT000005635115",
+    "legifrance": "2026-12-15"
+  },
+  "classifications": [
+    {
+      "id": "cl2001",
+      "libelle": "Classification du 17 janvier 2001 (groupes 1 à 9)",
+      "niveaux": [
+        {
+          "id": "G1",
+          "libelle": "Groupe 1, niveau unique",
+          "categorie": "employe",
+          "position": "1",
+          "coefficient": 1.0,
+          "alias_dsn": [
+            "\\bgr\\w*\\.?\\s*1\\b",
+            "^\\s*1\\s*[-/ .]?\\s*\\s*$"
+          ]
+        },
+        {
+          "id": "G2-N1",
+          "libelle": "Groupe 2, niveau 1",
+          "categorie": "employe",
+          "position": "2",
+          "coefficient": 2.1,
+          "alias_dsn": [
+            "\\bgr\\w*\\.?\\s*2\\b.*\\bniv\\w*\\.?\\s*1\\b",
+            "^\\s*2\\s*[-/ .]?\\s*1\\s*$"
+          ]
+        },
+        {
+          "id": "G2-N2",
+          "libelle": "Groupe 2, niveau 2",
+          "categorie": "employe",
+          "position": "2",
+          "coefficient": 2.2,
+          "alias_dsn": [
+            "\\bgr\\w*\\.?\\s*2\\b.*\\bniv\\w*\\.?\\s*2\\b",
+            "^\\s*2\\s*[-/ .]?\\s*2\\s*$"
+          ]
+        },
+        {
+          "id": "G2-N3",
+          "libelle": "Groupe 2, niveau 3",
+          "categorie": "employe",
+          "position": "2",
+          "coefficient": 2.3,
+          "alias_dsn": [
+            "\\bgr\\w*\\.?\\s*2\\b.*\\bniv\\w*\\.?\\s*3\\b",
+            "^\\s*2\\s*[-/ .]?\\s*3\\s*$"
+          ]
+        },
+        {
+          "id": "G3-N1",
+          "libelle": "Groupe 3, niveau 1",
+          "categorie": "employe",
+          "position": "3",
+          "coefficient": 3.1,
+          "alias_dsn": [
+            "\\bgr\\w*\\.?\\s*3\\b.*\\bniv\\w*\\.?\\s*1\\b",
+            "^\\s*3\\s*[-/ .]?\\s*1\\s*$"
+          ]
+        },
+        {
+          "id": "G3-N2",
+          "libelle": "Groupe 3, niveau 2",
+          "categorie": "employe",
+          "position": "3",
+          "coefficient": 3.2,
+          "alias_dsn": [
+            "\\bgr\\w*\\.?\\s*3\\b.*\\bniv\\w*\\.?\\s*2\\b",
+            "^\\s*3\\s*[-/ .]?\\s*2\\s*$"
+          ]
+        },
+        {
+          "id": "G3-N3",
+          "libelle": "Groupe 3, niveau 3",
+          "categorie": "employe",
+          "position": "3",
+          "coefficient": 3.3,
+          "alias_dsn": [
+            "\\bgr\\w*\\.?\\s*3\\b.*\\bniv\\w*\\.?\\s*3\\b",
+            "^\\s*3\\s*[-/ .]?\\s*3\\s*$"
+          ]
+        },
+        {
+          "id": "G4-N1",
+          "libelle": "Groupe 4, niveau 1",
+          "categorie": "employe",
+          "position": "4",
+          "coefficient": 4.1,
+          "alias_dsn": [
+            "\\bgr\\w*\\.?\\s*4\\b.*\\bniv\\w*\\.?\\s*1\\b",
+            "^\\s*4\\s*[-/ .]?\\s*1\\s*$"
+          ]
+        },
+        {
+          "id": "G4-N2",
+          "libelle": "Groupe 4, niveau 2",
+          "categorie": "employe",
+          "position": "4",
+          "coefficient": 4.2,
+          "alias_dsn": [
+            "\\bgr\\w*\\.?\\s*4\\b.*\\bniv\\w*\\.?\\s*2\\b",
+            "^\\s*4\\s*[-/ .]?\\s*2\\s*$"
+          ]
+        },
+        {
+          "id": "G4-N3",
+          "libelle": "Groupe 4, niveau 3",
+          "categorie": "employe",
+          "position": "4",
+          "coefficient": 4.3,
+          "alias_dsn": [
+            "\\bgr\\w*\\.?\\s*4\\b.*\\bniv\\w*\\.?\\s*3\\b",
+            "^\\s*4\\s*[-/ .]?\\s*3\\s*$"
+          ]
+        },
+        {
+          "id": "G5-N1",
+          "libelle": "Groupe 5, niveau 1",
+          "categorie": "agent_maitrise",
+          "position": "5",
+          "coefficient": 5.1,
+          "alias_dsn": [
+            "\\bgr\\w*\\.?\\s*5\\b.*\\bniv\\w*\\.?\\s*1\\b",
+            "^\\s*5\\s*[-/ .]?\\s*1\\s*$"
+          ]
+        },
+        {
+          "id": "G5-N2",
+          "libelle": "Groupe 5, niveau 2",
+          "categorie": "agent_maitrise",
+          "position": "5",
+          "coefficient": 5.2,
+          "alias_dsn": [
+            "\\bgr\\w*\\.?\\s*5\\b.*\\bniv\\w*\\.?\\s*2\\b",
+            "^\\s*5\\s*[-/ .]?\\s*2\\s*$"
+          ]
+        },
+        {
+          "id": "G5-N3",
+          "libelle": "Groupe 5, niveau 3",
+          "categorie": "agent_maitrise",
+          "position": "5",
+          "coefficient": 5.3,
+          "alias_dsn": [
+            "\\bgr\\w*\\.?\\s*5\\b.*\\bniv\\w*\\.?\\s*3\\b",
+            "^\\s*5\\s*[-/ .]?\\s*3\\s*$"
+          ]
+        },
+        {
+          "id": "G6-N1",
+          "libelle": "Groupe 6, niveau 1",
+          "categorie": "agent_maitrise",
+          "position": "6",
+          "coefficient": 6.1,
+          "alias_dsn": [
+            "\\bgr\\w*\\.?\\s*6\\b.*\\bniv\\w*\\.?\\s*1\\b",
+            "^\\s*6\\s*[-/ .]?\\s*1\\s*$"
+          ]
+        },
+        {
+          "id": "G6-N2",
+          "libelle": "Groupe 6, niveau 2",
+          "categorie": "agent_maitrise",
+          "position": "6",
+          "coefficient": 6.2,
+          "alias_dsn": [
+            "\\bgr\\w*\\.?\\s*6\\b.*\\bniv\\w*\\.?\\s*2\\b",
+            "^\\s*6\\s*[-/ .]?\\s*2\\s*$"
+          ]
+        },
+        {
+          "id": "G6-N3",
+          "libelle": "Groupe 6, niveau 3",
+          "categorie": "agent_maitrise",
+          "position": "6",
+          "coefficient": 6.3,
+          "alias_dsn": [
+            "\\bgr\\w*\\.?\\s*6\\b.*\\bniv\\w*\\.?\\s*3\\b",
+            "^\\s*6\\s*[-/ .]?\\s*3\\s*$"
+          ]
+        },
+        {
+          "id": "G7-N1",
+          "libelle": "Groupe 7, niveau 1",
+          "categorie": "cadre",
+          "position": "7",
+          "coefficient": 7.1,
+          "alias_dsn": [
+            "\\bgr\\w*\\.?\\s*7\\b.*\\bniv\\w*\\.?\\s*1\\b",
+            "^\\s*7\\s*[-/ .]?\\s*1\\s*$"
+          ]
+        },
+        {
+          "id": "G7-N2",
+          "libelle": "Groupe 7, niveau 2",
+          "categorie": "cadre",
+          "position": "7",
+          "coefficient": 7.2,
+          "alias_dsn": [
+            "\\bgr\\w*\\.?\\s*7\\b.*\\bniv\\w*\\.?\\s*2\\b",
+            "^\\s*7\\s*[-/ .]?\\s*2\\s*$"
+          ]
+        },
+        {
+          "id": "G7-N3",
+          "libelle": "Groupe 7, niveau 3",
+          "categorie": "cadre",
+          "position": "7",
+          "coefficient": 7.3,
+          "alias_dsn": [
+            "\\bgr\\w*\\.?\\s*7\\b.*\\bniv\\w*\\.?\\s*3\\b",
+            "^\\s*7\\s*[-/ .]?\\s*3\\s*$"
+          ]
+        },
+        {
+          "id": "G8-N1",
+          "libelle": "Groupe 8, niveau 1",
+          "categorie": "cadre",
+          "position": "8",
+          "coefficient": 8.1,
+          "alias_dsn": [
+            "\\bgr\\w*\\.?\\s*8\\b.*\\bniv\\w*\\.?\\s*1\\b",
+            "^\\s*8\\s*[-/ .]?\\s*1\\s*$"
+          ]
+        },
+        {
+          "id": "G8-N2",
+          "libelle": "Groupe 8, niveau 2",
+          "categorie": "cadre",
+          "position": "8",
+          "coefficient": 8.2,
+          "alias_dsn": [
+            "\\bgr\\w*\\.?\\s*8\\b.*\\bniv\\w*\\.?\\s*2\\b",
+            "^\\s*8\\s*[-/ .]?\\s*2\\s*$"
+          ]
+        },
+        {
+          "id": "G9-N1",
+          "libelle": "Groupe 9, niveau 1",
+          "categorie": "cadre",
+          "position": "9",
+          "coefficient": 9.1,
+          "alias_dsn": [
+            "\\bgr\\w*\\.?\\s*9\\b.*\\bniv\\w*\\.?\\s*1\\b",
+            "^\\s*9\\s*[-/ .]?\\s*1\\s*$"
+          ]
+        },
+        {
+          "id": "G9-N2",
+          "libelle": "Groupe 9, niveau 2",
+          "categorie": "cadre",
+          "position": "9",
+          "coefficient": 9.2,
+          "alias_dsn": [
+            "\\bgr\\w*\\.?\\s*9\\b.*\\bniv\\w*\\.?\\s*2\\b",
+            "^\\s*9\\s*[-/ .]?\\s*2\\s*$"
+          ]
+        }
+      ]
+    }
+  ],
+  "regles": [
+    {
+      "id": "minima.2026",
+      "theme": "minima",
+      "effet": {
+        "debut": "2026-06-28",
+        "condition": "Accord étendu par arrêté du 11 juin 2026 (JO du 27 juin 2026) ; adhérents de la CNEF : dès le 1er mai 2026."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-15",
+      "source": [
+        {
+          "texte": "KALITEXT000054426659",
+          "titre_texte": "Accord du 19 mars 2026 relatif aux salaires minima pour l'année 2026",
+          "article": "KALIARTI000054426663",
+          "num": "1er",
+          "extension": "2026-06-27"
+        },
+        {
+          "texte": "KALITEXT000054426659",
+          "titre_texte": "Accord du 19 mars 2026 relatif aux salaires minima pour l'année 2026",
+          "article": "KALIARTI000054426664",
+          "num": "2",
+          "extension": "2026-06-27"
+        }
+      ],
+      "parametres": {
+        "unite": "mensuel",
+        "base_horaire_mensuelle": 151.67,
+        "assiette": "Hors heures supplémentaires, frais, épargne salariale, prime d'ancienneté et majorations nuit, dimanche et fériés (art. 30)",
+        "valeurs": [
+          {
+            "niveau": "G1",
+            "montant": 1830.0
+          },
+          {
+            "niveau": "G2-N1",
+            "montant": 1835.0
+          },
+          {
+            "niveau": "G2-N2",
+            "montant": 1839.0
+          },
+          {
+            "niveau": "G2-N3",
+            "montant": 1845.0
+          },
+          {
+            "niveau": "G3-N1",
+            "montant": 1863.0
+          },
+          {
+            "niveau": "G3-N2",
+            "montant": 1885.0
+          },
+          {
+            "niveau": "G3-N3",
+            "montant": 1916.0
+          },
+          {
+            "niveau": "G4-N1",
+            "montant": 1956.0
+          },
+          {
+            "niveau": "G4-N2",
+            "montant": 1986.0
+          },
+          {
+            "niveau": "G4-N3",
+            "montant": 2016.0
+          },
+          {
+            "niveau": "G5-N1",
+            "montant": 2098.0
+          },
+          {
+            "niveau": "G5-N2",
+            "montant": 2139.0
+          },
+          {
+            "niveau": "G5-N3",
+            "montant": 2244.0
+          },
+          {
+            "niveau": "G6-N1",
+            "montant": 2395.0
+          },
+          {
+            "niveau": "G6-N2",
+            "montant": 2468.0
+          },
+          {
+            "niveau": "G6-N3",
+            "montant": 2541.0
+          },
+          {
+            "niveau": "G7-N1",
+            "montant": 2725.0
+          },
+          {
+            "niveau": "G7-N2",
+            "montant": 3129.0
+          },
+          {
+            "niveau": "G7-N3",
+            "montant": 3354.0
+          },
+          {
+            "niveau": "G8-N1",
+            "montant": 3545.0
+          },
+          {
+            "niveau": "G8-N2",
+            "montant": 3862.0
+          },
+          {
+            "niveau": "G9-N1",
+            "montant": 4507.0
+          },
+          {
+            "niveau": "G9-N2",
+            "montant": 4970.0
+          }
+        ]
+      },
+      "notes": [
+        "Grille de l'accord du 19 mars 2026 (remplace celle du 14 mai 2024).",
+        "Catégories par groupe (1-4 employés et ouvriers, 5-6 agents de maîtrise et techniciens, 7-9 cadres) : lecture à confirmer sur l'accord de classification du 17 janvier 2001."
+      ]
+    },
+    {
+      "id": "anciennete.2009",
+      "theme": "anciennete",
+      "effet": {
+        "debut": "2009-07-01",
+        "debut_estime": true,
+        "condition": "Articles issus de l'avenant du 24 juin 2009 de mise en conformité (effet au 1er juillet 2009), étendu."
+      },
+      "champ": {
+        "categories": [
+          "ouvrier",
+          "employe",
+          "technicien",
+          "agent_maitrise"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-15",
+      "source": [
+        {
+          "texte": "KALITEXT000005653292",
+          "titre_texte": "Convention collective nationale du négoce de l'ameublement du 31 mai 1995",
+          "article": "KALIARTI000021245175",
+          "num": "32"
+        }
+      ],
+      "parametres": {
+        "base": "minimum_conventionnel",
+        "annees_min": 3,
+        "paliers": [
+          {
+            "annees": 3,
+            "taux": 3
+          },
+          {
+            "annees": 4,
+            "taux": 4
+          },
+          {
+            "annees": 5,
+            "taux": 5
+          },
+          {
+            "annees": 6,
+            "taux": 6
+          },
+          {
+            "annees": 9,
+            "taux": 9
+          },
+          {
+            "annees": 12,
+            "taux": 12
+          },
+          {
+            "annees": 15,
+            "taux": 15
+          }
+        ],
+        "incluse_dans_minimum": false
+      },
+      "notes": [
+        "Due à partir du 1er jour du mois suivant l'ancienneté acquise ; pas sur les heures au-delà de 151,67 h ; au prorata à temps partiel.",
+        "Non applicable aux cadres (voir congés d'ancienneté des cadres)."
+      ]
+    },
+    {
+      "id": "essai.2009",
+      "theme": "periode_essai",
+      "effet": {
+        "debut": "2009-07-01",
+        "debut_estime": true,
+        "condition": "Articles issus de l'avenant du 24 juin 2009 de mise en conformité (effet au 1er juillet 2009), étendu."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-15",
+      "source": [
+        {
+          "texte": "KALITEXT000005653292",
+          "titre_texte": "Convention collective nationale du négoce de l'ameublement du 31 mai 1995",
+          "article": "KALIARTI000021245151",
+          "num": "19"
+        },
+        {
+          "texte": "KALITEXT000005653491",
+          "titre_texte": "Avenant du 31 mai 1995 relatif aux cadres",
+          "article": "KALIARTI000005789636",
+          "num": "3.1"
+        }
+      ],
+      "parametres": {
+        "conclu_le": "2009-06-24",
+        "lignes": [
+          {
+            "categories": [
+              "ouvrier",
+              "employe"
+            ],
+            "duree": 1,
+            "unite": "mois",
+            "renouvellement": 1
+          },
+          {
+            "categories": [
+              "technicien",
+              "agent_maitrise"
+            ],
+            "duree": 2,
+            "unite": "mois",
+            "renouvellement": 2
+          },
+          {
+            "categories": [
+              "cadre"
+            ],
+            "duree": 3,
+            "unite": "mois",
+            "renouvellement": 3
+          }
+        ]
+      },
+      "notes": [
+        "Renouvellement possible si le contrat le prévoit, par écrit avant la fin de la période initiale, pour une durée au plus égale à la durée initiale.",
+        "Cadres : renouvellement notifié au moins 2 semaines avant la fin de la période initiale (avenant cadres, art. 3.1, version à dater).",
+        "Durées ouvriers/employés (1 mois) et TAM (2 mois) plus courtes que le légal : valables, l'avenant étant conclu après le 26/06/2008."
+      ]
+    },
+    {
+      "id": "preavis.2009",
+      "theme": "preavis",
+      "effet": {
+        "debut": "2009-07-01",
+        "debut_estime": true,
+        "condition": "Articles issus de l'avenant du 24 juin 2009 de mise en conformité (effet au 1er juillet 2009), étendu."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-15",
+      "source": [
+        {
+          "texte": "KALITEXT000005653292",
+          "titre_texte": "Convention collective nationale du négoce de l'ameublement du 31 mai 1995",
+          "article": "KALIARTI000021245227",
+          "num": "41"
+        },
+        {
+          "texte": "KALITEXT000005653491",
+          "titre_texte": "Avenant du 31 mai 1995 relatif aux cadres",
+          "article": "KALIARTI000005789678",
+          "num": "7"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "motif": "tous",
+            "categories": [
+              "ouvrier",
+              "employe",
+              "technicien",
+              "agent_maitrise"
+            ],
+            "duree": 1,
+            "unite": "mois"
+          },
+          {
+            "motif": "tous",
+            "categories": [
+              "ouvrier",
+              "employe",
+              "technicien",
+              "agent_maitrise"
+            ],
+            "anciennete_min_annees": 2,
+            "duree": 2,
+            "unite": "mois"
+          },
+          {
+            "motif": "tous",
+            "categories": [
+              "cadre"
+            ],
+            "duree": 3,
+            "unite": "mois"
+          }
+        ]
+      },
+      "notes": [
+        "Recherche d'emploi : 24 h par mois rémunérées (ouvriers, ETDAM), 50 h par mois (cadres).",
+        "Préavis non cumulable avec les congés payés."
+      ]
+    },
+    {
+      "id": "maladie.2010",
+      "theme": "maladie",
+      "effet": {
+        "debut": "2010-07-01",
+        "debut_estime": true,
+        "condition": "Article 36 modifié par l'avenant du 1er juillet 2010, étendu."
+      },
+      "champ": {
+        "categories": [
+          "ouvrier",
+          "employe",
+          "technicien",
+          "agent_maitrise"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-15",
+      "source": [
+        {
+          "texte": "KALITEXT000005653292",
+          "titre_texte": "Convention collective nationale du négoce de l'ameublement du 31 mai 1995",
+          "article": "KALIARTI000023388743",
+          "num": "36"
+        }
+      ],
+      "parametres": {
+        "anciennete_min_mois": 12,
+        "periode_reference_mois": 12,
+        "deduction_ij": "brutes",
+        "assiette": "brut",
+        "plafond_net": false,
+        "salaire_reference": "salaire brut qu'il aurait perçu (horaire pratiqué pendant l'absence) ; variables : moyenne brute des 12 derniers mois ; prime d'ancienneté incluse",
+        "decompte": "12 mois antérieurs",
+        "citations": [
+          {
+            "sujet": "assiette",
+            "extrait": "les salariés bénéficient d'une indemnité calculée en fonction de leur ancienneté sur le salaire brut qu'ils auraient perçu s'ils avaient continué à travailler",
+            "num": "36 B",
+            "article": "KALIARTI000023388743"
+          },
+          {
+            "sujet": "reference",
+            "extrait": "Pour les salariés rémunérés en tout ou en partie de variables (notamment commissions, gueltes, primes sur objectif, etc.), il sera tenu compte du salaire brut moyen des 12 derniers mois.",
+            "num": "36 B",
+            "article": "KALIARTI000023388743"
+          },
+          {
+            "sujet": "decompte",
+            "extrait": "il sera tenu compte des indemnités déjà perçues par l'intéressé dans les 12 mois antérieurs",
+            "num": "36 B",
+            "article": "KALIARTI000023388743"
+          },
+          {
+            "sujet": "plafond",
+            "extrait": "En aucun cas, le complément patronal ci-dessus ne pourra avoir pour effet de permettre au salarié de bénéficier d'un total de rémunération supérieur à celle qu'il aurait perçue s'il avait continué à travailler.",
+            "num": "36 B",
+            "article": "KALIARTI000023388743"
+          }
+        ],
+        "paliers": [
+          {
+            "anciennete_min_annees": 1,
+            "periodes": [
+              {
+                "jours": 30,
+                "taux": 90
+              },
+              {
+                "jours": 30,
+                "taux": 70
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 3,
+            "periodes": [
+              {
+                "jours": 60,
+                "taux": 90
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 5,
+            "periodes": [
+              {
+                "jours": 75,
+                "taux": 100
+              },
+              {
+                "jours": 30,
+                "taux": 70
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 10,
+            "periodes": [
+              {
+                "jours": 75,
+                "taux": 100
+              },
+              {
+                "jours": 60,
+                "taux": 70
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 15,
+            "periodes": [
+              {
+                "jours": 75,
+                "taux": 100
+              },
+              {
+                "jours": 90,
+                "taux": 70
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 28,
+            "periodes": [
+              {
+                "jours": 80,
+                "taux": 100
+              },
+              {
+                "jours": 90,
+                "taux": 70
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 33,
+            "periodes": [
+              {
+                "jours": 90,
+                "taux": 100
+              },
+              {
+                "jours": 90,
+                "taux": 70
+              }
+            ]
+          }
+        ],
+        "origine": "non_professionnelle",
+        "carence_jours": 3
+      },
+      "notes": [
+        "Prolongation de 30 jours à 70 % par période de 5 ans d'ancienneté, 90 jours au plus : lecture retenue à partir de 5 ans (5, 10 et 15 ans), à confirmer.",
+        "Plafond : rémunération qu'il aurait perçue en travaillant (le texte ne dit pas brut ou net).",
+        "Conditions : arrêt pris en charge par la Sécurité sociale, contre-visite possible.",
+        "Accident de trajet : même régime que la maladie (à partir du 4e jour)."
+      ]
+    },
+    {
+      "id": "maladie.at.2010",
+      "theme": "maladie",
+      "effet": {
+        "debut": "2010-07-01",
+        "debut_estime": true,
+        "condition": "Article 36 modifié par l'avenant du 1er juillet 2010, étendu."
+      },
+      "champ": {
+        "categories": [
+          "ouvrier",
+          "employe",
+          "technicien",
+          "agent_maitrise"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-15",
+      "source": [
+        {
+          "texte": "KALITEXT000005653292",
+          "titre_texte": "Convention collective nationale du négoce de l'ameublement du 31 mai 1995",
+          "article": "KALIARTI000023388743",
+          "num": "36"
+        }
+      ],
+      "parametres": {
+        "anciennete_min_mois": 12,
+        "periode_reference_mois": 12,
+        "deduction_ij": "brutes",
+        "assiette": "brut",
+        "plafond_net": false,
+        "salaire_reference": "salaire brut qu'il aurait perçu (horaire pratiqué pendant l'absence) ; variables : moyenne brute des 12 derniers mois ; prime d'ancienneté incluse",
+        "decompte": "12 mois antérieurs",
+        "citations": [
+          {
+            "sujet": "assiette",
+            "extrait": "les salariés bénéficient d'une indemnité calculée en fonction de leur ancienneté sur le salaire brut qu'ils auraient perçu s'ils avaient continué à travailler",
+            "num": "36 B",
+            "article": "KALIARTI000023388743"
+          },
+          {
+            "sujet": "reference",
+            "extrait": "Pour les salariés rémunérés en tout ou en partie de variables (notamment commissions, gueltes, primes sur objectif, etc.), il sera tenu compte du salaire brut moyen des 12 derniers mois.",
+            "num": "36 B",
+            "article": "KALIARTI000023388743"
+          },
+          {
+            "sujet": "decompte",
+            "extrait": "il sera tenu compte des indemnités déjà perçues par l'intéressé dans les 12 mois antérieurs",
+            "num": "36 B",
+            "article": "KALIARTI000023388743"
+          },
+          {
+            "sujet": "plafond",
+            "extrait": "En aucun cas, le complément patronal ci-dessus ne pourra avoir pour effet de permettre au salarié de bénéficier d'un total de rémunération supérieur à celle qu'il aurait perçue s'il avait continué à travailler.",
+            "num": "36 B",
+            "article": "KALIARTI000023388743"
+          }
+        ],
+        "paliers": [
+          {
+            "anciennete_min_annees": 1,
+            "periodes": [
+              {
+                "jours": 30,
+                "taux": 90
+              },
+              {
+                "jours": 30,
+                "taux": 70
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 3,
+            "periodes": [
+              {
+                "jours": 60,
+                "taux": 90
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 5,
+            "periodes": [
+              {
+                "jours": 75,
+                "taux": 100
+              },
+              {
+                "jours": 30,
+                "taux": 70
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 10,
+            "periodes": [
+              {
+                "jours": 75,
+                "taux": 100
+              },
+              {
+                "jours": 60,
+                "taux": 70
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 15,
+            "periodes": [
+              {
+                "jours": 75,
+                "taux": 100
+              },
+              {
+                "jours": 90,
+                "taux": 70
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 28,
+            "periodes": [
+              {
+                "jours": 80,
+                "taux": 100
+              },
+              {
+                "jours": 90,
+                "taux": 70
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 33,
+            "periodes": [
+              {
+                "jours": 90,
+                "taux": 100
+              },
+              {
+                "jours": 90,
+                "taux": 70
+              }
+            ]
+          }
+        ],
+        "origine": "professionnelle",
+        "carence_jours": 0
+      },
+      "notes": [
+        "Prolongation de 30 jours à 70 % par période de 5 ans d'ancienneté, 90 jours au plus : lecture retenue à partir de 5 ans (5, 10 et 15 ans), à confirmer.",
+        "Plafond : rémunération qu'il aurait perçue en travaillant (le texte ne dit pas brut ou net)."
+      ]
+    },
+    {
+      "id": "maladie.cadres.2009",
+      "theme": "maladie",
+      "effet": {
+        "debut": "2009-07-01",
+        "debut_estime": true,
+        "condition": "Articles issus de l'avenant du 24 juin 2009 de mise en conformité (effet au 1er juillet 2009), étendu."
+      },
+      "champ": {
+        "categories": [
+          "cadre"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-15",
+      "source": [
+        {
+          "texte": "KALITEXT000005653491",
+          "titre_texte": "Avenant du 31 mai 1995 relatif aux cadres",
+          "article": "KALIARTI000021245245",
+          "num": "6.1"
+        }
+      ],
+      "parametres": {
+        "periode_reference_mois": 12,
+        "deduction_ij": "brutes",
+        "assiette": "non_precise",
+        "plafond_net": false,
+        "salaire_reference": "« salaire » (sans précision brut ou net) ; partie variable : moyenne mensuelle des 12 derniers mois",
+        "decompte": "12 mois antérieurs",
+        "citations": [
+          {
+            "sujet": "plafond",
+            "extrait": "Le salaire versé au salarié absent, par cumul des indemnités journalières de la sécurité sociale et de l'indemnisation conventionnelle ainsi définie, ne peut être supérieur à celui qu'aurait perçu l'intéressé s'il avait travaillé pendant la même période.",
+            "num": "6.3 (cadres)",
+            "article": "KALIARTI000021245245"
+          },
+          {
+            "sujet": "decompte",
+            "extrait": "il sera tenu compte des indemnités déjà perçues par l'intéressé durant les 12 mois antérieurs",
+            "num": "6.3 (cadres)",
+            "article": "KALIARTI000021245245"
+          },
+          {
+            "sujet": "reference",
+            "extrait": "en cas de rémunération incluant des variables, la partie variable à prendre en considération est la moyenne mensuelle des 12 derniers mois",
+            "num": "6.3 (cadres)",
+            "article": "KALIARTI000021245245"
+          }
+        ],
+        "origine": "non_professionnelle",
+        "carence_jours": 0,
+        "anciennete_min_mois": 24,
+        "paliers": [
+          {
+            "anciennete_min_annees": 2,
+            "periodes": [
+              {
+                "jours": 30,
+                "taux": 100
+              },
+              {
+                "jours": 30,
+                "taux": 75
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 5,
+            "periodes": [
+              {
+                "jours": 30,
+                "taux": 100
+              },
+              {
+                "jours": 30,
+                "taux": 90
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 8,
+            "periodes": [
+              {
+                "jours": 60,
+                "taux": 100
+              },
+              {
+                "jours": 30,
+                "taux": 90
+              }
+            ]
+          }
+        ]
+      },
+      "notes": [
+        "Le texte ouvre le droit après 1 an mais ne chiffre rien entre 1 et 2 ans : le maintien légal s'applique (art. 6.3 : régime de la mensualisation s'il est plus favorable).",
+        "Le texte parle de « salaire » sans dire brut ou net ; le maintien légal (D1226-1) vise la rémunération brute."
+      ]
+    },
+    {
+      "id": "maladie.cadres.at.2009",
+      "theme": "maladie",
+      "effet": {
+        "debut": "2009-07-01",
+        "debut_estime": true,
+        "condition": "Articles issus de l'avenant du 24 juin 2009 de mise en conformité (effet au 1er juillet 2009), étendu."
+      },
+      "champ": {
+        "categories": [
+          "cadre"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-15",
+      "source": [
+        {
+          "texte": "KALITEXT000005653491",
+          "titre_texte": "Avenant du 31 mai 1995 relatif aux cadres",
+          "article": "KALIARTI000021245245",
+          "num": "6.2"
+        }
+      ],
+      "parametres": {
+        "periode_reference_mois": 12,
+        "deduction_ij": "brutes",
+        "assiette": "non_precise",
+        "plafond_net": false,
+        "salaire_reference": "« salaire » (sans précision brut ou net) ; partie variable : moyenne mensuelle des 12 derniers mois",
+        "decompte": "12 mois antérieurs",
+        "citations": [
+          {
+            "sujet": "plafond",
+            "extrait": "Le salaire versé au salarié absent, par cumul des indemnités journalières de la sécurité sociale et de l'indemnisation conventionnelle ainsi définie, ne peut être supérieur à celui qu'aurait perçu l'intéressé s'il avait travaillé pendant la même période.",
+            "num": "6.3 (cadres)",
+            "article": "KALIARTI000021245245"
+          },
+          {
+            "sujet": "decompte",
+            "extrait": "il sera tenu compte des indemnités déjà perçues par l'intéressé durant les 12 mois antérieurs",
+            "num": "6.3 (cadres)",
+            "article": "KALIARTI000021245245"
+          },
+          {
+            "sujet": "reference",
+            "extrait": "en cas de rémunération incluant des variables, la partie variable à prendre en considération est la moyenne mensuelle des 12 derniers mois",
+            "num": "6.3 (cadres)",
+            "article": "KALIARTI000021245245"
+          }
+        ],
+        "origine": "professionnelle",
+        "carence_jours": 0,
+        "anciennete_min_mois": 0,
+        "paliers": [
+          {
+            "anciennete_min_annees": 0,
+            "periodes": [
+              {
+                "jours": 30,
+                "taux": 100
+              },
+              {
+                "jours": 30,
+                "taux": 90
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 8,
+            "periodes": [
+              {
+                "jours": 60,
+                "taux": 100
+              },
+              {
+                "jours": 30,
+                "taux": 90
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "majorations.2020",
+      "theme": "majorations",
+      "effet": {
+        "debut": "2020-10-01",
+        "debut_estime": true,
+        "condition": "Article 33 (C modifié par l'avenant du 17 mars 2016 ; arrêté du 18 septembre 2020)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-15",
+      "source": [
+        {
+          "texte": "KALITEXT000005653292",
+          "titre_texte": "Convention collective nationale du négoce de l'ameublement du 31 mai 1995",
+          "article": "KALIARTI000042397401",
+          "num": "33"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "nuit",
+            "libelle": "Travail exceptionnel de nuit (21 h - 6 h)",
+            "de_heure": 21,
+            "a_heure": 6,
+            "taux": 100,
+            "unite": "pourcent"
+          },
+          {
+            "type": "dimanche",
+            "libelle": "Travail exceptionnel du dimanche (plus un repos équivalent)",
+            "taux": 100,
+            "unite": "pourcent"
+          },
+          {
+            "type": "jour_ferie",
+            "libelle": "Travail un jour férié non chômé",
+            "taux": 50,
+            "unite": "pourcent"
+          }
+        ]
+      },
+      "notes": [
+        "Salariés à la commission : au moins le double (dimanche) ou 1,5 fois (férié) de la rémunération horaire moyenne des 12 derniers mois.",
+        "Heures supplémentaires : taux légaux.",
+        "Ces majorations n'entrent pas dans le salaire minimum conventionnel (art. 30)."
+      ]
+    },
+    {
+      "id": "conges.2009",
+      "theme": "conges",
+      "effet": {
+        "debut": "2009-07-01",
+        "debut_estime": true,
+        "condition": "Articles issus de l'avenant du 24 juin 2009 de mise en conformité (effet au 1er juillet 2009), étendu."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-15",
+      "source": [
+        {
+          "texte": "KALITEXT000005653292",
+          "titre_texte": "Convention collective nationale du négoce de l'ameublement du 31 mai 1995",
+          "article": "KALIARTI000005789353",
+          "num": "37"
+        },
+        {
+          "texte": "KALITEXT000005653491",
+          "titre_texte": "Avenant du 31 mai 1995 relatif aux cadres",
+          "article": "KALIARTI000005789657",
+          "num": "5"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "anciennete",
+            "libelle": "Congé d'ancienneté (15 ans)",
+            "jours": 1,
+            "unite": "ouvrables",
+            "anciennete_min_annees": 15
+          },
+          {
+            "type": "anciennete",
+            "libelle": "Congé d'ancienneté (20 ans)",
+            "jours": 2,
+            "unite": "ouvrables",
+            "anciennete_min_annees": 20
+          },
+          {
+            "type": "anciennete",
+            "libelle": "Congé d'ancienneté (25 ans)",
+            "jours": 3,
+            "unite": "ouvrables",
+            "anciennete_min_annees": 25
+          },
+          {
+            "type": "cadre",
+            "libelle": "Cadres sans prime d'ancienneté (5 ans)",
+            "jours": 1,
+            "unite": "ouvrables",
+            "anciennete_min_annees": 5,
+            "categories": [
+              "cadre"
+            ]
+          },
+          {
+            "type": "cadre",
+            "libelle": "Cadres sans prime d'ancienneté (10 ans)",
+            "jours": 2,
+            "unite": "ouvrables",
+            "anciennete_min_annees": 10,
+            "categories": [
+              "cadre"
+            ]
+          },
+          {
+            "type": "autre",
+            "libelle": "Rappel pendant les congés",
+            "jours": 2,
+            "unite": "ouvrables",
+            "condition": "1 jour si le rappel dépasse 2 jours de présence, 2 jours au-delà de 10 jours ; frais remboursés"
+          },
+          {
+            "type": "autre",
+            "libelle": "Maladie assimilée à du travail effectif",
+            "jours": 30,
+            "unite": "calendaires",
+            "condition": "Dans la limite de 30 jours d'absence (1er juin - 31 mai)"
+          }
+        ]
+      },
+      "notes": [
+        "Le texte dit « jours » sans préciser ouvrables ou ouvrés.",
+        "Jours d'ancienneté non pris : indemnisés."
+      ]
+    },
+    {
+      "id": "absences.2018",
+      "theme": "absences",
+      "effet": {
+        "debut": "2018-05-01",
+        "debut_estime": true,
+        "condition": "Article 38 modifié par l'avenant du 29 mars 2017, étendu."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-15",
+      "source": [
+        {
+          "texte": "KALITEXT000005653292",
+          "titre_texte": "Convention collective nationale du négoce de l'ameublement du 31 mai 1995",
+          "article": "KALIARTI000037660495",
+          "num": "38.1"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "evenement": "mariage_pacs",
+            "libelle": "Mariage ou PACS",
+            "jours": 4,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "mariage_pacs",
+            "libelle": "Mariage ou PACS (1 an d'ancienneté)",
+            "jours": 5,
+            "unite": "ouvres",
+            "anciennete_min_mois": 12
+          },
+          {
+            "evenement": "naissance",
+            "libelle": "Naissance ou adoption",
+            "jours": 3,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "adoption",
+            "libelle": "Adoption",
+            "jours": 3,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "mariage_enfant",
+            "libelle": "Mariage d'un enfant",
+            "jours": 2,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "deces_conjoint",
+            "libelle": "Décès du conjoint, partenaire de PACS ou concubin",
+            "jours": 5,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "deces_enfant",
+            "libelle": "Décès d'un enfant",
+            "jours": 5,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "deces_parent",
+            "libelle": "Décès du père ou de la mère",
+            "jours": 3,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "deces_beau_parent",
+            "libelle": "Décès du beau-père ou de la belle-mère",
+            "jours": 3,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "deces_frere_soeur",
+            "libelle": "Décès d'un frère ou d'une sœur",
+            "jours": 3,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "deces_grand_parent",
+            "libelle": "Décès d'un autre ascendant",
+            "jours": 1,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "deces_petit_enfant",
+            "libelle": "Décès d'un descendant autre qu'un enfant",
+            "jours": 1,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "deces_autre",
+            "libelle": "Décès d'un beau-frère ou d'une belle-sœur",
+            "jours": 1,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "handicap_enfant",
+            "libelle": "Annonce du handicap d'un enfant",
+            "jours": 2,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "demenagement",
+            "libelle": "Déménagement (1 an d'ancienneté, une fois tous les 2 ans)",
+            "jours": 1,
+            "unite": "ouvres",
+            "anciennete_min_mois": 12
+          },
+          {
+            "evenement": "autre",
+            "libelle": "Rentrée en maternelle, CP ou sixième",
+            "jours": 2,
+            "unite": "heures"
+          },
+          {
+            "evenement": "enfant_malade",
+            "libelle": "Enfant malade de moins de 16 ans (non rémunéré)",
+            "jours": 4,
+            "unite": "ouvres",
+            "condition": "5 jours si enfant de moins d'1 an ou 3 enfants ; +4 jours en cas d'hospitalisation"
+          }
+        ]
+      },
+      "notes": [
+        "Décès à plus de 300 km du domicile : 1 jour d'absence en plus.",
+        "Le texte dit « jours » sans préciser ouvrables ou ouvrés.",
+        "Don de jours : à défaut de dispositif d'entreprise, 2 jours d'absence rémunérés pour le parent d'un enfant gravement malade (L1225-65-1)."
+      ]
+    },
+    {
+      "id": "feries.2020",
+      "theme": "feries",
+      "effet": {
+        "debut": "2020-10-01",
+        "debut_estime": true,
+        "condition": "Article 33 C, étendu (arrêté du 18 septembre 2020)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-15",
+      "source": [
+        {
+          "texte": "KALITEXT000005653292",
+          "titre_texte": "Convention collective nationale du négoce de l'ameublement du 31 mai 1995",
+          "article": "KALIARTI000042397401",
+          "num": "33 C"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "chomes",
+            "libelle": "1er mai",
+            "valeur": "Chômé et payé"
+          },
+          {
+            "type": "garantis",
+            "libelle": "Jours fériés chômés et payés",
+            "jours": 3,
+            "valeur": "3 jours parmi les fériés légaux ; 4 dans les établissements de plus de 20 salariés, 5 au-delà de 30",
+            "condition": "Fixés par l'employeur avant le 1er février, après consultation des représentants du personnel"
+          },
+          {
+            "type": "travaille",
+            "libelle": "Autres jours fériés travaillés",
+            "valeur": "Majoration de 50 %"
+          }
+        ]
+      },
+      "notes": [
+        "Un accord d'entreprise prime pour définir les fériés chômés (L3133-3-1)."
+      ]
+    },
+    {
+      "id": "avantages.2010",
+      "theme": "avantages",
+      "effet": {
+        "debut": "2010-07-01",
+        "debut_estime": true,
+        "condition": "Convention étendue."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-15",
+      "source": [
+        {
+          "texte": "KALITEXT000005653292",
+          "titre_texte": "Convention collective nationale du négoce de l'ameublement du 31 mai 1995",
+          "article": "KALIARTI000005789283",
+          "num": "31"
+        },
+        {
+          "texte": "KALITEXT000005653292",
+          "titre_texte": "Convention collective nationale du négoce de l'ameublement du 31 mai 1995",
+          "article": "KALIARTI000023331559",
+          "num": "27"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "repas",
+            "libelle": "Repas pris à l'extérieur par nécessité de service",
+            "valeur": "Remboursé sur justificatifs dans la limite de 4 minimums garantis (17,56 € avec le MG à 4,39 €)"
+          },
+          {
+            "type": "pause",
+            "libelle": "Femmes enceintes",
+            "valeur": "30 minutes de réduction quotidienne du temps de travail sans perte de salaire, à partir du 4e mois de grossesse"
+          }
+        ]
+      }
+    },
+    {
+      "id": "temps.2014",
+      "theme": "temps_travail",
+      "effet": {
+        "debut": "2014-12-01",
+        "condition": "Accord du 20 mai 2014 étendu par arrêté du 24 octobre 2014 (JO du 1er novembre 2014)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-15",
+      "source": [
+        {
+          "texte": "KALITEXT000029439311",
+          "titre_texte": "Accord du 20 mai 2014 relatif au travail à temps partiel",
+          "article": "KALIARTI000029439318",
+          "num": "2",
+          "extension": "2014-11-01"
+        },
+        {
+          "texte": "KALITEXT000029439311",
+          "titre_texte": "Accord du 20 mai 2014 relatif au travail à temps partiel",
+          "article": "KALIARTI000029439332",
+          "num": "6",
+          "extension": "2014-11-01"
+        },
+        {
+          "texte": "KALITEXT000005653491",
+          "titre_texte": "Avenant du 31 mai 1995 relatif aux cadres",
+          "article": "KALIARTI000021245241",
+          "num": "4 (cadres)"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "temps_partiel_min",
+            "libelle": "Durée minimale du temps partiel",
+            "heures": 24,
+            "valeur": "24 h par semaine ; 16 h pour certains remplacements et, dans les entreprises de 10 salariés au plus, secrétariat ou comptabilité et vendeurs en cumul emploi-retraite (sur demande écrite)"
+          },
+          {
+            "type": "autre",
+            "libelle": "Journée de travail à temps partiel",
+            "valeur": "3 heures continues au minimum ; une seule interruption de 2 heures au plus"
+          },
+          {
+            "type": "complementaires_limite",
+            "libelle": "Plafond des heures complémentaires",
+            "valeur": "1/3 de la durée du contrat"
+          },
+          {
+            "type": "complementaires_taux",
+            "libelle": "Majoration jusqu'à 1/10 du contrat",
+            "taux": 10
+          },
+          {
+            "type": "complementaires_taux",
+            "libelle": "Majoration de 1/10 à 1/3",
+            "taux": 25
+          },
+          {
+            "type": "complements_heures",
+            "libelle": "Compléments d'heures",
+            "taux": 10,
+            "valeur": "8 par an au plus, 12 semaines au total (hors remplacement nominatif), majorés de 10 %"
+          },
+          {
+            "type": "duree_max",
+            "libelle": "Cadres",
+            "heures": 44,
+            "valeur": "44 h en moyenne sur 12 semaines ; horaire forfaitaire mensuel possible",
+            "categories": [
+              "cadre"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sans_disposition": {
+    "primes": "Pas de 13e mois ni de prime de vacances conventionnelle (accord PPV du 23 octobre 2025 : facultatif, non modélisé).",
+    "nuit": "Pas de régime du travailleur de nuit : seul le travail exceptionnel de nuit est majoré (thème Majorations).",
+    "anciennete_absences": "Code du travail : Maternité et adoption assimilées, comme la loi. (Relu sur Légifrance le 27/11/2026.)"
+  }
+}

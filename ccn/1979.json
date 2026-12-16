@@ -1,0 +1,1326 @@
+{
+  "idcc": "1979",
+  "titre": "Convention collective nationale des hôtels, cafés, restaurants du 30 avril 1997",
+  "titre_court": "HCR",
+  "mots_cles": [
+    "HCR",
+    "CHR",
+    "hôtels",
+    "cafés",
+    "restaurants",
+    "hôtellerie",
+    "restauration",
+    "bar"
+  ],
+  "kali": {
+    "cont": "KALICONT000005635534",
+    "kali_data": "3.539.0"
+  },
+  "classifications": [
+    {
+      "id": "hcr",
+      "libelle": "Grille HCR (avenant n° 30 du 31 mai 2022)",
+      "niveaux": [
+        {
+          "id": "I-1",
+          "libelle": "Niveau I, échelon 1",
+          "categorie": "employe",
+          "position": "I",
+          "coefficient": 1.1,
+          "alias_dsn": [
+            "\\bniv\\w*\\.?\\s*(I|1)\\b.*\\b[ée]ch\\w*\\.?\\s*1\\b",
+            "^\\s*n\\s*(I|1)\\s*[-/ ]?\\s*e\\s*1\\s*$"
+          ]
+        },
+        {
+          "id": "I-2",
+          "libelle": "Niveau I, échelon 2",
+          "categorie": "employe",
+          "position": "I",
+          "coefficient": 1.2,
+          "alias_dsn": [
+            "\\bniv\\w*\\.?\\s*(I|1)\\b.*\\b[ée]ch\\w*\\.?\\s*2\\b",
+            "^\\s*n\\s*(I|1)\\s*[-/ ]?\\s*e\\s*2\\s*$"
+          ]
+        },
+        {
+          "id": "I-3",
+          "libelle": "Niveau I, échelon 3",
+          "categorie": "employe",
+          "position": "I",
+          "coefficient": 1.3,
+          "alias_dsn": [
+            "\\bniv\\w*\\.?\\s*(I|1)\\b.*\\b[ée]ch\\w*\\.?\\s*3\\b",
+            "^\\s*n\\s*(I|1)\\s*[-/ ]?\\s*e\\s*3\\s*$"
+          ]
+        },
+        {
+          "id": "II-1",
+          "libelle": "Niveau II, échelon 1",
+          "categorie": "employe",
+          "position": "II",
+          "coefficient": 2.1,
+          "alias_dsn": [
+            "\\bniv\\w*\\.?\\s*(II|2)\\b.*\\b[ée]ch\\w*\\.?\\s*1\\b",
+            "^\\s*n\\s*(II|2)\\s*[-/ ]?\\s*e\\s*1\\s*$"
+          ]
+        },
+        {
+          "id": "II-2",
+          "libelle": "Niveau II, échelon 2",
+          "categorie": "employe",
+          "position": "II",
+          "coefficient": 2.2,
+          "alias_dsn": [
+            "\\bniv\\w*\\.?\\s*(II|2)\\b.*\\b[ée]ch\\w*\\.?\\s*2\\b",
+            "^\\s*n\\s*(II|2)\\s*[-/ ]?\\s*e\\s*2\\s*$"
+          ]
+        },
+        {
+          "id": "II-3",
+          "libelle": "Niveau II, échelon 3",
+          "categorie": "employe",
+          "position": "II",
+          "coefficient": 2.3,
+          "alias_dsn": [
+            "\\bniv\\w*\\.?\\s*(II|2)\\b.*\\b[ée]ch\\w*\\.?\\s*3\\b",
+            "^\\s*n\\s*(II|2)\\s*[-/ ]?\\s*e\\s*3\\s*$"
+          ]
+        },
+        {
+          "id": "III-1",
+          "libelle": "Niveau III, échelon 1",
+          "categorie": "employe",
+          "position": "III",
+          "coefficient": 3.1,
+          "alias_dsn": [
+            "\\bniv\\w*\\.?\\s*(III|3)\\b.*\\b[ée]ch\\w*\\.?\\s*1\\b",
+            "^\\s*n\\s*(III|3)\\s*[-/ ]?\\s*e\\s*1\\s*$"
+          ]
+        },
+        {
+          "id": "III-2",
+          "libelle": "Niveau III, échelon 2",
+          "categorie": "employe",
+          "position": "III",
+          "coefficient": 3.2,
+          "alias_dsn": [
+            "\\bniv\\w*\\.?\\s*(III|3)\\b.*\\b[ée]ch\\w*\\.?\\s*2\\b",
+            "^\\s*n\\s*(III|3)\\s*[-/ ]?\\s*e\\s*2\\s*$"
+          ]
+        },
+        {
+          "id": "III-3",
+          "libelle": "Niveau III, échelon 3",
+          "categorie": "employe",
+          "position": "III",
+          "coefficient": 3.3,
+          "alias_dsn": [
+            "\\bniv\\w*\\.?\\s*(III|3)\\b.*\\b[ée]ch\\w*\\.?\\s*3\\b",
+            "^\\s*n\\s*(III|3)\\s*[-/ ]?\\s*e\\s*3\\s*$"
+          ]
+        },
+        {
+          "id": "IV-1",
+          "libelle": "Niveau IV, échelon 1",
+          "categorie": "agent_maitrise",
+          "position": "IV",
+          "coefficient": 4.1,
+          "alias_dsn": [
+            "\\bniv\\w*\\.?\\s*(IV|4)\\b.*\\b[ée]ch\\w*\\.?\\s*1\\b",
+            "^\\s*n\\s*(IV|4)\\s*[-/ ]?\\s*e\\s*1\\s*$"
+          ]
+        },
+        {
+          "id": "IV-2",
+          "libelle": "Niveau IV, échelon 2",
+          "categorie": "agent_maitrise",
+          "position": "IV",
+          "coefficient": 4.2,
+          "alias_dsn": [
+            "\\bniv\\w*\\.?\\s*(IV|4)\\b.*\\b[ée]ch\\w*\\.?\\s*2\\b",
+            "^\\s*n\\s*(IV|4)\\s*[-/ ]?\\s*e\\s*2\\s*$"
+          ]
+        },
+        {
+          "id": "IV-3",
+          "libelle": "Niveau IV, échelon 3",
+          "categorie": "agent_maitrise",
+          "position": "IV",
+          "coefficient": 4.3,
+          "alias_dsn": [
+            "\\bniv\\w*\\.?\\s*(IV|4)\\b.*\\b[ée]ch\\w*\\.?\\s*3\\b",
+            "^\\s*n\\s*(IV|4)\\s*[-/ ]?\\s*e\\s*3\\s*$"
+          ]
+        },
+        {
+          "id": "V-1",
+          "libelle": "Niveau V, échelon 1",
+          "categorie": "cadre",
+          "position": "V",
+          "coefficient": 5.1,
+          "alias_dsn": [
+            "\\bniv\\w*\\.?\\s*(V|5)\\b.*\\b[ée]ch\\w*\\.?\\s*1\\b",
+            "^\\s*n\\s*(V|5)\\s*[-/ ]?\\s*e\\s*1\\s*$"
+          ]
+        },
+        {
+          "id": "V-2",
+          "libelle": "Niveau V, échelon 2",
+          "categorie": "cadre",
+          "position": "V",
+          "coefficient": 5.2,
+          "alias_dsn": [
+            "\\bniv\\w*\\.?\\s*(V|5)\\b.*\\b[ée]ch\\w*\\.?\\s*2\\b",
+            "^\\s*n\\s*(V|5)\\s*[-/ ]?\\s*e\\s*2\\s*$"
+          ]
+        },
+        {
+          "id": "V-3",
+          "libelle": "Niveau V, échelon 3",
+          "categorie": "cadre",
+          "position": "V",
+          "coefficient": 5.3,
+          "alias_dsn": [
+            "\\bniv\\w*\\.?\\s*(V|5)\\b.*\\b[ée]ch\\w*\\.?\\s*3\\b",
+            "^\\s*n\\s*(V|5)\\s*[-/ ]?\\s*e\\s*3\\s*$"
+          ]
+        }
+      ],
+      "source": {
+        "texte": "KALITEXT000046478189",
+        "titre_texte": "Avenant n° 30 du 31 mai 2022 relatif aux classifications",
+        "article": "KALIARTI000046478194",
+        "num": "2"
+      }
+    }
+  ],
+  "regles": [
+    {
+      "id": "minima.2024",
+      "theme": "minima",
+      "effet": {
+        "debut": "2024-12-01",
+        "fin": "2026-10-31",
+        "condition": "1er jour du mois suivant la publication de l'arrêté d'extension (JO du 9 novembre 2024)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000050394790",
+          "titre_texte": "Avenant n° 33 du 19 juin 2024 relatif aux salaires",
+          "article": "KALIARTI000050394795",
+          "num": "2",
+          "extension": "2024-11-09"
+        }
+      ],
+      "parametres": {
+        "unite": "horaire",
+        "valeurs": [
+          {
+            "niveau": "I-1",
+            "montant": 12.0
+          },
+          {
+            "niveau": "I-2",
+            "montant": 12.08
+          },
+          {
+            "niveau": "I-3",
+            "montant": 12.18
+          },
+          {
+            "niveau": "II-1",
+            "montant": 12.28
+          },
+          {
+            "niveau": "II-2",
+            "montant": 12.55
+          },
+          {
+            "niveau": "II-3",
+            "montant": 13.17
+          },
+          {
+            "niveau": "III-1",
+            "montant": 13.32
+          },
+          {
+            "niveau": "III-2",
+            "montant": 13.54
+          },
+          {
+            "niveau": "III-3",
+            "montant": 14.0
+          },
+          {
+            "niveau": "IV-1",
+            "montant": 14.4
+          },
+          {
+            "niveau": "IV-2",
+            "montant": 14.77
+          },
+          {
+            "niveau": "IV-3",
+            "montant": 15.4
+          },
+          {
+            "niveau": "V-1",
+            "montant": 18.43
+          },
+          {
+            "niveau": "V-2",
+            "montant": 21.78
+          },
+          {
+            "niveau": "V-3",
+            "montant": 28.12
+          }
+        ]
+      }
+    },
+    {
+      "id": "minima.2026",
+      "theme": "minima",
+      "effet": {
+        "debut": "2026-11-01",
+        "condition": "1er jour du mois suivant la publication de l'arrêté d'extension du 12 octobre 2026 (JO du 15 octobre 2026)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000055076779",
+          "titre_texte": "Avenant n° 36 du 4 juin 2026 relatif aux salaires",
+          "article": "KALIARTI000055076784",
+          "num": "2",
+          "extension": "2026-10-15"
+        }
+      ],
+      "parametres": {
+        "unite": "horaire",
+        "valeurs": [
+          {
+            "niveau": "I-1",
+            "montant": 12.31
+          },
+          {
+            "niveau": "I-2",
+            "montant": 12.37
+          },
+          {
+            "niveau": "I-3",
+            "montant": 12.47
+          },
+          {
+            "niveau": "II-1",
+            "montant": 12.58
+          },
+          {
+            "niveau": "II-2",
+            "montant": 12.8
+          },
+          {
+            "niveau": "II-3",
+            "montant": 13.43
+          },
+          {
+            "niveau": "III-1",
+            "montant": 13.59
+          },
+          {
+            "niveau": "III-2",
+            "montant": 13.81
+          },
+          {
+            "niveau": "III-3",
+            "montant": 14.28
+          },
+          {
+            "niveau": "IV-1",
+            "montant": 14.69
+          },
+          {
+            "niveau": "IV-2",
+            "montant": 15.07
+          },
+          {
+            "niveau": "IV-3",
+            "montant": 15.71
+          },
+          {
+            "niveau": "V-1",
+            "montant": 18.8
+          },
+          {
+            "niveau": "V-2",
+            "montant": 22.22
+          },
+          {
+            "niveau": "V-3",
+            "montant": 28.68
+          }
+        ]
+      },
+      "notes": [
+        "Niveau IV échelon 1 publié « 14 69 € » dans KALI : lu 14,69 €."
+      ]
+    },
+    {
+      "id": "essai.1997",
+      "theme": "periode_essai",
+      "effet": {
+        "debut": "1997-04-30",
+        "debut_estime": true,
+        "condition": "Texte d'origine de la convention ; date d'effet de l'extension à relever."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000005670044",
+          "titre_texte": "Convention collective nationale des hôtels, cafés, restaurants du 30 avril 1997",
+          "article": "KALIARTI000005826269",
+          "num": "13"
+        }
+      ],
+      "parametres": {
+        "conclu_le": "1997-04-30",
+        "lignes": [
+          {
+            "categories": [
+              "employe"
+            ],
+            "duree": 1,
+            "unite": "mois",
+            "renouvellement": 1
+          },
+          {
+            "niveaux": [
+              "I-1"
+            ],
+            "duree": 1,
+            "unite": "mois",
+            "renouvellement": 0
+          },
+          {
+            "categories": [
+              "agent_maitrise"
+            ],
+            "duree": 2,
+            "unite": "mois",
+            "renouvellement": 2
+          },
+          {
+            "categories": [
+              "cadre"
+            ],
+            "duree": 3,
+            "unite": "mois",
+            "renouvellement": 3
+          }
+        ]
+      },
+      "notes": [
+        "Cadres supérieurs : durée de gré à gré.",
+        "Pas de renouvellement au niveau I échelon 1 (la ligne la plus précise prime)."
+      ]
+    },
+    {
+      "id": "preavis.1997",
+      "theme": "preavis",
+      "effet": {
+        "debut": "1997-04-30",
+        "debut_estime": true,
+        "condition": "Texte d'origine de la convention ; date d'effet de l'extension à relever."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000005670044",
+          "titre_texte": "Convention collective nationale des hôtels, cafés, restaurants du 30 avril 1997",
+          "article": "KALIARTI000005826296",
+          "num": "30"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "motif": "licenciement",
+            "categories": [
+              "employe"
+            ],
+            "duree": 8,
+            "unite": "jours"
+          },
+          {
+            "motif": "licenciement",
+            "categories": [
+              "employe"
+            ],
+            "anciennete_min_annees": 0.5,
+            "duree": 1,
+            "unite": "mois"
+          },
+          {
+            "motif": "licenciement",
+            "categories": [
+              "employe"
+            ],
+            "anciennete_min_annees": 2,
+            "duree": 2,
+            "unite": "mois"
+          },
+          {
+            "motif": "licenciement",
+            "categories": [
+              "agent_maitrise"
+            ],
+            "duree": 15,
+            "unite": "jours"
+          },
+          {
+            "motif": "licenciement",
+            "categories": [
+              "agent_maitrise"
+            ],
+            "anciennete_min_annees": 0.5,
+            "duree": 1,
+            "unite": "mois"
+          },
+          {
+            "motif": "licenciement",
+            "categories": [
+              "agent_maitrise"
+            ],
+            "anciennete_min_annees": 2,
+            "duree": 2,
+            "unite": "mois"
+          },
+          {
+            "motif": "licenciement",
+            "categories": [
+              "cadre"
+            ],
+            "duree": 1,
+            "unite": "mois"
+          },
+          {
+            "motif": "licenciement",
+            "categories": [
+              "cadre"
+            ],
+            "anciennete_min_annees": 0.5,
+            "duree": 3,
+            "unite": "mois"
+          },
+          {
+            "motif": "demission",
+            "categories": [
+              "employe"
+            ],
+            "duree": 8,
+            "unite": "jours"
+          },
+          {
+            "motif": "demission",
+            "categories": [
+              "employe"
+            ],
+            "anciennete_min_annees": 0.5,
+            "duree": 15,
+            "unite": "jours"
+          },
+          {
+            "motif": "demission",
+            "categories": [
+              "employe"
+            ],
+            "anciennete_min_annees": 2,
+            "duree": 1,
+            "unite": "mois"
+          },
+          {
+            "motif": "demission",
+            "categories": [
+              "agent_maitrise"
+            ],
+            "duree": 15,
+            "unite": "jours"
+          },
+          {
+            "motif": "demission",
+            "categories": [
+              "agent_maitrise"
+            ],
+            "anciennete_min_annees": 0.5,
+            "duree": 1,
+            "unite": "mois"
+          },
+          {
+            "motif": "demission",
+            "categories": [
+              "agent_maitrise"
+            ],
+            "anciennete_min_annees": 2,
+            "duree": 2,
+            "unite": "mois"
+          },
+          {
+            "motif": "demission",
+            "categories": [
+              "cadre"
+            ],
+            "duree": 1,
+            "unite": "mois"
+          },
+          {
+            "motif": "demission",
+            "categories": [
+              "cadre"
+            ],
+            "anciennete_min_annees": 0.5,
+            "duree": 3,
+            "unite": "mois"
+          }
+        ]
+      }
+    },
+    {
+      "id": "maladie.non_pro.1997",
+      "theme": "maladie",
+      "effet": {
+        "debut": "1997-04-30",
+        "debut_estime": true,
+        "condition": "Texte d'origine de la convention ; date d'effet de l'extension à relever."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-14",
+      "source": [
+        {
+          "texte": "KALITEXT000005670044",
+          "titre_texte": "Convention collective nationale des hôtels, cafés, restaurants du 30 avril 1997",
+          "article": "KALIARTI000005826295",
+          "num": "29.2"
+        }
+      ],
+      "parametres": {
+        "origine": "non_professionnelle",
+        "carence_jours": 10,
+        "anciennete_min_mois": 36,
+        "deduction_ij": "brutes",
+        "paliers": [
+          {
+            "anciennete_min_annees": 3,
+            "periodes": [
+              {
+                "jours": 30,
+                "taux": 90
+              },
+              {
+                "jours": 30,
+                "taux": 66.66
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 8,
+            "periodes": [
+              {
+                "jours": 40,
+                "taux": 90
+              },
+              {
+                "jours": 40,
+                "taux": 66.66
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 13,
+            "periodes": [
+              {
+                "jours": 50,
+                "taux": 90
+              },
+              {
+                "jours": 50,
+                "taux": 66.66
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 18,
+            "periodes": [
+              {
+                "jours": 60,
+                "taux": 90
+              },
+              {
+                "jours": 60,
+                "taux": 66.66
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 23,
+            "periodes": [
+              {
+                "jours": 70,
+                "taux": 90
+              },
+              {
+                "jours": 70,
+                "taux": 66.66
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 28,
+            "periodes": [
+              {
+                "jours": 80,
+                "taux": 90
+              },
+              {
+                "jours": 80,
+                "taux": 66.66
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 33,
+            "periodes": [
+              {
+                "jours": 90,
+                "taux": 90
+              },
+              {
+                "jours": 90,
+                "taux": 66.66
+              }
+            ]
+          }
+        ],
+        "assiette": "brut",
+        "plafond_net": true,
+        "salaire_reference": "rémunération de l'horaire pratiqué pendant l'absence dans l'entreprise ; rémunération variable : salaire « significatif » (période de paie précédente ou moyenne sur une période plus longue, le trimestre par exemple)",
+        "decompte": "12 mois précédant chaque arrêt",
+        "citations": [
+          {
+            "sujet": "assiette",
+            "extrait": "les salariés perçoivent 90 % de leur rémunération brute, puis les 30 jours suivants, ils perçoivent les 2/3 (66,66 %) de cette rémunération",
+            "num": "29.2 (3)",
+            "article": "KALIARTI000005826295"
+          },
+          {
+            "sujet": "plafond",
+            "extrait": "ces garanties ne doivent pas conduire à verser à l'intéressé un montant supérieur à la rémunération nette qu'il aurait effectivement perçue s'il avait continué à travailler",
+            "num": "29.2 (7)",
+            "article": "KALIARTI000005826295"
+          },
+          {
+            "sujet": "reference",
+            "extrait": "La rémunération qui doit être prise en considération […] est celle qui correspond à l'horaire pratiqué pendant l'absence de l'intéressé dans l'entreprise.",
+            "num": "29.2 (4)",
+            "article": "KALIARTI000005826295"
+          },
+          {
+            "sujet": "reference",
+            "extrait": "soit celui de la période de paie précédant cette absence, soit un salaire moyen perçu au cours d'une période plus longue, le trimestre par exemple",
+            "num": "29.2 (5)",
+            "article": "KALIARTI000005826295"
+          },
+          {
+            "sujet": "decompte",
+            "extrait": "Lors de chaque arrêt de travail, il est tenu compte des indemnités déjà perçues par le salarié durant les 12 mois précédents.",
+            "num": "29.2 (6)",
+            "article": "KALIARTI000005826295"
+          }
+        ]
+      },
+      "notes": [
+        "Indemnisation à partir du 11e jour d'absence (maladie, accident de trajet ou de droit commun).",
+        "Chaque période augmente de 10 jours par période entière de 5 ans d'ancienneté au-delà de 3 ans, plafonnée à 90 jours.",
+        "Le maintien légal (L1226-1 : 1 an d'ancienneté, 7 jours de carence) est plus favorable dans de nombreux cas : retenir le plus favorable."
+      ]
+    },
+    {
+      "id": "maladie.pro.1997",
+      "theme": "maladie",
+      "effet": {
+        "debut": "1997-04-30",
+        "debut_estime": true,
+        "condition": "Texte d'origine de la convention ; date d'effet de l'extension à relever."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-14",
+      "source": [
+        {
+          "texte": "KALITEXT000005670044",
+          "titre_texte": "Convention collective nationale des hôtels, cafés, restaurants du 30 avril 1997",
+          "article": "KALIARTI000005826295",
+          "num": "29.2"
+        }
+      ],
+      "parametres": {
+        "origine": "professionnelle",
+        "carence_jours": 0,
+        "anciennete_min_mois": 36,
+        "deduction_ij": "brutes",
+        "paliers": [
+          {
+            "anciennete_min_annees": 3,
+            "periodes": [
+              {
+                "jours": 30,
+                "taux": 90
+              },
+              {
+                "jours": 30,
+                "taux": 66.66
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 8,
+            "periodes": [
+              {
+                "jours": 40,
+                "taux": 90
+              },
+              {
+                "jours": 40,
+                "taux": 66.66
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 13,
+            "periodes": [
+              {
+                "jours": 50,
+                "taux": 90
+              },
+              {
+                "jours": 50,
+                "taux": 66.66
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 18,
+            "periodes": [
+              {
+                "jours": 60,
+                "taux": 90
+              },
+              {
+                "jours": 60,
+                "taux": 66.66
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 23,
+            "periodes": [
+              {
+                "jours": 70,
+                "taux": 90
+              },
+              {
+                "jours": 70,
+                "taux": 66.66
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 28,
+            "periodes": [
+              {
+                "jours": 80,
+                "taux": 90
+              },
+              {
+                "jours": 80,
+                "taux": 66.66
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 33,
+            "periodes": [
+              {
+                "jours": 90,
+                "taux": 90
+              },
+              {
+                "jours": 90,
+                "taux": 66.66
+              }
+            ]
+          }
+        ],
+        "assiette": "brut",
+        "plafond_net": true,
+        "salaire_reference": "rémunération de l'horaire pratiqué pendant l'absence dans l'entreprise ; rémunération variable : salaire « significatif » (période de paie précédente ou moyenne sur une période plus longue, le trimestre par exemple)",
+        "decompte": "12 mois précédant chaque arrêt",
+        "citations": [
+          {
+            "sujet": "assiette",
+            "extrait": "les salariés perçoivent 90 % de leur rémunération brute, puis les 30 jours suivants, ils perçoivent les 2/3 (66,66 %) de cette rémunération",
+            "num": "29.2 (3)",
+            "article": "KALIARTI000005826295"
+          },
+          {
+            "sujet": "plafond",
+            "extrait": "ces garanties ne doivent pas conduire à verser à l'intéressé un montant supérieur à la rémunération nette qu'il aurait effectivement perçue s'il avait continué à travailler",
+            "num": "29.2 (7)",
+            "article": "KALIARTI000005826295"
+          },
+          {
+            "sujet": "reference",
+            "extrait": "La rémunération qui doit être prise en considération […] est celle qui correspond à l'horaire pratiqué pendant l'absence de l'intéressé dans l'entreprise.",
+            "num": "29.2 (4)",
+            "article": "KALIARTI000005826295"
+          },
+          {
+            "sujet": "reference",
+            "extrait": "soit celui de la période de paie précédant cette absence, soit un salaire moyen perçu au cours d'une période plus longue, le trimestre par exemple",
+            "num": "29.2 (5)",
+            "article": "KALIARTI000005826295"
+          },
+          {
+            "sujet": "decompte",
+            "extrait": "Lors de chaque arrêt de travail, il est tenu compte des indemnités déjà perçues par le salarié durant les 12 mois précédents.",
+            "num": "29.2 (6)",
+            "article": "KALIARTI000005826295"
+          }
+        ]
+      },
+      "notes": [
+        "Accident du travail (hors trajet) ou maladie professionnelle : indemnisation dès le 1er jour.",
+        "Condition de 3 ans d'ancienneté selon le texte ; le légal (1 an) peut être plus favorable."
+      ]
+    },
+    {
+      "id": "majorations.2007",
+      "theme": "majorations",
+      "effet": {
+        "debut": "2007-02-05",
+        "debut_estime": true,
+        "condition": "1er jour du mois suivant l'arrêté d'extension de l'avenant n° 2 ; date à relever."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000005670080",
+          "titre_texte": "Avenant n° 2 du 5 février 2007 relatif à l'aménagement du temps de travail",
+          "article": "KALIARTI000005826386",
+          "num": "4"
+        },
+        {
+          "texte": "KALITEXT000005670080",
+          "titre_texte": "Avenant n° 2 du 5 février 2007 relatif à l'aménagement du temps de travail",
+          "article": "KALIARTI000005826395",
+          "num": "12"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "heures_supplementaires",
+            "de_heure": 36,
+            "a_heure": 39,
+            "taux": 10,
+            "unite": "pourcent"
+          },
+          {
+            "type": "heures_supplementaires",
+            "de_heure": 40,
+            "a_heure": 43,
+            "taux": 20,
+            "unite": "pourcent"
+          },
+          {
+            "type": "heures_supplementaires",
+            "de_heure": 44,
+            "taux": 50,
+            "unite": "pourcent"
+          },
+          {
+            "type": "nuit",
+            "libelle": "Travailleur de nuit (22 h – 7 h) : 1 % de repos par heure de nuit, au moins 2 jours par an à temps plein",
+            "taux": 1,
+            "unite": "repos_pourcent"
+          }
+        ]
+      },
+      "notes": [
+        "Pas de majoration conventionnelle du dimanche."
+      ]
+    },
+    {
+      "id": "absences.1997",
+      "theme": "absences",
+      "effet": {
+        "debut": "1997-12-06",
+        "debut_estime": true,
+        "condition": "Convention collective étendue (arrêté du 3 décembre 1997)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000005670044",
+          "titre_texte": "Convention collective nationale des hôtels, cafés, restaurants du 30 avril 1997",
+          "article": "KALIARTI000005826287",
+          "num": "25.1"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "evenement": "mariage_pacs",
+            "libelle": "Mariage du salarié",
+            "jours": 4,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "naissance",
+            "libelle": "Naissance",
+            "jours": 3,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "adoption",
+            "libelle": "Arrivée d'un enfant en vue d'adoption",
+            "jours": 3,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_conjoint",
+            "libelle": "Décès du conjoint",
+            "jours": 2,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_enfant",
+            "libelle": "Décès d'un enfant",
+            "jours": 2,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "mariage_enfant",
+            "libelle": "Mariage d'un enfant",
+            "jours": 1,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_parent",
+            "libelle": "Décès du père ou de la mère",
+            "jours": 1,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_grand_parent",
+            "libelle": "Décès d'un grand-parent",
+            "jours": 1,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_beau_parent",
+            "libelle": "Décès du beau-père ou de la belle-mère",
+            "jours": 1,
+            "unite": "ouvrables",
+            "anciennete_min_mois": 3
+          },
+          {
+            "evenement": "deces_frere_soeur",
+            "libelle": "Décès d'un frère ou d'une sœur",
+            "jours": 1,
+            "unite": "ouvrables",
+            "anciennete_min_mois": 3
+          }
+        ]
+      },
+      "notes": [
+        "Plusieurs durées conventionnelles (décès du conjoint, d'un enfant, des parents, beaux-parents, frères et sœurs) sont inférieures au minimum légal actuel : ce sont les durées légales qui s'appliquent.",
+        "Déplacement de plus de 500 km aller-retour : un jour supplémentaire peut être accordé (fin de l'article 25.1).",
+        "Événement pendant les congés payés : aucun congé compensateur."
+      ]
+    },
+    {
+      "id": "conges.2004",
+      "theme": "conges",
+      "effet": {
+        "debut": "2005-01-01",
+        "debut_estime": true,
+        "condition": "Avenant n° 1 étendu par arrêté du 30 décembre 2004 ; à partir de la première période de référence suivant l'extension."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000005670064",
+          "titre_texte": "Avenant n° 1 du 13 juillet 2004 relatif à la durée et à l'aménagement du temps de travail, aux congés payés, au travail de nuit et à la prévoyance",
+          "article": "KALIARTI000005826353",
+          "num": "11"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "autre",
+            "libelle": "Congés payés conventionnels",
+            "jours": 6,
+            "unite": "ouvrables",
+            "condition": "0,5 jour ouvrable par mois de travail effectif (soit 5 jours ouvrés par an), en plus des 30 jours légaux"
+          }
+        ]
+      },
+      "notes": [
+        "Période de référence du 1er juin au 31 mai ; prise entre le 1er mai et le 30 avril suivant ; pas de jours de fractionnement sur ces jours ; jours non pris payés en fin de période.",
+        "Facultatif pour les salariés qui ont déjà des jours de même nature (RTT, congés supplémentaires) par décision de l'employeur ou accord."
+      ]
+    },
+    {
+      "id": "feries.2010",
+      "theme": "feries",
+      "effet": {
+        "debut": "2010-02-25",
+        "condition": "Avenant n° 6 étendu (arrêté publié le 24 février 2010)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000022070654",
+          "titre_texte": "Avenant n° 6 du 15 décembre 2009 portant modification des avenants n° 2 et n° 5",
+          "article": "KALIARTI000022070668",
+          "num": "6",
+          "extension": "2010-02-24"
+        },
+        {
+          "texte": "KALITEXT000005670080",
+          "titre_texte": "Avenant n° 2 du 5 février 2007 relatif à l'aménagement du temps de travail",
+          "article": "KALIARTI000005826394",
+          "num": "11"
+        },
+        {
+          "texte": "KALITEXT000005670044",
+          "titre_texte": "Convention collective nationale des hôtels, cafés, restaurants du 30 avril 1997",
+          "article": "KALIARTI000005826290",
+          "num": "26.1"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "chomes",
+            "libelle": "1er mai",
+            "valeur": "Chômé et payé ; s'il est travaillé, indemnité égale au salaire de la journée (salariés au fixe)"
+          },
+          {
+            "type": "garantis",
+            "libelle": "Jours fériés autres que le 1er mai",
+            "jours": 10,
+            "anciennete_min_mois": 12,
+            "valeur": "dont 6 garantis : chômés et payés, ou compensés en temps, ou indemnisés, même s'ils tombent un jour de repos"
+          },
+          {
+            "type": "autre",
+            "libelle": "4 autres jours fériés",
+            "valeur": "Chômés sans perte de salaire ; si la présence est nécessaire, 1 jour de compensation ; rien s'ils tombent un jour de repos"
+          }
+        ]
+      },
+      "notes": [
+        "Condition : 1 an d'ancienneté dans l'établissement ou l'entreprise. Saisonniers : au prorata de la durée du contrat (arrondi à l'entier supérieur).",
+        "Les 6 jours garantis non pris dans l'année doivent l'être dans les 6 mois suivants."
+      ]
+    },
+    {
+      "id": "avantages.2004",
+      "theme": "avantages",
+      "effet": {
+        "debut": "2005-01-01",
+        "debut_estime": true,
+        "condition": "Avenant n° 1 étendu par arrêté du 30 décembre 2004 (1er jour du mois suivant l'extension pour l'article 17)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000005670064",
+          "titre_texte": "Avenant n° 1 du 13 juillet 2004 relatif à la durée et à l'aménagement du temps de travail, aux congés payés, au travail de nuit et à la prévoyance",
+          "article": "KALIARTI000005826359",
+          "num": "17"
+        },
+        {
+          "texte": "KALITEXT000005670064",
+          "titre_texte": "Avenant n° 1 du 13 juillet 2004 relatif à la durée et à l'aménagement du temps de travail, aux congés payés, au travail de nuit et à la prévoyance",
+          "article": "KALIARTI000005826347",
+          "num": "7"
+        },
+        {
+          "texte": "KALITEXT000005670080",
+          "titre_texte": "Avenant n° 2 du 5 février 2007 relatif à l'aménagement du temps de travail",
+          "article": "KALIARTI000005826389",
+          "num": "7"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "repas",
+            "libelle": "Repas pris sur place",
+            "valeur": "Contribution du salarié limitée à l'avantage en nature réglementaire : 1 minimum garanti par repas (4,39 € depuis le 1er décembre 2026)",
+            "condition": "Établissement préparant des denrées alimentaires"
+          },
+          {
+            "type": "repas",
+            "libelle": "Pas de déduction de la moitié de l'avantage nourriture",
+            "valeur": "Les déductions des articles D. 141-6 et D. 141-8 anciens (D. 3231-13) ne sont plus pratiquées"
+          },
+          {
+            "type": "habillage",
+            "libelle": "Temps d'habillage et de déshabillage",
+            "valeur": "Contrepartie fixée par l'entreprise (repos ou argent) ; à défaut, 1 jour de repos par an",
+            "condition": "Tenue imposée et habillage sur le lieu de travail ; prorata avant 1 an d'ancienneté"
+          }
+        ]
+      },
+      "notes": [
+        "Valeur du minimum garanti : onglet « Code du travail », rubrique Avantages en nature."
+      ]
+    },
+    {
+      "id": "temps.2007",
+      "theme": "temps_travail",
+      "effet": {
+        "debut": "2007-02-05",
+        "debut_estime": true,
+        "condition": "Avenant n° 2 du 5 février 2007, étendu."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000005670080",
+          "titre_texte": "Avenant n° 2 du 5 février 2007 relatif à l'aménagement du temps de travail",
+          "article": "KALIARTI000005826396",
+          "num": "13"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "temps_partiel_min",
+            "libelle": "Durée minimale du temps partiel",
+            "heures": 24,
+            "valeur": "24 h par semaine ou équivalent mensuel",
+            "condition": "Contrepartie des coupures de plus de 2 heures"
+          },
+          {
+            "type": "complementaires_limite",
+            "libelle": "Plafond des heures complémentaires",
+            "valeur": "1/3 de la durée prévue au contrat (semaine ou mois)"
+          },
+          {
+            "type": "complementaires_taux",
+            "libelle": "Majoration jusqu'à 1/10 du contrat",
+            "taux": 5
+          },
+          {
+            "type": "complementaires_taux",
+            "libelle": "Majoration au-delà de 1/10 du contrat",
+            "taux": 25
+          },
+          {
+            "type": "coupure",
+            "libelle": "Coupure",
+            "valeur": "Une seule par jour (hors repas), 5 heures au plus ; si plus de 2 heures : séquences de 3 heures consécutives minimum (à défaut d'accord d'entreprise)"
+          },
+          {
+            "type": "autre",
+            "libelle": "Modification des horaires",
+            "valeur": "Délai de prévenance de 7 jours (3 jours ouvrés en cas de circonstance exceptionnelle, avec repos de 10 % des heures par jour de retard)"
+          },
+          {
+            "type": "contingent_hs",
+            "libelle": "Contingent d'heures supplémentaires",
+            "heures": 360,
+            "valeur": "360 h par an (établissements permanents), hors heures compensées en repos"
+          }
+        ]
+      },
+      "notes": [
+        "Majoration de 5 % jusqu'au dixième : depuis 2014, la loi impose au moins 10 % (art. L3123-21) ; le taux légal de 10 % s'applique.",
+        "Contingent : article 5.3 de l'avenant n° 2 (lecture à confirmer pour les établissements saisonniers)."
+      ]
+    },
+    {
+      "id": "nuit.2007",
+      "theme": "nuit",
+      "effet": {
+        "debut": "2007-02-05",
+        "debut_estime": true,
+        "condition": "Avenant n° 2 du 5 février 2007, étendu."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000005670080",
+          "titre_texte": "Avenant n° 2 du 5 février 2007 relatif à l'aménagement du temps de travail",
+          "article": "KALIARTI000005826395",
+          "num": "12"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "plage",
+            "libelle": "Travail de nuit",
+            "valeur": "De 22 h à 7 h"
+          },
+          {
+            "type": "travailleur_nuit",
+            "libelle": "Travailleur de nuit",
+            "valeur": "3 heures au moins 2 fois par semaine, ou 280 heures par an (70 heures par trimestre pour les saisonniers)"
+          },
+          {
+            "type": "contrepartie_repos",
+            "libelle": "Repos compensateur",
+            "taux": 1,
+            "valeur": "1 % de repos par heure de nuit (calcul trimestriel) ; forfait de 2 jours par an pour un temps plein présent toute l'année"
+          },
+          {
+            "type": "pause",
+            "libelle": "Pause",
+            "valeur": "20 minutes pour un poste de nuit de 6 heures ou plus"
+          },
+          {
+            "type": "duree_max",
+            "libelle": "Durée moyenne",
+            "heures": 44,
+            "valeur": "44 h en moyenne sur 12 semaines"
+          }
+        ]
+      }
+    }
+  ],
+  "sans_disposition": {
+    "anciennete": "Pas de prime d'ancienneté conventionnelle.",
+    "primes": "Aucune prime conventionnelle relevée dans le texte de base (les avantages en nature nourriture relèvent d'une autre logique).",
+    "anciennete_absences": "Code du travail : HCR : aucune règle propre (art. 29 et avenants lus). (Relu sur Légifrance le 24/11/2026.)"
+  },
+  "notes": [
+    "Hors champ : chaînes de restauration rapide (NAF 56.10B, au moins 3 établissements sous la même enseigne), qui relèvent de l'IDCC 1501."
+  ]
+}

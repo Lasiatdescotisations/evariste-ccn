@@ -1,0 +1,1324 @@
+{
+  "idcc": "1483",
+  "titre": "Convention collective nationale du commerce de détail de l'habillement et des articles textiles du 25 novembre 1987",
+  "titre_court": "Habillement et textiles (détail)",
+  "mots_cles": [
+    "habillement",
+    "textile",
+    "prêt-à-porter",
+    "vêtements",
+    "boutique",
+    "magasin de vêtements",
+    "mode",
+    "lingerie"
+  ],
+  "kali": {
+    "cont": "KALICONT000005635594",
+    "kali_data": "3.539.0"
+  },
+  "classifications": [
+    {
+      "id": "cat",
+      "libelle": "Catégories employés 1 à 8, agents de maîtrise A1, A2, B, cadres C, D (annexe II)",
+      "categorie": "tous",
+      "niveaux": [
+        {
+          "id": "e1",
+          "libelle": "Employé, catégorie 1",
+          "categorie": "employe",
+          "coefficient": 1,
+          "alias_dsn": [
+            "\\bemploy\\w*.*\\bcat\\w*\\.?\\s*1\\b",
+            "^\\s*1\\s*$"
+          ]
+        },
+        {
+          "id": "e2",
+          "libelle": "Employé, catégorie 2",
+          "categorie": "employe",
+          "coefficient": 2,
+          "alias_dsn": [
+            "\\bemploy\\w*.*\\bcat\\w*\\.?\\s*2\\b",
+            "^\\s*2\\s*$"
+          ]
+        },
+        {
+          "id": "e3",
+          "libelle": "Employé, catégorie 3",
+          "categorie": "employe",
+          "coefficient": 3,
+          "alias_dsn": [
+            "\\bemploy\\w*.*\\bcat\\w*\\.?\\s*3\\b",
+            "^\\s*3\\s*$"
+          ]
+        },
+        {
+          "id": "e4",
+          "libelle": "Employé, catégorie 4",
+          "categorie": "employe",
+          "coefficient": 4,
+          "alias_dsn": [
+            "\\bemploy\\w*.*\\bcat\\w*\\.?\\s*4\\b",
+            "^\\s*4\\s*$"
+          ]
+        },
+        {
+          "id": "e5",
+          "libelle": "Employé, catégorie 5",
+          "categorie": "employe",
+          "coefficient": 5,
+          "alias_dsn": [
+            "\\bemploy\\w*.*\\bcat\\w*\\.?\\s*5\\b",
+            "^\\s*5\\s*$"
+          ]
+        },
+        {
+          "id": "e6",
+          "libelle": "Employé, catégorie 6",
+          "categorie": "employe",
+          "coefficient": 6,
+          "alias_dsn": [
+            "\\bemploy\\w*.*\\bcat\\w*\\.?\\s*6\\b",
+            "^\\s*6\\s*$"
+          ]
+        },
+        {
+          "id": "e7",
+          "libelle": "Employé, catégorie 7",
+          "categorie": "employe",
+          "coefficient": 7,
+          "alias_dsn": [
+            "\\bemploy\\w*.*\\bcat\\w*\\.?\\s*7\\b",
+            "^\\s*7\\s*$"
+          ]
+        },
+        {
+          "id": "e8",
+          "libelle": "Employé, catégorie 8",
+          "categorie": "employe",
+          "coefficient": 8,
+          "alias_dsn": [
+            "\\bemploy\\w*.*\\bcat\\w*\\.?\\s*8\\b",
+            "^\\s*8\\s*$"
+          ]
+        },
+        {
+          "id": "a1",
+          "libelle": "Agent de maîtrise, catégorie A1",
+          "categorie": "agent_maitrise",
+          "coefficient": 9,
+          "alias_dsn": [
+            "\\bcat\\w*\\.?\\s*A1\\b",
+            "^\\s*A1\\s*$"
+          ]
+        },
+        {
+          "id": "a2",
+          "libelle": "Agent de maîtrise, catégorie A2",
+          "categorie": "agent_maitrise",
+          "coefficient": 10,
+          "alias_dsn": [
+            "\\bcat\\w*\\.?\\s*A2\\b",
+            "^\\s*A2\\s*$"
+          ]
+        },
+        {
+          "id": "b",
+          "libelle": "Agent de maîtrise, catégorie B",
+          "categorie": "agent_maitrise",
+          "coefficient": 11,
+          "alias_dsn": [
+            "\\bcat\\w*\\.?\\s*B\\b",
+            "^\\s*B\\s*$"
+          ]
+        },
+        {
+          "id": "c",
+          "libelle": "Cadre, catégorie C",
+          "categorie": "cadre",
+          "coefficient": 12,
+          "alias_dsn": [
+            "\\bcat\\w*\\.?\\s*C\\b",
+            "^\\s*C\\s*$"
+          ]
+        },
+        {
+          "id": "d",
+          "libelle": "Cadre, catégorie D",
+          "categorie": "cadre",
+          "coefficient": 13,
+          "alias_dsn": [
+            "\\bcat\\w*\\.?\\s*D\\b",
+            "^\\s*D\\s*$"
+          ]
+        }
+      ]
+    }
+  ],
+  "regles": [
+    {
+      "id": "minima.2024",
+      "theme": "minima",
+      "effet": {
+        "debut": "2024-03-01",
+        "fin": "2026-03-31",
+        "condition": "1er jour du mois civil suivant la publication de l'arrêté d'extension (JO du 7 février 2024)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000048953926",
+          "titre_texte": "Avenant n° 28 du 23 novembre 2023 relatif aux rémunérations minima garanties",
+          "article": "KALIARTI000048953929",
+          "num": "1er",
+          "extension": "2024-02-07"
+        }
+      ],
+      "parametres": {
+        "unite": "mensuel",
+        "assiette": "Salaire minimum hiérarchique = rémunération minimale + prime d'ancienneté (employés et A1/A2) ; pour B, C et D, minima majorés selon l'ancienneté (voir notes).",
+        "valeurs": [
+          {
+            "niveau": "e1",
+            "montant": 1790
+          },
+          {
+            "niveau": "e2",
+            "montant": 1795
+          },
+          {
+            "niveau": "e3",
+            "montant": 1805
+          },
+          {
+            "niveau": "e4",
+            "montant": 1819
+          },
+          {
+            "niveau": "e5",
+            "montant": 1841
+          },
+          {
+            "niveau": "e6",
+            "montant": 1877
+          },
+          {
+            "niveau": "e7",
+            "montant": 1936
+          },
+          {
+            "niveau": "e8",
+            "montant": 2006
+          },
+          {
+            "niveau": "a1",
+            "montant": 2121
+          },
+          {
+            "niveau": "a2",
+            "montant": 2225
+          },
+          {
+            "niveau": "b",
+            "montant": 2542
+          },
+          {
+            "niveau": "c",
+            "montant": 3864
+          },
+          {
+            "niveau": "d",
+            "montant": 4023
+          }
+        ]
+      }
+    },
+    {
+      "id": "minima.2026",
+      "theme": "minima",
+      "effet": {
+        "debut": "2026-04-01",
+        "condition": "1er jour du mois civil suivant la publication de l'arrêté d'extension (JO du 19 mars 2026)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000053914115",
+          "titre_texte": "Avenant n° 29 du 16 décembre 2025 relatif aux salaires minima et à la prime d'ancienneté",
+          "article": "KALIARTI000053914118",
+          "num": "1er",
+          "extension": "2026-03-19"
+        }
+      ],
+      "parametres": {
+        "unite": "mensuel",
+        "assiette": "Salaire minimum hiérarchique = rémunération minimale + prime d'ancienneté (employés et A1/A2) ; pour B, C et D, minima majorés selon l'ancienneté (voir notes).",
+        "valeurs": [
+          {
+            "niveau": "e1",
+            "montant": 1828
+          },
+          {
+            "niveau": "e2",
+            "montant": 1833
+          },
+          {
+            "niveau": "e3",
+            "montant": 1843
+          },
+          {
+            "niveau": "e4",
+            "montant": 1857
+          },
+          {
+            "niveau": "e5",
+            "montant": 1878
+          },
+          {
+            "niveau": "e6",
+            "montant": 1915
+          },
+          {
+            "niveau": "e7",
+            "montant": 1974
+          },
+          {
+            "niveau": "e8",
+            "montant": 2043
+          },
+          {
+            "niveau": "a1",
+            "montant": 2158
+          },
+          {
+            "niveau": "a2",
+            "montant": 2262
+          },
+          {
+            "niveau": "b",
+            "montant": 2579
+          },
+          {
+            "niveau": "c",
+            "montant": 4005
+          },
+          {
+            "niveau": "d",
+            "montant": 4164
+          }
+        ]
+      },
+      "notes": [
+        "B, C, D avec ancienneté (3, 6, 9, 12, 15, 18 ans) : B 2 629 à 2 704 € ; C 4 055 à 4 130 € ; D 4 214 à 4 289 € (+15 € par palier de 3 ans)."
+      ]
+    },
+    {
+      "id": "anciennete.e12.2026",
+      "theme": "anciennete",
+      "effet": {
+        "debut": "2026-04-01",
+        "condition": "1er jour du mois civil suivant la publication de l'arrêté d'extension (JO du 19 mars 2026)."
+      },
+      "champ": {
+        "niveaux": [
+          "e1",
+          "e2"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000053914115",
+          "titre_texte": "Avenant n° 29 du 16 décembre 2025 relatif aux salaires minima et à la prime d'ancienneté",
+          "article": "KALIARTI000053914120",
+          "num": "2",
+          "extension": "2026-03-19"
+        }
+      ],
+      "parametres": {
+        "base": "montant_fixe",
+        "paliers": [
+          {
+            "annees": 3,
+            "taux": 34
+          },
+          {
+            "annees": 6,
+            "taux": 49
+          },
+          {
+            "annees": 9,
+            "taux": 64
+          },
+          {
+            "annees": 12,
+            "taux": 79
+          },
+          {
+            "annees": 15,
+            "taux": 94
+          },
+          {
+            "annees": 18,
+            "taux": 109
+          }
+        ],
+        "incluse_dans_minimum": true
+      },
+      "notes": [
+        "Employés catégories 1 et 2. Montants mensuels pour 151,67 h, proratisés à temps partiel."
+      ]
+    },
+    {
+      "id": "anciennete.e34.2026",
+      "theme": "anciennete",
+      "effet": {
+        "debut": "2026-04-01",
+        "condition": "1er jour du mois civil suivant la publication de l'arrêté d'extension (JO du 19 mars 2026)."
+      },
+      "champ": {
+        "niveaux": [
+          "e3",
+          "e4"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000053914115",
+          "titre_texte": "Avenant n° 29 du 16 décembre 2025 relatif aux salaires minima et à la prime d'ancienneté",
+          "article": "KALIARTI000053914120",
+          "num": "2",
+          "extension": "2026-03-19"
+        }
+      ],
+      "parametres": {
+        "base": "montant_fixe",
+        "paliers": [
+          {
+            "annees": 3,
+            "taux": 35
+          },
+          {
+            "annees": 6,
+            "taux": 50
+          },
+          {
+            "annees": 9,
+            "taux": 65
+          },
+          {
+            "annees": 12,
+            "taux": 80
+          },
+          {
+            "annees": 15,
+            "taux": 95
+          },
+          {
+            "annees": 18,
+            "taux": 110
+          }
+        ],
+        "incluse_dans_minimum": true
+      },
+      "notes": [
+        "Employés catégories 3 et 4. Montants mensuels pour 151,67 h, proratisés à temps partiel."
+      ]
+    },
+    {
+      "id": "anciennete.e56.2026",
+      "theme": "anciennete",
+      "effet": {
+        "debut": "2026-04-01",
+        "condition": "1er jour du mois civil suivant la publication de l'arrêté d'extension (JO du 19 mars 2026)."
+      },
+      "champ": {
+        "niveaux": [
+          "e5",
+          "e6"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000053914115",
+          "titre_texte": "Avenant n° 29 du 16 décembre 2025 relatif aux salaires minima et à la prime d'ancienneté",
+          "article": "KALIARTI000053914120",
+          "num": "2",
+          "extension": "2026-03-19"
+        }
+      ],
+      "parametres": {
+        "base": "montant_fixe",
+        "paliers": [
+          {
+            "annees": 3,
+            "taux": 36
+          },
+          {
+            "annees": 6,
+            "taux": 51
+          },
+          {
+            "annees": 9,
+            "taux": 66
+          },
+          {
+            "annees": 12,
+            "taux": 81
+          },
+          {
+            "annees": 15,
+            "taux": 96
+          },
+          {
+            "annees": 18,
+            "taux": 111
+          }
+        ],
+        "incluse_dans_minimum": true
+      },
+      "notes": [
+        "Employés catégories 5 et 6. Montants mensuels pour 151,67 h, proratisés à temps partiel."
+      ]
+    },
+    {
+      "id": "anciennete.e78.2026",
+      "theme": "anciennete",
+      "effet": {
+        "debut": "2026-04-01",
+        "condition": "1er jour du mois civil suivant la publication de l'arrêté d'extension (JO du 19 mars 2026)."
+      },
+      "champ": {
+        "niveaux": [
+          "e7",
+          "e8"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000053914115",
+          "titre_texte": "Avenant n° 29 du 16 décembre 2025 relatif aux salaires minima et à la prime d'ancienneté",
+          "article": "KALIARTI000053914120",
+          "num": "2",
+          "extension": "2026-03-19"
+        }
+      ],
+      "parametres": {
+        "base": "montant_fixe",
+        "paliers": [
+          {
+            "annees": 3,
+            "taux": 37
+          },
+          {
+            "annees": 6,
+            "taux": 52
+          },
+          {
+            "annees": 9,
+            "taux": 67
+          },
+          {
+            "annees": 12,
+            "taux": 82
+          },
+          {
+            "annees": 15,
+            "taux": 97
+          },
+          {
+            "annees": 18,
+            "taux": 112
+          }
+        ],
+        "incluse_dans_minimum": true
+      },
+      "notes": [
+        "Employés catégories 7 et 8. Montants mensuels pour 151,67 h, proratisés à temps partiel."
+      ]
+    },
+    {
+      "id": "anciennete.a.2026",
+      "theme": "anciennete",
+      "effet": {
+        "debut": "2026-04-01",
+        "condition": "1er jour du mois civil suivant la publication de l'arrêté d'extension (JO du 19 mars 2026)."
+      },
+      "champ": {
+        "niveaux": [
+          "a1",
+          "a2"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000053914115",
+          "titre_texte": "Avenant n° 29 du 16 décembre 2025 relatif aux salaires minima et à la prime d'ancienneté",
+          "article": "KALIARTI000053914120",
+          "num": "2",
+          "extension": "2026-03-19"
+        }
+      ],
+      "parametres": {
+        "base": "montant_fixe",
+        "paliers": [
+          {
+            "annees": 3,
+            "taux": 40
+          },
+          {
+            "annees": 6,
+            "taux": 55
+          },
+          {
+            "annees": 9,
+            "taux": 70
+          },
+          {
+            "annees": 12,
+            "taux": 85
+          },
+          {
+            "annees": 15,
+            "taux": 100
+          },
+          {
+            "annees": 18,
+            "taux": 115
+          }
+        ],
+        "incluse_dans_minimum": true
+      },
+      "notes": [
+        "Agents de maîtrise A1 et A2. Montants mensuels pour 151,67 h, proratisés à temps partiel."
+      ]
+    },
+    {
+      "id": "essai.2010",
+      "theme": "periode_essai",
+      "effet": {
+        "debut": "2010-04-28",
+        "condition": "Article révisé (avenant du 15 septembre 2009), étendu (JO du 27 avril 2010)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000005675211",
+          "titre_texte": "Convention collective nationale du commerce de détail de l'habillement et des articles textiles du 25 novembre 1987",
+          "article": "KALIARTI000005840259",
+          "num": "13",
+          "extension": "2010-04-27"
+        },
+        {
+          "texte": "KALITEXT000005675211",
+          "titre_texte": "Convention collective nationale du commerce de détail de l'habillement et des articles textiles du 25 novembre 1987",
+          "article": "KALIARTI000005840295",
+          "num": "3 (encadrement)",
+          "extension": "2010-04-27"
+        }
+      ],
+      "parametres": {
+        "conclu_le": "2009-09-15",
+        "lignes": [
+          {
+            "categories": [
+              "employe"
+            ],
+            "duree": 2,
+            "unite": "mois",
+            "renouvellement": 0
+          },
+          {
+            "categories": [
+              "agent_maitrise"
+            ],
+            "duree": 3,
+            "unite": "mois",
+            "renouvellement": 2
+          },
+          {
+            "categories": [
+              "cadre"
+            ],
+            "duree": 4,
+            "unite": "mois",
+            "renouvellement": 2
+          }
+        ]
+      }
+    },
+    {
+      "id": "preavis.1987",
+      "theme": "preavis",
+      "effet": {
+        "debut": "1987-11-25",
+        "debut_estime": true,
+        "condition": "Texte de base (date d'extension à relever)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000005675211",
+          "titre_texte": "Convention collective nationale du commerce de détail de l'habillement et des articles textiles du 25 novembre 1987",
+          "article": "KALIARTI000005840260",
+          "num": "14"
+        },
+        {
+          "texte": "KALITEXT000005675211",
+          "titre_texte": "Convention collective nationale du commerce de détail de l'habillement et des articles textiles du 25 novembre 1987",
+          "article": "KALIARTI000005840261",
+          "num": "15"
+        },
+        {
+          "texte": "KALITEXT000005675211",
+          "titre_texte": "Convention collective nationale du commerce de détail de l'habillement et des articles textiles du 25 novembre 1987",
+          "article": "KALIARTI000005840302",
+          "num": "9 (encadrement)"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "motif": "tous",
+            "categories": [
+              "employe"
+            ],
+            "duree": 2,
+            "unite": "semaines"
+          },
+          {
+            "motif": "tous",
+            "categories": [
+              "employe"
+            ],
+            "anciennete_min_annees": 0.5,
+            "duree": 1,
+            "unite": "mois"
+          },
+          {
+            "motif": "licenciement",
+            "categories": [
+              "employe"
+            ],
+            "anciennete_min_annees": 2,
+            "duree": 2,
+            "unite": "mois"
+          },
+          {
+            "motif": "tous",
+            "categories": [
+              "agent_maitrise",
+              "cadre"
+            ],
+            "duree": 3,
+            "unite": "mois"
+          }
+        ]
+      },
+      "notes": [
+        "Encadrement démissionnaire ayant retrouvé un emploi : 2 mois s'il renonce aux heures de recherche d'emploi."
+      ]
+    },
+    {
+      "id": "maladie.employes.2009",
+      "theme": "maladie",
+      "effet": {
+        "debut": "2009-10-18",
+        "condition": "Articles 27 et 28 (avenant du 15 décembre 2008), étendus (JO du 17 octobre 2009)."
+      },
+      "champ": {
+        "categories": [
+          "employe"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-14",
+      "source": [
+        {
+          "texte": "KALITEXT000005675211",
+          "titre_texte": "Convention collective nationale du commerce de détail de l'habillement et des articles textiles du 25 novembre 1987",
+          "article": "KALIARTI000005840276",
+          "num": "27",
+          "extension": "2009-10-17"
+        }
+      ],
+      "parametres": {
+        "origine": "non_professionnelle",
+        "carence_jours": 7,
+        "anciennete_min_mois": 12,
+        "deduction_ij": "brutes",
+        "paliers": [
+          {
+            "anciennete_min_annees": 1,
+            "periodes": [
+              {
+                "jours": 30,
+                "taux": 90
+              },
+              {
+                "jours": 30,
+                "taux": 66.67
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 6,
+            "periodes": [
+              {
+                "jours": 40,
+                "taux": 90
+              },
+              {
+                "jours": 40,
+                "taux": 66.67
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 11,
+            "periodes": [
+              {
+                "jours": 50,
+                "taux": 90
+              },
+              {
+                "jours": 50,
+                "taux": 66.67
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 16,
+            "periodes": [
+              {
+                "jours": 60,
+                "taux": 90
+              },
+              {
+                "jours": 60,
+                "taux": 66.67
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 21,
+            "periodes": [
+              {
+                "jours": 70,
+                "taux": 90
+              },
+              {
+                "jours": 70,
+                "taux": 66.67
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 26,
+            "periodes": [
+              {
+                "jours": 80,
+                "taux": 90
+              },
+              {
+                "jours": 80,
+                "taux": 66.67
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 31,
+            "periodes": [
+              {
+                "jours": 90,
+                "taux": 90
+              },
+              {
+                "jours": 90,
+                "taux": 66.67
+              }
+            ]
+          }
+        ],
+        "assiette": "brut",
+        "plafond_net": false,
+        "salaire_reference": "rémunération brute qu'il aurait perçue, à l'horaire pratiqué pendant l'absence dans l'établissement",
+        "decompte": "année d'ancienneté (à partir du jour anniversaire de l'entrée dans l'entreprise)",
+        "citations": [
+          {
+            "sujet": "reference",
+            "extrait": "La rémunération à prendre en considération est la rémunération brute que le salarié aurait perçue s'il avait continué à travailler",
+            "num": "27",
+            "article": "KALIARTI000005840276"
+          },
+          {
+            "sujet": "decompte",
+            "extrait": "au cours d'une même année (à compter du jour anniversaire d'entrée dans l'entreprise)",
+            "num": "27",
+            "article": "KALIARTI000005840276"
+          }
+        ]
+      },
+      "notes": [
+        "Carence de 7 jours à chaque arrêt ; IJ réputées versées en cas d'hospitalisation."
+      ]
+    },
+    {
+      "id": "maladie.employes.at.2009",
+      "theme": "maladie",
+      "effet": {
+        "debut": "2009-10-18",
+        "condition": "Articles 27 et 28 (avenant du 15 décembre 2008), étendus (JO du 17 octobre 2009)."
+      },
+      "champ": {
+        "categories": [
+          "employe"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-14",
+      "source": [
+        {
+          "texte": "KALITEXT000005675211",
+          "titre_texte": "Convention collective nationale du commerce de détail de l'habillement et des articles textiles du 25 novembre 1987",
+          "article": "KALIARTI000005840277",
+          "num": "28",
+          "extension": "2009-10-17"
+        }
+      ],
+      "parametres": {
+        "origine": "professionnelle",
+        "carence_jours": 0,
+        "anciennete_min_mois": 12,
+        "deduction_ij": "brutes",
+        "paliers": [
+          {
+            "anciennete_min_annees": 1,
+            "periodes": [
+              {
+                "jours": 30,
+                "taux": 90
+              },
+              {
+                "jours": 30,
+                "taux": 66.67
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 6,
+            "periodes": [
+              {
+                "jours": 40,
+                "taux": 90
+              },
+              {
+                "jours": 40,
+                "taux": 66.67
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 11,
+            "periodes": [
+              {
+                "jours": 50,
+                "taux": 90
+              },
+              {
+                "jours": 50,
+                "taux": 66.67
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 16,
+            "periodes": [
+              {
+                "jours": 60,
+                "taux": 90
+              },
+              {
+                "jours": 60,
+                "taux": 66.67
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 21,
+            "periodes": [
+              {
+                "jours": 70,
+                "taux": 90
+              },
+              {
+                "jours": 70,
+                "taux": 66.67
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 26,
+            "periodes": [
+              {
+                "jours": 80,
+                "taux": 90
+              },
+              {
+                "jours": 80,
+                "taux": 66.67
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 31,
+            "periodes": [
+              {
+                "jours": 90,
+                "taux": 90
+              },
+              {
+                "jours": 90,
+                "taux": 66.67
+              }
+            ]
+          }
+        ],
+        "assiette": "brut",
+        "plafond_net": false,
+        "salaire_reference": "rémunération brute qu'il aurait perçue, à l'horaire pratiqué pendant l'absence dans l'établissement",
+        "decompte": "année d'ancienneté (à partir du jour anniversaire de l'entrée dans l'entreprise)",
+        "citations": [
+          {
+            "sujet": "reference",
+            "extrait": "La rémunération à prendre en considération est la rémunération brute que le salarié aurait perçue s'il avait continué à travailler",
+            "num": "27 (renvoi de l'art. 28)",
+            "article": "KALIARTI000005840276"
+          },
+          {
+            "sujet": "decompte",
+            "extrait": "au cours d'une même année (à compter du jour anniversaire d'entrée dans l'entreprise)",
+            "num": "27 (renvoi de l'art. 28)",
+            "article": "KALIARTI000005840276"
+          }
+        ]
+      },
+      "notes": [
+        "1er jour pris en charge intégralement par l'employeur, complément à partir du 2e jour."
+      ]
+    },
+    {
+      "id": "maladie.encadrement.1987",
+      "theme": "maladie",
+      "effet": {
+        "debut": "1987-11-25",
+        "debut_estime": true,
+        "condition": "Texte de base (date d'extension à relever)."
+      },
+      "champ": {
+        "categories": [
+          "agent_maitrise",
+          "cadre"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-14",
+      "source": [
+        {
+          "texte": "KALITEXT000005675211",
+          "titre_texte": "Convention collective nationale du commerce de détail de l'habillement et des articles textiles du 25 novembre 1987",
+          "article": "KALIARTI000005840306",
+          "num": "13 (encadrement)"
+        }
+      ],
+      "parametres": {
+        "origine": "non_professionnelle",
+        "carence_jours": 3,
+        "anciennete_min_mois": 12,
+        "deduction_ij": "brutes",
+        "paliers": [
+          {
+            "anciennete_min_annees": 1,
+            "periodes": [
+              {
+                "jours": 30,
+                "taux": 100
+              },
+              {
+                "jours": 30,
+                "taux": 75
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 5,
+            "periodes": [
+              {
+                "jours": 60,
+                "taux": 100
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 10,
+            "periodes": [
+              {
+                "jours": 75,
+                "taux": 100
+              },
+              {
+                "jours": 45,
+                "taux": 75
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 15,
+            "periodes": [
+              {
+                "jours": 105,
+                "taux": 100
+              },
+              {
+                "jours": 45,
+                "taux": 75
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 20,
+            "periodes": [
+              {
+                "jours": 120,
+                "taux": 100
+              },
+              {
+                "jours": 60,
+                "taux": 75
+              }
+            ]
+          }
+        ],
+        "assiette": "brut",
+        "plafond_net": false,
+        "salaire_reference": "rémunération brute qu'il aurait perçue, à l'horaire pratiqué pendant l'absence dans l'établissement",
+        "decompte": "année d'ancienneté (à partir du jour anniversaire de l'entrée dans l'entreprise)",
+        "citations": [
+          {
+            "sujet": "reference",
+            "extrait": "La rémunération à prendre en considération est la rémunération brute que le salarié aurait perçue s'il avait continué à travailler",
+            "num": "13 (encadrement)",
+            "article": "KALIARTI000005840306"
+          },
+          {
+            "sujet": "decompte",
+            "extrait": "au cours d'une même année (à compter du jour anniversaire d'entrée dans l'entreprise)",
+            "num": "13 (encadrement)",
+            "article": "KALIARTI000005840306"
+          }
+        ]
+      },
+      "notes": [
+        "Mois comptés pour 30 jours."
+      ]
+    },
+    {
+      "id": "maladie.encadrement.at.1987",
+      "theme": "maladie",
+      "effet": {
+        "debut": "1987-11-25",
+        "debut_estime": true,
+        "condition": "Texte de base (date d'extension à relever)."
+      },
+      "champ": {
+        "categories": [
+          "agent_maitrise",
+          "cadre"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-14",
+      "source": [
+        {
+          "texte": "KALITEXT000005675211",
+          "titre_texte": "Convention collective nationale du commerce de détail de l'habillement et des articles textiles du 25 novembre 1987",
+          "article": "KALIARTI000005840307",
+          "num": "14 (encadrement)"
+        }
+      ],
+      "parametres": {
+        "origine": "professionnelle",
+        "carence_jours": 0,
+        "anciennete_min_mois": 3,
+        "deduction_ij": "brutes",
+        "paliers": [
+          {
+            "anciennete_min_annees": 0.25,
+            "periodes": [
+              {
+                "jours": 30,
+                "taux": 100
+              },
+              {
+                "jours": 30,
+                "taux": 75
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 5,
+            "periodes": [
+              {
+                "jours": 60,
+                "taux": 100
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 10,
+            "periodes": [
+              {
+                "jours": 75,
+                "taux": 100
+              },
+              {
+                "jours": 45,
+                "taux": 75
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 15,
+            "periodes": [
+              {
+                "jours": 105,
+                "taux": 100
+              },
+              {
+                "jours": 45,
+                "taux": 75
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 20,
+            "periodes": [
+              {
+                "jours": 120,
+                "taux": 100
+              },
+              {
+                "jours": 60,
+                "taux": 75
+              }
+            ]
+          }
+        ],
+        "assiette": "brut",
+        "plafond_net": false,
+        "salaire_reference": "rémunération brute qu'il aurait perçue, à l'horaire pratiqué pendant l'absence dans l'établissement",
+        "decompte": "année d'ancienneté (à partir du jour anniversaire de l'entrée dans l'entreprise)",
+        "citations": [
+          {
+            "sujet": "reference",
+            "extrait": "La rémunération à prendre en considération est la rémunération brute que le salarié aurait perçue s'il avait continué à travailler",
+            "num": "13 (renvoi de l'art. 14)",
+            "article": "KALIARTI000005840306"
+          },
+          {
+            "sujet": "decompte",
+            "extrait": "au cours d'une même année (à compter du jour anniversaire d'entrée dans l'entreprise)",
+            "num": "13 (renvoi de l'art. 14)",
+            "article": "KALIARTI000005840306"
+          }
+        ]
+      },
+      "notes": [
+        "1er jour pris en charge par l'employeur ; complément dès le 2e jour, après 3 mois de présence."
+      ]
+    },
+    {
+      "id": "majorations.1987",
+      "theme": "majorations",
+      "effet": {
+        "debut": "1987-11-25",
+        "debut_estime": true,
+        "condition": "Texte de base (date d'extension à relever)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000005675211",
+          "titre_texte": "Convention collective nationale du commerce de détail de l'habillement et des articles textiles du 25 novembre 1987",
+          "article": "KALIARTI000005840273",
+          "num": "25"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "jour_ferie",
+            "libelle": "Jour férié travaillé (4 par an au gré de l'employeur, au-delà volontariat)",
+            "taux": 100,
+            "unite": "pourcent"
+          }
+        ]
+      },
+      "notes": [
+        "Heures supplémentaires : taux légaux."
+      ]
+    },
+    {
+      "id": "anciennete-absences",
+      "theme": "anciennete_absences",
+      "effet": {
+        "debut": "2026-11-24",
+        "condition": "Date de relecture de la règle sur Légifrance ; la date d’effet du texte n’a pas été relevée."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-11-24",
+      "source": [
+        {
+          "texte": "KALITEXT000005675211",
+          "titre_texte": "Texte de base : Convention collective nationale du commerce de détail de l'habillement et des articles textiles du 25 novembre 1987, révisée par avenant du 17 juin 2004",
+          "article": "KALIARTI000005840280",
+          "num": "31"
+        }
+      ],
+      "parametres": {
+        "pour": [
+          "indemnite_licenciement"
+        ],
+        "lignes": [
+          {
+            "absence": "toutes_suspensions",
+            "libelle": "Toutes les périodes de suspension du contrat",
+            "prise_en_compte": "totale",
+            "article": "art. 31"
+          }
+        ]
+      },
+      "notes": [
+        "Art. 31 : pour l'application de la convention, la présence continue comprend « les périodes pendant lesquelles le contrat a été seulement suspendu » : toutes les suspensions comptent (maladie, congés, grève, mise à pied…). (Relu sur Légifrance le 24/11/2026.)",
+        "Repris de l’outil de calcul d’indemnités de rupture (V4.10), qui applique cette règle à l’ancienneté de l’indemnité. Les absences non citées suivent le Code du travail."
+      ]
+    }
+  ],
+  "sans_disposition": {
+    "primes": "Pas de 13e mois ni de prime de vacances conventionnelle."
+  }
+}

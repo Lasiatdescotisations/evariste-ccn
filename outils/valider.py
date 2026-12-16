@@ -1,0 +1,144 @@
+#!/usr/bin/env python3
+"""Valide les fichiers ccn/*.json.
+
+1. Conformité au schéma (schema/ccn.schema.json).
+2. Cohérence interne : identifiants uniques, niveaux référencés existants,
+   périodes d'effet d'un même thème et d'un même champ sans chevauchement.
+3. Option --kali <dossier data de @socialgouv/kali-data> : chaque article cité
+   existe dans la convention et son état est relevé (alerte s'il n'est plus en vigueur).
+4. Alerte pour chaque niveau de grille en vigueur aujourd'hui inférieur au SMIC
+   (reference/smic.json, voir outils/smic.py).
+
+Usage : python3 outils/valider.py [--kali /chemin/kali-data/data] [ccn/1486.json ...]
+"""
+import argparse, glob, json, os, re, sys
+from jsonschema import Draft202012Validator
+import datetime
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import smic
+
+RACINE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+
+
+def charger_kali(dossier, cont):
+    chemin = os.path.join(dossier, cont + ".json")
+    if not os.path.exists(chemin):
+        return None
+    arts = {}
+    def parcourir(n, texte):
+        d = n.get("data", {})
+        if n["type"] == "section" and str(d.get("id", "")).startswith("KALITEXT"):
+            texte = d["id"]
+        if n["type"] == "article":
+            arts[d.get("cid") or d.get("id")] = (texte, d.get("etat"))
+        for c in n.get("children", []):
+            parcourir(c, texte)
+    with open(chemin, encoding="utf-8") as f:
+        parcourir(json.load(f), None)
+    return arts
+
+
+def valider(chemin, validateur, kali):
+    erreurs, alertes = [], []
+    with open(chemin, encoding="utf-8") as f:
+        doc = json.load(f)
+    for e in sorted(validateur.iter_errors(doc), key=lambda e: list(e.path)):
+        erreurs.append(f"schéma {'/'.join(map(str, e.path))} : {e.message}")
+    if erreurs:
+        return erreurs, alertes
+    if os.path.basename(chemin) != doc["idcc"] + ".json":
+        erreurs.append("le nom du fichier doit être <idcc>.json")
+    grilles = {}
+    for g in doc["classifications"]:
+        ids = [n["id"] for n in g["niveaux"]]
+        if len(ids) != len(set(ids)):
+            erreurs.append(f"grille {g['id']} : identifiants de niveau en double")
+        for n in g["niveaux"]:
+            for a in n.get("alias_dsn", []):
+                try:
+                    re.compile(a)
+                except re.error as ex:
+                    erreurs.append(f"grille {g['id']} niveau {n['id']} : alias invalide ({ex})")
+        grilles[g["id"]] = set(ids)
+    tous_niveaux = set().union(*grilles.values()) if grilles else set()
+    vus, periodes = set(), {}
+    for r in doc["regles"]:
+        if r["id"] in vus:
+            erreurs.append(f"règle {r['id']} en double")
+        vus.add(r["id"])
+        champ = r.get("champ", {})
+        g = champ.get("grille")
+        if g and g not in grilles:
+            erreurs.append(f"règle {r['id']} : grille inconnue {g}")
+        connus = grilles.get(g, tous_niveaux)
+        cites = list(champ.get("niveaux", []))
+        p = r["parametres"]
+        cites += [v["niveau"] for v in p.get("valeurs", [])]
+        cites += [x["niveau"] for x in p.get("taux_par_niveau", [])]
+        for l in p.get("lignes", []):
+            cites += l.get("niveaux", [])
+        for n in cites:
+            if n not in connus:
+                erreurs.append(f"règle {r['id']} : niveau inconnu {n}")
+        if r["theme"] == "minima" and g:
+            manquants = grilles[g] - {v["niveau"] for v in p["valeurs"]}
+            if manquants:
+                alertes.append(f"règle {r['id']} : pas de minimum pour {sorted(manquants)}")
+        cle = (r["theme"], json.dumps(champ, sort_keys=True), p.get("origine", "toutes"))
+        debut, fin = r["effet"]["debut"], r["effet"].get("fin") or "9999-12-31"
+        for (d2, f2, id2) in periodes.get(cle, []):
+            if debut <= f2 and d2 <= fin:
+                erreurs.append(f"règles {id2} et {r['id']} : périodes d'effet qui se chevauchent")
+        periodes.setdefault(cle, []).append((debut, fin, r["id"]))
+        if r["statut"] != "brouillon" and "verifie_le" not in r:
+            erreurs.append(f"règle {r['id']} : statut {r['statut']} sans date verifie_le")
+    auj = datetime.date.today().isoformat()
+    for r in doc["regles"]:
+        if r["theme"] == "minima":
+            for c in smic.comparer(r, auj):
+                alertes.append(f"{r['id']} : sous le SMIC ({c['smic_horaire']} €/h, soit {c['smic_equivalent']} en {r['parametres']['unite']}) : "
+                               + ", ".join(n["niveau"] for n in c["niveaux"]))
+    if kali and "piste" in doc["kali"] and "kali_data" not in doc["kali"]:
+        alertes.append("CCN absente de kali-data (sources lues via PISTE) : contrôle des articles non fait")
+    elif kali:
+        arts = charger_kali(kali, doc["kali"]["cont"])
+        if arts is None:
+            alertes.append(f"{doc['kali']['cont']} absent des données KALI fournies")
+        else:
+            sources = [s for r in doc["regles"] for s in r["source"]] + [g["source"] for g in doc["classifications"] if "source" in g]
+            for s in sources:
+                if "article" not in s:
+                    continue
+                a = arts.get(s["article"])
+                if a is None:
+                    erreurs.append(f"article {s['article']} introuvable dans {doc['kali']['cont']}")
+                elif a[0] != s["texte"]:
+                    erreurs.append(f"article {s['article']} rattaché à {a[0]}, pas à {s['texte']}")
+                elif not str(a[1]).startswith("VIGUEUR"):
+                    alertes.append(f"article {s['article']} : état {a[1]}")
+    return erreurs, alertes
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--kali")
+    ap.add_argument("fichiers", nargs="*")
+    args = ap.parse_args()
+    with open(os.path.join(RACINE, "schema", "ccn.schema.json"), encoding="utf-8") as f:
+        validateur = Draft202012Validator(json.load(f))
+    fichiers = args.fichiers or sorted(glob.glob(os.path.join(RACINE, "ccn", "*.json")))
+    total = 0
+    for chemin in fichiers:
+        erreurs, alertes = valider(chemin, validateur, args.kali)
+        total += len(erreurs)
+        etat = "KO" if erreurs else "ok"
+        print(f"{os.path.basename(chemin)} : {etat}")
+        for e in erreurs:
+            print("  erreur :", e)
+        for a in alertes:
+            print("  alerte :", a)
+    sys.exit(1 if total else 0)
+
+
+if __name__ == "__main__":
+    main()

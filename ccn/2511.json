@@ -1,0 +1,678 @@
+{
+  "idcc": "2511",
+  "titre": "Convention collective nationale du sport du 7 juillet 2005",
+  "titre_court": "Sport",
+  "mots_cles": [
+    "sport",
+    "CCNS",
+    "club",
+    "association sportive",
+    "éducateur sportif"
+  ],
+  "kali": {
+    "cont": "KALICONT000017577652",
+    "kali_data": "3.539.0"
+  },
+  "classifications": [
+    {
+      "id": "grp",
+      "libelle": "Groupes 1 à 8 (art. 9.3)",
+      "categorie": "tous",
+      "niveaux": [
+        {
+          "id": "1",
+          "libelle": "Groupe 1",
+          "categorie": "employe",
+          "coefficient": 1,
+          "alias_dsn": [
+            "\\bgr\\w*\\.?\\s*1\\b",
+            "^\\s*1\\s*$"
+          ]
+        },
+        {
+          "id": "2",
+          "libelle": "Groupe 2",
+          "categorie": "employe",
+          "coefficient": 2,
+          "alias_dsn": [
+            "\\bgr\\w*\\.?\\s*2\\b",
+            "^\\s*2\\s*$"
+          ]
+        },
+        {
+          "id": "3",
+          "libelle": "Groupe 3",
+          "categorie": "technicien",
+          "coefficient": 3,
+          "alias_dsn": [
+            "\\bgr\\w*\\.?\\s*3\\b",
+            "^\\s*3\\s*$"
+          ]
+        },
+        {
+          "id": "4",
+          "libelle": "Groupe 4",
+          "categorie": "technicien",
+          "coefficient": 4,
+          "alias_dsn": [
+            "\\bgr\\w*\\.?\\s*4\\b",
+            "^\\s*4\\s*$"
+          ]
+        },
+        {
+          "id": "5",
+          "libelle": "Groupe 5",
+          "categorie": "technicien",
+          "coefficient": 5,
+          "alias_dsn": [
+            "\\bgr\\w*\\.?\\s*5\\b",
+            "^\\s*5\\s*$"
+          ]
+        },
+        {
+          "id": "6",
+          "libelle": "Groupe 6",
+          "categorie": "cadre",
+          "coefficient": 6,
+          "alias_dsn": [
+            "\\bgr\\w*\\.?\\s*6\\b",
+            "^\\s*6\\s*$"
+          ]
+        },
+        {
+          "id": "7",
+          "libelle": "Groupe 7",
+          "categorie": "cadre",
+          "coefficient": 7,
+          "alias_dsn": [
+            "\\bgr\\w*\\.?\\s*7\\b",
+            "^\\s*7\\s*$"
+          ]
+        },
+        {
+          "id": "8",
+          "libelle": "Groupe 8",
+          "categorie": "cadre",
+          "coefficient": 8,
+          "alias_dsn": [
+            "\\bgr\\w*\\.?\\s*8\\b",
+            "^\\s*8\\s*$"
+          ]
+        }
+      ],
+      "source": {
+        "texte": "KALITEXT000017577657",
+        "titre_texte": "Convention collective nationale du sport du 7 juillet 2005",
+        "article": "KALIARTI000017577830",
+        "num": "9.3"
+      }
+    }
+  ],
+  "regles": [
+    {
+      "id": "minima.mensuel.2025",
+      "theme": "minima",
+      "effet": {
+        "debut": "2025-07-03",
+        "fin": "2025-12-31",
+        "condition": "Avenant n° 210 du 3 avril 2025, étendu par arrêté du 24 juin 2025 (JO du 2 juillet 2025), applicable au 1er juillet 2025 : retenu au lendemain de la publication de l'extension."
+      },
+      "champ": {
+        "niveaux": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000017577657",
+          "titre_texte": "Convention collective nationale du sport du 7 juillet 2005",
+          "article": "KALIARTI000017577827",
+          "num": "9.2.1",
+          "extension": "2025-07-02"
+        }
+      ],
+      "parametres": {
+        "unite": "mensuel",
+        "base_horaire_mensuelle": 151.67,
+        "valeurs": [
+          {
+            "niveau": "1",
+            "montant": 1830.12
+          },
+          {
+            "niveau": "2",
+            "montant": 1866.48
+          },
+          {
+            "niveau": "3",
+            "montant": 1978.09
+          },
+          {
+            "niveau": "4",
+            "montant": 2078.58
+          },
+          {
+            "niveau": "5",
+            "montant": 2310.88
+          },
+          {
+            "niveau": "6",
+            "montant": 2837.6
+          }
+        ]
+      }
+    },
+    {
+      "id": "minima.annuel.2025",
+      "theme": "minima",
+      "effet": {
+        "debut": "2025-07-03",
+        "fin": "2025-12-31",
+        "condition": "Avenant n° 210 du 3 avril 2025, étendu par arrêté du 24 juin 2025 (JO du 2 juillet 2025), applicable au 1er juillet 2025 : retenu au lendemain de la publication de l'extension."
+      },
+      "champ": {
+        "niveaux": [
+          "7",
+          "8"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000017577657",
+          "titre_texte": "Convention collective nationale du sport du 7 juillet 2005",
+          "article": "KALIARTI000017577827",
+          "num": "9.2.1",
+          "extension": "2025-07-02"
+        }
+      ],
+      "parametres": {
+        "unite": "annuel",
+        "assiette": "Salaire annuel brut de référence pour une année complète, au prorata des mois écoulés.",
+        "valeurs": [
+          {
+            "niveau": "7",
+            "montant": 40195.98
+          },
+          {
+            "niveau": "8",
+            "montant": 46370.11
+          }
+        ]
+      }
+    },
+    {
+      "id": "minima.mensuel.2026",
+      "theme": "minima",
+      "effet": {
+        "debut": "2026-01-01",
+        "condition": "Second palier fixé par le même avenant (1er janvier 2026)."
+      },
+      "champ": {
+        "niveaux": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000017577657",
+          "titre_texte": "Convention collective nationale du sport du 7 juillet 2005",
+          "article": "KALIARTI000017577827",
+          "num": "9.2.1",
+          "extension": "2025-07-02"
+        }
+      ],
+      "parametres": {
+        "unite": "mensuel",
+        "base_horaire_mensuelle": 151.67,
+        "valeurs": [
+          {
+            "niveau": "1",
+            "montant": 1848.42
+          },
+          {
+            "niveau": "2",
+            "montant": 1885.14
+          },
+          {
+            "niveau": "3",
+            "montant": 1997.87
+          },
+          {
+            "niveau": "4",
+            "montant": 2099.37
+          },
+          {
+            "niveau": "5",
+            "montant": 2333.99
+          },
+          {
+            "niveau": "6",
+            "montant": 2865.97
+          }
+        ]
+      }
+    },
+    {
+      "id": "minima.annuel.2026",
+      "theme": "minima",
+      "effet": {
+        "debut": "2026-01-01",
+        "condition": "Second palier fixé par le même avenant (1er janvier 2026)."
+      },
+      "champ": {
+        "niveaux": [
+          "7",
+          "8"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000017577657",
+          "titre_texte": "Convention collective nationale du sport du 7 juillet 2005",
+          "article": "KALIARTI000017577827",
+          "num": "9.2.1",
+          "extension": "2025-07-02"
+        }
+      ],
+      "parametres": {
+        "unite": "annuel",
+        "assiette": "Salaire annuel brut de référence pour une année complète, au prorata des mois écoulés.",
+        "valeurs": [
+          {
+            "niveau": "7",
+            "montant": 40597.94
+          },
+          {
+            "niveau": "8",
+            "montant": 46833.81
+          }
+        ]
+      }
+    },
+    {
+      "id": "essai.2021",
+      "theme": "periode_essai",
+      "effet": {
+        "debut": "2021-11-17",
+        "condition": "Version étendue par arrêté du 10 novembre 2021 (JO du 16 novembre 2021)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000017577657",
+          "titre_texte": "Convention collective nationale du sport du 7 juillet 2005",
+          "article": "KALIARTI000017577713",
+          "num": "4.2.2",
+          "extension": "2021-11-16"
+        }
+      ],
+      "parametres": {
+        "conclu_le": "2020-01-23",
+        "lignes": [
+          {
+            "categories": [
+              "employe",
+              "ouvrier"
+            ],
+            "duree": 1,
+            "unite": "mois"
+          },
+          {
+            "categories": [
+              "technicien",
+              "agent_maitrise"
+            ],
+            "duree": 2,
+            "unite": "mois"
+          },
+          {
+            "categories": [
+              "cadre"
+            ],
+            "duree": 3,
+            "unite": "mois"
+          }
+        ]
+      },
+      "notes": [
+        "Renouvellement exceptionnel, motivé et écrit ; la durée du renouvellement n'est pas fixée par la convention (plafonds légaux)."
+      ]
+    },
+    {
+      "id": "preavis.2021",
+      "theme": "preavis",
+      "effet": {
+        "debut": "2021-11-17",
+        "condition": "Version étendue par arrêté du 10 novembre 2021 (JO du 16 novembre 2021)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000017577657",
+          "titre_texte": "Convention collective nationale du sport du 7 juillet 2005",
+          "article": "KALIARTI000017577720",
+          "num": "4.4.1 et 4.4.3.2",
+          "extension": "2021-11-16"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "motif": "demission",
+            "categories": [
+              "employe",
+              "ouvrier"
+            ],
+            "duree": 1,
+            "unite": "mois"
+          },
+          {
+            "motif": "demission",
+            "categories": [
+              "technicien",
+              "agent_maitrise"
+            ],
+            "duree": 2,
+            "unite": "mois"
+          },
+          {
+            "motif": "demission",
+            "categories": [
+              "cadre"
+            ],
+            "duree": 3,
+            "unite": "mois"
+          },
+          {
+            "motif": "licenciement",
+            "categories": [
+              "tous"
+            ],
+            "duree": 1,
+            "unite": "mois"
+          },
+          {
+            "motif": "licenciement",
+            "categories": [
+              "tous"
+            ],
+            "anciennete_min_annees": 2,
+            "duree": 2,
+            "unite": "mois"
+          },
+          {
+            "motif": "licenciement",
+            "categories": [
+              "cadre"
+            ],
+            "duree": 3,
+            "unite": "mois"
+          }
+        ]
+      },
+      "notes": [
+        "2 heures d'absence rémunérées par jour ouvrable pour chercher un emploi pendant le préavis de licenciement."
+      ]
+    },
+    {
+      "id": "maladie.non_pro.2011",
+      "theme": "maladie",
+      "effet": {
+        "debut": "2011-02-27",
+        "condition": "Version étendue par arrêté du 18 février 2011 (JO du 26 février 2011)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-14",
+      "source": [
+        {
+          "texte": "KALITEXT000017577657",
+          "titre_texte": "Convention collective nationale du sport du 7 juillet 2005",
+          "article": "KALIARTI000017577718",
+          "num": "4.3",
+          "extension": "2011-02-26"
+        }
+      ],
+      "parametres": {
+        "origine": "non_professionnelle",
+        "carence_jours": 3,
+        "anciennete_min_mois": 12,
+        "periode_reference_mois": 12,
+        "deduction_ij": "brutes",
+        "paliers": [
+          {
+            "anciennete_min_annees": 1,
+            "periodes": [
+              {
+                "jours": 87,
+                "taux": 100
+              }
+            ]
+          }
+        ],
+        "assiette": "net",
+        "plafond_net": true,
+        "salaire_reference": "salaire net, avantages en nature et nourriture exclus",
+        "decompte": "période débutant 12 mois avant le 1er jour de l'arrêt (87 jours au plus)",
+        "citations": [
+          {
+            "sujet": "assiette",
+            "extrait": "bénéficie à compter du 4e jour d'arrêt du maintien de son salaire net (avantages en nature, nourriture exclus)",
+            "num": "4.3.1",
+            "article": "KALIARTI000017577718"
+          },
+          {
+            "sujet": "decompte",
+            "extrait": "il est tenu compte des indemnités déjà perçues par le salarié au cours de la période débutant 12 mois avant le 1er jour de l'arrêt maladie et se terminant à la fin du mois précédent la période de paie",
+            "num": "4.3.1",
+            "article": "KALIARTI000017577718"
+          }
+        ]
+      },
+      "notes": [
+        "Maintien du 4e au 90e jour d'arrêt (87 jours au plus sur 12 mois).",
+        "Accident de trajet : régime de la maladie."
+      ]
+    },
+    {
+      "id": "maladie.pro.2011",
+      "theme": "maladie",
+      "effet": {
+        "debut": "2011-02-27",
+        "condition": "Version étendue par arrêté du 18 février 2011 (JO du 26 février 2011)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-14",
+      "source": [
+        {
+          "texte": "KALITEXT000017577657",
+          "titre_texte": "Convention collective nationale du sport du 7 juillet 2005",
+          "article": "KALIARTI000017577718",
+          "num": "4.3",
+          "extension": "2011-02-26"
+        }
+      ],
+      "parametres": {
+        "origine": "professionnelle",
+        "carence_jours": 3,
+        "anciennete_min_mois": 0,
+        "periode_reference_mois": 12,
+        "deduction_ij": "brutes",
+        "paliers": [
+          {
+            "anciennete_min_annees": 0,
+            "periodes": [
+              {
+                "jours": 177,
+                "taux": 100
+              }
+            ]
+          }
+        ],
+        "assiette": "net",
+        "plafond_net": true,
+        "salaire_reference": "salaire net, avantages en nature et nourriture exclus",
+        "decompte": "période débutant 12 mois avant le 1er jour de l'arrêt (87 jours au plus)",
+        "citations": [
+          {
+            "sujet": "assiette",
+            "extrait": "bénéficie à compter du 4e jour d'arrêt du maintien de son salaire net (avantages en nature, nourriture exclus)",
+            "num": "4.3.1",
+            "article": "KALIARTI000017577718"
+          },
+          {
+            "sujet": "decompte",
+            "extrait": "il est tenu compte des indemnités déjà perçues par le salarié au cours de la période débutant 12 mois avant le 1er jour de l'arrêt maladie et se terminant à la fin du mois précédent la période de paie",
+            "num": "4.3.1",
+            "article": "KALIARTI000017577718"
+          }
+        ]
+      },
+      "notes": [
+        "Sans condition d'ancienneté ; durée portée à 180 jours (lecture : à partir du 4e jour, comme pour la maladie, à confirmer)."
+      ]
+    },
+    {
+      "id": "majorations.2024",
+      "theme": "majorations",
+      "effet": {
+        "debut": "2024-12-25",
+        "condition": "Article 5.1 dans sa version étendue par arrêté du 13 décembre 2024 (JO du 24 décembre 2024)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000017577657",
+          "titre_texte": "Convention collective nationale du sport du 7 juillet 2005",
+          "article": "KALIARTI000017577755",
+          "num": "5.1",
+          "extension": "2024-12-24"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "dimanche",
+            "libelle": "Jour de repos hebdomadaire travaillé : 50 % ou repos de 1 h 30 par heure",
+            "taux": 50,
+            "unite": "pourcent"
+          },
+          {
+            "type": "jour_ferie",
+            "libelle": "Jour férié habituellement chômé travaillé : 50 % ou repos de 1 h 30 par heure",
+            "taux": 50,
+            "unite": "pourcent"
+          },
+          {
+            "type": "jour_ferie",
+            "libelle": "1er mai travaillé",
+            "taux": 100,
+            "unite": "pourcent"
+          },
+          {
+            "type": "jour_ferie",
+            "libelle": "1er janvier et 25 décembre travaillés, en plus (2 mois d'ancienneté)",
+            "taux": 50,
+            "unite": "pourcent"
+          },
+          {
+            "type": "heures_complementaires",
+            "libelle": "Heures complémentaires",
+            "taux": 10,
+            "unite": "pourcent"
+          },
+          {
+            "type": "heures_complementaires",
+            "libelle": "Au-delà de la durée fixée par avenant",
+            "taux": 25,
+            "unite": "pourcent"
+          },
+          {
+            "type": "autre",
+            "libelle": "Temps partiel, plus d'une coupure dans la journée : heures après la 2e coupure",
+            "taux": 10,
+            "unite": "pourcent"
+          }
+        ]
+      },
+      "notes": [
+        "Heures supplémentaires : taux légaux."
+      ]
+    },
+    {
+      "id": "anciennete-absences",
+      "theme": "anciennete_absences",
+      "effet": {
+        "debut": "2026-11-24",
+        "condition": "Date de relecture de la règle sur Légifrance ; la date d’effet du texte n’a pas été relevée."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-11-24",
+      "source": [
+        {
+          "texte": "KALITEXT000017577657",
+          "titre_texte": "Texte de base : Convention collective nationale du sport du 7 juillet 2005 étendue par arrêté du 21 novembre 2006",
+          "article": "KALIARTI000042110557",
+          "num": "4.4.3.3"
+        },
+        {
+          "texte": "KALITEXT000017577657",
+          "titre_texte": "Texte de base : Convention collective nationale du sport du 7 juillet 2005 étendue par arrêté du 21 novembre 2006",
+          "article": "KALIARTI000042110596",
+          "num": "7.1.2"
+        }
+      ],
+      "parametres": {
+        "pour": [
+          "indemnite_licenciement"
+        ],
+        "lignes": [
+          {
+            "absence": "accident_trajet",
+            "prise_en_compte": "totale",
+            "article": "art. 4.4.3.3 et 7.1.2"
+          },
+          {
+            "absence": "maladie",
+            "prise_en_compte": "limitee",
+            "mode": "excedent",
+            "limite_jours": 90,
+            "article": "art. 4.4.3.3 et 7.1.2"
+          }
+        ]
+      },
+      "notes": [
+        "Art. 4.4.3.3 : les périodes assimilées à du travail effectif par l'art. 7.1.2 comptent : congés payés, maternité, paternité, adoption, accidents du travail et de trajet, maladie professionnelle, maladie indemnisée au titre de l'art. 4.3.1 (salarié d'au moins 1 an, maintien du 4e au 90e jour). Approximation : maladie comptée dans la limite de 90 jours par arrêt. Les autres absences suivent le Code du travail. (Relu sur Légifrance le 24/11/2026.)",
+        "Repris de l’outil de calcul d’indemnités de rupture (V4.10), qui applique cette règle à l’ancienneté de l’indemnité. Les absences non citées suivent le Code du travail."
+      ]
+    }
+  ],
+  "sans_disposition": {
+    "anciennete": "Pas de prime d'ancienneté conventionnelle.",
+    "primes": "Pas de 13e mois ni de prime de vacances conventionnelle."
+  },
+  "notes": [
+    "Sportifs et entraîneurs professionnels (chapitre XII) : grille et règles propres, non modélisées.",
+    "Groupes 1 à 6 : minimum mensuel ; groupes 7 et 8 : minimum annuel de référence."
+  ]
+}

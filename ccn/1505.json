@@ -1,0 +1,783 @@
+{
+  "idcc": "1505",
+  "titre": "Convention collective nationale du commerce de détail alimentaire non spécialisé du 12 janvier 2021",
+  "titre_court": "Commerce alimentaire non spécialisé",
+  "mots_cles": [
+    "commerce alimentaire non spécialisé",
+    "épicerie",
+    "supérette",
+    "alimentation générale",
+    "primeur"
+  ],
+  "kali": {
+    "cont": "KALICONT000005635421",
+    "kali_data": "3.539.0"
+  },
+  "classifications": [
+    {
+      "id": "niv",
+      "libelle": "Niveaux E1 à C2 (art. 50)",
+      "categorie": "tous",
+      "niveaux": [
+        {
+          "id": "E1",
+          "libelle": "Employé niveau 1 (E1)",
+          "categorie": "employe",
+          "coefficient": 1,
+          "alias_dsn": [
+            "\\bE\\s*-?\\s*1\\b"
+          ]
+        },
+        {
+          "id": "E2",
+          "libelle": "Employé niveau 2 (E2)",
+          "categorie": "employe",
+          "coefficient": 2,
+          "alias_dsn": [
+            "\\bE\\s*-?\\s*2\\b"
+          ]
+        },
+        {
+          "id": "E3",
+          "libelle": "Employé niveau 3 (E3)",
+          "categorie": "employe",
+          "coefficient": 3,
+          "alias_dsn": [
+            "\\bE\\s*-?\\s*3\\b"
+          ]
+        },
+        {
+          "id": "E4",
+          "libelle": "Employé niveau 4 (E4)",
+          "categorie": "employe",
+          "coefficient": 4,
+          "alias_dsn": [
+            "\\bE\\s*-?\\s*4\\b"
+          ]
+        },
+        {
+          "id": "E5",
+          "libelle": "Employé niveau 5 (E5)",
+          "categorie": "employe",
+          "coefficient": 5,
+          "alias_dsn": [
+            "\\bE\\s*-?\\s*5\\b"
+          ]
+        },
+        {
+          "id": "E6",
+          "libelle": "Employé niveau 6 (E6)",
+          "categorie": "employe",
+          "coefficient": 6,
+          "alias_dsn": [
+            "\\bE\\s*-?\\s*6\\b"
+          ]
+        },
+        {
+          "id": "E7",
+          "libelle": "Employé niveau 7 (E7)",
+          "categorie": "employe",
+          "coefficient": 7,
+          "alias_dsn": [
+            "\\bE\\s*-?\\s*7\\b"
+          ]
+        },
+        {
+          "id": "AM1",
+          "libelle": "Agent de maîtrise niveau 1 (AM1)",
+          "categorie": "agent_maitrise",
+          "coefficient": 8,
+          "alias_dsn": [
+            "\\bAM\\s*-?\\s*1\\b"
+          ]
+        },
+        {
+          "id": "AM2",
+          "libelle": "Agent de maîtrise niveau 2 (AM2)",
+          "categorie": "agent_maitrise",
+          "coefficient": 9,
+          "alias_dsn": [
+            "\\bAM\\s*-?\\s*2\\b"
+          ]
+        },
+        {
+          "id": "C1",
+          "libelle": "Cadre niveau 1 (C1)",
+          "categorie": "cadre",
+          "coefficient": 10,
+          "alias_dsn": [
+            "\\bC\\s*-?\\s*1\\b"
+          ]
+        },
+        {
+          "id": "C2",
+          "libelle": "Cadre niveau 2 (C2)",
+          "categorie": "cadre",
+          "coefficient": 11,
+          "alias_dsn": [
+            "\\bC\\s*-?\\s*2\\b"
+          ]
+        }
+      ]
+    }
+  ],
+  "regles": [
+    {
+      "id": "minima.2025",
+      "theme": "minima",
+      "effet": {
+        "debut": "2025-06-01",
+        "fin": "2026-07-31",
+        "condition": "1er jour du mois suivant la publication de l'arrêté d'extension (JO du 24 mai 2025)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000051834638",
+          "titre_texte": "Accord du 12 février 2025 relatif à la grille des minima salariaux",
+          "article": "KALIARTI000051834642",
+          "num": "1er",
+          "extension": "2025-05-24"
+        }
+      ],
+      "parametres": {
+        "unite": "horaire",
+        "valeurs": [
+          {
+            "niveau": "E1",
+            "montant": 12.063
+          },
+          {
+            "niveau": "E2",
+            "montant": 12.134
+          },
+          {
+            "niveau": "E3",
+            "montant": 12.147
+          },
+          {
+            "niveau": "E4",
+            "montant": 12.4
+          },
+          {
+            "niveau": "E5",
+            "montant": 12.486
+          },
+          {
+            "niveau": "E6",
+            "montant": 12.785
+          },
+          {
+            "niveau": "E7",
+            "montant": 12.882
+          },
+          {
+            "niveau": "AM1",
+            "montant": 16.023
+          },
+          {
+            "niveau": "AM2",
+            "montant": 16.296
+          },
+          {
+            "niveau": "C1",
+            "montant": 19.929
+          },
+          {
+            "niveau": "C2",
+            "montant": 22.077
+          }
+        ]
+      },
+      "notes": [
+        "L'accord donne aussi le salaire mensuel pour 151,67 h (taux horaire × 151,67)."
+      ]
+    },
+    {
+      "id": "minima.2026",
+      "theme": "minima",
+      "effet": {
+        "debut": "2026-08-01",
+        "condition": "1er jour du mois suivant la publication de l'arrêté d'extension (JO du 10 juillet 2026)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000054825298",
+          "titre_texte": "Accord du 10 février 2026 relatif à la grille des minima salariaux",
+          "article": "KALIARTI000054825302",
+          "num": "1er",
+          "extension": "2026-07-10"
+        }
+      ],
+      "parametres": {
+        "unite": "horaire",
+        "valeurs": [
+          {
+            "niveau": "E1",
+            "montant": 12.208
+          },
+          {
+            "niveau": "E2",
+            "montant": 12.28
+          },
+          {
+            "niveau": "E3",
+            "montant": 12.293
+          },
+          {
+            "niveau": "E4",
+            "montant": 12.549
+          },
+          {
+            "niveau": "E5",
+            "montant": 12.636
+          },
+          {
+            "niveau": "E6",
+            "montant": 12.938
+          },
+          {
+            "niveau": "E7",
+            "montant": 13.037
+          },
+          {
+            "niveau": "AM1",
+            "montant": 16.215
+          },
+          {
+            "niveau": "AM2",
+            "montant": 16.492
+          },
+          {
+            "niveau": "C1",
+            "montant": 20.168
+          },
+          {
+            "niveau": "C2",
+            "montant": 22.342
+          }
+        ]
+      },
+      "notes": [
+        "L'accord donne aussi le salaire mensuel pour 151,67 h (taux horaire × 151,67)."
+      ]
+    },
+    {
+      "id": "minima.forfait_jours.2026",
+      "theme": "minima",
+      "effet": {
+        "debut": "2026-08-01",
+        "condition": "1er jour du mois suivant la publication de l'arrêté d'extension (JO du 10 juillet 2026)."
+      },
+      "champ": {
+        "niveaux": [
+          "C1",
+          "C2"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000054825298",
+          "titre_texte": "Accord du 10 février 2026 relatif à la grille des minima salariaux",
+          "article": "KALIARTI000054825303",
+          "num": "2",
+          "extension": "2026-07-10"
+        }
+      ],
+      "parametres": {
+        "unite": "annuel",
+        "assiette": "Cadres au forfait de 217 jours ; montant des 36 premiers mois dans le niveau (39 320 € et 43 348 € ensuite).",
+        "valeurs": [
+          {
+            "niveau": "C1",
+            "montant": 38176
+          },
+          {
+            "niveau": "C2",
+            "montant": 42085
+          }
+        ]
+      },
+      "notes": [
+        "Après 36 mois en forfait jours dans le niveau : C1 39 320 €, C2 43 348 €."
+      ]
+    },
+    {
+      "id": "essai.2021",
+      "theme": "periode_essai",
+      "effet": {
+        "debut": "2021-12-24",
+        "condition": "Texte de base, étendu par arrêté du 17 décembre 2021 (JO du 23 décembre 2021)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000043562679",
+          "titre_texte": "Convention collective nationale du commerce de détail alimentaire non spécialisé du 12 janvier 2021",
+          "article": "KALIARTI000043562743",
+          "num": "16",
+          "extension": "2021-12-23"
+        }
+      ],
+      "parametres": {
+        "conclu_le": "2021-01-12",
+        "lignes": [
+          {
+            "categories": [
+              "employe",
+              "ouvrier"
+            ],
+            "duree": 1,
+            "unite": "mois"
+          },
+          {
+            "categories": [
+              "technicien",
+              "agent_maitrise"
+            ],
+            "duree": 2,
+            "unite": "mois"
+          },
+          {
+            "categories": [
+              "cadre"
+            ],
+            "duree": 3,
+            "unite": "mois"
+          }
+        ]
+      },
+      "notes": [
+        "Pas de renouvellement prévu.",
+        "Prolongée de la durée des absences."
+      ]
+    },
+    {
+      "id": "preavis.2021",
+      "theme": "preavis",
+      "effet": {
+        "debut": "2021-12-24",
+        "condition": "Texte de base, étendu par arrêté du 17 décembre 2021 (JO du 23 décembre 2021)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000043562679",
+          "titre_texte": "Convention collective nationale du commerce de détail alimentaire non spécialisé du 12 janvier 2021",
+          "article": "KALIARTI000043562749",
+          "num": "20",
+          "extension": "2021-12-23"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "motif": "tous",
+            "niveaux": [
+              "E1",
+              "E2",
+              "E3",
+              "E4",
+              "E5",
+              "E6",
+              "E7"
+            ],
+            "duree": 1,
+            "unite": "mois"
+          },
+          {
+            "motif": "licenciement",
+            "niveaux": [
+              "E1",
+              "E2",
+              "E3",
+              "E4",
+              "E5",
+              "E6",
+              "E7"
+            ],
+            "anciennete_min_annees": 2,
+            "duree": 2,
+            "unite": "mois"
+          },
+          {
+            "motif": "tous",
+            "niveaux": [
+              "AM1",
+              "AM2"
+            ],
+            "duree": 2,
+            "unite": "mois"
+          },
+          {
+            "motif": "tous",
+            "niveaux": [
+              "C1",
+              "C2"
+            ],
+            "duree": 3,
+            "unite": "mois"
+          }
+        ]
+      },
+      "notes": [
+        "2 heures par jour pour chercher un emploi pendant le préavis de licenciement."
+      ]
+    },
+    {
+      "id": "maladie.non_pro.2021",
+      "theme": "maladie",
+      "effet": {
+        "debut": "2021-12-24",
+        "condition": "Texte de base, étendu par arrêté du 17 décembre 2021 (JO du 23 décembre 2021)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-14",
+      "source": [
+        {
+          "texte": "KALITEXT000043562679",
+          "titre_texte": "Convention collective nationale du commerce de détail alimentaire non spécialisé du 12 janvier 2021",
+          "article": "KALIARTI000043562827",
+          "num": "40.1",
+          "extension": "2021-12-23"
+        }
+      ],
+      "parametres": {
+        "origine": "non_professionnelle",
+        "carence_jours": 7,
+        "anciennete_min_mois": 12,
+        "periode_reference_mois": 12,
+        "deduction_ij": "brutes",
+        "paliers": [
+          {
+            "anciennete_min_annees": 1,
+            "carence_jours": 7,
+            "periodes": [
+              {
+                "jours": 30,
+                "taux": 90
+              },
+              {
+                "jours": 30,
+                "taux": 66.66
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 3,
+            "carence_jours": 7,
+            "periodes": [
+              {
+                "jours": 40,
+                "taux": 90
+              },
+              {
+                "jours": 30,
+                "taux": 66.66
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 5,
+            "carence_jours": 5,
+            "periodes": [
+              {
+                "jours": 50,
+                "taux": 90
+              },
+              {
+                "jours": 40,
+                "taux": 66.66
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 10,
+            "carence_jours": 2,
+            "periodes": [
+              {
+                "jours": 60,
+                "taux": 90
+              },
+              {
+                "jours": 50,
+                "taux": 66.66
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 15,
+            "carence_jours": 2,
+            "periodes": [
+              {
+                "jours": 70,
+                "taux": 90
+              },
+              {
+                "jours": 60,
+                "taux": 66.66
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 20,
+            "carence_jours": 2,
+            "periodes": [
+              {
+                "jours": 80,
+                "taux": 90
+              },
+              {
+                "jours": 70,
+                "taux": 66.66
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 25,
+            "carence_jours": 2,
+            "periodes": [
+              {
+                "jours": 90,
+                "taux": 90
+              },
+              {
+                "jours": 90,
+                "taux": 66.66
+              }
+            ]
+          }
+        ],
+        "assiette": "brut",
+        "plafond_net": true,
+        "salaire_reference": "moyenne des 3 derniers mois de salaires bruts, avec 3/12 des gratifications et primes annuelles",
+        "decompte": "12 mois précédant l'arrêt",
+        "citations": [
+          {
+            "sujet": "reference",
+            "extrait": "La rémunération à prendre en considération est celle correspondant à la moyenne des 3 derniers mois de salaires bruts (avec prise en compte de 3/12 des gratifications et primes annuelles).",
+            "num": "40.1",
+            "article": "KALIARTI000043562827"
+          },
+          {
+            "sujet": "plafond",
+            "extrait": "un montant supérieur à la rémunération nette qu'il aurait effectivement perçue s'il avait continué à travailler",
+            "num": "40.1",
+            "article": "KALIARTI000043562827"
+          },
+          {
+            "sujet": "decompte",
+            "extrait": "il est tenu compte des indemnisations déjà effectuées au cours des 12 mois précédant l'arrêt de travail",
+            "num": "40.1",
+            "article": "KALIARTI000043562827"
+          }
+        ]
+      },
+      "notes": [
+        "Indemnisation à partir du 8e jour (1 et 3 ans), du 6e jour (5 ans), du 3e jour (10 ans et plus).",
+        "Dès le 1er jour en cas d'hospitalisation."
+      ]
+    },
+    {
+      "id": "maladie.pro.2021",
+      "theme": "maladie",
+      "effet": {
+        "debut": "2021-12-24",
+        "condition": "Texte de base, étendu par arrêté du 17 décembre 2021 (JO du 23 décembre 2021)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-14",
+      "source": [
+        {
+          "texte": "KALITEXT000043562679",
+          "titre_texte": "Convention collective nationale du commerce de détail alimentaire non spécialisé du 12 janvier 2021",
+          "article": "KALIARTI000043562828",
+          "num": "40.2",
+          "extension": "2021-12-23"
+        }
+      ],
+      "parametres": {
+        "origine": "professionnelle",
+        "carence_jours": 0,
+        "anciennete_min_mois": 0,
+        "periode_reference_mois": 12,
+        "deduction_ij": "brutes",
+        "paliers": [
+          {
+            "anciennete_min_annees": 0,
+            "periodes": [
+              {
+                "jours": 40,
+                "taux": 90
+              },
+              {
+                "jours": 30,
+                "taux": 66
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 3,
+            "periodes": [
+              {
+                "jours": 50,
+                "taux": 90
+              },
+              {
+                "jours": 40,
+                "taux": 66
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 5,
+            "periodes": [
+              {
+                "jours": 60,
+                "taux": 90
+              },
+              {
+                "jours": 50,
+                "taux": 66
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 10,
+            "periodes": [
+              {
+                "jours": 70,
+                "taux": 90
+              },
+              {
+                "jours": 60,
+                "taux": 66
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 15,
+            "periodes": [
+              {
+                "jours": 80,
+                "taux": 90
+              },
+              {
+                "jours": 70,
+                "taux": 66
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 20,
+            "periodes": [
+              {
+                "jours": 90,
+                "taux": 90
+              },
+              {
+                "jours": 80,
+                "taux": 66
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 25,
+            "periodes": [
+              {
+                "jours": 100,
+                "taux": 90
+              },
+              {
+                "jours": 90,
+                "taux": 66
+              }
+            ]
+          }
+        ],
+        "assiette": "brut",
+        "plafond_net": true,
+        "salaire_reference": "moyenne des 3 derniers mois de salaires bruts, avec 3/12 des gratifications et primes annuelles",
+        "decompte": "12 mois précédant l'arrêt",
+        "citations": [
+          {
+            "sujet": "reference",
+            "extrait": "La rémunération à prendre en considération est celle correspondant à la moyenne des 3 derniers mois de salaires bruts (avec prise en compte de 3/12 des gratifications et primes annuelles).",
+            "num": "40.1",
+            "article": "KALIARTI000043562827"
+          },
+          {
+            "sujet": "plafond",
+            "extrait": "un montant supérieur à la rémunération nette qu'il aurait effectivement perçue s'il avait continué à travailler",
+            "num": "40.1",
+            "article": "KALIARTI000043562827"
+          },
+          {
+            "sujet": "decompte",
+            "extrait": "il est tenu compte des indemnisations déjà effectuées au cours des 12 mois précédant l'arrêt de travail",
+            "num": "40.1",
+            "article": "KALIARTI000043562827"
+          }
+        ]
+      },
+      "notes": [
+        "Accident du travail ou de trajet (la maladie professionnelle n'est pas citée par l'article 40.2).",
+        "Seuils « plus de 3 ans », « plus de 5 ans »… lus comme « à partir de »."
+      ]
+    },
+    {
+      "id": "majorations.2024",
+      "theme": "majorations",
+      "effet": {
+        "debut": "2024-04-04",
+        "condition": "Article 30.4, étendu par arrêté du 22 mars 2024 (JO du 3 avril 2024)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000043562679",
+          "titre_texte": "Convention collective nationale du commerce de détail alimentaire non spécialisé du 12 janvier 2021",
+          "article": "KALIARTI000047540469",
+          "num": "30.4",
+          "extension": "2024-04-03"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "nuit",
+            "libelle": "Heures entre 21 h et 22 h",
+            "taux": 5,
+            "unite": "pourcent"
+          },
+          {
+            "type": "nuit",
+            "libelle": "Heures entre 22 h et 6 h",
+            "taux": 20,
+            "unite": "pourcent"
+          }
+        ]
+      },
+      "notes": [
+        "Heures supplémentaires : taux légaux.",
+        "Jours fériés travaillés (art. 32, non étendu) : repos équivalent ou paiement des heures en plus, au choix du salarié."
+      ]
+    }
+  ],
+  "sans_disposition": {
+    "anciennete": "Pas de prime d'ancienneté conventionnelle.",
+    "primes": "Pas de 13e mois ni de prime de vacances conventionnelle.",
+    "anciennete_absences": "Code du travail : Art. 42.5 : maternité, adoption et congé parental « pris en compte » (rappel général ; le congé parental à temps plein reste compté pour moitié, lecture à confirmer). (Relu sur Légifrance le 24/11/2026.)"
+  },
+  "notes": [
+    "Une nouvelle classification (avenant du 2 juillet 2026, non étendu) est prévue au 1er janvier 2028."
+  ]
+}

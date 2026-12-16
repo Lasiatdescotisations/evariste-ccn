@@ -1,0 +1,609 @@
+{
+  "idcc": "1619",
+  "titre": "Convention collective nationale des cabinets dentaires du 17 janvier 1992",
+  "titre_court": "Cabinets dentaires",
+  "mots_cles": [
+    "cabinets dentaires",
+    "dentiste",
+    "assistant dentaire",
+    "chirurgien-dentiste",
+    "prothésiste"
+  ],
+  "kali": {
+    "cont": "KALICONT000005635655",
+    "piste": "2026-12-13"
+  },
+  "classifications": [
+    {
+      "id": "emplois",
+      "libelle": "Emplois de la grille des taux minimaux (annexe II)",
+      "categorie": "tous",
+      "niveaux": [
+        {
+          "id": "entretien",
+          "libelle": "Personnel d'entretien",
+          "categorie": "employe",
+          "coefficient": 1,
+          "alias_dsn": [
+            "entretien|m[ée]nage"
+          ]
+        },
+        {
+          "id": "receptionniste",
+          "libelle": "Réceptionniste ou hôtesse d'accueil",
+          "categorie": "employe",
+          "coefficient": 2,
+          "alias_dsn": [
+            "r[ée]ception|h[ôo]tesse|accueil"
+          ]
+        },
+        {
+          "id": "secretaire_st",
+          "libelle": "Secrétaire (ST)",
+          "categorie": "employe",
+          "coefficient": 3,
+          "alias_dsn": [
+            "secr[ée]taire"
+          ]
+        },
+        {
+          "id": "aide_dentaire",
+          "libelle": "Aide dentaire",
+          "categorie": "technicien",
+          "coefficient": 4,
+          "alias_dsn": [
+            "\\baide\\s+dentaire"
+          ]
+        },
+        {
+          "id": "assistant_dentaire",
+          "libelle": "Assistant dentaire",
+          "categorie": "technicien",
+          "coefficient": 5,
+          "alias_dsn": [
+            "assistant\\w*\\s+dentaire"
+          ]
+        },
+        {
+          "id": "prothesiste_1",
+          "libelle": "Prothésiste dentaire, niveau 1",
+          "categorie": "technicien",
+          "coefficient": 6,
+          "alias_dsn": [
+            "proth[ée]sist\\w*.*\\b1\\b"
+          ]
+        },
+        {
+          "id": "prothesiste_2",
+          "libelle": "Prothésiste dentaire, niveau 2",
+          "categorie": "technicien",
+          "coefficient": 7,
+          "alias_dsn": [
+            "proth[ée]sist\\w*.*\\b2\\b"
+          ]
+        },
+        {
+          "id": "prothesiste_3",
+          "libelle": "Prothésiste dentaire, niveau 3",
+          "categorie": "technicien",
+          "coefficient": 8,
+          "alias_dsn": [
+            "proth[ée]sist\\w*.*\\b3\\b"
+          ]
+        },
+        {
+          "id": "prothesiste_4",
+          "libelle": "Prothésiste dentaire, niveau 4",
+          "categorie": "technicien",
+          "coefficient": 9,
+          "alias_dsn": [
+            "proth[ée]sist\\w*.*\\b4\\b"
+          ]
+        }
+      ]
+    }
+  ],
+  "regles": [
+    {
+      "id": "minima.2025",
+      "theme": "minima",
+      "effet": {
+        "debut": "2025-03-30",
+        "fin": "2026-07-23",
+        "condition": "Toutes entreprises : lendemain de la publication de l'arrêté d'extension (JO du 29 mars 2025) ; adhérents CDF : dès le 1er janvier 2025."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000051352480",
+          "titre_texte": "Accord du 5 décembre 2024 relatif aux salaires (applicable impérativement au 1er janvier 2025)",
+          "article": "KALIARTI000051352491",
+          "num": "Annexe",
+          "extension": "2025-03-29"
+        }
+      ],
+      "parametres": {
+        "unite": "horaire",
+        "valeurs": [
+          {
+            "niveau": "entretien",
+            "montant": 11.88
+          },
+          {
+            "niveau": "receptionniste",
+            "montant": 11.88
+          },
+          {
+            "niveau": "secretaire_st",
+            "montant": 13.58
+          },
+          {
+            "niveau": "aide_dentaire",
+            "montant": 12.37
+          },
+          {
+            "niveau": "assistant_dentaire",
+            "montant": 13.72
+          },
+          {
+            "niveau": "prothesiste_1",
+            "montant": 12.75
+          },
+          {
+            "niveau": "prothesiste_2",
+            "montant": 16.1
+          },
+          {
+            "niveau": "prothesiste_3",
+            "montant": 19.91
+          },
+          {
+            "niveau": "prothesiste_4",
+            "montant": 21.68
+          }
+        ]
+      },
+      "notes": [
+        "Les montants égaux au SMIC de la date de signature (personnel d'entretien, réceptionniste) suivent ensuite le SMIC légal."
+      ]
+    },
+    {
+      "id": "minima.2026",
+      "theme": "minima",
+      "effet": {
+        "debut": "2026-07-24",
+        "condition": "Toutes entreprises : lendemain de la publication de l'arrêté d'extension (JO du 23 juillet 2026) ; adhérents CDF : dès le 1er janvier 2026."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000054880705",
+          "titre_texte": "Accord du 12 février 2026 relatif aux salaires au 1er janvier 2026",
+          "article": "KALIARTI000054880716",
+          "num": "Annexe",
+          "extension": "2026-07-23"
+        }
+      ],
+      "parametres": {
+        "unite": "horaire",
+        "valeurs": [
+          {
+            "niveau": "entretien",
+            "montant": 12.02
+          },
+          {
+            "niveau": "receptionniste",
+            "montant": 12.02
+          },
+          {
+            "niveau": "secretaire_st",
+            "montant": 13.78
+          },
+          {
+            "niveau": "aide_dentaire",
+            "montant": 12.56
+          },
+          {
+            "niveau": "assistant_dentaire",
+            "montant": 13.93
+          },
+          {
+            "niveau": "prothesiste_1",
+            "montant": 12.94
+          },
+          {
+            "niveau": "prothesiste_2",
+            "montant": 16.34
+          },
+          {
+            "niveau": "prothesiste_3",
+            "montant": 20.21
+          },
+          {
+            "niveau": "prothesiste_4",
+            "montant": 22.0
+          }
+        ]
+      },
+      "notes": [
+        "Les montants égaux au SMIC de la date de signature (personnel d'entretien, réceptionniste) suivent ensuite le SMIC légal.",
+        "Contrats de professionnalisation : 90 % du SMIC avant 26 ans ; à partir de 26 ans, SMIC (assistant) ou 85 % du minimum du niveau visé (prothésiste)."
+      ]
+    },
+    {
+      "id": "primes.2026",
+      "theme": "primes",
+      "effet": {
+        "debut": "2026-07-24",
+        "condition": "Lendemain de la publication de l'arrêté d'extension (JO du 23 juillet 2026)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000054880705",
+          "titre_texte": "Accord du 12 février 2026 relatif aux salaires au 1er janvier 2026",
+          "article": "KALIARTI000054880716",
+          "num": "Annexe",
+          "extension": "2026-07-23"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "autre",
+            "libelle": "Prime de secrétariat (titre VIII de la convention)",
+            "montant": 205,
+            "periodicite": "mensuelle",
+            "niveaux": [
+              "secretaire_st"
+            ]
+          },
+          {
+            "type": "autre",
+            "libelle": "Mention complémentaire administrative (attestation CPNE-FP, art. 5.2 annexe I)",
+            "montant": 220,
+            "periodicite": "mensuelle"
+          },
+          {
+            "type": "autre",
+            "libelle": "Mention complémentaire ODF et paro-implantologie (art. 5.3 annexe I)",
+            "montant": 215,
+            "periodicite": "mensuelle"
+          }
+        ]
+      },
+      "notes": [
+        "Montants mensuels proratisés pour les temps partiels.",
+        "Lecture : périodicité mensuelle déduite de la grille, à confirmer.",
+        "Chèques-repas (art. 1.10) : à la demande du salarié, participation de l'employeur de 50 % par journée complète."
+      ]
+    },
+    {
+      "id": "essai.2010",
+      "theme": "periode_essai",
+      "effet": {
+        "debut": "2010-04-25",
+        "condition": "Article 3.4 révisé par avenant du 25 septembre 2009, étendu par arrêté du 14 avril 2010 (JO du 24 avril 2010)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000005649090",
+          "titre_texte": "Convention collective nationale des cabinets dentaires du 17 janvier 1992",
+          "article": "KALIARTI000021949171",
+          "num": "3.4",
+          "extension": "2010-04-24"
+        }
+      ],
+      "parametres": {
+        "conclu_le": "2009-09-25",
+        "lignes": [
+          {
+            "categories": [
+              "tous"
+            ],
+            "duree": 2,
+            "unite": "mois",
+            "renouvellement": 2
+          }
+        ]
+      },
+      "notes": [
+        "CDD : 1 jour par semaine (2 semaines maxi) jusqu'à 6 mois, 1 mois au-delà, non renouvelable.",
+        "Délais de prévenance : légaux (24 h, 48 h, 2 semaines, 1 mois)."
+      ]
+    },
+    {
+      "id": "preavis.2024",
+      "theme": "preavis",
+      "effet": {
+        "debut": "2024-02-11",
+        "condition": "Article 3.11 révisé, étendu par arrêté du 2 février 2024 (JO du 10 février 2024)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000005649090",
+          "titre_texte": "Convention collective nationale des cabinets dentaires du 17 janvier 1992",
+          "article": "KALIARTI000048979491",
+          "num": "3.11",
+          "extension": "2024-02-10"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "motif": "tous",
+            "categories": [
+              "tous"
+            ],
+            "duree": 15,
+            "unite": "jours"
+          },
+          {
+            "motif": "tous",
+            "categories": [
+              "tous"
+            ],
+            "anciennete_min_annees": 0.5,
+            "duree": 1,
+            "unite": "mois"
+          },
+          {
+            "motif": "tous",
+            "categories": [
+              "tous"
+            ],
+            "anciennete_min_annees": 2,
+            "duree": 2,
+            "unite": "mois"
+          },
+          {
+            "motif": "tous",
+            "categories": [
+              "cadre"
+            ],
+            "anciennete_min_annees": 1,
+            "duree": 3,
+            "unite": "mois",
+            "condition": "au moins 1 an dans le statut cadre"
+          }
+        ]
+      },
+      "notes": [
+        "2 heures par jour pour chercher un emploi (15 minutes par heure de travail quotidienne sous 16 h par semaine).",
+        "Réduction à 30 jours si le salarié (6 mois de présence) trouve un emploi pendant le préavis."
+      ]
+    },
+    {
+      "id": "maladie.2001",
+      "theme": "maladie",
+      "effet": {
+        "debut": "2001-04-14",
+        "debut_estime": true,
+        "condition": "Article 4.2 (avenant de 2000) étendu par arrêté du 3 avril 2001 (date de publication à confirmer)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-14",
+      "source": [
+        {
+          "texte": "KALITEXT000005649090",
+          "titre_texte": "Convention collective nationale des cabinets dentaires du 17 janvier 1992",
+          "article": "KALIARTI000005779648",
+          "num": "4.2"
+        }
+      ],
+      "parametres": {
+        "origine": "toutes",
+        "carence_jours": 3,
+        "anciennete_min_mois": 12,
+        "periode_reference_mois": 12,
+        "deduction_ij": "nettes",
+        "paliers": [
+          {
+            "anciennete_min_annees": 1,
+            "periodes": [
+              {
+                "jours": 27,
+                "taux": 100
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 3,
+            "periodes": [
+              {
+                "jours": 37,
+                "taux": 100
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 8,
+            "periodes": [
+              {
+                "jours": 47,
+                "taux": 100
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 13,
+            "periodes": [
+              {
+                "jours": 57,
+                "taux": 100
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 18,
+            "periodes": [
+              {
+                "jours": 67,
+                "taux": 100
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 23,
+            "periodes": [
+              {
+                "jours": 77,
+                "taux": 100
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 28,
+            "periodes": [
+              {
+                "jours": 87,
+                "taux": 100
+              }
+            ]
+          }
+        ],
+        "assiette": "net",
+        "plafond_net": true,
+        "salaire_reference": "salaire net que le salarié percevrait en activité (CSG-CRDS à sa charge prises en compte)",
+        "decompte": "12 mois consécutifs",
+        "citations": [
+          {
+            "sujet": "assiette",
+            "extrait": "la notion de salaire maintenu à 100 % […] ne fait référence qu'à des sommes nettes afin que la rémunération nette du salarié en congé maladie ne soit pas supérieure à la rémunération nette qu'il aurait perçue en activité",
+            "num": "4.2.2",
+            "article": "KALIARTI000005779648"
+          },
+          {
+            "sujet": "decompte",
+            "extrait": "Si plusieurs congés, pour cause de maladie ou d'accident, sont accordés à un salarié au cours d'une période de 12 mois consécutifs, la durée totale d'indemnisation au cours de cette période ne pourra excéder la durée à laquelle son ancienneté lui donne droit.",
+            "num": "4.2.2",
+            "article": "KALIARTI000005779648"
+          }
+        ]
+      },
+      "notes": [
+        "Lecture : indemnisation du 4e au 30e jour (1 à 3 ans) … du 4e au 90e jour (28 ans), soit 27 à 87 jours à 100 % du net. Le texte vise l'« accident de travail » mais l'article traite du maintien de salaire en général : à confirmer.",
+        "Temps partiels avec 1 an d'ancienneté couverts même sans droits aux IJ (IJ reconstituées).",
+        "Ensuite : régime de prévoyance."
+      ]
+    },
+    {
+      "id": "anciennete.1992",
+      "theme": "anciennete",
+      "effet": {
+        "debut": "1992-01-17",
+        "debut_estime": true
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000005649090",
+          "titre_texte": "Convention collective nationale des cabinets dentaires du 17 janvier 1992",
+          "article": "KALIARTI000005779640",
+          "num": "3.15"
+        }
+      ],
+      "parametres": {
+        "base": "minimum_conventionnel",
+        "paliers": [
+          {
+            "annees": 2,
+            "taux": 2
+          },
+          {
+            "annees": 3,
+            "taux": 3
+          },
+          {
+            "annees": 4,
+            "taux": 4
+          },
+          {
+            "annees": 5,
+            "taux": 5
+          },
+          {
+            "annees": 6,
+            "taux": 6
+          },
+          {
+            "annees": 7,
+            "taux": 7
+          },
+          {
+            "annees": 8,
+            "taux": 8
+          },
+          {
+            "annees": 9,
+            "taux": 9
+          },
+          {
+            "annees": 10,
+            "taux": 10
+          },
+          {
+            "annees": 11,
+            "taux": 11
+          },
+          {
+            "annees": 12,
+            "taux": 12
+          },
+          {
+            "annees": 13,
+            "taux": 13
+          },
+          {
+            "annees": 14,
+            "taux": 14
+          },
+          {
+            "annees": 15,
+            "taux": 15
+          },
+          {
+            "annees": 16,
+            "taux": 16
+          },
+          {
+            "annees": 17,
+            "taux": 17
+          },
+          {
+            "annees": 18,
+            "taux": 18
+          },
+          {
+            "annees": 19,
+            "taux": 19
+          },
+          {
+            "annees": 20,
+            "taux": 20
+          }
+        ],
+        "annees_max": 20,
+        "incluse_dans_minimum": false
+      },
+      "notes": [
+        "2 % à 2 ans, +1 % par an jusqu'à 20 %. Ligne à part sur le bulletin."
+      ]
+    }
+  ],
+  "sans_disposition": {
+    "majorations": "Pas de majoration conventionnelle propre (heures supplémentaires : taux légaux). Gardes et astreintes du dimanche : art. 6.1.4.",
+    "anciennete_absences": "Code du travail : Aucune règle sur la maladie. (Relu sur Légifrance le 24/11/2026.)"
+  },
+  "notes": [
+    "Convention absente de kali-data : lue via l'API Légifrance (PISTE)."
+  ]
+}

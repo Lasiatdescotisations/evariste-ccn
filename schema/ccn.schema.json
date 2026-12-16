@@ -1,0 +1,1674 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/Lasiatdescotisations/ccn-executables/schema/ccn.schema.json",
+  "title": "Convention collective exécutable",
+  "description": "Une convention par fichier (ccn/<IDCC>.json). Chaque règle porte sa période d'effet et sa source article par article (identifiants KALI).",
+  "type": "object",
+  "required": [
+    "idcc",
+    "titre",
+    "kali",
+    "classifications",
+    "regles"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "idcc": {
+      "type": "string",
+      "pattern": "^[0-9]{4}$"
+    },
+    "titre": {
+      "type": "string"
+    },
+    "titre_court": {
+      "type": "string"
+    },
+    "kali": {
+      "type": "object",
+      "description": "Conteneur KALI de la convention et version des données ouvertes utilisée pour le relevé.",
+      "required": [
+        "cont"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "cont": {
+          "type": "string",
+          "pattern": "^KALICONT[0-9]{12}$"
+        },
+        "kali_data": {
+          "type": "string",
+          "description": "Version de @socialgouv/kali-data lue lors du dernier relevé."
+        },
+        "piste": {
+          "type": "string",
+          "format": "date",
+          "description": "Date du relevé fait par l'API Légifrance (PISTE), pour une CCN absente de kali-data."
+        },
+        "legifrance": {
+          "type": "string",
+          "format": "date",
+          "description": "Date du relevé fait directement sur legifrance.gouv.fr (navigateur), pour une CCN absente de kali-data quand PISTE est indisponible."
+        }
+      }
+    },
+    "classifications": {
+      "type": "array",
+      "description": "Grilles de classification. Une même grille peut servir à plusieurs règles (minima, préavis…).",
+      "items": {
+        "$ref": "#/$defs/grille"
+      }
+    },
+    "regles": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/regle"
+      }
+    },
+    "notes": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "sans_disposition": {
+      "type": "object",
+      "description": "Thèmes pour lesquels la convention ne prévoit rien de plus que la loi (clé = thème, valeur = constat en clair).",
+      "propertyNames": {
+        "enum": [
+          "minima",
+          "anciennete",
+          "maladie",
+          "majorations",
+          "preavis",
+          "periode_essai",
+          "primes",
+          "deplacements",
+          "conges",
+          "absences",
+          "feries",
+          "avantages",
+          "temps_travail",
+          "nuit",
+          "anciennete_absences"
+        ]
+      },
+      "additionalProperties": {
+        "type": "string"
+      }
+    },
+    "mots_cles": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Abréviations, noms usuels et métiers, pour la recherche sur la page de consultation."
+    }
+  },
+  "$defs": {
+    "date": {
+      "type": "string",
+      "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"
+    },
+    "categorie": {
+      "enum": [
+        "ouvrier",
+        "employe",
+        "technicien",
+        "agent_maitrise",
+        "etam",
+        "cadre",
+        "tous"
+      ]
+    },
+    "source": {
+      "type": "object",
+      "description": "Rattachement à un article précis. 'article' est l'identifiant KALIARTI suivi par la veille.",
+      "required": [
+        "num"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "texte": {
+          "type": "string",
+          "pattern": "^KALITEXT[0-9]{12}$"
+        },
+        "titre_texte": {
+          "type": "string"
+        },
+        "article": {
+          "type": "string",
+          "pattern": "^KALIARTI[0-9]{12}$"
+        },
+        "num": {
+          "type": "string",
+          "description": "Numéro d'article tel qu'affiché (ex. « 4.5 », « Annexe »)."
+        },
+        "extension": {
+          "description": "Date de l'arrêté d'extension, ou null si non étendu.",
+          "anyOf": [
+            {
+              "$ref": "#/$defs/date"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "url": {
+          "type": "string",
+          "description": "Source secondaire (page web) quand le texte n'est pas dans KALI ; la règle reste alors au statut brouillon."
+        }
+      },
+      "anyOf": [
+        {
+          "required": [
+            "texte",
+            "article"
+          ]
+        },
+        {
+          "required": [
+            "url"
+          ]
+        }
+      ]
+    },
+    "grille": {
+      "type": "object",
+      "required": [
+        "id",
+        "libelle",
+        "niveaux"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z0-9_-]+$"
+        },
+        "libelle": {
+          "type": "string"
+        },
+        "categorie": {
+          "$ref": "#/$defs/categorie"
+        },
+        "source": {
+          "$ref": "#/$defs/source"
+        },
+        "niveaux": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "id",
+              "libelle"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "id": {
+                "type": "string",
+                "description": "Clé stable, unique dans la grille (ex. « 2.1-105 »)."
+              },
+              "libelle": {
+                "type": "string"
+              },
+              "categorie": {
+                "$ref": "#/$defs/categorie"
+              },
+              "position": {
+                "type": "string"
+              },
+              "coefficient": {
+                "type": "number"
+              },
+              "alias_dsn": {
+                "type": "array",
+                "description": "Expressions régulières (insensibles à la casse) reconnaissant la classification déclarée en DSN (rubrique S21.G00.40.041, texte libre).",
+                "items": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "regle": {
+      "type": "object",
+      "required": [
+        "id",
+        "theme",
+        "effet",
+        "statut",
+        "source",
+        "parametres"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z0-9_.-]+$"
+        },
+        "theme": {
+          "enum": [
+            "minima",
+            "anciennete",
+            "maladie",
+            "majorations",
+            "preavis",
+            "periode_essai",
+            "primes",
+            "deplacements",
+            "conges",
+            "absences",
+            "feries",
+            "avantages",
+            "temps_travail",
+            "nuit",
+            "anciennete_absences"
+          ]
+        },
+        "effet": {
+          "type": "object",
+          "required": [
+            "debut"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "debut": {
+              "$ref": "#/$defs/date"
+            },
+            "fin": {
+              "anyOf": [
+                {
+                  "$ref": "#/$defs/date"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "condition": {
+              "type": "string",
+              "description": "Condition d'entrée en vigueur en clair (ex. « 1er jour du mois suivant l'arrêté d'extension »)."
+            },
+            "debut_estime": {
+              "type": "boolean",
+              "description": "true : 'debut' est la date du texte (signature) et non la date d'effet exacte, qui reste à relever."
+            }
+          }
+        },
+        "champ": {
+          "type": "object",
+          "description": "Salariés visés. Absent = tous.",
+          "additionalProperties": false,
+          "properties": {
+            "categories": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/categorie"
+              }
+            },
+            "grille": {
+              "type": "string"
+            },
+            "niveaux": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "effectif_min": {
+              "type": "integer"
+            },
+            "effectif_max": {
+              "type": "integer"
+            },
+            "territoire": {
+              "type": "string",
+              "description": "Territoire d'application (région, département) pour les règles fixées par accord territorial. Absent = national."
+            },
+            "adherents": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              },
+              "description": "Règle non étendue : ne s'applique qu'aux entreprises adhérentes à l'une de ces organisations patronales."
+            },
+            "activite": {
+              "type": "string",
+              "description": "Secteur d'activité visé quand la convention fixe des règles différentes selon l'activité (ex. transport de marchandises, transport de voyageurs). Absent = toutes activités."
+            }
+          }
+        },
+        "statut": {
+          "enum": [
+            "brouillon",
+            "relu",
+            "valide"
+          ],
+          "description": "brouillon : extrait automatiquement ; relu : recoupé avec le texte ; valide : validé par l'auteur."
+        },
+        "verifie_le": {
+          "$ref": "#/$defs/date"
+        },
+        "source": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/source"
+          }
+        },
+        "parametres": {
+          "type": "object"
+        },
+        "notes": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "theme": {
+                "const": "minima"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "parametres": {
+                "$ref": "#/$defs/p_minima"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "theme": {
+                "const": "anciennete"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "parametres": {
+                "$ref": "#/$defs/p_anciennete"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "theme": {
+                "const": "maladie"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "parametres": {
+                "$ref": "#/$defs/p_maladie"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "theme": {
+                "const": "majorations"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "parametres": {
+                "$ref": "#/$defs/p_majorations"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "theme": {
+                "const": "preavis"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "parametres": {
+                "$ref": "#/$defs/p_duree_par_niveau"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "theme": {
+                "const": "periode_essai"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "parametres": {
+                "$ref": "#/$defs/p_essai"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "theme": {
+                "const": "primes"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "parametres": {
+                "$ref": "#/$defs/p_primes"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "theme": {
+                "const": "deplacements"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "parametres": {
+                "$ref": "#/$defs/p_deplacements"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "theme": {
+                "const": "conges"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "parametres": {
+                "$ref": "#/$defs/p_conges"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "theme": {
+                "const": "absences"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "parametres": {
+                "$ref": "#/$defs/p_absences"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "theme": {
+                "const": "feries"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "parametres": {
+                "$ref": "#/$defs/p_feries"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "theme": {
+                "const": "avantages"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "parametres": {
+                "$ref": "#/$defs/p_avantages"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "theme": {
+                "const": "temps_travail"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "parametres": {
+                "$ref": "#/$defs/p_temps_travail"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "theme": {
+                "const": "nuit"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "parametres": {
+                "$ref": "#/$defs/p_nuit"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "theme": {
+                "const": "anciennete_absences"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "parametres": {
+                "$ref": "#/$defs/p_anciennete_absences"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "p_minima": {
+      "type": "object",
+      "required": [
+        "unite",
+        "valeurs"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "unite": {
+          "enum": [
+            "mensuel",
+            "annuel",
+            "horaire"
+          ]
+        },
+        "base_horaire_mensuelle": {
+          "type": "number",
+          "description": "Durée de référence du minimum mensuel (151,67 h par défaut)."
+        },
+        "assiette": {
+          "type": "string",
+          "description": "Éléments inclus ou exclus de la comparaison, en clair."
+        },
+        "valeur_point": {
+          "type": "number",
+          "description": "Si le minimum se calcule par point : minimum = coefficient × valeur_point (+ fixe)."
+        },
+        "fixe": {
+          "type": "number"
+        },
+        "valeurs": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "niveau",
+              "montant"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "niveau": {
+                "type": "string"
+              },
+              "montant": {
+                "type": "number"
+              }
+            }
+          }
+        }
+      }
+    },
+    "p_anciennete": {
+      "type": "object",
+      "required": [
+        "base"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "base": {
+          "enum": [
+            "minimum_conventionnel",
+            "salaire_reel",
+            "valeur_point",
+            "montant_fixe"
+          ],
+          "description": "Assiette de la prime."
+        },
+        "paliers": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "annees",
+              "taux"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "annees": {
+                "type": "number"
+              },
+              "taux": {
+                "type": "number",
+                "description": "En % de la base, ou montant si base = montant_fixe."
+              }
+            }
+          }
+        },
+        "incluse_dans_minimum": {
+          "type": "boolean"
+        },
+        "annees_min": {
+          "type": "number",
+          "description": "Ancienneté à partir de laquelle la prime est due."
+        },
+        "annees_max": {
+          "type": "number",
+          "description": "Plafond d'années prises en compte."
+        },
+        "taux_par_niveau": {
+          "type": "array",
+          "description": "Taux propre à chaque niveau, appliqué par année d'ancienneté.",
+          "items": {
+            "type": "object",
+            "required": [
+              "niveau",
+              "taux"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "niveau": {
+                "type": "string"
+              },
+              "taux": {
+                "type": "number"
+              }
+            }
+          }
+        },
+        "formule": {
+          "type": "string",
+          "description": "Formule en clair quand les paliers ne suffisent pas."
+        },
+        "parametre_externe": {
+          "type": "string",
+          "description": "Paramètre fixé hors de la convention nationale (ex. valeur du point territoriale)."
+        }
+      }
+    },
+    "p_maladie": {
+      "type": "object",
+      "required": [
+        "paliers"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "carence_jours": {
+          "type": "integer"
+        },
+        "anciennete_min_mois": {
+          "type": "number"
+        },
+        "periode_reference_mois": {
+          "type": "integer",
+          "description": "Période glissante (en mois) sur laquelle les durées d'indemnisation se décomptent ; absente si le décompte se fait par année civile (voir decompte)."
+        },
+        "deduction_ij": {
+          "enum": [
+            "brutes",
+            "nettes",
+            "non"
+          ]
+        },
+        "paliers": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "anciennete_min_annees",
+              "periodes"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "anciennete_min_annees": {
+                "type": "number"
+              },
+              "periodes": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "required": [
+                    "jours",
+                    "taux"
+                  ],
+                  "additionalProperties": false,
+                  "properties": {
+                    "jours": {
+                      "type": "integer"
+                    },
+                    "taux": {
+                      "type": "number"
+                    }
+                  }
+                }
+              },
+              "carence_jours": {
+                "type": "integer",
+                "minimum": 0,
+                "description": "Carence propre à ce palier d'ancienneté, si elle diffère de celle de la règle."
+              }
+            }
+          }
+        },
+        "origine": {
+          "enum": [
+            "toutes",
+            "non_professionnelle",
+            "professionnelle"
+          ],
+          "description": "Origine de l'arrêt visée par la règle (toutes par défaut)."
+        },
+        "base": {
+          "type": "string",
+          "description": "Assiette du maintien en clair (ex. « salaire brut », « salaire net »)."
+        },
+        "assiette": {
+          "enum": [
+            "brut",
+            "net",
+            "non_precise"
+          ],
+          "description": "Le maintien s'entend-il en brut ou en net ? non_precise : la CCN ne le dit pas (le légal, D1226-1, vise la rémunération brute)."
+        },
+        "plafond_net": {
+          "type": "boolean",
+          "description": "La CCN interdit expressément de verser plus que le net qu'aurait perçu le salarié."
+        },
+        "salaire_reference": {
+          "type": "string",
+          "description": "Salaire ou période de référence retenus pour calculer le maintien (ex. « rémunération qu'il aurait perçue », « dernier salaire mensuel »)."
+        },
+        "decompte": {
+          "type": "string",
+          "description": "Période sur laquelle les durées d'indemnisation se cumulent (12 mois consécutifs, année civile…)."
+        },
+        "citations": {
+          "type": "array",
+          "description": "Extraits de la CCN qui fondent l'assiette, le salaire de référence et le décompte.",
+          "items": {
+            "type": "object",
+            "required": [
+              "sujet",
+              "extrait",
+              "num"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "sujet": {
+                "enum": [
+                  "assiette",
+                  "plafond",
+                  "reference",
+                  "decompte"
+                ]
+              },
+              "extrait": {
+                "type": "string"
+              },
+              "num": {
+                "type": "string"
+              },
+              "article": {
+                "type": "string"
+              }
+            }
+          }
+        }
+      }
+    },
+    "p_majorations": {
+      "type": "object",
+      "required": [
+        "lignes"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "lignes": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "type",
+              "taux"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "type": {
+                "enum": [
+                  "heures_supplementaires",
+                  "heures_complementaires",
+                  "nuit",
+                  "dimanche",
+                  "jour_ferie",
+                  "astreinte",
+                  "autre"
+                ]
+              },
+              "libelle": {
+                "type": "string"
+              },
+              "de_heure": {
+                "type": "number"
+              },
+              "a_heure": {
+                "type": "number"
+              },
+              "taux": {
+                "type": "number",
+                "description": "En % du taux horaire, ou montant si unite = euros."
+              },
+              "unite": {
+                "enum": [
+                  "pourcent",
+                  "euros",
+                  "repos_pourcent"
+                ]
+              }
+            }
+          }
+        }
+      }
+    },
+    "p_duree_par_niveau": {
+      "type": "object",
+      "required": [
+        "lignes"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "lignes": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "duree",
+              "unite"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "motif": {
+                "enum": [
+                  "licenciement",
+                  "demission",
+                  "tous"
+                ]
+              },
+              "categories": {
+                "type": "array",
+                "items": {
+                  "$ref": "#/$defs/categorie"
+                }
+              },
+              "niveaux": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "anciennete_min_annees": {
+                "type": "number"
+              },
+              "duree": {
+                "type": "number"
+              },
+              "unite": {
+                "enum": [
+                  "jours",
+                  "jours_ouvres",
+                  "semaines",
+                  "mois"
+                ]
+              },
+              "condition": {
+                "type": "string",
+                "description": "Condition propre à la ligne, en clair (ex. salarié logé, coefficient ≤ 602)."
+              }
+            }
+          }
+        }
+      }
+    },
+    "p_essai": {
+      "type": "object",
+      "required": [
+        "lignes"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "lignes": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "duree",
+              "unite"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "categories": {
+                "type": "array",
+                "items": {
+                  "$ref": "#/$defs/categorie"
+                }
+              },
+              "niveaux": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "duree": {
+                "type": "number"
+              },
+              "unite": {
+                "enum": [
+                  "jours",
+                  "semaines",
+                  "mois"
+                ]
+              },
+              "renouvellement": {
+                "type": "number",
+                "description": "Durée maximale du renouvellement, même unité ; 0 si non renouvelable."
+              },
+              "condition": {
+                "type": "string",
+                "description": "Condition propre à la ligne, en clair (ex. salarié logé, coefficient ≤ 602)."
+              },
+              "conclu_le": {
+                "$ref": "#/$defs/date",
+                "description": "Si elle diffère de celle de la règle."
+              }
+            }
+          }
+        },
+        "conclu_le": {
+          "$ref": "#/$defs/date",
+          "description": "Date de conclusion (signature) de l'accord qui fixe la durée : une durée plus courte que le légal ne s'applique que si l'accord a été conclu après le 26 juin 2008 (C. trav., art. L. 1221-22)."
+        }
+      }
+    },
+    "p_primes": {
+      "type": "object",
+      "required": [
+        "lignes"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "lignes": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "type",
+              "libelle"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "type": {
+                "enum": [
+                  "vacances",
+                  "treizieme_mois",
+                  "annuelle",
+                  "fin_annee",
+                  "panier",
+                  "habillage",
+                  "outillage",
+                  "autre"
+                ]
+              },
+              "libelle": {
+                "type": "string"
+              },
+              "montant": {
+                "type": "number",
+                "description": "Montant fixe en euros."
+              },
+              "taux": {
+                "type": "number",
+                "description": "En % de l'assiette."
+              },
+              "assiette": {
+                "type": "string"
+              },
+              "periodicite": {
+                "enum": [
+                  "mensuelle",
+                  "annuelle",
+                  "ponctuelle",
+                  "par_jour",
+                  "par_evenement"
+                ]
+              },
+              "versement": {
+                "type": "string",
+                "description": "Date ou période de versement en clair."
+              },
+              "anciennete_min_mois": {
+                "type": "number"
+              },
+              "niveaux": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "categories": {
+                "type": "array",
+                "items": {
+                  "$ref": "#/$defs/categorie"
+                }
+              },
+              "incluse_dans_minimum": {
+                "type": "boolean",
+                "description": "true si la prime entre dans l'assiette de comparaison des minima."
+              }
+            }
+          }
+        }
+      }
+    },
+    "p_deplacements": {
+      "type": "object",
+      "description": "Indemnités de petits déplacements (frais de repas, de transport et de trajet) par zone, souvent fixées par accord régional ou départemental.",
+      "required": [
+        "zones"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "mesure": {
+          "type": "string",
+          "description": "Mode de mesure des distances (vol d'oiseau, kilomètres réels…)."
+        },
+        "repas": {
+          "type": "number",
+          "description": "Indemnité de repas, en euros par jour, quelle que soit la zone."
+        },
+        "zones": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "zone"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "zone": {
+                "type": "string"
+              },
+              "km_min": {
+                "type": "number"
+              },
+              "km_max": {
+                "type": "number"
+              },
+              "trajet": {
+                "type": "number",
+                "description": "Indemnité de trajet, en euros par jour."
+              },
+              "transport": {
+                "type": "number",
+                "description": "Indemnité de transport, en euros par jour."
+              },
+              "repas": {
+                "type": "number",
+                "description": "Indemnité de repas propre à la zone, si elle varie."
+              }
+            }
+          }
+        }
+      }
+    },
+    "p_conges": {
+      "type": "object",
+      "required": [
+        "lignes"
+      ],
+      "additionalProperties": false,
+      "description": "Congés supplémentaires au-delà des 30 jours ouvrables légaux.",
+      "properties": {
+        "lignes": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "type",
+              "libelle"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "type": {
+                "enum": [
+                  "anciennete",
+                  "age",
+                  "enfants",
+                  "fractionnement",
+                  "cadre",
+                  "handicap",
+                  "autre"
+                ]
+              },
+              "libelle": {
+                "type": "string"
+              },
+              "jours": {
+                "type": "number"
+              },
+              "unite": {
+                "enum": [
+                  "ouvrables",
+                  "ouvres",
+                  "calendaires",
+                  "heures"
+                ]
+              },
+              "anciennete_min_annees": {
+                "type": "number"
+              },
+              "categories": {
+                "type": "array",
+                "items": {
+                  "$ref": "#/$defs/categorie"
+                }
+              },
+              "condition": {
+                "type": "string"
+              }
+            }
+          }
+        }
+      }
+    },
+    "p_absences": {
+      "type": "object",
+      "required": [
+        "lignes"
+      ],
+      "additionalProperties": false,
+      "description": "Absences exceptionnelles rémunérées (événements familiaux, art. L3142-1).",
+      "properties": {
+        "lignes": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "evenement",
+              "libelle"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "evenement": {
+                "enum": [
+                  "mariage_pacs",
+                  "mariage_enfant",
+                  "naissance",
+                  "adoption",
+                  "deces_enfant",
+                  "deces_conjoint",
+                  "deces_parent",
+                  "deces_beau_parent",
+                  "deces_frere_soeur",
+                  "deces_grand_parent",
+                  "deces_petit_enfant",
+                  "deces_autre",
+                  "handicap_enfant",
+                  "enfant_malade",
+                  "demenagement",
+                  "autre"
+                ]
+              },
+              "libelle": {
+                "type": "string"
+              },
+              "jours": {
+                "type": "number"
+              },
+              "unite": {
+                "enum": [
+                  "ouvrables",
+                  "ouvres",
+                  "calendaires",
+                  "heures"
+                ]
+              },
+              "anciennete_min_mois": {
+                "type": "number"
+              },
+              "categories": {
+                "type": "array",
+                "items": {
+                  "$ref": "#/$defs/categorie"
+                }
+              },
+              "condition": {
+                "type": "string"
+              }
+            }
+          }
+        }
+      }
+    },
+    "p_feries": {
+      "type": "object",
+      "required": [
+        "lignes"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "lignes": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "type",
+              "libelle"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "type": {
+                "enum": [
+                  "chomes",
+                  "garantis",
+                  "maintien_salaire",
+                  "travaille",
+                  "solidarite",
+                  "autre"
+                ]
+              },
+              "libelle": {
+                "type": "string"
+              },
+              "jours": {
+                "type": "number"
+              },
+              "valeur": {
+                "type": "string"
+              },
+              "anciennete_min_mois": {
+                "type": "number"
+              },
+              "categories": {
+                "type": "array",
+                "items": {
+                  "$ref": "#/$defs/categorie"
+                }
+              },
+              "condition": {
+                "type": "string"
+              }
+            }
+          }
+        }
+      }
+    },
+    "p_avantages": {
+      "type": "object",
+      "required": [
+        "lignes"
+      ],
+      "additionalProperties": false,
+      "description": "Avantages en nature et autres dispositions souvent oubliées (repas, logement, pauses rémunérées, habillage).",
+      "properties": {
+        "lignes": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "type",
+              "libelle"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "type": {
+                "enum": [
+                  "repas",
+                  "logement",
+                  "pause",
+                  "habillage",
+                  "outillage",
+                  "autre"
+                ]
+              },
+              "libelle": {
+                "type": "string"
+              },
+              "montant": {
+                "type": "number"
+              },
+              "unite": {
+                "type": "string",
+                "description": "ex. « par repas », « par mois »"
+              },
+              "valeur": {
+                "type": "string"
+              },
+              "categories": {
+                "type": "array",
+                "items": {
+                  "$ref": "#/$defs/categorie"
+                }
+              },
+              "condition": {
+                "type": "string"
+              }
+            }
+          }
+        }
+      }
+    },
+    "p_temps_travail": {
+      "type": "object",
+      "required": [
+        "lignes"
+      ],
+      "additionalProperties": false,
+      "description": "Temps de travail : durées, contingent, temps partiel, heures complémentaires, forfaits, pauses.",
+      "properties": {
+        "lignes": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "type",
+              "libelle"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "type": {
+                "enum": [
+                  "duree_hebdo",
+                  "duree_max",
+                  "contingent_hs",
+                  "temps_partiel_min",
+                  "complementaires_limite",
+                  "complementaires_taux",
+                  "complements_heures",
+                  "coupure",
+                  "forfait_jours",
+                  "forfait_heures",
+                  "pause",
+                  "astreinte",
+                  "habillage",
+                  "autre"
+                ]
+              },
+              "libelle": {
+                "type": "string"
+              },
+              "valeur": {
+                "type": "string"
+              },
+              "heures": {
+                "type": "number"
+              },
+              "taux": {
+                "type": "number"
+              },
+              "jours": {
+                "type": "number"
+              },
+              "categories": {
+                "type": "array",
+                "items": {
+                  "$ref": "#/$defs/categorie"
+                }
+              },
+              "condition": {
+                "type": "string"
+              }
+            }
+          }
+        }
+      }
+    },
+    "p_nuit": {
+      "type": "object",
+      "required": [
+        "lignes"
+      ],
+      "additionalProperties": false,
+      "description": "Travail de nuit : définitions et contreparties (les majorations chiffrées restent au thème majorations).",
+      "properties": {
+        "lignes": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "type",
+              "libelle"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "type": {
+                "enum": [
+                  "plage",
+                  "travailleur_nuit",
+                  "contrepartie_repos",
+                  "contrepartie_financiere",
+                  "duree_max",
+                  "pause",
+                  "garantie",
+                  "autre"
+                ]
+              },
+              "libelle": {
+                "type": "string"
+              },
+              "valeur": {
+                "type": "string"
+              },
+              "heures": {
+                "type": "number"
+              },
+              "taux": {
+                "type": "number"
+              },
+              "jours": {
+                "type": "number"
+              },
+              "categories": {
+                "type": "array",
+                "items": {
+                  "$ref": "#/$defs/categorie"
+                }
+              },
+              "condition": {
+                "type": "string"
+              }
+            }
+          }
+        }
+      }
+    },
+    "p_anciennete_absences": {
+      "type": "object",
+      "required": [
+        "lignes"
+      ],
+      "additionalProperties": false,
+      "description": "Absences comptées ou non dans l'ancienneté (prime d'ancienneté, indemnités, préavis, droits liés à l'ancienneté).",
+      "properties": {
+        "pour": {
+          "type": "array",
+          "items": {
+            "enum": [
+              "tous",
+              "prime_anciennete",
+              "indemnite_licenciement",
+              "preavis",
+              "maladie",
+              "conges"
+            ]
+          },
+          "description": "Droits visés par la règle. Absent = tous les droits liés à l'ancienneté."
+        },
+        "lignes": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "absence",
+              "prise_en_compte"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "absence": {
+                "enum": [
+                  "maladie",
+                  "accident_trajet",
+                  "accident_travail",
+                  "maladie_professionnelle",
+                  "maternite",
+                  "paternite",
+                  "adoption",
+                  "conge_parental_temps_plein",
+                  "conge_parental_temps_partiel",
+                  "presence_parentale",
+                  "proche_aidant",
+                  "solidarite_familiale",
+                  "conge_sans_solde",
+                  "conge_sabbatique",
+                  "creation_entreprise",
+                  "greve",
+                  "mise_a_pied",
+                  "service_national",
+                  "formation",
+                  "conges_payes",
+                  "absences_autorisees",
+                  "autre",
+                  "activite_partielle",
+                  "absence_injustifiee",
+                  "toutes_suspensions"
+                ]
+              },
+              "libelle": {
+                "type": "string"
+              },
+              "prise_en_compte": {
+                "enum": [
+                  "totale",
+                  "moitie",
+                  "limitee",
+                  "aucune"
+                ],
+                "description": "totale : comptée comme du travail effectif ; moitie : pour moitié ; limitee : comptée dans une limite (voir mode) ; aucune : déduite de l'ancienneté."
+              },
+              "pour": {
+                "type": "array",
+                "items": {
+                  "enum": [
+                    "tous",
+                    "prime_anciennete",
+                    "indemnite_licenciement",
+                    "preavis",
+                    "maladie",
+                    "conges"
+                  ]
+                }
+              },
+              "condition": {
+                "type": "string"
+              },
+              "mode": {
+                "enum": [
+                  "excedent",
+                  "plafond_cumule",
+                  "seuil"
+                ],
+                "description": "Pour limitee. excedent : seule la durée au-delà de limite_jours est déduite ; plafond_cumule : comptée dans la limite de limite_jours cumulés ; seuil : comptée entièrement si la suspension continue ne dépasse pas limite_jours, sinon pas du tout."
+              },
+              "limite_jours": {
+                "type": "number"
+              },
+              "limite_par_anciennete": {
+                "type": "array",
+                "description": "Limite qui dépend de l'ancienneté (remplace limite_jours à partir de annees).",
+                "items": {
+                  "type": "object",
+                  "required": [
+                    "annees",
+                    "jours"
+                  ],
+                  "additionalProperties": false,
+                  "properties": {
+                    "annees": {
+                      "type": "number"
+                    },
+                    "jours": {
+                      "type": "number"
+                    }
+                  }
+                }
+              },
+              "reste": {
+                "enum": [
+                  "aucune",
+                  "moitie"
+                ],
+                "description": "Traitement de la durée au-delà de la limite (défaut : aucune)."
+              },
+              "article": {
+                "type": "string",
+                "description": "Article de la convention qui fixe la règle pour cette absence (tel qu'affiché)."
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

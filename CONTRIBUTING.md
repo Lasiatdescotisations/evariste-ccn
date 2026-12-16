@@ -1,0 +1,28 @@
+# Contribuer à Évariste CCN
+
+## Corriger ou compléter une règle
+
+1. Sur la page, cliquez sur **« Modifier sur GitHub »** sous la règle. GitHub ouvre `ccn/<IDCC>.json` dans son éditeur (il vous propose de créer une copie du dépôt si vous n'avez pas les droits).
+2. Modifiez la règle. Le lien **« Voir la règle dans le fichier »** donne la ligne exacte.
+3. Indiquez la source : identifiant `KALIARTI…` de l'article (dans l'adresse Légifrance `legifrance.gouv.fr/conv_coll/id/KALIARTI…`), numéro d'article, texte `KALITEXT…`.
+4. Proposez la modification (pull request). La validation automatique vérifie le schéma ; la page est republiée après fusion.
+
+Vous ne voulez pas modifier vous-même ? Utilisez **« Signaler une erreur »** : le ticket est prérempli avec la convention et la règle.
+
+## Règles de rédaction
+
+- **Une nouvelle version ne remplace pas l'ancienne** : on clôt la règle précédente (`effet.fin`) et on en ajoute une nouvelle, pour garder l'historique.
+- **Date d'effet** : celle qui s'applique à toutes les entreprises de la branche (en général après l'extension). Un texte non étendu va dans `champ.adherents`.
+- **Statut** : `brouillon` (extrait, non relu), `relu` (recoupé avec le texte, avec `verifie_le`), `valide`.
+- **sans_disposition** : thème vérifié pour lequel la convention ne prévoit rien de plus que la loi.
+
+## Absences et ancienneté
+
+Thème `anciennete_absences` : pour chaque absence, `prise_en_compte` vaut `totale`, `moitie`, `limitee` ou `aucune`. Une limite se décrit avec `mode` (`excedent` : seul l'excédent au-delà de `limite_jours` est déduit ; `plafond_cumule` ; `seuil` : comptée si l'absence continue ne dépasse pas la limite). Les absences non citées suivent le Code du travail (`reference/code-travail.json`, clé `anciennete_absences`).
+
+## Vérifier avant d'envoyer
+
+```sh
+pip install jsonschema
+python3 outils/valider.py
+```

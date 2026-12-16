@@ -1,0 +1,1207 @@
+{
+  "idcc": "2216",
+  "titre": "Convention collective nationale du commerce de détail et de gros à prédominance alimentaire du 12 juillet 2001",
+  "titre_court": "Grande distribution alimentaire",
+  "mots_cles": [
+    "grande distribution",
+    "GMS",
+    "supermarché",
+    "hypermarché",
+    "commerce de gros à prédominance alimentaire",
+    "FCD"
+  ],
+  "kali": {
+    "cont": "KALICONT000005635085",
+    "kali_data": "3.539.0"
+  },
+  "classifications": [
+    {
+      "id": "niv",
+      "libelle": "Niveaux 1 à 9 (titre IV, avenant n° 64), A = période d'accueil",
+      "categorie": "tous",
+      "niveaux": [
+        {
+          "id": "1A",
+          "libelle": "Niveau 1 (1A – période d’accueil)",
+          "categorie": "employe",
+          "coefficient": 1,
+          "alias_dsn": [
+            "\\bniv\\w*\\.?\\s*1\\s*A\\b",
+            "^\\s*1\\s*A\\s*$"
+          ]
+        },
+        {
+          "id": "1B",
+          "libelle": "Niveau 1 (1B – après la période d’accueil)",
+          "categorie": "employe",
+          "coefficient": 1.5,
+          "alias_dsn": [
+            "\\bniv\\w*\\.?\\s*1\\s*B\\b",
+            "^\\s*1\\s*B\\s*$"
+          ]
+        },
+        {
+          "id": "2A",
+          "libelle": "Niveau 2 (2A – période d’accueil)",
+          "categorie": "employe",
+          "coefficient": 2,
+          "alias_dsn": [
+            "\\bniv\\w*\\.?\\s*2\\s*A\\b",
+            "^\\s*2\\s*A\\s*$"
+          ]
+        },
+        {
+          "id": "2B",
+          "libelle": "Niveau 2 (2B – après la période d’accueil)",
+          "categorie": "employe",
+          "coefficient": 2.5,
+          "alias_dsn": [
+            "\\bniv\\w*\\.?\\s*2\\s*B\\b",
+            "^\\s*2\\s*B\\s*$"
+          ]
+        },
+        {
+          "id": "3A",
+          "libelle": "Niveau 3 (3A – période d’accueil)",
+          "categorie": "employe",
+          "coefficient": 3,
+          "alias_dsn": [
+            "\\bniv\\w*\\.?\\s*3\\s*A\\b",
+            "^\\s*3\\s*A\\s*$"
+          ]
+        },
+        {
+          "id": "3B",
+          "libelle": "Niveau 3 (3B – après la période d’accueil)",
+          "categorie": "employe",
+          "coefficient": 3.5,
+          "alias_dsn": [
+            "\\bniv\\w*\\.?\\s*3\\s*B\\b",
+            "^\\s*3\\s*B\\s*$"
+          ]
+        },
+        {
+          "id": "4A",
+          "libelle": "Niveau 4 (4A – période d’accueil)",
+          "categorie": "employe",
+          "coefficient": 4,
+          "alias_dsn": [
+            "\\bniv\\w*\\.?\\s*4\\s*A\\b",
+            "^\\s*4\\s*A\\s*$"
+          ]
+        },
+        {
+          "id": "4B",
+          "libelle": "Niveau 4 (4B – après la période d’accueil)",
+          "categorie": "employe",
+          "coefficient": 4.5,
+          "alias_dsn": [
+            "\\bniv\\w*\\.?\\s*4\\s*B\\b",
+            "^\\s*4\\s*B\\s*$"
+          ]
+        },
+        {
+          "id": "5",
+          "libelle": "Niveau 5",
+          "categorie": "agent_maitrise",
+          "coefficient": 5,
+          "alias_dsn": [
+            "\\bniv\\w*\\.?\\s*5\\b",
+            "^\\s*5\\s*\\s*$"
+          ]
+        },
+        {
+          "id": "6",
+          "libelle": "Niveau 6",
+          "categorie": "agent_maitrise",
+          "coefficient": 6,
+          "alias_dsn": [
+            "\\bniv\\w*\\.?\\s*6\\b",
+            "^\\s*6\\s*\\s*$"
+          ]
+        },
+        {
+          "id": "7",
+          "libelle": "Niveau 7",
+          "categorie": "cadre",
+          "coefficient": 7,
+          "alias_dsn": [
+            "\\bniv\\w*\\.?\\s*7\\b",
+            "^\\s*7\\s*\\s*$"
+          ]
+        },
+        {
+          "id": "8",
+          "libelle": "Niveau 8",
+          "categorie": "cadre",
+          "coefficient": 8,
+          "alias_dsn": [
+            "\\bniv\\w*\\.?\\s*8\\b",
+            "^\\s*8\\s*\\s*$"
+          ]
+        },
+        {
+          "id": "9",
+          "libelle": "Niveau 9 (hors grille)",
+          "categorie": "cadre",
+          "coefficient": 9,
+          "alias_dsn": [
+            "\\bniv\\w*\\.?\\s*9\\b"
+          ]
+        }
+      ]
+    }
+  ],
+  "regles": [
+    {
+      "id": "minima.2025",
+      "theme": "minima",
+      "effet": {
+        "debut": "2025-08-01",
+        "fin": "2026-07-31",
+        "condition": "1er jour du mois suivant la publication de l'arrêté d'extension (JO du 3 juillet 2025)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000051947555",
+          "titre_texte": "Avenant n° 95 du 4 avril 2025 relatif aux salaires minima conventionnels",
+          "article": "KALIARTI000051947563",
+          "num": "2",
+          "extension": "2025-07-03"
+        }
+      ],
+      "parametres": {
+        "unite": "mensuel",
+        "assiette": "Salaire mensuel minimum garanti, seul montant à comparer au salaire réel brut (35 h effectives ; intègre la rémunération des pauses de l'art. 5.2.1 et la prime annuelle de l'art. 3.6). Le taux horaire de base est plus bas (ex. niveau 1A 2026 : 12,02 €).",
+        "valeurs": [
+          {
+            "niveau": "1A",
+            "montant": 1893.48
+          },
+          {
+            "niveau": "1B",
+            "montant": 1895.08
+          },
+          {
+            "niveau": "2A",
+            "montant": 1896.67
+          },
+          {
+            "niveau": "2B",
+            "montant": 1911.0
+          },
+          {
+            "niveau": "3A",
+            "montant": 1912.59
+          },
+          {
+            "niveau": "3B",
+            "montant": 1930.11
+          },
+          {
+            "niveau": "4A",
+            "montant": 1933.3
+          },
+          {
+            "niveau": "4B",
+            "montant": 2032.03
+          },
+          {
+            "niveau": "5",
+            "montant": 2143.66
+          },
+          {
+            "niveau": "6",
+            "montant": 2265.97
+          },
+          {
+            "niveau": "7",
+            "montant": 2941.51
+          },
+          {
+            "niveau": "8",
+            "montant": 3953.38
+          }
+        ]
+      }
+    },
+    {
+      "id": "minima.2026",
+      "theme": "minima",
+      "effet": {
+        "debut": "2026-08-01",
+        "condition": "1er jour du mois suivant la publication de l'arrêté d'extension (JO du 10 juillet 2026)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000054434579",
+          "titre_texte": "Avenant n° 99 du 17 avril 2026 relatif aux salaires minima conventionnels",
+          "article": "KALIARTI000054434587",
+          "num": "2",
+          "extension": "2026-07-10"
+        }
+      ],
+      "parametres": {
+        "unite": "mensuel",
+        "assiette": "Salaire mensuel minimum garanti, seul montant à comparer au salaire réel brut (35 h effectives ; intègre la rémunération des pauses de l'art. 5.2.1 et la prime annuelle de l'art. 3.6). Le taux horaire de base est plus bas (ex. niveau 1A 2026 : 12,02 €).",
+        "valeurs": [
+          {
+            "niveau": "1A",
+            "montant": 1914.19
+          },
+          {
+            "niveau": "1B",
+            "montant": 1915.78
+          },
+          {
+            "niveau": "2A",
+            "montant": 1917.37
+          },
+          {
+            "niveau": "2B",
+            "montant": 1931.7
+          },
+          {
+            "niveau": "3A",
+            "montant": 1933.3
+          },
+          {
+            "niveau": "3B",
+            "montant": 1950.81
+          },
+          {
+            "niveau": "4A",
+            "montant": 1954.0
+          },
+          {
+            "niveau": "4B",
+            "montant": 2054.33
+          },
+          {
+            "niveau": "5",
+            "montant": 2167.03
+          },
+          {
+            "niveau": "6",
+            "montant": 2290.67
+          },
+          {
+            "niveau": "7",
+            "montant": 2973.57
+          },
+          {
+            "niveau": "8",
+            "montant": 3996.47
+          }
+        ]
+      },
+      "notes": [
+        "Taux horaires de base 2026 : 1A 12,02 € ; 1B 12,03 € ; 2A 12,04 € ; 2B 12,13 € ; 3A 12,14 € ; 3B 12,25 € ; 4A 12,27 € ; 4B 12,90 € ; 5 13,608 € ; 6 14,384 € ; 7 18,672 € ; 8 25,096 €.",
+        "Salaire annuel minimum garanti (12 mois) : 24 884 € (1A) à 51 954 € (8)."
+      ]
+    },
+    {
+      "id": "minima.forfait_jours.2026",
+      "theme": "minima",
+      "effet": {
+        "debut": "2026-08-01",
+        "condition": "1er jour du mois suivant la publication de l'arrêté d'extension (JO du 10 juillet 2026)."
+      },
+      "champ": {
+        "niveaux": [
+          "7",
+          "8"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000054434579",
+          "titre_texte": "Avenant n° 99 du 17 avril 2026 relatif aux salaires minima conventionnels",
+          "article": "KALIARTI000054434588",
+          "num": "3",
+          "extension": "2026-07-10"
+        }
+      ],
+      "parametres": {
+        "unite": "annuel",
+        "assiette": "Forfait de 216 jours, tous éléments de salaire inclus ; montant des 36 premiers mois en forfait jours dans le niveau.",
+        "valeurs": [
+          {
+            "niveau": "7",
+            "montant": 40230
+          },
+          {
+            "niveau": "8",
+            "montant": 54100
+          }
+        ]
+      },
+      "notes": [
+        "Après 36 mois : niveau 7 41 790 €, niveau 8 56 170 €."
+      ]
+    },
+    {
+      "id": "essai.2021",
+      "theme": "periode_essai",
+      "effet": {
+        "debut": "2021-06-05",
+        "condition": "Annexe étendue par arrêté publié au JO du 4 juin 2021."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000005642626",
+          "titre_texte": "Annexe I : Employés et ouvriers, personnel de livraison",
+          "article": "KALIARTI000005770826",
+          "num": "2",
+          "extension": "2021-06-04"
+        },
+        {
+          "texte": "KALITEXT000005642662",
+          "titre_texte": "Annexe II relative aux agents de maîtrise et techniciens",
+          "article": "KALIARTI000005771049",
+          "num": "2",
+          "extension": "2021-06-04"
+        },
+        {
+          "texte": "KALITEXT000005642692",
+          "titre_texte": "Annexe III : Cadres",
+          "article": "KALIARTI000005771197",
+          "num": "2"
+        }
+      ],
+      "parametres": {
+        "conclu_le": "2019-03-13",
+        "lignes": [
+          {
+            "categories": [
+              "employe",
+              "ouvrier"
+            ],
+            "duree": 2,
+            "unite": "mois",
+            "renouvellement": 0
+          },
+          {
+            "categories": [
+              "agent_maitrise",
+              "technicien"
+            ],
+            "duree": 3,
+            "unite": "mois",
+            "renouvellement": 2
+          },
+          {
+            "categories": [
+              "cadre"
+            ],
+            "duree": 4,
+            "unite": "mois",
+            "renouvellement": 4,
+            "condition": "jusqu'à 6 mois par accord particulier, 8 mois au total renouvellement compris",
+            "conclu_le": "2010-04-21"
+          }
+        ]
+      }
+    },
+    {
+      "id": "preavis.2021",
+      "theme": "preavis",
+      "effet": {
+        "debut": "2021-06-05",
+        "condition": "Annexe étendue par arrêté publié au JO du 4 juin 2021."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000005642626",
+          "titre_texte": "Annexe I : Employés et ouvriers, personnel de livraison",
+          "article": "KALIARTI000005770860",
+          "num": "5",
+          "extension": "2021-06-04"
+        },
+        {
+          "texte": "KALITEXT000005642662",
+          "titre_texte": "Annexe II relative aux agents de maîtrise et techniciens",
+          "article": "KALIARTI000005771115",
+          "num": "5",
+          "extension": "2021-06-04"
+        },
+        {
+          "texte": "KALITEXT000005642692",
+          "titre_texte": "Annexe III : Cadres",
+          "article": "KALIARTI000005771245",
+          "num": "5",
+          "extension": "2021-06-04"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "motif": "tous",
+            "categories": [
+              "employe",
+              "ouvrier"
+            ],
+            "duree": 1,
+            "unite": "mois"
+          },
+          {
+            "motif": "licenciement",
+            "categories": [
+              "employe",
+              "ouvrier"
+            ],
+            "anciennete_min_annees": 2,
+            "duree": 2,
+            "unite": "mois"
+          },
+          {
+            "motif": "tous",
+            "categories": [
+              "agent_maitrise",
+              "technicien"
+            ],
+            "duree": 2,
+            "unite": "mois"
+          },
+          {
+            "motif": "tous",
+            "categories": [
+              "cadre"
+            ],
+            "duree": 3,
+            "unite": "mois"
+          }
+        ]
+      },
+      "notes": [
+        "2 heures par jour pendant 1 mois pour chercher un emploi ; cadres licenciés : l'équivalent d'une semaine de travail par mois."
+      ]
+    },
+    {
+      "id": "maladie.employes.2021",
+      "theme": "maladie",
+      "effet": {
+        "debut": "2021-06-05",
+        "condition": "Annexe étendue par arrêté publié au JO du 4 juin 2021."
+      },
+      "champ": {
+        "categories": [
+          "employe",
+          "ouvrier"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-14",
+      "source": [
+        {
+          "texte": "KALITEXT000005642626",
+          "titre_texte": "Annexe I : Employés et ouvriers, personnel de livraison",
+          "article": "KALIARTI000005770839",
+          "num": "3",
+          "extension": "2021-06-04"
+        },
+        {
+          "texte": "KALITEXT000005640939",
+          "titre_texte": "Convention collective nationale du commerce de détail et de gros à prédominance alimentaire du 12 juillet 2001",
+          "article": "KALIARTI000005769906",
+          "num": "7.4",
+          "extension": "2021-06-04"
+        }
+      ],
+      "parametres": {
+        "origine": "toutes",
+        "carence_jours": 7,
+        "anciennete_min_mois": 12,
+        "periode_reference_mois": 12,
+        "deduction_ij": "brutes",
+        "paliers": [
+          {
+            "anciennete_min_annees": 1,
+            "periodes": [
+              {
+                "jours": 30,
+                "taux": 100
+              },
+              {
+                "jours": 15,
+                "taux": 90
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 5,
+            "periodes": [
+              {
+                "jours": 35,
+                "taux": 100
+              },
+              {
+                "jours": 40,
+                "taux": 90
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 10,
+            "periodes": [
+              {
+                "jours": 90,
+                "taux": 100
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 15,
+            "periodes": [
+              {
+                "jours": 90,
+                "taux": 100
+              },
+              {
+                "jours": 30,
+                "taux": 60
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 20,
+            "periodes": [
+              {
+                "jours": 120,
+                "taux": 100
+              },
+              {
+                "jours": 60,
+                "taux": 65
+              }
+            ]
+          }
+        ],
+        "assiette": "net",
+        "plafond_net": true,
+        "salaire_reference": "rémunération nette mensuelle qu'il aurait perçue (après CSG-CRDS), à l'horaire habituel ou à l'horaire du service pendant l'indemnisation",
+        "decompte": "12 mois antérieurs",
+        "citations": [
+          {
+            "sujet": "assiette",
+            "extrait": "Cette indemnité aura pour effet d'assurer à l'intéressé le maintien de tout ou partie de ce qu'aurait été sa rémunération nette mensuelle (après déduction de la CSG et la CRDS à la charge du salarié) s'il avait travaillé, calculée sur la base de l'horaire habituel de travail",
+            "num": "Annexe I, 3",
+            "article": "KALIARTI000005770839"
+          },
+          {
+            "sujet": "decompte",
+            "extrait": "il sera tenu compte des indemnités déjà perçues par l'intéressé durant les 12 mois antérieurs",
+            "num": "7.4.2",
+            "article": "KALIARTI000005769906"
+          }
+        ]
+      },
+      "notes": [
+        "Pas de carence en cas d'hospitalisation, d'arrêt de plus de 2 mois, d'AT ou de maladie professionnelle.",
+        "AT/MP : ancienneté requise ramenée à 1 mois.",
+        "« Plus de 20 ans » lu comme « à partir de 20 ans »."
+      ]
+    },
+    {
+      "id": "maladie.am.2021",
+      "theme": "maladie",
+      "effet": {
+        "debut": "2021-06-05",
+        "condition": "Annexe étendue par arrêté publié au JO du 4 juin 2021."
+      },
+      "champ": {
+        "categories": [
+          "agent_maitrise",
+          "technicien"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-14",
+      "source": [
+        {
+          "texte": "KALITEXT000005642662",
+          "titre_texte": "Annexe II relative aux agents de maîtrise et techniciens",
+          "article": "KALIARTI000005771072",
+          "num": "3",
+          "extension": "2021-06-04"
+        },
+        {
+          "texte": "KALITEXT000005640939",
+          "titre_texte": "Convention collective nationale du commerce de détail et de gros à prédominance alimentaire du 12 juillet 2001",
+          "article": "KALIARTI000005769906",
+          "num": "7.4",
+          "extension": "2021-06-04"
+        }
+      ],
+      "parametres": {
+        "origine": "non_professionnelle",
+        "carence_jours": 7,
+        "anciennete_min_mois": 12,
+        "periode_reference_mois": 12,
+        "deduction_ij": "brutes",
+        "paliers": [
+          {
+            "anciennete_min_annees": 1,
+            "periodes": [
+              {
+                "jours": 55,
+                "taux": 100
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 5,
+            "periodes": [
+              {
+                "jours": 75,
+                "taux": 100
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 10,
+            "periodes": [
+              {
+                "jours": 90,
+                "taux": 100
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 15,
+            "periodes": [
+              {
+                "jours": 105,
+                "taux": 100
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 20,
+            "periodes": [
+              {
+                "jours": 125,
+                "taux": 100
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 25,
+            "periodes": [
+              {
+                "jours": 135,
+                "taux": 100
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 30,
+            "periodes": [
+              {
+                "jours": 160,
+                "taux": 100
+              }
+            ]
+          }
+        ],
+        "assiette": "net",
+        "plafond_net": true,
+        "salaire_reference": "rémunération nette mensuelle qu'il aurait perçue (après CSG-CRDS), à l'horaire habituel ou à l'horaire du service pendant l'indemnisation",
+        "decompte": "12 mois antérieurs",
+        "citations": [
+          {
+            "sujet": "assiette",
+            "extrait": "Cette indemnité aura pour effet d'assurer à l'intéressé le maintien de tout ou partie de ce qu'aurait été sa rémunération nette mensuelle (après déduction de la CSG et la CRDS à la charge du salarié) s'il avait travaillé, calculée sur la base de l'horaire habituel de travail",
+            "num": "Annexe II, 3",
+            "article": "KALIARTI000005771072"
+          },
+          {
+            "sujet": "decompte",
+            "extrait": "il sera tenu compte des indemnités déjà perçues par l'intéressé durant les 12 mois antérieurs",
+            "num": "7.4.2",
+            "article": "KALIARTI000005769906"
+          }
+        ]
+      },
+      "notes": [
+        "Pas de carence en cas d'hospitalisation, d'arrêt de plus de 2 mois, d'AT ou de maladie professionnelle."
+      ]
+    },
+    {
+      "id": "maladie.am.at.2021",
+      "theme": "maladie",
+      "effet": {
+        "debut": "2021-06-05",
+        "condition": "Annexe étendue par arrêté publié au JO du 4 juin 2021."
+      },
+      "champ": {
+        "categories": [
+          "agent_maitrise",
+          "technicien"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-14",
+      "source": [
+        {
+          "texte": "KALITEXT000005642662",
+          "titre_texte": "Annexe II relative aux agents de maîtrise et techniciens",
+          "article": "KALIARTI000005771072",
+          "num": "3",
+          "extension": "2021-06-04"
+        }
+      ],
+      "parametres": {
+        "origine": "professionnelle",
+        "carence_jours": 0,
+        "anciennete_min_mois": 1,
+        "periode_reference_mois": 12,
+        "deduction_ij": "brutes",
+        "paliers": [
+          {
+            "anciennete_min_annees": 0,
+            "periodes": [
+              {
+                "jours": 60,
+                "taux": 100
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 5,
+            "periodes": [
+              {
+                "jours": 90,
+                "taux": 100
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 10,
+            "periodes": [
+              {
+                "jours": 120,
+                "taux": 100
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 15,
+            "periodes": [
+              {
+                "jours": 120,
+                "taux": 100
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 20,
+            "periodes": [
+              {
+                "jours": 180,
+                "taux": 100
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 25,
+            "periodes": [
+              {
+                "jours": 180,
+                "taux": 100
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 30,
+            "periodes": [
+              {
+                "jours": 180,
+                "taux": 100
+              }
+            ]
+          }
+        ],
+        "assiette": "net",
+        "plafond_net": true,
+        "salaire_reference": "rémunération nette mensuelle qu'il aurait perçue (après CSG-CRDS), à l'horaire habituel ou à l'horaire du service pendant l'indemnisation",
+        "decompte": "12 mois antérieurs",
+        "citations": [
+          {
+            "sujet": "assiette",
+            "extrait": "Cette indemnité aura pour effet d'assurer à l'intéressé le maintien de tout ou partie de ce qu'aurait été sa rémunération nette mensuelle (après déduction de la CSG et la CRDS à la charge du salarié) s'il avait travaillé, calculée sur la base de l'horaire habituel de travail",
+            "num": "Annexe II, 3",
+            "article": "KALIARTI000005771072"
+          },
+          {
+            "sujet": "decompte",
+            "extrait": "il sera tenu compte des indemnités déjà perçues par l'intéressé durant les 12 mois antérieurs",
+            "num": "7.4.2",
+            "article": "KALIARTI000005769906"
+          }
+        ]
+      },
+      "notes": [
+        "Durée maladie augmentée de 5 à 55 jours selon l'ancienneté en cas d'accident du travail."
+      ]
+    },
+    {
+      "id": "maladie.cadres.2021",
+      "theme": "maladie",
+      "effet": {
+        "debut": "2021-06-05",
+        "condition": "Annexe étendue par arrêté publié au JO du 4 juin 2021."
+      },
+      "champ": {
+        "categories": [
+          "cadre"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-14",
+      "source": [
+        {
+          "texte": "KALITEXT000005642692",
+          "titre_texte": "Annexe III : Cadres",
+          "article": "KALIARTI000005771225",
+          "num": "3",
+          "extension": "2021-06-04"
+        },
+        {
+          "texte": "KALITEXT000005640939",
+          "titre_texte": "Convention collective nationale du commerce de détail et de gros à prédominance alimentaire du 12 juillet 2001",
+          "article": "KALIARTI000005769906",
+          "num": "7.4",
+          "extension": "2021-06-04"
+        }
+      ],
+      "parametres": {
+        "origine": "non_professionnelle",
+        "carence_jours": 0,
+        "anciennete_min_mois": 12,
+        "periode_reference_mois": 12,
+        "deduction_ij": "brutes",
+        "paliers": [
+          {
+            "anciennete_min_annees": 1,
+            "periodes": [
+              {
+                "jours": 90,
+                "taux": 100
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 5,
+            "periodes": [
+              {
+                "jours": 120,
+                "taux": 100
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 10,
+            "periodes": [
+              {
+                "jours": 150,
+                "taux": 100
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 30,
+            "periodes": [
+              {
+                "jours": 155,
+                "taux": 100
+              }
+            ]
+          }
+        ],
+        "assiette": "net",
+        "plafond_net": true,
+        "salaire_reference": "rémunération nette mensuelle qu'il aurait perçue (après CSG-CRDS), à l'horaire habituel ou à l'horaire du service pendant l'indemnisation",
+        "decompte": "12 mois antérieurs",
+        "citations": [
+          {
+            "sujet": "assiette",
+            "extrait": "une indemnité complémentaire qui aura pour effet d'assurer aux intéressés […] le maintien de leur rémunération nette mensuelle",
+            "num": "Annexe III, 3.1",
+            "article": "KALIARTI000005771225"
+          },
+          {
+            "sujet": "decompte",
+            "extrait": "il sera tenu compte des indemnités déjà perçues par l'intéressé durant les 12 mois antérieurs",
+            "num": "7.4.2",
+            "article": "KALIARTI000005769906"
+          }
+        ]
+      },
+      "notes": [
+        "L'annexe III ne prévoit pas de carence."
+      ]
+    },
+    {
+      "id": "maladie.cadres.at.2021",
+      "theme": "maladie",
+      "effet": {
+        "debut": "2021-06-05",
+        "condition": "Annexe étendue par arrêté publié au JO du 4 juin 2021."
+      },
+      "champ": {
+        "categories": [
+          "cadre"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-14",
+      "source": [
+        {
+          "texte": "KALITEXT000005642692",
+          "titre_texte": "Annexe III : Cadres",
+          "article": "KALIARTI000005771225",
+          "num": "3",
+          "extension": "2021-06-04"
+        }
+      ],
+      "parametres": {
+        "origine": "professionnelle",
+        "carence_jours": 0,
+        "anciennete_min_mois": 1,
+        "periode_reference_mois": 12,
+        "deduction_ij": "brutes",
+        "paliers": [
+          {
+            "anciennete_min_annees": 0,
+            "periodes": [
+              {
+                "jours": 120,
+                "taux": 100
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 5,
+            "periodes": [
+              {
+                "jours": 150,
+                "taux": 100
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 10,
+            "periodes": [
+              {
+                "jours": 210,
+                "taux": 100
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 30,
+            "periodes": [
+              {
+                "jours": 210,
+                "taux": 100
+              }
+            ]
+          }
+        ],
+        "assiette": "net",
+        "plafond_net": true,
+        "salaire_reference": "rémunération nette mensuelle qu'il aurait perçue (après CSG-CRDS), à l'horaire habituel ou à l'horaire du service pendant l'indemnisation",
+        "decompte": "12 mois antérieurs",
+        "citations": [
+          {
+            "sujet": "assiette",
+            "extrait": "une indemnité complémentaire qui aura pour effet d'assurer aux intéressés […] le maintien de leur rémunération nette mensuelle",
+            "num": "Annexe III, 3.1",
+            "article": "KALIARTI000005771225"
+          },
+          {
+            "sujet": "decompte",
+            "extrait": "il sera tenu compte des indemnités déjà perçues par l'intéressé durant les 12 mois antérieurs",
+            "num": "7.4.2",
+            "article": "KALIARTI000005769906"
+          }
+        ]
+      },
+      "notes": [
+        "Aussi versé en cas de maternité ou d'adoption (durée du congé légal)."
+      ]
+    },
+    {
+      "id": "majorations.2020",
+      "theme": "majorations",
+      "effet": {
+        "debut": "2020-11-21",
+        "condition": "Titre V réécrit, étendu par arrêté du 6 novembre 2020 (JO du 20 novembre 2020)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000005640939",
+          "titre_texte": "Convention collective nationale du commerce de détail et de gros à prédominance alimentaire du 12 juillet 2001",
+          "article": "KALIARTI000039115351",
+          "num": "5.11",
+          "extension": "2020-11-20"
+        },
+        {
+          "texte": "KALITEXT000005640939",
+          "titre_texte": "Convention collective nationale du commerce de détail et de gros à prédominance alimentaire du 12 juillet 2001",
+          "article": "KALIARTI000039115641",
+          "num": "5.13",
+          "extension": "2020-11-20"
+        },
+        {
+          "texte": "KALITEXT000005640939",
+          "titre_texte": "Convention collective nationale du commerce de détail et de gros à prédominance alimentaire du 12 juillet 2001",
+          "article": "KALIARTI000039115661",
+          "num": "5.14",
+          "extension": "2020-11-20"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "nuit",
+            "libelle": "Heures entre 21 h et 22 h",
+            "de_heure": 21,
+            "a_heure": 22,
+            "taux": 5,
+            "unite": "pourcent"
+          },
+          {
+            "type": "nuit",
+            "libelle": "Heures entre 22 h et 5 h",
+            "de_heure": 22,
+            "a_heure": 5,
+            "taux": 20,
+            "unite": "pourcent"
+          },
+          {
+            "type": "dimanche",
+            "libelle": "Travail occasionnel du dimanche (ou du jour de repos hebdomadaire)",
+            "taux": 100,
+            "unite": "pourcent"
+          },
+          {
+            "type": "dimanche",
+            "libelle": "Dimanche matin (commerces alimentaires, art. L. 3132-13) jusqu'à 13 h",
+            "taux": 30,
+            "unite": "pourcent"
+          },
+          {
+            "type": "jour_ferie",
+            "libelle": "Jour férié travaillé (hors 1er mai) : repos égal aux heures travaillées ou paiement en sus",
+            "taux": 100,
+            "unite": "pourcent"
+          }
+        ]
+      },
+      "notes": [
+        "Dimanche matin : 20 % si le salarié n'a pas 1 jour et demi de repos consécutif (régime antérieur à 2015) ; 30 % minimum depuis la loi du 6 août 2015.",
+        "Majorations payables en repos équivalent au choix du salarié (art. 5.10).",
+        "Heures supplémentaires : taux légaux."
+      ]
+    },
+    {
+      "id": "primes.2020",
+      "theme": "primes",
+      "effet": {
+        "debut": "2020-12-25",
+        "condition": "Titre III réécrit, étendu par arrêté du 18 décembre 2020 (JO du 24 décembre 2020)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000005640939",
+          "titre_texte": "Convention collective nationale du commerce de détail et de gros à prédominance alimentaire du 12 juillet 2001",
+          "article": "KALIARTI000039111170",
+          "num": "3.6",
+          "extension": "2020-12-24"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "annuelle",
+            "libelle": "Prime annuelle : 100 % du salaire mensuel de base de novembre (absences limitées), sinon 1/12 du salaire de base des 12 mois",
+            "taux": 100,
+            "assiette": "salaire mensuel de base de novembre",
+            "periodicite": "annuelle",
+            "anciennete_min_mois": 12,
+            "incluse_dans_minimum": true
+          }
+        ]
+      },
+      "notes": [
+        "Versable en une ou plusieurs fois. Proratisée en cas d'entrée ou sortie en cours d'année (cas prévus).",
+        "Elle est intégrée dans le salaire mensuel minimum garanti."
+      ]
+    },
+    {
+      "id": "anciennete-absences",
+      "theme": "anciennete_absences",
+      "effet": {
+        "debut": "2026-11-24",
+        "condition": "Date de relecture de la règle sur Légifrance ; la date d’effet du texte n’a pas été relevée."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-11-24",
+      "source": [
+        {
+          "texte": "KALITEXT000005640939",
+          "titre_texte": "Texte de base : Convention collective nationale du commerce de détail et de gros à prédominance alimentaire du 12 juillet 2001",
+          "article": "KALIARTI000039111891",
+          "num": "3.13.2"
+        }
+      ],
+      "parametres": {
+        "pour": [
+          "indemnite_licenciement"
+        ],
+        "lignes": [
+          {
+            "absence": "maladie",
+            "prise_en_compte": "limitee",
+            "mode": "excedent",
+            "limite_jours": 365,
+            "article": "art. 3.13.2"
+          },
+          {
+            "absence": "accident_trajet",
+            "prise_en_compte": "limitee",
+            "mode": "excedent",
+            "limite_jours": 365,
+            "article": "art. 3.13.2"
+          }
+        ]
+      },
+      "notes": [
+        "Art. 3.13.2 : comptés : congés payés et exceptionnels, CET, maladie et accident de trajet dans la limite d'un an, AT/MP sans limite, maternité, adoption, paternité, congé parental pour moitié, congé de formation, périodes militaires. Les autres absences suivent le Code du travail. (Relu sur Légifrance le 24/11/2026.)",
+        "Repris de l’outil de calcul d’indemnités de rupture (V4.10), qui applique cette règle à l’ancienneté de l’indemnité. Les absences non citées suivent le Code du travail."
+      ]
+    }
+  ],
+  "sans_disposition": {
+    "anciennete": "Pas de prime d'ancienneté conventionnelle (congé supplémentaire d'ancienneté : 1 à 3 jours après 10, 15 et 20 ans, art. 7.1.2)."
+  },
+  "notes": [
+    "Congés payés : la maladie compte, dans la limite de 2 mois, pour les salariés ayant 2 ans de présence (art. 7.1.1)."
+  ]
+}

@@ -1,0 +1,583 @@
+{
+  "idcc": "1147",
+  "titre": "Convention collective nationale du personnel des cabinets médicaux du 14 octobre 1981",
+  "titre_court": "Cabinets médicaux",
+  "mots_cles": [
+    "cabinets médicaux",
+    "médecin",
+    "secrétaire médicale",
+    "personnel des cabinets médicaux"
+  ],
+  "kali": {
+    "cont": "KALICONT000005635409",
+    "kali_data": "3.539.0"
+  },
+  "classifications": [
+    {
+      "id": "pos",
+      "libelle": "Positionnements 4 à 16 (classification de l'avenant n° 76 du 27 juin 2019)",
+      "categorie": "tous",
+      "niveaux": [
+        {
+          "id": "4",
+          "libelle": "Positionnement 4",
+          "categorie": "tous",
+          "coefficient": 4,
+          "alias_dsn": [
+            "\\bpos\\w*\\.?\\s*4\\b",
+            "^\\s*4\\s*$"
+          ]
+        },
+        {
+          "id": "5",
+          "libelle": "Positionnement 5",
+          "categorie": "tous",
+          "coefficient": 5,
+          "alias_dsn": [
+            "\\bpos\\w*\\.?\\s*5\\b",
+            "^\\s*5\\s*$"
+          ]
+        },
+        {
+          "id": "6",
+          "libelle": "Positionnement 6",
+          "categorie": "tous",
+          "coefficient": 6,
+          "alias_dsn": [
+            "\\bpos\\w*\\.?\\s*6\\b",
+            "^\\s*6\\s*$"
+          ]
+        },
+        {
+          "id": "7",
+          "libelle": "Positionnement 7",
+          "categorie": "tous",
+          "coefficient": 7,
+          "alias_dsn": [
+            "\\bpos\\w*\\.?\\s*7\\b",
+            "^\\s*7\\s*$"
+          ]
+        },
+        {
+          "id": "8",
+          "libelle": "Positionnement 8",
+          "categorie": "tous",
+          "coefficient": 8,
+          "alias_dsn": [
+            "\\bpos\\w*\\.?\\s*8\\b",
+            "^\\s*8\\s*$"
+          ]
+        },
+        {
+          "id": "9",
+          "libelle": "Positionnement 9",
+          "categorie": "tous",
+          "coefficient": 9,
+          "alias_dsn": [
+            "\\bpos\\w*\\.?\\s*9\\b",
+            "^\\s*9\\s*$"
+          ]
+        },
+        {
+          "id": "10",
+          "libelle": "Positionnement 10",
+          "categorie": "tous",
+          "coefficient": 10,
+          "alias_dsn": [
+            "\\bpos\\w*\\.?\\s*10\\b",
+            "^\\s*10\\s*$"
+          ]
+        },
+        {
+          "id": "11",
+          "libelle": "Positionnement 11",
+          "categorie": "tous",
+          "coefficient": 11,
+          "alias_dsn": [
+            "\\bpos\\w*\\.?\\s*11\\b",
+            "^\\s*11\\s*$"
+          ]
+        },
+        {
+          "id": "12",
+          "libelle": "Positionnement 12",
+          "categorie": "tous",
+          "coefficient": 12,
+          "alias_dsn": [
+            "\\bpos\\w*\\.?\\s*12\\b",
+            "^\\s*12\\s*$"
+          ]
+        },
+        {
+          "id": "13",
+          "libelle": "Positionnement 13",
+          "categorie": "tous",
+          "coefficient": 13,
+          "alias_dsn": [
+            "\\bpos\\w*\\.?\\s*13\\b",
+            "^\\s*13\\s*$"
+          ]
+        },
+        {
+          "id": "14",
+          "libelle": "Positionnement 14",
+          "categorie": "tous",
+          "coefficient": 14,
+          "alias_dsn": [
+            "\\bpos\\w*\\.?\\s*14\\b",
+            "^\\s*14\\s*$"
+          ]
+        },
+        {
+          "id": "15",
+          "libelle": "Positionnement 15",
+          "categorie": "tous",
+          "coefficient": 15,
+          "alias_dsn": [
+            "\\bpos\\w*\\.?\\s*15\\b",
+            "^\\s*15\\s*$"
+          ]
+        },
+        {
+          "id": "16",
+          "libelle": "Positionnement 16",
+          "categorie": "tous",
+          "coefficient": 16,
+          "alias_dsn": [
+            "\\bpos\\w*\\.?\\s*16\\b",
+            "^\\s*16\\s*$"
+          ]
+        }
+      ]
+    }
+  ],
+  "regles": [
+    {
+      "id": "minima.2024",
+      "theme": "minima",
+      "effet": {
+        "debut": "2024-06-02",
+        "condition": "Toutes entreprises : lendemain de la publication de l'arrêté d'extension (JO du 1er juin 2024) ; adhérents : dès le 1er janvier 2024."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000049337281",
+          "titre_texte": "Avenant n° 90 du 14 décembre 2023 relatif aux salaires et aux jours de congés supplémentaires",
+          "article": "KALIARTI000049337290",
+          "num": "Annexe",
+          "extension": "2024-06-01"
+        }
+      ],
+      "parametres": {
+        "unite": "mensuel",
+        "base_horaire_mensuelle": 151.67,
+        "valeurs": [
+          {
+            "niveau": "4",
+            "montant": 1782.14
+          },
+          {
+            "niveau": "5",
+            "montant": 1815.79
+          },
+          {
+            "niveau": "6",
+            "montant": 1889.38
+          },
+          {
+            "niveau": "7",
+            "montant": 1966.21
+          },
+          {
+            "niveau": "8",
+            "montant": 2050.62
+          },
+          {
+            "niveau": "9",
+            "montant": 2159.91
+          },
+          {
+            "niveau": "10",
+            "montant": 2275.69
+          },
+          {
+            "niveau": "11",
+            "montant": 2397.97
+          },
+          {
+            "niveau": "12",
+            "montant": 2535.4
+          },
+          {
+            "niveau": "13",
+            "montant": 2685.81
+          },
+          {
+            "niveau": "14",
+            "montant": 3232.29
+          },
+          {
+            "niveau": "15",
+            "montant": 3848.01
+          },
+          {
+            "niveau": "16",
+            "montant": 4530.83
+          }
+        ]
+      },
+      "notes": [
+        "Dernière grille étendue présente dans KALI au 13/12/2026 (aucun avenant salaires depuis l'avenant n° 90)."
+      ]
+    },
+    {
+      "id": "essai.2009",
+      "theme": "periode_essai",
+      "effet": {
+        "debut": "2009-10-18",
+        "condition": "Version modifiée en 2009, étendue par arrêté du 8 octobre 2009 (JO du 17 octobre 2009)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000005681857",
+          "titre_texte": "Convention collective nationale du personnel des cabinets médicaux du 14 octobre 1981",
+          "article": "KALIARTI000005856084",
+          "num": "21",
+          "extension": "2009-10-17"
+        }
+      ],
+      "parametres": {
+        "conclu_le": "2009-01-14",
+        "lignes": [
+          {
+            "categories": [
+              "tous"
+            ],
+            "duree": 2,
+            "unite": "mois",
+            "renouvellement": 2
+          },
+          {
+            "categories": [
+              "cadre"
+            ],
+            "duree": 4,
+            "unite": "mois",
+            "renouvellement": 4
+          }
+        ]
+      },
+      "notes": [
+        "Renouvellement une fois, s'il est stipulé au contrat."
+      ]
+    },
+    {
+      "id": "preavis.2014",
+      "theme": "preavis",
+      "effet": {
+        "debut": "2014-01-05",
+        "condition": "Version modifiée en 2013, étendue par arrêté du 19 décembre 2013 (JO du 4 janvier 2014)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000005681857",
+          "titre_texte": "Convention collective nationale du personnel des cabinets médicaux du 14 octobre 1981",
+          "article": "KALIARTI000005856089",
+          "num": "25 § 1",
+          "extension": "2014-01-04"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "motif": "tous",
+            "categories": [
+              "tous"
+            ],
+            "duree": 15,
+            "unite": "jours"
+          },
+          {
+            "motif": "tous",
+            "categories": [
+              "tous"
+            ],
+            "anciennete_min_annees": 0.5,
+            "duree": 1,
+            "unite": "mois"
+          },
+          {
+            "motif": "licenciement",
+            "categories": [
+              "tous"
+            ],
+            "anciennete_min_annees": 2,
+            "duree": 2,
+            "unite": "mois"
+          },
+          {
+            "motif": "tous",
+            "categories": [
+              "cadre"
+            ],
+            "duree": 3,
+            "unite": "mois"
+          }
+        ]
+      },
+      "notes": [
+        "Ancienneté = durée de présence dans l'établissement."
+      ]
+    },
+    {
+      "id": "maladie.non_pro.1981",
+      "theme": "maladie",
+      "effet": {
+        "debut": "1981-10-14",
+        "debut_estime": true,
+        "condition": "Texte de base de 1981 ; date d'effet de l'extension à relever."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-14",
+      "source": [
+        {
+          "texte": "KALITEXT000005681857",
+          "titre_texte": "Convention collective nationale du personnel des cabinets médicaux du 14 octobre 1981",
+          "article": "KALIARTI000005856110",
+          "num": "43"
+        }
+      ],
+      "parametres": {
+        "origine": "non_professionnelle",
+        "carence_jours": 3,
+        "anciennete_min_mois": 12,
+        "deduction_ij": "brutes",
+        "paliers": [
+          {
+            "anciennete_min_annees": 1,
+            "periodes": [
+              {
+                "jours": 1095,
+                "taux": 100
+              }
+            ]
+          }
+        ],
+        "assiette": "net",
+        "plafond_net": true,
+        "salaire_reference": "100 % de la rémunération nette qu'il aurait gagnée (annexe I : salaire de référence des 12 derniers mois précédant l'arrêt)",
+        "decompte": "pas de cumul sur une période : tant que la Sécurité sociale verse des indemnités journalières",
+        "citations": [
+          {
+            "sujet": "assiette",
+            "extrait": "de 100 % de la rémunération nette telle que définie à l'annexe I qu'ils auraient gagnée s'ils avaient continué à travailler, tant que la sécurité sociale versera des indemnités journalières",
+            "num": "43",
+            "article": "KALIARTI000005856110"
+          },
+          {
+            "sujet": "reference",
+            "extrait": "la base doit être égale au salaire brut soumis aux cotisations sociales, soit le salaire fixe et les rémunérations variables, des 12 derniers mois précédant l'arrêt de travail",
+            "num": "Annexe I, 6",
+            "article": "KALIARTI000038583148"
+          },
+          {
+            "sujet": "plafond",
+            "extrait": "ne doit pas conduire le bénéficiaire […] à percevoir […] une somme supérieure à son salaire net d'activité",
+            "num": "Annexe I, 7-1",
+            "article": "KALIARTI000051159342"
+          }
+        ]
+      },
+      "notes": [
+        "Indemnisation tant que la sécurité sociale verse des indemnités journalières (1 095 jours retenus comme plafond).",
+        "Dès le 1er jour pour un accident du travail ou une maladie professionnelle.",
+        "Garantie servie via le régime de prévoyance de branche (annexe I)."
+      ]
+    },
+    {
+      "id": "maladie.pro.1981",
+      "theme": "maladie",
+      "effet": {
+        "debut": "1981-10-14",
+        "debut_estime": true,
+        "condition": "Texte de base de 1981 ; date d'effet de l'extension à relever."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-14",
+      "source": [
+        {
+          "texte": "KALITEXT000005681857",
+          "titre_texte": "Convention collective nationale du personnel des cabinets médicaux du 14 octobre 1981",
+          "article": "KALIARTI000005856110",
+          "num": "43"
+        }
+      ],
+      "parametres": {
+        "origine": "professionnelle",
+        "carence_jours": 0,
+        "anciennete_min_mois": 12,
+        "deduction_ij": "brutes",
+        "paliers": [
+          {
+            "anciennete_min_annees": 1,
+            "periodes": [
+              {
+                "jours": 1095,
+                "taux": 100
+              }
+            ]
+          }
+        ],
+        "assiette": "net",
+        "plafond_net": true,
+        "salaire_reference": "100 % de la rémunération nette qu'il aurait gagnée (annexe I : salaire de référence des 12 derniers mois précédant l'arrêt)",
+        "decompte": "pas de cumul sur une période : tant que la Sécurité sociale verse des indemnités journalières",
+        "citations": [
+          {
+            "sujet": "assiette",
+            "extrait": "de 100 % de la rémunération nette telle que définie à l'annexe I qu'ils auraient gagnée s'ils avaient continué à travailler, tant que la sécurité sociale versera des indemnités journalières",
+            "num": "43",
+            "article": "KALIARTI000005856110"
+          },
+          {
+            "sujet": "reference",
+            "extrait": "la base doit être égale au salaire brut soumis aux cotisations sociales, soit le salaire fixe et les rémunérations variables, des 12 derniers mois précédant l'arrêt de travail",
+            "num": "Annexe I, 6",
+            "article": "KALIARTI000038583148"
+          },
+          {
+            "sujet": "plafond",
+            "extrait": "ne doit pas conduire le bénéficiaire […] à percevoir […] une somme supérieure à son salaire net d'activité",
+            "num": "Annexe I, 7-1",
+            "article": "KALIARTI000051159342"
+          }
+        ]
+      },
+      "notes": [
+        "Indemnisation tant que la sécurité sociale verse des indemnités journalières (1 095 jours retenus comme plafond).",
+        "Accident de trajet : régime de la maladie (carence de 3 jours).",
+        "Garantie servie via le régime de prévoyance de branche (annexe I)."
+      ]
+    },
+    {
+      "id": "anciennete.1981",
+      "theme": "anciennete",
+      "effet": {
+        "debut": "1981-10-14",
+        "debut_estime": true,
+        "condition": "Texte de base de 1981 ; date d'effet de l'extension à relever."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000005681857",
+          "titre_texte": "Convention collective nationale du personnel des cabinets médicaux du 14 octobre 1981",
+          "article": "KALIARTI000005856074",
+          "num": "14"
+        }
+      ],
+      "parametres": {
+        "base": "minimum_conventionnel",
+        "incluse_dans_minimum": false,
+        "paliers": [
+          {
+            "annees": 3,
+            "taux": 4
+          },
+          {
+            "annees": 6,
+            "taux": 7
+          },
+          {
+            "annees": 9,
+            "taux": 10
+          },
+          {
+            "annees": 12,
+            "taux": 13
+          },
+          {
+            "annees": 15,
+            "taux": 16
+          },
+          {
+            "annees": 18,
+            "taux": 18
+          },
+          {
+            "annees": 20,
+            "taux": 20
+          }
+        ]
+      },
+      "notes": [
+        "Assiette non précisée par l'article : salaire minimum du positionnement retenu (à confirmer).",
+        "Changement de cabinet : la moitié de l'ancienneté acquise est reprise pour un emploi analogue."
+      ]
+    },
+    {
+      "id": "majorations.1981",
+      "theme": "majorations",
+      "effet": {
+        "debut": "1981-10-14",
+        "debut_estime": true,
+        "condition": "Texte de base de 1981 ; date d'effet de l'extension à relever."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000005681857",
+          "titre_texte": "Convention collective nationale du personnel des cabinets médicaux du 14 octobre 1981",
+          "article": "KALIARTI000005856080",
+          "num": "17"
+        },
+        {
+          "texte": "KALITEXT000005681857",
+          "titre_texte": "Convention collective nationale du personnel des cabinets médicaux du 14 octobre 1981",
+          "article": "KALIARTI000005856081",
+          "num": "18"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "nuit",
+            "libelle": "Heures effectuées de 22 h à 6 h (hors gardes)",
+            "taux": 100,
+            "unite": "pourcent"
+          },
+          {
+            "type": "astreinte",
+            "libelle": "Indemnité d'astreinte",
+            "taux": 20,
+            "unite": "pourcent"
+          },
+          {
+            "type": "astreinte",
+            "libelle": "Déplacement pendant l'astreinte : double du salaire horaire",
+            "taux": 100,
+            "unite": "pourcent"
+          }
+        ]
+      },
+      "notes": [
+        "Heures supplémentaires : taux légaux."
+      ]
+    }
+  ],
+  "sans_disposition": {
+    "primes": "Pas de 13e mois ni de prime de vacances conventionnelle.",
+    "anciennete_absences": "Code du travail : Art. 29 : règles de suspension seulement. (Relu sur Légifrance le 24/11/2026.)"
+  },
+  "notes": [
+    "Le statut cadre n'est pas lié à un positionnement précis : la catégorie des niveaux est laissée à « tous »."
+  ]
+}

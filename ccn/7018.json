@@ -1,0 +1,1355 @@
+{
+  "idcc": "7018",
+  "titre": "Convention collective nationale des entreprises du paysage du 10 octobre 2008",
+  "titre_court": "Entreprises du paysage",
+  "mots_cles": [
+    "paysage",
+    "paysagiste",
+    "jardinier",
+    "espaces verts",
+    "entretien de jardins",
+    "élagage",
+    "UNEP",
+    "agricole"
+  ],
+  "kali": {
+    "cont": "KALICONT000005635325",
+    "piste": "2026-12-13"
+  },
+  "classifications": [
+    {
+      "id": "pos",
+      "libelle": "Positions O1 à O6, E1 à E4, TAM 1 à 4, cadres C à C5 (et D)",
+      "categorie": "tous",
+      "niveaux": [
+        {
+          "id": "o1",
+          "libelle": "Ouvrier, position O1",
+          "categorie": "ouvrier",
+          "coefficient": 1,
+          "alias_dsn": [
+            "\\bO\\s*[.\\-]?\\s*1\\b",
+            "^\\s*O\\s*[.\\-]?\\s*1\\s*$"
+          ]
+        },
+        {
+          "id": "o2",
+          "libelle": "Ouvrier, position O2",
+          "categorie": "ouvrier",
+          "coefficient": 2,
+          "alias_dsn": [
+            "\\bO\\s*[.\\-]?\\s*2\\b",
+            "^\\s*O\\s*[.\\-]?\\s*2\\s*$"
+          ]
+        },
+        {
+          "id": "o3",
+          "libelle": "Ouvrier, position O3",
+          "categorie": "ouvrier",
+          "coefficient": 3,
+          "alias_dsn": [
+            "\\bO\\s*[.\\-]?\\s*3\\b",
+            "^\\s*O\\s*[.\\-]?\\s*3\\s*$"
+          ]
+        },
+        {
+          "id": "o4",
+          "libelle": "Ouvrier, position O4",
+          "categorie": "ouvrier",
+          "coefficient": 4,
+          "alias_dsn": [
+            "\\bO\\s*[.\\-]?\\s*4\\b",
+            "^\\s*O\\s*[.\\-]?\\s*4\\s*$"
+          ]
+        },
+        {
+          "id": "o5",
+          "libelle": "Ouvrier, position O5",
+          "categorie": "ouvrier",
+          "coefficient": 5,
+          "alias_dsn": [
+            "\\bO\\s*[.\\-]?\\s*5\\b",
+            "^\\s*O\\s*[.\\-]?\\s*5\\s*$"
+          ]
+        },
+        {
+          "id": "o6",
+          "libelle": "Ouvrier, position O6",
+          "categorie": "ouvrier",
+          "coefficient": 6,
+          "alias_dsn": [
+            "\\bO\\s*[.\\-]?\\s*6\\b",
+            "^\\s*O\\s*[.\\-]?\\s*6\\s*$"
+          ]
+        },
+        {
+          "id": "e1",
+          "libelle": "Employé, position E1",
+          "categorie": "employe",
+          "coefficient": 1,
+          "alias_dsn": [
+            "\\bE\\s*[.\\-]?\\s*1\\b",
+            "^\\s*E\\s*[.\\-]?\\s*1\\s*$"
+          ]
+        },
+        {
+          "id": "e2",
+          "libelle": "Employé, position E2",
+          "categorie": "employe",
+          "coefficient": 2,
+          "alias_dsn": [
+            "\\bE\\s*[.\\-]?\\s*2\\b",
+            "^\\s*E\\s*[.\\-]?\\s*2\\s*$"
+          ]
+        },
+        {
+          "id": "e3",
+          "libelle": "Employé, position E3",
+          "categorie": "employe",
+          "coefficient": 3,
+          "alias_dsn": [
+            "\\bE\\s*[.\\-]?\\s*3\\b",
+            "^\\s*E\\s*[.\\-]?\\s*3\\s*$"
+          ]
+        },
+        {
+          "id": "e4",
+          "libelle": "Employé, position E4",
+          "categorie": "employe",
+          "coefficient": 4,
+          "alias_dsn": [
+            "\\bE\\s*[.\\-]?\\s*4\\b",
+            "^\\s*E\\s*[.\\-]?\\s*4\\s*$"
+          ]
+        },
+        {
+          "id": "tam1",
+          "libelle": "Technicien / agent de maîtrise, TAM1",
+          "categorie": "agent_maitrise",
+          "coefficient": 10,
+          "alias_dsn": [
+            "\\bTAM\\s*[.\\-]?\\s*1\\b",
+            "^\\s*TAM\\s*[.\\-]?\\s*1\\s*$"
+          ]
+        },
+        {
+          "id": "tam2",
+          "libelle": "Technicien / agent de maîtrise, TAM2",
+          "categorie": "agent_maitrise",
+          "coefficient": 11,
+          "alias_dsn": [
+            "\\bTAM\\s*[.\\-]?\\s*2\\b",
+            "^\\s*TAM\\s*[.\\-]?\\s*2\\s*$"
+          ]
+        },
+        {
+          "id": "tam3",
+          "libelle": "Technicien / agent de maîtrise, TAM3",
+          "categorie": "agent_maitrise",
+          "coefficient": 12,
+          "alias_dsn": [
+            "\\bTAM\\s*[.\\-]?\\s*3\\b",
+            "^\\s*TAM\\s*[.\\-]?\\s*3\\s*$"
+          ]
+        },
+        {
+          "id": "tam4",
+          "libelle": "Technicien / agent de maîtrise, TAM4",
+          "categorie": "agent_maitrise",
+          "coefficient": 13,
+          "alias_dsn": [
+            "\\bTAM\\s*[.\\-]?\\s*4\\b",
+            "^\\s*TAM\\s*[.\\-]?\\s*4\\s*$"
+          ]
+        },
+        {
+          "id": "c",
+          "libelle": "Cadre, position C",
+          "categorie": "cadre",
+          "coefficient": 20,
+          "alias_dsn": [
+            "\\bcadre\\s+C\\b",
+            "^\\s*C\\s*[.\\-]?\\s*\\s*$"
+          ]
+        },
+        {
+          "id": "c1",
+          "libelle": "Cadre, position C1",
+          "categorie": "cadre",
+          "coefficient": 21,
+          "alias_dsn": [
+            "\\bC\\s*[.\\-]?\\s*1\\b",
+            "^\\s*C\\s*[.\\-]?\\s*1\\s*$"
+          ]
+        },
+        {
+          "id": "c2",
+          "libelle": "Cadre, position C2",
+          "categorie": "cadre",
+          "coefficient": 22,
+          "alias_dsn": [
+            "\\bC\\s*[.\\-]?\\s*2\\b",
+            "^\\s*C\\s*[.\\-]?\\s*2\\s*$"
+          ]
+        },
+        {
+          "id": "c3",
+          "libelle": "Cadre, position C3",
+          "categorie": "cadre",
+          "coefficient": 23,
+          "alias_dsn": [
+            "\\bC\\s*[.\\-]?\\s*3\\b",
+            "^\\s*C\\s*[.\\-]?\\s*3\\s*$"
+          ]
+        },
+        {
+          "id": "c4",
+          "libelle": "Cadre, position C4",
+          "categorie": "cadre",
+          "coefficient": 24,
+          "alias_dsn": [
+            "\\bC\\s*[.\\-]?\\s*4\\b",
+            "^\\s*C\\s*[.\\-]?\\s*4\\s*$"
+          ]
+        },
+        {
+          "id": "c5",
+          "libelle": "Cadre, position C5",
+          "categorie": "cadre",
+          "coefficient": 25,
+          "alias_dsn": [
+            "\\bC\\s*[.\\-]?\\s*5\\b",
+            "^\\s*C\\s*[.\\-]?\\s*5\\s*$"
+          ]
+        }
+      ]
+    }
+  ],
+  "regles": [
+    {
+      "id": "minima.oe.2025",
+      "theme": "minima",
+      "effet": {
+        "debut": "2025-04-01",
+        "fin": "2025-12-31",
+        "condition": "1er jour du mois suivant la publication de l'arrêté d'extension (JO du 28 mars 2025)."
+      },
+      "champ": {
+        "categories": [
+          "ouvrier",
+          "employe"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000051538018",
+          "titre_texte": "Avenant n° 45 du 23 janvier 2025",
+          "article": "KALIARTI000051538021",
+          "num": "1er",
+          "extension": "2025-03-28"
+        }
+      ],
+      "parametres": {
+        "unite": "horaire",
+        "valeurs": [
+          {
+            "niveau": "o1",
+            "montant": 12.0
+          },
+          {
+            "niveau": "o2",
+            "montant": 12.06
+          },
+          {
+            "niveau": "o3",
+            "montant": 12.18
+          },
+          {
+            "niveau": "o4",
+            "montant": 12.47
+          },
+          {
+            "niveau": "o5",
+            "montant": 12.83
+          },
+          {
+            "niveau": "o6",
+            "montant": 13.43
+          },
+          {
+            "niveau": "e1",
+            "montant": 12.0
+          },
+          {
+            "niveau": "e2",
+            "montant": 12.18
+          },
+          {
+            "niveau": "e3",
+            "montant": 12.55
+          },
+          {
+            "niveau": "e4",
+            "montant": 13.43
+          }
+        ]
+      }
+    },
+    {
+      "id": "minima.tam.2025",
+      "theme": "minima",
+      "effet": {
+        "debut": "2025-04-01",
+        "fin": "2025-12-31",
+        "condition": "1er jour du mois suivant la publication de l'arrêté d'extension (JO du 28 mars 2025)."
+      },
+      "champ": {
+        "categories": [
+          "agent_maitrise"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000051538018",
+          "titre_texte": "Avenant n° 45 du 23 janvier 2025",
+          "article": "KALIARTI000051538022",
+          "num": "2",
+          "extension": "2025-03-28"
+        }
+      ],
+      "parametres": {
+        "unite": "mensuel",
+        "valeurs": [
+          {
+            "niveau": "tam1",
+            "montant": 2220
+          },
+          {
+            "niveau": "tam2",
+            "montant": 2329
+          },
+          {
+            "niveau": "tam3",
+            "montant": 2510
+          },
+          {
+            "niveau": "tam4",
+            "montant": 2729
+          }
+        ]
+      },
+      "notes": [
+        "TAM au forfait jours (218 jours) : minima plus élevés (art. 5 bis)."
+      ]
+    },
+    {
+      "id": "minima.cadres.2025",
+      "theme": "minima",
+      "effet": {
+        "debut": "2025-04-01",
+        "fin": "2025-12-31",
+        "condition": "1er jour du mois suivant la publication de l'arrêté d'extension (JO du 28 mars 2025)."
+      },
+      "champ": {
+        "categories": [
+          "cadre"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000051538018",
+          "titre_texte": "Avenant n° 45 du 23 janvier 2025",
+          "article": "KALIARTI000051538023",
+          "num": "3",
+          "extension": "2025-03-28"
+        }
+      ],
+      "parametres": {
+        "unite": "annuel",
+        "valeurs": [
+          {
+            "niveau": "c",
+            "montant": 37769
+          },
+          {
+            "niveau": "c1",
+            "montant": 41917
+          },
+          {
+            "niveau": "c2",
+            "montant": 41917
+          },
+          {
+            "niveau": "c3",
+            "montant": 43663
+          },
+          {
+            "niveau": "c4",
+            "montant": 44974
+          },
+          {
+            "niveau": "c5",
+            "montant": 48030
+          }
+        ]
+      },
+      "notes": [
+        "Position D : salaire fixé d'un commun accord."
+      ]
+    },
+    {
+      "id": "minima.oe.2026",
+      "theme": "minima",
+      "effet": {
+        "debut": "2026-01-01",
+        "condition": "1er janvier 2026, l'arrêté d'extension ayant été publié au JO du 26 décembre 2025."
+      },
+      "champ": {
+        "categories": [
+          "ouvrier",
+          "employe"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000052986295",
+          "titre_texte": "Avenant n° 46 du 17 septembre 2025",
+          "article": "KALIARTI000052986298",
+          "num": "1er",
+          "extension": "2025-12-26"
+        }
+      ],
+      "parametres": {
+        "unite": "horaire",
+        "valeurs": [
+          {
+            "niveau": "o1",
+            "montant": 12.12
+          },
+          {
+            "niveau": "o2",
+            "montant": 12.18
+          },
+          {
+            "niveau": "o3",
+            "montant": 12.3
+          },
+          {
+            "niveau": "o4",
+            "montant": 12.59
+          },
+          {
+            "niveau": "o5",
+            "montant": 12.95
+          },
+          {
+            "niveau": "o6",
+            "montant": 13.56
+          },
+          {
+            "niveau": "e1",
+            "montant": 12.12
+          },
+          {
+            "niveau": "e2",
+            "montant": 12.3
+          },
+          {
+            "niveau": "e3",
+            "montant": 12.67
+          },
+          {
+            "niveau": "e4",
+            "montant": 13.56
+          }
+        ]
+      }
+    },
+    {
+      "id": "minima.tam.2026",
+      "theme": "minima",
+      "effet": {
+        "debut": "2026-01-01",
+        "condition": "1er janvier 2026, l'arrêté d'extension ayant été publié au JO du 26 décembre 2025."
+      },
+      "champ": {
+        "categories": [
+          "agent_maitrise"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000052986295",
+          "titre_texte": "Avenant n° 46 du 17 septembre 2025",
+          "article": "KALIARTI000052986299",
+          "num": "2",
+          "extension": "2025-12-26"
+        }
+      ],
+      "parametres": {
+        "unite": "mensuel",
+        "valeurs": [
+          {
+            "niveau": "tam1",
+            "montant": 2242
+          },
+          {
+            "niveau": "tam2",
+            "montant": 2352
+          },
+          {
+            "niveau": "tam3",
+            "montant": 2535
+          },
+          {
+            "niveau": "tam4",
+            "montant": 2756
+          }
+        ]
+      },
+      "notes": [
+        "TAM au forfait jours (218 jours) : minima plus élevés (art. 5 bis)."
+      ]
+    },
+    {
+      "id": "minima.cadres.2026",
+      "theme": "minima",
+      "effet": {
+        "debut": "2026-01-01",
+        "condition": "1er janvier 2026, l'arrêté d'extension ayant été publié au JO du 26 décembre 2025."
+      },
+      "champ": {
+        "categories": [
+          "cadre"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000052986295",
+          "titre_texte": "Avenant n° 46 du 17 septembre 2025",
+          "article": "KALIARTI000052986300",
+          "num": "3",
+          "extension": "2025-12-26"
+        }
+      ],
+      "parametres": {
+        "unite": "annuel",
+        "valeurs": [
+          {
+            "niveau": "c",
+            "montant": 38147
+          },
+          {
+            "niveau": "c1",
+            "montant": 42336
+          },
+          {
+            "niveau": "c2",
+            "montant": 42336
+          },
+          {
+            "niveau": "c3",
+            "montant": 44100
+          },
+          {
+            "niveau": "c4",
+            "montant": 45424
+          },
+          {
+            "niveau": "c5",
+            "montant": 48510
+          }
+        ]
+      },
+      "notes": [
+        "Position D : salaire fixé d'un commun accord."
+      ]
+    },
+    {
+      "id": "minima.tam_forfait.2026",
+      "theme": "minima",
+      "effet": {
+        "debut": "2026-01-01",
+        "condition": "1er janvier 2026 (extension publiée au JO du 26 décembre 2025)."
+      },
+      "champ": {
+        "categories": [
+          "agent_maitrise"
+        ],
+        "activite": "forfait jours"
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000052986295",
+          "titre_texte": "Avenant n° 46 du 17 septembre 2025",
+          "article": "KALIARTI000052986299",
+          "num": "2",
+          "extension": "2025-12-26"
+        }
+      ],
+      "parametres": {
+        "unite": "mensuel",
+        "assiette": "TAM au forfait de 218 jours.",
+        "valeurs": [
+          {
+            "niveau": "tam1",
+            "montant": 2578
+          },
+          {
+            "niveau": "tam2",
+            "montant": 2705
+          },
+          {
+            "niveau": "tam3",
+            "montant": 2916
+          },
+          {
+            "niveau": "tam4",
+            "montant": 3169
+          }
+        ]
+      }
+    },
+    {
+      "id": "essai.2009",
+      "theme": "periode_essai",
+      "effet": {
+        "debut": "2009-03-26",
+        "condition": "Convention étendue (arrêté publié au JO du 25 mars 2009)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000020377916",
+          "titre_texte": "Convention collective nationale des entreprises du paysage du 10 octobre 2008",
+          "article": "KALIARTI000020477060",
+          "num": "1er (ouvriers, employés)",
+          "extension": "2009-03-25"
+        },
+        {
+          "texte": "KALITEXT000020377916",
+          "titre_texte": "Convention collective nationale des entreprises du paysage du 10 octobre 2008",
+          "article": "KALIARTI000020479153",
+          "num": "1er (TAM)",
+          "extension": "2009-03-25"
+        },
+        {
+          "texte": "KALITEXT000020377916",
+          "titre_texte": "Convention collective nationale des entreprises du paysage du 10 octobre 2008",
+          "article": "KALIARTI000020477298",
+          "num": "1er (cadres)",
+          "extension": "2009-03-25"
+        }
+      ],
+      "parametres": {
+        "conclu_le": "2008-10-10",
+        "lignes": [
+          {
+            "niveaux": [
+              "o1",
+              "o2",
+              "o3",
+              "e1",
+              "e2"
+            ],
+            "duree": 1,
+            "unite": "mois",
+            "renouvellement": 1
+          },
+          {
+            "niveaux": [
+              "o4",
+              "o5",
+              "o6",
+              "e3",
+              "e4"
+            ],
+            "duree": 2,
+            "unite": "mois",
+            "renouvellement": 2
+          },
+          {
+            "categories": [
+              "agent_maitrise"
+            ],
+            "duree": 2,
+            "unite": "mois",
+            "renouvellement": 2
+          },
+          {
+            "categories": [
+              "cadre"
+            ],
+            "duree": 4,
+            "unite": "mois",
+            "renouvellement": 4
+          }
+        ]
+      },
+      "notes": [
+        "Renouvellement par écrit signé au moins 4 jours ouvrables avant la fin de l'essai initial."
+      ]
+    },
+    {
+      "id": "preavis.2009",
+      "theme": "preavis",
+      "effet": {
+        "debut": "2009-03-26",
+        "condition": "Convention étendue (arrêté publié au JO du 25 mars 2009)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000020377916",
+          "titre_texte": "Convention collective nationale des entreprises du paysage du 10 octobre 2008",
+          "article": "KALIARTI000020477185",
+          "num": "11 (ouvriers, employés)",
+          "extension": "2009-03-25"
+        },
+        {
+          "texte": "KALITEXT000020377916",
+          "titre_texte": "Convention collective nationale des entreprises du paysage du 10 octobre 2008",
+          "article": "KALIARTI000020479226",
+          "num": "10 (TAM)",
+          "extension": "2009-03-25"
+        },
+        {
+          "texte": "KALITEXT000020377916",
+          "titre_texte": "Convention collective nationale des entreprises du paysage du 10 octobre 2008",
+          "article": "KALIARTI000020478743",
+          "num": "10 (cadres)",
+          "extension": "2009-03-25"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "motif": "tous",
+            "categories": [
+              "ouvrier",
+              "employe",
+              "agent_maitrise"
+            ],
+            "duree": 1,
+            "unite": "jours_ouvres"
+          },
+          {
+            "motif": "tous",
+            "categories": [
+              "ouvrier",
+              "employe",
+              "agent_maitrise"
+            ],
+            "anciennete_min_annees": 0.08333333333333333,
+            "duree": 1,
+            "unite": "semaines"
+          },
+          {
+            "motif": "tous",
+            "categories": [
+              "ouvrier",
+              "employe",
+              "agent_maitrise"
+            ],
+            "anciennete_min_annees": 0.5,
+            "duree": 1,
+            "unite": "mois"
+          },
+          {
+            "motif": "tous",
+            "categories": [
+              "ouvrier",
+              "employe",
+              "agent_maitrise"
+            ],
+            "anciennete_min_annees": 2,
+            "duree": 2,
+            "unite": "mois"
+          },
+          {
+            "motif": "demission",
+            "niveaux": [
+              "o1",
+              "e1"
+            ],
+            "anciennete_min_annees": 2,
+            "duree": 1,
+            "unite": "mois"
+          },
+          {
+            "motif": "tous",
+            "categories": [
+              "cadre"
+            ],
+            "duree": 1,
+            "unite": "mois"
+          },
+          {
+            "motif": "tous",
+            "categories": [
+              "cadre"
+            ],
+            "anciennete_min_annees": 1,
+            "duree": 2,
+            "unite": "mois"
+          },
+          {
+            "motif": "tous",
+            "categories": [
+              "cadre"
+            ],
+            "anciennete_min_annees": 2,
+            "duree": 3,
+            "unite": "mois",
+            "condition": "ancienneté supérieure à 2 ans"
+          }
+        ]
+      },
+      "notes": [
+        "Licenciement après 6 mois d'ancienneté : 3 jours payés pour chercher un emploi."
+      ]
+    },
+    {
+      "id": "maladie.oe.2025",
+      "theme": "maladie",
+      "effet": {
+        "debut": "2025-02-13",
+        "condition": "Chapitre VII révisé (avenant n° 9 du 5 juin 2024), extension publiée au JO du 12 février 2025."
+      },
+      "champ": {
+        "categories": [
+          "ouvrier",
+          "employe"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-14",
+      "source": [
+        {
+          "texte": "KALITEXT000020377916",
+          "titre_texte": "Convention collective nationale des entreprises du paysage du 10 octobre 2008",
+          "article": "KALIARTI000051302701",
+          "num": "15 (ouvriers, employés)",
+          "extension": "2025-02-12"
+        }
+      ],
+      "parametres": {
+        "origine": "non_professionnelle",
+        "carence_jours": 7,
+        "anciennete_min_mois": 12,
+        "periode_reference_mois": 12,
+        "deduction_ij": "brutes",
+        "paliers": [
+          {
+            "anciennete_min_annees": 1,
+            "periodes": [
+              {
+                "jours": 30,
+                "taux": 90
+              },
+              {
+                "jours": 30,
+                "taux": 66.66
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 6,
+            "periodes": [
+              {
+                "jours": 40,
+                "taux": 90
+              },
+              {
+                "jours": 40,
+                "taux": 66.66
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 11,
+            "periodes": [
+              {
+                "jours": 50,
+                "taux": 90
+              },
+              {
+                "jours": 50,
+                "taux": 66.66
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 16,
+            "periodes": [
+              {
+                "jours": 60,
+                "taux": 90
+              },
+              {
+                "jours": 60,
+                "taux": 66.66
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 21,
+            "periodes": [
+              {
+                "jours": 70,
+                "taux": 90
+              },
+              {
+                "jours": 70,
+                "taux": 66.66
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 26,
+            "periodes": [
+              {
+                "jours": 80,
+                "taux": 90
+              },
+              {
+                "jours": 80,
+                "taux": 66.66
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 31,
+            "periodes": [
+              {
+                "jours": 90,
+                "taux": 90
+              },
+              {
+                "jours": 90,
+                "taux": 66.66
+              }
+            ]
+          }
+        ],
+        "assiette": "brut",
+        "plafond_net": true,
+        "salaire_reference": "salaire de référence retenu pour les indemnités journalières de la Sécurité sociale",
+        "decompte": "12 mois",
+        "citations": [
+          {
+            "sujet": "reference",
+            "extrait": "Le salaire de référence pris en compte pour le calcul de la prestation est celui retenu pour le calcul des indemnités journalières légales versées par le régime de base de sécurité sociale.",
+            "num": "15 (ouvriers, employés)",
+            "article": "KALIARTI000051302701"
+          },
+          {
+            "sujet": "assiette",
+            "extrait": "À 90 % du salaire brut […] À 66,66 % du salaire brut",
+            "num": "15 (ouvriers, employés)",
+            "article": "KALIARTI000051302701"
+          },
+          {
+            "sujet": "plafond",
+            "extrait": "Les indemnités journalières complémentaires sont servies nettes de cotisations salariales, de CSG et de CRDS, dans la limite de la rémunération nette d'activité.",
+            "num": "15 (ouvriers, employés)",
+            "article": "KALIARTI000051302701"
+          },
+          {
+            "sujet": "decompte",
+            "extrait": "Indemnisation par période de 12 mois",
+            "num": "15 (ouvriers, employés)",
+            "article": "KALIARTI000051302701"
+          }
+        ]
+      },
+      "notes": [
+        "Garantie financée par l'employeur et servie par l'assureur du régime de prévoyance (maintien légal L. 1226-1)."
+      ]
+    },
+    {
+      "id": "maladie.oe.at.2025",
+      "theme": "maladie",
+      "effet": {
+        "debut": "2025-02-13",
+        "condition": "Extension publiée au JO du 12 février 2025."
+      },
+      "champ": {
+        "categories": [
+          "ouvrier",
+          "employe"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-14",
+      "source": [
+        {
+          "texte": "KALITEXT000020377916",
+          "titre_texte": "Convention collective nationale des entreprises du paysage du 10 octobre 2008",
+          "article": "KALIARTI000051302701",
+          "num": "15 (ouvriers, employés)",
+          "extension": "2025-02-12"
+        }
+      ],
+      "parametres": {
+        "origine": "professionnelle",
+        "carence_jours": 0,
+        "anciennete_min_mois": 12,
+        "periode_reference_mois": 12,
+        "deduction_ij": "brutes",
+        "paliers": [
+          {
+            "anciennete_min_annees": 1,
+            "periodes": [
+              {
+                "jours": 30,
+                "taux": 90
+              },
+              {
+                "jours": 30,
+                "taux": 66.66
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 6,
+            "periodes": [
+              {
+                "jours": 40,
+                "taux": 90
+              },
+              {
+                "jours": 40,
+                "taux": 66.66
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 11,
+            "periodes": [
+              {
+                "jours": 50,
+                "taux": 90
+              },
+              {
+                "jours": 50,
+                "taux": 66.66
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 16,
+            "periodes": [
+              {
+                "jours": 60,
+                "taux": 90
+              },
+              {
+                "jours": 60,
+                "taux": 66.66
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 21,
+            "periodes": [
+              {
+                "jours": 70,
+                "taux": 90
+              },
+              {
+                "jours": 70,
+                "taux": 66.66
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 26,
+            "periodes": [
+              {
+                "jours": 80,
+                "taux": 90
+              },
+              {
+                "jours": 80,
+                "taux": 66.66
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 31,
+            "periodes": [
+              {
+                "jours": 90,
+                "taux": 90
+              },
+              {
+                "jours": 90,
+                "taux": 66.66
+              }
+            ]
+          }
+        ],
+        "assiette": "brut",
+        "plafond_net": true,
+        "salaire_reference": "salaire de référence retenu pour les indemnités journalières de la Sécurité sociale",
+        "decompte": "12 mois",
+        "citations": [
+          {
+            "sujet": "reference",
+            "extrait": "Le salaire de référence pris en compte pour le calcul de la prestation est celui retenu pour le calcul des indemnités journalières légales versées par le régime de base de sécurité sociale.",
+            "num": "15 (ouvriers, employés)",
+            "article": "KALIARTI000051302701"
+          },
+          {
+            "sujet": "assiette",
+            "extrait": "À 90 % du salaire brut […] À 66,66 % du salaire brut",
+            "num": "15 (ouvriers, employés)",
+            "article": "KALIARTI000051302701"
+          },
+          {
+            "sujet": "plafond",
+            "extrait": "Les indemnités journalières complémentaires sont servies nettes de cotisations salariales, de CSG et de CRDS, dans la limite de la rémunération nette d'activité.",
+            "num": "15 (ouvriers, employés)",
+            "article": "KALIARTI000051302701"
+          },
+          {
+            "sujet": "decompte",
+            "extrait": "Indemnisation par période de 12 mois",
+            "num": "15 (ouvriers, employés)",
+            "article": "KALIARTI000051302701"
+          }
+        ]
+      }
+    },
+    {
+      "id": "maladie.tam.2012",
+      "theme": "maladie",
+      "effet": {
+        "debut": "2012-11-28",
+        "condition": "Article 15 modifié (avenant du 15 juin 2012), étendu (JO du 27 novembre 2012)."
+      },
+      "champ": {
+        "categories": [
+          "agent_maitrise"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-14",
+      "source": [
+        {
+          "texte": "KALITEXT000020377916",
+          "titre_texte": "Convention collective nationale des entreprises du paysage du 10 octobre 2008",
+          "article": "KALIARTI000026719262",
+          "num": "15 (TAM)",
+          "extension": "2012-11-27"
+        }
+      ],
+      "parametres": {
+        "origine": "non_professionnelle",
+        "carence_jours": 7,
+        "anciennete_min_mois": 12,
+        "deduction_ij": "brutes",
+        "paliers": [
+          {
+            "anciennete_min_annees": 1,
+            "periodes": [
+              {
+                "jours": 13,
+                "taux": 100
+              }
+            ]
+          }
+        ],
+        "assiette": "net",
+        "plafond_net": true,
+        "salaire_reference": "appointements qu'il aurait perçus s'il avait travaillé (rémunération mensuelle nette)",
+        "decompte": "année civile (26 jours au plus) ; durée appréciée par maladie",
+        "citations": [
+          {
+            "sujet": "assiette",
+            "extrait": "les techniciens et agents de maîtrise continuent à percevoir l'intégralité de leur rémunération mensuelle nette",
+            "num": "15 (TAM)",
+            "article": "KALIARTI000026719262"
+          },
+          {
+            "sujet": "plafond",
+            "extrait": "l'indemnisation versée au titre de l'incapacité temporaire ne doit pas excéder 100 % du salaire net du salarié",
+            "num": "15 (TAM)",
+            "article": "KALIARTI000026719262"
+          },
+          {
+            "sujet": "decompte",
+            "extrait": "sans toutefois dépasser, au cours d'une même année civile, 26 jours",
+            "num": "15 (TAM)",
+            "article": "KALIARTI000026719262"
+          }
+        ]
+      },
+      "notes": [
+        "13 jours par arrêt, 26 jours au plus par année civile ; puis prévoyance. Sans carence en cas d'AT, maladie professionnelle, trajet ou maternité (IJ de base et complémentaires)."
+      ]
+    },
+    {
+      "id": "maladie.cadres.2012",
+      "theme": "maladie",
+      "effet": {
+        "debut": "2012-11-28",
+        "condition": "Article 15 modifié (avenant du 15 juin 2012), étendu (JO du 27 novembre 2012)."
+      },
+      "champ": {
+        "categories": [
+          "cadre"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-14",
+      "source": [
+        {
+          "texte": "KALITEXT000020377916",
+          "titre_texte": "Convention collective nationale des entreprises du paysage du 10 octobre 2008",
+          "article": "KALIARTI000026719260",
+          "num": "15 (cadres)",
+          "extension": "2012-11-27"
+        }
+      ],
+      "parametres": {
+        "origine": "non_professionnelle",
+        "carence_jours": 0,
+        "anciennete_min_mois": 6,
+        "deduction_ij": "brutes",
+        "paliers": [
+          {
+            "anciennete_min_annees": 0.5,
+            "periodes": [
+              {
+                "jours": 20,
+                "taux": 100
+              }
+            ]
+          }
+        ],
+        "assiette": "net",
+        "plafond_net": true,
+        "salaire_reference": "appointements qu'il aurait perçus s'il avait travaillé (rémunération mensuelle nette)",
+        "decompte": "année civile (40 jours au plus) ; durée appréciée par maladie",
+        "citations": [
+          {
+            "sujet": "assiette",
+            "extrait": "le cadre continue à percevoir l'intégralité de sa rémunération mensuelle nette",
+            "num": "15 (cadres)",
+            "article": "KALIARTI000026719260"
+          },
+          {
+            "sujet": "plafond",
+            "extrait": "l'indemnisation versée au titre de l'incapacité temporaire ne doit pas excéder 100 % du salaire net du salarié",
+            "num": "15 (cadres)",
+            "article": "KALIARTI000026719260"
+          },
+          {
+            "sujet": "decompte",
+            "extrait": "sans toutefois dépasser, au cours d'une même année civile, 40 jours",
+            "num": "15 (cadres)",
+            "article": "KALIARTI000026719260"
+          }
+        ]
+      },
+      "notes": [
+        "20 jours par arrêt, 40 jours au plus par année civile ; puis prévoyance."
+      ]
+    },
+    {
+      "id": "majorations.2020",
+      "theme": "majorations",
+      "effet": {
+        "debut": "2020-07-17",
+        "condition": "Articles 43 et 44 (texte de base) et 54 (avenant du 29 novembre 2019, extension publiée au JO du 16 juillet 2020)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-13",
+      "source": [
+        {
+          "texte": "KALITEXT000020377916",
+          "titre_texte": "Convention collective nationale des entreprises du paysage du 10 octobre 2008",
+          "article": "KALIARTI000020378022",
+          "num": "43",
+          "extension": "2009-03-25"
+        },
+        {
+          "texte": "KALITEXT000020377916",
+          "titre_texte": "Convention collective nationale des entreprises du paysage du 10 octobre 2008",
+          "article": "KALIARTI000020378023",
+          "num": "44",
+          "extension": "2009-03-25"
+        },
+        {
+          "texte": "KALITEXT000020377916",
+          "titre_texte": "Convention collective nationale des entreprises du paysage du 10 octobre 2008",
+          "article": "KALIARTI000042201414",
+          "num": "54",
+          "extension": "2020-07-16"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "heures_supplementaires",
+            "libelle": "8 premières heures supplémentaires",
+            "taux": 25,
+            "unite": "pourcent"
+          },
+          {
+            "type": "heures_supplementaires",
+            "libelle": "Au-delà",
+            "taux": 50,
+            "unite": "pourcent"
+          },
+          {
+            "type": "dimanche",
+            "libelle": "Dimanche exceptionnel (paysagistes d'intérieur : 50 %)",
+            "taux": 100,
+            "unite": "pourcent"
+          },
+          {
+            "type": "jour_ferie",
+            "libelle": "Jour férié exceptionnel (paysagistes d'intérieur : 50 %)",
+            "taux": 100,
+            "unite": "pourcent"
+          },
+          {
+            "type": "nuit",
+            "libelle": "Travail de nuit exceptionnel (21 h – 6 h)",
+            "de_heure": 21,
+            "a_heure": 6,
+            "taux": 50,
+            "unite": "pourcent"
+          }
+        ]
+      }
+    }
+  ],
+  "sans_disposition": {
+    "anciennete": "Pas de prime d'ancienneté conventionnelle relevée.",
+    "primes": "Prime de travaux insalubres (art. 9, ouvriers et employés) non chiffrée ici.",
+    "anciennete_absences": "Code du travail : Art. 18 : la suspension n'est pas assimilée à du travail effectif, sauf cas prévus par la loi. (Relu sur Légifrance le 24/11/2026.)"
+  },
+  "notes": [
+    "Convention absente de kali-data : lue via l'API Légifrance (PISTE)."
+  ]
+}
