@@ -137,6 +137,7 @@ ul.syn li.m-warn{list-style:none;margin-left:-1.1rem;padding:4px 10px;border-lef
 :root[data-da=o] .tag.relu{background:#b8f5d0;color:#0b0b0b;border:0}
 :root[data-da=o] .par label{border-radius:8px}
 /* Menu « Carnets 3D » (option des Paramètres) */
+body:has(#c3d:not([hidden])) #sous{min-height:3.1em}
 .c3d{display:flex;flex-wrap:wrap;gap:20px;margin-top:4px;--fc:var(--fn);--brad:1px 3px 3px 1px;--ci:#fff}
 :root[data-da=a] .c3d{--fc:"Source Serif 4",Georgia,serif;--brad:2px 4px 4px 2px}:root[data-da=b] .c3d{--brad:2px 5px 5px 2px}:root[data-da=o] .c3d{--fc:"Space Grotesk",Inter,sans-serif;--brad:4px 12px 12px 4px;--ci:#0b0b0b}
 .c3d h2{font-size:20px;margin:0 0 6px}.c3d h2 span{font-family:var(--fn);opacity:.7;margin-left:6px}
@@ -350,12 +351,15 @@ function draw3d(L){
 <div class="c3s nt">${n?`<div class="c3x">${ol.map(c=>`<button class="cb g s-${secOf(c)}" data-c="${e(c.idcc)}" aria-label="IDCC ${e(c.idcc)} · ${e(c.titre_court||c.titre)}" title="${e(c.titre)}">${carnet(c)}</button>`).join("")}</div>`:`<div class="c3e">Aucune autre convention ne correspond à la recherche.</div>`}</div>
 ${n>1?`<input type="range" id="c3t" min="0" max="${n-1}" step="1" aria-label="Faire tourner l'hélice des conventions">`:""}
 <div class="c3c" role="group" aria-label="Aller au secteur">${secs.map(f=>`<button type="button" class="s-${f[0]}" data-f="${f[0]}">${e(f[1])}</button>`).join("")}</div></div>`}
+ pos3();
+ if(neuf){const st=box.querySelector(".c3s");void st.offsetWidth;st.classList.remove("nt")}}
+function pos3(){const box=document.getElementById("c3d"),n=ol3.length;
  for(const b of box.querySelectorAll(".c3r"))b.setAttribute("aria-pressed",b.dataset.c===cur);
  const st=box.querySelector(".c3s"),R=Math.round(Math.min(330,Math.max(150,st.clientWidth*.36))),rg=document.getElementById("c3t");if(rg)rg.value=t3;
  box.querySelectorAll(".cb.g").forEach((b,i)=>{let d=((i-t3)%n+n)%n;if(d>n/2)d-=n;const a=Math.abs(d),vis=a<=9;
-  b.style.transform=`translateY(${d*20}px) rotateY(${-d*20}deg) translateZ(${R}px)`;b.style.opacity=vis?1-a/11:0;b.style.visibility=vis?"visible":"hidden";b.tabIndex=a<=3?0:-1;b.setAttribute("aria-pressed",b.dataset.c===cur)});
- if(neuf){void st.offsetWidth;st.classList.remove("nt")}}
-function go3(k){const n=ol3.length;if(!n)return;t3=((k%n)+n)%n;cur=ol3[t3].idcc;draw()}
+  b.style.transform=`translateY(${d*20}px) rotateY(${-d*20}deg) translateZ(${R}px)`;b.style.opacity=vis?1-a/11:0;b.style.visibility=vis?"visible":"hidden";b.tabIndex=a<=3?0:-1;b.setAttribute("aria-pressed",b.dataset.c===cur)})}
+let tm3=0;
+function go3(k){const n=ol3.length;if(!n)return;t3=((k%n)+n)%n;cur=ol3[t3].idcc;pos3();clearTimeout(tm3);tm3=setTimeout(draw,250)}
 function draw(){
  try{localStorage.setItem("ccnx",JSON.stringify({c:cur,t:th,a:adh,v:vue,s:cts}))}catch(_){}
  for(const b of document.querySelectorAll("#vues button"))b.setAttribute("aria-pressed",b.dataset.v===vue);
@@ -398,7 +402,7 @@ document.getElementById("vues").addEventListener("click",ev=>{const b=ev.target.
 {const B=document.getElementById("c3d");
 B.addEventListener("click",ev=>{const b=ev.target.closest("button");if(!b)return;if(b.dataset.c){cur=b.dataset.c;draw()}else if(b.dataset.m)go3(t3+ +b.dataset.m);else if(b.dataset.f)go3(ol3.findIndex(c=>secOf(c)===b.dataset.f))});
 B.addEventListener("input",ev=>{if(ev.target.id==="c3t")go3(+ev.target.value)});
-let lw=0;B.addEventListener("wheel",ev=>{if(!ev.target.closest(".c3s")||!ol3.length)return;ev.preventDefault();const n=Date.now();if(n-lw<120)return;lw=n;go3(t3+(ev.deltaY>0?1:-1))},{passive:false});
+let lw=0;B.addEventListener("wheel",ev=>{if(!ev.target.closest(".c3s")||!ol3.length)return;ev.preventDefault();const n=Date.now();if(n-lw<90)return;lw=n;go3(t3+(ev.deltaY>0?1:-1))},{passive:false});
 new ResizeObserver(()=>{if(menu==="3d"&&vue==="ccn"&&!B.hidden)draw3d(IX.map(ix=>[ix.c,score(ix,q)]).filter(x=>x[1]>0))}).observe(B)}
 document.getElementById("adh").addEventListener("change",ev=>{adh=ev.target.checked;draw()});
 document.getElementById("favb").addEventListener("click",()=>{fav.has(cur)?fav.delete(cur):fav.add(cur);saveFav();draw()});
