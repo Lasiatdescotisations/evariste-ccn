@@ -137,7 +137,7 @@ ul.syn li.m-warn{list-style:none;margin-left:-1.1rem;padding:4px 10px;border-lef
 :root[data-da=o] .tag.relu{background:#b8f5d0;color:#0b0b0b;border:0}
 :root[data-da=o] .par label{border-radius:8px}
 /* Menu « Carnets 3D » (option des Paramètres) */
-body:has(#c3d:not([hidden])) #sous{min-height:3.1em}
+#sous{overflow:hidden;max-width:min(100%,92ch)!important}
 .c3d{display:flex;flex-wrap:wrap;gap:20px;margin-top:4px;--fc:var(--fn);--brad:1px 3px 3px 1px;--ci:#fff}
 :root[data-da=a] .c3d{--fc:"Source Serif 4",Georgia,serif;--brad:2px 4px 4px 2px}:root[data-da=b] .c3d{--brad:2px 5px 5px 2px}:root[data-da=o] .c3d{--fc:"Space Grotesk",Inter,sans-serif;--brad:4px 12px 12px 4px;--ci:#0b0b0b}
 .c3d h2{font-size:20px;margin:0 0 6px}.c3d h2 span{font-family:var(--fn);opacity:.7;margin-left:6px}
@@ -407,6 +407,10 @@ new ResizeObserver(()=>{if(menu==="3d"&&vue==="ccn"&&!B.hidden)draw3d(IX.map(ix=
 document.getElementById("adh").addEventListener("change",ev=>{adh=ev.target.checked;draw()});
 document.getElementById("favb").addEventListener("click",()=>{fav.has(cur)?fav.delete(cur):fav.add(cur);saveFav();draw()});
 document.getElementById("favf").addEventListener("click",()=>{favOnly=!favOnly;if(favOnly&&fav.size&&!fav.has(cur))cur=[...fav].find(i=>D.some(c=>c.idcc===i))||cur;draw()});
+{const S=document.getElementById("sous");let busy=false;
+const fit=()=>{if(busy)return;busy=true;S.style.fontSize="";S.style.height="";const cs=getComputedStyle(S),fs=parseFloat(cs.fontSize),lh=parseFloat(cs.lineHeight)||fs*1.5,n=innerWidth<600?4:3;
+ S.style.height=n*lh+"px";let f=fs;while(S.scrollHeight>S.clientHeight+1&&f>12){f-=.5;S.style.fontSize=f+"px"}busy=false};
+new MutationObserver(fit).observe(S,{childList:true,characterData:true,subtree:true});addEventListener("resize",fit);new MutationObserver(fit).observe(document.documentElement,{attributes:true,attributeFilter:["data-da"]});fit()}
 draw();
 }
 </script>
