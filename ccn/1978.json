@@ -1,0 +1,1471 @@
+{
+  "idcc": "1978",
+  "titre": "Convention collective nationale des fleuristes, de la vente et des services des animaux familiers du 21 janvier 1997",
+  "titre_court": "Fleuristes, animaux familiers",
+  "mots_cles": [
+    "fleuriste",
+    "fleurs",
+    "animalerie",
+    "animaux familiers",
+    "toilettage",
+    "toiletteur",
+    "pension canine",
+    "éducateur canin",
+    "dressage",
+    "refuge",
+    "fourrière",
+    "petsitter"
+  ],
+  "kali": {
+    "cont": "KALICONT000005635507",
+    "legifrance": "2026-12-16"
+  },
+  "classifications": [
+    {
+      "id": "cl-2025",
+      "libelle": "Niveaux I à VII, échelons 1 à 3 (accord du 23 avril 2025)",
+      "source": {
+        "texte": "KALITEXT000051927509",
+        "titre_texte": "Accord du 23 avril 2025 relatif aux classifications professionnelles",
+        "article": "KALIARTI000051927514",
+        "num": "2"
+      },
+      "niveaux": [
+        {
+          "id": "110",
+          "libelle": "Niveau I, échelon 1, coefficient 110",
+          "categorie": "employe",
+          "position": "I",
+          "coefficient": 110,
+          "alias_dsn": [
+            "\\bcoef\\w*\\.?\\s*110\\b",
+            "\\bniv\\w*\\.?\\s*(I|1)\\b.*\\b[ée]ch\\w*\\.?\\s*1\\b",
+            "^\\s*110\\s*$"
+          ]
+        },
+        {
+          "id": "120",
+          "libelle": "Niveau I, échelon 2, coefficient 120",
+          "categorie": "employe",
+          "position": "I",
+          "coefficient": 120,
+          "alias_dsn": [
+            "\\bcoef\\w*\\.?\\s*120\\b",
+            "\\bniv\\w*\\.?\\s*(I|1)\\b.*\\b[ée]ch\\w*\\.?\\s*2\\b",
+            "^\\s*120\\s*$"
+          ]
+        },
+        {
+          "id": "130",
+          "libelle": "Niveau I, échelon 3, coefficient 130",
+          "categorie": "employe",
+          "position": "I",
+          "coefficient": 130,
+          "alias_dsn": [
+            "\\bcoef\\w*\\.?\\s*130\\b",
+            "\\bniv\\w*\\.?\\s*(I|1)\\b.*\\b[ée]ch\\w*\\.?\\s*3\\b",
+            "^\\s*130\\s*$"
+          ]
+        },
+        {
+          "id": "210",
+          "libelle": "Niveau II, échelon 1, coefficient 210",
+          "categorie": "employe",
+          "position": "II",
+          "coefficient": 210,
+          "alias_dsn": [
+            "\\bcoef\\w*\\.?\\s*210\\b",
+            "\\bniv\\w*\\.?\\s*(II|2)\\b.*\\b[ée]ch\\w*\\.?\\s*1\\b",
+            "^\\s*210\\s*$"
+          ]
+        },
+        {
+          "id": "220",
+          "libelle": "Niveau II, échelon 2, coefficient 220",
+          "categorie": "employe",
+          "position": "II",
+          "coefficient": 220,
+          "alias_dsn": [
+            "\\bcoef\\w*\\.?\\s*220\\b",
+            "\\bniv\\w*\\.?\\s*(II|2)\\b.*\\b[ée]ch\\w*\\.?\\s*2\\b",
+            "^\\s*220\\s*$"
+          ]
+        },
+        {
+          "id": "230",
+          "libelle": "Niveau II, échelon 3, coefficient 230",
+          "categorie": "employe",
+          "position": "II",
+          "coefficient": 230,
+          "alias_dsn": [
+            "\\bcoef\\w*\\.?\\s*230\\b",
+            "\\bniv\\w*\\.?\\s*(II|2)\\b.*\\b[ée]ch\\w*\\.?\\s*3\\b",
+            "^\\s*230\\s*$"
+          ]
+        },
+        {
+          "id": "310",
+          "libelle": "Niveau III, échelon 1, coefficient 310",
+          "categorie": "employe",
+          "position": "III",
+          "coefficient": 310,
+          "alias_dsn": [
+            "\\bcoef\\w*\\.?\\s*310\\b",
+            "\\bniv\\w*\\.?\\s*(III|3)\\b.*\\b[ée]ch\\w*\\.?\\s*1\\b",
+            "^\\s*310\\s*$"
+          ]
+        },
+        {
+          "id": "320",
+          "libelle": "Niveau III, échelon 2, coefficient 320",
+          "categorie": "employe",
+          "position": "III",
+          "coefficient": 320,
+          "alias_dsn": [
+            "\\bcoef\\w*\\.?\\s*320\\b",
+            "\\bniv\\w*\\.?\\s*(III|3)\\b.*\\b[ée]ch\\w*\\.?\\s*2\\b",
+            "^\\s*320\\s*$"
+          ]
+        },
+        {
+          "id": "330",
+          "libelle": "Niveau III, échelon 3, coefficient 330",
+          "categorie": "employe",
+          "position": "III",
+          "coefficient": 330,
+          "alias_dsn": [
+            "\\bcoef\\w*\\.?\\s*330\\b",
+            "\\bniv\\w*\\.?\\s*(III|3)\\b.*\\b[ée]ch\\w*\\.?\\s*3\\b",
+            "^\\s*330\\s*$"
+          ]
+        },
+        {
+          "id": "410",
+          "libelle": "Niveau IV, échelon 1, coefficient 410",
+          "categorie": "employe",
+          "position": "IV",
+          "coefficient": 410,
+          "alias_dsn": [
+            "\\bcoef\\w*\\.?\\s*410\\b",
+            "\\bniv\\w*\\.?\\s*(IV|4)\\b.*\\b[ée]ch\\w*\\.?\\s*1\\b",
+            "^\\s*410\\s*$"
+          ]
+        },
+        {
+          "id": "420",
+          "libelle": "Niveau IV, échelon 2, coefficient 420",
+          "categorie": "employe",
+          "position": "IV",
+          "coefficient": 420,
+          "alias_dsn": [
+            "\\bcoef\\w*\\.?\\s*420\\b",
+            "\\bniv\\w*\\.?\\s*(IV|4)\\b.*\\b[ée]ch\\w*\\.?\\s*2\\b",
+            "^\\s*420\\s*$"
+          ]
+        },
+        {
+          "id": "430",
+          "libelle": "Niveau IV, échelon 3, coefficient 430",
+          "categorie": "employe",
+          "position": "IV",
+          "coefficient": 430,
+          "alias_dsn": [
+            "\\bcoef\\w*\\.?\\s*430\\b",
+            "\\bniv\\w*\\.?\\s*(IV|4)\\b.*\\b[ée]ch\\w*\\.?\\s*3\\b",
+            "^\\s*430\\s*$"
+          ]
+        },
+        {
+          "id": "510",
+          "libelle": "Niveau V, échelon 1, coefficient 510",
+          "categorie": "agent_maitrise",
+          "position": "V",
+          "coefficient": 510,
+          "alias_dsn": [
+            "\\bcoef\\w*\\.?\\s*510\\b",
+            "\\bniv\\w*\\.?\\s*(V|5)\\b.*\\b[ée]ch\\w*\\.?\\s*1\\b",
+            "^\\s*510\\s*$"
+          ]
+        },
+        {
+          "id": "520",
+          "libelle": "Niveau V, échelon 2, coefficient 520",
+          "categorie": "agent_maitrise",
+          "position": "V",
+          "coefficient": 520,
+          "alias_dsn": [
+            "\\bcoef\\w*\\.?\\s*520\\b",
+            "\\bniv\\w*\\.?\\s*(V|5)\\b.*\\b[ée]ch\\w*\\.?\\s*2\\b",
+            "^\\s*520\\s*$"
+          ]
+        },
+        {
+          "id": "530",
+          "libelle": "Niveau V, échelon 3, coefficient 530",
+          "categorie": "agent_maitrise",
+          "position": "V",
+          "coefficient": 530,
+          "alias_dsn": [
+            "\\bcoef\\w*\\.?\\s*530\\b",
+            "\\bniv\\w*\\.?\\s*(V|5)\\b.*\\b[ée]ch\\w*\\.?\\s*3\\b",
+            "^\\s*530\\s*$"
+          ]
+        },
+        {
+          "id": "610",
+          "libelle": "Niveau VI, échelon 1, coefficient 610",
+          "categorie": "cadre",
+          "position": "VI",
+          "coefficient": 610,
+          "alias_dsn": [
+            "\\bcoef\\w*\\.?\\s*610\\b",
+            "\\bniv\\w*\\.?\\s*(VI|6)\\b.*\\b[ée]ch\\w*\\.?\\s*1\\b",
+            "^\\s*610\\s*$"
+          ]
+        },
+        {
+          "id": "620",
+          "libelle": "Niveau VI, échelon 2, coefficient 620",
+          "categorie": "cadre",
+          "position": "VI",
+          "coefficient": 620,
+          "alias_dsn": [
+            "\\bcoef\\w*\\.?\\s*620\\b",
+            "\\bniv\\w*\\.?\\s*(VI|6)\\b.*\\b[ée]ch\\w*\\.?\\s*2\\b",
+            "^\\s*620\\s*$"
+          ]
+        },
+        {
+          "id": "630",
+          "libelle": "Niveau VI, échelon 3, coefficient 630",
+          "categorie": "cadre",
+          "position": "VI",
+          "coefficient": 630,
+          "alias_dsn": [
+            "\\bcoef\\w*\\.?\\s*630\\b",
+            "\\bniv\\w*\\.?\\s*(VI|6)\\b.*\\b[ée]ch\\w*\\.?\\s*3\\b",
+            "^\\s*630\\s*$"
+          ]
+        },
+        {
+          "id": "710",
+          "libelle": "Niveau VII, échelon 1, coefficient 710",
+          "categorie": "cadre",
+          "position": "VII",
+          "coefficient": 710,
+          "alias_dsn": [
+            "\\bcoef\\w*\\.?\\s*710\\b",
+            "\\bniv\\w*\\.?\\s*(VII|7)\\b.*\\b[ée]ch\\w*\\.?\\s*1\\b",
+            "^\\s*710\\s*$"
+          ]
+        },
+        {
+          "id": "720",
+          "libelle": "Niveau VII, échelon 2, coefficient 720",
+          "categorie": "cadre",
+          "position": "VII",
+          "coefficient": 720,
+          "alias_dsn": [
+            "\\bcoef\\w*\\.?\\s*720\\b",
+            "\\bniv\\w*\\.?\\s*(VII|7)\\b.*\\b[ée]ch\\w*\\.?\\s*2\\b",
+            "^\\s*720\\s*$"
+          ]
+        },
+        {
+          "id": "730",
+          "libelle": "Niveau VII, échelon 3, coefficient 730",
+          "categorie": "cadre",
+          "position": "VII",
+          "coefficient": 730,
+          "alias_dsn": [
+            "\\bcoef\\w*\\.?\\s*730\\b",
+            "\\bniv\\w*\\.?\\s*(VII|7)\\b.*\\b[ée]ch\\w*\\.?\\s*3\\b",
+            "^\\s*730\\s*$"
+          ]
+        }
+      ]
+    }
+  ],
+  "regles": [
+    {
+      "id": "minima.2026-08",
+      "theme": "minima",
+      "effet": {
+        "debut": "2026-08-01",
+        "fin": "2026-10-31",
+        "condition": "Accord du 10 mars 2026 étendu par arrêté du 17 juillet 2026 (JO du 22 juillet 2026), applicable le 1er jour du mois civil suivant."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-16",
+      "source": [
+        {
+          "texte": "KALITEXT000054554019",
+          "titre_texte": "Accord du 10 mars 2026 relatif aux salaires minima conventionnels",
+          "article": "KALIARTI000054554025",
+          "num": "2",
+          "extension": "2026-07-22"
+        }
+      ],
+      "parametres": {
+        "unite": "mensuel",
+        "base_horaire_mensuelle": 151.67,
+        "valeurs": [
+          {
+            "niveau": "110",
+            "montant": 1882.18
+          },
+          {
+            "niveau": "120",
+            "montant": 1892.63
+          },
+          {
+            "niveau": "130",
+            "montant": 1903.08
+          },
+          {
+            "niveau": "210",
+            "montant": 1913.55
+          },
+          {
+            "niveau": "220",
+            "montant": 1924.0
+          },
+          {
+            "niveau": "230",
+            "montant": 1934.46
+          },
+          {
+            "niveau": "310",
+            "montant": 1944.91
+          },
+          {
+            "niveau": "320",
+            "montant": 1955.37
+          },
+          {
+            "niveau": "330",
+            "montant": 1965.83
+          },
+          {
+            "niveau": "410",
+            "montant": 1976.29
+          },
+          {
+            "niveau": "420",
+            "montant": 2018.11
+          },
+          {
+            "niveau": "430",
+            "montant": 2059.93
+          },
+          {
+            "niveau": "510",
+            "montant": 2159.27
+          },
+          {
+            "niveau": "520",
+            "montant": 2274.3
+          },
+          {
+            "niveau": "530",
+            "montant": 2394.55
+          },
+          {
+            "niveau": "610",
+            "montant": 2514.79
+          },
+          {
+            "niveau": "620",
+            "montant": 2692.56
+          },
+          {
+            "niveau": "630",
+            "montant": 2953.97
+          },
+          {
+            "niveau": "710",
+            "montant": 3701.61
+          },
+          {
+            "niveau": "720",
+            "montant": 3910.74
+          },
+          {
+            "niveau": "730",
+            "montant": 4078.05
+          }
+        ]
+      },
+      "notes": [
+        "Sous réserve du SMIC lorsqu'il est supérieur (art. 3)."
+      ]
+    },
+    {
+      "id": "minima.2026-11",
+      "theme": "minima",
+      "effet": {
+        "debut": "2026-11-01",
+        "condition": "Accord du 9 juillet 2026 étendu par arrêté du 22 septembre 2026 (JO du 1er octobre 2026), applicable le 1er jour du mois civil suivant."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-16",
+      "source": [
+        {
+          "texte": "KALITEXT000055100987",
+          "titre_texte": "Accord du 9 juillet 2026 relatif aux salaires minima conventionnels",
+          "article": "KALIARTI000055100994",
+          "num": "2",
+          "extension": "2026-10-01"
+        }
+      ],
+      "parametres": {
+        "unite": "mensuel",
+        "base_horaire_mensuelle": 151.67,
+        "valeurs": [
+          {
+            "niveau": "110",
+            "montant": 1917.0
+          },
+          {
+            "niveau": "120",
+            "montant": 1928.0
+          },
+          {
+            "niveau": "130",
+            "montant": 1938.0
+          },
+          {
+            "niveau": "210",
+            "montant": 1949.0
+          },
+          {
+            "niveau": "220",
+            "montant": 1959.0
+          },
+          {
+            "niveau": "230",
+            "montant": 1969.0
+          },
+          {
+            "niveau": "310",
+            "montant": 1980.0
+          },
+          {
+            "niveau": "320",
+            "montant": 1990.0
+          },
+          {
+            "niveau": "330",
+            "montant": 2001.0
+          },
+          {
+            "niveau": "410",
+            "montant": 2011.0
+          },
+          {
+            "niveau": "420",
+            "montant": 2053.0
+          },
+          {
+            "niveau": "430",
+            "montant": 2095.0
+          },
+          {
+            "niveau": "510",
+            "montant": 2194.0
+          },
+          {
+            "niveau": "520",
+            "montant": 2309.0
+          },
+          {
+            "niveau": "530",
+            "montant": 2430.0
+          },
+          {
+            "niveau": "610",
+            "montant": 2550.0
+          },
+          {
+            "niveau": "620",
+            "montant": 2728.0
+          },
+          {
+            "niveau": "630",
+            "montant": 2989.0
+          },
+          {
+            "niveau": "710",
+            "montant": 3737.0
+          },
+          {
+            "niveau": "720",
+            "montant": 3946.0
+          },
+          {
+            "niveau": "730",
+            "montant": 4113.0
+          }
+        ]
+      },
+      "notes": [
+        "Sous réserve du SMIC lorsqu'il est supérieur (art. 3).",
+        "Coefficients 130, 230, 330, 430 atteints automatiquement après une durée d'expérience (accord de classification du 23 avril 2025)."
+      ]
+    },
+    {
+      "id": "essai.2021",
+      "theme": "periode_essai",
+      "effet": {
+        "debut": "2021-12-24",
+        "condition": "Texte de base mis à jour étendu par arrêté du 17 décembre 2021 (JO du 23 décembre 2021) ; applicable à toutes les entreprises le lendemain de la publication."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-16",
+      "source": [
+        {
+          "texte": "KALITEXT000043234383",
+          "titre_texte": "Accord du 29 septembre 2020 portant mise à jour de la convention collective nationale des fleuristes, de la vente et des services des animaux familiers",
+          "article": "KALIARTI000043234415",
+          "num": "3.2",
+          "extension": "2021-12-23"
+        }
+      ],
+      "parametres": {
+        "conclu_le": "2020-09-29",
+        "lignes": [
+          {
+            "categories": [
+              "employe"
+            ],
+            "duree": 2,
+            "unite": "mois",
+            "renouvellement": 1,
+            "condition": "Renouvellement seulement dans les entreprises de moins de 50 salariés ; 2 mois dans celles de moins de 11 salariés"
+          },
+          {
+            "categories": [
+              "agent_maitrise"
+            ],
+            "duree": 3,
+            "unite": "mois",
+            "renouvellement": 1,
+            "condition": "Renouvellement seulement dans les entreprises de moins de 50 salariés"
+          },
+          {
+            "categories": [
+              "cadre"
+            ],
+            "duree": 4,
+            "unite": "mois",
+            "renouvellement": 2,
+            "condition": "Renouvellement seulement dans les entreprises de moins de 50 salariés"
+          }
+        ]
+      },
+      "notes": [
+        "Renouvellement possible une fois, par écrit, s'il est prévu au contrat ; aucun renouvellement dans les entreprises de 50 salariés et plus.",
+        "Absence pendant l'essai : l'essai est prolongé d'autant."
+      ]
+    },
+    {
+      "id": "preavis.2021",
+      "theme": "preavis",
+      "effet": {
+        "debut": "2021-12-24",
+        "condition": "Texte de base mis à jour étendu par arrêté du 17 décembre 2021 (JO du 23 décembre 2021) ; applicable à toutes les entreprises le lendemain de la publication."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-16",
+      "source": [
+        {
+          "texte": "KALITEXT000043234383",
+          "titre_texte": "Accord du 29 septembre 2020 portant mise à jour de la convention collective nationale des fleuristes, de la vente et des services des animaux familiers",
+          "article": "KALIARTI000043234448",
+          "num": "6.3",
+          "extension": "2021-12-23"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "motif": "demission",
+            "categories": [
+              "employe"
+            ],
+            "duree": 15,
+            "unite": "jours"
+          },
+          {
+            "motif": "demission",
+            "categories": [
+              "employe"
+            ],
+            "anciennete_min_annees": 0.5,
+            "duree": 1,
+            "unite": "mois"
+          },
+          {
+            "motif": "licenciement",
+            "categories": [
+              "employe"
+            ],
+            "duree": 15,
+            "unite": "jours"
+          },
+          {
+            "motif": "licenciement",
+            "categories": [
+              "employe"
+            ],
+            "anciennete_min_annees": 0.5,
+            "duree": 1,
+            "unite": "mois"
+          },
+          {
+            "motif": "licenciement",
+            "categories": [
+              "employe"
+            ],
+            "anciennete_min_annees": 2,
+            "duree": 2,
+            "unite": "mois"
+          },
+          {
+            "motif": "demission",
+            "categories": [
+              "agent_maitrise"
+            ],
+            "duree": 1,
+            "unite": "mois"
+          },
+          {
+            "motif": "licenciement",
+            "categories": [
+              "agent_maitrise"
+            ],
+            "duree": 2,
+            "unite": "mois"
+          },
+          {
+            "motif": "demission",
+            "categories": [
+              "cadre"
+            ],
+            "duree": 2,
+            "unite": "mois"
+          },
+          {
+            "motif": "licenciement",
+            "categories": [
+              "cadre"
+            ],
+            "duree": 3,
+            "unite": "mois"
+          }
+        ]
+      },
+      "notes": [
+        "Lecture du tableau à confirmer pour les techniciens et les cadres : 2 valeurs seulement, lues comme démission puis licenciement, sans distinction d'ancienneté.",
+        "Le légal s'applique s'il est plus favorable (licenciement : 1 mois dès 6 mois, 2 mois dès 2 ans).",
+        "Recherche d'emploi : 2 heures par jour pendant 1 mois au plus (employés, techniciens) ou 2 mois (cadres), payées en cas de licenciement."
+      ]
+    },
+    {
+      "id": "maladie.2021",
+      "theme": "maladie",
+      "effet": {
+        "debut": "2021-12-24",
+        "condition": "Texte de base mis à jour étendu par arrêté du 17 décembre 2021 (JO du 23 décembre 2021) ; applicable à toutes les entreprises le lendemain de la publication."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-16",
+      "source": [
+        {
+          "texte": "KALITEXT000043234383",
+          "titre_texte": "Accord du 29 septembre 2020 portant mise à jour de la convention collective nationale des fleuristes, de la vente et des services des animaux familiers",
+          "article": "KALIARTI000043234483",
+          "num": "8.1",
+          "extension": "2021-12-23"
+        }
+      ],
+      "parametres": {
+        "deduction_ij": "brutes",
+        "assiette": "non_precise",
+        "plafond_net": true,
+        "salaire_reference": "« indemnisation à 90 % / 70 % » sans précision de l'assiette ; total plafonné au net",
+        "decompte": "année civile",
+        "anciennete_min_mois": 12,
+        "paliers": [
+          {
+            "anciennete_min_annees": 1,
+            "periodes": [
+              {
+                "jours": 30,
+                "taux": 90
+              },
+              {
+                "jours": 30,
+                "taux": 70
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 6,
+            "periodes": [
+              {
+                "jours": 40,
+                "taux": 90
+              },
+              {
+                "jours": 40,
+                "taux": 70
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 11,
+            "periodes": [
+              {
+                "jours": 50,
+                "taux": 90
+              },
+              {
+                "jours": 50,
+                "taux": 70
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 16,
+            "periodes": [
+              {
+                "jours": 60,
+                "taux": 90
+              },
+              {
+                "jours": 60,
+                "taux": 70
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 21,
+            "periodes": [
+              {
+                "jours": 70,
+                "taux": 90
+              },
+              {
+                "jours": 70,
+                "taux": 70
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 25,
+            "periodes": [
+              {
+                "jours": 80,
+                "taux": 90
+              },
+              {
+                "jours": 80,
+                "taux": 70
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 30,
+            "periodes": [
+              {
+                "jours": 90,
+                "taux": 90
+              },
+              {
+                "jours": 90,
+                "taux": 70
+              }
+            ]
+          }
+        ],
+        "citations": [
+          {
+            "sujet": "plafond",
+            "extrait": "un montant supérieur à la rémunération nette qu'il aurait effectivement perçue s'il avait continué son travail",
+            "num": "8.1",
+            "article": "KALIARTI000043234483"
+          },
+          {
+            "sujet": "decompte",
+            "extrait": "Si plusieurs congés de maladie donnant lieu à indemnisation au titre du présent article sont accordés au cours de l'année civile",
+            "num": "8.1",
+            "article": "KALIARTI000043234483"
+          }
+        ],
+        "origine": "non_professionnelle",
+        "carence_jours": 3
+      },
+      "notes": [
+        "Condition : 1 an d'ancienneté dans l'entreprise, ou 2 ans dans la branche et moins d'un an dans l'entreprise (mêmes durées, comptées sur l'ancienneté de branche à partir de 2 ans).",
+        "Tableau : 1 à 5 ans 30 j + 30 j ; 6 à 10 ans 40 + 40 ; 11 à 15 ans 50 + 50 ; 16 à 20 ans 60 + 60 ; 21 à 24 ans 70 + 70 ; 25 à 29 ans 80 + 80 ; 30 ans et plus 90 + 90.",
+        "Assiette non précisée : à comparer au maintien légal (90 % puis 66,66 % du brut, après 7 jours)."
+      ]
+    },
+    {
+      "id": "maladie.at.2021",
+      "theme": "maladie",
+      "effet": {
+        "debut": "2021-12-24",
+        "condition": "Texte de base mis à jour étendu par arrêté du 17 décembre 2021 (JO du 23 décembre 2021) ; applicable à toutes les entreprises le lendemain de la publication."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-16",
+      "source": [
+        {
+          "texte": "KALITEXT000043234383",
+          "titre_texte": "Accord du 29 septembre 2020 portant mise à jour de la convention collective nationale des fleuristes, de la vente et des services des animaux familiers",
+          "article": "KALIARTI000043234483",
+          "num": "8.1",
+          "extension": "2021-12-23"
+        },
+        {
+          "texte": "KALITEXT000043234383",
+          "titre_texte": "Accord du 29 septembre 2020 portant mise à jour de la convention collective nationale des fleuristes, de la vente et des services des animaux familiers",
+          "article": "KALIARTI000043234484",
+          "num": "8.2",
+          "extension": "2021-12-23"
+        }
+      ],
+      "parametres": {
+        "deduction_ij": "brutes",
+        "assiette": "non_precise",
+        "plafond_net": true,
+        "salaire_reference": "« indemnisation à 90 % / 70 % » sans précision de l'assiette ; total plafonné au net",
+        "decompte": "année civile",
+        "anciennete_min_mois": 12,
+        "paliers": [
+          {
+            "anciennete_min_annees": 1,
+            "periodes": [
+              {
+                "jours": 30,
+                "taux": 90
+              },
+              {
+                "jours": 30,
+                "taux": 70
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 6,
+            "periodes": [
+              {
+                "jours": 40,
+                "taux": 90
+              },
+              {
+                "jours": 40,
+                "taux": 70
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 11,
+            "periodes": [
+              {
+                "jours": 50,
+                "taux": 90
+              },
+              {
+                "jours": 50,
+                "taux": 70
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 16,
+            "periodes": [
+              {
+                "jours": 60,
+                "taux": 90
+              },
+              {
+                "jours": 60,
+                "taux": 70
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 21,
+            "periodes": [
+              {
+                "jours": 70,
+                "taux": 90
+              },
+              {
+                "jours": 70,
+                "taux": 70
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 25,
+            "periodes": [
+              {
+                "jours": 80,
+                "taux": 90
+              },
+              {
+                "jours": 80,
+                "taux": 70
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 30,
+            "periodes": [
+              {
+                "jours": 90,
+                "taux": 90
+              },
+              {
+                "jours": 90,
+                "taux": 70
+              }
+            ]
+          }
+        ],
+        "citations": [
+          {
+            "sujet": "plafond",
+            "extrait": "un montant supérieur à la rémunération nette qu'il aurait effectivement perçue s'il avait continué son travail",
+            "num": "8.1",
+            "article": "KALIARTI000043234483"
+          },
+          {
+            "sujet": "decompte",
+            "extrait": "Si plusieurs congés de maladie donnant lieu à indemnisation au titre du présent article sont accordés au cours de l'année civile",
+            "num": "8.1",
+            "article": "KALIARTI000043234483"
+          }
+        ],
+        "origine": "professionnelle",
+        "carence_jours": 0
+      },
+      "notes": [
+        "Accident du travail et maladie professionnelle : mêmes règles que la maladie, indemnisation dès le 1er jour."
+      ]
+    },
+    {
+      "id": "anciennete.2021",
+      "theme": "anciennete",
+      "effet": {
+        "debut": "2021-12-24",
+        "condition": "Texte de base mis à jour étendu par arrêté du 17 décembre 2021 (JO du 23 décembre 2021) ; applicable à toutes les entreprises le lendemain de la publication."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-16",
+      "source": [
+        {
+          "texte": "KALITEXT000043234383",
+          "titre_texte": "Accord du 29 septembre 2020 portant mise à jour de la convention collective nationale des fleuristes, de la vente et des services des animaux familiers",
+          "article": "KALIARTI000043234490",
+          "num": "9.2",
+          "extension": "2021-12-23"
+        },
+        {
+          "texte": "KALITEXT000043234383",
+          "titre_texte": "Accord du 29 septembre 2020 portant mise à jour de la convention collective nationale des fleuristes, de la vente et des services des animaux familiers",
+          "article": "KALIARTI000043234432",
+          "num": "4.5",
+          "extension": "2021-12-23"
+        }
+      ],
+      "parametres": {
+        "base": "minimum_conventionnel",
+        "annees_min": 3,
+        "paliers": [
+          {
+            "annees": 3,
+            "taux": 3
+          },
+          {
+            "annees": 6,
+            "taux": 6
+          },
+          {
+            "annees": 9,
+            "taux": 9
+          },
+          {
+            "annees": 12,
+            "taux": 12
+          },
+          {
+            "annees": 15,
+            "taux": 15
+          }
+        ],
+        "incluse_dans_minimum": false
+      },
+      "notes": [
+        "Calculée sur le salaire minimum de l'emploi, payée chaque mois, proratisée pour les temps partiels.",
+        "Ancienneté au sens de l'art. 4.5 (voir « Absences et ancienneté ») ; appliquée aux 3 secteurs depuis le 1er juillet 2020."
+      ]
+    },
+    {
+      "id": "majorations.2021",
+      "theme": "majorations",
+      "effet": {
+        "debut": "2021-12-24",
+        "condition": "Texte de base mis à jour étendu par arrêté du 17 décembre 2021 (JO du 23 décembre 2021) ; applicable à toutes les entreprises le lendemain de la publication."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-16",
+      "source": [
+        {
+          "texte": "KALITEXT000043234383",
+          "titre_texte": "Accord du 29 septembre 2020 portant mise à jour de la convention collective nationale des fleuristes, de la vente et des services des animaux familiers",
+          "article": "KALIARTI000043234466",
+          "num": "7.2",
+          "extension": "2021-12-23"
+        },
+        {
+          "texte": "KALITEXT000043234383",
+          "titre_texte": "Accord du 29 septembre 2020 portant mise à jour de la convention collective nationale des fleuristes, de la vente et des services des animaux familiers",
+          "article": "KALIARTI000043234476",
+          "num": "7.3",
+          "extension": "2021-12-23"
+        },
+        {
+          "texte": "KALITEXT000043234383",
+          "titre_texte": "Accord du 29 septembre 2020 portant mise à jour de la convention collective nationale des fleuristes, de la vente et des services des animaux familiers",
+          "article": "KALIARTI000043234481",
+          "num": "7.6",
+          "extension": "2021-12-23"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "heures_supplementaires",
+            "libelle": "4 premières heures supplémentaires, entreprises de 20 salariés et moins",
+            "de_heure": 36,
+            "a_heure": 39,
+            "taux": 12.5,
+            "unite": "pourcent"
+          },
+          {
+            "type": "heures_supplementaires",
+            "libelle": "4 premières heures supplémentaires, entreprises de plus de 20 salariés",
+            "de_heure": 36,
+            "a_heure": 39,
+            "taux": 25,
+            "unite": "pourcent"
+          },
+          {
+            "type": "heures_supplementaires",
+            "libelle": "4 heures suivantes",
+            "de_heure": 40,
+            "a_heure": 43,
+            "taux": 25,
+            "unite": "pourcent"
+          },
+          {
+            "type": "heures_supplementaires",
+            "libelle": "Au-delà",
+            "de_heure": 44,
+            "taux": 50,
+            "unite": "pourcent"
+          },
+          {
+            "type": "nuit",
+            "libelle": "Heures de nuit (21 h à 7 h)",
+            "taux": 100,
+            "unite": "pourcent"
+          },
+          {
+            "type": "jour_ferie",
+            "libelle": "Jour férié chômé/payé ou 1er mai travaillé (ou repos dans la quinzaine)",
+            "taux": 100,
+            "unite": "pourcent"
+          }
+        ]
+      },
+      "notes": [
+        "Taux de 12,5 % : permis par accord de branche (L. 3121-33), mais un accord d'entreprise peut fixer un autre taux."
+      ]
+    },
+    {
+      "id": "temps.2021",
+      "theme": "temps_travail",
+      "effet": {
+        "debut": "2021-12-24",
+        "condition": "Texte de base mis à jour étendu par arrêté du 17 décembre 2021 (JO du 23 décembre 2021) ; applicable à toutes les entreprises le lendemain de la publication."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-16",
+      "source": [
+        {
+          "texte": "KALITEXT000043234383",
+          "titre_texte": "Accord du 29 septembre 2020 portant mise à jour de la convention collective nationale des fleuristes, de la vente et des services des animaux familiers",
+          "article": "KALIARTI000043234466",
+          "num": "7.2",
+          "extension": "2021-12-23"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "contingent_hs",
+            "libelle": "Contingent annuel d'heures supplémentaires",
+            "valeur": "180 heures (130 heures en cas de modulation, sauf modulation faible)"
+          },
+          {
+            "type": "autre",
+            "libelle": "Contrepartie obligatoire en repos au-delà du contingent",
+            "valeur": "50 % (20 salariés au plus) ; 100 % (plus de 20 salariés)"
+          },
+          {
+            "type": "pause",
+            "libelle": "Pause",
+            "valeur": "Au moins 30 minutes au total, repas compris, au-delà de 6 heures de travail, sauf accord du salarié"
+          }
+        ]
+      },
+      "notes": [
+        "Aménagement du temps de travail et temps partiel : accord national du 13 juin 2000 et avenants (non relevés)."
+      ]
+    },
+    {
+      "id": "nuit.2021",
+      "theme": "nuit",
+      "effet": {
+        "debut": "2021-12-24",
+        "condition": "Texte de base mis à jour étendu par arrêté du 17 décembre 2021 (JO du 23 décembre 2021) ; applicable à toutes les entreprises le lendemain de la publication."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-16",
+      "source": [
+        {
+          "texte": "KALITEXT000043234383",
+          "titre_texte": "Accord du 29 septembre 2020 portant mise à jour de la convention collective nationale des fleuristes, de la vente et des services des animaux familiers",
+          "article": "KALIARTI000043234476",
+          "num": "7.3",
+          "extension": "2021-12-23"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "plage",
+            "libelle": "Travail de nuit",
+            "valeur": "21 h à 7 h ; occasionnel et justifié par des circonstances exceptionnelles"
+          },
+          {
+            "type": "contrepartie_financiere",
+            "libelle": "Majoration",
+            "taux": 100
+          },
+          {
+            "type": "duree_max",
+            "libelle": "Durée maximale",
+            "valeur": "8 h par jour ; 44 h par semaine en moyenne sur 12 semaines"
+          }
+        ]
+      },
+      "notes": [
+        "Accord autonome du 25 juin 2014 sur le travail de nuit dans le cadre d'astreintes (services aux animaux familiers) non relevé."
+      ]
+    },
+    {
+      "id": "absences.2021",
+      "theme": "absences",
+      "effet": {
+        "debut": "2021-12-24",
+        "condition": "Texte de base mis à jour étendu par arrêté du 17 décembre 2021 (JO du 23 décembre 2021) ; applicable à toutes les entreprises le lendemain de la publication."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-16",
+      "source": [
+        {
+          "texte": "KALITEXT000043234383",
+          "titre_texte": "Accord du 29 septembre 2020 portant mise à jour de la convention collective nationale des fleuristes, de la vente et des services des animaux familiers",
+          "article": "KALIARTI000043234480",
+          "num": "7.5",
+          "extension": "2021-12-23"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "evenement": "mariage_pacs",
+            "libelle": "Mariage du salarié",
+            "jours": 5,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "mariage_pacs",
+            "libelle": "Conclusion d'un PACS",
+            "jours": 4,
+            "unite": "ouvres",
+            "condition": "Extension : même nombre de jours que le mariage (5)"
+          },
+          {
+            "evenement": "mariage_enfant",
+            "libelle": "Mariage d'un enfant",
+            "jours": 1,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "naissance",
+            "libelle": "Naissance",
+            "jours": 3,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "adoption",
+            "libelle": "Adoption",
+            "jours": 3,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "deces_enfant",
+            "libelle": "Décès d'un enfant",
+            "jours": 5,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "deces_conjoint",
+            "libelle": "Décès du conjoint, partenaire de PACS, concubin",
+            "jours": 3,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "deces_parent",
+            "libelle": "Décès du père ou de la mère",
+            "jours": 3,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "deces_beau_parent",
+            "libelle": "Décès d'un beau-parent",
+            "jours": 3,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "deces_frere_soeur",
+            "libelle": "Décès d'un frère ou d'une sœur",
+            "jours": 3,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "deces_grand_parent",
+            "libelle": "Décès d'un grand-parent",
+            "jours": 1,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "handicap_enfant",
+            "libelle": "Annonce d'un handicap chez un enfant",
+            "jours": 2,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "demenagement",
+            "libelle": "Déménagement",
+            "jours": 1,
+            "unite": "ouvres",
+            "condition": "Une fois tous les 2 ans"
+          },
+          {
+            "evenement": "autre",
+            "libelle": "Journée défense et citoyenneté (16 à 25 ans)",
+            "jours": 1,
+            "unite": "ouvres"
+          }
+        ]
+      },
+      "notes": [
+        "Sans condition d'ancienneté ; +1 jour de délai de route si l'événement a lieu à 500 km ou plus.",
+        "Les durées « légales » citées par le texte sont anciennes : décès d'un enfant (12 ou 14 jours ouvrables) et handicap d'un enfant relèvent désormais du légal plus favorable."
+      ]
+    },
+    {
+      "id": "feries.2021",
+      "theme": "feries",
+      "effet": {
+        "debut": "2021-12-24",
+        "condition": "Texte de base mis à jour étendu par arrêté du 17 décembre 2021 (JO du 23 décembre 2021) ; applicable à toutes les entreprises le lendemain de la publication."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-16",
+      "source": [
+        {
+          "texte": "KALITEXT000043234383",
+          "titre_texte": "Accord du 29 septembre 2020 portant mise à jour de la convention collective nationale des fleuristes, de la vente et des services des animaux familiers",
+          "article": "KALIARTI000043234481",
+          "num": "7.6",
+          "extension": "2021-12-23"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "chomes",
+            "libelle": "Jours fériés chômés et payés",
+            "jours": 7,
+            "valeur": "7 jours par an, choisis par l'employeur en début d'année, payés s'ils tombent un jour habituellement travaillé"
+          },
+          {
+            "type": "travaille",
+            "libelle": "L'un de ces 7 jours ou le 1er mai travaillé",
+            "valeur": "Repos dans la quinzaine précédente ou suivante, ou majoration de 100 % ; 1er mai : règle légale"
+          },
+          {
+            "type": "autre",
+            "libelle": "Les 4 autres jours fériés",
+            "valeur": "Travaillés et payés normalement"
+          }
+        ]
+      }
+    },
+    {
+      "id": "avantages.2021",
+      "theme": "avantages",
+      "effet": {
+        "debut": "2021-12-24",
+        "condition": "Texte de base mis à jour étendu par arrêté du 17 décembre 2021 (JO du 23 décembre 2021) ; applicable à toutes les entreprises le lendemain de la publication."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-16",
+      "source": [
+        {
+          "texte": "KALITEXT000043234383",
+          "titre_texte": "Accord du 29 septembre 2020 portant mise à jour de la convention collective nationale des fleuristes, de la vente et des services des animaux familiers",
+          "article": "KALIARTI000043234421",
+          "num": "3.5",
+          "extension": "2021-12-23"
+        },
+        {
+          "texte": "KALITEXT000043234383",
+          "titre_texte": "Accord du 29 septembre 2020 portant mise à jour de la convention collective nationale des fleuristes, de la vente et des services des animaux familiers",
+          "article": "KALIARTI000043234423",
+          "num": "3.6",
+          "extension": "2021-12-23"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "habillage",
+            "libelle": "Tenue maison",
+            "valeur": "Fournie et entretenue par l'employeur"
+          },
+          {
+            "type": "habillage",
+            "libelle": "Temps d'habillage et de déshabillage",
+            "valeur": "Contrepartie en repos ou financière quand la tenue est imposée et revêtue sur place"
+          },
+          {
+            "type": "logement",
+            "libelle": "Logement mis à disposition",
+            "valeur": "Convention particulière accessoire au contrat ; prend fin avec le contrat"
+          }
+        ]
+      }
+    },
+    {
+      "id": "anciennete-absences",
+      "theme": "anciennete_absences",
+      "effet": {
+        "debut": "2021-12-24",
+        "condition": "Texte de base mis à jour étendu par arrêté du 17 décembre 2021 (JO du 23 décembre 2021) ; applicable à toutes les entreprises le lendemain de la publication."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-16",
+      "source": [
+        {
+          "texte": "KALITEXT000043234383",
+          "titre_texte": "Accord du 29 septembre 2020 portant mise à jour de la convention collective nationale des fleuristes, de la vente et des services des animaux familiers",
+          "article": "KALIARTI000043234432",
+          "num": "4.5",
+          "extension": "2021-12-23"
+        }
+      ],
+      "parametres": {
+        "pour": [
+          "tous"
+        ],
+        "lignes": [
+          {
+            "absence": "conges_payes",
+            "prise_en_compte": "totale",
+            "article": "4.5"
+          },
+          {
+            "absence": "absences_autorisees",
+            "libelle": "Congés pour événements familiaux",
+            "prise_en_compte": "totale",
+            "article": "4.5"
+          },
+          {
+            "absence": "maternite",
+            "prise_en_compte": "totale",
+            "article": "4.5"
+          },
+          {
+            "absence": "conge_parental_temps_plein",
+            "prise_en_compte": "moitie",
+            "article": "4.5",
+            "condition": "Moitié plafonnée à 18 mois par le texte ; extension sous réserve des règles légales (la loi compte la moitié sans plafond)"
+          },
+          {
+            "absence": "accident_travail",
+            "prise_en_compte": "totale",
+            "article": "4.5"
+          },
+          {
+            "absence": "maladie_professionnelle",
+            "prise_en_compte": "totale",
+            "article": "4.5"
+          },
+          {
+            "absence": "formation",
+            "prise_en_compte": "totale",
+            "article": "4.5",
+            "condition": "Congés de formation, bilan de compétences, VAE, formation économique et syndicale"
+          },
+          {
+            "absence": "maladie",
+            "prise_en_compte": "limitee",
+            "mode": "plafond_cumule",
+            "article": "4.5",
+            "condition": "Après 1 an d'ancienneté dans l'entreprise ou 2 ans dans la branche, dans la limite de la période d'indemnisation due par l'employeur au titre du régime de prévoyance"
+          },
+          {
+            "absence": "service_national",
+            "libelle": "Réserve opérationnelle",
+            "prise_en_compte": "totale",
+            "article": "4.5"
+          }
+        ]
+      },
+      "notes": [
+        "Comptent aussi : CDD et intérim antérieurs dans l'entreprise, apprentissage, contrats antérieurs (sauf rupture pour faute grave ou démission), mandats électifs, congé de solidarité internationale.",
+        "Extension sous réserve de L. 1132-1 : pour un avantage, toutes les absences non assimilées par la loi doivent avoir les mêmes conséquences.",
+        "Durée de la limite maladie non chiffrée : elle dépend du régime de prévoyance."
+      ]
+    }
+  ],
+  "sans_disposition": {
+    "primes": "Pas de 13e mois ni de prime annuelle conventionnelle relevée (seule la prime d'ancienneté).",
+    "conges": "Pas de congé supplémentaire conventionnel : fractionnement selon la loi."
+  },
+  "notes": [
+    "Niveaux I à IV : employés ; V : techniciens supérieurs et agents de maîtrise ; VI : cadres ; VII : cadres dirigeants.",
+    "Texte de base lu dans sa version mise à jour par l'accord du 29 septembre 2020."
+  ]
+}

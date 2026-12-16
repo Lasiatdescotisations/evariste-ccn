@@ -1,0 +1,2466 @@
+{
+  "idcc": "3254",
+  "titre": "Convention collective nationale de la boucherie, boucherie-charcuterie-traiteur, poissonnerie (détail et gros), écailler, traiteur de la mer du 24 septembre 2024",
+  "titre_court": "Boucherie, poissonnerie",
+  "mots_cles": [
+    "boucherie",
+    "boucher",
+    "charcuterie",
+    "charcutier",
+    "traiteur",
+    "triperie",
+    "volailles",
+    "gibier",
+    "hippophagique",
+    "poissonnerie",
+    "poissonnier",
+    "marée",
+    "écailler",
+    "produits de la mer"
+  ],
+  "kali": {
+    "cont": "KALICONT000052370692",
+    "legifrance": "2026-12-16"
+  },
+  "classifications": [
+    {
+      "id": "boucherie",
+      "libelle": "Boucherie : niveaux I à VII et échelons",
+      "niveaux": [
+        {
+          "id": "B-I-A",
+          "libelle": "Boucherie, niveau I, échelon A",
+          "categorie": "employe",
+          "position": "I",
+          "alias_dsn": [
+            "\\bniv\\w*\\.?\\s*I\\b.*\\b[ée]ch\\w*\\.?\\s*A\\b",
+            "^\\s*I\\s*-?\\s*A\\s*$"
+          ]
+        },
+        {
+          "id": "B-I-B",
+          "libelle": "Boucherie, niveau I, échelon B",
+          "categorie": "employe",
+          "position": "I",
+          "alias_dsn": [
+            "\\bniv\\w*\\.?\\s*I\\b.*\\b[ée]ch\\w*\\.?\\s*B\\b",
+            "^\\s*I\\s*-?\\s*B\\s*$"
+          ]
+        },
+        {
+          "id": "B-II-A",
+          "libelle": "Boucherie, niveau II, échelon A",
+          "categorie": "employe",
+          "position": "II",
+          "alias_dsn": [
+            "\\bniv\\w*\\.?\\s*II\\b.*\\b[ée]ch\\w*\\.?\\s*A\\b",
+            "^\\s*II\\s*-?\\s*A\\s*$"
+          ]
+        },
+        {
+          "id": "B-II-B",
+          "libelle": "Boucherie, niveau II, échelon B",
+          "categorie": "employe",
+          "position": "II",
+          "alias_dsn": [
+            "\\bniv\\w*\\.?\\s*II\\b.*\\b[ée]ch\\w*\\.?\\s*B\\b",
+            "^\\s*II\\s*-?\\s*B\\s*$"
+          ]
+        },
+        {
+          "id": "B-II-C",
+          "libelle": "Boucherie, niveau II, échelon C",
+          "categorie": "employe",
+          "position": "II",
+          "alias_dsn": [
+            "\\bniv\\w*\\.?\\s*II\\b.*\\b[ée]ch\\w*\\.?\\s*C\\b",
+            "^\\s*II\\s*-?\\s*C\\s*$"
+          ]
+        },
+        {
+          "id": "B-III-A",
+          "libelle": "Boucherie, niveau III, échelon A",
+          "categorie": "employe",
+          "position": "III",
+          "alias_dsn": [
+            "\\bniv\\w*\\.?\\s*III\\b.*\\b[ée]ch\\w*\\.?\\s*A\\b",
+            "^\\s*III\\s*-?\\s*A\\s*$"
+          ]
+        },
+        {
+          "id": "B-III-B",
+          "libelle": "Boucherie, niveau III, échelon B",
+          "categorie": "employe",
+          "position": "III",
+          "alias_dsn": [
+            "\\bniv\\w*\\.?\\s*III\\b.*\\b[ée]ch\\w*\\.?\\s*B\\b",
+            "^\\s*III\\s*-?\\s*B\\s*$"
+          ]
+        },
+        {
+          "id": "B-III-C",
+          "libelle": "Boucherie, niveau III, échelon C",
+          "categorie": "employe",
+          "position": "III",
+          "alias_dsn": [
+            "\\bniv\\w*\\.?\\s*III\\b.*\\b[ée]ch\\w*\\.?\\s*C\\b",
+            "^\\s*III\\s*-?\\s*C\\s*$"
+          ]
+        },
+        {
+          "id": "B-IV-A",
+          "libelle": "Boucherie, niveau IV, échelon A",
+          "categorie": "employe",
+          "position": "IV",
+          "alias_dsn": [
+            "\\bniv\\w*\\.?\\s*IV\\b.*\\b[ée]ch\\w*\\.?\\s*A\\b",
+            "^\\s*IV\\s*-?\\s*A\\s*$"
+          ]
+        },
+        {
+          "id": "B-IV-B",
+          "libelle": "Boucherie, niveau IV, échelon B",
+          "categorie": "employe",
+          "position": "IV",
+          "alias_dsn": [
+            "\\bniv\\w*\\.?\\s*IV\\b.*\\b[ée]ch\\w*\\.?\\s*B\\b",
+            "^\\s*IV\\s*-?\\s*B\\s*$"
+          ]
+        },
+        {
+          "id": "B-IV-C",
+          "libelle": "Boucherie, niveau IV, échelon C",
+          "categorie": "employe",
+          "position": "IV",
+          "alias_dsn": [
+            "\\bniv\\w*\\.?\\s*IV\\b.*\\b[ée]ch\\w*\\.?\\s*C\\b",
+            "^\\s*IV\\s*-?\\s*C\\s*$"
+          ]
+        },
+        {
+          "id": "B-IV-D",
+          "libelle": "Boucherie, niveau IV, échelon D",
+          "categorie": "employe",
+          "position": "IV",
+          "alias_dsn": [
+            "\\bniv\\w*\\.?\\s*IV\\b.*\\b[ée]ch\\w*\\.?\\s*D\\b",
+            "^\\s*IV\\s*-?\\s*D\\s*$"
+          ]
+        },
+        {
+          "id": "B-V",
+          "libelle": "Boucherie, niveau V",
+          "categorie": "agent_maitrise",
+          "position": "V",
+          "alias_dsn": [
+            "\\bniv\\w*\\.?\\s*V\\b",
+            "^\\s*V\\s*-?\\s*\\s*$"
+          ]
+        },
+        {
+          "id": "B-VI-A",
+          "libelle": "Boucherie, niveau VI, échelon A",
+          "categorie": "agent_maitrise",
+          "position": "VI",
+          "alias_dsn": [
+            "\\bniv\\w*\\.?\\s*VI\\b.*\\b[ée]ch\\w*\\.?\\s*A\\b",
+            "^\\s*VI\\s*-?\\s*A\\s*$"
+          ]
+        },
+        {
+          "id": "B-VI-B",
+          "libelle": "Boucherie, niveau VI, échelon B",
+          "categorie": "agent_maitrise",
+          "position": "VI",
+          "alias_dsn": [
+            "\\bniv\\w*\\.?\\s*VI\\b.*\\b[ée]ch\\w*\\.?\\s*B\\b",
+            "^\\s*VI\\s*-?\\s*B\\s*$"
+          ]
+        },
+        {
+          "id": "B-VI-C",
+          "libelle": "Boucherie, niveau VI, échelon C",
+          "categorie": "agent_maitrise",
+          "position": "VI",
+          "alias_dsn": [
+            "\\bniv\\w*\\.?\\s*VI\\b.*\\b[ée]ch\\w*\\.?\\s*C\\b",
+            "^\\s*VI\\s*-?\\s*C\\s*$"
+          ]
+        },
+        {
+          "id": "B-VII-A",
+          "libelle": "Boucherie, niveau VII, échelon A",
+          "categorie": "cadre",
+          "position": "VII",
+          "alias_dsn": [
+            "\\bniv\\w*\\.?\\s*VII\\b.*\\b[ée]ch\\w*\\.?\\s*A\\b",
+            "^\\s*VII\\s*-?\\s*A\\s*$"
+          ]
+        },
+        {
+          "id": "B-VII-B",
+          "libelle": "Boucherie, niveau VII, échelon B",
+          "categorie": "cadre",
+          "position": "VII",
+          "alias_dsn": [
+            "\\bniv\\w*\\.?\\s*VII\\b.*\\b[ée]ch\\w*\\.?\\s*B\\b",
+            "^\\s*VII\\s*-?\\s*B\\s*$"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "poissonnerie",
+      "libelle": "Poissonnerie : coefficients 130 à 450",
+      "niveaux": [
+        {
+          "id": "P-130",
+          "libelle": "Poissonnerie, coefficient 130",
+          "categorie": "employe",
+          "position": "I",
+          "coefficient": 130,
+          "alias_dsn": [
+            "\\bcoef\\w*\\.?\\s*130\\b",
+            "^\\s*130\\s*$"
+          ]
+        },
+        {
+          "id": "P-135",
+          "libelle": "Poissonnerie, coefficient 135",
+          "categorie": "employe",
+          "position": "I",
+          "coefficient": 135,
+          "alias_dsn": [
+            "\\bcoef\\w*\\.?\\s*135\\b",
+            "^\\s*135\\s*$"
+          ]
+        },
+        {
+          "id": "P-140",
+          "libelle": "Poissonnerie, coefficient 140",
+          "categorie": "employe",
+          "position": "I",
+          "coefficient": 140,
+          "alias_dsn": [
+            "\\bcoef\\w*\\.?\\s*140\\b",
+            "^\\s*140\\s*$"
+          ]
+        },
+        {
+          "id": "P-145",
+          "libelle": "Poissonnerie, coefficient 145",
+          "categorie": "employe",
+          "position": "I",
+          "coefficient": 145,
+          "alias_dsn": [
+            "\\bcoef\\w*\\.?\\s*145\\b",
+            "^\\s*145\\s*$"
+          ]
+        },
+        {
+          "id": "P-150",
+          "libelle": "Poissonnerie, coefficient 150",
+          "categorie": "employe",
+          "position": "I",
+          "coefficient": 150,
+          "alias_dsn": [
+            "\\bcoef\\w*\\.?\\s*150\\b",
+            "^\\s*150\\s*$"
+          ]
+        },
+        {
+          "id": "P-160",
+          "libelle": "Poissonnerie, coefficient 160",
+          "categorie": "employe",
+          "position": "I",
+          "coefficient": 160,
+          "alias_dsn": [
+            "\\bcoef\\w*\\.?\\s*160\\b",
+            "^\\s*160\\s*$"
+          ]
+        },
+        {
+          "id": "P-165",
+          "libelle": "Poissonnerie, coefficient 165",
+          "categorie": "employe",
+          "position": "I",
+          "coefficient": 165,
+          "alias_dsn": [
+            "\\bcoef\\w*\\.?\\s*165\\b",
+            "^\\s*165\\s*$"
+          ]
+        },
+        {
+          "id": "P-170",
+          "libelle": "Poissonnerie, coefficient 170",
+          "categorie": "employe",
+          "position": "I",
+          "coefficient": 170,
+          "alias_dsn": [
+            "\\bcoef\\w*\\.?\\s*170\\b",
+            "^\\s*170\\s*$"
+          ]
+        },
+        {
+          "id": "P-175",
+          "libelle": "Poissonnerie, coefficient 175",
+          "categorie": "employe",
+          "position": "I",
+          "coefficient": 175,
+          "alias_dsn": [
+            "\\bcoef\\w*\\.?\\s*175\\b",
+            "^\\s*175\\s*$"
+          ]
+        },
+        {
+          "id": "P-180",
+          "libelle": "Poissonnerie, coefficient 180",
+          "categorie": "employe",
+          "position": "I",
+          "coefficient": 180,
+          "alias_dsn": [
+            "\\bcoef\\w*\\.?\\s*180\\b",
+            "^\\s*180\\s*$"
+          ]
+        },
+        {
+          "id": "P-185",
+          "libelle": "Poissonnerie, coefficient 185",
+          "categorie": "employe",
+          "position": "I",
+          "coefficient": 185,
+          "alias_dsn": [
+            "\\bcoef\\w*\\.?\\s*185\\b",
+            "^\\s*185\\s*$"
+          ]
+        },
+        {
+          "id": "P-190",
+          "libelle": "Poissonnerie, coefficient 190",
+          "categorie": "employe",
+          "position": "I",
+          "coefficient": 190,
+          "alias_dsn": [
+            "\\bcoef\\w*\\.?\\s*190\\b",
+            "^\\s*190\\s*$"
+          ]
+        },
+        {
+          "id": "P-195",
+          "libelle": "Poissonnerie, coefficient 195",
+          "categorie": "employe",
+          "position": "I",
+          "coefficient": 195,
+          "alias_dsn": [
+            "\\bcoef\\w*\\.?\\s*195\\b",
+            "^\\s*195\\s*$"
+          ]
+        },
+        {
+          "id": "P-200",
+          "libelle": "Poissonnerie, coefficient 200",
+          "categorie": "agent_maitrise",
+          "position": "II",
+          "coefficient": 200,
+          "alias_dsn": [
+            "\\bcoef\\w*\\.?\\s*200\\b",
+            "^\\s*200\\s*$"
+          ]
+        },
+        {
+          "id": "P-205",
+          "libelle": "Poissonnerie, coefficient 205",
+          "categorie": "agent_maitrise",
+          "position": "II",
+          "coefficient": 205,
+          "alias_dsn": [
+            "\\bcoef\\w*\\.?\\s*205\\b",
+            "^\\s*205\\s*$"
+          ]
+        },
+        {
+          "id": "P-210",
+          "libelle": "Poissonnerie, coefficient 210",
+          "categorie": "agent_maitrise",
+          "position": "II",
+          "coefficient": 210,
+          "alias_dsn": [
+            "\\bcoef\\w*\\.?\\s*210\\b",
+            "^\\s*210\\s*$"
+          ]
+        },
+        {
+          "id": "P-220",
+          "libelle": "Poissonnerie, coefficient 220",
+          "categorie": "agent_maitrise",
+          "position": "II",
+          "coefficient": 220,
+          "alias_dsn": [
+            "\\bcoef\\w*\\.?\\s*220\\b",
+            "^\\s*220\\s*$"
+          ]
+        },
+        {
+          "id": "P-230",
+          "libelle": "Poissonnerie, coefficient 230",
+          "categorie": "agent_maitrise",
+          "position": "II",
+          "coefficient": 230,
+          "alias_dsn": [
+            "\\bcoef\\w*\\.?\\s*230\\b",
+            "^\\s*230\\s*$"
+          ]
+        },
+        {
+          "id": "P-240",
+          "libelle": "Poissonnerie, coefficient 240",
+          "categorie": "agent_maitrise",
+          "position": "II",
+          "coefficient": 240,
+          "alias_dsn": [
+            "\\bcoef\\w*\\.?\\s*240\\b",
+            "^\\s*240\\s*$"
+          ]
+        },
+        {
+          "id": "P-250",
+          "libelle": "Poissonnerie, coefficient 250",
+          "categorie": "agent_maitrise",
+          "position": "II",
+          "coefficient": 250,
+          "alias_dsn": [
+            "\\bcoef\\w*\\.?\\s*250\\b",
+            "^\\s*250\\s*$"
+          ]
+        },
+        {
+          "id": "P-300",
+          "libelle": "Poissonnerie, coefficient 300",
+          "categorie": "cadre",
+          "position": "III",
+          "coefficient": 300,
+          "alias_dsn": [
+            "\\bcoef\\w*\\.?\\s*300\\b",
+            "^\\s*300\\s*$"
+          ]
+        },
+        {
+          "id": "P-350",
+          "libelle": "Poissonnerie, coefficient 350",
+          "categorie": "cadre",
+          "position": "III",
+          "coefficient": 350,
+          "alias_dsn": [
+            "\\bcoef\\w*\\.?\\s*350\\b",
+            "^\\s*350\\s*$"
+          ]
+        },
+        {
+          "id": "P-400",
+          "libelle": "Poissonnerie, coefficient 400",
+          "categorie": "cadre",
+          "position": "III",
+          "coefficient": 400,
+          "alias_dsn": [
+            "\\bcoef\\w*\\.?\\s*400\\b",
+            "^\\s*400\\s*$"
+          ]
+        },
+        {
+          "id": "P-450",
+          "libelle": "Poissonnerie, coefficient 450",
+          "categorie": "cadre",
+          "position": "III",
+          "coefficient": 450,
+          "alias_dsn": [
+            "\\bcoef\\w*\\.?\\s*450\\b",
+            "^\\s*450\\s*$"
+          ]
+        }
+      ]
+    }
+  ],
+  "regles": [
+    {
+      "id": "minima.boucherie.2026-06",
+      "theme": "minima",
+      "effet": {
+        "debut": "2026-06-01",
+        "fin": "2026-09-30",
+        "condition": "Avenant n° 9-B du 4 février 2026 étendu par arrêté du 4 mai 2026 (JO du 10 mai 2026), effet le 1er jour du mois suivant."
+      },
+      "champ": {
+        "activite": "Boucherie",
+        "grille": "boucherie"
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-16",
+      "source": [
+        {
+          "texte": "KALITEXT000054254741",
+          "titre_texte": "Avenant n° 9-B du 4 février 2026 relatif aux salaires",
+          "article": "KALIARTI000054254757",
+          "num": "Annexe",
+          "extension": "2026-05-10"
+        }
+      ],
+      "parametres": {
+        "unite": "mensuel",
+        "base_horaire_mensuelle": 151.67,
+        "valeurs": [
+          {
+            "niveau": "B-I-A",
+            "montant": 1938.0
+          },
+          {
+            "niveau": "B-I-B",
+            "montant": 1959.0
+          },
+          {
+            "niveau": "B-II-A",
+            "montant": 1983.0
+          },
+          {
+            "niveau": "B-II-B",
+            "montant": 2002.0
+          },
+          {
+            "niveau": "B-II-C",
+            "montant": 2037.0
+          },
+          {
+            "niveau": "B-III-A",
+            "montant": 2159.0
+          },
+          {
+            "niveau": "B-III-B",
+            "montant": 2207.0
+          },
+          {
+            "niveau": "B-III-C",
+            "montant": 2293.0
+          },
+          {
+            "niveau": "B-IV-A",
+            "montant": 2301.0
+          },
+          {
+            "niveau": "B-IV-B",
+            "montant": 2371.0
+          },
+          {
+            "niveau": "B-IV-C",
+            "montant": 2407.0
+          },
+          {
+            "niveau": "B-IV-D",
+            "montant": 2525.0
+          },
+          {
+            "niveau": "B-V",
+            "montant": 2740.0
+          },
+          {
+            "niveau": "B-VI-A",
+            "montant": 2988.0
+          },
+          {
+            "niveau": "B-VI-B",
+            "montant": 3008.0
+          },
+          {
+            "niveau": "B-VI-C",
+            "montant": 3368.0
+          },
+          {
+            "niveau": "B-VII-A",
+            "montant": 3835.0
+          },
+          {
+            "niveau": "B-VII-B",
+            "montant": 3933.0
+          }
+        ]
+      }
+    },
+    {
+      "id": "minima.boucherie.2026-10",
+      "theme": "minima",
+      "effet": {
+        "debut": "2026-10-01",
+        "condition": "Avenant n° 13-B du 10 juin 2026 étendu par arrêté du 7 septembre 2026 (JO du 19 septembre 2026), effet le 1er jour du mois suivant."
+      },
+      "champ": {
+        "activite": "Boucherie",
+        "grille": "boucherie"
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-16",
+      "source": [
+        {
+          "texte": "KALITEXT000054952088",
+          "titre_texte": "Avenant n° 13-B du 10 juin 2026 relatif aux salaires",
+          "article": "KALIARTI000054952104",
+          "num": "Annexe",
+          "extension": "2026-09-19"
+        }
+      ],
+      "parametres": {
+        "unite": "mensuel",
+        "base_horaire_mensuelle": 151.67,
+        "valeurs": [
+          {
+            "niveau": "B-I-A",
+            "montant": 1968.0
+          },
+          {
+            "niveau": "B-I-B",
+            "montant": 1989.0
+          },
+          {
+            "niveau": "B-II-A",
+            "montant": 2013.0
+          },
+          {
+            "niveau": "B-II-B",
+            "montant": 2033.0
+          },
+          {
+            "niveau": "B-II-C",
+            "montant": 2068.0
+          },
+          {
+            "niveau": "B-III-A",
+            "montant": 2192.0
+          },
+          {
+            "niveau": "B-III-B",
+            "montant": 2241.0
+          },
+          {
+            "niveau": "B-III-C",
+            "montant": 2328.0
+          },
+          {
+            "niveau": "B-IV-A",
+            "montant": 2336.0
+          },
+          {
+            "niveau": "B-IV-B",
+            "montant": 2407.0
+          },
+          {
+            "niveau": "B-IV-C",
+            "montant": 2444.0
+          },
+          {
+            "niveau": "B-IV-D",
+            "montant": 2563.0
+          },
+          {
+            "niveau": "B-V",
+            "montant": 2782.0
+          },
+          {
+            "niveau": "B-VI-A",
+            "montant": 3033.0
+          },
+          {
+            "niveau": "B-VI-B",
+            "montant": 3054.0
+          },
+          {
+            "niveau": "B-VI-C",
+            "montant": 3419.0
+          },
+          {
+            "niveau": "B-VII-A",
+            "montant": 3893.0
+          },
+          {
+            "niveau": "B-VII-B",
+            "montant": 3992.0
+          }
+        ]
+      },
+      "notes": [
+        "Revalorisation de 1,5 % sur tous les postes. Plusieurs emplois partagent un même échelon : le minimum est celui de l'échelon."
+      ]
+    },
+    {
+      "id": "minima.poissonnerie.2026-05",
+      "theme": "minima",
+      "effet": {
+        "debut": "2026-05-01",
+        "fin": "2026-09-30",
+        "condition": "Avenant n° 8-P du 21 janvier 2026 étendu par arrêté du 2 avril 2026 (JO du 17 avril 2026), effet le 1er jour du mois suivant."
+      },
+      "champ": {
+        "activite": "Poissonnerie",
+        "grille": "poissonnerie"
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-16",
+      "source": [
+        {
+          "texte": "KALITEXT000054162270",
+          "titre_texte": "Avenant n° 8-P du 21 janvier 2026 relatif à la modification de la grille des salaires",
+          "article": "KALIARTI000054162273",
+          "num": "1er",
+          "extension": "2026-04-17"
+        }
+      ],
+      "parametres": {
+        "unite": "mensuel",
+        "base_horaire_mensuelle": 151.67,
+        "valeurs": [
+          {
+            "niveau": "P-130",
+            "montant": 1853.78
+          },
+          {
+            "niveau": "P-135",
+            "montant": 1918.76
+          },
+          {
+            "niveau": "P-140",
+            "montant": 1940.27
+          },
+          {
+            "niveau": "P-145",
+            "montant": 1965.49
+          },
+          {
+            "niveau": "P-150",
+            "montant": 1990.3
+          },
+          {
+            "niveau": "P-160",
+            "montant": 2019.2
+          },
+          {
+            "niveau": "P-165",
+            "montant": 2048.8
+          },
+          {
+            "niveau": "P-170",
+            "montant": 2075.43
+          },
+          {
+            "niveau": "P-175",
+            "montant": 2103.64
+          },
+          {
+            "niveau": "P-180",
+            "montant": 2123.11
+          },
+          {
+            "niveau": "P-185",
+            "montant": 2160.56
+          },
+          {
+            "niveau": "P-190",
+            "montant": 2180.13
+          },
+          {
+            "niveau": "P-195",
+            "montant": 2218.15
+          },
+          {
+            "niveau": "P-200",
+            "montant": 2238.21
+          },
+          {
+            "niveau": "P-205",
+            "montant": 2277.29
+          },
+          {
+            "niveau": "P-210",
+            "montant": 2359.03
+          },
+          {
+            "niveau": "P-220",
+            "montant": 2385.3
+          },
+          {
+            "niveau": "P-230",
+            "montant": 2441.35
+          },
+          {
+            "niveau": "P-240",
+            "montant": 2484.51
+          },
+          {
+            "niveau": "P-250",
+            "montant": 2525.47
+          },
+          {
+            "niveau": "P-300",
+            "montant": 3139.15
+          },
+          {
+            "niveau": "P-350",
+            "montant": 3461.65
+          },
+          {
+            "niveau": "P-400",
+            "montant": 3784.06
+          },
+          {
+            "niveau": "P-450",
+            "montant": 4104.62
+          }
+        ]
+      }
+    },
+    {
+      "id": "minima.poissonnerie.2026-10",
+      "theme": "minima",
+      "effet": {
+        "debut": "2026-10-01",
+        "condition": "Avenant n° 12-P du 10 juin 2026 étendu par arrêté du 7 septembre 2026 (JO du 19 septembre 2026), effet le 1er jour du mois suivant."
+      },
+      "champ": {
+        "activite": "Poissonnerie",
+        "grille": "poissonnerie"
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-16",
+      "source": [
+        {
+          "texte": "KALITEXT000054952074",
+          "titre_texte": "Avenant n° 12-P du 10 juin 2026 relatif à la modification de la grille des salaires",
+          "article": "KALIARTI000054952077",
+          "num": "1er",
+          "extension": "2026-09-19"
+        }
+      ],
+      "parametres": {
+        "unite": "mensuel",
+        "base_horaire_mensuelle": 151.67,
+        "valeurs": [
+          {
+            "niveau": "P-130",
+            "montant": 1897.02
+          },
+          {
+            "niveau": "P-135",
+            "montant": 1947.54
+          },
+          {
+            "niveau": "P-140",
+            "montant": 1969.37
+          },
+          {
+            "niveau": "P-145",
+            "montant": 1994.97
+          },
+          {
+            "niveau": "P-150",
+            "montant": 2020.15
+          },
+          {
+            "niveau": "P-160",
+            "montant": 2049.49
+          },
+          {
+            "niveau": "P-165",
+            "montant": 2079.53
+          },
+          {
+            "niveau": "P-170",
+            "montant": 2106.56
+          },
+          {
+            "niveau": "P-175",
+            "montant": 2135.19
+          },
+          {
+            "niveau": "P-180",
+            "montant": 2154.96
+          },
+          {
+            "niveau": "P-185",
+            "montant": 2192.97
+          },
+          {
+            "niveau": "P-190",
+            "montant": 2212.83
+          },
+          {
+            "niveau": "P-195",
+            "montant": 2251.42
+          },
+          {
+            "niveau": "P-200",
+            "montant": 2271.78
+          },
+          {
+            "niveau": "P-205",
+            "montant": 2311.45
+          },
+          {
+            "niveau": "P-210",
+            "montant": 2394.41
+          },
+          {
+            "niveau": "P-220",
+            "montant": 2421.08
+          },
+          {
+            "niveau": "P-230",
+            "montant": 2477.97
+          },
+          {
+            "niveau": "P-240",
+            "montant": 2521.78
+          },
+          {
+            "niveau": "P-250",
+            "montant": 2563.35
+          },
+          {
+            "niveau": "P-300",
+            "montant": 3139.15
+          },
+          {
+            "niveau": "P-350",
+            "montant": 3461.65
+          },
+          {
+            "niveau": "P-400",
+            "montant": 3784.06
+          },
+          {
+            "niveau": "P-450",
+            "montant": 4104.62
+          }
+        ]
+      },
+      "notes": [
+        "Coefficient 210 écrit « 2 394, 41 € » dans le texte publié (espace parasite).",
+        "Grille cadres (300 à 450) inchangée par rapport à l'avenant 8-P."
+      ]
+    },
+    {
+      "id": "essai.2025",
+      "theme": "periode_essai",
+      "effet": {
+        "debut": "2025-11-01",
+        "condition": "Convention étendue par arrêté du 29 septembre 2025 (JO du 4 octobre 2025), entrée en vigueur le 1er novembre 2025."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-16",
+      "source": [
+        {
+          "texte": "KALITEXT000050700202",
+          "titre_texte": "Convention collective nationale de la boucherie, boucherie-charcuterie-traiteur, poissonnerie (détail et gros), écailler, traiteur de la mer du 24 septembre 2024",
+          "article": "KALIARTI000050700371",
+          "num": "46",
+          "extension": "2025-10-04"
+        }
+      ],
+      "parametres": {
+        "conclu_le": "2024-09-24",
+        "lignes": [
+          {
+            "categories": [
+              "ouvrier",
+              "employe"
+            ],
+            "duree": 1,
+            "unite": "mois",
+            "renouvellement": 0
+          },
+          {
+            "categories": [
+              "agent_maitrise"
+            ],
+            "duree": 2,
+            "unite": "mois",
+            "renouvellement": 1
+          },
+          {
+            "categories": [
+              "cadre"
+            ],
+            "duree": 3,
+            "unite": "mois",
+            "renouvellement": 1
+          }
+        ]
+      },
+      "notes": [
+        "Durées de présence effective : l'essai est prolongé de toute absence.",
+        "Stage de fin d'études dans les 3 mois : déduit de l'essai (moitié au plus, ou totalement si même emploi)."
+      ]
+    },
+    {
+      "id": "preavis.2025",
+      "theme": "preavis",
+      "effet": {
+        "debut": "2025-11-01",
+        "condition": "Convention étendue par arrêté du 29 septembre 2025 (JO du 4 octobre 2025), entrée en vigueur le 1er novembre 2025."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-16",
+      "source": [
+        {
+          "texte": "KALITEXT000050700202",
+          "titre_texte": "Convention collective nationale de la boucherie, boucherie-charcuterie-traiteur, poissonnerie (détail et gros), écailler, traiteur de la mer du 24 septembre 2024",
+          "article": "KALIARTI000050700386",
+          "num": "56",
+          "extension": "2025-10-04"
+        },
+        {
+          "texte": "KALITEXT000050700202",
+          "titre_texte": "Convention collective nationale de la boucherie, boucherie-charcuterie-traiteur, poissonnerie (détail et gros), écailler, traiteur de la mer du 24 septembre 2024",
+          "article": "KALIARTI000050700390",
+          "num": "59",
+          "extension": "2025-10-04"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "motif": "licenciement",
+            "categories": [
+              "ouvrier",
+              "employe"
+            ],
+            "duree": 2,
+            "unite": "semaines"
+          },
+          {
+            "motif": "licenciement",
+            "categories": [
+              "ouvrier",
+              "employe"
+            ],
+            "anciennete_min_annees": 0.5,
+            "duree": 1,
+            "unite": "mois"
+          },
+          {
+            "motif": "licenciement",
+            "categories": [
+              "ouvrier",
+              "employe"
+            ],
+            "anciennete_min_annees": 2,
+            "duree": 2,
+            "unite": "mois"
+          },
+          {
+            "motif": "licenciement",
+            "categories": [
+              "agent_maitrise"
+            ],
+            "duree": 1,
+            "unite": "mois"
+          },
+          {
+            "motif": "licenciement",
+            "categories": [
+              "agent_maitrise"
+            ],
+            "anciennete_min_annees": 2,
+            "duree": 2,
+            "unite": "mois"
+          },
+          {
+            "motif": "licenciement",
+            "categories": [
+              "cadre"
+            ],
+            "duree": 1,
+            "unite": "mois"
+          },
+          {
+            "motif": "licenciement",
+            "categories": [
+              "cadre"
+            ],
+            "anciennete_min_annees": 0.5,
+            "duree": 3,
+            "unite": "mois"
+          },
+          {
+            "motif": "demission",
+            "categories": [
+              "ouvrier",
+              "employe"
+            ],
+            "duree": 2,
+            "unite": "semaines"
+          },
+          {
+            "motif": "demission",
+            "categories": [
+              "ouvrier",
+              "employe"
+            ],
+            "anciennete_min_annees": 0.5,
+            "duree": 1,
+            "unite": "mois"
+          },
+          {
+            "motif": "demission",
+            "categories": [
+              "agent_maitrise"
+            ],
+            "duree": 1,
+            "unite": "mois"
+          },
+          {
+            "motif": "demission",
+            "categories": [
+              "agent_maitrise"
+            ],
+            "anciennete_min_annees": 0.5,
+            "duree": 2,
+            "unite": "mois"
+          },
+          {
+            "motif": "demission",
+            "categories": [
+              "cadre"
+            ],
+            "duree": 1,
+            "unite": "mois"
+          },
+          {
+            "motif": "demission",
+            "categories": [
+              "cadre"
+            ],
+            "anciennete_min_annees": 0.5,
+            "duree": 3,
+            "unite": "mois"
+          }
+        ]
+      },
+      "notes": [
+        "Agents de maîtrise licenciés entre 6 mois et 2 ans : 1 mois, égal au légal.",
+        "Démission : durées réductibles par accord écrit après la notification."
+      ]
+    },
+    {
+      "id": "maladie.boucherie.2025",
+      "theme": "maladie",
+      "effet": {
+        "debut": "2025-11-01",
+        "condition": "Convention étendue par arrêté du 29 septembre 2025 (JO du 4 octobre 2025), entrée en vigueur le 1er novembre 2025."
+      },
+      "champ": {
+        "activite": "Boucherie"
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-16",
+      "source": [
+        {
+          "texte": "KALITEXT000050700202",
+          "titre_texte": "Convention collective nationale de la boucherie, boucherie-charcuterie-traiteur, poissonnerie (détail et gros), écailler, traiteur de la mer du 24 septembre 2024",
+          "article": "KALIARTI000050700376",
+          "num": "50",
+          "extension": "2025-10-04"
+        },
+        {
+          "texte": "KALITEXT000050700202",
+          "titre_texte": "Convention collective nationale de la boucherie, boucherie-charcuterie-traiteur, poissonnerie (détail et gros), écailler, traiteur de la mer du 24 septembre 2024",
+          "article": "KALIARTI000050700439",
+          "num": "75",
+          "extension": "2025-10-04"
+        }
+      ],
+      "parametres": {
+        "origine": "non_professionnelle",
+        "carence_jours": 7,
+        "anciennete_min_mois": 12,
+        "assiette": "brut",
+        "plafond_net": false,
+        "salaire_reference": "Rémunération correspondant à l'horaire pratiqué pendant l'absence dans l'établissement",
+        "decompte": "12 mois antérieurs",
+        "periode_reference_mois": 12,
+        "paliers": [
+          {
+            "anciennete_min_annees": 1,
+            "periodes": [
+              {
+                "jours": 60,
+                "taux": 90
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 6,
+            "periodes": [
+              {
+                "jours": 80,
+                "taux": 90
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 11,
+            "periodes": [
+              {
+                "jours": 100,
+                "taux": 90
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 16,
+            "periodes": [
+              {
+                "jours": 120,
+                "taux": 90
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 21,
+            "periodes": [
+              {
+                "jours": 140,
+                "taux": 90
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 26,
+            "periodes": [
+              {
+                "jours": 160,
+                "taux": 90
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 31,
+            "periodes": [
+              {
+                "jours": 180,
+                "taux": 90
+              }
+            ]
+          }
+        ],
+        "citations": [
+          {
+            "sujet": "assiette",
+            "extrait": "sur la base de 90 % de la rémunération brute",
+            "num": "75",
+            "article": "KALIARTI000050700439"
+          },
+          {
+            "sujet": "decompte",
+            "extrait": "il sera tenu compte des indemnités déjà perçues par l'intéressé durant les 12 mois antérieurs",
+            "num": "50",
+            "article": "KALIARTI000050700376"
+          }
+        ]
+      },
+      "notes": [
+        "Indemnisation dès le 1er jour en cas d'accident du travail, de maladie professionnelle, d'accident de trajet ou d'hospitalisation ; à partir du 8e jour dans les autres cas.",
+        "Sont déduites les indemnités de la sécurité sociale et la part employeur des prestations de prévoyance.",
+        "Extension sous réserve de L. 1226-1 : ancienneté requise d'un an au plus (lue ici : 1 an, première ligne du tableau).",
+        "Boucherie : 90 % de la rémunération brute, sans second palier."
+      ]
+    },
+    {
+      "id": "maladie.at.boucherie.2025",
+      "theme": "maladie",
+      "effet": {
+        "debut": "2025-11-01",
+        "condition": "Convention étendue par arrêté du 29 septembre 2025 (JO du 4 octobre 2025), entrée en vigueur le 1er novembre 2025."
+      },
+      "champ": {
+        "activite": "Boucherie"
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-16",
+      "source": [
+        {
+          "texte": "KALITEXT000050700202",
+          "titre_texte": "Convention collective nationale de la boucherie, boucherie-charcuterie-traiteur, poissonnerie (détail et gros), écailler, traiteur de la mer du 24 septembre 2024",
+          "article": "KALIARTI000050700376",
+          "num": "50",
+          "extension": "2025-10-04"
+        },
+        {
+          "texte": "KALITEXT000050700202",
+          "titre_texte": "Convention collective nationale de la boucherie, boucherie-charcuterie-traiteur, poissonnerie (détail et gros), écailler, traiteur de la mer du 24 septembre 2024",
+          "article": "KALIARTI000050700439",
+          "num": "75",
+          "extension": "2025-10-04"
+        }
+      ],
+      "parametres": {
+        "origine": "professionnelle",
+        "carence_jours": 0,
+        "anciennete_min_mois": 12,
+        "assiette": "brut",
+        "plafond_net": false,
+        "salaire_reference": "Rémunération correspondant à l'horaire pratiqué pendant l'absence dans l'établissement",
+        "decompte": "12 mois antérieurs",
+        "periode_reference_mois": 12,
+        "paliers": [
+          {
+            "anciennete_min_annees": 1,
+            "periodes": [
+              {
+                "jours": 60,
+                "taux": 90
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 6,
+            "periodes": [
+              {
+                "jours": 80,
+                "taux": 90
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 11,
+            "periodes": [
+              {
+                "jours": 100,
+                "taux": 90
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 16,
+            "periodes": [
+              {
+                "jours": 120,
+                "taux": 90
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 21,
+            "periodes": [
+              {
+                "jours": 140,
+                "taux": 90
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 26,
+            "periodes": [
+              {
+                "jours": 160,
+                "taux": 90
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 31,
+            "periodes": [
+              {
+                "jours": 180,
+                "taux": 90
+              }
+            ]
+          }
+        ],
+        "citations": [
+          {
+            "sujet": "assiette",
+            "extrait": "sur la base de 90 % de la rémunération brute",
+            "num": "75",
+            "article": "KALIARTI000050700439"
+          },
+          {
+            "sujet": "decompte",
+            "extrait": "il sera tenu compte des indemnités déjà perçues par l'intéressé durant les 12 mois antérieurs",
+            "num": "50",
+            "article": "KALIARTI000050700376"
+          }
+        ]
+      },
+      "notes": [
+        "Indemnisation dès le 1er jour en cas d'accident du travail, de maladie professionnelle, d'accident de trajet ou d'hospitalisation ; à partir du 8e jour dans les autres cas."
+      ]
+    },
+    {
+      "id": "maladie.poissonnerie.2025",
+      "theme": "maladie",
+      "effet": {
+        "debut": "2025-11-01",
+        "condition": "Convention étendue par arrêté du 29 septembre 2025 (JO du 4 octobre 2025), entrée en vigueur le 1er novembre 2025."
+      },
+      "champ": {
+        "activite": "Poissonnerie"
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-16",
+      "source": [
+        {
+          "texte": "KALITEXT000050700202",
+          "titre_texte": "Convention collective nationale de la boucherie, boucherie-charcuterie-traiteur, poissonnerie (détail et gros), écailler, traiteur de la mer du 24 septembre 2024",
+          "article": "KALIARTI000050700376",
+          "num": "50",
+          "extension": "2025-10-04"
+        },
+        {
+          "texte": "KALITEXT000050700202",
+          "titre_texte": "Convention collective nationale de la boucherie, boucherie-charcuterie-traiteur, poissonnerie (détail et gros), écailler, traiteur de la mer du 24 septembre 2024",
+          "article": "KALIARTI000050700481",
+          "num": "99",
+          "extension": "2025-10-04"
+        }
+      ],
+      "parametres": {
+        "origine": "non_professionnelle",
+        "carence_jours": 7,
+        "anciennete_min_mois": 12,
+        "assiette": "brut",
+        "plafond_net": false,
+        "salaire_reference": "Rémunération correspondant à l'horaire pratiqué pendant l'absence dans l'établissement",
+        "decompte": "12 mois antérieurs",
+        "periode_reference_mois": 12,
+        "paliers": [
+          {
+            "anciennete_min_annees": 1,
+            "periodes": [
+              {
+                "jours": 30,
+                "taux": 90
+              },
+              {
+                "jours": 30,
+                "taux": 75
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 6,
+            "periodes": [
+              {
+                "jours": 40,
+                "taux": 90
+              },
+              {
+                "jours": 40,
+                "taux": 75
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 11,
+            "periodes": [
+              {
+                "jours": 50,
+                "taux": 90
+              },
+              {
+                "jours": 50,
+                "taux": 75
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 16,
+            "periodes": [
+              {
+                "jours": 60,
+                "taux": 90
+              },
+              {
+                "jours": 60,
+                "taux": 75
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 21,
+            "periodes": [
+              {
+                "jours": 70,
+                "taux": 90
+              },
+              {
+                "jours": 70,
+                "taux": 75
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 26,
+            "periodes": [
+              {
+                "jours": 80,
+                "taux": 90
+              },
+              {
+                "jours": 80,
+                "taux": 75
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 31,
+            "periodes": [
+              {
+                "jours": 90,
+                "taux": 90
+              },
+              {
+                "jours": 90,
+                "taux": 75
+              }
+            ]
+          }
+        ],
+        "citations": [
+          {
+            "sujet": "assiette",
+            "extrait": "sur la base de 90 % de la rémunération brute",
+            "num": "99",
+            "article": "KALIARTI000050700481"
+          },
+          {
+            "sujet": "decompte",
+            "extrait": "il sera tenu compte des indemnités déjà perçues par l'intéressé durant les 12 mois antérieurs",
+            "num": "50",
+            "article": "KALIARTI000050700376"
+          }
+        ]
+      },
+      "notes": [
+        "Indemnisation dès le 1er jour en cas d'accident du travail, de maladie professionnelle, d'accident de trajet ou d'hospitalisation ; à partir du 8e jour dans les autres cas.",
+        "Sont déduites les indemnités de la sécurité sociale et la part employeur des prestations de prévoyance.",
+        "Extension sous réserve de L. 1226-1 : ancienneté requise d'un an au plus (lue ici : 1 an, première ligne du tableau)."
+      ]
+    },
+    {
+      "id": "maladie.at.poissonnerie.2025",
+      "theme": "maladie",
+      "effet": {
+        "debut": "2025-11-01",
+        "condition": "Convention étendue par arrêté du 29 septembre 2025 (JO du 4 octobre 2025), entrée en vigueur le 1er novembre 2025."
+      },
+      "champ": {
+        "activite": "Poissonnerie"
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-16",
+      "source": [
+        {
+          "texte": "KALITEXT000050700202",
+          "titre_texte": "Convention collective nationale de la boucherie, boucherie-charcuterie-traiteur, poissonnerie (détail et gros), écailler, traiteur de la mer du 24 septembre 2024",
+          "article": "KALIARTI000050700376",
+          "num": "50",
+          "extension": "2025-10-04"
+        },
+        {
+          "texte": "KALITEXT000050700202",
+          "titre_texte": "Convention collective nationale de la boucherie, boucherie-charcuterie-traiteur, poissonnerie (détail et gros), écailler, traiteur de la mer du 24 septembre 2024",
+          "article": "KALIARTI000050700481",
+          "num": "99",
+          "extension": "2025-10-04"
+        }
+      ],
+      "parametres": {
+        "origine": "professionnelle",
+        "carence_jours": 0,
+        "anciennete_min_mois": 12,
+        "assiette": "brut",
+        "plafond_net": false,
+        "salaire_reference": "Rémunération correspondant à l'horaire pratiqué pendant l'absence dans l'établissement",
+        "decompte": "12 mois antérieurs",
+        "periode_reference_mois": 12,
+        "paliers": [
+          {
+            "anciennete_min_annees": 1,
+            "periodes": [
+              {
+                "jours": 30,
+                "taux": 90
+              },
+              {
+                "jours": 30,
+                "taux": 75
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 6,
+            "periodes": [
+              {
+                "jours": 40,
+                "taux": 90
+              },
+              {
+                "jours": 40,
+                "taux": 75
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 11,
+            "periodes": [
+              {
+                "jours": 50,
+                "taux": 90
+              },
+              {
+                "jours": 50,
+                "taux": 75
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 16,
+            "periodes": [
+              {
+                "jours": 60,
+                "taux": 90
+              },
+              {
+                "jours": 60,
+                "taux": 75
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 21,
+            "periodes": [
+              {
+                "jours": 70,
+                "taux": 90
+              },
+              {
+                "jours": 70,
+                "taux": 75
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 26,
+            "periodes": [
+              {
+                "jours": 80,
+                "taux": 90
+              },
+              {
+                "jours": 80,
+                "taux": 75
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 31,
+            "periodes": [
+              {
+                "jours": 90,
+                "taux": 90
+              },
+              {
+                "jours": 90,
+                "taux": 75
+              }
+            ]
+          }
+        ],
+        "citations": [
+          {
+            "sujet": "assiette",
+            "extrait": "sur la base de 90 % de la rémunération brute",
+            "num": "99",
+            "article": "KALIARTI000050700481"
+          },
+          {
+            "sujet": "decompte",
+            "extrait": "il sera tenu compte des indemnités déjà perçues par l'intéressé durant les 12 mois antérieurs",
+            "num": "50",
+            "article": "KALIARTI000050700376"
+          }
+        ]
+      },
+      "notes": [
+        "Indemnisation dès le 1er jour en cas d'accident du travail, de maladie professionnelle, d'accident de trajet ou d'hospitalisation ; à partir du 8e jour dans les autres cas."
+      ]
+    },
+    {
+      "id": "anciennete.poissonnerie.2025",
+      "theme": "anciennete",
+      "effet": {
+        "debut": "2025-11-01",
+        "condition": "Convention étendue par arrêté du 29 septembre 2025 (JO du 4 octobre 2025), entrée en vigueur le 1er novembre 2025."
+      },
+      "champ": {
+        "activite": "Poissonnerie",
+        "categories": [
+          "ouvrier",
+          "employe"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-16",
+      "source": [
+        {
+          "texte": "KALITEXT000050700202",
+          "titre_texte": "Convention collective nationale de la boucherie, boucherie-charcuterie-traiteur, poissonnerie (détail et gros), écailler, traiteur de la mer du 24 septembre 2024",
+          "article": "KALIARTI000050700480",
+          "num": "98",
+          "extension": "2025-10-04"
+        }
+      ],
+      "parametres": {
+        "base": "minimum_conventionnel",
+        "annees_min": 3,
+        "paliers": [
+          {
+            "annees": 3,
+            "taux": 3
+          },
+          {
+            "annees": 4,
+            "taux": 4
+          },
+          {
+            "annees": 5,
+            "taux": 5
+          },
+          {
+            "annees": 7,
+            "taux": 7
+          },
+          {
+            "annees": 10,
+            "taux": 10
+          }
+        ],
+        "incluse_dans_minimum": false
+      },
+      "notes": [
+        "Ouvriers et employés de la poissonnerie ; calculée sur la rémunération minimale garantie, payée chaque mois, mentionnée à part sur le bulletin.",
+        "Pas de prime d'ancienneté conventionnelle relevée pour la boucherie."
+      ]
+    },
+    {
+      "id": "primes.boucherie.2025",
+      "theme": "primes",
+      "effet": {
+        "debut": "2025-11-01",
+        "condition": "Convention étendue par arrêté du 29 septembre 2025 (JO du 4 octobre 2025), entrée en vigueur le 1er novembre 2025."
+      },
+      "champ": {
+        "activite": "Boucherie"
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-16",
+      "source": [
+        {
+          "texte": "KALITEXT000050700202",
+          "titre_texte": "Convention collective nationale de la boucherie, boucherie-charcuterie-traiteur, poissonnerie (détail et gros), écailler, traiteur de la mer du 24 septembre 2024",
+          "article": "KALIARTI000050700436",
+          "num": "72",
+          "extension": "2025-10-04"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "fin_annee",
+            "libelle": "Prime de fin d'année",
+            "taux": 2,
+            "assiette": "Rémunération brute annuelle du 1er décembre N-1 au 30 novembre N",
+            "periodicite": "annuelle",
+            "versement": "Possible en deux fois : 50 % en juin, solde en décembre"
+          }
+        ]
+      },
+      "notes": [
+        "Sans condition d'ancienneté, pour tous les salariés (CDI, CDD, apprentis, saisonniers) ; au prorata en cas de départ.",
+        "Ne s'ajoute pas aux autres primes annuelles (13e mois, prime de vacances…) si leur total atteint 2 %, hors prime d'ancienneté, de rendement et de productivité."
+      ]
+    },
+    {
+      "id": "majorations.2025",
+      "theme": "majorations",
+      "effet": {
+        "debut": "2025-11-01",
+        "condition": "Convention étendue par arrêté du 29 septembre 2025 (JO du 4 octobre 2025), entrée en vigueur le 1er novembre 2025."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-16",
+      "source": [
+        {
+          "texte": "KALITEXT000050700202",
+          "titre_texte": "Convention collective nationale de la boucherie, boucherie-charcuterie-traiteur, poissonnerie (détail et gros), écailler, traiteur de la mer du 24 septembre 2024",
+          "article": "KALIARTI000050700380",
+          "num": "52",
+          "extension": "2025-10-04"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "heures_supplementaires",
+            "de_heure": 36,
+            "a_heure": 43,
+            "taux": 25,
+            "unite": "pourcent"
+          },
+          {
+            "type": "heures_supplementaires",
+            "de_heure": 44,
+            "taux": 50,
+            "unite": "pourcent"
+          }
+        ]
+      },
+      "notes": [
+        "Majorations de nuit, dimanche et jour férié ajoutées au taux de base avant la majoration d'heures supplémentaires.",
+        "Repos compensateur de remplacement : 125 % ou 150 %."
+      ]
+    },
+    {
+      "id": "majorations.boucherie.2025",
+      "theme": "majorations",
+      "effet": {
+        "debut": "2025-11-01",
+        "condition": "Convention étendue par arrêté du 29 septembre 2025 (JO du 4 octobre 2025), entrée en vigueur le 1er novembre 2025."
+      },
+      "champ": {
+        "activite": "Boucherie"
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-16",
+      "source": [
+        {
+          "texte": "KALITEXT000050700202",
+          "titre_texte": "Convention collective nationale de la boucherie, boucherie-charcuterie-traiteur, poissonnerie (détail et gros), écailler, traiteur de la mer du 24 septembre 2024",
+          "article": "KALIARTI000050700451",
+          "num": "81",
+          "extension": "2025-10-04"
+        },
+        {
+          "texte": "KALITEXT000050700202",
+          "titre_texte": "Convention collective nationale de la boucherie, boucherie-charcuterie-traiteur, poissonnerie (détail et gros), écailler, traiteur de la mer du 24 septembre 2024",
+          "article": "KALIARTI000050700452",
+          "num": "82",
+          "extension": "2025-10-04"
+        },
+        {
+          "texte": "KALITEXT000050700202",
+          "titre_texte": "Convention collective nationale de la boucherie, boucherie-charcuterie-traiteur, poissonnerie (détail et gros), écailler, traiteur de la mer du 24 septembre 2024",
+          "article": "KALIARTI000050700454",
+          "num": "83",
+          "extension": "2025-10-04"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "nuit",
+            "libelle": "Travail de nuit occasionnel (21 h à 6 h)",
+            "taux": 25,
+            "unite": "pourcent"
+          },
+          {
+            "type": "jour_ferie",
+            "libelle": "Jour férié travaillé (hors 1er mai), à défaut de repos de même durée",
+            "taux": 100,
+            "unite": "pourcent"
+          },
+          {
+            "type": "jour_ferie",
+            "libelle": "1er mai travaillé",
+            "taux": 100,
+            "unite": "pourcent"
+          }
+        ]
+      }
+    },
+    {
+      "id": "majorations.poissonnerie.2025",
+      "theme": "majorations",
+      "effet": {
+        "debut": "2025-11-01",
+        "condition": "Convention étendue par arrêté du 29 septembre 2025 (JO du 4 octobre 2025), entrée en vigueur le 1er novembre 2025."
+      },
+      "champ": {
+        "activite": "Poissonnerie"
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-16",
+      "source": [
+        {
+          "texte": "KALITEXT000050700202",
+          "titre_texte": "Convention collective nationale de la boucherie, boucherie-charcuterie-traiteur, poissonnerie (détail et gros), écailler, traiteur de la mer du 24 septembre 2024",
+          "article": "KALIARTI000050700486",
+          "num": "103",
+          "extension": "2025-10-04"
+        },
+        {
+          "texte": "KALITEXT000050700202",
+          "titre_texte": "Convention collective nationale de la boucherie, boucherie-charcuterie-traiteur, poissonnerie (détail et gros), écailler, traiteur de la mer du 24 septembre 2024",
+          "article": "KALIARTI000050700489",
+          "num": "104",
+          "extension": "2025-10-04"
+        },
+        {
+          "texte": "KALITEXT000050700202",
+          "titre_texte": "Convention collective nationale de la boucherie, boucherie-charcuterie-traiteur, poissonnerie (détail et gros), écailler, traiteur de la mer du 24 septembre 2024",
+          "article": "KALIARTI000050700491",
+          "num": "105",
+          "extension": "2025-10-04"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "nuit",
+            "libelle": "Travail de nuit occasionnel (21 h à 6 h)",
+            "taux": 25,
+            "unite": "pourcent"
+          },
+          {
+            "type": "nuit",
+            "libelle": "Nuit occasionnelle demandée la veille ou le jour même",
+            "taux": 40,
+            "unite": "pourcent"
+          },
+          {
+            "type": "nuit",
+            "libelle": "Travailleur de nuit habituel",
+            "taux": 20,
+            "unite": "pourcent"
+          },
+          {
+            "type": "jour_ferie",
+            "libelle": "Jour férié travaillé (hors 1er mai), à défaut d'une demi-journée de repos",
+            "taux": 25,
+            "unite": "pourcent"
+          },
+          {
+            "type": "jour_ferie",
+            "libelle": "1er mai travaillé",
+            "taux": 100,
+            "unite": "pourcent"
+          }
+        ]
+      }
+    },
+    {
+      "id": "temps.boucherie.2025",
+      "theme": "temps_travail",
+      "effet": {
+        "debut": "2025-11-01",
+        "condition": "Convention étendue par arrêté du 29 septembre 2025 (JO du 4 octobre 2025), entrée en vigueur le 1er novembre 2025."
+      },
+      "champ": {
+        "activite": "Boucherie"
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-16",
+      "source": [
+        {
+          "texte": "KALITEXT000050700202",
+          "titre_texte": "Convention collective nationale de la boucherie, boucherie-charcuterie-traiteur, poissonnerie (détail et gros), écailler, traiteur de la mer du 24 septembre 2024",
+          "article": "KALIARTI000050700379",
+          "num": "51",
+          "extension": "2025-10-04"
+        },
+        {
+          "texte": "KALITEXT000050700202",
+          "titre_texte": "Convention collective nationale de la boucherie, boucherie-charcuterie-traiteur, poissonnerie (détail et gros), écailler, traiteur de la mer du 24 septembre 2024",
+          "article": "KALIARTI000050700441",
+          "num": "77",
+          "extension": "2025-10-04"
+        },
+        {
+          "texte": "KALITEXT000050700202",
+          "titre_texte": "Convention collective nationale de la boucherie, boucherie-charcuterie-traiteur, poissonnerie (détail et gros), écailler, traiteur de la mer du 24 septembre 2024",
+          "article": "KALIARTI000050700442",
+          "num": "78",
+          "extension": "2025-10-04"
+        },
+        {
+          "texte": "KALITEXT000050700202",
+          "titre_texte": "Convention collective nationale de la boucherie, boucherie-charcuterie-traiteur, poissonnerie (détail et gros), écailler, traiteur de la mer du 24 septembre 2024",
+          "article": "KALIARTI000050700443",
+          "num": "79",
+          "extension": "2025-10-04"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "duree_max",
+            "libelle": "Durées maximales",
+            "valeur": "10 h par jour ; 48 h par semaine ; 44 h en moyenne sur 12 semaines"
+          },
+          {
+            "type": "contingent_hs",
+            "libelle": "Contingent annuel d'heures supplémentaires",
+            "valeur": "270 heures"
+          },
+          {
+            "type": "autre",
+            "libelle": "Repos hebdomadaire",
+            "valeur": "Du dimanche 13 h au mardi matin plus une demi-journée, ou deux jours accolés ; au moins 3 demi-journées consécutives (35 h)"
+          },
+          {
+            "type": "autre",
+            "libelle": "« Semaine zéro »",
+            "valeur": "Heures de la 36e à la 44e compensables par une semaine de repos payée, prise dans les 3 mois suivant la 35e heure cumulée"
+          }
+        ]
+      }
+    },
+    {
+      "id": "temps.poissonnerie.2025",
+      "theme": "temps_travail",
+      "effet": {
+        "debut": "2025-11-01",
+        "condition": "Convention étendue par arrêté du 29 septembre 2025 (JO du 4 octobre 2025), entrée en vigueur le 1er novembre 2025."
+      },
+      "champ": {
+        "activite": "Poissonnerie"
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-16",
+      "source": [
+        {
+          "texte": "KALITEXT000050700202",
+          "titre_texte": "Convention collective nationale de la boucherie, boucherie-charcuterie-traiteur, poissonnerie (détail et gros), écailler, traiteur de la mer du 24 septembre 2024",
+          "article": "KALIARTI000050700379",
+          "num": "51",
+          "extension": "2025-10-04"
+        },
+        {
+          "texte": "KALITEXT000050700202",
+          "titre_texte": "Convention collective nationale de la boucherie, boucherie-charcuterie-traiteur, poissonnerie (détail et gros), écailler, traiteur de la mer du 24 septembre 2024",
+          "article": "KALIARTI000050700482",
+          "num": "100",
+          "extension": "2025-10-04"
+        },
+        {
+          "texte": "KALITEXT000050700202",
+          "titre_texte": "Convention collective nationale de la boucherie, boucherie-charcuterie-traiteur, poissonnerie (détail et gros), écailler, traiteur de la mer du 24 septembre 2024",
+          "article": "KALIARTI000050700483",
+          "num": "101",
+          "extension": "2025-10-04"
+        },
+        {
+          "texte": "KALITEXT000050700202",
+          "titre_texte": "Convention collective nationale de la boucherie, boucherie-charcuterie-traiteur, poissonnerie (détail et gros), écailler, traiteur de la mer du 24 septembre 2024",
+          "article": "KALIARTI000050700484",
+          "num": "102",
+          "extension": "2025-10-04"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "duree_max",
+            "libelle": "Durées maximales",
+            "valeur": "10 h par jour ; 48 h par semaine ; 44 h en moyenne sur 12 semaines"
+          },
+          {
+            "type": "contingent_hs",
+            "libelle": "Contingent annuel d'heures supplémentaires",
+            "valeur": "360 heures ; 180 heures pour les cadres en forfait hebdomadaire ou mensuel"
+          },
+          {
+            "type": "autre",
+            "libelle": "Repos hebdomadaire",
+            "valeur": "24 h + 11 h ; porté à un jour et demi en cas de travail le dimanche"
+          },
+          {
+            "type": "autre",
+            "libelle": "Aménagement annuel",
+            "valeur": "Possible sur 12 mois à défaut d'accord d'entreprise (1 607 heures)"
+          }
+        ]
+      }
+    },
+    {
+      "id": "nuit.poissonnerie.2025",
+      "theme": "nuit",
+      "effet": {
+        "debut": "2025-11-01",
+        "condition": "Convention étendue par arrêté du 29 septembre 2025 (JO du 4 octobre 2025), entrée en vigueur le 1er novembre 2025."
+      },
+      "champ": {
+        "activite": "Poissonnerie"
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-16",
+      "source": [
+        {
+          "texte": "KALITEXT000050700202",
+          "titre_texte": "Convention collective nationale de la boucherie, boucherie-charcuterie-traiteur, poissonnerie (détail et gros), écailler, traiteur de la mer du 24 septembre 2024",
+          "article": "KALIARTI000050700486",
+          "num": "103",
+          "extension": "2025-10-04"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "plage",
+            "libelle": "Plage de nuit",
+            "valeur": "21 h à 6 h"
+          },
+          {
+            "type": "travailleur_nuit",
+            "libelle": "Travailleur de nuit habituel",
+            "valeur": "2 fois par semaine au moins 3 h de nuit, ou 220 h de nuit par an"
+          },
+          {
+            "type": "contrepartie_repos",
+            "libelle": "Repos compensateur",
+            "valeur": "1 jour pour 220 h de nuit par an, puis 1 à 6 jours selon les heures (220 à 1 841 h et plus)"
+          },
+          {
+            "type": "duree_max",
+            "libelle": "Durées maximales",
+            "valeur": "8 h par jour ; 42 h par semaine en moyenne sur 12 semaines"
+          },
+          {
+            "type": "pause",
+            "libelle": "Pause",
+            "valeur": "20 minutes payées dès 6 h de travail dont 4 h de nuit"
+          }
+        ]
+      }
+    },
+    {
+      "id": "nuit.boucherie.2025",
+      "theme": "nuit",
+      "effet": {
+        "debut": "2025-11-01",
+        "condition": "Convention étendue par arrêté du 29 septembre 2025 (JO du 4 octobre 2025), entrée en vigueur le 1er novembre 2025."
+      },
+      "champ": {
+        "activite": "Boucherie"
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-16",
+      "source": [
+        {
+          "texte": "KALITEXT000050700202",
+          "titre_texte": "Convention collective nationale de la boucherie, boucherie-charcuterie-traiteur, poissonnerie (détail et gros), écailler, traiteur de la mer du 24 septembre 2024",
+          "article": "KALIARTI000050700451",
+          "num": "81",
+          "extension": "2025-10-04"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "plage",
+            "libelle": "Travail de nuit occasionnel",
+            "valeur": "21 h à 6 h ; prime de 25 % du taux horaire, hors salariés de nuit habituels (gardiens, veilleurs)"
+          }
+        ]
+      }
+    },
+    {
+      "id": "absences.2025",
+      "theme": "absences",
+      "effet": {
+        "debut": "2025-11-01",
+        "condition": "Convention étendue par arrêté du 29 septembre 2025 (JO du 4 octobre 2025), entrée en vigueur le 1er novembre 2025."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-16",
+      "source": [
+        {
+          "texte": "KALITEXT000050700202",
+          "titre_texte": "Convention collective nationale de la boucherie, boucherie-charcuterie-traiteur, poissonnerie (détail et gros), écailler, traiteur de la mer du 24 septembre 2024",
+          "article": "KALIARTI000050700385",
+          "num": "55",
+          "extension": "2025-10-04"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "evenement": "mariage_pacs",
+            "libelle": "Mariage ou PACS",
+            "jours": 4,
+            "unite": "ouvrables",
+            "condition": "Une semaine calendaire après 6 mois d'ancienneté, sur justificatif 10 jours à l'avance"
+          },
+          {
+            "evenement": "mariage_enfant",
+            "libelle": "Mariage ou PACS d'un enfant",
+            "jours": 2,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "naissance",
+            "libelle": "Naissance",
+            "jours": 3,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "adoption",
+            "libelle": "Arrivée d'un enfant en vue d'adoption",
+            "jours": 3,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_enfant",
+            "libelle": "Décès d'un enfant",
+            "jours": 12,
+            "unite": "ouvrables",
+            "condition": "14 jours si l'enfant a moins de 25 ans ou était lui-même parent ; plus 8 jours de congé de deuil (moins de 25 ans)"
+          },
+          {
+            "evenement": "deces_conjoint",
+            "libelle": "Décès du conjoint, concubin, partenaire de PACS",
+            "jours": 3,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_parent",
+            "libelle": "Décès du père ou de la mère",
+            "jours": 3,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_beau_parent",
+            "libelle": "Décès du beau-père ou de la belle-mère",
+            "jours": 3,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_frere_soeur",
+            "libelle": "Décès d'un frère ou d'une sœur",
+            "jours": 3,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_autre",
+            "libelle": "Décès d'un beau-frère ou d'une belle-sœur",
+            "jours": 1,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_grand_parent",
+            "libelle": "Décès d'un grand-parent",
+            "jours": 1,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "handicap_enfant",
+            "libelle": "Handicap, pathologie chronique ou cancer d'un enfant",
+            "jours": 5,
+            "unite": "ouvrables"
+          }
+        ]
+      },
+      "notes": [
+        "Sans perte de salaire ; assimilés à du travail effectif pour les congés payés et l'ancienneté."
+      ]
+    },
+    {
+      "id": "feries.boucherie.2025",
+      "theme": "feries",
+      "effet": {
+        "debut": "2025-11-01",
+        "condition": "Convention étendue par arrêté du 29 septembre 2025 (JO du 4 octobre 2025), entrée en vigueur le 1er novembre 2025."
+      },
+      "champ": {
+        "activite": "Boucherie"
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-16",
+      "source": [
+        {
+          "texte": "KALITEXT000050700202",
+          "titre_texte": "Convention collective nationale de la boucherie, boucherie-charcuterie-traiteur, poissonnerie (détail et gros), écailler, traiteur de la mer du 24 septembre 2024",
+          "article": "KALIARTI000050700452",
+          "num": "82",
+          "extension": "2025-10-04"
+        },
+        {
+          "texte": "KALITEXT000050700202",
+          "titre_texte": "Convention collective nationale de la boucherie, boucherie-charcuterie-traiteur, poissonnerie (détail et gros), écailler, traiteur de la mer du 24 septembre 2024",
+          "article": "KALIARTI000050700454",
+          "num": "83",
+          "extension": "2025-10-04"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "maintien_salaire",
+            "libelle": "Jours fériés chômés",
+            "valeur": "Aucune perte de salaire, quelle que soit l'ancienneté"
+          },
+          {
+            "type": "travaille",
+            "libelle": "Jour férié travaillé (hors 1er mai)",
+            "valeur": "Repos de même durée dans la quinzaine, ou indemnité égale au salaire de la journée en plus"
+          },
+          {
+            "type": "travaille",
+            "libelle": "1er mai travaillé",
+            "valeur": "Indemnité égale au salaire de base en plus"
+          }
+        ]
+      }
+    },
+    {
+      "id": "feries.poissonnerie.2025",
+      "theme": "feries",
+      "effet": {
+        "debut": "2025-11-01",
+        "condition": "Convention étendue par arrêté du 29 septembre 2025 (JO du 4 octobre 2025), entrée en vigueur le 1er novembre 2025."
+      },
+      "champ": {
+        "activite": "Poissonnerie"
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-16",
+      "source": [
+        {
+          "texte": "KALITEXT000050700202",
+          "titre_texte": "Convention collective nationale de la boucherie, boucherie-charcuterie-traiteur, poissonnerie (détail et gros), écailler, traiteur de la mer du 24 septembre 2024",
+          "article": "KALIARTI000050700489",
+          "num": "104",
+          "extension": "2025-10-04"
+        },
+        {
+          "texte": "KALITEXT000050700202",
+          "titre_texte": "Convention collective nationale de la boucherie, boucherie-charcuterie-traiteur, poissonnerie (détail et gros), écailler, traiteur de la mer du 24 septembre 2024",
+          "article": "KALIARTI000050700491",
+          "num": "105",
+          "extension": "2025-10-04"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "maintien_salaire",
+            "libelle": "Jours fériés chômés",
+            "valeur": "Aucune perte de salaire"
+          },
+          {
+            "type": "travaille",
+            "libelle": "Jour férié travaillé (hors 1er mai)",
+            "valeur": "Demi-journée de repos, à défaut majoration de 25 %"
+          },
+          {
+            "type": "travaille",
+            "libelle": "1er mai travaillé",
+            "valeur": "Indemnité égale au salaire journalier en plus"
+          }
+        ]
+      }
+    },
+    {
+      "id": "conges.2025",
+      "theme": "conges",
+      "effet": {
+        "debut": "2025-11-01",
+        "condition": "Convention étendue par arrêté du 29 septembre 2025 (JO du 4 octobre 2025), entrée en vigueur le 1er novembre 2025."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-16",
+      "source": [
+        {
+          "texte": "KALITEXT000050700202",
+          "titre_texte": "Convention collective nationale de la boucherie, boucherie-charcuterie-traiteur, poissonnerie (détail et gros), écailler, traiteur de la mer du 24 septembre 2024",
+          "article": "KALIARTI000050700381",
+          "num": "53",
+          "extension": "2025-10-04"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "fractionnement",
+            "libelle": "Fractionnement du congé principal",
+            "jours": 2,
+            "unite": "ouvrables",
+            "condition": "1 jour pour 3 à 5 jours pris après le 31 octobre, 2 jours pour 6 jours et plus"
+          },
+          {
+            "type": "autre",
+            "libelle": "Complément de congé non payé",
+            "condition": "Après 6 mois de présence, sur demande, jusqu'à la durée d'un an de présence"
+          }
+        ]
+      },
+      "notes": [
+        "Congé payé légal de 2,5 jours ouvrables par mois ; arrondi au nombre entier supérieur."
+      ]
+    },
+    {
+      "id": "anciennete-absences",
+      "theme": "anciennete_absences",
+      "effet": {
+        "debut": "2025-11-01",
+        "condition": "Convention étendue par arrêté du 29 septembre 2025 (JO du 4 octobre 2025), entrée en vigueur le 1er novembre 2025."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-16",
+      "source": [
+        {
+          "texte": "KALITEXT000050700202",
+          "titre_texte": "Convention collective nationale de la boucherie, boucherie-charcuterie-traiteur, poissonnerie (détail et gros), écailler, traiteur de la mer du 24 septembre 2024",
+          "article": "KALIARTI000050700298",
+          "num": "18",
+          "extension": "2025-10-04"
+        },
+        {
+          "texte": "KALITEXT000050700202",
+          "titre_texte": "Convention collective nationale de la boucherie, boucherie-charcuterie-traiteur, poissonnerie (détail et gros), écailler, traiteur de la mer du 24 septembre 2024",
+          "article": "KALIARTI000050700385",
+          "num": "55",
+          "extension": "2025-10-04"
+        }
+      ],
+      "parametres": {
+        "pour": [
+          "tous"
+        ],
+        "lignes": [
+          {
+            "absence": "conge_parental_temps_plein",
+            "prise_en_compte": "limitee",
+            "mode": "excedent",
+            "limite_jours": 365,
+            "reste": "moitie",
+            "article": "18",
+            "condition": "La première année est comptée en entier, dans la limite de 3 congés parentaux ; le reste pour moitié (loi)"
+          },
+          {
+            "absence": "absences_autorisees",
+            "libelle": "Congés pour événements familiaux",
+            "prise_en_compte": "totale",
+            "article": "55"
+          }
+        ]
+      },
+      "notes": [
+        "Les autres absences suivent le Code du travail : la convention ne compte pas la maladie dans l'ancienneté."
+      ]
+    }
+  ],
+  "sans_disposition": {
+    "avantages": "Pas d'avantage en nature conventionnel relevé (repas, logement)."
+  },
+  "notes": [
+    "Convention issue de la fusion des branches boucherie (IDCC 0992) et poissonnerie (IDCC 1504), applicable depuis le 1er novembre 2025.",
+    "Boucherie : niveaux I à IV ouvriers et employés, V et VI agents de maîtrise (intégrables aux cadres pour la prévoyance, art. 87.3), VII cadres. Poissonnerie : niveau I employés et ouvriers (130 à 195), II agents de maîtrise (200 à 250), III cadres (300 à 450).",
+    "Le texte vise « ouvriers et employés » sans les distinguer : les niveaux sont classés « employés »."
+  ]
+}
