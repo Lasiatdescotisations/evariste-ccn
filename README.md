@@ -1,6 +1,6 @@
 # Évariste CCN
 
-**La convention collective exécutable et libre** : une base ouverte, versionnée et sourcée article par article des règles conventionnelles utiles à la paie.
+**La convention collective exécutable & libre** : une base ouverte, versionnée et sourcée article par article des règles conventionnelles utiles à la paie.
 
 Page de consultation : https://lasiatdescotisations.github.io/evariste-ccn/
 

@@ -137,7 +137,7 @@ ul.syn li.m-warn{list-style:none;margin-left:-1.1rem;padding:4px 10px;border-lef
 :root[data-da=o] .tag.relu{background:#b8f5d0;color:#0b0b0b;border:0}
 :root[data-da=o] .par label{border-radius:8px}
 /* Menu « Carnets 3D » (option des Paramètres) */
-.brand{display:flex;align-items:center;gap:14px}.logo{width:clamp(38px,5vw,54px);height:auto;flex:none}
+.brand{display:flex;align-items:center;gap:14px}.vtit{align-self:flex-end;margin:0 0 .55em -4px;font-size:13px;font-weight:400;opacity:.65;white-space:nowrap;font-variant-numeric:tabular-nums}.logo{width:clamp(38px,5vw,54px);height:auto;flex:none}
 :root{--lg-bg:#c0281c;--lg-fg:#fff}:root[data-da=a]{--lg-bg:#7d1d2c}:root[data-da=b]{--lg-bg:#fff;--lg-fg:#123f73}:root[data-da=o]{--lg-bg:#0b0b0b;--lg-fg:#b8f5d0}
 #sous{overflow:hidden;max-width:min(100%,92ch)!important}
 .c3d{display:flex;flex-wrap:wrap;gap:20px;margin-top:4px;--fc:var(--fn);--brad:1px 3px 3px 1px;--ci:#fff}
@@ -178,7 +178,7 @@ ul.syn li.m-warn{list-style:none;margin-left:-1.1rem;padding:4px 10px;border-lef
 </head>
 <body>
 <header class="top">
-<div class="brand"><svg class="logo" viewBox="0 0 64 64" aria-hidden="true"><path d="M8 6h40a8 8 0 0 1 8 8v36a8 8 0 0 1-8 8H8z" fill="var(--lg-bg)"/><rect x="8" y="6" width="6" height="52" fill="#000" opacity=".25"/><rect x="45" y="6" width="3" height="52" fill="var(--lg-fg)" opacity=".45"/><path d="M38.5 21.5C34.5 17.5 21.5 17.5 21.5 25C21.5 30 26.5 31.5 30.5 31.5M30.5 31.5C25.5 31.5 19.5 33 19.5 39C19.5 46.5 33.5 47 39.5 42" fill="none" stroke="var(--lg-fg)" stroke-width="5.5" stroke-linecap="round"/></svg><h1 id="titre">Conventions collectives exécutables</h1></div>
+<div class="brand"><svg class="logo" viewBox="0 0 64 64" aria-hidden="true"><path d="M8 6h40a8 8 0 0 1 8 8v36a8 8 0 0 1-8 8H8z" fill="var(--lg-bg)"/><rect x="8" y="6" width="6" height="52" fill="#000" opacity=".25"/><rect x="45" y="6" width="3" height="52" fill="var(--lg-fg)" opacity=".45"/><path d="M38.5 21.5C34.5 17.5 21.5 17.5 21.5 25C21.5 30 26.5 31.5 30.5 31.5M30.5 31.5C25.5 31.5 19.5 33 19.5 39C19.5 46.5 33.5 47 39.5 42" fill="none" stroke="var(--lg-fg)" stroke-width="5.5" stroke-linecap="round"/></svg><h1 id="titre">Conventions collectives exécutables</h1><span class="vtit" id="vtit" hidden></span></div>
 <p id="sig" class="sig" hidden></p>
 <p id="sous">Règles conventionnelles sourcées article par article, avec leurs périodes d'effet.</p>
 <button id="favb" class="favb" type="button" aria-pressed="false" hidden>☆ Ajouter à mes favoris</button>
@@ -202,7 +202,7 @@ const SM=/*SMIC*/null;
 const CT=/*CT*/null;
 const SITE=/*SITE*/null;
 const VER=/*VER*/null;
-if(VER){const v=document.getElementById("ver");v.hidden=false;const c=`<code>${VER.commit}</code>`;v.innerHTML=`Version ${VER.num} du ${VER.date.split("-").reverse().join("/")} · `+(SITE?`<a href="https://github.com/${SITE.depot}/commit/${VER.commit}" target="_blank" rel="noopener">${c}</a>`:c)}
+if(VER){const vt=document.getElementById("vtit");vt.hidden=false;vt.textContent="v"+VER.num;vt.title=`Version ${VER.num} du ${VER.date.split("-").reverse().join("/")} · ${VER.commit}`;const v=document.getElementById("ver");v.hidden=false;const c=`<code>${VER.commit}</code>`;v.innerHTML=`Version ${VER.num} du ${VER.date.split("-").reverse().join("/")} · `+(SITE?`<a href="https://github.com/${SITE.depot}/commit/${VER.commit}" target="_blank" rel="noopener">${c}</a>`:c)}
 const GH=SITE?"https://github.com/"+SITE.depot:null;
 if(SITE){document.title=SITE.titre+" · "+SITE.sous_titre;document.getElementById("titre").textContent=SITE.titre;const g=document.getElementById("sig");g.textContent=SITE.sous_titre;g.hidden=false;const f=document.getElementById("pied");f.hidden=false;f.innerHTML=`${SITE.titre} est une base ouverte et sourcée : chaque règle renvoie à son article sur Légifrance. Données sous ${SITE.licence_donnees}, code sous ${SITE.licence_code}. <a href="${GH}" target="_blank" rel="noopener">Code et données sur GitHub</a> · <a href="${GH}/blob/${SITE.branche}/CONTRIBUTING.md" target="_blank" rel="noopener">Contribuer</a> · <a href="${GH}/issues/new" target="_blank" rel="noopener">Signaler une erreur</a>. Ne remplace pas la lecture du texte officiel.`}
 function ghLiens(c,r){if(!GH)return "";const f=`ccn/${c.idcc}.json`,b=SITE.branche;const t=encodeURIComponent(`IDCC ${c.idcc} · ${r?r.id:"convention"} : `),bd=encodeURIComponent(`Convention : ${c.titre} (IDCC ${c.idcc})\nRègle : ${r?r.id+" ("+r.theme+")":"—"}\nFichier : ${f}${r?._l?"#L"+r._l:""}\n\nCe qui est faux ou manquant :\n\nSource (article, lien Légifrance) :\n`);
