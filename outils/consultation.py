@@ -26,11 +26,19 @@ if "--site" in sys.argv:
     out = sys.argv[i + 2] if len(sys.argv) > i + 2 else os.path.join(R, "site", "index.html")
 else:
     out = os.path.join(R, "consultation.html")
+import subprocess
+def git(*a):
+    try: return subprocess.run(["git", "-C", R, *a], capture_output=True, text=True, check=True).stdout.strip()
+    except Exception: return ""
+ver = None
+if git("rev-list", "--count", "HEAD"):
+    h, d = (git("log", "-1", "--format=%h %cs") + " ").split(" ")[:2]
+    ver = {"num": "1." + git("rev-list", "--count", "HEAD"), "commit": h, "date": d}
 blob = json.dumps(data, ensure_ascii=False).replace("</", "<\\/")
 lire = lambda *p: json.dumps(json.load(open(os.path.join(R, *p), encoding="utf-8")), ensure_ascii=False)
 html = (open(os.path.join(R, "outils", "consultation.tpl.html"), encoding="utf-8").read()
         .replace("/*DATA*/[]", blob).replace("/*CT*/null", lire("reference", "code-travail.json"))
-        .replace("/*SMIC*/null", lire("reference", "smic.json")).replace("/*SITE*/null", json.dumps(site, ensure_ascii=False)))
+        .replace("/*SMIC*/null", lire("reference", "smic.json")).replace("/*SITE*/null", json.dumps(site, ensure_ascii=False)).replace("/*VER*/null", json.dumps(ver)))
 if site:
     html = re.sub(r"<title>.*?</title>", "<title>Évariste CCN · Convention collective exécutable</title>", html, count=1)
 os.makedirs(os.path.dirname(out), exist_ok=True)
