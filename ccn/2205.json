@@ -1,0 +1,850 @@
+{
+  "idcc": "2205",
+  "titre": "Convention collective nationale du notariat du 8 juin 2001 actualisée par l'accord du 16 décembre 2021",
+  "titre_court": "Notariat",
+  "mots_cles": [
+    "notaire",
+    "notariat",
+    "office notarial",
+    "étude notariale",
+    "clerc",
+    "clerc de notaire",
+    "notaire salarié",
+    "notaire assistant",
+    "formaliste",
+    "négociateur immobilier"
+  ],
+  "kali": {
+    "cont": "KALICONT000005635092",
+    "piste": "2026-12-17"
+  },
+  "classifications": [
+    {
+      "id": "cl-2022",
+      "libelle": "Niveaux E, T1 à T3, C1 à C4 (art. 15)",
+      "source": {
+        "texte": "KALITEXT000045808138",
+        "titre_texte": "Convention collective nationale du notariat du 8 juin 2001 actualisée par l'accord du 16 décembre 2021",
+        "article": "KALIARTI000051226033",
+        "num": "15"
+      },
+      "niveaux": [
+        {
+          "id": "E",
+          "libelle": "Niveau E, coefficient 120",
+          "categorie": "employe",
+          "position": "E",
+          "coefficient": 120,
+          "alias_dsn": [
+            "\\bE\\b",
+            "\\bcoef\\w*\\.?\\s*120\\b",
+            "^\\s*120\\s*$"
+          ]
+        },
+        {
+          "id": "T1",
+          "libelle": "Niveau T1, coefficient 132",
+          "categorie": "technicien",
+          "position": "T1",
+          "coefficient": 132,
+          "alias_dsn": [
+            "\\bT1\\b",
+            "\\bcoef\\w*\\.?\\s*132\\b",
+            "^\\s*132\\s*$"
+          ]
+        },
+        {
+          "id": "T2",
+          "libelle": "Niveau T2, coefficient 146",
+          "categorie": "technicien",
+          "position": "T2",
+          "coefficient": 146,
+          "alias_dsn": [
+            "\\bT2\\b",
+            "\\bcoef\\w*\\.?\\s*146\\b",
+            "^\\s*146\\s*$"
+          ]
+        },
+        {
+          "id": "T3",
+          "libelle": "Niveau T3, coefficient 195",
+          "categorie": "technicien",
+          "position": "T3",
+          "coefficient": 195,
+          "alias_dsn": [
+            "\\bT3\\b",
+            "\\bcoef\\w*\\.?\\s*195\\b",
+            "^\\s*195\\s*$"
+          ]
+        },
+        {
+          "id": "C1",
+          "libelle": "Niveau C1, coefficient 220",
+          "categorie": "cadre",
+          "position": "C1",
+          "coefficient": 220,
+          "alias_dsn": [
+            "\\bC1\\b",
+            "\\bcoef\\w*\\.?\\s*220\\b",
+            "^\\s*220\\s*$"
+          ]
+        },
+        {
+          "id": "C2",
+          "libelle": "Niveau C2, coefficient 270",
+          "categorie": "cadre",
+          "position": "C2",
+          "coefficient": 270,
+          "alias_dsn": [
+            "\\bC2\\b",
+            "\\bcoef\\w*\\.?\\s*270\\b",
+            "^\\s*270\\s*$"
+          ]
+        },
+        {
+          "id": "C3",
+          "libelle": "Niveau C3, coefficient 340",
+          "categorie": "cadre",
+          "position": "C3",
+          "coefficient": 340,
+          "alias_dsn": [
+            "\\bC3\\b",
+            "\\bcoef\\w*\\.?\\s*340\\b",
+            "^\\s*340\\s*$"
+          ]
+        },
+        {
+          "id": "C4",
+          "libelle": "Niveau C4, coefficient 380",
+          "categorie": "cadre",
+          "position": "C4",
+          "coefficient": 380,
+          "alias_dsn": [
+            "\\bC4\\b",
+            "\\bcoef\\w*\\.?\\s*380\\b",
+            "^\\s*380\\s*$"
+          ]
+        }
+      ]
+    }
+  ],
+  "regles": [
+    {
+      "id": "minima.2025-10",
+      "theme": "minima",
+      "effet": {
+        "debut": "2025-10-01",
+        "fin": "2026-02-28",
+        "condition": "Avenant n° 62 : valeur du point 15,84 € au 1er octobre 2025 (non étendu)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-17",
+      "source": [
+        {
+          "texte": "KALITEXT000053366103",
+          "titre_texte": "Avenant n° 62 du 16 octobre 2025 relatif aux salaires",
+          "article": "KALIARTI000053366107",
+          "num": "2"
+        }
+      ],
+      "parametres": {
+        "unite": "mensuel",
+        "base_horaire_mensuelle": 151.67,
+        "valeurs": [
+          {
+            "niveau": "E",
+            "montant": 1901.0
+          },
+          {
+            "niveau": "T1",
+            "montant": 2091.0
+          },
+          {
+            "niveau": "T2",
+            "montant": 2313.0
+          },
+          {
+            "niveau": "T3",
+            "montant": 3089.0
+          },
+          {
+            "niveau": "C1",
+            "montant": 3485.0
+          },
+          {
+            "niveau": "C2",
+            "montant": 4277.0
+          },
+          {
+            "niveau": "C3",
+            "montant": 5386.0
+          },
+          {
+            "niveau": "C4",
+            "montant": 6020.0
+          }
+        ]
+      },
+      "notes": [
+        "Salaire = coefficient × valeur du point (art. 14.5) ; minima arrondis à l'euro supérieur.",
+        "Le coefficient de base est fixé d'un commun accord, au moins égal au coefficient plancher du niveau.",
+        "Reconnaissance du savoir-faire : +10 points après les 3 premières années dans le notariat (entrée depuis le 1er février 2008, art. 15.2).",
+        "Cadres en forfait jours : minima majorés d'au moins 20 % (art. 14.8).",
+        "Texte non étendu selon Légifrance : il lie les offices dont l'employeur relève de l'organisation signataire ; il est appliqué en pratique dans toute la profession (à confirmer pour un office isolé)."
+      ]
+    },
+    {
+      "id": "minima.2026-03",
+      "theme": "minima",
+      "effet": {
+        "debut": "2026-03-01",
+        "condition": "Avenant n° 65 : valeur du point 16,06 € au 1er mars 2026 (non étendu)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-17",
+      "source": [
+        {
+          "texte": "KALITEXT000054177364",
+          "titre_texte": "Avenant n° 65 du 19 février 2026 relatif à la valeur du point et aux minima mensuels",
+          "article": "KALIARTI000054177367",
+          "num": "1er"
+        },
+        {
+          "texte": "KALITEXT000054177364",
+          "titre_texte": "Avenant n° 65 du 19 février 2026 relatif à la valeur du point et aux minima mensuels",
+          "article": "KALIARTI000054177368",
+          "num": "2"
+        }
+      ],
+      "parametres": {
+        "unite": "mensuel",
+        "base_horaire_mensuelle": 151.67,
+        "valeurs": [
+          {
+            "niveau": "E",
+            "montant": 1928.0
+          },
+          {
+            "niveau": "T1",
+            "montant": 2120.0
+          },
+          {
+            "niveau": "T2",
+            "montant": 2345.0
+          },
+          {
+            "niveau": "T3",
+            "montant": 3132.0
+          },
+          {
+            "niveau": "C1",
+            "montant": 3534.0
+          },
+          {
+            "niveau": "C2",
+            "montant": 4337.0
+          },
+          {
+            "niveau": "C3",
+            "montant": 5461.0
+          },
+          {
+            "niveau": "C4",
+            "montant": 6103.0
+          }
+        ]
+      },
+      "notes": [
+        "Salaire = coefficient × valeur du point (art. 14.5) ; minima arrondis à l'euro supérieur.",
+        "Le coefficient de base est fixé d'un commun accord, au moins égal au coefficient plancher du niveau.",
+        "Reconnaissance du savoir-faire : +10 points après les 3 premières années dans le notariat (entrée depuis le 1er février 2008, art. 15.2).",
+        "Cadres en forfait jours : minima majorés d'au moins 20 % (art. 14.8).",
+        "Texte non étendu selon Légifrance : il lie les offices dont l'employeur relève de l'organisation signataire ; il est appliqué en pratique dans toute la profession (à confirmer pour un office isolé)."
+      ]
+    },
+    {
+      "id": "essai.2022",
+      "theme": "periode_essai",
+      "effet": {
+        "debut": "2022-01-01",
+        "condition": "Article 6 en vigueur étendu."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-17",
+      "source": [
+        {
+          "texte": "KALITEXT000045808138",
+          "titre_texte": "Convention collective nationale du notariat du 8 juin 2001 actualisée par l'accord du 16 décembre 2021",
+          "article": "KALIARTI000048503980",
+          "num": "6"
+        }
+      ],
+      "parametres": {
+        "conclu_le": "2021-12-16",
+        "lignes": [
+          {
+            "categories": [
+              "employe"
+            ],
+            "duree": 2,
+            "unite": "mois",
+            "renouvellement": 0
+          },
+          {
+            "categories": [
+              "technicien"
+            ],
+            "duree": 3,
+            "unite": "mois",
+            "renouvellement": 0
+          },
+          {
+            "categories": [
+              "cadre"
+            ],
+            "duree": 4,
+            "unite": "mois",
+            "renouvellement": 2,
+            "condition": "Renouvellement une fois, 2 mois au plus, par écrit avec l'accord exprès du salarié"
+          }
+        ]
+      },
+      "notes": [
+        "Pas de renouvellement pour les employés et les techniciens.",
+        "Maladie ou accident non professionnel : l'essai est suspendu.",
+        "Pas d'essai en cas de changement de catégorie dans le même office."
+      ]
+    },
+    {
+      "id": "preavis.2022",
+      "theme": "preavis",
+      "effet": {
+        "debut": "2022-01-01",
+        "condition": "Accord d'actualisation du 16 décembre 2021, en vigueur le 1er janvier 2022 (non étendu selon Légifrance)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-17",
+      "source": [
+        {
+          "texte": "KALITEXT000045808138",
+          "titre_texte": "Convention collective nationale du notariat du 8 juin 2001 actualisée par l'accord du 16 décembre 2021",
+          "article": "KALIARTI000045808183",
+          "num": "11"
+        },
+        {
+          "texte": "KALITEXT000045808138",
+          "titre_texte": "Convention collective nationale du notariat du 8 juin 2001 actualisée par l'accord du 16 décembre 2021",
+          "article": "KALIARTI000049743099",
+          "num": "12.3"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "motif": "demission",
+            "categories": [
+              "employe",
+              "technicien",
+              "cadre"
+            ],
+            "duree": 1,
+            "unite": "mois"
+          },
+          {
+            "motif": "demission",
+            "categories": [
+              "cadre"
+            ],
+            "anciennete_min_annees": 2,
+            "duree": 2,
+            "unite": "mois"
+          },
+          {
+            "motif": "demission",
+            "categories": [
+              "technicien"
+            ],
+            "anciennete_min_annees": 10,
+            "duree": 2,
+            "unite": "mois"
+          },
+          {
+            "motif": "demission",
+            "categories": [
+              "cadre"
+            ],
+            "anciennete_min_annees": 10,
+            "duree": 3,
+            "unite": "mois"
+          },
+          {
+            "motif": "licenciement",
+            "categories": [
+              "employe",
+              "technicien",
+              "cadre"
+            ],
+            "duree": 1,
+            "unite": "mois"
+          },
+          {
+            "motif": "licenciement",
+            "categories": [
+              "employe",
+              "technicien",
+              "cadre"
+            ],
+            "anciennete_min_annees": 2,
+            "duree": 3,
+            "unite": "mois"
+          }
+        ]
+      },
+      "notes": [
+        "Licenciement dans les 6 mois avant ou après un changement de titulaire de l'office : préavis augmenté de 50 % (art. 12.3).",
+        "Recherche d'emploi pendant le préavis de licenciement : 2 heures par jour.",
+        "Départ volontaire à la retraite (art. 13.1) : ½ mois après 10 ans, 1 mois après 15 ans, 2 mois après 20 ans, 3 mois après 30 ans.",
+        "Texte non étendu selon Légifrance : il lie les offices dont l'employeur relève de l'organisation signataire ; il est appliqué en pratique dans toute la profession (à confirmer pour un office isolé)."
+      ]
+    },
+    {
+      "id": "maladie.2022",
+      "theme": "maladie",
+      "effet": {
+        "debut": "2022-01-01",
+        "condition": "Accord d'actualisation du 16 décembre 2021, en vigueur le 1er janvier 2022 (non étendu selon Légifrance)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-17",
+      "source": [
+        {
+          "texte": "KALITEXT000045808138",
+          "titre_texte": "Convention collective nationale du notariat du 8 juin 2001 actualisée par l'accord du 16 décembre 2021",
+          "article": "KALIARTI000045808200",
+          "num": "20"
+        }
+      ],
+      "parametres": {
+        "deduction_ij": "brutes",
+        "assiette": "brut",
+        "plafond_net": false,
+        "salaire_reference": "Salaire brut (fixe convenu + variable échue du mois) ; l'employeur est subrogé dans les IJ",
+        "decompte": "12 mois à compter du premier arrêt ; nouvelle période après 2 mois et 12 jours ouvrables de reprise",
+        "anciennete_min_mois": 6,
+        "paliers": [
+          {
+            "anciennete_min_annees": 0.5,
+            "periodes": [
+              {
+                "jours": 182,
+                "taux": 100
+              }
+            ]
+          }
+        ],
+        "citations": [
+          {
+            "sujet": "assiette",
+            "extrait": "reçoit de son employeur une somme équivalente à son salaire brut",
+            "num": "20.1",
+            "article": "KALIARTI000045808200"
+          },
+          {
+            "sujet": "decompte",
+            "extrait": "6 mois consécutifs ou non au cours des 12 mois qui suivent la date de départ du premier arrêt de travail",
+            "num": "20.1",
+            "article": "KALIARTI000045808200"
+          }
+        ],
+        "origine": "non_professionnelle",
+        "carence_jours": 4
+      },
+      "notes": [
+        "Carence de 4 jours calendaires seulement pour les arrêts de moins de 21 jours à partir du 2e arrêt dans l'année (pas de carence au 1er arrêt, ni pour une affection de longue durée).",
+        "100 % du brut pendant 6 mois (lus ici 182 jours) sur 12 mois, si le salarié a droit aux IJ ; sinon 50 % du brut pendant 30 jours.",
+        "Salarié de moins de 6 mois : prestations des organismes seulement.",
+        "Maternité et adoption : salaire brut pendant le congé légal, sous réserve des IJ (art. 23).",
+        "Texte non étendu selon Légifrance : il lie les offices dont l'employeur relève de l'organisation signataire ; il est appliqué en pratique dans toute la profession (à confirmer pour un office isolé)."
+      ]
+    },
+    {
+      "id": "maladie.at.2022",
+      "theme": "maladie",
+      "effet": {
+        "debut": "2022-01-01",
+        "condition": "Accord d'actualisation du 16 décembre 2021, en vigueur le 1er janvier 2022 (non étendu selon Légifrance)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-17",
+      "source": [
+        {
+          "texte": "KALITEXT000045808138",
+          "titre_texte": "Convention collective nationale du notariat du 8 juin 2001 actualisée par l'accord du 16 décembre 2021",
+          "article": "KALIARTI000045808200",
+          "num": "20"
+        }
+      ],
+      "parametres": {
+        "deduction_ij": "brutes",
+        "assiette": "brut",
+        "plafond_net": false,
+        "salaire_reference": "Salaire brut (fixe convenu + variable échue du mois) ; l'employeur est subrogé dans les IJ",
+        "decompte": "12 mois à compter du premier arrêt ; nouvelle période après 2 mois et 12 jours ouvrables de reprise",
+        "anciennete_min_mois": 6,
+        "paliers": [
+          {
+            "anciennete_min_annees": 0.5,
+            "periodes": [
+              {
+                "jours": 182,
+                "taux": 100
+              }
+            ]
+          }
+        ],
+        "citations": [
+          {
+            "sujet": "assiette",
+            "extrait": "reçoit de son employeur une somme équivalente à son salaire brut",
+            "num": "20.1",
+            "article": "KALIARTI000045808200"
+          },
+          {
+            "sujet": "decompte",
+            "extrait": "6 mois consécutifs ou non au cours des 12 mois qui suivent la date de départ du premier arrêt de travail",
+            "num": "20.1",
+            "article": "KALIARTI000045808200"
+          }
+        ],
+        "origine": "professionnelle",
+        "carence_jours": 0
+      },
+      "notes": [
+        "Accident du travail : mêmes règles, sans carence."
+      ]
+    },
+    {
+      "id": "majorations.2022",
+      "theme": "majorations",
+      "effet": {
+        "debut": "2022-01-01",
+        "condition": "Accord d'actualisation du 16 décembre 2021, en vigueur le 1er janvier 2022 (non étendu selon Légifrance)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-17",
+      "source": [
+        {
+          "texte": "KALITEXT000045808138",
+          "titre_texte": "Convention collective nationale du notariat du 8 juin 2001 actualisée par l'accord du 16 décembre 2021",
+          "article": "KALIARTI000045808190",
+          "num": "14.9"
+        },
+        {
+          "texte": "KALITEXT000045808138",
+          "titre_texte": "Convention collective nationale du notariat du 8 juin 2001 actualisée par l'accord du 16 décembre 2021",
+          "article": "KALIARTI000045808181",
+          "num": "9.4"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "heures_supplementaires",
+            "libelle": "Heures supplémentaires : majorations légales, payées en argent sauf repos de remplacement convenu",
+            "de_heure": 36,
+            "a_heure": 43,
+            "taux": 25,
+            "unite": "pourcent"
+          },
+          {
+            "type": "heures_supplementaires",
+            "libelle": "Au-delà",
+            "de_heure": 44,
+            "taux": 50,
+            "unite": "pourcent"
+          },
+          {
+            "type": "heures_complementaires",
+            "libelle": "Heures complémentaires jusqu'au 1/10 de la durée contractuelle",
+            "taux": 10,
+            "unite": "pourcent"
+          },
+          {
+            "type": "heures_complementaires",
+            "libelle": "Heures complémentaires au-delà du 1/10",
+            "taux": 25,
+            "unite": "pourcent"
+          }
+        ]
+      },
+      "notes": [
+        "Texte non étendu selon Légifrance : il lie les offices dont l'employeur relève de l'organisation signataire ; il est appliqué en pratique dans toute la profession (à confirmer pour un office isolé)."
+      ]
+    },
+    {
+      "id": "primes.2022",
+      "theme": "primes",
+      "effet": {
+        "debut": "2022-01-01",
+        "condition": "Accord d'actualisation du 16 décembre 2021, en vigueur le 1er janvier 2022 (non étendu selon Légifrance)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-17",
+      "source": [
+        {
+          "texte": "KALITEXT000045808138",
+          "titre_texte": "Convention collective nationale du notariat du 8 juin 2001 actualisée par l'accord du 16 décembre 2021",
+          "article": "KALIARTI000045808190",
+          "num": "14.7"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "treizieme_mois",
+            "libelle": "Treizième mois",
+            "assiette": "Salaire habituel de décembre (hors gratifications exceptionnelles et heures supplémentaires occasionnelles) ; 1/12 de la rémunération annuelle fixe et variable si le salaire comprend une part variable",
+            "periodicite": "annuelle",
+            "versement": "Au plus tard le 20 décembre",
+            "incluse_dans_minimum": false
+          }
+        ]
+      },
+      "notes": [
+        "S'acquiert à mesure que le salaire est versé : au prorata en cas d'entrée, de départ ou d'absence non rémunérée.",
+        "Texte non étendu selon Légifrance : il lie les offices dont l'employeur relève de l'organisation signataire ; il est appliqué en pratique dans toute la profession (à confirmer pour un office isolé)."
+      ]
+    },
+    {
+      "id": "temps.2022",
+      "theme": "temps_travail",
+      "effet": {
+        "debut": "2022-01-01",
+        "condition": "Accord d'actualisation du 16 décembre 2021, en vigueur le 1er janvier 2022 (non étendu selon Légifrance)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-17",
+      "source": [
+        {
+          "texte": "KALITEXT000045808138",
+          "titre_texte": "Convention collective nationale du notariat du 8 juin 2001 actualisée par l'accord du 16 décembre 2021",
+          "article": "KALIARTI000045808171",
+          "num": "8"
+        },
+        {
+          "texte": "KALITEXT000045808138",
+          "titre_texte": "Convention collective nationale du notariat du 8 juin 2001 actualisée par l'accord du 16 décembre 2021",
+          "article": "KALIARTI000045808190",
+          "num": "14.8"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "duree_max",
+            "libelle": "Durée quotidienne",
+            "valeur": "9 heures au plus (semaine civile) ; 10 heures en forfait"
+          },
+          {
+            "type": "autre",
+            "libelle": "Repos hebdomadaire",
+            "valeur": "48 heures consécutives incluant le dimanche (second jour détachable sur demande écrite du salarié)"
+          },
+          {
+            "type": "autre",
+            "libelle": "Jours de RTT sur l'année",
+            "valeur": "39 h : 23 jours ; 38 h : 17 j 5 h 46 ; 37 h : 12 j 1 h 10 ; 36 h : 6 j 1 h 48 ; moitié à l'initiative de chaque partie"
+          },
+          {
+            "type": "forfait_heures",
+            "libelle": "Forfait annuel en heures",
+            "valeur": "1 953 h (cadres), 1 730 h (itinérants non cadres)"
+          },
+          {
+            "type": "forfait_jours",
+            "libelle": "Forfait annuel en jours",
+            "jours": 218,
+            "valeur": "218 jours (solidarité incluse) ; cadres C2 à C4, ou C1 à sa demande ; rémunération au moins 120 % du minimum",
+            "categories": [
+              "cadre"
+            ]
+          }
+        ]
+      },
+      "notes": [
+        "Texte non étendu selon Légifrance : il lie les offices dont l'employeur relève de l'organisation signataire ; il est appliqué en pratique dans toute la profession (à confirmer pour un office isolé)."
+      ]
+    },
+    {
+      "id": "conges.2022",
+      "theme": "conges",
+      "effet": {
+        "debut": "2022-01-01",
+        "condition": "Accord d'actualisation du 16 décembre 2021, en vigueur le 1er janvier 2022 (non étendu selon Légifrance)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-17",
+      "source": [
+        {
+          "texte": "KALITEXT000045808138",
+          "titre_texte": "Convention collective nationale du notariat du 8 juin 2001 actualisée par l'accord du 16 décembre 2021",
+          "article": "KALIARTI000053978366",
+          "num": "18.1"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "autre",
+            "libelle": "Congé annuel",
+            "jours": 30,
+            "unite": "ouvrables",
+            "condition": "30 jours ouvrables pour un an de référence (1er juin – 31 mai) dans le même office, comme la loi"
+          },
+          {
+            "type": "autre",
+            "libelle": "Acquisition pendant un arrêt maladie indemnisé par l'employeur",
+            "jours": 2.5,
+            "unite": "ouvrables",
+            "condition": "2,5 jours par mois pendant le maintien de salaire de l'art. 20 (carence comprise) au lieu de 2 jours ; 27 jours au plus sur une période de référence entière d'arrêt"
+          },
+          {
+            "type": "autre",
+            "libelle": "Congé non payé des salariés natifs d'outre-mer",
+            "condition": "1 mois tous les 2 ans, sur demande, avec cumul possible des congés de 2 années (art. 18.6)"
+          }
+        ]
+      },
+      "notes": [
+        "Sont assimilées à du travail effectif toutes les absences rémunérées en vertu de la convention.",
+        "Au moins 12 jours ouvrables consécutifs entre le 1er mai et le 31 octobre.",
+        "Texte non étendu selon Légifrance : il lie les offices dont l'employeur relève de l'organisation signataire ; il est appliqué en pratique dans toute la profession (à confirmer pour un office isolé)."
+      ]
+    },
+    {
+      "id": "absences.2022",
+      "theme": "absences",
+      "effet": {
+        "debut": "2022-01-01",
+        "condition": "Accord d'actualisation du 16 décembre 2021, en vigueur le 1er janvier 2022 (non étendu selon Légifrance)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-17",
+      "source": [
+        {
+          "texte": "KALITEXT000045808138",
+          "titre_texte": "Convention collective nationale du notariat du 8 juin 2001 actualisée par l'accord du 16 décembre 2021",
+          "article": "KALIARTI000048260636",
+          "num": "19"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "evenement": "deces_conjoint",
+            "libelle": "Décès du conjoint ou du partenaire de PACS",
+            "jours": 5,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_beau_parent",
+            "libelle": "Décès du père ou de la mère du partenaire de PACS",
+            "jours": 1,
+            "unite": "ouvrables",
+            "condition": "Pour les beaux-parents par mariage : 3 jours (loi)"
+          },
+          {
+            "evenement": "deces_grand_parent",
+            "libelle": "Décès d'un grand-parent",
+            "jours": 1,
+            "unite": "ouvrables",
+            "condition": "2 jours si le parent, enfant du grand-parent, est lui-même décédé"
+          },
+          {
+            "evenement": "deces_petit_enfant",
+            "libelle": "Décès d'un petit-enfant",
+            "jours": 2,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "enfant_malade",
+            "libelle": "Hospitalisation d'un enfant de moins de 14 ans",
+            "jours": 2,
+            "unite": "ouvres",
+            "condition": "Absence rémunérée de 2 jours par année civile et par enfant, sur justificatif"
+          },
+          {
+            "evenement": "enfant_malade",
+            "libelle": "Maladie d'un enfant de moins de 16 ans (non rémunérée)",
+            "jours": 3,
+            "unite": "ouvres",
+            "condition": "3 jours par an ; 5 si l'enfant a moins d'un an ou 3 enfants de moins de 16 ans"
+          },
+          {
+            "evenement": "demenagement",
+            "libelle": "Déménagement",
+            "jours": 2,
+            "unite": "ouvrables",
+            "condition": "À prendre sur les congés payés ou les jours de RTT"
+          }
+        ]
+      },
+      "notes": [
+        "Les autres congés (mariage, naissance, décès d'un enfant, du père, de la mère, d'un frère ou d'une sœur, handicap) sont ceux de la loi, rappelés pour information.",
+        "Texte non étendu selon Légifrance : il lie les offices dont l'employeur relève de l'organisation signataire ; il est appliqué en pratique dans toute la profession (à confirmer pour un office isolé)."
+      ]
+    },
+    {
+      "id": "feries.2022",
+      "theme": "feries",
+      "effet": {
+        "debut": "2022-01-01",
+        "condition": "Accord d'actualisation du 16 décembre 2021, en vigueur le 1er janvier 2022 (non étendu selon Légifrance)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-17",
+      "source": [
+        {
+          "texte": "KALITEXT000045808138",
+          "titre_texte": "Convention collective nationale du notariat du 8 juin 2001 actualisée par l'accord du 16 décembre 2021",
+          "article": "KALIARTI000053978366",
+          "num": "18.7"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "chomes",
+            "libelle": "Fêtes légales",
+            "valeur": "Toutes chômées et payées sans récupération"
+          },
+          {
+            "type": "chomes",
+            "libelle": "Samedis veilles de Pâques et de Pentecôte",
+            "jours": 2,
+            "valeur": "Chômés et payés"
+          },
+          {
+            "type": "chomes",
+            "libelle": "Après-midis des 24 et 31 décembre",
+            "valeur": "Chômés et payés"
+          }
+        ]
+      },
+      "notes": [
+        "Texte non étendu selon Légifrance : il lie les offices dont l'employeur relève de l'organisation signataire ; il est appliqué en pratique dans toute la profession (à confirmer pour un office isolé)."
+      ]
+    }
+  ],
+  "sans_disposition": {
+    "anciennete": "Pas de prime d'ancienneté conventionnelle (seulement les 10 points de reconnaissance du savoir-faire après 3 ans).",
+    "anciennete_absences": "Aucune règle conventionnelle : le Code du travail s'applique.",
+    "nuit": "Pas de disposition sur le travail de nuit.",
+    "avantages": "Pas d'avantage en nature conventionnel relevé."
+  },
+  "notes": [
+    "Employés : niveau E ; techniciens : T1 à T3 ; cadres : C1 à C4. « Principal », « notaire salarié », « notaire assistant » sont des titres, pas des niveaux.",
+    "Régime de retraite et de maladie propre à la profession (CRPCEN), non modélisé ici.",
+    "Texte non étendu selon Légifrance : il lie les offices dont l'employeur relève de l'organisation signataire ; il est appliqué en pratique dans toute la profession (à confirmer pour un office isolé)."
+  ]
+}

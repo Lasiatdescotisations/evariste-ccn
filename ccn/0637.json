@@ -1,0 +1,1493 @@
+{
+  "idcc": "0637",
+  "titre": "Convention collective nationale des industries et du commerce de la récupération du 6 décembre 1971",
+  "titre_court": "Récupération, recyclage",
+  "mots_cles": [
+    "récupération",
+    "recyclage",
+    "déchets",
+    "ferrailles",
+    "métaux",
+    "papiers cartons",
+    "chiffons",
+    "textiles usagés",
+    "déchetterie",
+    "démolition automobile",
+    "casse auto",
+    "VHU",
+    "tri"
+  ],
+  "kali": {
+    "cont": "KALICONT000005635466",
+    "piste": "2026-12-17"
+  },
+  "classifications": [
+    {
+      "id": "cl-2009",
+      "libelle": "Niveaux I à VII, échelons A à C (accord du 7 mai 2009)",
+      "source": {
+        "texte": "KALITEXT000021027161",
+        "titre_texte": "Accord du 7 mai 2009 relatif aux classifications",
+        "article": "KALIARTI000021027165",
+        "num": "1"
+      },
+      "niveaux": [
+        {
+          "id": "IA",
+          "libelle": "Niveau I, échelon A",
+          "categorie": "ouvrier",
+          "position": "I",
+          "alias_dsn": [
+            "\\bniv\\w*\\.?\\s*I\\s*[-/ ]?\\s*(éch\\w*\\.?\\s*)?A\\b",
+            "^\\s*I\\s*A\\s*$"
+          ]
+        },
+        {
+          "id": "IB",
+          "libelle": "Niveau I, échelon B",
+          "categorie": "ouvrier",
+          "position": "I",
+          "alias_dsn": [
+            "\\bniv\\w*\\.?\\s*I\\s*[-/ ]?\\s*(éch\\w*\\.?\\s*)?B\\b",
+            "^\\s*I\\s*B\\s*$"
+          ]
+        },
+        {
+          "id": "IC",
+          "libelle": "Niveau I, échelon C",
+          "categorie": "ouvrier",
+          "position": "I",
+          "alias_dsn": [
+            "\\bniv\\w*\\.?\\s*I\\s*[-/ ]?\\s*(éch\\w*\\.?\\s*)?C\\b",
+            "^\\s*I\\s*C\\s*$"
+          ]
+        },
+        {
+          "id": "IIA",
+          "libelle": "Niveau II, échelon A",
+          "categorie": "ouvrier",
+          "position": "II",
+          "alias_dsn": [
+            "\\bniv\\w*\\.?\\s*II\\s*[-/ ]?\\s*(éch\\w*\\.?\\s*)?A\\b",
+            "^\\s*II\\s*A\\s*$"
+          ]
+        },
+        {
+          "id": "IIB",
+          "libelle": "Niveau II, échelon B",
+          "categorie": "ouvrier",
+          "position": "II",
+          "alias_dsn": [
+            "\\bniv\\w*\\.?\\s*II\\s*[-/ ]?\\s*(éch\\w*\\.?\\s*)?B\\b",
+            "^\\s*II\\s*B\\s*$"
+          ]
+        },
+        {
+          "id": "IIC",
+          "libelle": "Niveau II, échelon C",
+          "categorie": "ouvrier",
+          "position": "II",
+          "alias_dsn": [
+            "\\bniv\\w*\\.?\\s*II\\s*[-/ ]?\\s*(éch\\w*\\.?\\s*)?C\\b",
+            "^\\s*II\\s*C\\s*$"
+          ]
+        },
+        {
+          "id": "IIIA",
+          "libelle": "Niveau III, échelon A",
+          "categorie": "ouvrier",
+          "position": "III",
+          "alias_dsn": [
+            "\\bniv\\w*\\.?\\s*III\\s*[-/ ]?\\s*(éch\\w*\\.?\\s*)?A\\b",
+            "^\\s*III\\s*A\\s*$"
+          ]
+        },
+        {
+          "id": "IIIB",
+          "libelle": "Niveau III, échelon B",
+          "categorie": "ouvrier",
+          "position": "III",
+          "alias_dsn": [
+            "\\bniv\\w*\\.?\\s*III\\s*[-/ ]?\\s*(éch\\w*\\.?\\s*)?B\\b",
+            "^\\s*III\\s*B\\s*$"
+          ]
+        },
+        {
+          "id": "IIIC",
+          "libelle": "Niveau III, échelon C",
+          "categorie": "ouvrier",
+          "position": "III",
+          "alias_dsn": [
+            "\\bniv\\w*\\.?\\s*III\\s*[-/ ]?\\s*(éch\\w*\\.?\\s*)?C\\b",
+            "^\\s*III\\s*C\\s*$"
+          ]
+        },
+        {
+          "id": "IVA",
+          "libelle": "Niveau IV, échelon A",
+          "categorie": "agent_maitrise",
+          "position": "IV",
+          "alias_dsn": [
+            "\\bniv\\w*\\.?\\s*IV\\s*[-/ ]?\\s*(éch\\w*\\.?\\s*)?A\\b",
+            "^\\s*IV\\s*A\\s*$"
+          ]
+        },
+        {
+          "id": "IVB",
+          "libelle": "Niveau IV, échelon B",
+          "categorie": "agent_maitrise",
+          "position": "IV",
+          "alias_dsn": [
+            "\\bniv\\w*\\.?\\s*IV\\s*[-/ ]?\\s*(éch\\w*\\.?\\s*)?B\\b",
+            "^\\s*IV\\s*B\\s*$"
+          ]
+        },
+        {
+          "id": "IVC",
+          "libelle": "Niveau IV, échelon C",
+          "categorie": "agent_maitrise",
+          "position": "IV",
+          "alias_dsn": [
+            "\\bniv\\w*\\.?\\s*IV\\s*[-/ ]?\\s*(éch\\w*\\.?\\s*)?C\\b",
+            "^\\s*IV\\s*C\\s*$"
+          ]
+        },
+        {
+          "id": "VA",
+          "libelle": "Niveau V, échelon A",
+          "categorie": "cadre",
+          "position": "V",
+          "alias_dsn": [
+            "\\bniv\\w*\\.?\\s*V\\s*[-/ ]?\\s*(éch\\w*\\.?\\s*)?A\\b",
+            "^\\s*V\\s*A\\s*$"
+          ]
+        },
+        {
+          "id": "VB",
+          "libelle": "Niveau V, échelon B",
+          "categorie": "cadre",
+          "position": "V",
+          "alias_dsn": [
+            "\\bniv\\w*\\.?\\s*V\\s*[-/ ]?\\s*(éch\\w*\\.?\\s*)?B\\b",
+            "^\\s*V\\s*B\\s*$"
+          ]
+        },
+        {
+          "id": "VC",
+          "libelle": "Niveau V, échelon C",
+          "categorie": "cadre",
+          "position": "V",
+          "alias_dsn": [
+            "\\bniv\\w*\\.?\\s*V\\s*[-/ ]?\\s*(éch\\w*\\.?\\s*)?C\\b",
+            "^\\s*V\\s*C\\s*$"
+          ]
+        },
+        {
+          "id": "VIA",
+          "libelle": "Niveau VI, échelon A",
+          "categorie": "cadre",
+          "position": "VI",
+          "alias_dsn": [
+            "\\bniv\\w*\\.?\\s*VI\\s*[-/ ]?\\s*(éch\\w*\\.?\\s*)?A\\b",
+            "^\\s*VI\\s*A\\s*$"
+          ]
+        },
+        {
+          "id": "VIB",
+          "libelle": "Niveau VI, échelon B",
+          "categorie": "cadre",
+          "position": "VI",
+          "alias_dsn": [
+            "\\bniv\\w*\\.?\\s*VI\\s*[-/ ]?\\s*(éch\\w*\\.?\\s*)?B\\b",
+            "^\\s*VI\\s*B\\s*$"
+          ]
+        },
+        {
+          "id": "VIC",
+          "libelle": "Niveau VI, échelon C",
+          "categorie": "cadre",
+          "position": "VI",
+          "alias_dsn": [
+            "\\bniv\\w*\\.?\\s*VI\\s*[-/ ]?\\s*(éch\\w*\\.?\\s*)?C\\b",
+            "^\\s*VI\\s*C\\s*$"
+          ]
+        },
+        {
+          "id": "VIIA",
+          "libelle": "Niveau VII, échelon A",
+          "categorie": "cadre",
+          "position": "VII",
+          "alias_dsn": [
+            "\\bniv\\w*\\.?\\s*VII\\s*[-/ ]?\\s*(éch\\w*\\.?\\s*)?A\\b",
+            "^\\s*VII\\s*A\\s*$"
+          ]
+        },
+        {
+          "id": "VIIB",
+          "libelle": "Niveau VII, échelon B",
+          "categorie": "cadre",
+          "position": "VII",
+          "alias_dsn": [
+            "\\bniv\\w*\\.?\\s*VII\\s*[-/ ]?\\s*(éch\\w*\\.?\\s*)?B\\b",
+            "^\\s*VII\\s*B\\s*$"
+          ]
+        },
+        {
+          "id": "VIIC",
+          "libelle": "Niveau VII, échelon C",
+          "categorie": "cadre",
+          "position": "VII",
+          "alias_dsn": [
+            "\\bniv\\w*\\.?\\s*VII\\s*[-/ ]?\\s*(éch\\w*\\.?\\s*)?C\\b",
+            "^\\s*VII\\s*C\\s*$"
+          ]
+        }
+      ]
+    }
+  ],
+  "regles": [
+    {
+      "id": "minima.2026",
+      "theme": "minima",
+      "effet": {
+        "debut": "2026-01-18",
+        "condition": "Accord du 3 octobre 2025 (date d'effet 1er janvier 2026) étendu par arrêté du 13 janvier 2026 (JO du 17 janvier 2026)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-17",
+      "source": [
+        {
+          "texte": "KALITEXT000053497289",
+          "titre_texte": "Accord du 3 octobre 2025 relatif aux salaires au 1er janvier 2026",
+          "article": "KALIARTI000053497305",
+          "num": "Annexe 1",
+          "extension": "2026-01-17"
+        },
+        {
+          "texte": "KALITEXT000053497289",
+          "titre_texte": "Accord du 3 octobre 2025 relatif aux salaires au 1er janvier 2026",
+          "article": "KALIARTI000053497298",
+          "num": "1",
+          "extension": "2026-01-17"
+        }
+      ],
+      "parametres": {
+        "unite": "mensuel",
+        "base_horaire_mensuelle": 151.67,
+        "valeurs": [
+          {
+            "niveau": "IA",
+            "montant": 1910.42
+          },
+          {
+            "niveau": "IB",
+            "montant": 1916.9
+          },
+          {
+            "niveau": "IC",
+            "montant": 1929.94
+          },
+          {
+            "niveau": "IIA",
+            "montant": 1943.02
+          },
+          {
+            "niveau": "IIB",
+            "montant": 1956.07
+          },
+          {
+            "niveau": "IIC",
+            "montant": 1975.66
+          },
+          {
+            "niveau": "IIIA",
+            "montant": 1986.89
+          },
+          {
+            "niveau": "IIIB",
+            "montant": 2017.66
+          },
+          {
+            "niveau": "IIIC",
+            "montant": 2070.58
+          },
+          {
+            "niveau": "IVA",
+            "montant": 2114.69
+          },
+          {
+            "niveau": "IVB",
+            "montant": 2177.47
+          },
+          {
+            "niveau": "IVC",
+            "montant": 2242.06
+          },
+          {
+            "niveau": "VA",
+            "montant": 2332.68
+          },
+          {
+            "niveau": "VB",
+            "montant": 2462.0
+          },
+          {
+            "niveau": "VC",
+            "montant": 2591.35
+          },
+          {
+            "niveau": "VIA",
+            "montant": 2701.57
+          },
+          {
+            "niveau": "VIB",
+            "montant": 2914.63
+          },
+          {
+            "niveau": "VIC",
+            "montant": 3386.73
+          },
+          {
+            "niveau": "VIIA",
+            "montant": 3509.23
+          },
+          {
+            "niveau": "VIIB",
+            "montant": 3649.38
+          },
+          {
+            "niveau": "VIIC",
+            "montant": 3815.02
+          }
+        ]
+      },
+      "notes": [
+        "Entreprises adhérentes à l'organisation signataire : dès le 1er janvier 2026.",
+        "Salaire de base hors primes et accessoires, au moins égal au minimum du classement (art. 60-2).",
+        "Prime d'ancienneté supprimée en 2005 et intégrée au salaire de base des bénéficiaires d'alors (art. 72)."
+      ]
+    },
+    {
+      "id": "essai",
+      "theme": "periode_essai",
+      "effet": {
+        "debut": "2011-07-01",
+        "debut_estime": true,
+        "condition": "Article 47 modifié en 2010, étendu (arrêté du 14 juin 2011)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-17",
+      "source": [
+        {
+          "texte": "KALITEXT000005658127",
+          "titre_texte": "Convention collective nationale des industries et du commerce de la récupération du 6 décembre 1971",
+          "article": "KALIARTI000023273434",
+          "num": "47",
+          "extension": "1974-01-23"
+        }
+      ],
+      "parametres": {
+        "conclu_le": "2010-04-14",
+        "lignes": [
+          {
+            "categories": [
+              "ouvrier",
+              "employe"
+            ],
+            "duree": 2,
+            "unite": "mois",
+            "renouvellement": 0
+          },
+          {
+            "categories": [
+              "technicien",
+              "agent_maitrise"
+            ],
+            "duree": 3,
+            "unite": "mois",
+            "renouvellement": 1
+          },
+          {
+            "categories": [
+              "cadre"
+            ],
+            "duree": 4,
+            "unite": "mois",
+            "renouvellement": 2
+          }
+        ]
+      },
+      "notes": [
+        "Date de conclusion lue comme celle de l'avenant du 14 avril 2010 portant modification de la convention (à confirmer).",
+        "Stage de fin d'études déduit de l'essai, dans la limite de la moitié."
+      ]
+    },
+    {
+      "id": "preavis",
+      "theme": "preavis",
+      "effet": {
+        "debut": "1974-01-24",
+        "condition": "Article 78 dans sa rédaction issue de l'avenant du 20 novembre 2002, étendu."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-17",
+      "source": [
+        {
+          "texte": "KALITEXT000005658127",
+          "titre_texte": "Convention collective nationale des industries et du commerce de la récupération du 6 décembre 1971",
+          "article": "KALIARTI000005800252",
+          "num": "78",
+          "extension": "1974-01-23"
+        },
+        {
+          "texte": "KALITEXT000005658222",
+          "titre_texte": "Avenant du 20 novembre 2002 relatif à l'indemnité compensatrice de préavis",
+          "article": "KALIARTI000005800487",
+          "num": "1"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "motif": "demission",
+            "categories": [
+              "tous"
+            ],
+            "duree": 1,
+            "unite": "semaines"
+          },
+          {
+            "motif": "licenciement",
+            "categories": [
+              "tous"
+            ],
+            "duree": 1,
+            "unite": "semaines"
+          },
+          {
+            "motif": "demission",
+            "categories": [
+              "tous"
+            ],
+            "anciennete_min_annees": 0.5,
+            "duree": 1,
+            "unite": "mois"
+          },
+          {
+            "motif": "licenciement",
+            "categories": [
+              "tous"
+            ],
+            "anciennete_min_annees": 0.5,
+            "duree": 1,
+            "unite": "mois"
+          },
+          {
+            "motif": "demission",
+            "categories": [
+              "ouvrier",
+              "employe",
+              "technicien",
+              "agent_maitrise"
+            ],
+            "anciennete_min_annees": 2,
+            "duree": 2,
+            "unite": "mois",
+            "condition": "Niveaux I à IV"
+          },
+          {
+            "motif": "licenciement",
+            "categories": [
+              "ouvrier",
+              "employe",
+              "technicien",
+              "agent_maitrise"
+            ],
+            "anciennete_min_annees": 2,
+            "duree": 2,
+            "unite": "mois",
+            "condition": "Niveaux I à IV"
+          },
+          {
+            "motif": "demission",
+            "categories": [
+              "cadre"
+            ],
+            "anciennete_min_annees": 2,
+            "duree": 3,
+            "unite": "mois",
+            "condition": "Niveaux V à VII"
+          },
+          {
+            "motif": "licenciement",
+            "categories": [
+              "cadre"
+            ],
+            "anciennete_min_annees": 2,
+            "duree": 3,
+            "unite": "mois",
+            "condition": "Niveaux V à VII"
+          }
+        ]
+      },
+      "notes": [
+        "Même durée pour la démission et le licenciement, selon l'ancienneté et le niveau.",
+        "Indemnité de licenciement (art. 79) : 1/4 de mois par année jusqu'à 10 ans, 1/3 au-delà, dès 8 mois d'ancienneté.",
+        "Départ volontaire à la retraite (art. 80) : 1,5 mois après 10 ans, 2 mois après 15 ans, 3 mois après 20 ans, 3,5 après 25, 4 après 30, 4,5 après 35, 5 après 40."
+      ]
+    },
+    {
+      "id": "maladie",
+      "theme": "maladie",
+      "effet": {
+        "debut": "2018-01-01",
+        "debut_estime": true,
+        "condition": "Article 49 bis en vigueur, étendu."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-17",
+      "source": [
+        {
+          "texte": "KALITEXT000005658127",
+          "titre_texte": "Convention collective nationale des industries et du commerce de la récupération du 6 décembre 1971",
+          "article": "KALIARTI000036738737",
+          "num": "49 bis",
+          "extension": "1974-01-23"
+        },
+        {
+          "texte": "KALITEXT000005658127",
+          "titre_texte": "Convention collective nationale des industries et du commerce de la récupération du 6 décembre 1971",
+          "article": "KALIARTI000005800175",
+          "num": "49",
+          "extension": "1974-01-23"
+        }
+      ],
+      "parametres": {
+        "deduction_ij": "brutes",
+        "assiette": "net",
+        "plafond_net": true,
+        "salaire_reference": "Salaire horaire moyen au taux normal du mois précédant l'arrêt × horaire pratiqué pendant l'absence (hors primes variables ou aléatoires)",
+        "decompte": "12 mois glissants",
+        "anciennete_min_mois": 12,
+        "paliers": [
+          {
+            "anciennete_min_annees": 1,
+            "periodes": [
+              {
+                "jours": 30,
+                "taux": 100
+              },
+              {
+                "jours": 30,
+                "taux": 75
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 3,
+            "periodes": [
+              {
+                "jours": 30,
+                "taux": 100
+              },
+              {
+                "jours": 45,
+                "taux": 75
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 6,
+            "periodes": [
+              {
+                "jours": 40,
+                "taux": 100
+              },
+              {
+                "jours": 45,
+                "taux": 75
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 8,
+            "periodes": [
+              {
+                "jours": 40,
+                "taux": 100
+              },
+              {
+                "jours": 55,
+                "taux": 75
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 11,
+            "periodes": [
+              {
+                "jours": 50,
+                "taux": 100
+              },
+              {
+                "jours": 55,
+                "taux": 75
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 13,
+            "periodes": [
+              {
+                "jours": 50,
+                "taux": 100
+              },
+              {
+                "jours": 65,
+                "taux": 75
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 16,
+            "periodes": [
+              {
+                "jours": 60,
+                "taux": 100
+              },
+              {
+                "jours": 65,
+                "taux": 75
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 18,
+            "periodes": [
+              {
+                "jours": 60,
+                "taux": 100
+              },
+              {
+                "jours": 75,
+                "taux": 75
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 21,
+            "periodes": [
+              {
+                "jours": 70,
+                "taux": 100
+              },
+              {
+                "jours": 75,
+                "taux": 75
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 23,
+            "periodes": [
+              {
+                "jours": 70,
+                "taux": 100
+              },
+              {
+                "jours": 85,
+                "taux": 75
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 26,
+            "periodes": [
+              {
+                "jours": 80,
+                "taux": 100
+              },
+              {
+                "jours": 85,
+                "taux": 75
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 28,
+            "periodes": [
+              {
+                "jours": 80,
+                "taux": 100
+              },
+              {
+                "jours": 90,
+                "taux": 75
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 31,
+            "periodes": [
+              {
+                "jours": 90,
+                "taux": 100
+              },
+              {
+                "jours": 90,
+                "taux": 75
+              }
+            ]
+          }
+        ],
+        "citations": [
+          {
+            "sujet": "assiette",
+            "extrait": "Les rémunérations nettes des intéressés sont maintenues en totalité ou en partie",
+            "num": "49 bis",
+            "article": "KALIARTI000036738737"
+          },
+          {
+            "sujet": "plafond",
+            "extrait": "une somme totale nette supérieure au salaire total net qu'il aurait perçu s'il avait continué à travailler",
+            "num": "49 bis",
+            "article": "KALIARTI000036738737"
+          },
+          {
+            "sujet": "decompte",
+            "extrait": "il sera tenu compte des indemnités déjà perçues par l'intéressé durant les 12 mois antérieurs",
+            "num": "49 bis",
+            "article": "KALIARTI000036738737"
+          }
+        ],
+        "origine": "non_professionnelle",
+        "carence_jours": 3
+      },
+      "notes": [
+        "Pourcentages du salaire NET ; déduction des IJ de sécurité sociale et de la part patronale de la prévoyance.",
+        "L'art. 49 mentionne encore 3 ans d'ancienneté, mais le tableau de l'art. 49 bis commence à 1 an (comme la loi).",
+        "Date de début estimée (version de l'article en vigueur depuis 2018)."
+      ]
+    },
+    {
+      "id": "maladie.at",
+      "theme": "maladie",
+      "effet": {
+        "debut": "2018-01-01",
+        "debut_estime": true,
+        "condition": "Article 49 bis en vigueur, étendu."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-17",
+      "source": [
+        {
+          "texte": "KALITEXT000005658127",
+          "titre_texte": "Convention collective nationale des industries et du commerce de la récupération du 6 décembre 1971",
+          "article": "KALIARTI000036738737",
+          "num": "49 bis",
+          "extension": "1974-01-23"
+        }
+      ],
+      "parametres": {
+        "deduction_ij": "brutes",
+        "assiette": "net",
+        "plafond_net": true,
+        "salaire_reference": "Salaire horaire moyen au taux normal du mois précédant l'arrêt × horaire pratiqué pendant l'absence (hors primes variables ou aléatoires)",
+        "decompte": "12 mois glissants",
+        "anciennete_min_mois": 12,
+        "paliers": [
+          {
+            "anciennete_min_annees": 1,
+            "periodes": [
+              {
+                "jours": 30,
+                "taux": 100
+              },
+              {
+                "jours": 30,
+                "taux": 75
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 3,
+            "periodes": [
+              {
+                "jours": 30,
+                "taux": 100
+              },
+              {
+                "jours": 45,
+                "taux": 75
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 6,
+            "periodes": [
+              {
+                "jours": 40,
+                "taux": 100
+              },
+              {
+                "jours": 45,
+                "taux": 75
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 8,
+            "periodes": [
+              {
+                "jours": 40,
+                "taux": 100
+              },
+              {
+                "jours": 55,
+                "taux": 75
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 11,
+            "periodes": [
+              {
+                "jours": 50,
+                "taux": 100
+              },
+              {
+                "jours": 55,
+                "taux": 75
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 13,
+            "periodes": [
+              {
+                "jours": 50,
+                "taux": 100
+              },
+              {
+                "jours": 65,
+                "taux": 75
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 16,
+            "periodes": [
+              {
+                "jours": 60,
+                "taux": 100
+              },
+              {
+                "jours": 65,
+                "taux": 75
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 18,
+            "periodes": [
+              {
+                "jours": 60,
+                "taux": 100
+              },
+              {
+                "jours": 75,
+                "taux": 75
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 21,
+            "periodes": [
+              {
+                "jours": 70,
+                "taux": 100
+              },
+              {
+                "jours": 75,
+                "taux": 75
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 23,
+            "periodes": [
+              {
+                "jours": 70,
+                "taux": 100
+              },
+              {
+                "jours": 85,
+                "taux": 75
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 26,
+            "periodes": [
+              {
+                "jours": 80,
+                "taux": 100
+              },
+              {
+                "jours": 85,
+                "taux": 75
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 28,
+            "periodes": [
+              {
+                "jours": 80,
+                "taux": 100
+              },
+              {
+                "jours": 90,
+                "taux": 75
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 31,
+            "periodes": [
+              {
+                "jours": 90,
+                "taux": 100
+              },
+              {
+                "jours": 90,
+                "taux": 75
+              }
+            ]
+          }
+        ],
+        "citations": [
+          {
+            "sujet": "assiette",
+            "extrait": "Les rémunérations nettes des intéressés sont maintenues en totalité ou en partie",
+            "num": "49 bis",
+            "article": "KALIARTI000036738737"
+          },
+          {
+            "sujet": "plafond",
+            "extrait": "une somme totale nette supérieure au salaire total net qu'il aurait perçu s'il avait continué à travailler",
+            "num": "49 bis",
+            "article": "KALIARTI000036738737"
+          },
+          {
+            "sujet": "decompte",
+            "extrait": "il sera tenu compte des indemnités déjà perçues par l'intéressé durant les 12 mois antérieurs",
+            "num": "49 bis",
+            "article": "KALIARTI000036738737"
+          }
+        ],
+        "origine": "professionnelle",
+        "carence_jours": 0
+      },
+      "notes": [
+        "Pas de carence pour l'accident du travail et la maladie professionnelle ; mêmes durées, cumulées avec la maladie sur 12 mois."
+      ]
+    },
+    {
+      "id": "majorations",
+      "theme": "majorations",
+      "effet": {
+        "debut": "1974-01-24",
+        "condition": "Texte de base étendu (arrêté du 4 janvier 1974) ; article dans sa version en vigueur, étendue."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-17",
+      "source": [
+        {
+          "texte": "KALITEXT000005658127",
+          "titre_texte": "Convention collective nationale des industries et du commerce de la récupération du 6 décembre 1971",
+          "article": "KALIARTI000030966769",
+          "num": "57",
+          "extension": "1974-01-23"
+        },
+        {
+          "texte": "KALITEXT000005658127",
+          "titre_texte": "Convention collective nationale des industries et du commerce de la récupération du 6 décembre 1971",
+          "article": "KALIARTI000030905599",
+          "num": "58 bis",
+          "extension": "1974-01-23"
+        },
+        {
+          "texte": "KALITEXT000005658127",
+          "titre_texte": "Convention collective nationale des industries et du commerce de la récupération du 6 décembre 1971",
+          "article": "KALIARTI000005800198",
+          "num": "60-3",
+          "extension": "1974-01-23"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "heures_supplementaires",
+            "libelle": "8 premières heures supplémentaires",
+            "de_heure": 36,
+            "a_heure": 43,
+            "taux": 25,
+            "unite": "pourcent"
+          },
+          {
+            "type": "heures_supplementaires",
+            "libelle": "Au-delà",
+            "de_heure": 44,
+            "taux": 50,
+            "unite": "pourcent"
+          },
+          {
+            "type": "dimanche",
+            "libelle": "Dimanche travaillé exceptionnellement (6 h – 21 h)",
+            "taux": 50,
+            "unite": "pourcent"
+          },
+          {
+            "type": "nuit",
+            "libelle": "Nuit travaillée exceptionnellement (21 h – 6 h)",
+            "taux": 50,
+            "unite": "pourcent"
+          },
+          {
+            "type": "jour_ferie",
+            "libelle": "Jour férié travaillé exceptionnellement (6 h – 21 h)",
+            "taux": 100,
+            "unite": "pourcent"
+          },
+          {
+            "type": "nuit",
+            "libelle": "Travail en triple équipe, entre 22 h et 6 h",
+            "taux": 10,
+            "unite": "pourcent"
+          }
+        ]
+      },
+      "notes": [
+        "Majorations exceptionnelles : quand l'horaire habituel ne comporte pas ce travail ; cumulables avec les heures supplémentaires ; sur le salaire horaire effectif.",
+        "Triple équipe : 10 % du salaire minimum du coefficient.",
+        "Pas de majoration pour la journée de solidarité."
+      ]
+    },
+    {
+      "id": "primes.vacances",
+      "theme": "primes",
+      "effet": {
+        "debut": "1974-01-24",
+        "debut_estime": true,
+        "condition": "Article 67 bis dans sa version en vigueur (accord de 2019), étendu."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-17",
+      "source": [
+        {
+          "texte": "KALITEXT000005658127",
+          "titre_texte": "Convention collective nationale des industries et du commerce de la récupération du 6 décembre 1971",
+          "article": "KALIARTI000039413067",
+          "num": "67 bis",
+          "extension": "1974-01-23"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "vacances",
+            "libelle": "Prime annuelle de vacances",
+            "assiette": "Heures de travail effectif du 1er juin au 31 mai × (minimum conventionnel du niveau II A au 31 mai ÷ 1 820)",
+            "periodicite": "annuelle",
+            "incluse_dans_minimum": false
+          }
+        ]
+      },
+      "notes": [
+        "Exemple 2026 : 1 943,02 € ÷ 1 820 = 1,0676 € par heure, soit environ 1 716 € pour 1 607 heures.",
+        "Réputée versée si les primes collectives et répétitives de l'année (13e mois, etc.) atteignent ce montant ; sinon complément. Primes de production, de rendement, intéressement et participation exclus.",
+        "Date de début : version actuelle issue d'un accord de 2019 (non datée ici)."
+      ]
+    },
+    {
+      "id": "temps",
+      "theme": "temps_travail",
+      "effet": {
+        "debut": "1974-01-24",
+        "condition": "Texte de base étendu (arrêté du 4 janvier 1974) ; article dans sa version en vigueur, étendue."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-17",
+      "source": [
+        {
+          "texte": "KALITEXT000005658127",
+          "titre_texte": "Convention collective nationale des industries et du commerce de la récupération du 6 décembre 1971",
+          "article": "KALIARTI000030966769",
+          "num": "57",
+          "extension": "1974-01-23"
+        },
+        {
+          "texte": "KALITEXT000005658127",
+          "titre_texte": "Convention collective nationale des industries et du commerce de la récupération du 6 décembre 1971",
+          "article": "KALIARTI000005800195",
+          "num": "59",
+          "extension": "1974-01-23"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "contingent_hs",
+            "libelle": "Contingent annuel d'heures supplémentaires",
+            "heures": 220,
+            "valeur": "220 heures ; 175 heures en cas d'aménagement annuel du temps de travail"
+          },
+          {
+            "type": "astreinte",
+            "libelle": "Astreinte",
+            "valeur": "Indemnité fixée par accord particulier, sans perte des majorations en cas d'intervention"
+          }
+        ]
+      },
+      "notes": [
+        "Durée du travail : la loi (art. 56) ; accord ARTT du 6 avril 1999 et avenants non relevés."
+      ]
+    },
+    {
+      "id": "nuit",
+      "theme": "nuit",
+      "effet": {
+        "debut": "1974-01-24",
+        "condition": "Texte de base étendu (arrêté du 4 janvier 1974) ; article dans sa version en vigueur, étendue."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-17",
+      "source": [
+        {
+          "texte": "KALITEXT000005658127",
+          "titre_texte": "Convention collective nationale des industries et du commerce de la récupération du 6 décembre 1971",
+          "article": "KALIARTI000005800198",
+          "num": "60-3",
+          "extension": "1974-01-23"
+        },
+        {
+          "texte": "KALITEXT000005658127",
+          "titre_texte": "Convention collective nationale des industries et du commerce de la récupération du 6 décembre 1971",
+          "article": "KALIARTI000030905599",
+          "num": "58 bis",
+          "extension": "1974-01-23"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "contrepartie_financiere",
+            "libelle": "Triple équipe (22 h – 6 h)",
+            "taux": 10,
+            "valeur": "10 % du salaire minimum du coefficient"
+          },
+          {
+            "type": "contrepartie_financiere",
+            "libelle": "Nuit exceptionnelle (21 h – 6 h)",
+            "taux": 50,
+            "valeur": "50 % du salaire horaire effectif"
+          }
+        ]
+      }
+    },
+    {
+      "id": "conges",
+      "theme": "conges",
+      "effet": {
+        "debut": "1974-01-24",
+        "condition": "Texte de base étendu (arrêté du 4 janvier 1974) ; article dans sa version en vigueur, étendue."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-17",
+      "source": [
+        {
+          "texte": "KALITEXT000005658127",
+          "titre_texte": "Convention collective nationale des industries et du commerce de la récupération du 6 décembre 1971",
+          "article": "KALIARTI000005800220",
+          "num": "68 bis",
+          "extension": "1974-01-23"
+        },
+        {
+          "texte": "KALITEXT000005658127",
+          "titre_texte": "Convention collective nationale des industries et du commerce de la récupération du 6 décembre 1971",
+          "article": "KALIARTI000005800221",
+          "num": "69",
+          "extension": "1974-01-23"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "anciennete",
+            "libelle": "Congé d'ancienneté",
+            "jours": 1,
+            "unite": "ouvrables",
+            "anciennete_min_annees": 15,
+            "condition": "Supplément d'indemnité d'1 jour après 15 ans, 2 jours après 20 ans, 3 jours après 25 ans ; jours pris seulement avec l'accord de l'employeur, non accolés au congé principal"
+          },
+          {
+            "type": "anciennete",
+            "libelle": "Congé d'ancienneté",
+            "jours": 2,
+            "unite": "ouvrables",
+            "anciennete_min_annees": 20
+          },
+          {
+            "type": "anciennete",
+            "libelle": "Congé d'ancienneté",
+            "jours": 3,
+            "unite": "ouvrables",
+            "anciennete_min_annees": 25
+          },
+          {
+            "type": "enfants",
+            "libelle": "Salariée de moins de 21 ans",
+            "jours": 2,
+            "unite": "ouvrables",
+            "condition": "Par enfant à charge (1 jour si le congé principal ne dépasse pas 6 jours) ; la loi l'étend aux deux parents"
+          }
+        ]
+      }
+    },
+    {
+      "id": "absences",
+      "theme": "absences",
+      "effet": {
+        "debut": "2017-10-01",
+        "debut_estime": true,
+        "condition": "Article 71 dans sa version issue de l'accord de 2017, étendu."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-17",
+      "source": [
+        {
+          "texte": "KALITEXT000005658127",
+          "titre_texte": "Convention collective nationale des industries et du commerce de la récupération du 6 décembre 1971",
+          "article": "KALIARTI000035883017",
+          "num": "71",
+          "extension": "1974-01-23"
+        },
+        {
+          "texte": "KALITEXT000005658127",
+          "titre_texte": "Convention collective nationale des industries et du commerce de la récupération du 6 décembre 1971",
+          "article": "KALIARTI000005800228",
+          "num": "71 bis",
+          "extension": "1974-01-23"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "evenement": "mariage_pacs",
+            "libelle": "Mariage ou PACS",
+            "jours": 4,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "naissance",
+            "libelle": "Naissance ou arrivée d'un enfant adopté",
+            "jours": 3,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "adoption",
+            "libelle": "Arrivée d'un enfant adopté",
+            "jours": 3,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_enfant",
+            "libelle": "Décès d'un enfant",
+            "jours": 5,
+            "unite": "ouvrables",
+            "condition": "+1 jour après 1 an de présence pour un enfant célibataire vivant au foyer ; la loi prévoit davantage (12 ou 14 jours et congé de deuil)"
+          },
+          {
+            "evenement": "deces_conjoint",
+            "libelle": "Décès du conjoint, partenaire de PACS ou concubin",
+            "jours": 3,
+            "unite": "ouvrables",
+            "condition": "+1 jour après 1 an de présence (conjoint)"
+          },
+          {
+            "evenement": "mariage_enfant",
+            "libelle": "Mariage d'un enfant",
+            "jours": 1,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_parent",
+            "libelle": "Décès du père ou de la mère",
+            "jours": 3,
+            "unite": "ouvrables",
+            "condition": "+1 jour après 1 an de présence"
+          },
+          {
+            "evenement": "deces_beau_parent",
+            "libelle": "Décès d'un beau-père ou d'une belle-mère",
+            "jours": 3,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_frere_soeur",
+            "libelle": "Décès d'un frère ou d'une sœur",
+            "jours": 3,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "handicap_enfant",
+            "libelle": "Annonce d'un handicap chez un enfant",
+            "jours": 2,
+            "unite": "ouvrables",
+            "condition": "La loi prévoit désormais 5 jours"
+          },
+          {
+            "evenement": "deces_petit_enfant",
+            "libelle": "Décès d'un petit-enfant, d'un enfant marié ou de son conjoint",
+            "jours": 1,
+            "unite": "ouvrables",
+            "anciennete_min_mois": 12
+          },
+          {
+            "evenement": "autre",
+            "libelle": "Présélection militaire",
+            "jours": 3,
+            "unite": "ouvrables",
+            "anciennete_min_mois": 3
+          }
+        ]
+      },
+      "notes": [
+        "Sans perte de rémunération ; assimilés à du travail effectif pour les congés payés ; à prendre au moment de l'événement."
+      ]
+    },
+    {
+      "id": "feries",
+      "theme": "feries",
+      "effet": {
+        "debut": "1974-01-24",
+        "condition": "Texte de base étendu (arrêté du 4 janvier 1974) ; article dans sa version en vigueur, étendue."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-17",
+      "source": [
+        {
+          "texte": "KALITEXT000005658127",
+          "titre_texte": "Convention collective nationale des industries et du commerce de la récupération du 6 décembre 1971",
+          "article": "KALIARTI000005800193",
+          "num": "58",
+          "extension": "1974-01-23"
+        },
+        {
+          "texte": "KALITEXT000005658127",
+          "titre_texte": "Convention collective nationale des industries et du commerce de la récupération du 6 décembre 1971",
+          "article": "KALIARTI000030905599",
+          "num": "58 bis",
+          "extension": "1974-01-23"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "maintien_salaire",
+            "libelle": "Jours fériés chômés",
+            "anciennete_min_mois": 3,
+            "valeur": "Pas de perte de rémunération",
+            "condition": "3 mois d'ancienneté, 200 heures de travail sur les 2 mois précédents, présence la veille et le lendemain (sauf absence autorisée)"
+          },
+          {
+            "type": "travaille",
+            "libelle": "Jour férié travaillé exceptionnellement",
+            "valeur": "Majoration de 100 % entre 6 h et 21 h"
+          }
+        ]
+      },
+      "notes": [
+        "La condition des 200 heures est plus stricte que la loi : le légal (3 mois d'ancienneté) s'applique s'il est plus favorable."
+      ]
+    },
+    {
+      "id": "anciennete-absences",
+      "theme": "anciennete_absences",
+      "effet": {
+        "debut": "1974-01-24",
+        "condition": "Texte de base étendu (arrêté du 4 janvier 1974) ; article dans sa version en vigueur, étendue."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-17",
+      "source": [
+        {
+          "texte": "KALITEXT000005658127",
+          "titre_texte": "Convention collective nationale des industries et du commerce de la récupération du 6 décembre 1971",
+          "article": "KALIARTI000005800219",
+          "num": "68",
+          "extension": "1974-01-23"
+        }
+      ],
+      "parametres": {
+        "pour": [
+          "tous"
+        ],
+        "lignes": [
+          {
+            "absence": "maladie",
+            "prise_en_compte": "totale",
+            "article": "68",
+            "condition": "« Interruptions pour maladie, pour accident ou maternité »"
+          },
+          {
+            "absence": "accident_travail",
+            "prise_en_compte": "totale",
+            "article": "68"
+          },
+          {
+            "absence": "maladie_professionnelle",
+            "prise_en_compte": "totale",
+            "article": "68"
+          },
+          {
+            "absence": "maternite",
+            "prise_en_compte": "totale",
+            "article": "68"
+          },
+          {
+            "absence": "conges_payes",
+            "prise_en_compte": "totale",
+            "article": "68"
+          },
+          {
+            "absence": "absences_autorisees",
+            "libelle": "Congés exceptionnels",
+            "prise_en_compte": "totale",
+            "article": "68"
+          },
+          {
+            "absence": "service_national",
+            "libelle": "Périodes militaires obligatoires",
+            "prise_en_compte": "totale",
+            "article": "68"
+          }
+        ]
+      },
+      "notes": [
+        "Comptent aussi : mutations entre établissements, transfert vers une autre entreprise de la branche à la demande de l'employeur, CDD ou apprentissage suivi immédiatement d'un CDI.",
+        "Les autres absences suivent le Code du travail."
+      ]
+    }
+  ],
+  "sans_disposition": {
+    "anciennete": "Prime d'ancienneté supprimée au 1er janvier 2005 (montants intégrés au salaire de base des bénéficiaires d'alors).",
+    "avantages": "Pas d'avantage en nature chiffré ; local ou emplacement de restauration à fournir (art. 81).",
+    "deplacements": "Petits déplacements : indemnité de repas d'au moins 6,82 € (art. 74, montant de 2010 non revalorisé) ; grands déplacements : frais réels sur justificatifs (art. 75)."
+  },
+  "notes": [
+    "Niveaux I à III : ouvriers et employés ; III à V : techniciens et agents de maîtrise ; V à VII : ingénieurs et cadres. Les niveaux III et V, communs à deux catégories, sont classés ici ouvriers (III) et cadres (V) : à ajuster selon le poste.",
+    "Indemnité de licenciement conventionnelle : 1/4 de mois par année jusqu'à 10 ans, 1/3 au-delà (art. 79)."
+  ]
+}

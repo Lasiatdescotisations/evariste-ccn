@@ -1,0 +1,1615 @@
+{
+  "idcc": "0493",
+  "titre": "Convention collective nationale des vins, cidres, jus de fruits, sirops, spiritueux et liqueurs de France du 13 février 1969",
+  "titre_court": "Vins, cidres, spiritueux",
+  "mots_cles": [
+    "vins",
+    "vin",
+    "négoce de vins",
+    "spiritueux",
+    "cidre",
+    "jus de fruits",
+    "sirops",
+    "liqueurs",
+    "cognac",
+    "armagnac",
+    "champagne négoce",
+    "caviste",
+    "grossiste en vins",
+    "embouteillage",
+    "chai",
+    "maître de chai"
+  ],
+  "kali": {
+    "cont": "KALICONT000005635438",
+    "piste": "2026-12-17"
+  },
+  "classifications": [
+    {
+      "id": "cl-1994",
+      "libelle": "Positions 1A à 10A (accord du 31 janvier 1994)",
+      "source": {
+        "texte": "KALITEXT000028201051",
+        "titre_texte": "Convention collective nationale des vins, cidres, jus de fruits, sirops, spiritueux et liqueurs de France du 13 février 1969, texte refondu du 15 mars 2013",
+        "article": "KALIARTI000028201397",
+        "num": "VII.1"
+      },
+      "niveaux": [
+        {
+          "id": "1A",
+          "libelle": "Position 1A",
+          "categorie": "ouvrier",
+          "position": "1A",
+          "alias_dsn": [
+            "\\bpos\\w*\\.?\\s*1A\\b",
+            "^\\s*1A\\s*$",
+            "\\bniv\\w*\\.?\\s*1\\b.*\\bA\\b"
+          ]
+        },
+        {
+          "id": "1B",
+          "libelle": "Position 1B",
+          "categorie": "ouvrier",
+          "position": "1B",
+          "alias_dsn": [
+            "\\bpos\\w*\\.?\\s*1B\\b",
+            "^\\s*1B\\s*$",
+            "\\bniv\\w*\\.?\\s*1\\b.*\\bB\\b"
+          ]
+        },
+        {
+          "id": "1C",
+          "libelle": "Position 1C",
+          "categorie": "ouvrier",
+          "position": "1C",
+          "alias_dsn": [
+            "\\bpos\\w*\\.?\\s*1C\\b",
+            "^\\s*1C\\s*$",
+            "\\bniv\\w*\\.?\\s*1\\b.*\\bC\\b"
+          ]
+        },
+        {
+          "id": "2A",
+          "libelle": "Position 2A",
+          "categorie": "ouvrier",
+          "position": "2A",
+          "alias_dsn": [
+            "\\bpos\\w*\\.?\\s*2A\\b",
+            "^\\s*2A\\s*$",
+            "\\bniv\\w*\\.?\\s*2\\b.*\\bA\\b"
+          ]
+        },
+        {
+          "id": "2B",
+          "libelle": "Position 2B",
+          "categorie": "ouvrier",
+          "position": "2B",
+          "alias_dsn": [
+            "\\bpos\\w*\\.?\\s*2B\\b",
+            "^\\s*2B\\s*$",
+            "\\bniv\\w*\\.?\\s*2\\b.*\\bB\\b"
+          ]
+        },
+        {
+          "id": "2C",
+          "libelle": "Position 2C",
+          "categorie": "ouvrier",
+          "position": "2C",
+          "alias_dsn": [
+            "\\bpos\\w*\\.?\\s*2C\\b",
+            "^\\s*2C\\s*$",
+            "\\bniv\\w*\\.?\\s*2\\b.*\\bC\\b"
+          ]
+        },
+        {
+          "id": "3A",
+          "libelle": "Position 3A",
+          "categorie": "ouvrier",
+          "position": "3A",
+          "alias_dsn": [
+            "\\bpos\\w*\\.?\\s*3A\\b",
+            "^\\s*3A\\s*$",
+            "\\bniv\\w*\\.?\\s*3\\b.*\\bA\\b"
+          ]
+        },
+        {
+          "id": "3B",
+          "libelle": "Position 3B",
+          "categorie": "ouvrier",
+          "position": "3B",
+          "alias_dsn": [
+            "\\bpos\\w*\\.?\\s*3B\\b",
+            "^\\s*3B\\s*$",
+            "\\bniv\\w*\\.?\\s*3\\b.*\\bB\\b"
+          ]
+        },
+        {
+          "id": "3C",
+          "libelle": "Position 3C",
+          "categorie": "ouvrier",
+          "position": "3C",
+          "alias_dsn": [
+            "\\bpos\\w*\\.?\\s*3C\\b",
+            "^\\s*3C\\s*$",
+            "\\bniv\\w*\\.?\\s*3\\b.*\\bC\\b"
+          ]
+        },
+        {
+          "id": "4A",
+          "libelle": "Position 4A",
+          "categorie": "agent_maitrise",
+          "position": "4A",
+          "alias_dsn": [
+            "\\bpos\\w*\\.?\\s*4A\\b",
+            "^\\s*4A\\s*$",
+            "\\bniv\\w*\\.?\\s*4\\b.*\\bA\\b"
+          ]
+        },
+        {
+          "id": "4B",
+          "libelle": "Position 4B",
+          "categorie": "agent_maitrise",
+          "position": "4B",
+          "alias_dsn": [
+            "\\bpos\\w*\\.?\\s*4B\\b",
+            "^\\s*4B\\s*$",
+            "\\bniv\\w*\\.?\\s*4\\b.*\\bB\\b"
+          ]
+        },
+        {
+          "id": "5A",
+          "libelle": "Position 5A",
+          "categorie": "agent_maitrise",
+          "position": "5A",
+          "alias_dsn": [
+            "\\bpos\\w*\\.?\\s*5A\\b",
+            "^\\s*5A\\s*$",
+            "\\bniv\\w*\\.?\\s*5\\b.*\\bA\\b"
+          ]
+        },
+        {
+          "id": "5B",
+          "libelle": "Position 5B",
+          "categorie": "agent_maitrise",
+          "position": "5B",
+          "alias_dsn": [
+            "\\bpos\\w*\\.?\\s*5B\\b",
+            "^\\s*5B\\s*$",
+            "\\bniv\\w*\\.?\\s*5\\b.*\\bB\\b"
+          ]
+        },
+        {
+          "id": "5C",
+          "libelle": "Position 5C",
+          "categorie": "agent_maitrise",
+          "position": "5C",
+          "alias_dsn": [
+            "\\bpos\\w*\\.?\\s*5C\\b",
+            "^\\s*5C\\s*$",
+            "\\bniv\\w*\\.?\\s*5\\b.*\\bC\\b"
+          ]
+        },
+        {
+          "id": "6A",
+          "libelle": "Position 6A",
+          "categorie": "agent_maitrise",
+          "position": "6A",
+          "alias_dsn": [
+            "\\bpos\\w*\\.?\\s*6A\\b",
+            "^\\s*6A\\s*$",
+            "\\bniv\\w*\\.?\\s*6\\b.*\\bA\\b"
+          ]
+        },
+        {
+          "id": "6B",
+          "libelle": "Position 6B",
+          "categorie": "agent_maitrise",
+          "position": "6B",
+          "alias_dsn": [
+            "\\bpos\\w*\\.?\\s*6B\\b",
+            "^\\s*6B\\s*$",
+            "\\bniv\\w*\\.?\\s*6\\b.*\\bB\\b"
+          ]
+        },
+        {
+          "id": "7A",
+          "libelle": "Position 7A",
+          "categorie": "cadre",
+          "position": "7A",
+          "alias_dsn": [
+            "\\bpos\\w*\\.?\\s*7A\\b",
+            "^\\s*7A\\s*$",
+            "\\bniv\\w*\\.?\\s*7\\b.*\\bA\\b"
+          ]
+        },
+        {
+          "id": "8A",
+          "libelle": "Position 8A",
+          "categorie": "cadre",
+          "position": "8A",
+          "alias_dsn": [
+            "\\bpos\\w*\\.?\\s*8A\\b",
+            "^\\s*8A\\s*$",
+            "\\bniv\\w*\\.?\\s*8\\b.*\\bA\\b"
+          ]
+        },
+        {
+          "id": "9A",
+          "libelle": "Position 9A",
+          "categorie": "cadre",
+          "position": "9A",
+          "alias_dsn": [
+            "\\bpos\\w*\\.?\\s*9A\\b",
+            "^\\s*9A\\s*$",
+            "\\bniv\\w*\\.?\\s*9\\b.*\\bA\\b"
+          ]
+        },
+        {
+          "id": "9B",
+          "libelle": "Position 9B",
+          "categorie": "cadre",
+          "position": "9B",
+          "alias_dsn": [
+            "\\bpos\\w*\\.?\\s*9B\\b",
+            "^\\s*9B\\s*$",
+            "\\bniv\\w*\\.?\\s*9\\b.*\\bB\\b"
+          ]
+        },
+        {
+          "id": "10A",
+          "libelle": "Position 10A",
+          "categorie": "cadre",
+          "position": "10A",
+          "alias_dsn": [
+            "\\bpos\\w*\\.?\\s*10A\\b",
+            "^\\s*10A\\s*$",
+            "\\bniv\\w*\\.?\\s*10\\b.*\\bA\\b"
+          ]
+        }
+      ]
+    }
+  ],
+  "regles": [
+    {
+      "id": "minima.2026-06",
+      "theme": "minima",
+      "effet": {
+        "debut": "2026-06-01",
+        "fin": "2026-09-30",
+        "condition": "Avenant n° 31 étendu par arrêté du 4 mai 2026 (JO du 8 mai 2026), applicable le 1er jour du mois suivant la publication."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-17",
+      "source": [
+        {
+          "texte": "KALITEXT000054253980",
+          "titre_texte": "Avenant n° 31 du 13 février 2026 relatif aux salaires minima conventionnels",
+          "article": "KALIARTI000054253984",
+          "num": "1er",
+          "extension": "2026-05-08"
+        }
+      ],
+      "parametres": {
+        "unite": "mensuel",
+        "base_horaire_mensuelle": 151.67,
+        "valeurs": [
+          {
+            "niveau": "1A",
+            "montant": 1844.0
+          },
+          {
+            "niveau": "1B",
+            "montant": 1879.0
+          },
+          {
+            "niveau": "1C",
+            "montant": 1913.0
+          },
+          {
+            "niveau": "2A",
+            "montant": 1923.0
+          },
+          {
+            "niveau": "2B",
+            "montant": 1954.0
+          },
+          {
+            "niveau": "2C",
+            "montant": 1986.0
+          },
+          {
+            "niveau": "3A",
+            "montant": 1996.0
+          },
+          {
+            "niveau": "3B",
+            "montant": 2026.0
+          },
+          {
+            "niveau": "3C",
+            "montant": 2057.0
+          },
+          {
+            "niveau": "4A",
+            "montant": 2099.0
+          },
+          {
+            "niveau": "4B",
+            "montant": 2151.0
+          },
+          {
+            "niveau": "5A",
+            "montant": 2233.0
+          },
+          {
+            "niveau": "5B",
+            "montant": 2315.0
+          },
+          {
+            "niveau": "5C",
+            "montant": 2398.0
+          },
+          {
+            "niveau": "6A",
+            "montant": 2533.0
+          },
+          {
+            "niveau": "6B",
+            "montant": 2688.0
+          },
+          {
+            "niveau": "7A",
+            "montant": 2667.0
+          },
+          {
+            "niveau": "8A",
+            "montant": 2874.0
+          },
+          {
+            "niveau": "9A",
+            "montant": 3287.0
+          },
+          {
+            "niveau": "9B",
+            "montant": 4145.0
+          },
+          {
+            "niveau": "10A",
+            "montant": 5023.0
+          }
+        ]
+      },
+      "notes": [
+        "Adhérents des organisations signataires : date d'effet de l'avenant (antérieure).",
+        "Position 7A (premier niveau cadre) inférieure à 6B dans la grille."
+      ]
+    },
+    {
+      "id": "minima.2026-10",
+      "theme": "minima",
+      "effet": {
+        "debut": "2026-10-01",
+        "condition": "Avenant n° 32 (adhérents : 1er juillet 2026) étendu par arrêté du 22 septembre 2026 (JO du 30 septembre 2026) : 1er octobre 2026 pour les autres entreprises."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-17",
+      "source": [
+        {
+          "texte": "KALITEXT000055051016",
+          "titre_texte": "Avenant n° 32 du 3 juillet 2026 relatif aux salaires minima conventionnels",
+          "article": "KALIARTI000055051020",
+          "num": "1er",
+          "extension": "2026-09-30"
+        }
+      ],
+      "parametres": {
+        "unite": "mensuel",
+        "base_horaire_mensuelle": 151.67,
+        "valeurs": [
+          {
+            "niveau": "1A",
+            "montant": 1888.0
+          },
+          {
+            "niveau": "1B",
+            "montant": 1923.0
+          },
+          {
+            "niveau": "1C",
+            "montant": 1957.0
+          },
+          {
+            "niveau": "2A",
+            "montant": 1967.0
+          },
+          {
+            "niveau": "2B",
+            "montant": 1998.0
+          },
+          {
+            "niveau": "2C",
+            "montant": 2030.0
+          },
+          {
+            "niveau": "3A",
+            "montant": 2040.0
+          },
+          {
+            "niveau": "3B",
+            "montant": 2070.0
+          },
+          {
+            "niveau": "3C",
+            "montant": 2101.0
+          },
+          {
+            "niveau": "4A",
+            "montant": 2143.0
+          },
+          {
+            "niveau": "4B",
+            "montant": 2195.0
+          },
+          {
+            "niveau": "5A",
+            "montant": 2277.0
+          },
+          {
+            "niveau": "5B",
+            "montant": 2359.0
+          },
+          {
+            "niveau": "5C",
+            "montant": 2442.0
+          },
+          {
+            "niveau": "6A",
+            "montant": 2577.0
+          },
+          {
+            "niveau": "6B",
+            "montant": 2732.0
+          },
+          {
+            "niveau": "7A",
+            "montant": 2711.0
+          },
+          {
+            "niveau": "8A",
+            "montant": 2918.0
+          },
+          {
+            "niveau": "9A",
+            "montant": 3331.0
+          },
+          {
+            "niveau": "9B",
+            "montant": 4189.0
+          },
+          {
+            "niveau": "10A",
+            "montant": 5067.0
+          }
+        ]
+      },
+      "notes": [
+        "Entreprises adhérentes à une organisation signataire : dès le 1er juillet 2026.",
+        "Si la position 1A passe sous le SMIC, le SMIC s'applique (art. 2 : réunion paritaire prévue)."
+      ]
+    },
+    {
+      "id": "essai",
+      "theme": "periode_essai",
+      "effet": {
+        "debut": "2013-03-15",
+        "condition": "Texte refondu de 2013 (non étendu) reprenant les dispositions étendues de la CCN de 1969 et de ses annexes."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-17",
+      "source": [
+        {
+          "texte": "KALITEXT000028201051",
+          "titre_texte": "Convention collective nationale des vins, cidres, jus de fruits, sirops, spiritueux et liqueurs de France du 13 février 1969, texte refondu du 15 mars 2013",
+          "article": "KALIARTI000028201139",
+          "num": "III.1.1"
+        },
+        {
+          "texte": "KALITEXT000028201051",
+          "titre_texte": "Convention collective nationale des vins, cidres, jus de fruits, sirops, spiritueux et liqueurs de France du 13 février 1969, texte refondu du 15 mars 2013",
+          "article": "KALIARTI000028201141",
+          "num": "III.1.2"
+        },
+        {
+          "texte": "KALITEXT000028201051",
+          "titre_texte": "Convention collective nationale des vins, cidres, jus de fruits, sirops, spiritueux et liqueurs de France du 13 février 1969, texte refondu du 15 mars 2013",
+          "article": "KALIARTI000028201143",
+          "num": "III.1.3"
+        }
+      ],
+      "parametres": {
+        "conclu_le": "2009-05-14",
+        "lignes": [
+          {
+            "categories": [
+              "ouvrier",
+              "employe"
+            ],
+            "duree": 2,
+            "unite": "mois",
+            "renouvellement": 1,
+            "condition": "Commerciaux de terrain : 2 mois renouvelables 2 mois"
+          },
+          {
+            "categories": [
+              "agent_maitrise",
+              "technicien"
+            ],
+            "duree": 3,
+            "unite": "mois",
+            "renouvellement": 1,
+            "condition": "Commerciaux de terrain : 3 mois renouvelables 2 mois"
+          },
+          {
+            "categories": [
+              "cadre"
+            ],
+            "duree": 4,
+            "unite": "mois",
+            "renouvellement": 2
+          }
+        ]
+      },
+      "notes": [
+        "Durées issues des avenants étendus du 14 mai 2009 (n° 45 ouvriers-employés, n° 24 maîtrise, n° 57 cadres).",
+        "Renouvellement une fois, par confirmation écrite avant la fin de la première période."
+      ]
+    },
+    {
+      "id": "preavis",
+      "theme": "preavis",
+      "effet": {
+        "debut": "2013-03-15",
+        "condition": "Texte refondu de 2013 (non étendu) reprenant les dispositions étendues de la CCN de 1969 et de ses annexes."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-17",
+      "source": [
+        {
+          "texte": "KALITEXT000028201051",
+          "titre_texte": "Convention collective nationale des vins, cidres, jus de fruits, sirops, spiritueux et liqueurs de France du 13 février 1969, texte refondu du 15 mars 2013",
+          "article": "KALIARTI000028201193",
+          "num": "III.22.1"
+        },
+        {
+          "texte": "KALITEXT000028201051",
+          "titre_texte": "Convention collective nationale des vins, cidres, jus de fruits, sirops, spiritueux et liqueurs de France du 13 février 1969, texte refondu du 15 mars 2013",
+          "article": "KALIARTI000028201196",
+          "num": "III.22.2"
+        },
+        {
+          "texte": "KALITEXT000028201051",
+          "titre_texte": "Convention collective nationale des vins, cidres, jus de fruits, sirops, spiritueux et liqueurs de France du 13 février 1969, texte refondu du 15 mars 2013",
+          "article": "KALIARTI000028201199",
+          "num": "III.22.3"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "motif": "licenciement",
+            "categories": [
+              "ouvrier",
+              "employe"
+            ],
+            "duree": 1,
+            "unite": "mois"
+          },
+          {
+            "motif": "licenciement",
+            "categories": [
+              "ouvrier",
+              "employe"
+            ],
+            "anciennete_min_annees": 2,
+            "duree": 2,
+            "unite": "mois"
+          },
+          {
+            "motif": "demission",
+            "categories": [
+              "ouvrier",
+              "employe"
+            ],
+            "duree": 1,
+            "unite": "mois"
+          },
+          {
+            "motif": "licenciement",
+            "categories": [
+              "agent_maitrise",
+              "technicien"
+            ],
+            "duree": 2,
+            "unite": "mois"
+          },
+          {
+            "motif": "demission",
+            "categories": [
+              "agent_maitrise",
+              "technicien"
+            ],
+            "duree": 2,
+            "unite": "mois"
+          },
+          {
+            "motif": "licenciement",
+            "categories": [
+              "cadre"
+            ],
+            "duree": 3,
+            "unite": "mois"
+          },
+          {
+            "motif": "demission",
+            "categories": [
+              "cadre"
+            ],
+            "duree": 3,
+            "unite": "mois"
+          }
+        ]
+      },
+      "notes": [
+        "Agents de maîtrise : 2 mois au moins ; cadres : 3 mois au moins, dans les deux sens."
+      ]
+    },
+    {
+      "id": "maladie.oe",
+      "theme": "maladie",
+      "effet": {
+        "debut": "2013-03-15",
+        "condition": "Texte refondu de 2013 (non étendu) reprenant les dispositions étendues de la CCN de 1969 et de ses annexes."
+      },
+      "champ": {
+        "categories": [
+          "ouvrier",
+          "employe"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-17",
+      "source": [
+        {
+          "texte": "KALITEXT000028201051",
+          "titre_texte": "Convention collective nationale des vins, cidres, jus de fruits, sirops, spiritueux et liqueurs de France du 13 février 1969, texte refondu du 15 mars 2013",
+          "article": "KALIARTI000028201157",
+          "num": "III.9.1"
+        }
+      ],
+      "parametres": {
+        "deduction_ij": "brutes",
+        "assiette": "brut",
+        "plafond_net": true,
+        "salaire_reference": "Salaire brut soumis à cotisations, à l'horaire pratiqué pendant l'absence",
+        "decompte": "12 mois glissants",
+        "anciennete_min_mois": 12,
+        "paliers": [
+          {
+            "anciennete_min_annees": 1,
+            "periodes": [
+              {
+                "jours": 30,
+                "taux": 100
+              },
+              {
+                "jours": 45,
+                "taux": 75
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 5,
+            "periodes": [
+              {
+                "jours": 45,
+                "taux": 100
+              },
+              {
+                "jours": 60,
+                "taux": 75
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 15,
+            "periodes": [
+              {
+                "jours": 55,
+                "taux": 100
+              },
+              {
+                "jours": 60,
+                "taux": 75
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 25,
+            "periodes": [
+              {
+                "jours": 72,
+                "taux": 100
+              },
+              {
+                "jours": 72,
+                "taux": 75
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 30,
+            "periodes": [
+              {
+                "jours": 82,
+                "taux": 100
+              },
+              {
+                "jours": 82,
+                "taux": 75
+              }
+            ]
+          }
+        ],
+        "citations": [
+          {
+            "sujet": "assiette",
+            "extrait": "le salaire à prendre en considération est celui de l'intéressé tel qu'il est assujetti aux cotisations de la sécurité sociale (salaire brut)",
+            "num": "III.9.1",
+            "article": "KALIARTI000028201157"
+          },
+          {
+            "sujet": "plafond",
+            "extrait": "d'une rémunération nette supérieure à celle qu'il aurait effectivement perçue s'il avait continué de travailler",
+            "num": "III.9.1",
+            "article": "KALIARTI000028201157"
+          },
+          {
+            "sujet": "decompte",
+            "extrait": "il sera tenu compte des indemnités déjà perçues par l'intéressé pendant les 12 mois précédents",
+            "num": "III.9.1",
+            "article": "KALIARTI000028201157"
+          }
+        ],
+        "origine": "non_professionnelle",
+        "carence_jours": 7
+      },
+      "notes": [
+        "Indemnisation à partir du 8e jour (maladie, accident de trajet) ; jamais moins favorable que le légal.",
+        "Déduction des IJ de sécurité sociale et de la part patronale de la prévoyance."
+      ]
+    },
+    {
+      "id": "maladie.at.oe",
+      "theme": "maladie",
+      "effet": {
+        "debut": "2013-03-15",
+        "condition": "Texte refondu de 2013 (non étendu) reprenant les dispositions étendues de la CCN de 1969 et de ses annexes."
+      },
+      "champ": {
+        "categories": [
+          "ouvrier",
+          "employe"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-17",
+      "source": [
+        {
+          "texte": "KALITEXT000028201051",
+          "titre_texte": "Convention collective nationale des vins, cidres, jus de fruits, sirops, spiritueux et liqueurs de France du 13 février 1969, texte refondu du 15 mars 2013",
+          "article": "KALIARTI000028201157",
+          "num": "III.9.1"
+        }
+      ],
+      "parametres": {
+        "deduction_ij": "brutes",
+        "assiette": "brut",
+        "plafond_net": true,
+        "salaire_reference": "Salaire brut soumis à cotisations, à l'horaire pratiqué pendant l'absence",
+        "decompte": "12 mois glissants",
+        "anciennete_min_mois": 0,
+        "paliers": [
+          {
+            "anciennete_min_annees": 1,
+            "periodes": [
+              {
+                "jours": 30,
+                "taux": 100
+              },
+              {
+                "jours": 45,
+                "taux": 75
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 5,
+            "periodes": [
+              {
+                "jours": 45,
+                "taux": 100
+              },
+              {
+                "jours": 60,
+                "taux": 75
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 15,
+            "periodes": [
+              {
+                "jours": 55,
+                "taux": 100
+              },
+              {
+                "jours": 60,
+                "taux": 75
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 25,
+            "periodes": [
+              {
+                "jours": 72,
+                "taux": 100
+              },
+              {
+                "jours": 72,
+                "taux": 75
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 30,
+            "periodes": [
+              {
+                "jours": 82,
+                "taux": 100
+              },
+              {
+                "jours": 82,
+                "taux": 75
+              }
+            ]
+          }
+        ],
+        "citations": [
+          {
+            "sujet": "assiette",
+            "extrait": "le salaire à prendre en considération est celui de l'intéressé tel qu'il est assujetti aux cotisations de la sécurité sociale (salaire brut)",
+            "num": "III.9.1",
+            "article": "KALIARTI000028201157"
+          },
+          {
+            "sujet": "plafond",
+            "extrait": "d'une rémunération nette supérieure à celle qu'il aurait effectivement perçue s'il avait continué de travailler",
+            "num": "III.9.1",
+            "article": "KALIARTI000028201157"
+          },
+          {
+            "sujet": "decompte",
+            "extrait": "il sera tenu compte des indemnités déjà perçues par l'intéressé pendant les 12 mois précédents",
+            "num": "III.9.1",
+            "article": "KALIARTI000028201157"
+          }
+        ],
+        "origine": "professionnelle",
+        "carence_jours": 0
+      },
+      "notes": [
+        "Accident du travail : dès le 1er jour, condition d'ancienneté ramenée à la période d'essai."
+      ]
+    },
+    {
+      "id": "maladie.am",
+      "theme": "maladie",
+      "effet": {
+        "debut": "2013-03-15",
+        "condition": "Texte refondu de 2013 (non étendu) reprenant les dispositions étendues de la CCN de 1969 et de ses annexes."
+      },
+      "champ": {
+        "categories": [
+          "agent_maitrise",
+          "technicien"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-17",
+      "source": [
+        {
+          "texte": "KALITEXT000028201051",
+          "titre_texte": "Convention collective nationale des vins, cidres, jus de fruits, sirops, spiritueux et liqueurs de France du 13 février 1969, texte refondu du 15 mars 2013",
+          "article": "KALIARTI000028201159",
+          "num": "III.9.2"
+        }
+      ],
+      "parametres": {
+        "deduction_ij": "brutes",
+        "assiette": "non_precise",
+        "plafond_net": false,
+        "salaire_reference": "Appointements mensuels sur la base de la durée du travail de l'entreprise",
+        "decompte": "Année civile",
+        "anciennete_min_mois": 12,
+        "paliers": [
+          {
+            "anciennete_min_annees": 1,
+            "periodes": [
+              {
+                "jours": 60,
+                "taux": 100
+              },
+              {
+                "jours": 60,
+                "taux": 75
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 3,
+            "periodes": [
+              {
+                "jours": 90,
+                "taux": 100
+              },
+              {
+                "jours": 60,
+                "taux": 75
+              }
+            ]
+          }
+        ],
+        "citations": [
+          {
+            "sujet": "decompte",
+            "extrait": "Si plusieurs congés de maladie ou d'accident sont accordés au cours d'une même année civile",
+            "num": "III.9.2",
+            "article": "KALIARTI000028201159"
+          }
+        ],
+        "origine": "toutes",
+        "carence_jours": 0
+      },
+      "notes": [
+        "Dès le 1er jour ; accident du travail ou de trajet : ancienneté ramenée à la période d'essai.",
+        "Déduction des IJ et de la part patronale de la prévoyance."
+      ]
+    },
+    {
+      "id": "maladie.cadres",
+      "theme": "maladie",
+      "effet": {
+        "debut": "2013-03-15",
+        "condition": "Texte refondu de 2013 (non étendu) reprenant les dispositions étendues de la CCN de 1969 et de ses annexes."
+      },
+      "champ": {
+        "categories": [
+          "cadre"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-17",
+      "source": [
+        {
+          "texte": "KALITEXT000028201051",
+          "titre_texte": "Convention collective nationale des vins, cidres, jus de fruits, sirops, spiritueux et liqueurs de France du 13 février 1969, texte refondu du 15 mars 2013",
+          "article": "KALIARTI000028201160",
+          "num": "III.9.3"
+        }
+      ],
+      "parametres": {
+        "deduction_ij": "brutes",
+        "assiette": "non_precise",
+        "plafond_net": false,
+        "salaire_reference": "Traitement de base du dernier mois + 1/12 des primes, gratifications et avantages en nature des 12 derniers mois",
+        "decompte": "Année civile",
+        "anciennete_min_mois": 12,
+        "paliers": [
+          {
+            "anciennete_min_annees": 1,
+            "periodes": [
+              {
+                "jours": 60,
+                "taux": 100
+              },
+              {
+                "jours": 60,
+                "taux": 75
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 3,
+            "periodes": [
+              {
+                "jours": 90,
+                "taux": 100
+              },
+              {
+                "jours": 60,
+                "taux": 75
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 5,
+            "periodes": [
+              {
+                "jours": 120,
+                "taux": 100
+              },
+              {
+                "jours": 60,
+                "taux": 75
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 10,
+            "periodes": [
+              {
+                "jours": 150,
+                "taux": 100
+              },
+              {
+                "jours": 60,
+                "taux": 75
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 15,
+            "periodes": [
+              {
+                "jours": 180,
+                "taux": 100
+              },
+              {
+                "jours": 60,
+                "taux": 75
+              },
+              {
+                "jours": 30,
+                "taux": 50
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 20,
+            "periodes": [
+              {
+                "jours": 180,
+                "taux": 100
+              },
+              {
+                "jours": 60,
+                "taux": 75
+              },
+              {
+                "jours": 120,
+                "taux": 50
+              }
+            ]
+          }
+        ],
+        "citations": [
+          {
+            "sujet": "reference",
+            "extrait": "le traitement de base du dernier mois ; – éventuellement, le 1/12 des primes, gratifications et avantages en nature",
+            "num": "III.9.3",
+            "article": "KALIARTI000028201160"
+          },
+          {
+            "sujet": "decompte",
+            "extrait": "le maximum, en une ou plusieurs périodes, au cours d'une même année civile",
+            "num": "III.9.3",
+            "article": "KALIARTI000028201160"
+          }
+        ],
+        "origine": "toutes",
+        "carence_jours": 0
+      },
+      "notes": [
+        "Mois lus comme 30 jours. Dès le 1er jour ; accident du travail ou de trajet : ancienneté ramenée à la période d'essai.",
+        "Après 15 ans : 6 mois à 100 %, 2 mois à 75 %, 1 mois à 50 % ; après 20 ans : 4 mois à 50 %."
+      ]
+    },
+    {
+      "id": "primes.gratification",
+      "theme": "primes",
+      "effet": {
+        "debut": "2024-01-01",
+        "condition": "Article III.3 issu de l'avenant du 27 janvier 2023, étendu par arrêté du 8 décembre 2023 (JO du 15 décembre 2023)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-17",
+      "source": [
+        {
+          "texte": "KALITEXT000028201051",
+          "titre_texte": "Convention collective nationale des vins, cidres, jus de fruits, sirops, spiritueux et liqueurs de France du 13 février 1969, texte refondu du 15 mars 2013",
+          "article": "KALIARTI000047585982",
+          "num": "III.3"
+        },
+        {
+          "texte": "KALITEXT000047582887",
+          "titre_texte": "Avenant du 27 janvier 2023 relatif à la révision de l'article III.3 « Gratification »",
+          "article": "KALIARTI000047582891",
+          "num": "1er",
+          "extension": "2023-12-15"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "annuelle",
+            "libelle": "Gratification annuelle",
+            "assiette": "Minimum conventionnel de la position du salarié (position 1B jusqu'à 1B) en vigueur au versement",
+            "periodicite": "annuelle",
+            "anciennete_min_mois": 12,
+            "incluse_dans_minimum": false
+          }
+        ]
+      },
+      "notes": [
+        "Au prorata du temps de travail effectif de l'année (congés payés et absences assimilées comptés) ; au prorata en cas de départ.",
+        "Non due si l'entreprise verse déjà des avantages similaires (prime de vacances, de fin d'année, 13e mois) d'un montant au moins égal ; sinon complément.",
+        "Adhérents des organisations signataires : dès le 1er février 2023."
+      ]
+    },
+    {
+      "id": "majorations",
+      "theme": "majorations",
+      "effet": {
+        "debut": "2013-03-15",
+        "condition": "Texte refondu de 2013 (non étendu) reprenant les dispositions étendues de la CCN de 1969 et de ses annexes."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-17",
+      "source": [
+        {
+          "texte": "KALITEXT000028201051",
+          "titre_texte": "Convention collective nationale des vins, cidres, jus de fruits, sirops, spiritueux et liqueurs de France du 13 février 1969, texte refondu du 15 mars 2013",
+          "article": "KALIARTI000028201266",
+          "num": "IV.9"
+        },
+        {
+          "texte": "KALITEXT000028201051",
+          "titre_texte": "Convention collective nationale des vins, cidres, jus de fruits, sirops, spiritueux et liqueurs de France du 13 février 1969, texte refondu du 15 mars 2013",
+          "article": "KALIARTI000028201239",
+          "num": "IV.3.1"
+        },
+        {
+          "texte": "KALITEXT000028201051",
+          "titre_texte": "Convention collective nationale des vins, cidres, jus de fruits, sirops, spiritueux et liqueurs de France du 13 février 1969, texte refondu du 15 mars 2013",
+          "article": "KALIARTI000028201244",
+          "num": "IV.5.1"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "heures_supplementaires",
+            "libelle": "8 premières heures supplémentaires",
+            "de_heure": 36,
+            "a_heure": 43,
+            "taux": 25,
+            "unite": "pourcent"
+          },
+          {
+            "type": "heures_supplementaires",
+            "libelle": "Au-delà",
+            "de_heure": 44,
+            "taux": 50,
+            "unite": "pourcent"
+          },
+          {
+            "type": "dimanche",
+            "libelle": "Dimanche ou jour férié travaillé exceptionnellement",
+            "taux": 100,
+            "unite": "pourcent"
+          },
+          {
+            "type": "dimanche",
+            "libelle": "Dimanche ou jour férié travaillé habituellement",
+            "taux": 50,
+            "unite": "pourcent"
+          },
+          {
+            "type": "nuit",
+            "libelle": "Nuit habituelle (21 h – 6 h)",
+            "taux": 15,
+            "unite": "pourcent"
+          },
+          {
+            "type": "nuit",
+            "libelle": "Nuit exceptionnelle (21 h – 6 h)",
+            "taux": 30,
+            "unite": "pourcent"
+          }
+        ]
+      },
+      "notes": [
+        "Dimanche/férié exceptionnel : 100 % non cumulable avec la majoration d'heures supplémentaires ; habituel : 50 % cumulable.",
+        "Pas de majoration si le travail du dimanche, du férié ou de nuit a été pris en compte par écrit dans la rémunération à l'embauche.",
+        "Repos de remplacement des heures supplémentaires : 125 % puis 150 %."
+      ]
+    },
+    {
+      "id": "temps",
+      "theme": "temps_travail",
+      "effet": {
+        "debut": "2013-03-15",
+        "condition": "Texte refondu de 2013 (non étendu) reprenant les dispositions étendues de la CCN de 1969 et de ses annexes."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-17",
+      "source": [
+        {
+          "texte": "KALITEXT000028201051",
+          "titre_texte": "Convention collective nationale des vins, cidres, jus de fruits, sirops, spiritueux et liqueurs de France du 13 février 1969, texte refondu du 15 mars 2013",
+          "article": "KALIARTI000028201266",
+          "num": "IV.9"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "contingent_hs",
+            "libelle": "Contingent annuel d'heures supplémentaires",
+            "heures": 180,
+            "valeur": "180 heures par salarié (hors forfaits cadres et itinérants de l'accord du 19 avril 2001)"
+          }
+        ]
+      }
+    },
+    {
+      "id": "nuit",
+      "theme": "nuit",
+      "effet": {
+        "debut": "2013-03-15",
+        "condition": "Accord du 19 juillet 2002 sur le travail de nuit (annexe II ter, étendu), repris à l'art. IV.5.1."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-17",
+      "source": [
+        {
+          "texte": "KALITEXT000028201051",
+          "titre_texte": "Convention collective nationale des vins, cidres, jus de fruits, sirops, spiritueux et liqueurs de France du 13 février 1969, texte refondu du 15 mars 2013",
+          "article": "KALIARTI000028201244",
+          "num": "IV.5.1"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "plage",
+            "libelle": "Travail de nuit",
+            "valeur": "21 h à 6 h (autre plage de 9 h incluant 24 h – 5 h par accord)"
+          },
+          {
+            "type": "travailleur_nuit",
+            "libelle": "Travailleur de nuit",
+            "valeur": "2 fois par semaine au moins 3 h de nuit, ou 270 h de nuit sur 12 mois"
+          },
+          {
+            "type": "contrepartie_financiere",
+            "libelle": "Nuit habituelle",
+            "taux": 15
+          },
+          {
+            "type": "contrepartie_financiere",
+            "libelle": "Nuit exceptionnelle",
+            "taux": 30
+          },
+          {
+            "type": "contrepartie_repos",
+            "libelle": "Repos compensateur (travailleurs de nuit)",
+            "jours": 3,
+            "valeur": "3 jours par période de 12 mois"
+          },
+          {
+            "type": "autre",
+            "libelle": "Indemnité de panier",
+            "valeur": "2 fois le salaire horaire minimum de la catégorie la moins élevée de l'établissement, par poste de nuit (travailleurs de nuit ou au moins 4 h entre 21 h et 6 h)"
+          }
+        ]
+      }
+    },
+    {
+      "id": "conges",
+      "theme": "conges",
+      "effet": {
+        "debut": "2013-03-15",
+        "condition": "Texte refondu de 2013 (non étendu) reprenant les dispositions étendues de la CCN de 1969 et de ses annexes."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-17",
+      "source": [
+        {
+          "texte": "KALITEXT000028201051",
+          "titre_texte": "Convention collective nationale des vins, cidres, jus de fruits, sirops, spiritueux et liqueurs de France du 13 février 1969, texte refondu du 15 mars 2013",
+          "article": "KALIARTI000028201167",
+          "num": "III.11.1"
+        },
+        {
+          "texte": "KALITEXT000028201051",
+          "titre_texte": "Convention collective nationale des vins, cidres, jus de fruits, sirops, spiritueux et liqueurs de France du 13 février 1969, texte refondu du 15 mars 2013",
+          "article": "KALIARTI000028201168",
+          "num": "III.11.2"
+        },
+        {
+          "texte": "KALITEXT000028201051",
+          "titre_texte": "Convention collective nationale des vins, cidres, jus de fruits, sirops, spiritueux et liqueurs de France du 13 février 1969, texte refondu du 15 mars 2013",
+          "article": "KALIARTI000028201169",
+          "num": "III.11.3"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "cadre",
+            "libelle": "Agents de maîtrise et cadres au forfait incluant des heures supplémentaires",
+            "jours": 2,
+            "unite": "ouvrables",
+            "condition": "Plus d'un an de présence dans la catégorie au 1er juin"
+          }
+        ]
+      },
+      "notes": [
+        "Maladie indemnisée (art. III.9) comptée comme travail effectif pour les congés dans la limite de 2 mois, après 1 an d'ancienneté ; accident du travail limité à 1 an ininterrompu (la loi ne limite plus)."
+      ]
+    },
+    {
+      "id": "absences",
+      "theme": "absences",
+      "effet": {
+        "debut": "2013-03-15",
+        "condition": "Texte refondu de 2013 (non étendu) reprenant les dispositions étendues de la CCN de 1969 et de ses annexes."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-17",
+      "source": [
+        {
+          "texte": "KALITEXT000028201051",
+          "titre_texte": "Convention collective nationale des vins, cidres, jus de fruits, sirops, spiritueux et liqueurs de France du 13 février 1969, texte refondu du 15 mars 2013",
+          "article": "KALIARTI000028201170",
+          "num": "III.12"
+        },
+        {
+          "texte": "KALITEXT000028201051",
+          "titre_texte": "Convention collective nationale des vins, cidres, jus de fruits, sirops, spiritueux et liqueurs de France du 13 février 1969, texte refondu du 15 mars 2013",
+          "article": "KALIARTI000028201172",
+          "num": "III.13.1"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "evenement": "mariage_pacs",
+            "libelle": "Mariage ou PACS",
+            "jours": 6,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "mariage_enfant",
+            "libelle": "Mariage ou PACS d'un enfant",
+            "jours": 2,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "autre",
+            "libelle": "Mariage ou PACS d'un frère, d'une sœur, des parents ou beaux-parents",
+            "jours": 1,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "autre",
+            "libelle": "Baptême ou communion solennelle d'un enfant",
+            "jours": 1,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_conjoint",
+            "libelle": "Décès du conjoint",
+            "jours": 4,
+            "unite": "ouvrables",
+            "condition": "La loi prévoit 3 jours ; décès d'un enfant : la loi (12 ou 14 jours) est plus favorable"
+          },
+          {
+            "evenement": "deces_enfant",
+            "libelle": "Décès d'un enfant",
+            "jours": 4,
+            "unite": "ouvrables",
+            "condition": "Légal plus favorable : 12 jours, 14 si moins de 25 ans, plus 8 jours de congé de deuil"
+          },
+          {
+            "evenement": "deces_parent",
+            "libelle": "Décès des parents",
+            "jours": 3,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_beau_parent",
+            "libelle": "Décès des beaux-parents",
+            "jours": 3,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_frere_soeur",
+            "libelle": "Décès d'un frère ou d'une sœur",
+            "jours": 1,
+            "unite": "ouvrables",
+            "condition": "La loi prévoit 3 jours"
+          },
+          {
+            "evenement": "deces_grand_parent",
+            "libelle": "Décès d'un grand-parent, beau-frère, belle-sœur",
+            "jours": 1,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "naissance",
+            "libelle": "Naissance ou adoption",
+            "jours": 3,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "demenagement",
+            "libelle": "Déménagement",
+            "jours": 1,
+            "unite": "ouvrables",
+            "condition": "1 jour par an"
+          },
+          {
+            "evenement": "autre",
+            "libelle": "Journée défense et citoyenneté",
+            "jours": 1,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "enfant_malade",
+            "libelle": "Enfant malade de moins de 12 ans",
+            "jours": 10,
+            "unite": "ouvrables",
+            "anciennete_min_mois": 12,
+            "condition": "10 jours par an, payés à 50 %, sur certificat médical"
+          }
+        ]
+      },
+      "notes": [
+        "+1 jour si l'événement a lieu à plus de 500 km (sauf mariage du salarié).",
+        "Annonce du handicap d'un enfant : légal (5 jours)."
+      ]
+    },
+    {
+      "id": "feries",
+      "theme": "feries",
+      "effet": {
+        "debut": "2013-03-15",
+        "condition": "Texte refondu de 2013 (non étendu) reprenant les dispositions étendues de la CCN de 1969 et de ses annexes."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-17",
+      "source": [
+        {
+          "texte": "KALITEXT000028201051",
+          "titre_texte": "Convention collective nationale des vins, cidres, jus de fruits, sirops, spiritueux et liqueurs de France du 13 février 1969, texte refondu du 15 mars 2013",
+          "article": "KALIARTI000028201242",
+          "num": "IV.4"
+        },
+        {
+          "texte": "KALITEXT000028201051",
+          "titre_texte": "Convention collective nationale des vins, cidres, jus de fruits, sirops, spiritueux et liqueurs de France du 13 février 1969, texte refondu du 15 mars 2013",
+          "article": "KALIARTI000028201239",
+          "num": "IV.3.1"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "maintien_salaire",
+            "libelle": "Jours fériés légaux chômés",
+            "valeur": "Indemnisés sur la base du salaire perdu, sans récupération",
+            "condition": "Présence la veille et le lendemain, sauf congé, maladie, accident ou autorisation"
+          },
+          {
+            "type": "travaille",
+            "libelle": "Férié travaillé",
+            "valeur": "100 % exceptionnel ; 50 % habituel"
+          }
+        ]
+      }
+    },
+    {
+      "id": "anciennete-absences",
+      "theme": "anciennete_absences",
+      "effet": {
+        "debut": "2013-03-15",
+        "condition": "Texte refondu de 2013 (non étendu) reprenant les dispositions étendues de la CCN de 1969 et de ses annexes."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-17",
+      "source": [
+        {
+          "texte": "KALITEXT000028201051",
+          "titre_texte": "Convention collective nationale des vins, cidres, jus de fruits, sirops, spiritueux et liqueurs de France du 13 février 1969, texte refondu du 15 mars 2013",
+          "article": "KALIARTI000028201191",
+          "num": "III.21"
+        }
+      ],
+      "parametres": {
+        "pour": [
+          "tous"
+        ],
+        "lignes": [
+          {
+            "absence": "maladie",
+            "prise_en_compte": "totale",
+            "article": "III.21",
+            "condition": "« Les maladies, accidents ou maternité »"
+          },
+          {
+            "absence": "accident_travail",
+            "prise_en_compte": "totale",
+            "article": "III.21"
+          },
+          {
+            "absence": "maladie_professionnelle",
+            "prise_en_compte": "totale",
+            "article": "III.21"
+          },
+          {
+            "absence": "accident_trajet",
+            "prise_en_compte": "totale",
+            "article": "III.21"
+          },
+          {
+            "absence": "maternite",
+            "prise_en_compte": "totale",
+            "article": "III.21"
+          },
+          {
+            "absence": "conges_payes",
+            "prise_en_compte": "totale",
+            "article": "III.21"
+          },
+          {
+            "absence": "absences_autorisees",
+            "libelle": "Congés exceptionnels de courte durée",
+            "prise_en_compte": "totale",
+            "article": "III.21"
+          },
+          {
+            "absence": "service_national",
+            "prise_en_compte": "totale",
+            "article": "III.21"
+          }
+        ]
+      },
+      "notes": [
+        "Comptent aussi les passages dans d'autres établissements, filiales ou sociétés liées à la demande de l'employeur.",
+        "Les autres absences suivent le Code du travail."
+      ]
+    }
+  ],
+  "sans_disposition": {
+    "anciennete": "Pas de prime d'ancienneté conventionnelle relevée au niveau national.",
+    "avantages": "Pas d'avantage en nature chiffré ; buvette réglée par le règlement intérieur."
+  },
+  "notes": [
+    "Positions 1 à 3 : ouvriers et employés ; 4 à 6 : agents de maîtrise et techniciens ; 7 à 10 : cadres et ingénieurs.",
+    "Des grilles régionales ou propres au cognac (chais) peuvent exister ; elles ne peuvent être inférieures aux minima nationaux.",
+    "Texte refondu de 2013 (non étendu) reprenant les dispositions étendues de la CCN de 1969 et de ses annexes."
+  ]
+}
