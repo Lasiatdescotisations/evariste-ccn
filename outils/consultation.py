@@ -21,7 +21,7 @@ data = [charger(f) for f in sorted(glob.glob(os.path.join(R, "ccn", "*.json")))]
 site = None
 if "--site" in sys.argv:
     i = sys.argv.index("--site")
-    site = {"depot": sys.argv[i + 1], "branche": "main", "titre": "Évariste CCN", "sous_titre": "Convention collective exécutable",
+    site = {"depot": sys.argv[i + 1], "branche": "main", "titre": "Évariste CCN", "sous_titre": "La convention collective exécutable et libre",
             "licence_donnees": "Licence Ouverte 2.0 (Etalab)", "licence_code": "licence MIT"}
     out = sys.argv[i + 2] if len(sys.argv) > i + 2 else os.path.join(R, "site", "index.html")
 else:
@@ -40,7 +40,7 @@ html = (open(os.path.join(R, "outils", "consultation.tpl.html"), encoding="utf-8
         .replace("/*DATA*/[]", blob).replace("/*CT*/null", lire("reference", "code-travail.json"))
         .replace("/*SMIC*/null", lire("reference", "smic.json")).replace("/*SITE*/null", json.dumps(site, ensure_ascii=False)).replace("/*VER*/null", json.dumps(ver)))
 if site:
-    html = re.sub(r"<title>.*?</title>", "<title>Évariste CCN · Convention collective exécutable</title>", html, count=1)
+    html = re.sub(r"<title>.*?</title>", "<title>Évariste CCN · La convention collective exécutable et libre</title>", html, count=1)
 os.makedirs(os.path.dirname(out), exist_ok=True)
 open(out, "w", encoding="utf-8").write(html)
 print(out, len(html))
