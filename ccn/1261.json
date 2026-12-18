@@ -34,20 +34,18 @@
   ],
   "regles": [
     {
-      "id": "minima.socle",
+      "id": "minima.socle.2026",
       "theme": "minima",
       "effet": {
-        "debut": "2025-01-01",
-        "condition": "Chapitre V (système de rémunération) dans sa version en vigueur depuis le 1er janvier 2025 (étendu)."
+        "debut": "2026-01-01",
+        "condition": "Chapitre V, article 1.1.1, tel que publié par la branche (alisfa.fr) : salaire socle au 1er janvier 2026. Version KALI encore à 22 100 € (2024)."
       },
-      "statut": "relu",
+      "statut": "brouillon",
       "verifie_le": "2026-12-18",
       "source": [
         {
-          "texte": "KALITEXT000005677408",
-          "titre_texte": "Convention collective nationale des acteurs du lien social et familial : centres sociaux et socioculturels, associations d'accueil de jeunes enfants, associations de développement social local du 4 juin 1983",
-          "article": "KALIARTI000051320281",
-          "num": "V-1"
+          "num": "Chapitre V, art. 1.1.1 (texte de la branche)",
+          "url": "https://www.alisfa.fr/convention-collective/thematiques/convention-collective-nationale/chapitre-v-systeme-de-remuneration/"
         },
         {
           "texte": "KALITEXT000005677408",
@@ -59,19 +57,19 @@
       "parametres": {
         "unite": "annuel",
         "valeur_point": 55,
-        "fixe": 22100,
+        "fixe": 23000,
         "base_horaire_mensuelle": 151.67,
         "valeurs": [
           {
             "niveau": "socle",
-            "montant": 22100
+            "montant": 23000
           }
         ],
         "assiette": "Salaire socle + pesée de l'emploi × 55 € + points d'ancienneté de branche et de compétences × 55 €"
       },
       "notes": [
-        "Montants fixés « au 1er janvier 2024 » par le texte en vigueur : aucun avenant de revalorisation postérieur dans KALI au 18/12/2026 (à vérifier sur alisfa.fr).",
-        "Le salaire socle (22 100 € par an, 1 841,67 € par mois) est sous le SMIC au 1er décembre 2026 (22 768,20 € par an) : le SMIC s'applique.",
+        "Montant relevé sur alisfa.fr le 18/12/2026 (23 000 € au 1er janvier 2026, soit 1 916,67 € par mois) ; KALI affiche encore 22 100 € au 1er janvier 2024. Calendrier annoncé : 22 600 € (2025), 23 000 € (2026), 23 300 € (2027), à confirmer pour 2027.",
+        "Valeur du point : 55 € (inchangée).",
         "Annuels, payés par douzième, sur un équivalent temps plein.",
         "La pesée (points par critère) dépend de l'emploi : pas de grille fermée de niveaux."
       ]

@@ -630,7 +630,7 @@
             ],
             "duree": 2,
             "unite": "semaines",
-            "condition": "De 3 à 6 mois"
+            "condition": "De 3 à 6 mois (1 semaine avant 3 mois)"
           },
           {
             "motif": "tous",
@@ -638,16 +638,25 @@
               "agent_maitrise"
             ],
             "anciennete_min_annees": 0.5,
-            "duree": 2,
+            "duree": 1,
             "unite": "mois"
           },
           {
-            "motif": "tous",
+            "motif": "demission",
             "categories": [
               "agent_maitrise"
             ],
             "anciennete_min_annees": 2,
-            "duree": 3,
+            "duree": 1,
+            "unite": "mois"
+          },
+          {
+            "motif": "licenciement",
+            "categories": [
+              "agent_maitrise"
+            ],
+            "anciennete_min_annees": 2,
+            "duree": 2,
             "unite": "mois"
           },
           {
@@ -681,7 +690,7 @@
       },
       "notes": [
         "Agents : 1 jour ouvré de 15 jours à 1 mois, 2 jours ouvrés de 1 à 2 mois.",
-        "Agents de maîtrise : le tableau distingue encore « niveaux I à III » (1 mois de 6 mois à 2 ans ; au-delà 1 mois en démission, 2 mois en licenciement) et « niveaux IV et V » (retenus ici) : correspondance avec les niveaux actuels à confirmer."
+        "Agents de maîtrise : le tableau distingue encore « niveaux I à III » (1 mois de 6 mois à 2 ans ; au-delà 1 mois en démission, 2 mois en licenciement) et « niveaux IV et V » (2 mois de 6 mois à 2 ans, 3 mois au-delà). Les agents de maîtrise ayant 3 niveaux, la colonne « niveaux I à III » est retenue (lecture vérifiée sur Légifrance le 18/12/2026, correspondance non écrite dans le texte)."
       ]
     },
     {
