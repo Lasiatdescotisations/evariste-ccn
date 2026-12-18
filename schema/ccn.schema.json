@@ -268,7 +268,8 @@
             "anciennete_absences",
             "assiette_minima",
             "contrats_particuliers",
-            "indemnites"
+            "indemnites",
+            "taux"
           ]
         },
         "effet": {
@@ -657,6 +658,22 @@
             "properties": {
               "parametres": {
                 "$ref": "#/$defs/p_indemnites"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "theme": {
+                "const": "taux"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "parametres": {
+                "$ref": "#/$defs/p_taux"
               }
             }
           }
@@ -1930,6 +1947,89 @@
                     }
                   }
                 }
+              }
+            }
+          }
+        },
+        "notes": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "p_taux": {
+      "type": "object",
+      "required": [
+        "type",
+        "lignes"
+      ],
+      "additionalProperties": false,
+      "description": "Taux et contributions conventionnels (prévoyance, complémentaire santé, formation, paritarisme).",
+      "properties": {
+        "type": {
+          "enum": [
+            "prevoyance",
+            "sante",
+            "formation",
+            "paritarisme",
+            "autre"
+          ]
+        },
+        "organisme": {
+          "type": "string",
+          "description": "Organisme recommandé ou collecteur (OPCO, assureur, association paritaire)."
+        },
+        "lignes": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "required": [
+              "libelle"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "libelle": {
+                "type": "string"
+              },
+              "salaries": {
+                "type": "string"
+              },
+              "assiette": {
+                "type": "string",
+                "description": "Ex. tranche 1, tranche 2, masse salariale brute, PMSS."
+              },
+              "taux": {
+                "type": "number",
+                "description": "Taux total en %."
+              },
+              "taux_employeur": {
+                "type": "number"
+              },
+              "taux_salarie": {
+                "type": "number"
+              },
+              "montant": {
+                "type": "number",
+                "description": "Montant en euros (cotisation forfaitaire, minimum)."
+              },
+              "unite": {
+                "enum": [
+                  "pourcent",
+                  "pour_mille",
+                  "euros_mois",
+                  "euros_an",
+                  "pourcent_pmss"
+                ]
+              },
+              "repartition": {
+                "type": "string",
+                "description": "Règle de répartition employeur / salarié en clair."
+              },
+              "condition": {
+                "type": "string"
               }
             }
           }

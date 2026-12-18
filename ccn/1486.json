@@ -1716,6 +1716,150 @@
       "notes": [
         "Reprise automatique de l'outil de calcul d'indemnités V4.10 (moteur contrôlé contre le simulateur du Code du travail numérique). Barème en mois de salaire de référence, calculé pour un salarié de 45 ans (et 58 ans si l'âge change le montant)."
       ]
+    },
+    {
+      "id": "taux.prevoyance.2026",
+      "theme": "taux",
+      "effet": {
+        "debut": "2026-07-01",
+        "fin": null,
+        "condition": "1er juillet 2026 (avenant n° 8, étendu par arrêté du 21 mai 2026)"
+      },
+      "statut": "brouillon",
+      "source": [
+        {
+          "texte": "KALITEXT000054091937",
+          "article": "KALIARTI000054091945",
+          "num": "5",
+          "titre_texte": "Avenant n° 8 du 16 décembre 2025 à l'accord du 27 mars 1997 relatif à la prévoyance lourde",
+          "extension": "2026-05-21"
+        }
+      ],
+      "parametres": {
+        "type": "prevoyance",
+        "lignes": [
+          {
+            "libelle": "Prévoyance lourde (régime de branche)",
+            "assiette": "Tranche 1",
+            "taux": 0.85,
+            "unite": "pourcent"
+          },
+          {
+            "libelle": "Prévoyance lourde (régime de branche)",
+            "assiette": "Tranche 2",
+            "taux": 1.1,
+            "unite": "pourcent"
+          }
+        ],
+        "notes": [
+          "Répartition propre à chaque entreprise, la part salariale ne pouvant dépasser 50 % du total (annexe I, 3).",
+          "Cadres : la cotisation de 1,50 % de la tranche 1 à la charge exclusive de l'employeur (ANI du 17 novembre 2017) reste due ; la part employeur du régime de branche s'y impute."
+        ]
+      }
+    },
+    {
+      "id": "taux.sante.2024",
+      "theme": "taux",
+      "effet": {
+        "debut": "2024-07-01",
+        "fin": null,
+        "condition": "1er juillet 2024 (avenant n° 6 du 14 décembre 2023)"
+      },
+      "statut": "brouillon",
+      "source": [
+        {
+          "texte": "KALITEXT000049300374",
+          "article": "KALIARTI000049300385",
+          "num": "Article",
+          "titre_texte": "Avenant n° 6 du 14 décembre 2023 à l'accord du 7 octobre 2015 relatif à la complémentaire santé portant revalorisation des cotisations",
+          "extension": "2024-05-29"
+        }
+      ],
+      "parametres": {
+        "type": "sante",
+        "lignes": [
+          {
+            "libelle": "Complémentaire santé : cotisations de base et options",
+            "condition": "Tableau non reproduit dans KALI : BOCC 2024-6, legifrance.gouv.fr/download/file/pdf/boc_20240006_0000_0004.pdf/BOCC (exemple de l'avenant : option 1 obligatoire hors Alsace-Moselle 66,00 €)."
+          }
+        ]
+      },
+      "notes": [
+        "Montants à relever dans le bulletin officiel (tableau en pièce jointe)."
+      ]
+    },
+    {
+      "id": "taux.formation.2023",
+      "theme": "taux",
+      "effet": {
+        "debut": "2023-04-14",
+        "fin": null,
+        "condition": "Collecte à partir de la masse salariale 2023 (avenant n° 3 du 27 octobre 2022, étendu le 31 mars 2023)"
+      },
+      "statut": "brouillon",
+      "source": [
+        {
+          "texte": "KALITEXT000047007009",
+          "article": "KALIARTI000047007015",
+          "num": "2",
+          "titre_texte": "Avenant n° 3 du 27 octobre 2022 à l'accord du 31 octobre 2019 relatif à la formation professionnelle, au développement des compétences et à l'employabilité",
+          "extension": "2023-03-31"
+        }
+      ],
+      "parametres": {
+        "type": "formation",
+        "organisme": "Opco Atlas",
+        "lignes": [
+          {
+            "libelle": "Contribution conventionnelle au développement des compétences",
+            "salaries": "Entreprises de 50 salariés et plus",
+            "assiette": "Masse salariale annuelle brute",
+            "taux": 0.1,
+            "unite": "pourcent"
+          },
+          {
+            "libelle": "Contribution conventionnelle au développement des compétences",
+            "salaries": "Entreprises de 1 à 49 salariés",
+            "assiette": "Masse salariale annuelle brute",
+            "taux": 0.05,
+            "unite": "pourcent",
+            "montant": 25,
+            "condition": "Versement minimum de 25 € par entreprise"
+          }
+        ]
+      }
+    },
+    {
+      "id": "taux.paritarisme.2021",
+      "theme": "taux",
+      "effet": {
+        "debut": "2021-04-29",
+        "fin": null,
+        "condition": "Accord du 25 octobre 2007 modifié le 28 avril 2021 (étendu le 4 février 2022)"
+      },
+      "statut": "brouillon",
+      "source": [
+        {
+          "texte": "KALITEXT000019385034",
+          "article": "KALIARTI000044185973",
+          "num": "3",
+          "titre_texte": "Accord du 25 octobre 2007 relatif aux missions de l'ADESATT et au financement du paritarisme",
+          "extension": "2022-02-04"
+        }
+      ],
+      "parametres": {
+        "type": "paritarisme",
+        "organisme": "ADESATT",
+        "lignes": [
+          {
+            "libelle": "Contribution au financement du paritarisme (ADESATT)",
+            "assiette": "Masse salariale brute au 31 décembre de l'année précédente (DSN)",
+            "taux": 0.2,
+            "unite": "pour_mille",
+            "taux_employeur": 0.2
+          }
+        ]
+      }
     }
   ],
   "sans_disposition": {

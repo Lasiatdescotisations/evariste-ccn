@@ -1137,6 +1137,104 @@
       "notes": [
         "Reprise automatique de l'outil de calcul d'indemnités V4.10 (moteur contrôlé contre le simulateur du Code du travail numérique). Barème en mois de salaire de référence, calculé pour un salarié de 45 ans (et 58 ans si l'âge change le montant)."
       ]
+    },
+    {
+      "id": "taux.prevoyance.2025",
+      "theme": "taux",
+      "effet": {
+        "debut": "2025-01-01",
+        "fin": null,
+        "condition": "1er janvier 2025 (avenant n° 205 du 17 octobre 2024, étendu le 16 décembre 2024)"
+      },
+      "statut": "brouillon",
+      "source": [
+        {
+          "texte": "KALITEXT000050828763",
+          "article": "KALIARTI000050828767",
+          "num": "1er",
+          "titre_texte": "Avenant n° 205 du 17 octobre 2024 relatif à la modification du chapitre X « Prévoyance » de la convention collective",
+          "extension": "2024-12-16"
+        }
+      ],
+      "parametres": {
+        "type": "prevoyance",
+        "lignes": [
+          {
+            "libelle": "Prévoyance conventionnelle",
+            "assiette": "Rémunération brute (TA/TB)",
+            "taux": 0.97,
+            "taux_employeur": 0.485,
+            "taux_salarie": 0.485,
+            "unite": "pourcent"
+          }
+        ]
+      }
+    },
+    {
+      "id": "taux.paritarisme.2027",
+      "theme": "taux",
+      "effet": {
+        "debut": "2027-01-01",
+        "fin": null,
+        "condition": "1er janvier 2027 (avenant n° 214 du 23 septembre 2025, étendu le 6 février 2026)"
+      },
+      "statut": "brouillon",
+      "source": [
+        {
+          "texte": "KALITEXT000053401858",
+          "article": "KALIARTI000053401862",
+          "num": "1er",
+          "titre_texte": "Avenant n° 214 du 23 septembre 2025 relatif à la contribution conventionnelle paritarisme",
+          "extension": "2026-02-06"
+        }
+      ],
+      "parametres": {
+        "type": "paritarisme",
+        "lignes": [
+          {
+            "libelle": "Contribution conventionnelle paritarisme",
+            "assiette": "Masse salariale brute (assiette formation continue)",
+            "taux": 0.09,
+            "taux_employeur": 0.09,
+            "unite": "pourcent",
+            "montant": 3,
+            "condition": "Versement minimum de 3 €"
+          }
+        ]
+      }
+    },
+    {
+      "id": "taux.paritarisme.2024.2",
+      "theme": "taux",
+      "effet": {
+        "debut": "2024-01-01",
+        "fin": "2026-12-31",
+        "condition": "1er janvier 2024 (avenant n° 180 du 14 avril 2023, étendu le 22 septembre 2023)"
+      },
+      "statut": "brouillon",
+      "source": [
+        {
+          "texte": "KALITEXT000047783069",
+          "article": "KALIARTI000047783073",
+          "num": "1er",
+          "titre_texte": "Avenant n° 180 du 14 avril 2023 relatif à la contribution conventionnelle paritarisme",
+          "extension": "2023-09-22"
+        }
+      ],
+      "parametres": {
+        "type": "paritarisme",
+        "lignes": [
+          {
+            "libelle": "Contribution conventionnelle paritarisme",
+            "assiette": "Masse salariale brute (assiette formation continue)",
+            "taux": 0.08,
+            "taux_employeur": 0.08,
+            "unite": "pourcent",
+            "montant": 3,
+            "condition": "Versement minimum de 3 €"
+          }
+        ]
+      }
     }
   ],
   "sans_disposition": {

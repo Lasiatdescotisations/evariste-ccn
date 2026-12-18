@@ -1590,6 +1590,167 @@
       "notes": [
         "Reprise automatique de l'outil de calcul d'indemnités V4.10 (moteur contrôlé contre le simulateur du Code du travail numérique). Barème en mois de salaire de référence, calculé pour un salarié de 45 ans (et 58 ans si l'âge change le montant)."
       ]
+    },
+    {
+      "id": "taux.prevoyance.2021",
+      "theme": "taux",
+      "effet": {
+        "debut": "2021-07-01",
+        "fin": null,
+        "condition": "1er juillet 2021 (avenant n° 2 du 10 mai 2021 à l'avenant n° 1 du 13 juillet 2004, étendu le 17 décembre 2021)"
+      },
+      "statut": "brouillon",
+      "source": [
+        {
+          "texte": "KALITEXT000044201741",
+          "article": "KALIARTI000044201745",
+          "num": "1er",
+          "titre_texte": "Avenant n° 2 du 10 mai 2021 à l'avenant n° 1 du 13 juillet 2004 relatif à la prévoyance",
+          "extension": "2021-12-17"
+        }
+      ],
+      "parametres": {
+        "type": "prevoyance",
+        "lignes": [
+          {
+            "libelle": "Prévoyance conventionnelle (tous salariés)",
+            "assiette": "Salaire de référence (art. 18.3)",
+            "taux": 0.86,
+            "taux_employeur": 0.43,
+            "taux_salarie": 0.43,
+            "unite": "pourcent",
+            "repartition": "50 % employeur, 50 % salarié ; décès et annexes 0,29 %, rente éducation et handicap 0,16 %, incapacité 0,22 %, invalidité 0,19 %"
+          }
+        ],
+        "notes": [
+          "Cadres : la part employeur s'impute sur la cotisation de 1,50 % de la tranche 1 à la charge exclusive de l'employeur (ANI du 17 novembre 2017)."
+        ]
+      }
+    },
+    {
+      "id": "taux.sante.2022",
+      "theme": "taux",
+      "effet": {
+        "debut": "2022-07-01",
+        "fin": null,
+        "condition": "1er juillet 2022 (accord du 28 juin 2022, non étendu)"
+      },
+      "statut": "brouillon",
+      "source": [
+        {
+          "texte": "KALITEXT000046366445",
+          "article": "KALIARTI000046366494",
+          "num": "11.1",
+          "titre_texte": "Accord du 28 juin 2022 relatif au régime conventionnel de frais de santé",
+          "extension": null
+        }
+      ],
+      "parametres": {
+        "type": "sante",
+        "lignes": [
+          {
+            "libelle": "Frais de santé : part salariale maximale",
+            "salaries": "Régime général",
+            "assiette": "PMSS",
+            "taux": 0.47,
+            "unite": "pourcent_pmss"
+          },
+          {
+            "libelle": "Frais de santé : part salariale maximale",
+            "salaries": "Alsace-Moselle",
+            "assiette": "PMSS",
+            "taux": 0.34,
+            "unite": "pourcent_pmss"
+          },
+          {
+            "libelle": "Frais de santé : part employeur minimale",
+            "salaries": "Régime général",
+            "assiette": "PMSS",
+            "taux": 0.9,
+            "unite": "pourcent_pmss"
+          },
+          {
+            "libelle": "Frais de santé : part employeur minimale",
+            "salaries": "Alsace-Moselle",
+            "assiette": "PMSS",
+            "taux": 0.66,
+            "unite": "pourcent_pmss"
+          }
+        ]
+      },
+      "champ": {
+        "adherents": [
+          "organisations patronales signataires de l'accord du 28 juin 2022"
+        ]
+      },
+      "notes": [
+        "Accord non étendu : s'impose aux entreprises adhérentes des organisations signataires."
+      ]
+    },
+    {
+      "id": "taux.formation.2024",
+      "theme": "taux",
+      "effet": {
+        "debut": "2024-06-19",
+        "fin": null,
+        "condition": "Prise d'effet à l'extension de l'accord du 19 juin 2024 (art. 4), date d'extension non relevée"
+      },
+      "statut": "brouillon",
+      "source": [
+        {
+          "texte": "KALITEXT000050394754",
+          "article": "KALIARTI000050394760",
+          "num": "2",
+          "titre_texte": "Accord du 19 juin 2024 relatif à la contribution conventionnelle pour le développement de la formation professionnelle",
+          "extension": null
+        }
+      ],
+      "parametres": {
+        "type": "formation",
+        "lignes": [
+          {
+            "libelle": "Contribution conventionnelle formation professionnelle (taux cible)",
+            "assiette": "Revenus d'activité des salariés",
+            "taux": 0.5,
+            "unite": "pourcent",
+            "condition": "Montée progressive : 0,2 % la 1re année, 0,35 % la 2e, 0,5 % à partir de la 3e"
+          }
+        ]
+      },
+      "notes": [
+        "Année d'application à vérifier : le taux de l'année en cours dépend de la date d'extension."
+      ]
+    },
+    {
+      "id": "taux.paritarisme.2025",
+      "theme": "taux",
+      "effet": {
+        "debut": "2025-07-04",
+        "fin": null,
+        "condition": "Accord du 22 janvier 2019 relatif à la CPPNI, version étendue le 30 juin 2025"
+      },
+      "statut": "brouillon",
+      "source": [
+        {
+          "texte": "KALITEXT000038688196",
+          "article": "KALIARTI000051946272",
+          "num": "2",
+          "titre_texte": "Accord du 22 janvier 2019 relatif à la mise en place de la CPPNI",
+          "extension": "2025-06-30"
+        }
+      ],
+      "parametres": {
+        "type": "paritarisme",
+        "lignes": [
+          {
+            "libelle": "Contribution au dialogue social",
+            "assiette": "Ensemble des rémunérations brutes",
+            "taux": 0.05,
+            "taux_employeur": 0.05,
+            "unite": "pourcent"
+          }
+        ]
+      }
     }
   ],
   "sans_disposition": {

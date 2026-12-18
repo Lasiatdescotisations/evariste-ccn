@@ -84,7 +84,7 @@ def valider(chemin, validateur, kali):
             manquants = grilles[g] - {v["niveau"] for v in p["valeurs"]}
             if manquants:
                 alertes.append(f"règle {r['id']} : pas de minimum pour {sorted(manquants)}")
-        cle = (r["theme"], json.dumps(champ, sort_keys=True), p.get("origine", "toutes"))
+        cle = (r["theme"], json.dumps(champ, sort_keys=True), p.get("origine", "toutes"), p.get("type") if r["theme"] == "taux" else None)
         debut, fin = r["effet"]["debut"], r["effet"].get("fin") or "9999-12-31"
         for (d2, f2, id2) in periodes.get(cle, []):
             if debut <= f2 and d2 <= fin:
