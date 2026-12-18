@@ -1,0 +1,1427 @@
+{
+  "idcc": "7025",
+  "titre": "Convention collective nationale de travail concernant les entreprises de travaux et services agricoles, ruraux et forestiers (ETARF) du 8 octobre 2020",
+  "titre_court": "Travaux agricoles, ruraux et forestiers (ETARF)",
+  "mots_cles": [
+    "ETARF",
+    "ETA",
+    "travaux agricoles",
+    "entreprise de travaux agricoles",
+    "forestier",
+    "bûcheron",
+    "sylviculture",
+    "débardage",
+    "aviculture",
+    "paysagiste rural",
+    "moissonneuse"
+  ],
+  "kali": {
+    "cont": "KALICONT000043169441",
+    "piste": "2026-12-18"
+  },
+  "classifications": [
+    {
+      "id": "etar",
+      "libelle": "Travaux et services agricoles et ruraux, prestations de services à l'aviculture (annexe II, 1 et 4)",
+      "niveaux": [
+        {
+          "id": "etar.I1",
+          "libelle": "Niveau I échelon 1 (emplois exécutants)",
+          "categorie": "ouvrier",
+          "coefficient": 1,
+          "alias_dsn": [
+            "^\\s*I\\s*[-.]?\\s*1\\s*$"
+          ]
+        },
+        {
+          "id": "etar.I2",
+          "libelle": "Niveau I échelon 2 (emplois exécutants)",
+          "categorie": "ouvrier",
+          "coefficient": 2,
+          "alias_dsn": [
+            "^\\s*I\\s*[-.]?\\s*2\\s*$"
+          ]
+        },
+        {
+          "id": "etar.II1",
+          "libelle": "Niveau II échelon 1 (emplois spécialisés)",
+          "categorie": "ouvrier",
+          "coefficient": 3,
+          "alias_dsn": [
+            "^\\s*II\\s*[-.]?\\s*1\\s*$"
+          ]
+        },
+        {
+          "id": "etar.II2",
+          "libelle": "Niveau II échelon 2 (emplois spécialisés)",
+          "categorie": "ouvrier",
+          "coefficient": 4,
+          "alias_dsn": [
+            "^\\s*II\\s*[-.]?\\s*2\\s*$"
+          ]
+        },
+        {
+          "id": "etar.III1",
+          "libelle": "Niveau III échelon 1 (emplois qualifiés)",
+          "categorie": "ouvrier",
+          "coefficient": 5,
+          "alias_dsn": [
+            "^\\s*III\\s*[-.]?\\s*1\\s*$"
+          ]
+        },
+        {
+          "id": "etar.III2",
+          "libelle": "Niveau III échelon 2 (emplois qualifiés)",
+          "categorie": "ouvrier",
+          "coefficient": 6,
+          "alias_dsn": [
+            "^\\s*III\\s*[-.]?\\s*2\\s*$"
+          ]
+        },
+        {
+          "id": "etar.IV1",
+          "libelle": "Niveau IV échelon 1 (emplois hautement qualifiés)",
+          "categorie": "ouvrier",
+          "coefficient": 7,
+          "alias_dsn": [
+            "^\\s*IV\\s*[-.]?\\s*1\\s*$"
+          ]
+        },
+        {
+          "id": "etar.IV2",
+          "libelle": "Niveau IV échelon 2 (emplois hautement qualifiés)",
+          "categorie": "ouvrier",
+          "coefficient": 8,
+          "alias_dsn": [
+            "^\\s*IV\\s*[-.]?\\s*2\\s*$"
+          ]
+        },
+        {
+          "id": "etar.V1",
+          "libelle": "Niveau V échelon 1 (TAM 1)",
+          "categorie": "agent_maitrise",
+          "coefficient": 9,
+          "alias_dsn": [
+            "^\\s*V\\s*[-.]?\\s*1\\s*$"
+          ]
+        },
+        {
+          "id": "etar.V2",
+          "libelle": "Niveau V échelon 2 (TAM 1)",
+          "categorie": "agent_maitrise",
+          "coefficient": 10,
+          "alias_dsn": [
+            "^\\s*V\\s*[-.]?\\s*2\\s*$"
+          ]
+        },
+        {
+          "id": "etar.VI1",
+          "libelle": "Niveau VI échelon 1 (TAM 2)",
+          "categorie": "agent_maitrise",
+          "coefficient": 11,
+          "alias_dsn": [
+            "^\\s*VI\\s*[-.]?\\s*1\\s*$"
+          ]
+        },
+        {
+          "id": "etar.VI2",
+          "libelle": "Niveau VI échelon 2 (TAM 2)",
+          "categorie": "agent_maitrise",
+          "coefficient": 12,
+          "alias_dsn": [
+            "^\\s*VI\\s*[-.]?\\s*2\\s*$"
+          ]
+        },
+        {
+          "id": "etar.VII",
+          "libelle": "Niveau VII (cadre I)",
+          "categorie": "cadre",
+          "coefficient": 13,
+          "alias_dsn": [
+            "^\\s*VII\\s*[-.]?\\s*\\s*$"
+          ]
+        },
+        {
+          "id": "etar.VIII",
+          "libelle": "Niveau VIII (cadre II)",
+          "categorie": "cadre",
+          "coefficient": 14,
+          "alias_dsn": [
+            "^\\s*VIII\\s*[-.]?\\s*\\s*$"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "forest",
+      "libelle": "Travaux et services forestiers : exploitation forestière (annexe II, 2)",
+      "niveaux": [
+        {
+          "id": "forest.I1",
+          "libelle": "Niveau I échelon 1 (emplois exécutants)",
+          "categorie": "ouvrier",
+          "coefficient": 1,
+          "alias_dsn": [
+            "^\\s*I\\s*[-.]?\\s*1\\s*$"
+          ]
+        },
+        {
+          "id": "forest.I2",
+          "libelle": "Niveau I échelon 2 (emplois exécutants)",
+          "categorie": "ouvrier",
+          "coefficient": 2,
+          "alias_dsn": [
+            "^\\s*I\\s*[-.]?\\s*2\\s*$"
+          ]
+        },
+        {
+          "id": "forest.II1",
+          "libelle": "Niveau II échelon 1 (emplois spécialisés)",
+          "categorie": "ouvrier",
+          "coefficient": 3,
+          "alias_dsn": [
+            "^\\s*II\\s*[-.]?\\s*1\\s*$"
+          ]
+        },
+        {
+          "id": "forest.II2",
+          "libelle": "Niveau II échelon 2 (emplois spécialisés)",
+          "categorie": "ouvrier",
+          "coefficient": 4,
+          "alias_dsn": [
+            "^\\s*II\\s*[-.]?\\s*2\\s*$"
+          ]
+        },
+        {
+          "id": "forest.III1",
+          "libelle": "Niveau III échelon 1 (emplois qualifiés)",
+          "categorie": "ouvrier",
+          "coefficient": 5,
+          "alias_dsn": [
+            "^\\s*III\\s*[-.]?\\s*1\\s*$"
+          ]
+        },
+        {
+          "id": "forest.III2",
+          "libelle": "Niveau III échelon 2 (emplois qualifiés)",
+          "categorie": "ouvrier",
+          "coefficient": 6,
+          "alias_dsn": [
+            "^\\s*III\\s*[-.]?\\s*2\\s*$"
+          ]
+        },
+        {
+          "id": "forest.III3",
+          "libelle": "Niveau III échelon 3 (emplois qualifiés)",
+          "categorie": "ouvrier",
+          "coefficient": 7,
+          "alias_dsn": [
+            "^\\s*III\\s*[-.]?\\s*3\\s*$"
+          ]
+        },
+        {
+          "id": "forest.IV1",
+          "libelle": "Niveau IV échelon 1 (emplois hautement qualifiés)",
+          "categorie": "ouvrier",
+          "coefficient": 8,
+          "alias_dsn": [
+            "^\\s*IV\\s*[-.]?\\s*1\\s*$"
+          ]
+        },
+        {
+          "id": "forest.IV2",
+          "libelle": "Niveau IV échelon 2 (emplois hautement qualifiés)",
+          "categorie": "ouvrier",
+          "coefficient": 9,
+          "alias_dsn": [
+            "^\\s*IV\\s*[-.]?\\s*2\\s*$"
+          ]
+        },
+        {
+          "id": "forest.IV3",
+          "libelle": "Niveau IV échelon 3 (emplois hautement qualifiés)",
+          "categorie": "ouvrier",
+          "coefficient": 10,
+          "alias_dsn": [
+            "^\\s*IV\\s*[-.]?\\s*3\\s*$"
+          ]
+        },
+        {
+          "id": "forest.V1",
+          "libelle": "Niveau V échelon 1 (TAM 1)",
+          "categorie": "agent_maitrise",
+          "coefficient": 11,
+          "alias_dsn": [
+            "^\\s*V\\s*[-.]?\\s*1\\s*$"
+          ]
+        },
+        {
+          "id": "forest.V2",
+          "libelle": "Niveau V échelon 2 (TAM 1)",
+          "categorie": "agent_maitrise",
+          "coefficient": 12,
+          "alias_dsn": [
+            "^\\s*V\\s*[-.]?\\s*2\\s*$"
+          ]
+        },
+        {
+          "id": "forest.VI1",
+          "libelle": "Niveau VI échelon 1 (TAM 2)",
+          "categorie": "agent_maitrise",
+          "coefficient": 13,
+          "alias_dsn": [
+            "^\\s*VI\\s*[-.]?\\s*1\\s*$"
+          ]
+        },
+        {
+          "id": "forest.VI2",
+          "libelle": "Niveau VI échelon 2 (TAM 2)",
+          "categorie": "agent_maitrise",
+          "coefficient": 14,
+          "alias_dsn": [
+            "^\\s*VI\\s*[-.]?\\s*2\\s*$"
+          ]
+        },
+        {
+          "id": "forest.VII",
+          "libelle": "Niveau VII (cadre I)",
+          "categorie": "cadre",
+          "coefficient": 15,
+          "alias_dsn": [
+            "^\\s*VII\\s*[-.]?\\s*\\s*$"
+          ]
+        },
+        {
+          "id": "forest.VIII",
+          "libelle": "Niveau VIII (cadre II)",
+          "categorie": "cadre",
+          "coefficient": 16,
+          "alias_dsn": [
+            "^\\s*VIII\\s*[-.]?\\s*\\s*$"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sylvi",
+      "libelle": "Travaux et services forestiers : sylviculture (annexe II, 3)",
+      "niveaux": [
+        {
+          "id": "sylvi.I1",
+          "libelle": "Niveau I échelon 1 (emplois exécutants)",
+          "categorie": "ouvrier",
+          "coefficient": 1,
+          "alias_dsn": [
+            "^\\s*I\\s*[-.]?\\s*1\\s*$"
+          ]
+        },
+        {
+          "id": "sylvi.I2",
+          "libelle": "Niveau I échelon 2 (emplois exécutants)",
+          "categorie": "ouvrier",
+          "coefficient": 2,
+          "alias_dsn": [
+            "^\\s*I\\s*[-.]?\\s*2\\s*$"
+          ]
+        },
+        {
+          "id": "sylvi.II1",
+          "libelle": "Niveau II échelon 1 (emplois spécialisés)",
+          "categorie": "ouvrier",
+          "coefficient": 3,
+          "alias_dsn": [
+            "^\\s*II\\s*[-.]?\\s*1\\s*$"
+          ]
+        },
+        {
+          "id": "sylvi.II2",
+          "libelle": "Niveau II échelon 2 (emplois spécialisés)",
+          "categorie": "ouvrier",
+          "coefficient": 4,
+          "alias_dsn": [
+            "^\\s*II\\s*[-.]?\\s*2\\s*$"
+          ]
+        },
+        {
+          "id": "sylvi.III1",
+          "libelle": "Niveau III échelon 1 (emplois qualifiés)",
+          "categorie": "ouvrier",
+          "coefficient": 5,
+          "alias_dsn": [
+            "^\\s*III\\s*[-.]?\\s*1\\s*$"
+          ]
+        },
+        {
+          "id": "sylvi.III2",
+          "libelle": "Niveau III échelon 2 (emplois qualifiés)",
+          "categorie": "ouvrier",
+          "coefficient": 6,
+          "alias_dsn": [
+            "^\\s*III\\s*[-.]?\\s*2\\s*$"
+          ]
+        },
+        {
+          "id": "sylvi.IV1",
+          "libelle": "Niveau IV échelon 1 (emplois hautement qualifiés)",
+          "categorie": "ouvrier",
+          "coefficient": 7,
+          "alias_dsn": [
+            "^\\s*IV\\s*[-.]?\\s*1\\s*$"
+          ]
+        },
+        {
+          "id": "sylvi.IV2",
+          "libelle": "Niveau IV échelon 2 (emplois hautement qualifiés)",
+          "categorie": "ouvrier",
+          "coefficient": 8,
+          "alias_dsn": [
+            "^\\s*IV\\s*[-.]?\\s*2\\s*$"
+          ]
+        },
+        {
+          "id": "sylvi.V1",
+          "libelle": "Niveau V échelon 1 (TAM 1)",
+          "categorie": "agent_maitrise",
+          "coefficient": 9,
+          "alias_dsn": [
+            "^\\s*V\\s*[-.]?\\s*1\\s*$"
+          ]
+        },
+        {
+          "id": "sylvi.V2",
+          "libelle": "Niveau V échelon 2 (TAM 1)",
+          "categorie": "agent_maitrise",
+          "coefficient": 10,
+          "alias_dsn": [
+            "^\\s*V\\s*[-.]?\\s*2\\s*$"
+          ]
+        },
+        {
+          "id": "sylvi.VI1",
+          "libelle": "Niveau VI échelon 1 (TAM 2)",
+          "categorie": "agent_maitrise",
+          "coefficient": 11,
+          "alias_dsn": [
+            "^\\s*VI\\s*[-.]?\\s*1\\s*$"
+          ]
+        },
+        {
+          "id": "sylvi.VI2",
+          "libelle": "Niveau VI échelon 2 (TAM 2)",
+          "categorie": "agent_maitrise",
+          "coefficient": 12,
+          "alias_dsn": [
+            "^\\s*VI\\s*[-.]?\\s*2\\s*$"
+          ]
+        },
+        {
+          "id": "sylvi.VII",
+          "libelle": "Niveau VII (cadre I)",
+          "categorie": "cadre",
+          "coefficient": 13,
+          "alias_dsn": [
+            "^\\s*VII\\s*[-.]?\\s*\\s*$"
+          ]
+        },
+        {
+          "id": "sylvi.VIII",
+          "libelle": "Niveau VIII (cadre II)",
+          "categorie": "cadre",
+          "coefficient": 14,
+          "alias_dsn": [
+            "^\\s*VIII\\s*[-.]?\\s*\\s*$"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "admin",
+      "libelle": "Personnel administratif, toutes activités (annexe II, 5)",
+      "niveaux": [
+        {
+          "id": "admin.I1",
+          "libelle": "Niveau I échelon 1 (administratifs exécutants)",
+          "categorie": "employe",
+          "coefficient": 1,
+          "alias_dsn": [
+            "^\\s*I\\s*[-.]?\\s*1\\s*$"
+          ]
+        },
+        {
+          "id": "admin.I2",
+          "libelle": "Niveau I échelon 2 (administratifs exécutants)",
+          "categorie": "employe",
+          "coefficient": 2,
+          "alias_dsn": [
+            "^\\s*I\\s*[-.]?\\s*2\\s*$"
+          ]
+        },
+        {
+          "id": "admin.II1",
+          "libelle": "Niveau II échelon 1 (qualifiés)",
+          "categorie": "employe",
+          "coefficient": 3,
+          "alias_dsn": [
+            "^\\s*II\\s*[-.]?\\s*1\\s*$"
+          ]
+        },
+        {
+          "id": "admin.II2",
+          "libelle": "Niveau II échelon 2 (qualifiés)",
+          "categorie": "employe",
+          "coefficient": 4,
+          "alias_dsn": [
+            "^\\s*II\\s*[-.]?\\s*2\\s*$"
+          ]
+        },
+        {
+          "id": "admin.III1",
+          "libelle": "Niveau III échelon 1 (hautement qualifiés)",
+          "categorie": "employe",
+          "coefficient": 5,
+          "alias_dsn": [
+            "^\\s*III\\s*[-.]?\\s*1\\s*$"
+          ]
+        },
+        {
+          "id": "admin.III2",
+          "libelle": "Niveau III échelon 2 (hautement qualifiés)",
+          "categorie": "employe",
+          "coefficient": 6,
+          "alias_dsn": [
+            "^\\s*III\\s*[-.]?\\s*2\\s*$"
+          ]
+        },
+        {
+          "id": "admin.IV1",
+          "libelle": "Niveau IV échelon 1 (technicien administratif et comptable)",
+          "categorie": "technicien",
+          "coefficient": 7,
+          "alias_dsn": [
+            "^\\s*IV\\s*[-.]?\\s*1\\s*$"
+          ]
+        },
+        {
+          "id": "admin.IV2",
+          "libelle": "Niveau IV échelon 2 (technicien administratif et comptable)",
+          "categorie": "technicien",
+          "coefficient": 8,
+          "alias_dsn": [
+            "^\\s*IV\\s*[-.]?\\s*2\\s*$"
+          ]
+        },
+        {
+          "id": "admin.V",
+          "libelle": "Niveau V (cadre I)",
+          "categorie": "cadre",
+          "coefficient": 9,
+          "alias_dsn": [
+            "^\\s*V\\s*[-.]?\\s*\\s*$"
+          ]
+        },
+        {
+          "id": "admin.VI",
+          "libelle": "Niveau VI (cadre II)",
+          "categorie": "cadre",
+          "coefficient": 10,
+          "alias_dsn": [
+            "^\\s*VI\\s*[-.]?\\s*\\s*$"
+          ]
+        }
+      ]
+    }
+  ],
+  "regles": [
+    {
+      "id": "minima.etar.2026",
+      "theme": "minima",
+      "effet": {
+        "debut": "2026-10-01",
+        "condition": "Annexe II dans sa version en vigueur au 1er octobre 2026 (convention étendue)."
+      },
+      "champ": {
+        "grille": "etar"
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-18",
+      "source": [
+        {
+          "texte": "KALITEXT000043075218",
+          "titre_texte": "Convention collective nationale de travail concernant les entreprises de travaux et services agricoles, ruraux et forestiers (ETARF) du 8 octobre 2020",
+          "article": "KALIARTI000055052077",
+          "num": "Annexe II"
+        },
+        {
+          "texte": "KALITEXT000043075218",
+          "titre_texte": "Convention collective nationale de travail concernant les entreprises de travaux et services agricoles, ruraux et forestiers (ETARF) du 8 octobre 2020",
+          "article": "KALIARTI000046734511",
+          "num": "29"
+        }
+      ],
+      "parametres": {
+        "unite": "horaire",
+        "base_horaire_mensuelle": 151.67,
+        "valeurs": [
+          {
+            "niveau": "etar.I1",
+            "montant": 12.31
+          },
+          {
+            "niveau": "etar.I2",
+            "montant": 12.51
+          },
+          {
+            "niveau": "etar.II1",
+            "montant": 12.66
+          },
+          {
+            "niveau": "etar.II2",
+            "montant": 12.81
+          },
+          {
+            "niveau": "etar.III1",
+            "montant": 12.91
+          },
+          {
+            "niveau": "etar.III2",
+            "montant": 13.24
+          },
+          {
+            "niveau": "etar.IV1",
+            "montant": 13.63
+          },
+          {
+            "niveau": "etar.IV2",
+            "montant": 14.22
+          },
+          {
+            "niveau": "etar.V1",
+            "montant": 14.91
+          },
+          {
+            "niveau": "etar.V2",
+            "montant": 15.74
+          },
+          {
+            "niveau": "etar.VI1",
+            "montant": 16.59
+          },
+          {
+            "niveau": "etar.VI2",
+            "montant": 17.43
+          },
+          {
+            "niveau": "etar.VII",
+            "montant": 19.41
+          },
+          {
+            "niveau": "etar.VIII",
+            "montant": 23.03
+          }
+        ]
+      },
+      "notes": [
+        "Taux horaires bruts. Les accords territoriaux ou sectoriels ne peuvent pas prévoir moins (art. 29).",
+        "SMIC au 1er décembre 2026 : 12,51 €. Le niveau I échelon 1 (12,31 €) est désormais sous le SMIC : le SMIC s'applique ; le niveau I échelon 2 l'égale."
+      ]
+    },
+    {
+      "id": "minima.forest.2026",
+      "theme": "minima",
+      "effet": {
+        "debut": "2026-10-01",
+        "condition": "Annexe II dans sa version en vigueur au 1er octobre 2026 (convention étendue)."
+      },
+      "champ": {
+        "grille": "forest"
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-18",
+      "source": [
+        {
+          "texte": "KALITEXT000043075218",
+          "titre_texte": "Convention collective nationale de travail concernant les entreprises de travaux et services agricoles, ruraux et forestiers (ETARF) du 8 octobre 2020",
+          "article": "KALIARTI000055052077",
+          "num": "Annexe II"
+        },
+        {
+          "texte": "KALITEXT000043075218",
+          "titre_texte": "Convention collective nationale de travail concernant les entreprises de travaux et services agricoles, ruraux et forestiers (ETARF) du 8 octobre 2020",
+          "article": "KALIARTI000046734511",
+          "num": "29"
+        }
+      ],
+      "parametres": {
+        "unite": "horaire",
+        "base_horaire_mensuelle": 151.67,
+        "valeurs": [
+          {
+            "niveau": "forest.I1",
+            "montant": 12.31
+          },
+          {
+            "niveau": "forest.I2",
+            "montant": 12.51
+          },
+          {
+            "niveau": "forest.II1",
+            "montant": 12.66
+          },
+          {
+            "niveau": "forest.II2",
+            "montant": 12.81
+          },
+          {
+            "niveau": "forest.III1",
+            "montant": 12.91
+          },
+          {
+            "niveau": "forest.III2",
+            "montant": 13.07
+          },
+          {
+            "niveau": "forest.III3",
+            "montant": 13.24
+          },
+          {
+            "niveau": "forest.IV1",
+            "montant": 13.63
+          },
+          {
+            "niveau": "forest.IV2",
+            "montant": 13.92
+          },
+          {
+            "niveau": "forest.IV3",
+            "montant": 14.22
+          },
+          {
+            "niveau": "forest.V1",
+            "montant": 14.91
+          },
+          {
+            "niveau": "forest.V2",
+            "montant": 15.74
+          },
+          {
+            "niveau": "forest.VI1",
+            "montant": 16.59
+          },
+          {
+            "niveau": "forest.VI2",
+            "montant": 17.43
+          },
+          {
+            "niveau": "forest.VII",
+            "montant": 18.89
+          },
+          {
+            "niveau": "forest.VIII",
+            "montant": 21.0
+          }
+        ]
+      },
+      "notes": [
+        "Taux horaires bruts. Les accords territoriaux ou sectoriels ne peuvent pas prévoir moins (art. 29).",
+        "SMIC au 1er décembre 2026 : 12,51 €. Le niveau I échelon 1 (12,31 €) est désormais sous le SMIC : le SMIC s'applique ; le niveau I échelon 2 l'égale."
+      ]
+    },
+    {
+      "id": "minima.sylvi.2026",
+      "theme": "minima",
+      "effet": {
+        "debut": "2026-10-01",
+        "condition": "Annexe II dans sa version en vigueur au 1er octobre 2026 (convention étendue)."
+      },
+      "champ": {
+        "grille": "sylvi"
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-18",
+      "source": [
+        {
+          "texte": "KALITEXT000043075218",
+          "titre_texte": "Convention collective nationale de travail concernant les entreprises de travaux et services agricoles, ruraux et forestiers (ETARF) du 8 octobre 2020",
+          "article": "KALIARTI000055052077",
+          "num": "Annexe II"
+        },
+        {
+          "texte": "KALITEXT000043075218",
+          "titre_texte": "Convention collective nationale de travail concernant les entreprises de travaux et services agricoles, ruraux et forestiers (ETARF) du 8 octobre 2020",
+          "article": "KALIARTI000046734511",
+          "num": "29"
+        }
+      ],
+      "parametres": {
+        "unite": "horaire",
+        "base_horaire_mensuelle": 151.67,
+        "valeurs": [
+          {
+            "niveau": "sylvi.I1",
+            "montant": 12.31
+          },
+          {
+            "niveau": "sylvi.I2",
+            "montant": 12.51
+          },
+          {
+            "niveau": "sylvi.II1",
+            "montant": 12.66
+          },
+          {
+            "niveau": "sylvi.II2",
+            "montant": 12.81
+          },
+          {
+            "niveau": "sylvi.III1",
+            "montant": 12.91
+          },
+          {
+            "niveau": "sylvi.III2",
+            "montant": 13.24
+          },
+          {
+            "niveau": "sylvi.IV1",
+            "montant": 13.63
+          },
+          {
+            "niveau": "sylvi.IV2",
+            "montant": 14.22
+          },
+          {
+            "niveau": "sylvi.V1",
+            "montant": 14.91
+          },
+          {
+            "niveau": "sylvi.V2",
+            "montant": 15.74
+          },
+          {
+            "niveau": "sylvi.VI1",
+            "montant": 16.59
+          },
+          {
+            "niveau": "sylvi.VI2",
+            "montant": 17.43
+          },
+          {
+            "niveau": "sylvi.VII",
+            "montant": 18.89
+          },
+          {
+            "niveau": "sylvi.VIII",
+            "montant": 21.0
+          }
+        ]
+      },
+      "notes": [
+        "Taux horaires bruts. Les accords territoriaux ou sectoriels ne peuvent pas prévoir moins (art. 29).",
+        "SMIC au 1er décembre 2026 : 12,51 €. Le niveau I échelon 1 (12,31 €) est désormais sous le SMIC : le SMIC s'applique ; le niveau I échelon 2 l'égale."
+      ]
+    },
+    {
+      "id": "minima.admin.2026",
+      "theme": "minima",
+      "effet": {
+        "debut": "2026-10-01",
+        "condition": "Annexe II dans sa version en vigueur au 1er octobre 2026 (convention étendue)."
+      },
+      "champ": {
+        "grille": "admin"
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-18",
+      "source": [
+        {
+          "texte": "KALITEXT000043075218",
+          "titre_texte": "Convention collective nationale de travail concernant les entreprises de travaux et services agricoles, ruraux et forestiers (ETARF) du 8 octobre 2020",
+          "article": "KALIARTI000055052077",
+          "num": "Annexe II"
+        },
+        {
+          "texte": "KALITEXT000043075218",
+          "titre_texte": "Convention collective nationale de travail concernant les entreprises de travaux et services agricoles, ruraux et forestiers (ETARF) du 8 octobre 2020",
+          "article": "KALIARTI000046734511",
+          "num": "29"
+        }
+      ],
+      "parametres": {
+        "unite": "horaire",
+        "base_horaire_mensuelle": 151.67,
+        "valeurs": [
+          {
+            "niveau": "admin.I1",
+            "montant": 12.31
+          },
+          {
+            "niveau": "admin.I2",
+            "montant": 12.51
+          },
+          {
+            "niveau": "admin.II1",
+            "montant": 12.91
+          },
+          {
+            "niveau": "admin.II2",
+            "montant": 13.24
+          },
+          {
+            "niveau": "admin.III1",
+            "montant": 13.63
+          },
+          {
+            "niveau": "admin.III2",
+            "montant": 14.22
+          },
+          {
+            "niveau": "admin.IV1",
+            "montant": 14.91
+          },
+          {
+            "niveau": "admin.IV2",
+            "montant": 15.74
+          },
+          {
+            "niveau": "admin.V",
+            "montant": 19.41
+          },
+          {
+            "niveau": "admin.VI",
+            "montant": 23.03
+          }
+        ]
+      },
+      "notes": [
+        "Taux horaires bruts. Les accords territoriaux ou sectoriels ne peuvent pas prévoir moins (art. 29).",
+        "SMIC au 1er décembre 2026 : 12,51 €. Le niveau I échelon 1 (12,31 €) est désormais sous le SMIC : le SMIC s'applique ; le niveau I échelon 2 l'égale."
+      ]
+    },
+    {
+      "id": "rag",
+      "theme": "assiette_minima",
+      "effet": {
+        "debut": "2020-12-25",
+        "condition": "Convention étendue par arrêté du 18 décembre 2020 ; article dans sa version en vigueur."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-18",
+      "source": [
+        {
+          "texte": "KALITEXT000043075218",
+          "titre_texte": "Convention collective nationale de travail concernant les entreprises de travaux et services agricoles, ruraux et forestiers (ETARF) du 8 octobre 2020",
+          "article": "KALIARTI000046734511",
+          "num": "29"
+        }
+      ],
+      "parametres": {
+        "periode": "mensuelle",
+        "formule": "Salaire horaire de base ≥ taux horaire minimum de l'annexe II (ou de l'accord territorial s'il est plus élevé)."
+      },
+      "notes": [
+        "Pas de liste des éléments inclus ou exclus : règle par défaut (éléments versés en contrepartie directe du travail)."
+      ]
+    },
+    {
+      "id": "essai",
+      "theme": "periode_essai",
+      "effet": {
+        "debut": "2020-12-25",
+        "condition": "Convention étendue par arrêté du 18 décembre 2020 ; article dans sa version en vigueur."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-18",
+      "source": [
+        {
+          "texte": "KALITEXT000043075218",
+          "titre_texte": "Convention collective nationale de travail concernant les entreprises de travaux et services agricoles, ruraux et forestiers (ETARF) du 8 octobre 2020",
+          "article": "KALIARTI000043075248",
+          "num": "23"
+        }
+      ],
+      "parametres": {
+        "conclu_le": "2020-10-08",
+        "lignes": [
+          {
+            "categories": [
+              "ouvrier",
+              "employe"
+            ],
+            "duree": 2,
+            "unite": "mois",
+            "renouvellement": 2
+          },
+          {
+            "categories": [
+              "agent_maitrise",
+              "technicien"
+            ],
+            "duree": 3,
+            "unite": "mois",
+            "renouvellement": 3
+          },
+          {
+            "categories": [
+              "cadre"
+            ],
+            "duree": 4,
+            "unite": "mois",
+            "renouvellement": 4
+          }
+        ]
+      },
+      "notes": [
+        "Renouvellement une fois, prévu au contrat ou à la lettre d'engagement et accepté par écrit avant la fin de la période initiale.",
+        "CDD : code du travail."
+      ]
+    },
+    {
+      "id": "preavis",
+      "theme": "preavis",
+      "effet": {
+        "debut": "2020-12-25",
+        "condition": "Convention étendue par arrêté du 18 décembre 2020 ; article dans sa version en vigueur."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-18",
+      "source": [
+        {
+          "texte": "KALITEXT000043075218",
+          "titre_texte": "Convention collective nationale de travail concernant les entreprises de travaux et services agricoles, ruraux et forestiers (ETARF) du 8 octobre 2020",
+          "article": "KALIARTI000043075344",
+          "num": "56"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "motif": "licenciement",
+            "categories": [
+              "ouvrier",
+              "employe"
+            ],
+            "duree": 8,
+            "unite": "jours"
+          },
+          {
+            "motif": "licenciement",
+            "categories": [
+              "agent_maitrise",
+              "technicien"
+            ],
+            "duree": 15,
+            "unite": "jours"
+          },
+          {
+            "motif": "licenciement",
+            "categories": [
+              "cadre"
+            ],
+            "duree": 1,
+            "unite": "mois"
+          },
+          {
+            "motif": "licenciement",
+            "categories": [
+              "tous"
+            ],
+            "anciennete_min_annees": 0.5,
+            "duree": 1,
+            "unite": "mois"
+          },
+          {
+            "motif": "licenciement",
+            "categories": [
+              "tous"
+            ],
+            "anciennete_min_annees": 2,
+            "duree": 2,
+            "unite": "mois"
+          },
+          {
+            "motif": "demission",
+            "categories": [
+              "ouvrier",
+              "employe"
+            ],
+            "duree": 8,
+            "unite": "jours"
+          },
+          {
+            "motif": "demission",
+            "categories": [
+              "agent_maitrise",
+              "technicien"
+            ],
+            "duree": 15,
+            "unite": "jours"
+          },
+          {
+            "motif": "demission",
+            "categories": [
+              "cadre"
+            ],
+            "duree": 1,
+            "unite": "mois"
+          },
+          {
+            "motif": "demission",
+            "categories": [
+              "tous"
+            ],
+            "anciennete_min_annees": 0.5,
+            "duree": 1,
+            "unite": "mois"
+          },
+          {
+            "motif": "demission",
+            "categories": [
+              "tous"
+            ],
+            "anciennete_min_annees": 2,
+            "duree": 2,
+            "unite": "mois"
+          }
+        ]
+      },
+      "notes": [
+        "L'article 56 vise le licenciement « ou la démission » avec la même échelle.",
+        "Travailleurs handicapés licenciés : préavis doublé, 3 mois au plus.",
+        "Heures pour recherche d'emploi (art. 57) : 1 h par jour (préavis de 8 jours), 10 h (2 semaines), 25 h par mois (1 mois et plus), payées."
+      ]
+    },
+    {
+      "id": "majorations",
+      "theme": "majorations",
+      "effet": {
+        "debut": "2020-12-25",
+        "condition": "Convention étendue par arrêté du 18 décembre 2020 ; article dans sa version en vigueur."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-18",
+      "source": [
+        {
+          "texte": "KALITEXT000043075218",
+          "titre_texte": "Convention collective nationale de travail concernant les entreprises de travaux et services agricoles, ruraux et forestiers (ETARF) du 8 octobre 2020",
+          "article": "KALIARTI000043075286",
+          "num": "44.3"
+        },
+        {
+          "texte": "KALITEXT000043075218",
+          "titre_texte": "Convention collective nationale de travail concernant les entreprises de travaux et services agricoles, ruraux et forestiers (ETARF) du 8 octobre 2020",
+          "article": "KALIARTI000043075312",
+          "num": "48.3"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "heures_supplementaires",
+            "libelle": "De la 36e à la 43e heure (4 premières : paiement ou repos d'un quart d'heure)",
+            "taux": 25,
+            "unite": "pourcent"
+          },
+          {
+            "type": "heures_supplementaires",
+            "libelle": "Au-delà de la 43e heure",
+            "taux": 50,
+            "unite": "pourcent"
+          },
+          {
+            "type": "nuit",
+            "libelle": "Travail ponctuel la nuit (21 h - 6 h), hors travailleur de nuit",
+            "de_heure": 21,
+            "a_heure": 6,
+            "taux": 20,
+            "unite": "pourcent"
+          }
+        ]
+      },
+      "notes": [
+        "Majoration de nuit en salaire ou en repos ; ne se cumule pas avec les majorations d'heures supplémentaires.",
+        "Repos compensateur payé au-delà de 1 860 heures par an (art. 44.4)."
+      ]
+    },
+    {
+      "id": "nuit",
+      "theme": "nuit",
+      "effet": {
+        "debut": "2020-12-25",
+        "condition": "Convention étendue par arrêté du 18 décembre 2020 ; article dans sa version en vigueur."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-18",
+      "source": [
+        {
+          "texte": "KALITEXT000043075218",
+          "titre_texte": "Convention collective nationale de travail concernant les entreprises de travaux et services agricoles, ruraux et forestiers (ETARF) du 8 octobre 2020",
+          "article": "KALIARTI000043075308",
+          "num": "48.1"
+        },
+        {
+          "texte": "KALITEXT000043075218",
+          "titre_texte": "Convention collective nationale de travail concernant les entreprises de travaux et services agricoles, ruraux et forestiers (ETARF) du 8 octobre 2020",
+          "article": "KALIARTI000043075311",
+          "num": "48.2"
+        },
+        {
+          "texte": "KALITEXT000043075218",
+          "titre_texte": "Convention collective nationale de travail concernant les entreprises de travaux et services agricoles, ruraux et forestiers (ETARF) du 8 octobre 2020",
+          "article": "KALIARTI000043075312",
+          "num": "48.3"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "plage",
+            "libelle": "Plage de nuit : 21 h - 6 h",
+            "valeur": "21 h - 6 h"
+          },
+          {
+            "type": "autre",
+            "libelle": "Travail ponctuel ou prolongement exceptionnel du travail de jour",
+            "valeur": "+20 % par heure ou repos équivalent"
+          }
+        ]
+      },
+      "notes": [
+        "Travailleurs de nuit au sens du code du travail : contreparties de l'article 48.2 et du code (L3122-1 et suivants)."
+      ]
+    },
+    {
+      "id": "feries",
+      "theme": "feries",
+      "effet": {
+        "debut": "2020-12-25",
+        "condition": "Convention étendue par arrêté du 18 décembre 2020 ; article dans sa version en vigueur."
+      },
+      "statut": "brouillon",
+      "verifie_le": "2026-12-18",
+      "source": [
+        {
+          "texte": "KALITEXT000043075218",
+          "titre_texte": "Convention collective nationale de travail concernant les entreprises de travaux et services agricoles, ruraux et forestiers (ETARF) du 8 octobre 2020",
+          "article": "KALIARTI000043075305",
+          "num": "47"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "autre",
+            "libelle": "Renvoi à l'accord national du 23 décembre 1981 sur la durée du travail en agriculture",
+            "valeur": "Voir l'accord national"
+          }
+        ]
+      },
+      "notes": [
+        "Clauses de l'accord de 1981 non relues ici : à défaut, 1er mai chômé et payé (L3133-4)."
+      ]
+    },
+    {
+      "id": "conges",
+      "theme": "conges",
+      "effet": {
+        "debut": "2020-12-25",
+        "condition": "Convention étendue par arrêté du 18 décembre 2020 ; article dans sa version en vigueur."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-18",
+      "source": [
+        {
+          "texte": "KALITEXT000043075218",
+          "titre_texte": "Convention collective nationale de travail concernant les entreprises de travaux et services agricoles, ruraux et forestiers (ETARF) du 8 octobre 2020",
+          "article": "KALIARTI000043075325",
+          "num": "53"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "autre",
+            "libelle": "Durée, périodes et fractionnement : renvoi à l'accord national du 23 décembre 1981 (art. 3.1 et suivants)"
+          },
+          {
+            "type": "fractionnement",
+            "libelle": "Travaux d'été : congé principal limité à 12 jours ouvrables sur la période légale",
+            "condition": "À la demande de l'employeur, avec l'accord du salarié"
+          }
+        ]
+      }
+    },
+    {
+      "id": "absences",
+      "theme": "absences",
+      "effet": {
+        "debut": "2020-12-25",
+        "condition": "Convention étendue par arrêté du 18 décembre 2020 ; article dans sa version en vigueur."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-18",
+      "source": [
+        {
+          "texte": "KALITEXT000043075218",
+          "titre_texte": "Convention collective nationale de travail concernant les entreprises de travaux et services agricoles, ruraux et forestiers (ETARF) du 8 octobre 2020",
+          "article": "KALIARTI000043075329",
+          "num": "54.1"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "evenement": "mariage_pacs",
+            "libelle": "Mariage ou Pacs du salarié",
+            "jours": 4,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "mariage_enfant",
+            "libelle": "Mariage d'un enfant",
+            "jours": 1,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_conjoint",
+            "libelle": "Décès du conjoint, partenaire de Pacs ou concubin",
+            "jours": 3,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_enfant",
+            "libelle": "Décès d'un enfant",
+            "jours": 7,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "handicap_enfant",
+            "libelle": "Annonce du handicap d'un enfant",
+            "jours": 2,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_parent",
+            "libelle": "Décès du père ou de la mère",
+            "jours": 3,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_beau_parent",
+            "libelle": "Décès d'un beau-parent",
+            "jours": 3,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_frere_soeur",
+            "libelle": "Décès d'un frère ou d'une sœur",
+            "jours": 3,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_grand_parent",
+            "libelle": "Décès d'un grand-parent",
+            "jours": 3,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "autre",
+            "libelle": "Journée défense et citoyenneté",
+            "jours": 1,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "naissance",
+            "libelle": "Naissance ou adoption",
+            "jours": 3,
+            "unite": "ouvrables"
+          }
+        ]
+      },
+      "notes": [
+        "Payés et assimilés à du travail effectif pour les congés.",
+        "Décès d'un enfant, décès du conjoint et handicap d'un enfant : les durées légales (L3142-4) sont plus favorables et s'appliquent."
+      ]
+    },
+    {
+      "id": "avantages",
+      "theme": "avantages",
+      "effet": {
+        "debut": "2020-12-25",
+        "condition": "Convention étendue par arrêté du 18 décembre 2020 ; article dans sa version en vigueur."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-18",
+      "source": [
+        {
+          "texte": "KALITEXT000043075218",
+          "titre_texte": "Convention collective nationale de travail concernant les entreprises de travaux et services agricoles, ruraux et forestiers (ETARF) du 8 octobre 2020",
+          "article": "KALIARTI000043075395",
+          "num": "32"
+        },
+        {
+          "texte": "KALITEXT000043075218",
+          "titre_texte": "Convention collective nationale de travail concernant les entreprises de travaux et services agricoles, ruraux et forestiers (ETARF) du 8 octobre 2020",
+          "article": "KALIARTI000043075397",
+          "num": "33.1"
+        },
+        {
+          "texte": "KALITEXT000043075218",
+          "titre_texte": "Convention collective nationale de travail concernant les entreprises de travaux et services agricoles, ruraux et forestiers (ETARF) du 8 octobre 2020",
+          "article": "KALIARTI000043075398",
+          "num": "33.2"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "repas",
+            "libelle": "Indemnité de repas (impossibilité de rentrer déjeuner)",
+            "valeur": "2 fois le minimum garanti (2 MG)",
+            "condition": "Pas due si l'entreprise fournit des titres-restaurant ou une autre indemnisation"
+          },
+          {
+            "type": "autre",
+            "libelle": "Petits et grands déplacements",
+            "valeur": "Modalités aux articles 33.1 et 33.2"
+          }
+        ]
+      }
+    },
+    {
+      "id": "contrats",
+      "theme": "contrats_particuliers",
+      "effet": {
+        "debut": "2020-12-25",
+        "condition": "Convention étendue par arrêté du 18 décembre 2020 ; article dans sa version en vigueur."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-18",
+      "source": [
+        {
+          "texte": "KALITEXT000043075218",
+          "titre_texte": "Convention collective nationale de travail concernant les entreprises de travaux et services agricoles, ruraux et forestiers (ETARF) du 8 octobre 2020",
+          "article": "KALIARTI000043075394",
+          "num": "31"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "autre",
+            "libelle": "Moins de 18 ans : abattement de 20 % avant 17 ans, 10 % de 17 à 18 ans",
+            "article": "31",
+            "texte": "Abattement supprimé après 6 mois de pratique professionnelle dans la branche."
+          }
+        ]
+      },
+      "notes": [
+        "Pas de barème conventionnel pour l'apprentissage ou la professionnalisation : barèmes légaux."
+      ]
+    }
+  ],
+  "sans_disposition": {
+    "maladie": "La convention (art. 27) renvoie au régime de prévoyance agricole (accord national du 10 juin 2008 pour les non-cadres, art. 68.1 ; CCN du 2 avril 1952 pour les cadres, art. 68.3) sans maintien propre à l'employeur : maintien légal (L1226-1 : 1 an d'ancienneté, carence 7 jours, 90 % puis 66,66 %) au minimum.",
+    "anciennete": "Pas de prime d'ancienneté dans la convention nationale (texte de base relu) ; des accords territoriaux peuvent en prévoir.",
+    "primes": "Pas de 13e mois ni de prime conventionnelle nationale relevée.",
+    "temps_travail": "Durée du travail, forfaits et aménagement : renvoi à l'accord national du 23 décembre 1981 (agriculture)."
+  }
+}

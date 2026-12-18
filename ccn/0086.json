@@ -1,0 +1,936 @@
+{
+  "idcc": "0086",
+  "titre": "Convention collective nationale de travail des cadres, techniciens et employés de la publicité française du 22 avril 1955",
+  "titre_court": "Publicité",
+  "mots_cles": [
+    "publicité",
+    "agence de publicité",
+    "communication",
+    "régie publicitaire",
+    "marketing",
+    "média"
+  ],
+  "kali": {
+    "cont": "KALICONT000005635630",
+    "kali_data": "3.540.0"
+  },
+  "classifications": [
+    {
+      "id": "annexe2",
+      "libelle": "Grille de l'annexe II (employés, TAM, cadres : niveaux 1 à 4)",
+      "niveaux": [
+        {
+          "id": "E1",
+          "libelle": "Employés, niveau 1",
+          "categorie": "employe",
+          "position": "E",
+          "coefficient": 1,
+          "alias_dsn": [
+            "^\\s*E\\s*1\\s*$"
+          ]
+        },
+        {
+          "id": "E2",
+          "libelle": "Employés, niveau 2",
+          "categorie": "employe",
+          "position": "E",
+          "coefficient": 2,
+          "alias_dsn": [
+            "^\\s*E\\s*2\\s*$"
+          ]
+        },
+        {
+          "id": "E3",
+          "libelle": "Employés, niveau 3",
+          "categorie": "employe",
+          "position": "E",
+          "coefficient": 3,
+          "alias_dsn": [
+            "^\\s*E\\s*3\\s*$"
+          ]
+        },
+        {
+          "id": "E4",
+          "libelle": "Employés, niveau 4",
+          "categorie": "employe",
+          "position": "E",
+          "coefficient": 4,
+          "alias_dsn": [
+            "^\\s*E\\s*4\\s*$"
+          ]
+        },
+        {
+          "id": "T1",
+          "libelle": "Techniciens / agents de maîtrise, niveau 1",
+          "categorie": "agent_maitrise",
+          "position": "T",
+          "coefficient": 5,
+          "alias_dsn": [
+            "^\\s*T\\s*1\\s*$"
+          ]
+        },
+        {
+          "id": "T2",
+          "libelle": "Techniciens / agents de maîtrise, niveau 2",
+          "categorie": "agent_maitrise",
+          "position": "T",
+          "coefficient": 6,
+          "alias_dsn": [
+            "^\\s*T\\s*2\\s*$"
+          ]
+        },
+        {
+          "id": "T3",
+          "libelle": "Techniciens / agents de maîtrise, niveau 3",
+          "categorie": "agent_maitrise",
+          "position": "T",
+          "coefficient": 7,
+          "alias_dsn": [
+            "^\\s*T\\s*3\\s*$"
+          ]
+        },
+        {
+          "id": "T4",
+          "libelle": "Techniciens / agents de maîtrise, niveau 4",
+          "categorie": "agent_maitrise",
+          "position": "T",
+          "coefficient": 8,
+          "alias_dsn": [
+            "^\\s*T\\s*4\\s*$"
+          ]
+        },
+        {
+          "id": "C1",
+          "libelle": "Cadres, niveau 1",
+          "categorie": "cadre",
+          "position": "C",
+          "coefficient": 9,
+          "alias_dsn": [
+            "^\\s*C\\s*1\\s*$"
+          ]
+        },
+        {
+          "id": "C2",
+          "libelle": "Cadres, niveau 2",
+          "categorie": "cadre",
+          "position": "C",
+          "coefficient": 10,
+          "alias_dsn": [
+            "^\\s*C\\s*2\\s*$"
+          ]
+        },
+        {
+          "id": "C3",
+          "libelle": "Cadres, niveau 3",
+          "categorie": "cadre",
+          "position": "C",
+          "coefficient": 11,
+          "alias_dsn": [
+            "^\\s*C\\s*3\\s*$"
+          ]
+        },
+        {
+          "id": "C4",
+          "libelle": "Cadres, niveau 4",
+          "categorie": "cadre",
+          "position": "C",
+          "coefficient": 12,
+          "alias_dsn": [
+            "^\\s*C\\s*4\\s*$"
+          ]
+        }
+      ]
+    }
+  ],
+  "regles": [
+    {
+      "id": "minima.2026",
+      "theme": "minima",
+      "effet": {
+        "debut": "2026-11-09",
+        "condition": "Avenant du 7 septembre 2026 étendu par arrêté du 6 novembre 2026 (JO du 8 novembre 2026) : toutes les entreprises à l'extension (adhérents : rétroactivement au 1er juin 2026)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-18",
+      "source": [
+        {
+          "texte": "KALITEXT000055143432",
+          "titre_texte": "Avenant du 7 septembre 2026 relatif aux salaires minima conventionnels (annexe III)",
+          "article": "KALIARTI000055143436",
+          "num": "1er",
+          "extension": "2026-11-08"
+        }
+      ],
+      "parametres": {
+        "unite": "mensuel",
+        "base_horaire_mensuelle": 151.67,
+        "valeurs": [
+          {
+            "niveau": "E1",
+            "montant": 1870
+          },
+          {
+            "niveau": "E2",
+            "montant": 1886
+          },
+          {
+            "niveau": "E3",
+            "montant": 1904
+          },
+          {
+            "niveau": "E4",
+            "montant": 1986
+          },
+          {
+            "niveau": "T1",
+            "montant": 2023
+          },
+          {
+            "niveau": "T2",
+            "montant": 2083
+          },
+          {
+            "niveau": "T3",
+            "montant": 2149
+          },
+          {
+            "niveau": "T4",
+            "montant": 2279
+          },
+          {
+            "niveau": "C1",
+            "montant": 2475
+          },
+          {
+            "niveau": "C2",
+            "montant": 2714
+          },
+          {
+            "niveau": "C3",
+            "montant": 3199
+          },
+          {
+            "niveau": "C4",
+            "montant": 4188
+          }
+        ]
+      },
+      "notes": [
+        "Employés niveau 1 : niveau débutant pendant 6 mois ; cadres niveau 1 : débutant pendant 1 an.",
+        "Garantie annuelle : somme des minima mensuels des 12 derniers mois, sous réserve de 12 mois de présence effective.",
+        "Employés niveaux 1 et 2 sous le SMIC en vigueur (1 897,35 €) : le SMIC s'applique.",
+        "Une nouvelle classification (accord du 25 mars 2026) attend son accord de salaires : grille actuelle (annexe II) maintenue."
+      ]
+    },
+    {
+      "id": "anciennete",
+      "theme": "anciennete",
+      "effet": {
+        "debut": "2010-01-01",
+        "condition": "Convention étendue ; article dans sa version en vigueur."
+      },
+      "champ": {
+        "categories": [
+          "employe",
+          "agent_maitrise"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-18",
+      "source": [
+        {
+          "texte": "KALITEXT000005682357",
+          "titre_texte": "Convention collective nationale de travail des cadres, techniciens et employés de la publicité française du 22 avril 1955",
+          "article": "KALIARTI000005857286",
+          "num": "18"
+        },
+        {
+          "texte": "KALITEXT000005682357",
+          "titre_texte": "Convention collective nationale de travail des cadres, techniciens et employés de la publicité française du 22 avril 1955",
+          "article": "KALIARTI000005857316",
+          "num": "36"
+        }
+      ],
+      "parametres": {
+        "base": "minimum_conventionnel",
+        "paliers": [
+          {
+            "annees": 3,
+            "taux": 3
+          },
+          {
+            "annees": 4,
+            "taux": 4
+          },
+          {
+            "annees": 5,
+            "taux": 5
+          },
+          {
+            "annees": 6,
+            "taux": 6
+          },
+          {
+            "annees": 7,
+            "taux": 7
+          },
+          {
+            "annees": 8,
+            "taux": 8
+          },
+          {
+            "annees": 9,
+            "taux": 9
+          },
+          {
+            "annees": 10,
+            "taux": 10
+          },
+          {
+            "annees": 11,
+            "taux": 11
+          },
+          {
+            "annees": 12,
+            "taux": 12
+          },
+          {
+            "annees": 13,
+            "taux": 13
+          },
+          {
+            "annees": 14,
+            "taux": 14
+          },
+          {
+            "annees": 15,
+            "taux": 15
+          }
+        ],
+        "incluse_dans_minimum": false,
+        "annees_min": 3,
+        "annees_max": 15,
+        "formule": "3 % après 3 ans révolus, +1 % par année entière, jusqu'à 15 % (15 ans), sur le minimum mensuel de la qualification. Ligne distincte du bulletin, en plus du salaire réel."
+      },
+      "notes": [
+        "Cadres : pas de prime d'ancienneté dans leur chapitre."
+      ]
+    },
+    {
+      "id": "rag",
+      "theme": "assiette_minima",
+      "effet": {
+        "debut": "2026-11-09",
+        "condition": "Avenant du 7 septembre 2026 étendu par arrêté du 6 novembre 2026 (JO du 8 novembre 2026) : toutes les entreprises à l'extension (adhérents : rétroactivement au 1er juin 2026)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-18",
+      "source": [
+        {
+          "texte": "KALITEXT000055143432",
+          "titre_texte": "Avenant du 7 septembre 2026 relatif aux salaires minima conventionnels (annexe III)",
+          "article": "KALIARTI000055143436",
+          "num": "1er",
+          "extension": "2026-11-08"
+        },
+        {
+          "texte": "KALITEXT000005682357",
+          "titre_texte": "Convention collective nationale de travail des cadres, techniciens et employés de la publicité française du 22 avril 1955",
+          "article": "KALIARTI000005857286",
+          "num": "18"
+        }
+      ],
+      "parametres": {
+        "periode": "mixte",
+        "exclus": [
+          "Prime d'ancienneté (s'ajoute au salaire réel)",
+          "Heures supplémentaires exceptionnelles"
+        ],
+        "formule": "Salaire mensuel ≥ minimum mensuel ; sur 12 mois de présence, total ≥ somme des minima mensuels de la période."
+      },
+      "notes": [
+        "Pas de liste des éléments inclus : règle par défaut (éléments versés en contrepartie directe du travail)."
+      ]
+    },
+    {
+      "id": "essai",
+      "theme": "periode_essai",
+      "effet": {
+        "debut": "2009-06-29",
+        "condition": "Articles 15, 33 et 53 modifiés par l'avenant du 29 juin 2009, étendu."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-18",
+      "source": [
+        {
+          "texte": "KALITEXT000005682357",
+          "titre_texte": "Convention collective nationale de travail des cadres, techniciens et employés de la publicité française du 22 avril 1955",
+          "article": "KALIARTI000022438632",
+          "num": "15"
+        },
+        {
+          "texte": "KALITEXT000005682357",
+          "titre_texte": "Convention collective nationale de travail des cadres, techniciens et employés de la publicité française du 22 avril 1955",
+          "article": "KALIARTI000022438635",
+          "num": "33"
+        },
+        {
+          "texte": "KALITEXT000005682357",
+          "titre_texte": "Convention collective nationale de travail des cadres, techniciens et employés de la publicité française du 22 avril 1955",
+          "article": "KALIARTI000022438638",
+          "num": "53"
+        }
+      ],
+      "parametres": {
+        "conclu_le": "2009-06-29",
+        "lignes": [
+          {
+            "categories": [
+              "employe"
+            ],
+            "duree": 2,
+            "unite": "mois",
+            "renouvellement": 0
+          },
+          {
+            "categories": [
+              "agent_maitrise"
+            ],
+            "duree": 2,
+            "unite": "mois",
+            "renouvellement": 2
+          },
+          {
+            "categories": [
+              "cadre"
+            ],
+            "duree": 3,
+            "unite": "mois",
+            "renouvellement": 3
+          }
+        ]
+      },
+      "notes": [
+        "Renouvellement : prévu expressément au contrat ou à la lettre d'engagement.",
+        "Stage de dernière année déduit de l'essai (au plus la moitié)."
+      ]
+    },
+    {
+      "id": "preavis",
+      "theme": "preavis",
+      "effet": {
+        "debut": "2004-03-16",
+        "debut_estime": true,
+        "condition": "Convention étendue ; article dans sa version en vigueur."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-18",
+      "source": [
+        {
+          "texte": "KALITEXT000005682357",
+          "titre_texte": "Convention collective nationale de travail des cadres, techniciens et employés de la publicité française du 22 avril 1955",
+          "article": "KALIARTI000005857303",
+          "num": "29"
+        },
+        {
+          "texte": "KALITEXT000005682357",
+          "titre_texte": "Convention collective nationale de travail des cadres, techniciens et employés de la publicité française du 22 avril 1955",
+          "article": "KALIARTI000005857304",
+          "num": "30"
+        },
+        {
+          "texte": "KALITEXT000005682357",
+          "titre_texte": "Convention collective nationale de travail des cadres, techniciens et employés de la publicité française du 22 avril 1955",
+          "article": "KALIARTI000005857333",
+          "num": "48"
+        },
+        {
+          "texte": "KALITEXT000005682357",
+          "titre_texte": "Convention collective nationale de travail des cadres, techniciens et employés de la publicité française du 22 avril 1955",
+          "article": "KALIARTI000023734748",
+          "num": "49"
+        },
+        {
+          "texte": "KALITEXT000005682357",
+          "titre_texte": "Convention collective nationale de travail des cadres, techniciens et employés de la publicité française du 22 avril 1955",
+          "article": "KALIARTI000005857359",
+          "num": "67"
+        },
+        {
+          "texte": "KALITEXT000005682357",
+          "titre_texte": "Convention collective nationale de travail des cadres, techniciens et employés de la publicité française du 22 avril 1955",
+          "article": "KALIARTI000005857360",
+          "num": "68"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "motif": "demission",
+            "categories": [
+              "employe"
+            ],
+            "duree": 1,
+            "unite": "mois"
+          },
+          {
+            "motif": "demission",
+            "categories": [
+              "agent_maitrise"
+            ],
+            "duree": 2,
+            "unite": "mois"
+          },
+          {
+            "motif": "demission",
+            "categories": [
+              "cadre"
+            ],
+            "duree": 3,
+            "unite": "mois"
+          },
+          {
+            "motif": "licenciement",
+            "categories": [
+              "employe"
+            ],
+            "duree": 1,
+            "unite": "mois"
+          },
+          {
+            "motif": "licenciement",
+            "categories": [
+              "employe"
+            ],
+            "anciennete_min_annees": 2,
+            "duree": 2,
+            "unite": "mois"
+          },
+          {
+            "motif": "licenciement",
+            "categories": [
+              "agent_maitrise"
+            ],
+            "duree": 2,
+            "unite": "mois"
+          },
+          {
+            "motif": "licenciement",
+            "categories": [
+              "cadre"
+            ],
+            "duree": 3,
+            "unite": "mois"
+          }
+        ]
+      },
+      "notes": [
+        "2 heures par jour payées pour chercher un emploi, en démission comme en licenciement.",
+        "Techniciens/agents de maîtrise licenciés : 2 mois lus à l'article 49 (à confirmer selon l'ancienneté)."
+      ]
+    },
+    {
+      "id": "maladie",
+      "theme": "maladie",
+      "effet": {
+        "debut": "2024-12-18",
+        "debut_estime": true,
+        "condition": "Articles 25, 44 et 63 modifiés par l'avenant du 18 décembre 2024, étendu."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-18",
+      "source": [
+        {
+          "texte": "KALITEXT000005682357",
+          "titre_texte": "Convention collective nationale de travail des cadres, techniciens et employés de la publicité française du 22 avril 1955",
+          "article": "KALIARTI000051565293",
+          "num": "25"
+        },
+        {
+          "texte": "KALITEXT000005682357",
+          "titre_texte": "Convention collective nationale de travail des cadres, techniciens et employés de la publicité française du 22 avril 1955",
+          "article": "KALIARTI000051565295",
+          "num": "44"
+        },
+        {
+          "texte": "KALITEXT000005682357",
+          "titre_texte": "Convention collective nationale de travail des cadres, techniciens et employés de la publicité française du 22 avril 1955",
+          "article": "KALIARTI000051565297",
+          "num": "63"
+        }
+      ],
+      "parametres": {
+        "origine": "non_professionnelle",
+        "carence_jours": 0,
+        "anciennete_min_mois": 12,
+        "periode_reference_mois": 12,
+        "deduction_ij": "brutes",
+        "assiette": "brut",
+        "base": "salaire réel",
+        "salaire_reference": "salaire réel",
+        "decompte": "12 mois consécutifs",
+        "paliers": [
+          {
+            "anciennete_min_annees": 1,
+            "periodes": [
+              {
+                "jours": 30,
+                "taux": 80
+              },
+              {
+                "jours": 30,
+                "taux": 70
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 3,
+            "periodes": [
+              {
+                "jours": 90,
+                "taux": 80
+              },
+              {
+                "jours": 60,
+                "taux": 70
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 5,
+            "periodes": [
+              {
+                "jours": 120,
+                "taux": 80
+              },
+              {
+                "jours": 120,
+                "taux": 70
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 7,
+            "periodes": [
+              {
+                "jours": 150,
+                "taux": 80
+              },
+              {
+                "jours": 120,
+                "taux": 70
+              }
+            ]
+          }
+        ]
+      },
+      "notes": [
+        "Dès le 1er jour, y compris pendant la carence de la sécurité sociale : 80 % du salaire réel (IJ et prévoyance comprises) puis 70 %.",
+        "Ancienneté = présence effective au 1er jour d'arrêt."
+      ]
+    },
+    {
+      "id": "maladie.at",
+      "theme": "maladie",
+      "effet": {
+        "debut": "2004-03-16",
+        "condition": "Convention étendue ; article dans sa version en vigueur."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-18",
+      "source": [
+        {
+          "texte": "KALITEXT000005682357",
+          "titre_texte": "Convention collective nationale de travail des cadres, techniciens et employés de la publicité française du 22 avril 1955",
+          "article": "KALIARTI000005857300",
+          "num": "26"
+        },
+        {
+          "texte": "KALITEXT000005682357",
+          "titre_texte": "Convention collective nationale de travail des cadres, techniciens et employés de la publicité française du 22 avril 1955",
+          "article": "KALIARTI000005857355",
+          "num": "64"
+        }
+      ],
+      "parametres": {
+        "origine": "professionnelle",
+        "carence_jours": 0,
+        "anciennete_min_mois": 0,
+        "deduction_ij": "brutes",
+        "assiette": "brut",
+        "base": "salaire réel",
+        "paliers": [
+          {
+            "anciennete_min_annees": 0,
+            "periodes": [
+              {
+                "jours": 90,
+                "taux": 100
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 1,
+            "periodes": [
+              {
+                "jours": 120,
+                "taux": 100
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 3,
+            "periodes": [
+              {
+                "jours": 180,
+                "taux": 100
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "majorations",
+      "theme": "majorations",
+      "effet": {
+        "debut": "2004-03-16",
+        "condition": "Convention étendue ; article dans sa version en vigueur."
+      },
+      "champ": {
+        "categories": [
+          "employe",
+          "agent_maitrise"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-18",
+      "source": [
+        {
+          "texte": "KALITEXT000005682357",
+          "titre_texte": "Convention collective nationale de travail des cadres, techniciens et employés de la publicité française du 22 avril 1955",
+          "article": "KALIARTI000005857292",
+          "num": "20"
+        },
+        {
+          "texte": "KALITEXT000005682357",
+          "titre_texte": "Convention collective nationale de travail des cadres, techniciens et employés de la publicité française du 22 avril 1955",
+          "article": "KALIARTI000005857293",
+          "num": "20 bis"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "heures_supplementaires",
+            "libelle": "De la 41e à la 48e heure",
+            "taux": 25,
+            "unite": "pourcent"
+          },
+          {
+            "type": "heures_supplementaires",
+            "libelle": "Au-delà de 48 heures",
+            "taux": 50,
+            "unite": "pourcent"
+          },
+          {
+            "type": "nuit",
+            "libelle": "Heures de nuit (21 h - 6 h) au-delà de l'horaire normal",
+            "de_heure": 21,
+            "a_heure": 6,
+            "taux": 100,
+            "unite": "pourcent"
+          }
+        ]
+      },
+      "notes": [
+        "Taux écrits sur une base de 40 heures : depuis les 35 heures, les majorations légales (25 % de la 36e à la 43e heure) s'appliquent si elles sont plus favorables.",
+        "Nuit : seulement pour les heures de nuit hors horaire normal, au-delà de la durée hebdomadaire."
+      ]
+    },
+    {
+      "id": "feries",
+      "theme": "feries",
+      "effet": {
+        "debut": "2004-03-16",
+        "condition": "Convention étendue ; article dans sa version en vigueur."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-18",
+      "source": [
+        {
+          "texte": "KALITEXT000005682357",
+          "titre_texte": "Convention collective nationale de travail des cadres, techniciens et employés de la publicité française du 22 avril 1955",
+          "article": "KALIARTI000005857296",
+          "num": "23"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "chomes",
+            "libelle": "11 jours fériés chômés",
+            "jours": 11,
+            "valeur": "Sans réduction de salaire"
+          },
+          {
+            "type": "travaille",
+            "libelle": "Permanence un jour férié",
+            "valeur": "1/24 des appointements mensuels en plus, ou 1 jour de repos dans la semaine"
+          }
+        ]
+      }
+    },
+    {
+      "id": "conges",
+      "theme": "conges",
+      "effet": {
+        "debut": "2015-09-01",
+        "condition": "Article modifié par l'accord du 23 juin 2015, étendu."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-18",
+      "source": [
+        {
+          "texte": "KALITEXT000005682357",
+          "titre_texte": "Convention collective nationale de travail des cadres, techniciens et employés de la publicité française du 22 avril 1955",
+          "article": "KALIARTI000031262376",
+          "num": "21"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "enfants",
+            "libelle": "Parents de moins de 21 ans",
+            "jours": 2,
+            "unite": "ouvrables",
+            "condition": "Par enfant à charge (moins de 16 ans)"
+          },
+          {
+            "type": "enfants",
+            "libelle": "Parents de 21 ans et plus avec 3 enfants à charge",
+            "jours": 2,
+            "unite": "ouvrables"
+          }
+        ]
+      }
+    },
+    {
+      "id": "absences",
+      "theme": "absences",
+      "effet": {
+        "debut": "2015-09-01",
+        "condition": "Article modifié par l'accord du 23 juin 2015, étendu."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-18",
+      "source": [
+        {
+          "texte": "KALITEXT000005682357",
+          "titre_texte": "Convention collective nationale de travail des cadres, techniciens et employés de la publicité française du 22 avril 1955",
+          "article": "KALIARTI000031262385",
+          "num": "22"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "evenement": "mariage_pacs",
+            "libelle": "Mariage du salarié (1 semaine)",
+            "jours": 6,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "mariage_enfant",
+            "libelle": "Mariage d'un enfant",
+            "jours": 2,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "autre",
+            "libelle": "Mariage d'un frère ou d'une sœur",
+            "jours": 1,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "naissance",
+            "libelle": "Naissance (4 jours à partir du 2e enfant si l'aîné a moins de 16 ans)",
+            "jours": 3,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_conjoint",
+            "libelle": "Décès du conjoint (1 semaine)",
+            "jours": 6,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_enfant",
+            "libelle": "Décès d'un enfant (1 semaine)",
+            "jours": 6,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_parent",
+            "libelle": "Décès du père ou de la mère",
+            "jours": 3,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_beau_parent",
+            "libelle": "Décès d'un beau-parent",
+            "jours": 3,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_frere_soeur",
+            "libelle": "Décès d'un frère ou d'une sœur",
+            "jours": 2,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_grand_parent",
+            "libelle": "Décès d'un grand-parent",
+            "jours": 2,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_petit_enfant",
+            "libelle": "Décès d'un petit-enfant",
+            "jours": 2,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "autre",
+            "libelle": "Baptême, communion d'un proche",
+            "jours": 1,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "demenagement",
+            "libelle": "Déménagement",
+            "jours": 1,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "autre",
+            "libelle": "Rentrée scolaire",
+            "jours": 4,
+            "unite": "heures",
+            "condition": "Une demi-journée"
+          }
+        ]
+      },
+      "notes": [
+        "Délais de route en plus.",
+        "Décès d'un enfant : le légal (12 ou 14 jours ouvrables) est plus favorable."
+      ]
+    }
+  ],
+  "sans_disposition": {
+    "primes": "Pas de 13e mois ni de prime conventionnelle relevée (hors ancienneté).",
+    "avantages": "Pas d'avantage en nature conventionnel relevé.",
+    "nuit": "Plage 21 h - 6 h et majoration de 100 % pour les heures hors horaire normal (thème Majorations) ; pas d'autre contrepartie."
+  }
+}

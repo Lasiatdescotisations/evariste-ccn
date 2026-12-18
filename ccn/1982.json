@@ -1,0 +1,1073 @@
+{
+  "idcc": "1982",
+  "titre": "Convention collective nationale du négoce et des prestations de services dans les domaines médico-techniques du 9 avril 1997",
+  "titre_court": "Négoce et services médico-techniques",
+  "mots_cles": [
+    "médico-technique",
+    "matériel médical",
+    "prestataire de santé à domicile",
+    "PSAD",
+    "dispositifs médicaux",
+    "oxygénothérapie",
+    "SNADOM",
+    "UFAT"
+  ],
+  "kali": {
+    "cont": "KALICONT000005636023",
+    "piste": "2026-12-18"
+  },
+  "classifications": [
+    {
+      "id": "c2022",
+      "libelle": "Classification du 13 janvier 2022 (E1 à D14)",
+      "niveaux": [
+        {
+          "id": "E1",
+          "libelle": "Niveau E1",
+          "categorie": "employe",
+          "position": "E1",
+          "coefficient": 1,
+          "alias_dsn": [
+            "^\\s*E1\\s*$",
+            "\\bniv\\w*\\.?\\s*1\\b"
+          ]
+        },
+        {
+          "id": "E2",
+          "libelle": "Niveau E2",
+          "categorie": "employe",
+          "position": "E2",
+          "coefficient": 2,
+          "alias_dsn": [
+            "^\\s*E2\\s*$",
+            "\\bniv\\w*\\.?\\s*2\\b"
+          ]
+        },
+        {
+          "id": "E3",
+          "libelle": "Niveau E3",
+          "categorie": "employe",
+          "position": "E3",
+          "coefficient": 3,
+          "alias_dsn": [
+            "^\\s*E3\\s*$",
+            "\\bniv\\w*\\.?\\s*3\\b"
+          ]
+        },
+        {
+          "id": "E4",
+          "libelle": "Niveau E4",
+          "categorie": "employe",
+          "position": "E4",
+          "coefficient": 4,
+          "alias_dsn": [
+            "^\\s*E4\\s*$",
+            "\\bniv\\w*\\.?\\s*4\\b"
+          ]
+        },
+        {
+          "id": "TAM5",
+          "libelle": "Niveau TAM5",
+          "categorie": "agent_maitrise",
+          "position": "TAM5",
+          "coefficient": 5,
+          "alias_dsn": [
+            "^\\s*TAM5\\s*$",
+            "\\bniv\\w*\\.?\\s*5\\b"
+          ]
+        },
+        {
+          "id": "TAM6",
+          "libelle": "Niveau TAM6",
+          "categorie": "agent_maitrise",
+          "position": "TAM6",
+          "coefficient": 6,
+          "alias_dsn": [
+            "^\\s*TAM6\\s*$",
+            "\\bniv\\w*\\.?\\s*6\\b"
+          ]
+        },
+        {
+          "id": "TAM7",
+          "libelle": "Niveau TAM7",
+          "categorie": "agent_maitrise",
+          "position": "TAM7",
+          "coefficient": 7,
+          "alias_dsn": [
+            "^\\s*TAM7\\s*$",
+            "\\bniv\\w*\\.?\\s*7\\b"
+          ]
+        },
+        {
+          "id": "TAM8",
+          "libelle": "Niveau TAM8",
+          "categorie": "agent_maitrise",
+          "position": "TAM8",
+          "coefficient": 8,
+          "alias_dsn": [
+            "^\\s*TAM8\\s*$",
+            "\\bniv\\w*\\.?\\s*8\\b"
+          ]
+        },
+        {
+          "id": "C9",
+          "libelle": "Niveau C9",
+          "categorie": "cadre",
+          "position": "C9",
+          "coefficient": 9,
+          "alias_dsn": [
+            "^\\s*C9\\s*$",
+            "\\bniv\\w*\\.?\\s*9\\b"
+          ]
+        },
+        {
+          "id": "C10",
+          "libelle": "Niveau C10",
+          "categorie": "cadre",
+          "position": "C10",
+          "coefficient": 10,
+          "alias_dsn": [
+            "^\\s*C10\\s*$",
+            "\\bniv\\w*\\.?\\s*10\\b"
+          ]
+        },
+        {
+          "id": "C11",
+          "libelle": "Niveau C11",
+          "categorie": "cadre",
+          "position": "C11",
+          "coefficient": 11,
+          "alias_dsn": [
+            "^\\s*C11\\s*$",
+            "\\bniv\\w*\\.?\\s*11\\b"
+          ]
+        },
+        {
+          "id": "C12",
+          "libelle": "Niveau C12",
+          "categorie": "cadre",
+          "position": "C12",
+          "coefficient": 12,
+          "alias_dsn": [
+            "^\\s*C12\\s*$",
+            "\\bniv\\w*\\.?\\s*12\\b"
+          ]
+        },
+        {
+          "id": "C13",
+          "libelle": "Niveau C13",
+          "categorie": "cadre",
+          "position": "C13",
+          "coefficient": 13,
+          "alias_dsn": [
+            "^\\s*C13\\s*$",
+            "\\bniv\\w*\\.?\\s*13\\b"
+          ]
+        },
+        {
+          "id": "D14",
+          "libelle": "Niveau D14",
+          "categorie": "cadre",
+          "position": "D14",
+          "coefficient": 14,
+          "alias_dsn": [
+            "^\\s*D14\\s*$",
+            "\\bniv\\w*\\.?\\s*14\\b"
+          ]
+        }
+      ]
+    }
+  ],
+  "regles": [
+    {
+      "id": "minima.2026",
+      "theme": "minima",
+      "effet": {
+        "debut": "2026-06-01",
+        "condition": "Avenant n° 2 étendu par arrêté du 18 mai 2026 (JO du 29 mai 2026) : en vigueur le 1er juin 2026 pour toutes les entreprises."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-18",
+      "source": [
+        {
+          "texte": "KALITEXT000054177346",
+          "titre_texte": "Avenant n° 2 du 20 février 2026 à l'accord du 9 mars 2023 relatif aux salaires minima hiérarchiques",
+          "article": "KALIARTI000054177350",
+          "num": "1er",
+          "extension": "2026-05-29"
+        }
+      ],
+      "parametres": {
+        "unite": "mensuel",
+        "base_horaire_mensuelle": 151.67,
+        "valeurs": [
+          {
+            "niveau": "E1",
+            "montant": 1837
+          },
+          {
+            "niveau": "E2",
+            "montant": 1857
+          },
+          {
+            "niveau": "E3",
+            "montant": 1879
+          },
+          {
+            "niveau": "E4",
+            "montant": 1909
+          },
+          {
+            "niveau": "TAM5",
+            "montant": 1967
+          },
+          {
+            "niveau": "TAM6",
+            "montant": 2050
+          },
+          {
+            "niveau": "TAM7",
+            "montant": 2174
+          },
+          {
+            "niveau": "TAM8",
+            "montant": 2278
+          },
+          {
+            "niveau": "C9",
+            "montant": 2536
+          },
+          {
+            "niveau": "C10",
+            "montant": 2744
+          },
+          {
+            "niveau": "C11",
+            "montant": 3074
+          },
+          {
+            "niveau": "C12",
+            "montant": 3365
+          },
+          {
+            "niveau": "C13",
+            "montant": 3727
+          },
+          {
+            "niveau": "D14",
+            "montant": 4141
+          }
+        ]
+      },
+      "notes": [
+        "Grille de la classification du 13 janvier 2022 (E1 à D14).",
+        "E1 à E3 sous le SMIC en vigueur (1 897,35 €) : le SMIC s'applique."
+      ]
+    },
+    {
+      "id": "rag",
+      "theme": "assiette_minima",
+      "effet": {
+        "debut": "2023-10-06",
+        "condition": "Accord du 9 mars 2023 étendu par arrêté du 22 septembre 2023 (JO du 5 octobre 2023)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-18",
+      "source": [
+        {
+          "texte": "KALITEXT000047618331",
+          "titre_texte": "Accord du 9 mars 2023 relatif aux salaires minima hiérarchiques (articles 13 et 14)",
+          "article": "KALIARTI000047618340",
+          "num": "1er",
+          "extension": "2023-10-05"
+        },
+        {
+          "texte": "KALITEXT000047618331",
+          "titre_texte": "Accord du 9 mars 2023 relatif aux salaires minima hiérarchiques (articles 13 et 14)",
+          "article": "KALIARTI000047618341",
+          "num": "2",
+          "extension": "2023-10-05"
+        }
+      ],
+      "parametres": {
+        "periode": "mensuelle",
+        "inclus": [
+          "Tous les éléments bruts soumis à cotisations, versés en contrepartie ou à l'occasion du travail, avantages en nature compris"
+        ],
+        "exclus": [
+          "Prime de fidélité",
+          "Majorations pour travaux pénibles, dangereux, insalubres",
+          "Contreparties liées à des conditions particulières (équipes successives, astreinte…)",
+          "Primes et gratifications exceptionnelles et bénévoles",
+          "Majorations pour heures supplémentaires",
+          "Intéressement, participation, abondement",
+          "Remboursements de frais"
+        ],
+        "formule": "Contrôle mensuel sur 151,67 heures."
+      }
+    },
+    {
+      "id": "primes",
+      "theme": "primes",
+      "effet": {
+        "debut": "2014-09-01",
+        "debut_estime": true,
+        "condition": "Accord du 22 mai 2014, étendu."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-18",
+      "source": [
+        {
+          "texte": "KALITEXT000029532761",
+          "titre_texte": "Accord du 22 mai 2014 relatif à l'annexe II (mesures encourageant l'ancienneté)",
+          "article": "KALIARTI000029532765",
+          "num": "2"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "autre",
+            "libelle": "Prime de fidélité : 300 € à 10 ans",
+            "montant": 300,
+            "periodicite": "ponctuelle",
+            "versement": "En une fois, à la date anniversaire",
+            "anciennete_min_mois": 120
+          },
+          {
+            "type": "autre",
+            "libelle": "Prime de fidélité : 400 € à 15 ans",
+            "montant": 400,
+            "periodicite": "ponctuelle",
+            "versement": "En une fois, à la date anniversaire",
+            "anciennete_min_mois": 180
+          },
+          {
+            "type": "autre",
+            "libelle": "Prime de fidélité : 500 € à 20 ans",
+            "montant": 500,
+            "periodicite": "ponctuelle",
+            "versement": "En une fois, à la date anniversaire",
+            "anciennete_min_mois": 240
+          }
+        ]
+      },
+      "notes": [
+        "Date d'effet estimée (extension de l'accord de 2014 non relevée).",
+        "Exclue de l'assiette de comparaison des minima."
+      ]
+    },
+    {
+      "id": "essai",
+      "theme": "periode_essai",
+      "effet": {
+        "debut": "2025-11-23",
+        "condition": "Articles 10 et 11 modifiés par l'accord du 19 juin 2025, étendu par arrêté du 7 novembre 2025 (JO du 22 novembre 2025)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-18",
+      "source": [
+        {
+          "texte": "KALITEXT000005671102",
+          "titre_texte": "Convention collective nationale du négoce et des prestations de services dans les domaines médico-techniques du 9 avril 1997",
+          "article": "KALIARTI000052357823",
+          "num": "10"
+        }
+      ],
+      "parametres": {
+        "conclu_le": "2025-06-19",
+        "lignes": [
+          {
+            "categories": [
+              "employe"
+            ],
+            "duree": 2,
+            "unite": "mois",
+            "renouvellement": 2
+          },
+          {
+            "categories": [
+              "agent_maitrise"
+            ],
+            "duree": 3,
+            "unite": "mois",
+            "renouvellement": 3
+          },
+          {
+            "categories": [
+              "cadre"
+            ],
+            "duree": 4,
+            "unite": "mois",
+            "renouvellement": 4
+          }
+        ]
+      },
+      "notes": [
+        "Renouvellement prévu au contrat et accepté par les deux parties avant la fin de la période initiale."
+      ]
+    },
+    {
+      "id": "preavis",
+      "theme": "preavis",
+      "effet": {
+        "debut": "1998-03-12",
+        "debut_estime": true,
+        "condition": "Convention étendue ; article dans sa version en vigueur."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-18",
+      "source": [
+        {
+          "texte": "KALITEXT000005671102",
+          "titre_texte": "Convention collective nationale du négoce et des prestations de services dans les domaines médico-techniques du 9 avril 1997",
+          "article": "KALIARTI000005829272",
+          "num": "15"
+        },
+        {
+          "texte": "KALITEXT000005671102",
+          "titre_texte": "Convention collective nationale du négoce et des prestations de services dans les domaines médico-techniques du 9 avril 1997",
+          "article": "KALIARTI000005829273",
+          "num": "16"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "motif": "demission",
+            "categories": [
+              "employe",
+              "agent_maitrise"
+            ],
+            "duree": 1,
+            "unite": "mois"
+          },
+          {
+            "motif": "demission",
+            "categories": [
+              "cadre"
+            ],
+            "duree": 1,
+            "unite": "mois"
+          },
+          {
+            "motif": "demission",
+            "categories": [
+              "cadre"
+            ],
+            "anciennete_min_annees": 2,
+            "duree": 3,
+            "unite": "mois",
+            "condition": "Ancienneté supérieure à 2 ans"
+          },
+          {
+            "motif": "licenciement",
+            "categories": [
+              "employe",
+              "agent_maitrise",
+              "cadre"
+            ],
+            "duree": 1,
+            "unite": "mois"
+          },
+          {
+            "motif": "licenciement",
+            "categories": [
+              "employe",
+              "agent_maitrise"
+            ],
+            "anciennete_min_annees": 2,
+            "duree": 2,
+            "unite": "mois"
+          },
+          {
+            "motif": "licenciement",
+            "categories": [
+              "cadre"
+            ],
+            "anciennete_min_annees": 2,
+            "duree": 3,
+            "unite": "mois",
+            "condition": "Ancienneté supérieure à 2 ans"
+          }
+        ]
+      },
+      "notes": [
+        "Cadres démissionnaires de moins de 2 ans : 1 mois (lecture de « un mois pour les salariés »).",
+        "Licenciement : 2 h par jour payées pour chercher un emploi après 1 an d'ancienneté."
+      ]
+    },
+    {
+      "id": "maladie",
+      "theme": "maladie",
+      "effet": {
+        "debut": "2025-11-23",
+        "condition": "Articles 10 et 11 modifiés par l'accord du 19 juin 2025, étendu par arrêté du 7 novembre 2025 (JO du 22 novembre 2025)."
+      },
+      "champ": {
+        "categories": [
+          "employe",
+          "agent_maitrise"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-18",
+      "source": [
+        {
+          "texte": "KALITEXT000005671102",
+          "titre_texte": "Convention collective nationale du négoce et des prestations de services dans les domaines médico-techniques du 9 avril 1997",
+          "article": "KALIARTI000052357825",
+          "num": "11.2"
+        }
+      ],
+      "parametres": {
+        "origine": "non_professionnelle",
+        "carence_jours": 3,
+        "anciennete_min_mois": 12,
+        "deduction_ij": "brutes",
+        "assiette": "brut",
+        "plafond_net": false,
+        "salaire_reference": "salaire brut qu'il aurait perçu s'il avait travaillé",
+        "decompte": "année civile",
+        "paliers": [
+          {
+            "anciennete_min_annees": 1,
+            "periodes": [
+              {
+                "jours": 30,
+                "taux": 90
+              },
+              {
+                "jours": 90,
+                "taux": 75
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 6,
+            "periodes": [
+              {
+                "jours": 40,
+                "taux": 90
+              },
+              {
+                "jours": 80,
+                "taux": 75
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 11,
+            "periodes": [
+              {
+                "jours": 50,
+                "taux": 90
+              },
+              {
+                "jours": 70,
+                "taux": 75
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 16,
+            "periodes": [
+              {
+                "jours": 60,
+                "taux": 90
+              },
+              {
+                "jours": 60,
+                "taux": 75
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 21,
+            "periodes": [
+              {
+                "jours": 70,
+                "taux": 90
+              },
+              {
+                "jours": 50,
+                "taux": 75
+              },
+              {
+                "jours": 20,
+                "taux": 66.67
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 26,
+            "periodes": [
+              {
+                "jours": 80,
+                "taux": 90
+              },
+              {
+                "jours": 40,
+                "taux": 75
+              },
+              {
+                "jours": 40,
+                "taux": 66.67
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 31,
+            "periodes": [
+              {
+                "jours": 90,
+                "taux": 90
+              },
+              {
+                "jours": 30,
+                "taux": 75
+              },
+              {
+                "jours": 60,
+                "taux": 66.67
+              }
+            ]
+          }
+        ]
+      },
+      "notes": [
+        "Carence de 3 jours pour les non-cadres en maladie ; aucune en AT/MP ni en Alsace-Moselle.",
+        "Indemnisation par année civile, poursuivie jusqu'à la fin d'une hospitalisation."
+      ]
+    },
+    {
+      "id": "maladie.cadres",
+      "theme": "maladie",
+      "effet": {
+        "debut": "2025-11-23",
+        "condition": "Articles 10 et 11 modifiés par l'accord du 19 juin 2025, étendu par arrêté du 7 novembre 2025 (JO du 22 novembre 2025)."
+      },
+      "champ": {
+        "categories": [
+          "cadre"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-18",
+      "source": [
+        {
+          "texte": "KALITEXT000005671102",
+          "titre_texte": "Convention collective nationale du négoce et des prestations de services dans les domaines médico-techniques du 9 avril 1997",
+          "article": "KALIARTI000052357825",
+          "num": "11.2"
+        }
+      ],
+      "parametres": {
+        "origine": "non_professionnelle",
+        "carence_jours": 0,
+        "anciennete_min_mois": 12,
+        "deduction_ij": "brutes",
+        "assiette": "brut",
+        "plafond_net": false,
+        "salaire_reference": "salaire brut qu'il aurait perçu s'il avait travaillé",
+        "decompte": "année civile",
+        "paliers": [
+          {
+            "anciennete_min_annees": 1,
+            "periodes": [
+              {
+                "jours": 30,
+                "taux": 90
+              },
+              {
+                "jours": 90,
+                "taux": 75
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 6,
+            "periodes": [
+              {
+                "jours": 40,
+                "taux": 90
+              },
+              {
+                "jours": 80,
+                "taux": 75
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 11,
+            "periodes": [
+              {
+                "jours": 50,
+                "taux": 90
+              },
+              {
+                "jours": 70,
+                "taux": 75
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 16,
+            "periodes": [
+              {
+                "jours": 60,
+                "taux": 90
+              },
+              {
+                "jours": 60,
+                "taux": 75
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 21,
+            "periodes": [
+              {
+                "jours": 70,
+                "taux": 90
+              },
+              {
+                "jours": 50,
+                "taux": 75
+              },
+              {
+                "jours": 20,
+                "taux": 66.67
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 26,
+            "periodes": [
+              {
+                "jours": 80,
+                "taux": 90
+              },
+              {
+                "jours": 40,
+                "taux": 75
+              },
+              {
+                "jours": 40,
+                "taux": 66.67
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 31,
+            "periodes": [
+              {
+                "jours": 90,
+                "taux": 90
+              },
+              {
+                "jours": 30,
+                "taux": 75
+              },
+              {
+                "jours": 60,
+                "taux": 66.67
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "maladie.at",
+      "theme": "maladie",
+      "effet": {
+        "debut": "2025-11-23",
+        "condition": "Articles 10 et 11 modifiés par l'accord du 19 juin 2025, étendu par arrêté du 7 novembre 2025 (JO du 22 novembre 2025)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-18",
+      "source": [
+        {
+          "texte": "KALITEXT000005671102",
+          "titre_texte": "Convention collective nationale du négoce et des prestations de services dans les domaines médico-techniques du 9 avril 1997",
+          "article": "KALIARTI000052357825",
+          "num": "11.2"
+        }
+      ],
+      "parametres": {
+        "origine": "professionnelle",
+        "carence_jours": 0,
+        "anciennete_min_mois": 12,
+        "deduction_ij": "brutes",
+        "assiette": "brut",
+        "plafond_net": false,
+        "salaire_reference": "salaire brut qu'il aurait perçu s'il avait travaillé",
+        "decompte": "année civile",
+        "paliers": [
+          {
+            "anciennete_min_annees": 1,
+            "periodes": [
+              {
+                "jours": 30,
+                "taux": 90
+              },
+              {
+                "jours": 90,
+                "taux": 75
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 6,
+            "periodes": [
+              {
+                "jours": 40,
+                "taux": 90
+              },
+              {
+                "jours": 80,
+                "taux": 75
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 11,
+            "periodes": [
+              {
+                "jours": 50,
+                "taux": 90
+              },
+              {
+                "jours": 70,
+                "taux": 75
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 16,
+            "periodes": [
+              {
+                "jours": 60,
+                "taux": 90
+              },
+              {
+                "jours": 60,
+                "taux": 75
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 21,
+            "periodes": [
+              {
+                "jours": 70,
+                "taux": 90
+              },
+              {
+                "jours": 50,
+                "taux": 75
+              },
+              {
+                "jours": 20,
+                "taux": 66.67
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 26,
+            "periodes": [
+              {
+                "jours": 80,
+                "taux": 90
+              },
+              {
+                "jours": 40,
+                "taux": 75
+              },
+              {
+                "jours": 40,
+                "taux": 66.67
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 31,
+            "periodes": [
+              {
+                "jours": 90,
+                "taux": 90
+              },
+              {
+                "jours": 30,
+                "taux": 75
+              },
+              {
+                "jours": 60,
+                "taux": 66.67
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "conges",
+      "theme": "conges",
+      "effet": {
+        "debut": "2025-11-23",
+        "condition": "Articles 10 et 11 modifiés par l'accord du 19 juin 2025, étendu par arrêté du 7 novembre 2025 (JO du 22 novembre 2025)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-18",
+      "source": [
+        {
+          "texte": "KALITEXT000005671102",
+          "titre_texte": "Convention collective nationale du négoce et des prestations de services dans les domaines médico-techniques du 9 avril 1997",
+          "article": "KALIARTI000052357825",
+          "num": "11.4"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "anciennete",
+            "libelle": "10 ans d'ancienneté",
+            "jours": 1,
+            "unite": "ouvrables",
+            "anciennete_min_annees": 10
+          },
+          {
+            "type": "anciennete",
+            "libelle": "15 ans",
+            "jours": 2,
+            "unite": "ouvrables",
+            "anciennete_min_annees": 15
+          },
+          {
+            "type": "anciennete",
+            "libelle": "20 ans",
+            "jours": 3,
+            "unite": "ouvrables",
+            "anciennete_min_annees": 20
+          },
+          {
+            "type": "fractionnement",
+            "libelle": "Fractionnement hors 1er mai - 31 octobre",
+            "jours": 2,
+            "unite": "ouvrables",
+            "condition": "2 jours si au moins 6 jours pris hors période, 1 jour sinon"
+          }
+        ]
+      },
+      "notes": [
+        "Le texte vise « les employés » pour les jours d'ancienneté : lu comme tous les salariés (à confirmer)."
+      ]
+    },
+    {
+      "id": "absences",
+      "theme": "absences",
+      "effet": {
+        "debut": "2025-11-23",
+        "condition": "Articles 10 et 11 modifiés par l'accord du 19 juin 2025, étendu par arrêté du 7 novembre 2025 (JO du 22 novembre 2025)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-18",
+      "source": [
+        {
+          "texte": "KALITEXT000005671102",
+          "titre_texte": "Convention collective nationale du négoce et des prestations de services dans les domaines médico-techniques du 9 avril 1997",
+          "article": "KALIARTI000052357825",
+          "num": "11.5"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "evenement": "naissance",
+            "libelle": "Naissance",
+            "jours": 3,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "adoption",
+            "libelle": "Adoption",
+            "jours": 3,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "mariage_pacs",
+            "libelle": "Mariage ou PACS du salarié",
+            "jours": 5,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "mariage_enfant",
+            "libelle": "Mariage d'un enfant",
+            "jours": 1,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "deces_conjoint",
+            "libelle": "Décès du conjoint (marié, pacsé ou concubin)",
+            "jours": 3,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "deces_parent",
+            "libelle": "Décès d'un ascendant en ligne directe",
+            "jours": 3,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "deces_grand_parent",
+            "libelle": "Décès d'un grand-parent",
+            "jours": 3,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "deces_petit_enfant",
+            "libelle": "Décès d'un descendant autre qu'un enfant",
+            "jours": 3,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "deces_frere_soeur",
+            "libelle": "Décès d'un frère ou d'une sœur",
+            "jours": 3,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "deces_beau_parent",
+            "libelle": "Décès d'un beau-parent",
+            "jours": 3,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "deces_enfant",
+            "libelle": "Décès d'un enfant (14 jours si moins de 25 ans ; + congé de deuil de 8 jours)",
+            "jours": 12,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "handicap_enfant",
+            "libelle": "Annonce du handicap d'un enfant",
+            "jours": 5,
+            "unite": "ouvrables"
+          }
+        ]
+      },
+      "notes": [
+        "+1 jour si l'événement a lieu à plus de 400 km.",
+        "Décès du conjoint : 3 jours ouvrés, le légal (3 jours ouvrables) est équivalent ou moins favorable selon le décompte."
+      ]
+    }
+  ],
+  "sans_disposition": {
+    "anciennete": "Pas de prime d'ancienneté mensuelle : prime de fidélité ponctuelle à 10, 15 et 20 ans (thème Primes).",
+    "majorations": "Pas de majoration conventionnelle relevée : taux légaux.",
+    "feries": "Pas de disposition conventionnelle sur les jours fériés relevée : régime légal.",
+    "nuit": "Pas de disposition conventionnelle sur le travail de nuit relevée.",
+    "avantages": "Pas d'avantage en nature conventionnel relevé."
+  }
+}

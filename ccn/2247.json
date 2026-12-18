@@ -1,0 +1,625 @@
+{
+  "idcc": "2247",
+  "titre": "Convention collective nationale des entreprises de courtage d'assurances et/ou de réassurances du 18 janvier 2002",
+  "titre_court": "Courtage d'assurances",
+  "mots_cles": [
+    "courtage",
+    "courtier",
+    "assurance",
+    "réassurance",
+    "cabinet de courtage",
+    "CSCA",
+    "Planète CSCA",
+    "intermédiaire d'assurance"
+  ],
+  "kali": {
+    "cont": "KALICONT000005635720",
+    "piste": "2026-12-18"
+  },
+  "classifications": [
+    {
+      "id": "classes",
+      "libelle": "Classification des fonctions (art. 21) : classes A à H",
+      "niveaux": [
+        {
+          "id": "A",
+          "libelle": "Classe A",
+          "categorie": "employe",
+          "coefficient": 1,
+          "alias_dsn": [
+            "^\\s*(classe\\s*)?A\\s*$"
+          ]
+        },
+        {
+          "id": "B",
+          "libelle": "Classe B",
+          "categorie": "employe",
+          "coefficient": 2,
+          "alias_dsn": [
+            "^\\s*(classe\\s*)?B\\s*$"
+          ]
+        },
+        {
+          "id": "C",
+          "libelle": "Classe C",
+          "categorie": "employe",
+          "coefficient": 3,
+          "alias_dsn": [
+            "^\\s*(classe\\s*)?C\\s*$"
+          ]
+        },
+        {
+          "id": "D",
+          "libelle": "Classe D",
+          "categorie": "agent_maitrise",
+          "coefficient": 4,
+          "alias_dsn": [
+            "^\\s*(classe\\s*)?D\\s*$"
+          ]
+        },
+        {
+          "id": "E",
+          "libelle": "Classe E",
+          "categorie": "cadre",
+          "coefficient": 5,
+          "alias_dsn": [
+            "^\\s*(classe\\s*)?E\\s*$"
+          ]
+        },
+        {
+          "id": "F",
+          "libelle": "Classe F",
+          "categorie": "cadre",
+          "coefficient": 6,
+          "alias_dsn": [
+            "^\\s*(classe\\s*)?F\\s*$"
+          ]
+        },
+        {
+          "id": "G",
+          "libelle": "Classe G",
+          "categorie": "cadre",
+          "coefficient": 7,
+          "alias_dsn": [
+            "^\\s*(classe\\s*)?G\\s*$"
+          ]
+        },
+        {
+          "id": "H",
+          "libelle": "Classe H",
+          "categorie": "cadre",
+          "coefficient": 8,
+          "alias_dsn": [
+            "^\\s*(classe\\s*)?H\\s*$"
+          ]
+        }
+      ]
+    }
+  ],
+  "regles": [
+    {
+      "id": "minima.2025",
+      "theme": "minima",
+      "effet": {
+        "debut": "2025-09-05",
+        "condition": "Avenant du 19 juin 2025 étendu par arrêté du 2 septembre 2025 (JO du 4 septembre 2025) : toutes les entreprises à l'extension (adhérents : 1er juillet 2025)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-18",
+      "source": [
+        {
+          "texte": "KALITEXT000052283641",
+          "titre_texte": "Avenant du 19 juin 2025 relatif aux salaires",
+          "article": "KALIARTI000052283644",
+          "num": "1er",
+          "extension": "2025-09-04"
+        },
+        {
+          "texte": "KALITEXT000005664567",
+          "titre_texte": "Convention collective nationale des entreprises de courtage d'assurances et/ou de réassurances du 18 janvier 2002",
+          "article": "KALIARTI000005812508",
+          "num": "22"
+        }
+      ],
+      "parametres": {
+        "unite": "annuel",
+        "base_horaire_mensuelle": 151.67,
+        "valeurs": [
+          {
+            "niveau": "A",
+            "montant": 23076
+          },
+          {
+            "niveau": "B",
+            "montant": 24268
+          },
+          {
+            "niveau": "C",
+            "montant": 25784
+          },
+          {
+            "niveau": "D",
+            "montant": 28704
+          },
+          {
+            "niveau": "E",
+            "montant": 32700
+          },
+          {
+            "niveau": "F",
+            "montant": 38803
+          },
+          {
+            "niveau": "G",
+            "montant": 45050
+          },
+          {
+            "niveau": "H",
+            "montant": 55221
+          }
+        ]
+      },
+      "notes": [
+        "Salaires annuels minima, période du 1er juillet 2025 au 30 juin 2026 ; pas d'avenant 2026 publié dans KALI au 18/12/2026 : grille 2025 maintenue.",
+        "Structure de référence : 12 mensualités égales (autre structure possible en accord avec les salariés).",
+        "Article 21 (classification) réécrit par l'avenant du 11 juin 2026, étendu le 23 septembre 2026 (JO du 2 octobre 2026) : classes A à H inchangées."
+      ]
+    },
+    {
+      "id": "rag",
+      "theme": "assiette_minima",
+      "effet": {
+        "debut": "2002-10-26",
+        "condition": "Convention étendue par arrêté du 14 octobre 2002 ; article dans sa version en vigueur."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-18",
+      "source": [
+        {
+          "texte": "KALITEXT000005664567",
+          "titre_texte": "Convention collective nationale des entreprises de courtage d'assurances et/ou de réassurances du 18 janvier 2002",
+          "article": "KALIARTI000005812508",
+          "num": "22"
+        }
+      ],
+      "parametres": {
+        "periode": "annuelle",
+        "inclus": [
+          "Salaires fixes",
+          "Rémunérations variables",
+          "Primes récurrentes",
+          "Avantages individuels acquis en matière de rémunération"
+        ],
+        "exclus": [
+          "Heures supplémentaires",
+          "Gratifications exceptionnelles",
+          "Primes exceptionnelles de toutes natures"
+        ],
+        "formule": "Total annuel des éléments inclus ≥ salaire annuel minimum de la classe."
+      }
+    },
+    {
+      "id": "essai",
+      "theme": "periode_essai",
+      "effet": {
+        "debut": "2025-11-23",
+        "condition": "Article 18 modifié par l'avenant du 24 avril 2025, étendu."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-18",
+      "source": [
+        {
+          "texte": "KALITEXT000052051972",
+          "titre_texte": "Avenant du 24 avril 2025 relatif aux embauches par contrats CDI et CDD (articles 18 et 19)",
+          "article": "KALIARTI000052844020",
+          "num": "18"
+        }
+      ],
+      "parametres": {
+        "conclu_le": "2025-04-24",
+        "lignes": [
+          {
+            "niveaux": [
+              "A",
+              "B",
+              "C"
+            ],
+            "categories": [
+              "employe"
+            ],
+            "duree": 2,
+            "unite": "mois",
+            "renouvellement": 2
+          },
+          {
+            "niveaux": [
+              "D"
+            ],
+            "categories": [
+              "agent_maitrise"
+            ],
+            "duree": 3,
+            "unite": "mois",
+            "renouvellement": 3
+          },
+          {
+            "niveaux": [
+              "E",
+              "F"
+            ],
+            "categories": [
+              "cadre"
+            ],
+            "duree": 4,
+            "unite": "mois",
+            "renouvellement": 3
+          },
+          {
+            "niveaux": [
+              "G",
+              "H"
+            ],
+            "categories": [
+              "cadre"
+            ],
+            "duree": 4,
+            "unite": "mois",
+            "renouvellement": 4
+          }
+        ]
+      },
+      "notes": [
+        "Durées maximales, à prévoir au contrat ; renouvellement prévu au contrat initial puis accord écrit signé des deux parties avant la fin de l'essai."
+      ]
+    },
+    {
+      "id": "preavis",
+      "theme": "preavis",
+      "effet": {
+        "debut": "2002-10-26",
+        "condition": "Convention étendue par arrêté du 14 octobre 2002 ; article dans sa version en vigueur."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-18",
+      "source": [
+        {
+          "texte": "KALITEXT000005664567",
+          "titre_texte": "Convention collective nationale des entreprises de courtage d'assurances et/ou de réassurances du 18 janvier 2002",
+          "article": "KALIARTI000005812526",
+          "num": "36"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "motif": "tous",
+            "niveaux": [
+              "A",
+              "B",
+              "C"
+            ],
+            "duree": 1,
+            "unite": "mois"
+          },
+          {
+            "motif": "licenciement",
+            "niveaux": [
+              "A",
+              "B",
+              "C"
+            ],
+            "anciennete_min_annees": 2,
+            "duree": 2,
+            "unite": "mois"
+          },
+          {
+            "motif": "tous",
+            "niveaux": [
+              "D"
+            ],
+            "duree": 2,
+            "unite": "mois"
+          },
+          {
+            "motif": "tous",
+            "niveaux": [
+              "E",
+              "F",
+              "G",
+              "H"
+            ],
+            "duree": 3,
+            "unite": "mois",
+            "condition": "Classes E à H et hors classe"
+          }
+        ]
+      },
+      "notes": [
+        "2 heures par jour payées pour chercher un emploi (cumulables par demi-journée).",
+        "Salarié licencié qui retrouve un emploi : peut partir avec 24 heures de prévenance, sans indemnité de préavis non effectué."
+      ]
+    },
+    {
+      "id": "maladie",
+      "theme": "maladie",
+      "effet": {
+        "debut": "2002-10-26",
+        "condition": "Convention étendue par arrêté du 14 octobre 2002 ; article dans sa version en vigueur."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-18",
+      "source": [
+        {
+          "texte": "KALITEXT000005664567",
+          "titre_texte": "Convention collective nationale des entreprises de courtage d'assurances et/ou de réassurances du 18 janvier 2002",
+          "article": "KALIARTI000005812522",
+          "num": "32"
+        }
+      ],
+      "parametres": {
+        "origine": "non_professionnelle",
+        "carence_jours": 0,
+        "anciennete_min_mois": 12,
+        "periode_reference_mois": 12,
+        "deduction_ij": "brutes",
+        "assiette": "net",
+        "base": "salaire net",
+        "salaire_reference": "salaire net",
+        "decompte": "12 mois consécutifs",
+        "paliers": [
+          {
+            "anciennete_min_annees": 1,
+            "periodes": [
+              {
+                "jours": 90,
+                "taux": 100
+              },
+              {
+                "jours": 90,
+                "taux": 66.67
+              }
+            ]
+          }
+        ]
+      },
+      "notes": [
+        "Condition : 1 an d'ancienneté dans l'entreprise OU 3 ans dans le courtage d'assurances, après la période d'essai.",
+        "100 % du salaire net 90 jours puis 2/3 90 jours, sur 12 mois consécutifs ; certificat sous 3 jours ouvrés.",
+        "Pas de carence prévue par le texte ; l'extension réserve l'application de l'accord du 10 décembre 1977 (légal) quand il est plus favorable.",
+        "Accident du travail : pas de clause propre, maintien légal (plus favorable sur la carence)."
+      ]
+    },
+    {
+      "id": "majorations",
+      "theme": "majorations",
+      "effet": {
+        "debut": "2019-10-24",
+        "condition": "Article 25 modifié par l'avenant du 24 octobre 2019, étendu."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-18",
+      "source": [
+        {
+          "texte": "KALITEXT000042126515",
+          "titre_texte": "Avenant du 24 octobre 2019 relatif à la modification de l'article 25",
+          "article": "KALIARTI000042126953",
+          "num": "25"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "heures_supplementaires",
+            "libelle": "8 premières heures supplémentaires de la semaine (repos compensateur équivalent en priorité)",
+            "taux": 25,
+            "unite": "pourcent"
+          },
+          {
+            "type": "heures_supplementaires",
+            "libelle": "Heures suivantes",
+            "taux": 50,
+            "unite": "pourcent"
+          }
+        ]
+      },
+      "notes": [
+        "S'applique à défaut d'accord d'entreprise. Contingent : 150 heures par an.",
+        "Contrepartie obligatoire en repos au-delà du contingent : 50 % (20 salariés au plus), 100 % au-delà."
+      ]
+    },
+    {
+      "id": "conges",
+      "theme": "conges",
+      "effet": {
+        "debut": "2002-10-26",
+        "condition": "Convention étendue par arrêté du 14 octobre 2002 ; article dans sa version en vigueur."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-18",
+      "source": [
+        {
+          "texte": "KALITEXT000005664567",
+          "titre_texte": "Convention collective nationale des entreprises de courtage d'assurances et/ou de réassurances du 18 janvier 2002",
+          "article": "KALIARTI000005812517",
+          "num": "28"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "enfants",
+            "libelle": "Jeunes de moins de 21 ans au 30 avril de l'année précédente",
+            "jours": 2,
+            "unite": "ouvrables",
+            "condition": "Par enfant à charge (1 jour si les droits acquis sont inférieurs à 6 jours)"
+          }
+        ]
+      }
+    },
+    {
+      "id": "absences",
+      "theme": "absences",
+      "effet": {
+        "debut": "2022-02-12",
+        "condition": "Article 34 modifié par l'avenant du 27 mai 2021, étendu par arrêté du 4 février 2022."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-18",
+      "source": [
+        {
+          "texte": "KALITEXT000045129876",
+          "titre_texte": "Avenant du 27 mai 2021 relatif à la modification de l'article 34",
+          "article": "KALIARTI000045157135",
+          "num": "34"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "evenement": "mariage_pacs",
+            "libelle": "Mariage ou Pacs du salarié (1 semaine calendaire)",
+            "jours": 7,
+            "unite": "calendaires"
+          },
+          {
+            "evenement": "mariage_enfant",
+            "libelle": "Mariage d'un enfant",
+            "jours": 2,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "naissance",
+            "libelle": "Naissance ou accueil d'un enfant adopté",
+            "jours": 3,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_enfant",
+            "libelle": "Décès d'un enfant (7 jours ouvrés si moins de 25 ans, lui-même parent, ou personne à charge de moins de 25 ans)",
+            "jours": 5,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "deces_conjoint",
+            "libelle": "Décès du conjoint ou partenaire de Pacs",
+            "jours": 4,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_parent",
+            "libelle": "Décès du père ou de la mère",
+            "jours": 3,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_beau_parent",
+            "libelle": "Décès d'un beau-parent",
+            "jours": 3,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_frere_soeur",
+            "libelle": "Décès d'un frère ou d'une sœur",
+            "jours": 3,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_grand_parent",
+            "libelle": "Décès d'un grand-parent ou arrière-grand-parent",
+            "jours": 2,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "handicap_enfant",
+            "libelle": "Annonce du handicap d'un enfant",
+            "jours": 2,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "enfant_malade",
+            "libelle": "Enfant malade de moins de 12 ans (5 jours si moins d'un an ou 3 enfants à charge)",
+            "jours": 3,
+            "unite": "ouvrables",
+            "condition": "Par année civile, rémunérés, sur certificat médical"
+          }
+        ]
+      },
+      "notes": [
+        "À prendre dans les 15 jours ouvrés avant ou après l'événement.",
+        "Décès d'un enfant, du conjoint et handicap d'un enfant : les durées légales (L3142-4) sont plus favorables et s'appliquent."
+      ]
+    },
+    {
+      "id": "avantages",
+      "theme": "avantages",
+      "effet": {
+        "debut": "2023-07-14",
+        "condition": "Article 35 modifié par l'avenant du 12 mai 2022, étendu."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-18",
+      "source": [
+        {
+          "texte": "KALITEXT000047011335",
+          "titre_texte": "Avenant du 12 mai 2022 relatif à l'article 35 « Restauration »",
+          "article": "KALIARTI000047818941",
+          "num": "35"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "repas",
+            "libelle": "Titres-restaurant : participation patronale minimale",
+            "montant": 3.6,
+            "unite": "par jour travaillé",
+            "condition": "Si l'entreprise propose des titres-restaurant (leur mise en place n'est pas obligatoire)"
+          },
+          {
+            "type": "repas",
+            "libelle": "Local de restauration (50 salariés et plus) ou emplacement pour se restaurer",
+            "valeur": "Obligatoire"
+          }
+        ]
+      }
+    },
+    {
+      "id": "temps_travail",
+      "theme": "temps_travail",
+      "effet": {
+        "debut": "2002-10-26",
+        "condition": "Convention étendue par arrêté du 14 octobre 2002 ; article dans sa version en vigueur."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-18",
+      "source": [
+        {
+          "texte": "KALITEXT000005664567",
+          "titre_texte": "Convention collective nationale des entreprises de courtage d'assurances et/ou de réassurances du 18 janvier 2002",
+          "article": "KALIARTI000005812512",
+          "num": "24"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "autre",
+            "libelle": "Demande de passage à temps partiel ou à temps plein",
+            "valeur": "Lettre recommandée 6 mois avant ; réponse de l'employeur sous 60 jours calendaires"
+          },
+          {
+            "type": "autre",
+            "libelle": "Repos hebdomadaire",
+            "valeur": "2 jours consécutifs dont le dimanche (4 demi-journées possibles jusqu'à 10 salariés)"
+          }
+        ]
+      }
+    }
+  ],
+  "sans_disposition": {
+    "anciennete": "Pas de prime d'ancienneté conventionnelle (texte de base relu).",
+    "primes": "Pas de 13e mois ni de prime conventionnelle (12 mensualités de référence).",
+    "feries": "Pas de clause sur les jours fériés : code du travail.",
+    "nuit": "Pas de clause sur le travail de nuit : code du travail."
+  }
+}

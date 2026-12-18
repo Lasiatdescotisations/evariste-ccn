@@ -1,0 +1,869 @@
+{
+  "idcc": "0478",
+  "titre": "Convention collective nationale des sociétés financières du 22 novembre 1968",
+  "titre_court": "Sociétés financières",
+  "mots_cles": [
+    "sociétés financières",
+    "ASF",
+    "crédit à la consommation",
+    "crédit-bail",
+    "affacturage",
+    "établissement de crédit spécialisé",
+    "leasing"
+  ],
+  "kali": {
+    "cont": "KALICONT000005635810",
+    "piste": "2026-12-18"
+  },
+  "classifications": [
+    {
+      "id": "coef",
+      "libelle": "Coefficients (techniciens 230 à 340, cadres 350 à 900)",
+      "niveaux": [
+        {
+          "id": "230",
+          "libelle": "Coefficient 230 (technicien)",
+          "categorie": "technicien",
+          "position": "230",
+          "coefficient": 230,
+          "alias_dsn": [
+            "\\b(coef\\w*\\.?\\s*)?230\\b"
+          ]
+        },
+        {
+          "id": "235",
+          "libelle": "Coefficient 235 (technicien)",
+          "categorie": "technicien",
+          "position": "235",
+          "coefficient": 235,
+          "alias_dsn": [
+            "\\b(coef\\w*\\.?\\s*)?235\\b"
+          ]
+        },
+        {
+          "id": "240",
+          "libelle": "Coefficient 240 (technicien)",
+          "categorie": "technicien",
+          "position": "240",
+          "coefficient": 240,
+          "alias_dsn": [
+            "\\b(coef\\w*\\.?\\s*)?240\\b"
+          ]
+        },
+        {
+          "id": "245",
+          "libelle": "Coefficient 245 (technicien)",
+          "categorie": "technicien",
+          "position": "245",
+          "coefficient": 245,
+          "alias_dsn": [
+            "\\b(coef\\w*\\.?\\s*)?245\\b"
+          ]
+        },
+        {
+          "id": "250",
+          "libelle": "Coefficient 250 (technicien)",
+          "categorie": "technicien",
+          "position": "250",
+          "coefficient": 250,
+          "alias_dsn": [
+            "\\b(coef\\w*\\.?\\s*)?250\\b"
+          ]
+        },
+        {
+          "id": "265",
+          "libelle": "Coefficient 265 (technicien)",
+          "categorie": "technicien",
+          "position": "265",
+          "coefficient": 265,
+          "alias_dsn": [
+            "\\b(coef\\w*\\.?\\s*)?265\\b"
+          ]
+        },
+        {
+          "id": "280",
+          "libelle": "Coefficient 280 (technicien)",
+          "categorie": "technicien",
+          "position": "280",
+          "coefficient": 280,
+          "alias_dsn": [
+            "\\b(coef\\w*\\.?\\s*)?280\\b"
+          ]
+        },
+        {
+          "id": "295",
+          "libelle": "Coefficient 295 (technicien)",
+          "categorie": "technicien",
+          "position": "295",
+          "coefficient": 295,
+          "alias_dsn": [
+            "\\b(coef\\w*\\.?\\s*)?295\\b"
+          ]
+        },
+        {
+          "id": "310",
+          "libelle": "Coefficient 310 (technicien)",
+          "categorie": "technicien",
+          "position": "310",
+          "coefficient": 310,
+          "alias_dsn": [
+            "\\b(coef\\w*\\.?\\s*)?310\\b"
+          ]
+        },
+        {
+          "id": "325",
+          "libelle": "Coefficient 325 (technicien)",
+          "categorie": "technicien",
+          "position": "325",
+          "coefficient": 325,
+          "alias_dsn": [
+            "\\b(coef\\w*\\.?\\s*)?325\\b"
+          ]
+        },
+        {
+          "id": "340",
+          "libelle": "Coefficient 340 (technicien)",
+          "categorie": "technicien",
+          "position": "340",
+          "coefficient": 340,
+          "alias_dsn": [
+            "\\b(coef\\w*\\.?\\s*)?340\\b"
+          ]
+        },
+        {
+          "id": "350",
+          "libelle": "Coefficient 350 (cadre)",
+          "categorie": "cadre",
+          "position": "350",
+          "coefficient": 350,
+          "alias_dsn": [
+            "\\b(coef\\w*\\.?\\s*)?350\\b"
+          ]
+        },
+        {
+          "id": "360",
+          "libelle": "Coefficient 360 (cadre)",
+          "categorie": "cadre",
+          "position": "360",
+          "coefficient": 360,
+          "alias_dsn": [
+            "\\b(coef\\w*\\.?\\s*)?360\\b"
+          ]
+        },
+        {
+          "id": "400",
+          "libelle": "Coefficient 400 (cadre)",
+          "categorie": "cadre",
+          "position": "400",
+          "coefficient": 400,
+          "alias_dsn": [
+            "\\b(coef\\w*\\.?\\s*)?400\\b"
+          ]
+        },
+        {
+          "id": "450",
+          "libelle": "Coefficient 450 (cadre)",
+          "categorie": "cadre",
+          "position": "450",
+          "coefficient": 450,
+          "alias_dsn": [
+            "\\b(coef\\w*\\.?\\s*)?450\\b"
+          ]
+        },
+        {
+          "id": "550",
+          "libelle": "Coefficient 550 (cadre)",
+          "categorie": "cadre",
+          "position": "550",
+          "coefficient": 550,
+          "alias_dsn": [
+            "\\b(coef\\w*\\.?\\s*)?550\\b"
+          ]
+        },
+        {
+          "id": "625",
+          "libelle": "Coefficient 625 (cadre)",
+          "categorie": "cadre",
+          "position": "625",
+          "coefficient": 625,
+          "alias_dsn": [
+            "\\b(coef\\w*\\.?\\s*)?625\\b"
+          ]
+        },
+        {
+          "id": "700",
+          "libelle": "Coefficient 700 (cadre)",
+          "categorie": "cadre",
+          "position": "700",
+          "coefficient": 700,
+          "alias_dsn": [
+            "\\b(coef\\w*\\.?\\s*)?700\\b"
+          ]
+        },
+        {
+          "id": "850",
+          "libelle": "Coefficient 850 (cadre)",
+          "categorie": "cadre",
+          "position": "850",
+          "coefficient": 850,
+          "alias_dsn": [
+            "\\b(coef\\w*\\.?\\s*)?850\\b"
+          ]
+        },
+        {
+          "id": "900",
+          "libelle": "Coefficient 900 (cadre)",
+          "categorie": "cadre",
+          "position": "900",
+          "coefficient": 900,
+          "alias_dsn": [
+            "\\b(coef\\w*\\.?\\s*)?900\\b"
+          ]
+        }
+      ]
+    }
+  ],
+  "regles": [
+    {
+      "id": "minima.2026",
+      "theme": "minima",
+      "effet": {
+        "debut": "2026-06-01",
+        "condition": "Accord du 7 mai 2026, non étendu (adhérents ASF) : en vigueur le 1er juin 2026."
+      },
+      "champ": {
+        "adherents": [
+          "ASF (Association française des sociétés financières)"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-18",
+      "source": [
+        {
+          "texte": "KALITEXT000054825266",
+          "titre_texte": "Accord du 7 mai 2026 relatif aux rémunérations minimales garanties",
+          "article": "KALIARTI000054825269",
+          "num": "1er"
+        }
+      ],
+      "parametres": {
+        "unite": "annuel",
+        "valeurs": [
+          {
+            "niveau": "230",
+            "montant": 22381
+          },
+          {
+            "niveau": "235",
+            "montant": 22707
+          },
+          {
+            "niveau": "240",
+            "montant": 23033
+          },
+          {
+            "niveau": "245",
+            "montant": 23358
+          },
+          {
+            "niveau": "250",
+            "montant": 23661
+          },
+          {
+            "niveau": "265",
+            "montant": 24637
+          },
+          {
+            "niveau": "280",
+            "montant": 25613
+          },
+          {
+            "niveau": "295",
+            "montant": 26589
+          },
+          {
+            "niveau": "310",
+            "montant": 27566
+          },
+          {
+            "niveau": "325",
+            "montant": 28542
+          },
+          {
+            "niveau": "340",
+            "montant": 29518
+          },
+          {
+            "niveau": "350",
+            "montant": 30169
+          },
+          {
+            "niveau": "360",
+            "montant": 30820
+          },
+          {
+            "niveau": "400",
+            "montant": 33423
+          },
+          {
+            "niveau": "450",
+            "montant": 36677
+          },
+          {
+            "niveau": "550",
+            "montant": 43186
+          },
+          {
+            "niveau": "625",
+            "montant": 48067
+          },
+          {
+            "niveau": "700",
+            "montant": 52948
+          },
+          {
+            "niveau": "850",
+            "montant": 62710
+          },
+          {
+            "niveau": "900",
+            "montant": 65965
+          }
+        ],
+        "assiette": "Toute somme versée dans l'année comme composante de la rémunération, hors prime d'ancienneté, primes exceptionnelles listées et remboursements de frais (art. 15.4)."
+      },
+      "notes": [
+        "Minimum = coefficient × valeur du point (65,147 € de 230 à 245, 65,083 € au-delà) + somme fixe (7 396,90 € / 7 389,52 €).",
+        "Mensuellement : au moins le minimum annuel divisé par le nombre de mensualités de l'entreprise (art. 15.3).",
+        "Coefficients 230 à 245 : sur 12 mois, sous le SMIC annuel (22 768 €) pour 230 et 235."
+      ]
+    },
+    {
+      "id": "rag",
+      "theme": "assiette_minima",
+      "effet": {
+        "debut": "2016-01-01",
+        "condition": "Convention non étendue : ne s'applique qu'aux entreprises adhérentes de l'ASF. Article dans sa version en vigueur."
+      },
+      "champ": {
+        "adherents": [
+          "ASF (Association française des sociétés financières)"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-18",
+      "source": [
+        {
+          "texte": "KALITEXT000005657871",
+          "titre_texte": "Convention collective nationale des sociétés financières du 22 novembre 1968",
+          "article": "KALIARTI000031531211",
+          "num": "15"
+        }
+      ],
+      "parametres": {
+        "periode": "mixte",
+        "inclus": [
+          "Toute somme mensualisée ou non versée dans l'année comme composante de la rémunération"
+        ],
+        "exclus": [
+          "Prime d'ancienneté",
+          "Primes à caractère spécifique exceptionnel (annexe de l'article 15)",
+          "Remboursements de frais"
+        ],
+        "formule": "Annuel : total de l'année ≥ minimum annuel (au prorata du temps de travail) ; mensuel : salaire mensuel ≥ minimum annuel / nombre de mensualités."
+      }
+    },
+    {
+      "id": "anciennete",
+      "theme": "anciennete",
+      "effet": {
+        "debut": "2001-09-01",
+        "debut_estime": true,
+        "condition": "Convention non étendue : ne s'applique qu'aux entreprises adhérentes de l'ASF. Article dans sa version en vigueur."
+      },
+      "champ": {
+        "adherents": [
+          "ASF (Association française des sociétés financières)"
+        ]
+      },
+      "statut": "brouillon",
+      "verifie_le": "2026-12-18",
+      "source": [
+        {
+          "texte": "KALITEXT000005657871",
+          "titre_texte": "Convention collective nationale des sociétés financières du 22 novembre 1968",
+          "article": "KALIARTI000005799393",
+          "num": "16"
+        }
+      ],
+      "parametres": {
+        "base": "minimum_conventionnel",
+        "paliers": [
+          {
+            "annees": 3,
+            "taux": 0.75
+          },
+          {
+            "annees": 4,
+            "taux": 1.5
+          },
+          {
+            "annees": 5,
+            "taux": 2.25
+          },
+          {
+            "annees": 6,
+            "taux": 3.0
+          },
+          {
+            "annees": 7,
+            "taux": 3.75
+          },
+          {
+            "annees": 8,
+            "taux": 4.5
+          },
+          {
+            "annees": 9,
+            "taux": 5.25
+          },
+          {
+            "annees": 10,
+            "taux": 6.0
+          },
+          {
+            "annees": 11,
+            "taux": 6.75
+          },
+          {
+            "annees": 12,
+            "taux": 7.5
+          },
+          {
+            "annees": 13,
+            "taux": 8.25
+          },
+          {
+            "annees": 14,
+            "taux": 9.0
+          },
+          {
+            "annees": 15,
+            "taux": 9.75
+          }
+        ],
+        "incluse_dans_minimum": false,
+        "annees_min": 3,
+        "annees_max": 15,
+        "formule": "Coefficients 150 à 700, après 3 ans de présence : +0,75 % de la rémunération minimale garantie du coefficient à chaque anniversaire, jusqu'à 15 ans de présence ; versée par mensualités. Coefficients 850 et 900 : montant figé au 1er septembre 2001."
+      },
+      "notes": [
+        "L'ASF a dénoncé l'article 16 par lettre du 5 décembre 2012 ; KALI le montre encore en vigueur. Sans accord de substitution, il aurait cessé 15 mois plus tard (avantages individuels acquis maintenus) : à confirmer avant usage.",
+        "Paliers codés à partir de 3 ans (0,75 %) ; la règle exacte part des droits acquis au 1er septembre 2001."
+      ]
+    },
+    {
+      "id": "essai",
+      "theme": "periode_essai",
+      "effet": {
+        "debut": "2023-12-16",
+        "condition": "Article 19 modifié par l'accord du 27 novembre 2023, non étendu."
+      },
+      "champ": {
+        "adherents": [
+          "ASF (Association française des sociétés financières)"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-18",
+      "source": [
+        {
+          "texte": "KALITEXT000005657871",
+          "titre_texte": "Convention collective nationale des sociétés financières du 22 novembre 1968",
+          "article": "KALIARTI000048994524",
+          "num": "19"
+        }
+      ],
+      "parametres": {
+        "conclu_le": "2023-11-27",
+        "lignes": [
+          {
+            "categories": [
+              "technicien"
+            ],
+            "duree": 3,
+            "unite": "mois",
+            "renouvellement": 0
+          },
+          {
+            "categories": [
+              "cadre"
+            ],
+            "duree": 4,
+            "unite": "mois",
+            "renouvellement": 0
+          }
+        ]
+      },
+      "notes": [
+        "Mois de travail effectif ; non renouvelable."
+      ]
+    },
+    {
+      "id": "preavis",
+      "theme": "preavis",
+      "effet": {
+        "debut": "2016-01-01",
+        "condition": "Convention non étendue : ne s'applique qu'aux entreprises adhérentes de l'ASF. Article dans sa version en vigueur."
+      },
+      "champ": {
+        "adherents": [
+          "ASF (Association française des sociétés financières)"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-18",
+      "source": [
+        {
+          "texte": "KALITEXT000005657871",
+          "titre_texte": "Convention collective nationale des sociétés financières du 22 novembre 1968",
+          "article": "KALIARTI000031531216",
+          "num": "38"
+        },
+        {
+          "texte": "KALITEXT000005657871",
+          "titre_texte": "Convention collective nationale des sociétés financières du 22 novembre 1968",
+          "article": "KALIARTI000031531219",
+          "num": "39"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "motif": "demission",
+            "categories": [
+              "technicien"
+            ],
+            "duree": 1,
+            "unite": "mois"
+          },
+          {
+            "motif": "demission",
+            "categories": [
+              "cadre"
+            ],
+            "duree": 3,
+            "unite": "mois"
+          },
+          {
+            "motif": "licenciement",
+            "categories": [
+              "technicien"
+            ],
+            "duree": 1,
+            "unite": "mois"
+          },
+          {
+            "motif": "licenciement",
+            "categories": [
+              "technicien"
+            ],
+            "anciennete_min_annees": 2,
+            "duree": 2,
+            "unite": "mois"
+          },
+          {
+            "motif": "licenciement",
+            "categories": [
+              "cadre"
+            ],
+            "duree": 3,
+            "unite": "mois"
+          }
+        ]
+      },
+      "notes": [
+        "Recherche d'emploi : techniciens 2 h par jour ; cadres l'équivalent de la durée hebdomadaire par mois."
+      ]
+    },
+    {
+      "id": "maladie",
+      "theme": "maladie",
+      "effet": {
+        "debut": "2016-01-01",
+        "condition": "Convention non étendue : ne s'applique qu'aux entreprises adhérentes de l'ASF. Article dans sa version en vigueur."
+      },
+      "champ": {
+        "adherents": [
+          "ASF (Association française des sociétés financières)"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-18",
+      "source": [
+        {
+          "texte": "KALITEXT000005657871",
+          "titre_texte": "Convention collective nationale des sociétés financières du 22 novembre 1968",
+          "article": "KALIARTI000031531213",
+          "num": "31 II"
+        }
+      ],
+      "parametres": {
+        "origine": "toutes",
+        "carence_jours": 0,
+        "anciennete_min_mois": 12,
+        "deduction_ij": "brutes",
+        "assiette": "non_precise",
+        "base": "plein traitement",
+        "decompte": "année civile",
+        "paliers": [
+          {
+            "anciennete_min_annees": 1,
+            "periodes": [
+              {
+                "jours": 30,
+                "taux": 100
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 3,
+            "periodes": [
+              {
+                "jours": 30,
+                "taux": 100
+              },
+              {
+                "jours": 30,
+                "taux": 66.67
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 5,
+            "periodes": [
+              {
+                "jours": 60,
+                "taux": 100
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 8,
+            "periodes": [
+              {
+                "jours": 60,
+                "taux": 100
+              },
+              {
+                "jours": 20,
+                "taux": 66.67
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 10,
+            "periodes": [
+              {
+                "jours": 90,
+                "taux": 100
+              }
+            ]
+          }
+        ]
+      },
+      "notes": [
+        "Maladie de longue durée (ALD) : 1 an : 1 mois à 100 % + 3 mois à 70 % ; 5 ans : 2 mois + 6 mois ; 10 ans : 3 mois + 9 mois (art. 31 III).",
+        "Le texte ne distingue pas maladie et accident du travail."
+      ]
+    },
+    {
+      "id": "conges",
+      "theme": "conges",
+      "effet": {
+        "debut": "1968-11-22",
+        "condition": "Convention non étendue : ne s'applique qu'aux entreprises adhérentes de l'ASF. Article dans sa version en vigueur."
+      },
+      "champ": {
+        "adherents": [
+          "ASF (Association française des sociétés financières)"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-18",
+      "source": [
+        {
+          "texte": "KALITEXT000005657871",
+          "titre_texte": "Convention collective nationale des sociétés financières du 22 novembre 1968",
+          "article": "KALIARTI000005799522",
+          "num": "28"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "autre",
+            "libelle": "Congé annuel en jours ouvrés",
+            "jours": 25,
+            "unite": "ouvres",
+            "condition": "12 mois de travail : 25 jours ouvrés (équivalent légal)"
+          },
+          {
+            "type": "enfants",
+            "libelle": "Femmes de moins de 21 ans",
+            "jours": 2,
+            "unite": "ouvres",
+            "condition": "Par enfant à charge"
+          }
+        ]
+      }
+    },
+    {
+      "id": "absences",
+      "theme": "absences",
+      "effet": {
+        "debut": "2017-05-01",
+        "condition": "Convention non étendue : ne s'applique qu'aux entreprises adhérentes de l'ASF. Article dans sa version en vigueur."
+      },
+      "champ": {
+        "adherents": [
+          "ASF (Association française des sociétés financières)"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-18",
+      "source": [
+        {
+          "texte": "KALITEXT000005657871",
+          "titre_texte": "Convention collective nationale des sociétés financières du 22 novembre 1968",
+          "article": "KALIARTI000035358681",
+          "num": "30"
+        },
+        {
+          "texte": "KALITEXT000005657871",
+          "titre_texte": "Convention collective nationale des sociétés financières du 22 novembre 1968",
+          "article": "KALIARTI000038892133",
+          "num": "30 bis"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "evenement": "mariage_pacs",
+            "libelle": "Mariage ou PACS du salarié (+6 jours possibles, payés après 1 an)",
+            "jours": 4,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "naissance",
+            "libelle": "Naissance (+1 jour possible)",
+            "jours": 3,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "adoption",
+            "libelle": "Adoption",
+            "jours": 3,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "mariage_enfant",
+            "libelle": "Mariage d'un enfant (+1 jour possible)",
+            "jours": 1,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "deces_conjoint",
+            "libelle": "Décès du conjoint, partenaire ou concubin (+3 jours)",
+            "jours": 4,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "deces_enfant",
+            "libelle": "Décès d'un enfant (+3 jours)",
+            "jours": 5,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "deces_parent",
+            "libelle": "Décès du père ou de la mère (+1 jour)",
+            "jours": 3,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "deces_frere_soeur",
+            "libelle": "Décès d'un frère ou d'une sœur (+1 jour)",
+            "jours": 3,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "deces_beau_parent",
+            "libelle": "Décès d'un beau-parent",
+            "jours": 3,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "handicap_enfant",
+            "libelle": "Annonce du handicap d'un enfant",
+            "jours": 2,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "enfant_malade",
+            "libelle": "Enfant malade de moins de 14 ans (2 jours si hospitalisation ou handicap)",
+            "jours": 1,
+            "unite": "ouvres",
+            "anciennete_min_mois": 12,
+            "condition": "Par année civile, quel que soit le nombre d'enfants"
+          }
+        ]
+      },
+      "notes": [
+        "Prolongations « possibles » : accordées dans les limites de la colonne B du tableau.",
+        "Légal plus favorable pour le décès d'un enfant (12/14 jours) : il s'applique."
+      ]
+    },
+    {
+      "id": "primes",
+      "theme": "primes",
+      "effet": {
+        "debut": "2016-01-01",
+        "condition": "Convention non étendue : ne s'applique qu'aux entreprises adhérentes de l'ASF. Article dans sa version en vigueur."
+      },
+      "champ": {
+        "adherents": [
+          "ASF (Association française des sociétés financières)"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-18",
+      "source": [
+        {
+          "texte": "KALITEXT000005657871",
+          "titre_texte": "Convention collective nationale des sociétés financières du 22 novembre 1968",
+          "article": "KALIARTI000031531231",
+          "num": "47"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "autre",
+            "libelle": "Prime de diplôme : unités × 1/13 de la valeur du point (CAP 50, BP/bac 70, certificat CNAM 30, enseignement supérieur 100)",
+            "periodicite": "ponctuelle",
+            "versement": "En une fois, à l'obtention du diplôme"
+          }
+        ]
+      }
+    }
+  ],
+  "sans_disposition": {
+    "majorations": "Heures supplémentaires aux taux légaux (livre II, art. 3) ; pas d'autre majoration relevée.",
+    "feries": "Pas de disposition conventionnelle sur les jours fériés relevée.",
+    "nuit": "Pas de disposition conventionnelle sur le travail de nuit relevée.",
+    "avantages": "Pas d'avantage en nature conventionnel relevé."
+  },
+  "notes": [
+    "Convention non étendue : toutes les règles visent les adhérents de l'ASF."
+  ]
+}
