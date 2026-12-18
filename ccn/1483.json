@@ -1316,6 +1316,30 @@
         "Art. 31 : pour l'application de la convention, la présence continue comprend « les périodes pendant lesquelles le contrat a été seulement suspendu » : toutes les suspensions comptent (maladie, congés, grève, mise à pied…). (Relu sur Légifrance le 24/11/2026.)",
         "Repris de l’outil de calcul d’indemnités de rupture (V4.10), qui applique cette règle à l’ancienneté de l’indemnité. Les absences non citées suivent le Code du travail."
       ]
+    },
+    {
+      "id": "rag",
+      "theme": "assiette_minima",
+      "effet": {
+        "debut": "2026-12-18",
+        "condition": "Texte en vigueur relu le 18/12/2026 ; date d'effet non relevée."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-18",
+      "source": [
+        {
+          "texte": "KALITEXT000005675211",
+          "titre_texte": "Texte de base : Convention collective nationale du commerce de détail de l'habillement et des articles textiles du 25 novembre 1987, révisée par avenant du 17 juin 2004",
+          "article": "KALIARTI000005840281",
+          "num": "32"
+        }
+      ],
+      "parametres": {
+        "periode": "mensuelle",
+        "exclus": [
+          "Prime d'ancienneté"
+        ]
+      }
     }
   ],
   "sans_disposition": {

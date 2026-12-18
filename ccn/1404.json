@@ -694,6 +694,67 @@
         "Art. 0.21 : comptés : AT/MP (l'accident de trajet est exclu expressément), maladie ou accident non professionnel dans la limite de 3 mois par année civile, maternité, adoption, paternité, congé parental pour moitié, congés payés et exceptionnels. Approximation : 3 mois par ligne d'absence saisie. Les autres absences suivent le Code du travail. (Relu sur Légifrance le 27/11/2026.)",
         "Repris de l’outil de calcul d’indemnités de rupture (V4.10), qui applique cette règle à l’ancienneté de l’indemnité. Les absences non citées suivent le Code du travail."
       ]
+    },
+    {
+      "id": "rag",
+      "theme": "assiette_minima",
+      "effet": {
+        "debut": "2026-12-18",
+        "condition": "Texte en vigueur relu le 18/12/2026 ; date d'effet non relevée."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-18",
+      "source": [
+        {
+          "texte": "KALITEXT000026355879",
+          "titre_texte": "Texte de base : Convention collective nationale métropolitaine des entreprises de la maintenance, distribution et location de matériels agricoles, de travaux publics, de bâtiment, de manutention, de motoculture de plaisance et activités connexes, dite SDLM du 23 avril 2012",
+          "article": "KALIARTI000026356050",
+          "num": "4.21.1"
+        },
+        {
+          "texte": "KALITEXT000026355879",
+          "titre_texte": "Texte de base : Convention collective nationale métropolitaine des entreprises de la maintenance, distribution et location de matériels agricoles, de travaux publics, de bâtiment, de manutention, de motoculture de plaisance et activités connexes, dite SDLM du 23 avril 2012",
+          "article": "KALIARTI000026356051",
+          "num": "4.21.2"
+        }
+      ],
+      "parametres": {
+        "periode": "mensuelle",
+        "inclus": [
+          "Tous les éléments de rémunération, quels qu'en soient l'origine, l'objet, l'appellation et la périodicité"
+        ],
+        "exclus": [
+          "Éléments qui ne sont pas la contrepartie directe du travail",
+          "Primes et gratifications à caractère aléatoire"
+        ]
+      }
+    },
+    {
+      "id": "contrats",
+      "theme": "contrats_particuliers",
+      "effet": {
+        "debut": "2026-12-18",
+        "condition": "Texte en vigueur relu le 18/12/2026 ; date d'effet non relevée."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-18",
+      "source": [
+        {
+          "texte": "KALITEXT000041459003",
+          "titre_texte": "Accord du 5 juillet 2019 relatif aux contrats d'opération",
+          "article": "KALIARTI000041459010",
+          "num": "3"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "chantier",
+            "libelle": "Contrat d'opération",
+            "article": "Accord du 5 juillet 2019, art. 3"
+          }
+        ]
+      }
     }
   ],
   "sans_disposition": {

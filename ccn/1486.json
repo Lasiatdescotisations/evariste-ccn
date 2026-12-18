@@ -1080,6 +1080,96 @@
         "Art. 3.7 : maladie et accidents comptés si la suspension est inférieure à 6 mois ininterrompus (lecture retenue : seul l'excédent est déduit, cf. arbitrage) ; maternité, adoption, formation, congés comptés. Les autres absences suivent le Code du travail. (Relu sur Légifrance le 24/11/2026.)",
         "Repris de l’outil de calcul d’indemnités de rupture (V4.10), qui applique cette règle à l’ancienneté de l’indemnité. Les absences non citées suivent le Code du travail."
       ]
+    },
+    {
+      "id": "rag",
+      "theme": "assiette_minima",
+      "effet": {
+        "debut": "2026-12-18",
+        "condition": "Texte en vigueur relu le 18/12/2026 ; date d'effet non relevée."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-18",
+      "source": [
+        {
+          "texte": "KALITEXT000046033571",
+          "titre_texte": "Avenant n° 1 du 31 mars 2022 à l'annexe 1 de l'avenant n° 46 du 16 juillet 2021 relatif à la révision de la CCN",
+          "article": "KALIARTI000046033581",
+          "num": "7.1 (avenant du 31 mars 2022)"
+        }
+      ],
+      "parametres": {
+        "periode": "annuelle",
+        "inclus": [
+          "Avantages en nature évalués d'un commun accord et mentionnés au contrat"
+        ],
+        "exclus": [
+          "Primes d'assiduité, de participation et d'intéressement",
+          "Primes et gratifications exceptionnelles",
+          "Remboursements de frais",
+          "Indemnités de déplacement ou de détachement",
+          "Rémunération des heures supplémentaires et complémentaires",
+          "Indemnité compensatrice de congés payés"
+        ],
+        "formule": "Le 1/12 de la rémunération annuelle doit atteindre le minimum ; chaque mois, au moins 95 % du minimum mensuel (92 % s'il existe un 13e mois). Départ en cours d'année : complément au prorata."
+      }
+    },
+    {
+      "id": "contrats",
+      "theme": "contrats_particuliers",
+      "effet": {
+        "debut": "2026-12-18",
+        "condition": "Texte en vigueur relu le 18/12/2026 ; date d'effet non relevée."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-18",
+      "source": [
+        {
+          "texte": "KALITEXT000042258095",
+          "titre_texte": "Avenant n° 1 du 15 mai 2020 à l'accord du 31 octobre 2019 relatif à la formation professionnelle, au développement des compétences et à l'employabilité",
+          "article": "KALIARTI000042258101",
+          "num": "2"
+        },
+        {
+          "texte": "KALITEXT000005679946",
+          "titre_texte": "Accord du 5 juillet 2001 relatif au statut des salariés du secteur d'activité d'organisation des foires, salons et congrès",
+          "article": "KALIARTI000005851690",
+          "num": "non numéroté"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "professionnalisation",
+            "libelle": "Contrat de professionnalisation : % du minimum conventionnel (coefficient d'entrée)",
+            "article": "Accord du 31 octobre 2019, art. 7.2",
+            "baremes": [
+              {
+                "public": "Moins de 26 ans",
+                "taux": [
+                  80,
+                  90
+                ],
+                "base": "minimum_conventionnel"
+              },
+              {
+                "public": "Demandeurs d'emploi et 26 ans et plus",
+                "taux": [
+                  85,
+                  100
+                ],
+                "base": "minimum_conventionnel"
+              }
+            ],
+            "texte": "2e année : 90 % (100 % pour les niveaux 3-4 et 7). Coefficients d'entrée et de sortie fixés par niveau de formation."
+          },
+          {
+            "type": "intermittent",
+            "libelle": "Contrat de travail intermittent (foires, salons, congrès)",
+            "article": "Accord du 5 juillet 2001"
+          }
+        ]
+      }
     }
   ],
   "sans_disposition": {

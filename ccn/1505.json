@@ -770,6 +770,66 @@
         "Heures supplémentaires : taux légaux.",
         "Jours fériés travaillés (art. 32, non étendu) : repos équivalent ou paiement des heures en plus, au choix du salarié."
       ]
+    },
+    {
+      "id": "contrats",
+      "theme": "contrats_particuliers",
+      "effet": {
+        "debut": "2026-12-18",
+        "condition": "Texte en vigueur relu le 18/12/2026 ; date d'effet non relevée."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-18",
+      "source": [
+        {
+          "texte": "KALITEXT000044065645",
+          "titre_texte": "Accord du 19 avril 2021 relatif à la formation professionnelle et à l'alternance",
+          "article": "KALIARTI000044065705",
+          "num": "7.4"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "professionnalisation",
+            "libelle": "Contrat de professionnalisation : barème de branche",
+            "article": "Accord du 19 avril 2021, art. 7.4",
+            "baremes": [
+              {
+                "public": "16-20 ans",
+                "taux": [
+                  55
+                ],
+                "base": "smic",
+                "cle_legale": "pro_moins_21"
+              },
+              {
+                "public": "16-20 ans, bac pro ou diplôme supérieur",
+                "taux": [
+                  65
+                ],
+                "base": "smic"
+              },
+              {
+                "public": "21-25 ans",
+                "taux": [
+                  80
+                ],
+                "base": "smic",
+                "cle_legale": "pro_21_25"
+              },
+              {
+                "public": "21-25 ans, bac pro ou diplôme supérieur",
+                "taux": [
+                  90
+                ],
+                "base": "smic"
+              }
+            ],
+            "texte": "26 ans et plus : 100 % du SMIC ou 85 % du minimum conventionnel s'il est plus favorable."
+          }
+        ]
+      }
     }
   ],
   "sans_disposition": {

@@ -2737,6 +2737,134 @@
       "notes": [
         "Les autres salariés relèvent de la mensualisation légale (art. L3133-3)."
       ]
+    },
+    {
+      "id": "rag",
+      "theme": "assiette_minima",
+      "effet": {
+        "debut": "2026-12-18",
+        "condition": "Texte en vigueur relu le 18/12/2026 ; date d'effet non relevée."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-18",
+      "source": [
+        {
+          "texte": "KALITEXT000041686182",
+          "titre_texte": "Accord de révision du 20 septembre 2019 relatif à la transposition du protocole d'accord du 4 octobre 2017",
+          "article": "KALIARTI000041686193",
+          "num": "1er"
+        },
+        {
+          "texte": "KALITEXT000041686182",
+          "titre_texte": "Accord de révision du 20 septembre 2019 relatif à la transposition du protocole d'accord du 4 octobre 2017",
+          "article": "KALIARTI000041686209",
+          "num": "4"
+        }
+      ],
+      "parametres": {
+        "periode": "mensuelle",
+        "inclus": [
+          "Salaire de base",
+          "Éléments compensant le travail de nuit, du dimanche et des jours fériés",
+          "13e mois (transport routier de voyageurs, transport de fonds et valeurs)"
+        ],
+        "formule": "Les salaires minima hiérarchiques intègrent les compensations de nuit, dimanche et fériés ; le 13e mois en fait partie pour le TRV et les transports de fonds."
+      }
+    },
+    {
+      "id": "contrats",
+      "theme": "contrats_particuliers",
+      "effet": {
+        "debut": "2026-12-18",
+        "condition": "Texte en vigueur relu le 18/12/2026 ; date d'effet non relevée."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-18",
+      "source": [
+        {
+          "texte": "KALITEXT000035590596",
+          "titre_texte": "Annexe VII - Formation professionnelle tout au long de la vie, professionnalisation, sécurisation des parcours professionnels et emploi (Accord du 12 avril 2017)",
+          "article": "KALIARTI000035590612",
+          "num": "8 A"
+        },
+        {
+          "texte": "KALITEXT000005678940",
+          "titre_texte": "Accord du 15 juin 1992 relatif au contrat de travail intermittent des conducteurs scolaires",
+          "article": "KALIARTI000005849726",
+          "num": "9"
+        },
+        {
+          "texte": "KALITEXT000045953092",
+          "titre_texte": "Accord du 1er février 2022 relatif aux contrats spécifiques dans le secteur du transport de déménagement",
+          "article": "KALIARTI000045953096",
+          "num": "1er"
+        },
+        {
+          "texte": "KALITEXT000045953092",
+          "titre_texte": "Accord du 1er février 2022 relatif aux contrats spécifiques dans le secteur du transport de déménagement",
+          "article": "KALIARTI000045953097",
+          "num": "2"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "apprentissage",
+            "libelle": "Apprentis : barème de branche",
+            "article": "Annexe VII, art. 8 A",
+            "baremes": [
+              {
+                "public": "16-17 ans",
+                "taux": [
+                  35,
+                  47,
+                  63
+                ],
+                "base": "smic",
+                "cle_legale": "app_16_17"
+              },
+              {
+                "public": "18-20 ans",
+                "taux": [
+                  51,
+                  59,
+                  75
+                ],
+                "base": "smic",
+                "cle_legale": "app_18_20"
+              },
+              {
+                "public": "21 ans et plus",
+                "taux": [
+                  55,
+                  65,
+                  85
+                ],
+                "base": "smic_ou_minimum",
+                "cle_legale": "app_21_25"
+              }
+            ]
+          },
+          {
+            "type": "intermittent",
+            "libelle": "CDI intermittent des conducteurs (transport scolaire)",
+            "article": "Accord du 15 juin 1992"
+          },
+          {
+            "type": "cdd_usage",
+            "libelle": "CDD d'usage (déménagement)",
+            "article": "Accord du 1er février 2022, art. 1er"
+          },
+          {
+            "type": "saisonnier",
+            "libelle": "CDD saisonniers (déménagement)",
+            "article": "Accord du 1er février 2022, art. 2"
+          }
+        ]
+      },
+      "notes": [
+        "Le barème « 21 ans et plus » (55/65/85 %) est inférieur au légal à partir de 26 ans (100 % du SMIC) : le légal s'applique."
+      ]
     }
   ],
   "notes": [

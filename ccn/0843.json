@@ -782,6 +782,100 @@
         "Ne s'ajoute pas aux avantages de même nature déjà accordés en fin d'année (13e mois partiel, étrennes…).",
         "Certains départements ont leurs propres accords (ex. Bouches-du-Rhône) : non modélisés ; le taux national s'applique s'il est plus favorable."
       ]
+    },
+    {
+      "id": "rag.cadres",
+      "theme": "assiette_minima",
+      "effet": {
+        "debut": "2026-12-18",
+        "condition": "Texte en vigueur relu le 18/12/2026 ; date d'effet non relevée."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-18",
+      "source": [
+        {
+          "texte": "KALITEXT000023387595",
+          "titre_texte": "Avenant n° 97 du 20 juillet 2010 relatif aux classifications",
+          "article": "KALIARTI000023387601",
+          "num": "2"
+        }
+      ],
+      "parametres": {
+        "periode": "annuelle",
+        "exclus": [
+          "Majorations de salaire (dont jours supplémentaires travaillés)"
+        ]
+      },
+      "champ": {
+        "categories": [
+          "cadre"
+        ]
+      }
+    },
+    {
+      "id": "contrats",
+      "theme": "contrats_particuliers",
+      "effet": {
+        "debut": "2026-12-18",
+        "condition": "Texte en vigueur relu le 18/12/2026 ; date d'effet non relevée."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-18",
+      "source": [
+        {
+          "texte": "KALITEXT000005688564",
+          "titre_texte": "Texte de base : Convention collective nationale de la boulangerie-pâtisserie du 19 mars 1976. Etendue par arrêté du 21 juin 1978 JONC 28 juillet 1978.",
+          "article": "KALIARTI000005873187",
+          "num": "38 (1)"
+        },
+        {
+          "texte": "KALITEXT000030369905",
+          "titre_texte": "Avenant n° 107 du 1er décembre 2014 relatif à la formation professionnelle tout au long de la vie",
+          "article": "KALIARTI000030369910",
+          "num": "1er"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "apprentissage",
+            "libelle": "Apprentis : barème par semestre (20 %, 30 %, 40 %, 50 % du SMIC)",
+            "article": "38",
+            "texte": "Barème de 1976, inférieur aux minima légaux actuels : le barème légal s'applique."
+          },
+          {
+            "type": "professionnalisation",
+            "libelle": "Contrat de professionnalisation",
+            "article": "Avenant n° 107, art. 1er",
+            "baremes": [
+              {
+                "public": "16-20 ans",
+                "taux": [
+                  55
+                ],
+                "base": "smic",
+                "cle_legale": "pro_moins_21"
+              },
+              {
+                "public": "21-25 ans",
+                "taux": [
+                  70
+                ],
+                "base": "smic",
+                "cle_legale": "pro_21_25"
+              },
+              {
+                "public": "Titulaire d'un CAP, BP, bac pro ou titre de niveau IV de la boulangerie-pâtisserie, tout âge",
+                "taux": [
+                  100
+                ],
+                "base": "smic_ou_minimum"
+              }
+            ],
+            "texte": "26 ans et plus : le plus favorable de 100 % du SMIC ou 85 % du minimum conventionnel."
+          }
+        ]
+      }
     }
   ],
   "sans_disposition": {

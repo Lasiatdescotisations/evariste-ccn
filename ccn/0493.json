@@ -1601,6 +1601,130 @@
         "Comptent aussi les passages dans d'autres établissements, filiales ou sociétés liées à la demande de l'employeur.",
         "Les autres absences suivent le Code du travail."
       ]
+    },
+    {
+      "id": "rag",
+      "theme": "assiette_minima",
+      "effet": {
+        "debut": "2026-12-18",
+        "condition": "Texte en vigueur relu le 18/12/2026 ; date d'effet non relevée."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-18",
+      "source": [
+        {
+          "texte": "KALITEXT000005651782",
+          "titre_texte": "Texte de base : Convention collective nationale des vins, cidres, jus de fruits, sirops, spiritueux et liqueurs de France du 13 février 1969.  Etendue par arrêté du 1er juin 1973 JONC 2 septembre 1973.",
+          "article": "KALIARTI000005785312",
+          "num": "42"
+        },
+        {
+          "texte": "KALITEXT000028201051",
+          "titre_texte": "Texte de base : Nouvelle convention collective nationale des vins, cidres, jus de fruits, sirops, spiritueux et liqueurs de France du 15 mars 2013",
+          "article": "KALIARTI000028201426",
+          "num": "IX.1"
+        }
+      ],
+      "parametres": {
+        "periode": "annuelle",
+        "inclus": [
+          "Salaire mensuel × 12",
+          "Primes, gratifications et avantages en nature (fraction cotisée) permanents ou irréversibles, non liés à des conditions particulières de travail"
+        ],
+        "exclus": [
+          "Gratification conventionnelle (art. III.3)",
+          "Remboursements de frais",
+          "Majorations de nuit, dimanche, jours fériés, primes de salissure et autres sujétions",
+          "Participation et intéressement",
+          "Majorations pour heures supplémentaires",
+          "Compléments de salaire exceptionnels"
+        ],
+        "formule": "Salaire annuel réel instantané : le 1/12 doit atteindre le minimum mensuel, à chaque échéance de paie."
+      }
+    },
+    {
+      "id": "contrats",
+      "theme": "contrats_particuliers",
+      "effet": {
+        "debut": "2026-12-18",
+        "condition": "Texte en vigueur relu le 18/12/2026 ; date d'effet non relevée."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-18",
+      "source": [
+        {
+          "texte": "KALITEXT000028201051",
+          "titre_texte": "Texte de base : Nouvelle convention collective nationale des vins, cidres, jus de fruits, sirops, spiritueux et liqueurs de France du 15 mars 2013",
+          "article": "KALIARTI000032274516",
+          "num": "VI. 1"
+        },
+        {
+          "texte": "KALITEXT000005651782",
+          "titre_texte": "Texte de base : Convention collective nationale des vins, cidres, jus de fruits, sirops, spiritueux et liqueurs de France du 13 février 1969.  Etendue par arrêté du 1er juin 1973 JONC 2 septembre 1973.",
+          "article": "KALIARTI000005785287",
+          "num": "32 Quater (1)"
+        },
+        {
+          "texte": "KALITEXT000038655416",
+          "titre_texte": "Avenant du 1er février 2019 relatif à l'emploi saisonnier",
+          "article": "KALIARTI000038655420",
+          "num": "1er"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "apprentissage",
+            "libelle": "Apprentis : barème de branche (% du SMIC ou du minimum de l'emploi)",
+            "article": "VI.1",
+            "baremes": [
+              {
+                "public": "Moins de 18 ans",
+                "taux": [
+                  30,
+                  42,
+                  58
+                ],
+                "base": "smic_ou_minimum",
+                "cle_legale": "app_16_17"
+              },
+              {
+                "public": "18-20 ans",
+                "taux": [
+                  46,
+                  54,
+                  70
+                ],
+                "base": "smic_ou_minimum",
+                "cle_legale": "app_18_20"
+              },
+              {
+                "public": "21 ans et plus",
+                "taux": [
+                  58,
+                  66,
+                  83
+                ],
+                "base": "smic_ou_minimum",
+                "cle_legale": "app_21_25"
+              }
+            ]
+          },
+          {
+            "type": "intermittent",
+            "libelle": "Contrat de travail intermittent",
+            "article": "32 quater"
+          },
+          {
+            "type": "saisonnier",
+            "libelle": "Emploi saisonnier",
+            "article": "Avenant du 1er février 2019"
+          }
+        ]
+      },
+      "notes": [
+        "À partir de 26 ans, le légal (100 % du SMIC) est plus favorable que le barème « 21 ans et plus »."
+      ]
     }
   ],
   "sans_disposition": {

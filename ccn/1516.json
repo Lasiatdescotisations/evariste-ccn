@@ -1070,6 +1070,71 @@
         "Le congé parental d'éducation est pris en compte en intégralité dans la limite de 3 ans (tous congés parentaux confondus) ; au-delà, pour moitié comme le prévoit la loi. Rien sur la maladie. Les autres absences suivent le Code du travail. (Relu sur Légifrance le 27/11/2026.)",
         "Repris de l’outil de calcul d’indemnités de rupture (V4.10), qui applique cette règle à l’ancienneté de l’indemnité. Les absences non citées suivent le Code du travail."
       ]
+    },
+    {
+      "id": "rag",
+      "theme": "assiette_minima",
+      "effet": {
+        "debut": "2026-12-18",
+        "condition": "Texte en vigueur relu le 18/12/2026 ; date d'effet non relevée."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-18",
+      "source": [
+        {
+          "texte": "KALITEXT000054091977",
+          "titre_texte": "Avenant du 4 février 2026 relatif à la réécriture de la convention collective (art. 21 « Rémunérations minimales mensuelles »)",
+          "article": "KALIARTI000054091984",
+          "num": "21 (avenant du 4 février 2026)"
+        }
+      ],
+      "parametres": {
+        "periode": "mensuelle",
+        "inclus": [
+          "Salaire de base et toutes sommes versées en contrepartie du travail (variable, primes d'objectifs, avantages en nature)",
+          "Éléments à périodicité supérieure au mois : le mois de leur versement"
+        ],
+        "exclus": [
+          "13e mois",
+          "Primes d'ancienneté et d'assiduité",
+          "Participation et intéressement",
+          "Remboursements de frais et indemnités de déplacement",
+          "Indemnité compensatrice de congés payés de fin de contrat",
+          "Primes collectives liées aux résultats globaux de l'entreprise",
+          "Majorations pour heures supplémentaires ou complémentaires, nuit, dimanche, jours fériés"
+        ],
+        "formule": "Appréciation à la fin de chaque mois (temps complet, 35 h)."
+      },
+      "notes": [
+        "Les entreprises qui versent un 13e mois peuvent, pendant un délai transitoire, l'inclure (art. 4 du même avenant)."
+      ]
+    },
+    {
+      "id": "contrats",
+      "theme": "contrats_particuliers",
+      "effet": {
+        "debut": "2026-12-18",
+        "condition": "Texte en vigueur relu le 18/12/2026 ; date d'effet non relevée."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-18",
+      "source": [
+        {
+          "texte": "KALITEXT000005644543",
+          "titre_texte": "Texte de base : Convention collective nationale des organismes de formation du 10 juin 1988",
+          "article": "KALIARTI000005775550",
+          "num": "5"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "cdd_usage",
+            "libelle": "Engagement et CDD des formateurs (CDD d'usage)",
+            "article": "5"
+          }
+        ]
+      }
     }
   ],
   "sans_disposition": {

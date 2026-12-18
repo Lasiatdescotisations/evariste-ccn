@@ -1087,6 +1087,38 @@
         "Art. 16 : assimilés à du travail effectif, « notamment », congés payés, événements familiaux, périodes de maladie, AT/MP, maternité, congés parentaux pour moitié, enfant malade, formation économique et syndicale. L'accident de trajet est traité comme la maladie. Les autres absences suivent le Code du travail. (Relu sur Légifrance le 24/11/2026.)",
         "Repris de l’outil de calcul d’indemnités de rupture (V4.10), qui applique cette règle à l’ancienneté de l’indemnité. Les absences non citées suivent le Code du travail."
       ]
+    },
+    {
+      "id": "contrats.adherents",
+      "theme": "contrats_particuliers",
+      "effet": {
+        "debut": "2026-12-18",
+        "condition": "Texte non étendu : entreprises adhérentes d'une organisation signataire."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-18",
+      "source": [
+        {
+          "texte": "KALITEXT000027147371",
+          "titre_texte": "Avenant du 15 décembre 2012 à l'accord du 13 février 2006 relatif à l'animation commerciale",
+          "article": "KALIARTI000027147377",
+          "num": "1.2"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "intermittent",
+            "libelle": "Contrat de travail intermittent",
+            "article": "Avenant du 15 décembre 2012, 1.2"
+          }
+        ]
+      },
+      "champ": {
+        "adherents": [
+          "Organisations patronales signataires"
+        ]
+      }
     }
   ],
   "sans_disposition": {

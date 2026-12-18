@@ -1342,6 +1342,150 @@
           }
         ]
       }
+    },
+    {
+      "id": "contrats",
+      "theme": "contrats_particuliers",
+      "effet": {
+        "debut": "2026-12-18",
+        "condition": "Texte en vigueur relu le 18/12/2026 ; date d'effet non relevée."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-18",
+      "source": [
+        {
+          "texte": "KALITEXT000049693306",
+          "titre_texte": "Accord du 20 septembre 2023 relatif à la formation professionnelle et à l'apprentissage",
+          "article": "KALIARTI000049693414",
+          "num": "30.6"
+        },
+        {
+          "texte": "KALITEXT000049693306",
+          "titre_texte": "Accord du 20 septembre 2023 relatif à la formation professionnelle et à l'apprentissage",
+          "article": "KALIARTI000049693400",
+          "num": "29.4"
+        },
+        {
+          "texte": "KALITEXT000020377916",
+          "titre_texte": "Texte de base : Convention collective nationale des entreprises du paysage du 10 octobre 2008",
+          "article": "KALIARTI000020479154",
+          "num": "2"
+        },
+        {
+          "texte": "KALITEXT000020377916",
+          "titre_texte": "Texte de base : Convention collective nationale des entreprises du paysage du 10 octobre 2008",
+          "article": "KALIARTI000020479156",
+          "num": "3"
+        },
+        {
+          "texte": "KALITEXT000020377916",
+          "titre_texte": "Texte de base : Convention collective nationale des entreprises du paysage du 10 octobre 2008",
+          "article": "KALIARTI000046068429",
+          "num": "66"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "apprentissage",
+            "libelle": "Apprentis : barème de branche",
+            "article": "30.6",
+            "baremes": [
+              {
+                "public": "16-17 ans",
+                "taux": [
+                  27,
+                  39,
+                  55
+                ],
+                "base": "smic",
+                "cle_legale": "app_16_17"
+              },
+              {
+                "public": "18-20 ans",
+                "taux": [
+                  50,
+                  60,
+                  70
+                ],
+                "base": "smic",
+                "cle_legale": "app_18_20"
+              },
+              {
+                "public": "21-25 ans",
+                "taux": [
+                  53,
+                  63,
+                  78
+                ],
+                "base": "smic_ou_minimum",
+                "cle_legale": "app_21_25"
+              },
+              {
+                "public": "26 ans et plus",
+                "taux": [
+                  100
+                ],
+                "base": "smic_ou_minimum",
+                "cle_legale": "app_26"
+              }
+            ]
+          },
+          {
+            "type": "professionnalisation",
+            "libelle": "Contrat de professionnalisation",
+            "article": "29.4",
+            "baremes": [
+              {
+                "public": "Moins de 21 ans",
+                "taux": [
+                  60
+                ],
+                "base": "smic",
+                "cle_legale": "pro_moins_21"
+              },
+              {
+                "public": "Moins de 21 ans, bac pro ou supérieur",
+                "taux": [
+                  70
+                ],
+                "base": "smic"
+              },
+              {
+                "public": "21-25 ans",
+                "taux": [
+                  75
+                ],
+                "base": "smic",
+                "cle_legale": "pro_21_25"
+              },
+              {
+                "public": "21-25 ans, bac pro ou supérieur",
+                "taux": [
+                  85
+                ],
+                "base": "smic"
+              }
+            ],
+            "texte": "26 ans et plus : 100 % du SMIC ou 85 % du minimum conventionnel s'il est plus favorable."
+          },
+          {
+            "type": "chantier",
+            "libelle": "Contrat de chantier",
+            "article": "2"
+          },
+          {
+            "type": "saisonnier",
+            "libelle": "Emplois saisonniers",
+            "article": "3"
+          },
+          {
+            "type": "intermittent",
+            "libelle": "Contrat de travail intermittent",
+            "article": "66"
+          }
+        ]
+      }
     }
   ],
   "sans_disposition": {

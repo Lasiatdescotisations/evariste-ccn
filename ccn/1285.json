@@ -2350,6 +2350,70 @@
       "notes": [
         "Forfait jours et droit à la déconnexion : accord du 22 juillet 2026 (articles VI.15 à VI.18 nouveaux), non encore étendu au 15/12/2026 : non modélisé."
       ]
+    },
+    {
+      "id": "rag",
+      "theme": "assiette_minima",
+      "effet": {
+        "debut": "2026-12-18",
+        "condition": "Texte en vigueur relu le 18/12/2026 ; date d'effet non relevée."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-18",
+      "source": [
+        {
+          "texte": "KALITEXT000005662413",
+          "titre_texte": "Texte de base : Convention collective nationale pour les entreprises artistiques et culturelles du 1er janvier 1984.  Etendue par arrêté du 4 janvier 1994 JORF 26 janvier 1994.",
+          "article": "KALIARTI000005808098",
+          "num": "X.3"
+        }
+      ],
+      "parametres": {
+        "inclus": [
+          "Primes structurelles versées automatiquement chaque mois, indexées sur les salaires"
+        ],
+        "exclus": [
+          "Primes spécifiques liées aux productions"
+        ]
+      }
+    },
+    {
+      "id": "contrats",
+      "theme": "contrats_particuliers",
+      "effet": {
+        "debut": "2026-12-18",
+        "condition": "Texte en vigueur relu le 18/12/2026 ; date d'effet non relevée."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-18",
+      "source": [
+        {
+          "texte": "KALITEXT000005662413",
+          "titre_texte": "Texte de base : Convention collective nationale pour les entreprises artistiques et culturelles du 1er janvier 1984.  Etendue par arrêté du 4 janvier 1994 JORF 26 janvier 1994.",
+          "article": "KALIARTI000005808027",
+          "num": "V.13"
+        },
+        {
+          "texte": "KALITEXT000005662413",
+          "titre_texte": "Texte de base : Convention collective nationale pour les entreprises artistiques et culturelles du 1er janvier 1984.  Etendue par arrêté du 4 janvier 1994 JORF 26 janvier 1994.",
+          "article": "KALIARTI000005808029",
+          "num": "V.14"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "intermittent",
+            "libelle": "CDI intermittent",
+            "article": "V.13"
+          },
+          {
+            "type": "cdd_usage",
+            "libelle": "CDD d'usage",
+            "article": "V.14"
+          }
+        ]
+      }
     }
   ],
   "sans_disposition": {

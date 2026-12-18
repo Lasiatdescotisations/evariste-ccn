@@ -1680,6 +1680,35 @@
         "Maladie retenue dans la limite de 180 jours cumulés (cf. arbitrage). Les autres absences suivent le Code du travail. (Relu sur Légifrance le 24/11/2026.)",
         "Repris de l’outil de calcul d’indemnités de rupture (V4.10), qui applique cette règle à l’ancienneté de l’indemnité. Les absences non citées suivent le Code du travail."
       ]
+    },
+    {
+      "id": "rag",
+      "theme": "assiette_minima",
+      "effet": {
+        "debut": "2026-12-18",
+        "condition": "Texte en vigueur relu le 18/12/2026 ; date d'effet non relevée."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-18",
+      "source": [
+        {
+          "texte": "KALITEXT000005685156",
+          "titre_texte": "Texte de base : Convention collective nationale du commerce et de la réparation de l'automobile, du cycle et du motocycle et des activités connexes, ainsi que du contrôle technique automobile du 15 janvier 1981. Etendue par arrêté du 30 octobre 1981 JONC 3 décembre 1981.",
+          "article": "KALIARTI000005864880",
+          "num": "1.16 a"
+        }
+      ],
+      "parametres": {
+        "periode": "mensuelle",
+        "inclus": [
+          "Salaire de base",
+          "Avantages en nature"
+        ],
+        "exclus": [
+          "Indemnités, compléments et accessoires de salaire, quelle qu'en soit la dénomination (liste en 8 points de l'article 1.16 a)"
+        ],
+        "formule": "Le salaire de base seul doit atteindre le minimum (lissage sur 6 mois possible dans le cas de l'article 6.04 d)."
+      }
     }
   ],
   "sans_disposition": {

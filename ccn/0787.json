@@ -590,6 +590,55 @@
         "Paiement remplacé par un repos de remplacement de durée équivalente (art. 8.2.3.2).",
         "Au-delà de 43 h : 50 % (taux légal)."
       ]
+    },
+    {
+      "id": "rag",
+      "theme": "assiette_minima",
+      "effet": {
+        "debut": "2026-12-18",
+        "condition": "Texte en vigueur relu le 18/12/2026 ; date d'effet non relevée."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-18",
+      "source": [
+        {
+          "texte": "KALITEXT000005674852",
+          "titre_texte": "Texte de base : Convention collective nationale des cabinets d'experts-comptables et de commissaires aux comptes du 9 décembre 1974. Etendue par arrêté du 30 mai 1975 JONC 12 juin 1975.",
+          "article": "KALIARTI000005839415",
+          "num": "Annexe salaires"
+        }
+      ],
+      "parametres": {
+        "periode": "annuelle",
+        "formule": "Comparaison des salaires réels aux minima annuels sur la base de 35 h par semaine, pour 12 mois de travail congés payés compris."
+      }
+    },
+    {
+      "id": "contrats",
+      "theme": "contrats_particuliers",
+      "effet": {
+        "debut": "2026-12-18",
+        "condition": "Texte en vigueur relu le 18/12/2026 ; date d'effet non relevée."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-18",
+      "source": [
+        {
+          "texte": "KALITEXT000005674852",
+          "titre_texte": "Texte de base : Convention collective nationale des cabinets d'experts-comptables et de commissaires aux comptes du 9 décembre 1974. Etendue par arrêté du 30 mai 1975 JONC 12 juin 1975.",
+          "article": "KALIARTI000005839540",
+          "num": "non numéroté"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "intermittent",
+            "libelle": "Travail intermittent (temps partiel annualisé)",
+            "article": "8.4"
+          }
+        ]
+      }
     }
   ],
   "sans_disposition": {

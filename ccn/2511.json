@@ -768,6 +768,95 @@
         "CDD saisonniers reconduits : la prime de l'article 4.7 est remplacée par la prime d'ancienneté dès que les conditions sont remplies.",
         "Groupes 7 et 8 non concernés."
       ]
+    },
+    {
+      "id": "rag",
+      "theme": "assiette_minima",
+      "effet": {
+        "debut": "2026-12-18",
+        "condition": "Texte en vigueur relu le 18/12/2026 ; date d'effet non relevée."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-18",
+      "source": [
+        {
+          "texte": "KALITEXT000017577657",
+          "titre_texte": "Texte de base : Convention collective nationale du sport du 7 juillet 2005 étendue par arrêté du 21 novembre 2006",
+          "article": "KALIARTI000017577827",
+          "num": "9.2.1"
+        }
+      ],
+      "parametres": {
+        "periode": "mixte",
+        "exclus": [
+          "Heures supplémentaires (horaire de référence : durée légale)"
+        ],
+        "formule": "Groupes 1 à 6 : salaire mensuel brut ; groupes 7 et 8 : salaire annuel brut de référence, au prorata des mois écoulés."
+      },
+      "notes": [
+        "Le texte ne liste pas les éléments inclus ou exclus : à défaut, règle par défaut (éléments versés en contrepartie directe du travail)."
+      ]
+    },
+    {
+      "id": "contrats",
+      "theme": "contrats_particuliers",
+      "effet": {
+        "debut": "2026-12-18",
+        "condition": "Texte en vigueur relu le 18/12/2026 ; date d'effet non relevée."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-18",
+      "source": [
+        {
+          "texte": "KALITEXT000017577657",
+          "titre_texte": "Texte de base : Convention collective nationale du sport du 7 juillet 2005 étendue par arrêté du 21 novembre 2006",
+          "article": "KALIARTI000050146215",
+          "num": "8.4.4.4"
+        },
+        {
+          "texte": "KALITEXT000017577657",
+          "titre_texte": "Texte de base : Convention collective nationale du sport du 7 juillet 2005 étendue par arrêté du 21 novembre 2006",
+          "article": "KALIARTI000017577749",
+          "num": "4.7"
+        },
+        {
+          "texte": "KALITEXT000027223404",
+          "titre_texte": "Avenant n° 81 du 5 décembre 2012 relatif au contrat de travail intermittent à durée indéterminée",
+          "article": "KALIARTI000027223407",
+          "num": "1er"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "professionnalisation",
+            "libelle": "Contrat de professionnalisation",
+            "article": "8.4.4.4",
+            "baremes": [
+              {
+                "public": "16-25 ans",
+                "taux": [
+                  70,
+                  80
+                ],
+                "base": "smic",
+                "cle_legale": "pro_moins_21"
+              }
+            ],
+            "texte": "Plus de 21 ans titulaire d'un bac pro : au moins 80 % du SMIC. 26 ans et plus : ni moins que le SMIC ni moins de 85 % du minimum conventionnel."
+          },
+          {
+            "type": "intermittent",
+            "libelle": "CDI intermittent (36 semaines au plus par an ; animation, enseignement, encadrement sportif, services)",
+            "article": "4.5"
+          },
+          {
+            "type": "saisonnier",
+            "libelle": "CDD saisonnier, droit à reconduction (3 saisons sur 3 ans)",
+            "article": "4.7"
+          }
+        ]
+      }
     }
   ],
   "sans_disposition": {

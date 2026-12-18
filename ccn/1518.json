@@ -653,6 +653,38 @@
         "Art. 6.3.4 : le congé parental d'éducation est intégralement pris en compte. Rien sur la maladie. Les autres absences suivent le Code du travail. (Relu sur Légifrance le 24/11/2026.)",
         "Repris de l’outil de calcul d’indemnités de rupture (V4.10), qui applique cette règle à l’ancienneté de l’indemnité. Les absences non citées suivent le Code du travail."
       ]
+    },
+    {
+      "id": "contrats.adherents",
+      "theme": "contrats_particuliers",
+      "effet": {
+        "debut": "2026-12-18",
+        "condition": "Texte non étendu : entreprises adhérentes d'une organisation signataire."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-18",
+      "source": [
+        {
+          "texte": "KALITEXT000005681198",
+          "titre_texte": "Texte de base : Convention collective nationale des métiers de l'éducation, de la culture, des loisirs et de l'animation agissant pour l'utilité sociale et environnementale, au service des territoires (ÉCLAT) du 28 juin 1988. Étendue par arrêté du 10 janvier 1989 JORF 13 janvier 1989",
+          "article": "KALIARTI000005854319",
+          "num": "4.7 (1)"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "intermittent",
+            "libelle": "Contrat de travail intermittent (animation)",
+            "article": "4.7"
+          }
+        ]
+      },
+      "champ": {
+        "adherents": [
+          "Organisations patronales signataires"
+        ]
+      }
     }
   ],
   "sans_disposition": {

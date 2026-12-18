@@ -1047,6 +1047,34 @@
         "Mois comptés 30 jours. Total plafonné au salaire moyen des 12 mois et au plafond de la Sécurité sociale (employés). Durées par année d'ancienneté (date anniversaire).",
         "Pas de carence conventionnelle mentionnée : l'indemnité complète les IJSS (servies dès le 4e jour)."
       ]
+    },
+    {
+      "id": "rag.cadres",
+      "theme": "assiette_minima",
+      "effet": {
+        "debut": "2026-12-18",
+        "condition": "Texte en vigueur relu le 18/12/2026 ; date d'effet non relevée."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-18",
+      "source": [
+        {
+          "texte": "KALITEXT000054871910",
+          "titre_texte": "Accord du 16 avril 2026 relatif aux salaires mensuels minima garantis",
+          "article": "KALIARTI000054871913",
+          "num": "1er"
+        }
+      ],
+      "parametres": {
+        "inclus": [
+          "Prime d'ancienneté des cadres, incluse forfaitairement si la rémunération atteint le minimum augmenté de cette prime"
+        ]
+      },
+      "champ": {
+        "categories": [
+          "cadre"
+        ]
+      }
     }
   ],
   "sans_disposition": {

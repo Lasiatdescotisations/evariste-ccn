@@ -765,6 +765,31 @@
         "Le taux réduit de 10 % (entreprises de 1 à 20 salariés) a pris fin le 31 décembre 2008.",
         "Contingent : 200 heures par an (80 heures en cas de modulation)."
       ]
+    },
+    {
+      "id": "rag",
+      "theme": "assiette_minima",
+      "effet": {
+        "debut": "2026-12-18",
+        "condition": "Texte en vigueur relu le 18/12/2026 ; date d'effet non relevée."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-18",
+      "source": [
+        {
+          "texte": "KALITEXT000026951327",
+          "titre_texte": "Avenant n° 23 du 16 avril 2012 relatif aux classifications et aux rémunérations",
+          "article": "KALIARTI000026951343",
+          "num": "4.4"
+        }
+      ],
+      "parametres": {
+        "periode": "mensuelle",
+        "exclus": [
+          "Partie variable de la rémunération (avenant n° 13 ou usage de l'entreprise)"
+        ],
+        "formule": "Le classement fixe une rémunération minimale mensuelle de base, hors partie variable."
+      }
     }
   ],
   "sans_disposition": {

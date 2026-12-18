@@ -739,6 +739,67 @@
         "Prorata du temps de présence ; les périodes de maintien de salaire comptent comme présence.",
         "Salariés à la commission : le 13e mois peut être inclus dans la rémunération si le minimum annuel est garanti."
       ]
+    },
+    {
+      "id": "rag",
+      "theme": "assiette_minima",
+      "effet": {
+        "debut": "2026-12-18",
+        "condition": "Texte en vigueur relu le 18/12/2026 ; date d'effet non relevée."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-18",
+      "source": [
+        {
+          "texte": "KALITEXT000042085988",
+          "titre_texte": "Avenant n° 83 du 2 décembre 2019 relatif à l'actualisation de la convention collective",
+          "article": "KALIARTI000042085992",
+          "num": "37 (avenant n° 83)"
+        }
+      ],
+      "parametres": {
+        "periode": "annuelle",
+        "inclus": [
+          "Salaire global brut annuel contractuel"
+        ],
+        "exclus": [
+          "Intéressement, participation, épargne salariale",
+          "Primes exceptionnelles",
+          "Majorations pour heures supplémentaires",
+          "Primes et gratifications bénévoles ou aléatoires",
+          "Prime d'ancienneté",
+          "Primes sans contrepartie d'un travail fourni",
+          "Remboursements de frais, prime de transport",
+          "Compensation d'astreinte"
+        ]
+      }
+    },
+    {
+      "id": "contrats",
+      "theme": "contrats_particuliers",
+      "effet": {
+        "debut": "2026-12-18",
+        "condition": "Texte en vigueur relu le 18/12/2026 ; date d'effet non relevée."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-18",
+      "source": [
+        {
+          "texte": "KALITEXT000024358981",
+          "titre_texte": "Avenant du 27 décembre 2010 relatif aux résidences de tourisme (anciennement Annexe III)",
+          "article": "KALIARTI000024358985",
+          "num": "1er"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "intermittent",
+            "libelle": "Contrat intermittent (résidences de tourisme)",
+            "article": "Avenant du 27 décembre 2010"
+          }
+        ]
+      }
     }
   ],
   "sans_disposition": {

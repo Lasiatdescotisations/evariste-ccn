@@ -1373,6 +1373,156 @@
         "Art. 3 et 73 : toutes les périodes de suspension comptent. Pour l'indemnité de rupture des groupes A à E, une suspension d'une durée continue supérieure à un an ne compte pas (sauf congé financé par le CET) ; groupes F à I : toutes les suspensions comptent. Chaque ligne d'absence saisie est lue comme une période continue. Non modélisé : ancienneté majorée de 50 % pour les salariés en forfait jours (groupes A à E). (Relu sur Légifrance le 24/11/2026.)",
         "Repris de l’outil de calcul d’indemnités de rupture (V4.10), qui applique cette règle à l’ancienneté de l’indemnité. Les absences non citées suivent le Code du travail."
       ]
+    },
+    {
+      "id": "rag",
+      "theme": "assiette_minima",
+      "effet": {
+        "debut": "2026-12-18",
+        "condition": "Texte en vigueur relu le 18/12/2026 ; date d'effet non relevée."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-18",
+      "source": [
+        {
+          "texte": "KALITEXT000046314281",
+          "titre_texte": "Texte de base : Convention collective nationale de la métallurgie du 7 février 2022 - Étendue par arrêté du 14 décembre 2022 JORF 22 décembre 2022",
+          "article": "KALIARTI000046314838",
+          "num": "140"
+        }
+      ],
+      "parametres": {
+        "periode": "annuelle",
+        "inclus": [
+          "Tous les éléments bruts cotisés versés en contrepartie ou à l'occasion du travail, avantages en nature compris"
+        ],
+        "exclus": [
+          "Prime d'ancienneté et son complément",
+          "Majorations pour travaux pénibles, dangereux, insalubres",
+          "Contreparties d'organisations particulières (équipes successives, astreinte…)",
+          "Primes et gratifications exceptionnelles et bénévoles",
+          "Rémunération d'invention de mission",
+          "Épargne salariale (intéressement, participation, abondement)",
+          "Remboursements de frais"
+        ]
+      }
+    },
+    {
+      "id": "contrats",
+      "theme": "contrats_particuliers",
+      "effet": {
+        "debut": "2026-12-18",
+        "condition": "Texte en vigueur relu le 18/12/2026 ; date d'effet non relevée."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-18",
+      "source": [
+        {
+          "texte": "KALITEXT000046314281",
+          "titre_texte": "Texte de base : Convention collective nationale de la métallurgie du 7 février 2022 - Étendue par arrêté du 14 décembre 2022 JORF 22 décembre 2022",
+          "article": "KALIARTI000046314857",
+          "num": "152.1.1"
+        },
+        {
+          "texte": "KALITEXT000046314281",
+          "titre_texte": "Texte de base : Convention collective nationale de la métallurgie du 7 février 2022 - Étendue par arrêté du 14 décembre 2022 JORF 22 décembre 2022",
+          "article": "KALIARTI000046314860",
+          "num": "152.1.2.1"
+        },
+        {
+          "texte": "KALITEXT000046314281",
+          "titre_texte": "Texte de base : Convention collective nationale de la métallurgie du 7 février 2022 - Étendue par arrêté du 14 décembre 2022 JORF 22 décembre 2022",
+          "article": "KALIARTI000046314862",
+          "num": "152.1.2.2"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "apprentissage",
+            "libelle": "Apprentis : barème de branche",
+            "article": "152.1.1",
+            "baremes": [
+              {
+                "public": "15-17 ans",
+                "taux": [
+                  35,
+                  45,
+                  55
+                ],
+                "base": "smic",
+                "cle_legale": "app_16_17"
+              },
+              {
+                "public": "18-25 ans",
+                "taux": [
+                  55,
+                  65,
+                  80
+                ],
+                "base": "smic",
+                "cle_legale": "app_18_20"
+              },
+              {
+                "public": "26 ans et plus",
+                "taux": [
+                  100
+                ],
+                "base": "smic",
+                "cle_legale": "app_26"
+              }
+            ]
+          },
+          {
+            "type": "professionnalisation",
+            "libelle": "Contrat de professionnalisation",
+            "article": "152.1.2",
+            "baremes": [
+              {
+                "public": "Moins de 21 ans",
+                "taux": [
+                  60
+                ],
+                "base": "smic",
+                "cle_legale": "pro_moins_21"
+              },
+              {
+                "public": "Moins de 21 ans, CQPM ou bac pro",
+                "taux": [
+                  70
+                ],
+                "base": "smic"
+              },
+              {
+                "public": "21-25 ans",
+                "taux": [
+                  75
+                ],
+                "base": "smic",
+                "cle_legale": "pro_21_25"
+              },
+              {
+                "public": "21-25 ans, CQPM ou bac pro",
+                "taux": [
+                  85
+                ],
+                "base": "smic"
+              },
+              {
+                "public": "26 ans et plus",
+                "taux": [
+                  100
+                ],
+                "base": "smic",
+                "cle_legale": "pro_26"
+              }
+            ]
+          }
+        ]
+      },
+      "notes": [
+        "Apprentis de 21 à 25 ans : le légal (53/61/78 %) se calcule sur le minimum conventionnel s'il est supérieur au SMIC, alors que le barème de branche se calcule sur le SMIC : comparer."
+      ]
     }
   ],
   "sans_disposition": {

@@ -265,7 +265,9 @@
             "avantages",
             "temps_travail",
             "nuit",
-            "anciennete_absences"
+            "anciennete_absences",
+            "assiette_minima",
+            "contrats_particuliers"
           ]
         },
         "effet": {
@@ -606,6 +608,38 @@
             "properties": {
               "parametres": {
                 "$ref": "#/$defs/p_anciennete_absences"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "theme": {
+                "const": "assiette_minima"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "parametres": {
+                "$ref": "#/$defs/p_assiette_minima"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "theme": {
+                "const": "contrats_particuliers"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "parametres": {
+                "$ref": "#/$defs/p_contrats_particuliers"
               }
             }
           }
@@ -1664,6 +1698,117 @@
               "article": {
                 "type": "string",
                 "description": "Article de la convention qui fixe la règle pour cette absence (tel qu'affiché)."
+              }
+            }
+          }
+        }
+      }
+    },
+    "p_assiette_minima": {
+      "type": "object",
+      "additionalProperties": false,
+      "description": "Rémunération retenue pour vérifier le respect des minima (« RAG ») : ce que la convention inclut ou exclut.",
+      "properties": {
+        "periode": {
+          "enum": [
+            "mensuelle",
+            "annuelle",
+            "mixte"
+          ],
+          "description": "Période sur laquelle la comparaison se fait."
+        },
+        "inclus": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "exclus": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "formule": {
+          "type": "string",
+          "description": "Règle de comparaison en clair."
+        }
+      }
+    },
+    "p_contrats_particuliers": {
+      "type": "object",
+      "required": [
+        "lignes"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "lignes": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "type",
+              "libelle"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "type": {
+                "enum": [
+                  "apprentissage",
+                  "professionnalisation",
+                  "intermittent",
+                  "saisonnier",
+                  "cdd_usage",
+                  "chantier",
+                  "objet_defini",
+                  "autre"
+                ]
+              },
+              "libelle": {
+                "type": "string"
+              },
+              "baremes": {
+                "type": "array",
+                "description": "Rémunération minimale en % : une ligne par public, une valeur par année de contrat.",
+                "items": {
+                  "type": "object",
+                  "required": [
+                    "public",
+                    "taux"
+                  ],
+                  "additionalProperties": false,
+                  "properties": {
+                    "public": {
+                      "type": "string",
+                      "description": "Tranche d'âge ou qualification, en clair."
+                    },
+                    "cle_legale": {
+                      "type": "string",
+                      "description": "Clé du barème légal comparable dans reference/code-travail.json (section jeunes)."
+                    },
+                    "taux": {
+                      "type": "array",
+                      "items": {
+                        "type": "number"
+                      },
+                      "description": "% par année de contrat (1re, 2e, 3e)."
+                    },
+                    "base": {
+                      "enum": [
+                        "smic",
+                        "smic_ou_minimum",
+                        "minimum_conventionnel"
+                      ]
+                    }
+                  }
+                }
+              },
+              "texte": {
+                "type": "string",
+                "description": "Dispositions principales en clair."
+              },
+              "article": {
+                "type": "string"
               }
             }
           }

@@ -1446,6 +1446,95 @@
         "Secteur alimentaire : garantie annuelle de rémunération égale aux 12 minima mensuels + 2 %, après 1 an d'activité.",
         "Exclus de la comparaison : heures supplémentaires, majorations conventionnelles, primes liées aux contraintes de l'emploi, sommes sans caractère de salaire, primes de type 13e mois."
       ]
+    },
+    {
+      "id": "rag",
+      "theme": "assiette_minima",
+      "effet": {
+        "debut": "2026-12-18",
+        "condition": "Texte en vigueur relu le 18/12/2026 ; date d'effet non relevée."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-18",
+      "source": [
+        {
+          "texte": "KALITEXT000055076679",
+          "titre_texte": "Accord du 20 juillet 2026 relatif aux salaires au 1er septembre 2026",
+          "article": "KALIARTI000055076682",
+          "num": "1er"
+        }
+      ],
+      "parametres": {
+        "periode": "mixte",
+        "formule": "Niveaux I à VI : comparaison mensuelle. Niveaux VII à X : au 31 décembre, total des salaires bruts de l'année comparé au minimum annuel."
+      }
+    },
+    {
+      "id": "contrats",
+      "theme": "contrats_particuliers",
+      "effet": {
+        "debut": "2026-12-18",
+        "condition": "Texte en vigueur relu le 18/12/2026 ; date d'effet non relevée."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-18",
+      "source": [
+        {
+          "texte": "KALITEXT000047537232",
+          "titre_texte": "Accord du 24 janvier 2023 relatif à la formation professionnelle tout au long de la vie",
+          "article": "KALIARTI000047537251",
+          "num": "6"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "apprentissage",
+            "libelle": "Apprentis : barème de branche",
+            "article": "Accord du 24 janvier 2023, art. 6",
+            "baremes": [
+              {
+                "public": "16-17 ans",
+                "taux": [
+                  28,
+                  40,
+                  56
+                ],
+                "base": "smic",
+                "cle_legale": "app_16_17"
+              },
+              {
+                "public": "18-20 ans",
+                "taux": [
+                  44,
+                  52,
+                  68
+                ],
+                "base": "smic",
+                "cle_legale": "app_18_20"
+              },
+              {
+                "public": "21-25 ans",
+                "taux": [
+                  54,
+                  62,
+                  79
+                ],
+                "base": "smic_ou_minimum",
+                "cle_legale": "app_21_25"
+              },
+              {
+                "public": "26 ans et plus",
+                "taux": [
+                  100
+                ],
+                "base": "smic_ou_minimum",
+                "cle_legale": "app_26"
+              }
+            ]
+          }
+        ]
+      }
     }
   ],
   "sans_disposition": {

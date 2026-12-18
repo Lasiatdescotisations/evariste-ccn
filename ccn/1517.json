@@ -755,6 +755,31 @@
       "notes": [
         "Ces taux visent l'aménagement du temps de travail sur l'année (heures au-delà de 1 607 heures). Contingent : 180 heures."
       ]
+    },
+    {
+      "id": "rag",
+      "theme": "assiette_minima",
+      "effet": {
+        "debut": "2026-12-18",
+        "condition": "Texte en vigueur relu le 18/12/2026 ; date d'effet non relevée."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-18",
+      "source": [
+        {
+          "texte": "KALITEXT000047011077",
+          "titre_texte": "Avenant n° 10 du 6 octobre 2022 relatif à la mise à jour de la convention collective (chapitre XIII)",
+          "article": "KALIARTI000047011096",
+          "num": "1er"
+        }
+      ],
+      "parametres": {
+        "periode": "mensuelle",
+        "exclus": [
+          "Partie variable de la rémunération"
+        ],
+        "formule": "Le classement fixe une rémunération minimale mensuelle de base, hors partie variable."
+      }
     }
   ],
   "sans_disposition": {

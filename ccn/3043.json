@@ -1754,6 +1754,74 @@
         "Art. 4.2 : ancienneté calculée sans exclure les périodes de suspension du contrat : toutes les suspensions comptent. (Relu sur Légifrance le 24/11/2026.)",
         "Repris de l’outil de calcul d’indemnités de rupture (V4.10), qui applique cette règle à l’ancienneté de l’indemnité. Les absences non citées suivent le Code du travail."
       ]
+    },
+    {
+      "id": "contrats",
+      "theme": "contrats_particuliers",
+      "effet": {
+        "debut": "2026-12-18",
+        "condition": "Texte en vigueur relu le 18/12/2026 ; date d'effet non relevée."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-18",
+      "source": [
+        {
+          "texte": "KALITEXT000051695012",
+          "titre_texte": "Avenant n° 22 du 13 mars 2025 relatif à la modification de l'article 5 « Formation, qualifications, compétences, métiers et emploi » de la convention collective",
+          "article": "KALIARTI000051695016",
+          "num": "5.2.2.1"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "apprentissage",
+            "libelle": "Apprentis préparant un métier de la propreté : % du revenu minimum hiérarchique de l'emploi (ou du SMIC s'il est supérieur)",
+            "article": "Avenant n° 22, art. 5.2.2.1",
+            "baremes": [
+              {
+                "public": "Moins de 18 ans",
+                "taux": [
+                  40,
+                  50,
+                  65
+                ],
+                "base": "smic_ou_minimum",
+                "cle_legale": "app_16_17"
+              },
+              {
+                "public": "18-20 ans",
+                "taux": [
+                  55,
+                  65,
+                  80
+                ],
+                "base": "smic_ou_minimum",
+                "cle_legale": "app_18_20"
+              },
+              {
+                "public": "21-25 ans",
+                "taux": [
+                  70,
+                  80,
+                  85
+                ],
+                "base": "smic_ou_minimum",
+                "cle_legale": "app_21_25"
+              },
+              {
+                "public": "26 ans et plus",
+                "taux": [
+                  100
+                ],
+                "base": "smic_ou_minimum",
+                "cle_legale": "app_26"
+              }
+            ],
+            "texte": "Hors métiers de la propreté : barème légal."
+          }
+        ]
+      }
     }
   ],
   "sans_disposition": {

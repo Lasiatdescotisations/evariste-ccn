@@ -64,6 +64,13 @@
             "source": "Arrêté du 18 novembre 2026 (JO du 28 novembre 2026)",
             "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055159295"
           }
+        },
+        {
+          "libelle": "Rémunération comparée au minimum conventionnel (convention muette)",
+          "valeur": "Éléments versés en contrepartie directe du travail, avantages en nature compris. Exclus : remboursements de frais, majorations d'heures supplémentaires, primes liées à l'ancienneté, à l'assiduité ou à des conditions particulières de travail, primes exceptionnelles, intéressement et participation (règle du SMIC et jurisprudence, à défaut de clause de la convention).",
+          "source": "C. trav., art. D. 3231-6 (SMIC) ; jurisprudence de la Cour de cassation",
+          "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000018533876",
+          "cle": "assiette_defaut"
         }
       ]
     },
@@ -692,7 +699,7 @@
     },
     {
       "id": "jeunes",
-      "titre": "Apprentis et stagiaires",
+      "titre": "Apprentis, contrats de professionnalisation et stagiaires",
       "items": [
         {
           "libelle": "Apprenti 16-17 ans",
@@ -703,7 +710,8 @@
             27,
             39,
             55
-          ]
+          ],
+          "cle": "app_16_17"
         },
         {
           "libelle": "Apprenti 18-20 ans",
@@ -714,7 +722,8 @@
             43,
             51,
             67
-          ]
+          ],
+          "cle": "app_18_20"
         },
         {
           "libelle": "Apprenti 21-25 ans",
@@ -725,7 +734,8 @@
             53,
             61,
             78
-          ]
+          ],
+          "cle": "app_21_25"
         },
         {
           "libelle": "Apprenti 26 ans et plus",
@@ -734,7 +744,44 @@
           "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000038033238",
           "pct_smic": [
             100
-          ]
+          ],
+          "cle": "app_26"
+        },
+        {
+          "libelle": "Contrat de professionnalisation, moins de 21 ans",
+          "valeur": "55 % du SMIC (65 % si bac professionnel ou titre de même niveau)",
+          "source": "C. trav., art. D. 6325-15",
+          "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000018522997",
+          "pct_smic": [
+            55
+          ],
+          "pct_smic_bac_pro": [
+            65
+          ],
+          "cle": "pro_moins_21"
+        },
+        {
+          "libelle": "Contrat de professionnalisation, 21 à 25 ans",
+          "valeur": "70 % du SMIC (80 % si bac professionnel ou titre de même niveau)",
+          "source": "C. trav., art. D. 6325-15",
+          "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000018522997",
+          "pct_smic": [
+            70
+          ],
+          "pct_smic_bac_pro": [
+            80
+          ],
+          "cle": "pro_21_25"
+        },
+        {
+          "libelle": "Contrat de professionnalisation, 26 ans et plus",
+          "valeur": "Le SMIC, et au moins 85 % du minimum conventionnel",
+          "source": "C. trav., art. L. 6325-9 et D. 6325-18",
+          "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000018522991",
+          "pct_smic": [
+            100
+          ],
+          "cle": "pro_26"
         },
         {
           "libelle": "Gratification de stage",

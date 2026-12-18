@@ -1313,6 +1313,101 @@
         "Art. 3.3 : présence continue « en y incluant les périodes pendant lesquelles le contrat a été seulement suspendu » ; pour l'indemnité de licenciement, seul le contrat en cours compte. Toutes les suspensions comptent. (Relu sur Légifrance le 27/11/2026.)",
         "Repris de l’outil de calcul d’indemnités de rupture (V4.10), qui applique cette règle à l’ancienneté de l’indemnité. Les absences non citées suivent le Code du travail."
       ]
+    },
+    {
+      "id": "rag",
+      "theme": "assiette_minima",
+      "effet": {
+        "debut": "2026-12-18",
+        "condition": "Article 6.4 non étendu : entreprises adhérentes d'une organisation signataire."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-18",
+      "source": [
+        {
+          "texte": "KALITEXT000005644275",
+          "titre_texte": "Texte de base : Convention collective nationale des entreprises du bureau et du numérique – Commerces et services du 15 décembre 1988.  Etendue par arrêté du 14 décembre 1989 JORF 30 décembre 1989.",
+          "article": "KALIARTI000005775055",
+          "num": "6.4"
+        }
+      ],
+      "parametres": {
+        "periode": "mensuelle",
+        "inclus": [
+          "Toutes les primes versées au salarié"
+        ],
+        "exclus": [
+          "Prime d'ancienneté"
+        ]
+      },
+      "champ": {
+        "adherents": [
+          "Organisations patronales signataires"
+        ]
+      }
+    },
+    {
+      "id": "contrats",
+      "theme": "contrats_particuliers",
+      "effet": {
+        "debut": "2026-12-18",
+        "condition": "Texte en vigueur relu le 18/12/2026 ; date d'effet non relevée."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-18",
+      "source": [
+        {
+          "texte": "KALITEXT000043955087",
+          "titre_texte": "Accord du 16 mars 2021 relatif au contrat de professionnalisation",
+          "article": "KALIARTI000043955091",
+          "num": "2"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "professionnalisation",
+            "libelle": "Contrat de professionnalisation : barème de branche (% du SMIC ou du minimum de l'emploi s'il est supérieur)",
+            "article": "Accord du 16 mars 2021, art. 2",
+            "baremes": [
+              {
+                "public": "Moins de 21 ans",
+                "taux": [
+                  60,
+                  70
+                ],
+                "base": "smic_ou_minimum",
+                "cle_legale": "pro_moins_21"
+              },
+              {
+                "public": "Moins de 21 ans, bac pro",
+                "taux": [
+                  65,
+                  75
+                ],
+                "base": "smic_ou_minimum"
+              },
+              {
+                "public": "21-25 ans",
+                "taux": [
+                  75,
+                  80
+                ],
+                "base": "smic_ou_minimum",
+                "cle_legale": "pro_21_25"
+              },
+              {
+                "public": "21-25 ans, bac pro",
+                "taux": [
+                  80,
+                  90
+                ],
+                "base": "smic_ou_minimum"
+              }
+            ]
+          }
+        ]
+      }
     }
   ],
   "sans_disposition": {

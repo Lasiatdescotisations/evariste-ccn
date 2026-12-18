@@ -764,6 +764,36 @@
           }
         ]
       }
+    },
+    {
+      "id": "rag",
+      "theme": "assiette_minima",
+      "effet": {
+        "debut": "2026-12-18",
+        "condition": "Texte en vigueur relu le 18/12/2026 ; date d'effet non relevée."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-18",
+      "source": [
+        {
+          "texte": "KALITEXT000041751952",
+          "titre_texte": "Texte de base : Convention collective nationale du personnel des agences générales d'assurances du 17 septembre 2019 (Avenant n° 22 du 17 septembre 2019) - Étendue par arrêté du 21 mai 2021 JORF 4 juin 2021",
+          "article": "KALIARTI000042161856",
+          "num": "31"
+        }
+      ],
+      "parametres": {
+        "periode": "annuelle",
+        "inclus": [
+          "Rémunération effective définie à l'article 31"
+        ],
+        "exclus": [
+          "Primes et gratifications exceptionnelles bénévoles",
+          "Heures supplémentaires et leurs majorations",
+          "Majorations légales liées à des circonstances particulières (jour férié…)"
+        ],
+        "formule": "Minimum annuel proratisé au nombre de mois travaillés."
+      }
     }
   ],
   "sans_disposition": {
