@@ -1,0 +1,809 @@
+{
+  "idcc": "1790",
+  "titre": "Convention collective nationale des espaces de loisirs, d'attractions et culturels du 5 janvier 1994",
+  "titre_court": "Espaces de loisirs, d'attractions et culturels",
+  "mots_cles": [
+    "parc d'attractions",
+    "parc de loisirs",
+    "parc à thème",
+    "zoo",
+    "parc animalier",
+    "aquarium",
+    "musée privé",
+    "SNELAC",
+    "bowling",
+    "karting",
+    "saisonnier"
+  ],
+  "kali": {
+    "cont": "KALICONT000005635453",
+    "piste": "2026-12-18"
+  },
+  "classifications": [
+    {
+      "id": "classif",
+      "libelle": "Niveaux I à VIII (coefficients 150 à 520)",
+      "niveaux": [
+        {
+          "id": "I.1",
+          "libelle": "Niveau I échelon 1 (coef. 150)",
+          "categorie": "employe",
+          "coefficient": 150,
+          "alias_dsn": [
+            "^\\s*150\\s*$"
+          ]
+        },
+        {
+          "id": "I.2",
+          "libelle": "Niveau I échelon 2 (coef. 154)",
+          "categorie": "employe",
+          "coefficient": 154,
+          "alias_dsn": [
+            "^\\s*154\\s*$"
+          ]
+        },
+        {
+          "id": "I.3",
+          "libelle": "Niveau I échelon 3 (coef. 158)",
+          "categorie": "employe",
+          "coefficient": 158,
+          "alias_dsn": [
+            "^\\s*158\\s*$"
+          ]
+        },
+        {
+          "id": "II.1",
+          "libelle": "Niveau II échelon 1 (coef. 175)",
+          "categorie": "employe",
+          "coefficient": 175,
+          "alias_dsn": [
+            "^\\s*175\\s*$"
+          ]
+        },
+        {
+          "id": "II.2",
+          "libelle": "Niveau II échelon 2 (coef. 181)",
+          "categorie": "employe",
+          "coefficient": 181,
+          "alias_dsn": [
+            "^\\s*181\\s*$"
+          ]
+        },
+        {
+          "id": "II.3",
+          "libelle": "Niveau II échelon 3 (coef. 187)",
+          "categorie": "employe",
+          "coefficient": 187,
+          "alias_dsn": [
+            "^\\s*187\\s*$"
+          ]
+        },
+        {
+          "id": "III.1",
+          "libelle": "Niveau III échelon 1 (coef. 200)",
+          "categorie": "technicien",
+          "coefficient": 200,
+          "alias_dsn": [
+            "^\\s*200\\s*$"
+          ]
+        },
+        {
+          "id": "III.2",
+          "libelle": "Niveau III échelon 2 (coef. 215)",
+          "categorie": "technicien",
+          "coefficient": 215,
+          "alias_dsn": [
+            "^\\s*215\\s*$"
+          ]
+        },
+        {
+          "id": "IV.1",
+          "libelle": "Niveau IV échelon 1 (coef. 220)",
+          "categorie": "agent_maitrise",
+          "coefficient": 220,
+          "alias_dsn": [
+            "^\\s*220\\s*$"
+          ]
+        },
+        {
+          "id": "IV.2",
+          "libelle": "Niveau IV échelon 2 (coef. 250)",
+          "categorie": "agent_maitrise",
+          "coefficient": 250,
+          "alias_dsn": [
+            "^\\s*250\\s*$"
+          ]
+        },
+        {
+          "id": "IV.3",
+          "libelle": "Niveau IV échelon 3 (coef. 280)",
+          "categorie": "agent_maitrise",
+          "coefficient": 280,
+          "alias_dsn": [
+            "^\\s*280\\s*$"
+          ]
+        },
+        {
+          "id": "IV.4",
+          "libelle": "Niveau IV échelon 4 (coef. 300)",
+          "categorie": "agent_maitrise",
+          "coefficient": 300,
+          "alias_dsn": []
+        },
+        {
+          "id": "V",
+          "libelle": "Niveau V (coef. 300)",
+          "categorie": "cadre",
+          "coefficient": 300,
+          "alias_dsn": []
+        },
+        {
+          "id": "VI",
+          "libelle": "Niveau VI (coef. 360)",
+          "categorie": "cadre",
+          "coefficient": 360,
+          "alias_dsn": [
+            "^\\s*360\\s*$"
+          ]
+        },
+        {
+          "id": "VII",
+          "libelle": "Niveau VII (coef. 430)",
+          "categorie": "cadre",
+          "coefficient": 430,
+          "alias_dsn": [
+            "^\\s*430\\s*$"
+          ]
+        },
+        {
+          "id": "VIII",
+          "libelle": "Niveau VIII (coef. 520)",
+          "categorie": "cadre",
+          "coefficient": 520,
+          "alias_dsn": [
+            "^\\s*520\\s*$"
+          ]
+        }
+      ]
+    }
+  ],
+  "regles": [
+    {
+      "id": "minima.2026",
+      "theme": "minima",
+      "effet": {
+        "debut": "2026-07-11",
+        "condition": "Avenant n° 76 étendu par arrêté du 6 juillet 2026 (JO du 10 juillet 2026) : toutes les entreprises à l'extension (adhérents : 1er avril 2026)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-18",
+      "source": [
+        {
+          "texte": "KALITEXT000054871990",
+          "titre_texte": "Avenant n° 76 du 13 mars 2026 relatif aux rémunérations minimales conventionnelles",
+          "article": "KALIARTI000054871994",
+          "num": "1er",
+          "extension": "2026-07-10"
+        }
+      ],
+      "parametres": {
+        "unite": "mensuel",
+        "base_horaire_mensuelle": 151.67,
+        "valeurs": [
+          {
+            "niveau": "I.1",
+            "montant": 1851.85
+          },
+          {
+            "niveau": "I.2",
+            "montant": 1870.9
+          },
+          {
+            "niveau": "I.3",
+            "montant": 1875.13
+          },
+          {
+            "niveau": "II.1",
+            "montant": 1882.13
+          },
+          {
+            "niveau": "II.2",
+            "montant": 1900.08
+          },
+          {
+            "niveau": "II.3",
+            "montant": 1915.91
+          },
+          {
+            "niveau": "III.1",
+            "montant": 1932.26
+          },
+          {
+            "niveau": "III.2",
+            "montant": 1963.85
+          },
+          {
+            "niveau": "IV.1",
+            "montant": 1979.64
+          },
+          {
+            "niveau": "IV.2",
+            "montant": 2210.9
+          },
+          {
+            "niveau": "IV.3",
+            "montant": 2471.61
+          },
+          {
+            "niveau": "IV.4",
+            "montant": 2579.03
+          },
+          {
+            "niveau": "V",
+            "montant": 2579.03
+          },
+          {
+            "niveau": "VI",
+            "montant": 3026.42
+          },
+          {
+            "niveau": "VII",
+            "montant": 3653.19
+          },
+          {
+            "niveau": "VIII",
+            "montant": 4406.15
+          }
+        ]
+      },
+      "notes": [
+        "Taux horaire = minimum mensuel / 151,67. Valeur du point suspendue.",
+        "Salariés au forfait jours (mensuel) : IV.3 2 595,19 € ; V 2 707,98 € ; VI 3 177,74 € ; VII 3 835,85 € ; VIII 4 626,45 €.",
+        "Cachet spectacle (filière spectacle) : de 112,93 € (II.1) à 264,36 € (VIII).",
+        "Niveaux I.1 à I.3 et II.1 sous le SMIC au 1er décembre 2026 (1 897,35 €) : le SMIC s'applique.",
+        "Coefficient 300 commun à IV.4 et V : pas de correspondance DSN par le seul coefficient."
+      ]
+    },
+    {
+      "id": "rag",
+      "theme": "assiette_minima",
+      "effet": {
+        "debut": "2026-07-11",
+        "condition": "Avenant n° 76 étendu par arrêté du 6 juillet 2026 (JO du 10 juillet 2026) : toutes les entreprises à l'extension (adhérents : 1er avril 2026)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-18",
+      "source": [
+        {
+          "texte": "KALITEXT000054871990",
+          "titre_texte": "Avenant n° 76 du 13 mars 2026 relatif aux rémunérations minimales conventionnelles",
+          "article": "KALIARTI000054871994",
+          "num": "1er",
+          "extension": "2026-07-10"
+        }
+      ],
+      "parametres": {
+        "periode": "annuelle",
+        "inclus": [
+          "Éléments bruts récurrents du salaire, y compris les éléments variables"
+        ],
+        "exclus": [
+          "Primes et libéralités aléatoires ou temporaires",
+          "Heures supplémentaires",
+          "Épargne salariale",
+          "Remboursements de frais"
+        ],
+        "formule": "Sur 12 mois entiers de travail effectif à temps plein (période fixée dans l'entreprise) : total des éléments récurrents ≥ 12 × minimum mensuel."
+      }
+    },
+    {
+      "id": "essai",
+      "theme": "periode_essai",
+      "effet": {
+        "debut": "1994-09-01",
+        "condition": "Convention étendue ; article dans sa version en vigueur."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-18",
+      "source": [
+        {
+          "texte": "KALITEXT000005660361",
+          "titre_texte": "Convention collective nationale des espaces de loisirs, d'attractions et culturels du 5 janvier 1994",
+          "article": "KALIARTI000005804007",
+          "num": "5"
+        }
+      ],
+      "parametres": {
+        "conclu_le": "1994-01-05",
+        "lignes": [
+          {
+            "categories": [
+              "ouvrier",
+              "employe"
+            ],
+            "duree": 1,
+            "unite": "mois",
+            "renouvellement": 1
+          },
+          {
+            "categories": [
+              "technicien",
+              "agent_maitrise"
+            ],
+            "duree": 2,
+            "unite": "mois",
+            "renouvellement": 2
+          },
+          {
+            "categories": [
+              "cadre"
+            ],
+            "duree": 3,
+            "unite": "mois",
+            "renouvellement": 3
+          }
+        ]
+      },
+      "notes": [
+        "Renouvelable une fois par accord des parties.",
+        "CDD : règle légale (1 jour par semaine, 2 semaines ou 1 mois au plus)."
+      ]
+    },
+    {
+      "id": "preavis",
+      "theme": "preavis",
+      "effet": {
+        "debut": "1994-09-01",
+        "condition": "Convention étendue ; article dans sa version en vigueur."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-18",
+      "source": [
+        {
+          "texte": "KALITEXT000005660361",
+          "titre_texte": "Convention collective nationale des espaces de loisirs, d'attractions et culturels du 5 janvier 1994",
+          "article": "KALIARTI000005804019",
+          "num": "1er"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "motif": "tous",
+            "categories": [
+              "ouvrier",
+              "employe"
+            ],
+            "duree": 1,
+            "unite": "mois"
+          },
+          {
+            "motif": "tous",
+            "categories": [
+              "technicien",
+              "agent_maitrise"
+            ],
+            "duree": 2,
+            "unite": "mois"
+          },
+          {
+            "motif": "tous",
+            "categories": [
+              "cadre"
+            ],
+            "duree": 3,
+            "unite": "mois"
+          },
+          {
+            "motif": "tous",
+            "categories": [
+              "ouvrier",
+              "employe"
+            ],
+            "anciennete_min_annees": 2,
+            "duree": 2,
+            "unite": "mois"
+          }
+        ]
+      },
+      "notes": [
+        "Agents de maîtrise rattachés aux techniciens (2 mois) : le texte ne cite que les techniciens.",
+        "2 heures par jour pour chercher un emploi, payées en cas de licenciement."
+      ]
+    },
+    {
+      "id": "maladie",
+      "theme": "maladie",
+      "effet": {
+        "debut": "1994-09-01",
+        "condition": "Convention étendue ; article dans sa version en vigueur."
+      },
+      "champ": {
+        "activite": "Personnel permanent"
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-18",
+      "source": [
+        {
+          "texte": "KALITEXT000005660361",
+          "titre_texte": "Convention collective nationale des espaces de loisirs, d'attractions et culturels du 5 janvier 1994",
+          "article": "KALIARTI000005804029",
+          "num": "1er"
+        }
+      ],
+      "parametres": {
+        "origine": "non_professionnelle",
+        "carence_jours": 7,
+        "anciennete_min_mois": 12,
+        "periode_reference_mois": 12,
+        "deduction_ij": "brutes",
+        "assiette": "net",
+        "base": "salaire net (prestations de sécurité sociale comprises)",
+        "salaire_reference": "salaire net",
+        "decompte": "12 mois glissants",
+        "paliers": [
+          {
+            "anciennete_min_annees": 1,
+            "periodes": [
+              {
+                "jours": 30,
+                "taux": 100
+              },
+              {
+                "jours": 60,
+                "taux": 75
+              }
+            ]
+          }
+        ]
+      },
+      "notes": [
+        "Indemnisation à partir du 8e jour.",
+        "Saisonniers : 18 mois (ou 330 jours, ou 2 574 heures) d'ancienneté et indemnisation à partir du 12e jour.",
+        "Pas de progression avec l'ancienneté : 90 jours au total."
+      ]
+    },
+    {
+      "id": "maladie.at",
+      "theme": "maladie",
+      "effet": {
+        "debut": "1994-09-01",
+        "condition": "Convention étendue ; article dans sa version en vigueur."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-18",
+      "source": [
+        {
+          "texte": "KALITEXT000005660361",
+          "titre_texte": "Convention collective nationale des espaces de loisirs, d'attractions et culturels du 5 janvier 1994",
+          "article": "KALIARTI000005804029",
+          "num": "1er"
+        }
+      ],
+      "parametres": {
+        "origine": "professionnelle",
+        "carence_jours": 0,
+        "anciennete_min_mois": 0,
+        "periode_reference_mois": 12,
+        "deduction_ij": "brutes",
+        "assiette": "net",
+        "base": "salaire net (prestations de sécurité sociale comprises)",
+        "paliers": [
+          {
+            "anciennete_min_annees": 0,
+            "periodes": [
+              {
+                "jours": 29,
+                "taux": 100
+              },
+              {
+                "jours": 61,
+                "taux": 75
+              }
+            ]
+          }
+        ]
+      },
+      "notes": [
+        "Sans condition d'ancienneté, dès le 1er jour, permanents et saisonniers."
+      ]
+    },
+    {
+      "id": "majorations",
+      "theme": "majorations",
+      "effet": {
+        "debut": "1994-09-01",
+        "condition": "Convention étendue ; article dans sa version en vigueur."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-18",
+      "source": [
+        {
+          "texte": "KALITEXT000005660361",
+          "titre_texte": "Convention collective nationale des espaces de loisirs, d'attractions et culturels du 5 janvier 1994",
+          "article": "KALIARTI000005804014",
+          "num": "2"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "heures_supplementaires",
+            "libelle": "8 premières heures supplémentaires de la semaine",
+            "taux": 25,
+            "unite": "pourcent"
+          },
+          {
+            "type": "heures_supplementaires",
+            "libelle": "Heures suivantes",
+            "taux": 50,
+            "unite": "pourcent"
+          },
+          {
+            "type": "heures_supplementaires",
+            "libelle": "Saisonniers, heures reportées en fin de saison : 8 premières heures",
+            "taux": 30,
+            "unite": "repos_pourcent"
+          },
+          {
+            "type": "heures_supplementaires",
+            "libelle": "Saisonniers, heures reportées en fin de saison : heures suivantes",
+            "taux": 60,
+            "unite": "repos_pourcent"
+          }
+        ]
+      },
+      "notes": [
+        "Contingent : 130 heures (permanents), 90 heures (saisonniers)."
+      ]
+    },
+    {
+      "id": "nuit",
+      "theme": "nuit",
+      "effet": {
+        "debut": "2004-08-12",
+        "condition": "Avenant n° 18 du 26 septembre 2003 étendu par arrêté du 30 juillet 2004 (JO du 11 août 2004)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-18",
+      "source": [
+        {
+          "texte": "KALITEXT000005660394",
+          "titre_texte": "Avenant n° 18 du 26 septembre 2003 relatif au travail de nuit",
+          "article": "KALIARTI000005804124",
+          "num": "2"
+        },
+        {
+          "texte": "KALITEXT000005660394",
+          "titre_texte": "Avenant n° 18 du 26 septembre 2003 relatif au travail de nuit",
+          "article": "KALIARTI000005804125",
+          "num": "3"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "plage",
+            "libelle": "Plage de nuit",
+            "valeur": "22 h - 7 h (autre plage possible à partir de 21 h)"
+          },
+          {
+            "type": "travailleur_nuit",
+            "libelle": "Travailleur de nuit",
+            "valeur": "3 h au moins 2 fois par semaine, ou 270 h sur 12 mois"
+          },
+          {
+            "type": "contrepartie_repos",
+            "libelle": "Repos",
+            "valeur": "25 minutes par semaine de 35 h de nuit, à prendre dans les 3 mois"
+          },
+          {
+            "type": "contrepartie_financiere",
+            "libelle": "Majoration",
+            "valeur": "+1 € brut par heure de nuit, si au moins 6 h la nuit travaillée"
+          },
+          {
+            "type": "duree_max",
+            "libelle": "Durées maximales",
+            "valeur": "8 h par nuit (10 h dans certains cas) ; 40 h en moyenne sur 10 semaines"
+          }
+        ]
+      }
+    },
+    {
+      "id": "conges",
+      "theme": "conges",
+      "effet": {
+        "debut": "1994-09-01",
+        "condition": "Convention étendue ; article dans sa version en vigueur."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-18",
+      "source": [
+        {
+          "texte": "KALITEXT000005660361",
+          "titre_texte": "Convention collective nationale des espaces de loisirs, d'attractions et culturels du 5 janvier 1994",
+          "article": "KALIARTI000005804022",
+          "num": "1er"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "fractionnement",
+            "libelle": "Fractionnement : jours pris hors de la période du 1er mai au 31 octobre",
+            "jours": 2,
+            "unite": "ouvrables",
+            "condition": "2 jours pour 6 jours et plus hors période, 1 jour de 3 à 5 jours (comme la loi)"
+          }
+        ]
+      },
+      "notes": [
+        "Reprend le régime légal ; pas de congé d'ancienneté."
+      ]
+    },
+    {
+      "id": "absences",
+      "theme": "absences",
+      "effet": {
+        "debut": "2015-03-01",
+        "debut_estime": true,
+        "condition": "Article modifié par l'avenant n° 40 du 29 septembre 2011, étendu."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-18",
+      "source": [
+        {
+          "texte": "KALITEXT000025168308",
+          "titre_texte": "Avenant n° 40 du 29 septembre 2011 (congés pour événements familiaux)",
+          "article": "KALIARTI000030418824",
+          "num": "1er"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "evenement": "mariage_pacs",
+            "libelle": "Mariage du salarié",
+            "jours": 5,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "naissance",
+            "libelle": "Naissance ou adoption",
+            "jours": 3,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "mariage_enfant",
+            "libelle": "Mariage d'un enfant",
+            "jours": 2,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_parent",
+            "libelle": "Décès du père ou de la mère",
+            "jours": 3,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_conjoint",
+            "libelle": "Décès du conjoint",
+            "jours": 4,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_enfant",
+            "libelle": "Décès d'un enfant",
+            "jours": 4,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_beau_parent",
+            "libelle": "Décès d'un beau-parent",
+            "jours": 1,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_frere_soeur",
+            "libelle": "Décès d'un frère ou d'une sœur",
+            "jours": 1,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_grand_parent",
+            "libelle": "Décès d'un grand-parent",
+            "jours": 1,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "autre",
+            "libelle": "Rentrée des classes (enfant de moins de 12 ans)",
+            "jours": 4,
+            "unite": "heures",
+            "condition": "Une demi-journée"
+          },
+          {
+            "evenement": "autre",
+            "libelle": "Présélection militaire",
+            "jours": 3,
+            "unite": "ouvrables",
+            "anciennete_min_mois": 3
+          },
+          {
+            "evenement": "enfant_malade",
+            "libelle": "Enfant malade de moins de 12 ans",
+            "jours": 2,
+            "unite": "ouvrables",
+            "anciennete_min_mois": 3,
+            "condition": "2 jours non consécutifs par an, payés, sur certificat"
+          }
+        ]
+      },
+      "notes": [
+        "Jours ouvrables.",
+        "Le minimum légal (L3142-4) est plus favorable pour le PACS, les décès d'un enfant, du conjoint, des beaux-parents, frères et sœurs, et le handicap d'un enfant : il s'applique.",
+        "Date d'effet de la version en vigueur non relevée."
+      ]
+    },
+    {
+      "id": "contrats",
+      "theme": "contrats_particuliers",
+      "effet": {
+        "debut": "1994-09-01",
+        "condition": "Convention étendue ; article dans sa version en vigueur."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-18",
+      "source": [
+        {
+          "texte": "KALITEXT000005660361",
+          "titre_texte": "Convention collective nationale des espaces de loisirs, d'attractions et culturels du 5 janvier 1994",
+          "article": "KALIARTI000005804004",
+          "num": "2"
+        },
+        {
+          "texte": "KALITEXT000005660361",
+          "titre_texte": "Convention collective nationale des espaces de loisirs, d'attractions et culturels du 5 janvier 1994",
+          "article": "KALIARTI000005804005",
+          "num": "3"
+        },
+        {
+          "texte": "KALITEXT000005660361",
+          "titre_texte": "Convention collective nationale des espaces de loisirs, d'attractions et culturels du 5 janvier 1994",
+          "article": "KALIARTI000005804006",
+          "num": "4"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "cdd_usage",
+            "libelle": "CDD d'usage pour les afflux temporaires que le personnel permanent ou saisonnier ne couvre pas",
+            "article": "2"
+          },
+          {
+            "type": "saisonnier",
+            "libelle": "Saison de 8 mois au plus ; proposition de reconduction dans les 90 jours suivant la fin de saison",
+            "article": "3 et 4"
+          },
+          {
+            "type": "saisonnier",
+            "libelle": "Indemnité de fin de contrat saisonnier : 6 % des salaires bruts de la dernière saison",
+            "article": "4",
+            "texte": "Due après la 4e saison consécutive si l'employeur ne propose pas de contrat pour la saison suivante (sauf rupture du fait du salarié ou manquement motivé)."
+          }
+        ]
+      },
+      "notes": [
+        "Pas de barème conventionnel pour l'apprentissage ou la professionnalisation : barèmes légaux."
+      ]
+    }
+  ],
+  "sans_disposition": {
+    "anciennete": "Pas de prime d'ancienneté conventionnelle (texte relu).",
+    "primes": "Pas de 13e mois ni de prime conventionnelle.",
+    "feries": "Pas de clause sur les jours fériés : code du travail.",
+    "avantages": "Pas d'avantage en nature conventionnel relevé."
+  }
+}

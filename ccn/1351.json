@@ -1,0 +1,1438 @@
+{
+  "idcc": "1351",
+  "titre": "Convention collective nationale des entreprises de prévention et de sécurité du 15 février 1985",
+  "titre_court": "Prévention et sécurité",
+  "mots_cles": [
+    "sécurité privée",
+    "agent de sécurité",
+    "gardiennage",
+    "surveillance",
+    "SSIAP",
+    "cynophile",
+    "sûreté aéroportuaire",
+    "télésurveillance",
+    "vigile",
+    "APS"
+  ],
+  "kali": {
+    "cont": "KALICONT000005635405",
+    "piste": "2026-12-18"
+  },
+  "classifications": [
+    {
+      "id": "classif",
+      "libelle": "Agents d'exploitation, employés, techniciens (coef. 120-250), agents de maîtrise (150-275), cadres (300-800)",
+      "niveaux": [
+        {
+          "id": "AG.N2E2",
+          "libelle": "Agent d'exploitation, employé, technicien : Niveau 2 échelon 2 (coef. 120)",
+          "categorie": "employe",
+          "coefficient": 120,
+          "alias_dsn": [
+            "^\\s*120\\s*$"
+          ]
+        },
+        {
+          "id": "AG.N3E1",
+          "libelle": "Agent d'exploitation, employé, technicien : Niveau 3 échelon 1 (coef. 130)",
+          "categorie": "employe",
+          "coefficient": 130,
+          "alias_dsn": [
+            "^\\s*130\\s*$"
+          ]
+        },
+        {
+          "id": "AG.N3E2",
+          "libelle": "Agent d'exploitation, employé, technicien : Niveau 3 échelon 2 (coef. 140)",
+          "categorie": "employe",
+          "coefficient": 140,
+          "alias_dsn": [
+            "^\\s*140\\s*$"
+          ]
+        },
+        {
+          "id": "AG.N3E3",
+          "libelle": "Agent d'exploitation, employé, technicien : Niveau 3 échelon 3 (coef. 150)",
+          "categorie": "employe",
+          "coefficient": 150,
+          "alias_dsn": [
+            "^\\s*150\\s*$"
+          ]
+        },
+        {
+          "id": "AG.N4E1",
+          "libelle": "Agent d'exploitation, employé, technicien : Niveau 4 échelon 1 (coef. 160)",
+          "categorie": "employe",
+          "coefficient": 160,
+          "alias_dsn": [
+            "^\\s*160\\s*$"
+          ]
+        },
+        {
+          "id": "AG.N4E2",
+          "libelle": "Agent d'exploitation, employé, technicien : Niveau 4 échelon 2 (coef. 175)",
+          "categorie": "employe",
+          "coefficient": 175,
+          "alias_dsn": [
+            "^\\s*175\\s*$"
+          ]
+        },
+        {
+          "id": "AG.N4E3",
+          "libelle": "Agent d'exploitation, employé, technicien : Niveau 4 échelon 3 (coef. 190)",
+          "categorie": "employe",
+          "coefficient": 190,
+          "alias_dsn": [
+            "^\\s*190\\s*$"
+          ]
+        },
+        {
+          "id": "AG.N5E1",
+          "libelle": "Agent d'exploitation, employé, technicien : Niveau 5 échelon 1 (coef. 210)",
+          "categorie": "employe",
+          "coefficient": 210,
+          "alias_dsn": [
+            "^\\s*210\\s*$"
+          ]
+        },
+        {
+          "id": "AG.N5E2",
+          "libelle": "Agent d'exploitation, employé, technicien : Niveau 5 échelon 2 (coef. 230)",
+          "categorie": "employe",
+          "coefficient": 230,
+          "alias_dsn": [
+            "^\\s*230\\s*$"
+          ]
+        },
+        {
+          "id": "AG.N5E3",
+          "libelle": "Agent d'exploitation, employé, technicien : Niveau 5 échelon 3 (coef. 250)",
+          "categorie": "employe",
+          "coefficient": 250,
+          "alias_dsn": [
+            "^\\s*250\\s*$"
+          ]
+        },
+        {
+          "id": "AM.N1E1",
+          "libelle": "Agent de maîtrise : Niveau 1 échelon 1 (coef. 150)",
+          "categorie": "agent_maitrise",
+          "coefficient": 150,
+          "alias_dsn": []
+        },
+        {
+          "id": "AM.N1E2",
+          "libelle": "Agent de maîtrise : Niveau 1 échelon 2 (coef. 160)",
+          "categorie": "agent_maitrise",
+          "coefficient": 160,
+          "alias_dsn": []
+        },
+        {
+          "id": "AM.N1E3",
+          "libelle": "Agent de maîtrise : Niveau 1 échelon 3 (coef. 170)",
+          "categorie": "agent_maitrise",
+          "coefficient": 170,
+          "alias_dsn": []
+        },
+        {
+          "id": "AM.N2E1",
+          "libelle": "Agent de maîtrise : Niveau 2 échelon 1 (coef. 185)",
+          "categorie": "agent_maitrise",
+          "coefficient": 185,
+          "alias_dsn": []
+        },
+        {
+          "id": "AM.N2E2",
+          "libelle": "Agent de maîtrise : Niveau 2 échelon 2 (coef. 200)",
+          "categorie": "agent_maitrise",
+          "coefficient": 200,
+          "alias_dsn": []
+        },
+        {
+          "id": "AM.N2E3",
+          "libelle": "Agent de maîtrise : Niveau 2 échelon 3 (coef. 215)",
+          "categorie": "agent_maitrise",
+          "coefficient": 215,
+          "alias_dsn": []
+        },
+        {
+          "id": "AM.N3E1",
+          "libelle": "Agent de maîtrise : Niveau 3 échelon 1 (coef. 235)",
+          "categorie": "agent_maitrise",
+          "coefficient": 235,
+          "alias_dsn": []
+        },
+        {
+          "id": "AM.N3E2",
+          "libelle": "Agent de maîtrise : Niveau 3 échelon 2 (coef. 255)",
+          "categorie": "agent_maitrise",
+          "coefficient": 255,
+          "alias_dsn": []
+        },
+        {
+          "id": "AM.N3E3",
+          "libelle": "Agent de maîtrise : Niveau 3 échelon 3 (coef. 275)",
+          "categorie": "agent_maitrise",
+          "coefficient": 275,
+          "alias_dsn": []
+        },
+        {
+          "id": "C.PI",
+          "libelle": "Ingénieur et cadre : Position I (coef. 300)",
+          "categorie": "cadre",
+          "coefficient": 300,
+          "alias_dsn": [
+            "^\\s*300\\s*$"
+          ]
+        },
+        {
+          "id": "C.PIIA",
+          "libelle": "Ingénieur et cadre : Position II-A (coef. 400)",
+          "categorie": "cadre",
+          "coefficient": 400,
+          "alias_dsn": [
+            "^\\s*400\\s*$"
+          ]
+        },
+        {
+          "id": "C.PIIB",
+          "libelle": "Ingénieur et cadre : Position II-B (coef. 470)",
+          "categorie": "cadre",
+          "coefficient": 470,
+          "alias_dsn": [
+            "^\\s*470\\s*$"
+          ]
+        },
+        {
+          "id": "C.PIIIA",
+          "libelle": "Ingénieur et cadre : Position III-A (coef. 530)",
+          "categorie": "cadre",
+          "coefficient": 530,
+          "alias_dsn": [
+            "^\\s*530\\s*$"
+          ]
+        },
+        {
+          "id": "C.PIIIB",
+          "libelle": "Ingénieur et cadre : Position III-B (coef. 620)",
+          "categorie": "cadre",
+          "coefficient": 620,
+          "alias_dsn": [
+            "^\\s*620\\s*$"
+          ]
+        },
+        {
+          "id": "C.PIIIC",
+          "libelle": "Ingénieur et cadre : Position III-C (coef. 800)",
+          "categorie": "cadre",
+          "coefficient": 800,
+          "alias_dsn": [
+            "^\\s*800\\s*$"
+          ]
+        }
+      ]
+    }
+  ],
+  "regles": [
+    {
+      "id": "minima.2026",
+      "theme": "minima",
+      "effet": {
+        "debut": "2026-01-01",
+        "condition": "Accord triennal du 25 septembre 2023 étendu par arrêté du 20 décembre 2023 (JO du 22 décembre 2023) : palier du 1er janvier 2026 (+2,8 %), toutes les entreprises."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-18",
+      "source": [
+        {
+          "texte": "KALITEXT000049067287",
+          "titre_texte": "Accord collectif triennal du 25 septembre 2023 relatif aux revalorisations salariales pour 2024, 2025 et 2026",
+          "article": "KALIARTI000049067305",
+          "num": "Annexe (grille 2026)",
+          "extension": "2023-12-22"
+        }
+      ],
+      "parametres": {
+        "unite": "mensuel",
+        "base_horaire_mensuelle": 151.67,
+        "valeurs": [
+          {
+            "niveau": "AG.N2E2",
+            "montant": 1883.85
+          },
+          {
+            "niveau": "AG.N3E1",
+            "montant": 1908.54
+          },
+          {
+            "niveau": "AG.N3E2",
+            "montant": 1965.78
+          },
+          {
+            "niveau": "AG.N3E3",
+            "montant": 2039.33
+          },
+          {
+            "niveau": "AG.N4E1",
+            "montant": 2152.09
+          },
+          {
+            "niveau": "AG.N4E2",
+            "montant": 2327.04
+          },
+          {
+            "niveau": "AG.N4E3",
+            "montant": 2502.06
+          },
+          {
+            "niveau": "AG.N5E1",
+            "montant": 2735.99
+          },
+          {
+            "niveau": "AG.N5E2",
+            "montant": 2969.36
+          },
+          {
+            "niveau": "AG.N5E3",
+            "montant": 3202.76
+          },
+          {
+            "niveau": "AM.N1E1",
+            "montant": 2234.3
+          },
+          {
+            "niveau": "AM.N1E2",
+            "montant": 2357.77
+          },
+          {
+            "niveau": "AM.N1E3",
+            "montant": 2480.93
+          },
+          {
+            "niveau": "AM.N2E1",
+            "montant": 2666.29
+          },
+          {
+            "niveau": "AM.N2E2",
+            "montant": 2851.2
+          },
+          {
+            "niveau": "AM.N2E3",
+            "montant": 3036.16
+          },
+          {
+            "niveau": "AM.N3E1",
+            "montant": 3282.88
+          },
+          {
+            "niveau": "AM.N3E2",
+            "montant": 3529.58
+          },
+          {
+            "niveau": "AM.N3E3",
+            "montant": 3776.29
+          },
+          {
+            "niveau": "C.PI",
+            "montant": 2968.47
+          },
+          {
+            "niveau": "C.PIIA",
+            "montant": 3756.63
+          },
+          {
+            "niveau": "C.PIIB",
+            "montant": 4307.92
+          },
+          {
+            "niveau": "C.PIIIA",
+            "montant": 4780.86
+          },
+          {
+            "niveau": "C.PIIIB",
+            "montant": 5489.93
+          },
+          {
+            "niveau": "C.PIIIC",
+            "montant": 6908.48
+          }
+        ]
+      },
+      "notes": [
+        "Agents de maîtrise et agents d'exploitation partagent les coefficients 150 et 160 avec des montants différents : le code DSN des agents de maîtrise n'est pas déduit du seul coefficient.",
+        "Coefficient 120 (1 883,85 €) sous le SMIC au 1er décembre 2026 (1 897,35 €) : le SMIC s'applique.",
+        "Sûreté aérienne et aéroportuaire (annexe VIII) : dispositions particulières non modélisées (panier 6,87 € au 1er janvier 2026).",
+        "L'accord triennal couvre 2024 à 2026 : aucun accord salaires 2027 dans KALI au 18/12/2026."
+      ]
+    },
+    {
+      "id": "anciennete",
+      "theme": "anciennete",
+      "effet": {
+        "debut": "1985-07-31",
+        "condition": "Convention étendue par arrêté du 25 juillet 1985 ; article dans sa version en vigueur."
+      },
+      "champ": {
+        "categories": [
+          "employe",
+          "agent_maitrise"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-18",
+      "source": [
+        {
+          "texte": "KALITEXT000005680914",
+          "titre_texte": "Convention collective nationale des entreprises de prévention et de sécurité du 15 février 1985",
+          "article": "KALIARTI000005853757",
+          "num": "9.03"
+        }
+      ],
+      "parametres": {
+        "base": "minimum_conventionnel",
+        "paliers": [
+          {
+            "annees": 4,
+            "taux": 2
+          },
+          {
+            "annees": 7,
+            "taux": 5
+          },
+          {
+            "annees": 10,
+            "taux": 8
+          },
+          {
+            "annees": 12,
+            "taux": 10
+          },
+          {
+            "annees": 15,
+            "taux": 12
+          }
+        ],
+        "incluse_dans_minimum": false,
+        "annees_min": 4,
+        "annees_max": 15,
+        "formule": "2 % après 4 ans, 5 % après 7 ans, 8 % après 10 ans, 10 % après 12 ans, 12 % après 15 ans d'ancienneté dans l'entreprise, sur le salaire minimal conventionnel de la qualification ; s'ajoute au salaire réel."
+      },
+      "notes": [
+        "Nouveau taux le mois suivant la date anniversaire d'entrée.",
+        "Cadres : pas de prime d'ancienneté."
+      ]
+    },
+    {
+      "id": "rag",
+      "theme": "assiette_minima",
+      "effet": {
+        "debut": "1985-07-31",
+        "condition": "Convention étendue par arrêté du 25 juillet 1985 ; article dans sa version en vigueur."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-18",
+      "source": [
+        {
+          "texte": "KALITEXT000005680914",
+          "titre_texte": "Convention collective nationale des entreprises de prévention et de sécurité du 15 février 1985",
+          "article": "KALIARTI000005853757",
+          "num": "9.02 et 9.03"
+        }
+      ],
+      "parametres": {
+        "periode": "mensuelle",
+        "exclus": [
+          "Prime d'ancienneté (s'ajoute au salaire réel)",
+          "Compléments salariaux des postes d'emploi (s'ajoutent aux minima)",
+          "Indemnités de panier, de chien et d'entretien des tenues (frais)"
+        ],
+        "formule": "Salaire de base ≥ minimum du coefficient ; compléments de poste et prime d'ancienneté en plus."
+      },
+      "notes": [
+        "Pas de liste complète des éléments inclus : règle par défaut pour le reste."
+      ]
+    },
+    {
+      "id": "essai",
+      "theme": "periode_essai",
+      "effet": {
+        "debut": "2010-01-01",
+        "debut_estime": true,
+        "condition": "Annexes IV, V et VI modifiées par l'accord du 16 juillet 2009, étendu."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-18",
+      "source": [
+        {
+          "texte": "KALITEXT000005680928",
+          "titre_texte": "Annexe IV : Agents d'exploitation, employés administratifs et techniciens",
+          "article": "KALIARTI000021994240",
+          "num": "2"
+        },
+        {
+          "texte": "KALITEXT000005680930",
+          "titre_texte": "Annexe V : Agents de maîtrise",
+          "article": "KALIARTI000021994243",
+          "num": "2"
+        },
+        {
+          "texte": "KALITEXT000005680932",
+          "titre_texte": "Annexe VI : Cadres",
+          "article": "KALIARTI000021994246",
+          "num": "3"
+        }
+      ],
+      "parametres": {
+        "conclu_le": "2009-07-16",
+        "lignes": [
+          {
+            "categories": [
+              "employe",
+              "technicien"
+            ],
+            "duree": 2,
+            "unite": "mois",
+            "renouvellement": 1
+          },
+          {
+            "categories": [
+              "agent_maitrise"
+            ],
+            "duree": 3,
+            "unite": "mois",
+            "renouvellement": 3
+          },
+          {
+            "categories": [
+              "cadre"
+            ],
+            "duree": 4,
+            "unite": "mois",
+            "renouvellement": 4
+          }
+        ]
+      },
+      "notes": [
+        "Prolongée des absences et du temps de formation à l'aptitude professionnelle (1 mois au plus).",
+        "Renouvellement prévu au contrat ; prévenance 3, 7 ou 14 jours calendaires."
+      ]
+    },
+    {
+      "id": "preavis",
+      "theme": "preavis",
+      "effet": {
+        "debut": "2010-01-01",
+        "debut_estime": true,
+        "condition": "Annexes IV, V et VI modifiées par l'accord du 16 juillet 2009, étendu."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-18",
+      "source": [
+        {
+          "texte": "KALITEXT000005680928",
+          "titre_texte": "Annexe IV : Agents d'exploitation, employés administratifs et techniciens",
+          "article": "KALIARTI000021994249",
+          "num": "9"
+        },
+        {
+          "texte": "KALITEXT000005680930",
+          "titre_texte": "Annexe V : Agents de maîtrise",
+          "article": "KALIARTI000021994252",
+          "num": "8"
+        },
+        {
+          "texte": "KALITEXT000005680932",
+          "titre_texte": "Annexe VI : Cadres",
+          "article": "KALIARTI000021994255",
+          "num": "9"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "motif": "tous",
+            "niveaux": [
+              "AG.N2E2",
+              "AG.N3E1",
+              "AG.N3E2",
+              "AG.N3E3",
+              "AG.N4E1",
+              "AG.N4E2",
+              "AG.N4E3",
+              "AG.N5E1",
+              "AG.N5E2",
+              "AG.N5E3"
+            ],
+            "duree": 7,
+            "unite": "jours",
+            "condition": "Agents : de 2 à 6 mois (14 jours pour les niveaux IV et V)"
+          },
+          {
+            "motif": "tous",
+            "niveaux": [
+              "AG.N2E2",
+              "AG.N3E1",
+              "AG.N3E2",
+              "AG.N3E3",
+              "AG.N4E1",
+              "AG.N4E2",
+              "AG.N4E3",
+              "AG.N5E1",
+              "AG.N5E2",
+              "AG.N5E3"
+            ],
+            "anciennete_min_annees": 0.5,
+            "duree": 1,
+            "unite": "mois"
+          },
+          {
+            "motif": "demission",
+            "niveaux": [
+              "AG.N2E2",
+              "AG.N3E1",
+              "AG.N3E2",
+              "AG.N3E3"
+            ],
+            "anciennete_min_annees": 2,
+            "duree": 1,
+            "unite": "mois"
+          },
+          {
+            "motif": "licenciement",
+            "niveaux": [
+              "AG.N2E2",
+              "AG.N3E1",
+              "AG.N3E2",
+              "AG.N3E3"
+            ],
+            "anciennete_min_annees": 2,
+            "duree": 2,
+            "unite": "mois"
+          },
+          {
+            "motif": "tous",
+            "niveaux": [
+              "AG.N4E1",
+              "AG.N4E2",
+              "AG.N4E3",
+              "AG.N5E1",
+              "AG.N5E2",
+              "AG.N5E3"
+            ],
+            "anciennete_min_annees": 2,
+            "duree": 2,
+            "unite": "mois"
+          },
+          {
+            "motif": "tous",
+            "categories": [
+              "agent_maitrise"
+            ],
+            "duree": 2,
+            "unite": "semaines",
+            "condition": "De 3 à 6 mois"
+          },
+          {
+            "motif": "tous",
+            "categories": [
+              "agent_maitrise"
+            ],
+            "anciennete_min_annees": 0.5,
+            "duree": 2,
+            "unite": "mois"
+          },
+          {
+            "motif": "tous",
+            "categories": [
+              "agent_maitrise"
+            ],
+            "anciennete_min_annees": 2,
+            "duree": 3,
+            "unite": "mois"
+          },
+          {
+            "motif": "tous",
+            "categories": [
+              "cadre"
+            ],
+            "duree": 1,
+            "unite": "mois",
+            "condition": "De 3 à 6 mois"
+          },
+          {
+            "motif": "tous",
+            "categories": [
+              "cadre"
+            ],
+            "anciennete_min_annees": 0.5,
+            "duree": 2,
+            "unite": "mois"
+          },
+          {
+            "motif": "tous",
+            "categories": [
+              "cadre"
+            ],
+            "anciennete_min_annees": 1,
+            "duree": 3,
+            "unite": "mois"
+          }
+        ]
+      },
+      "notes": [
+        "Agents : 1 jour ouvré de 15 jours à 1 mois, 2 jours ouvrés de 1 à 2 mois.",
+        "Agents de maîtrise : le tableau distingue encore « niveaux I à III » (1 mois de 6 mois à 2 ans ; au-delà 1 mois en démission, 2 mois en licenciement) et « niveaux IV et V » (retenus ici) : correspondance avec les niveaux actuels à confirmer."
+      ]
+    },
+    {
+      "id": "maladie.ag",
+      "theme": "maladie",
+      "effet": {
+        "debut": "1985-07-31",
+        "condition": "Convention étendue par arrêté du 25 juillet 1985 ; article dans sa version en vigueur."
+      },
+      "champ": {
+        "categories": [
+          "employe",
+          "technicien"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-18",
+      "source": [
+        {
+          "texte": "KALITEXT000005680928",
+          "titre_texte": "Annexe IV : Agents d'exploitation, employés administratifs et techniciens",
+          "article": "KALIARTI000005853820",
+          "num": "8"
+        }
+      ],
+      "parametres": {
+        "origine": "toutes",
+        "carence_jours": 10,
+        "anciennete_min_mois": 36,
+        "periode_reference_mois": 12,
+        "deduction_ij": "brutes",
+        "assiette": "brut",
+        "base": "salaire qu'il aurait perçu, hors primes et remboursements de frais",
+        "decompte": "cycle de 12 mois consécutifs",
+        "paliers": [
+          {
+            "anciennete_min_annees": 3,
+            "periodes": [
+              {
+                "jours": 30,
+                "taux": 90
+              },
+              {
+                "jours": 30,
+                "taux": 70
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 8,
+            "periodes": [
+              {
+                "jours": 45,
+                "taux": 90
+              },
+              {
+                "jours": 45,
+                "taux": 70
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 13,
+            "periodes": [
+              {
+                "jours": 60,
+                "taux": 90
+              },
+              {
+                "jours": 45,
+                "taux": 70
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 18,
+            "periodes": [
+              {
+                "jours": 60,
+                "taux": 90
+              },
+              {
+                "jours": 75,
+                "taux": 70
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 23,
+            "periodes": [
+              {
+                "jours": 75,
+                "taux": 90
+              },
+              {
+                "jours": 75,
+                "taux": 70
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 28,
+            "periodes": [
+              {
+                "jours": 90,
+                "taux": 90
+              },
+              {
+                "jours": 90,
+                "taux": 70
+              }
+            ]
+          }
+        ]
+      },
+      "notes": [
+        "Carence de 10 jours en maladie, aucune en accident. Le maintien légal (1 an d'ancienneté, carence 7 jours, 90 % puis 66,66 %) est plus favorable avant 3 ans et sur la carence : il s'applique.",
+        "« Plus de 3 ans » : seuil lu comme 3 ans révolus."
+      ]
+    },
+    {
+      "id": "maladie.am",
+      "theme": "maladie",
+      "effet": {
+        "debut": "1985-07-31",
+        "condition": "Convention étendue par arrêté du 25 juillet 1985 ; article dans sa version en vigueur."
+      },
+      "champ": {
+        "categories": [
+          "agent_maitrise"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-18",
+      "source": [
+        {
+          "texte": "KALITEXT000005680930",
+          "titre_texte": "Annexe V : Agents de maîtrise",
+          "article": "KALIARTI000005853831",
+          "num": "7"
+        }
+      ],
+      "parametres": {
+        "origine": "toutes",
+        "carence_jours": 3,
+        "anciennete_min_mois": 24,
+        "periode_reference_mois": 12,
+        "deduction_ij": "brutes",
+        "assiette": "brut",
+        "base": "salaire qu'il aurait perçu, hors primes et remboursements de frais",
+        "decompte": "cycle de 12 mois consécutifs",
+        "paliers": [
+          {
+            "anciennete_min_annees": 2,
+            "periodes": [
+              {
+                "jours": 30,
+                "taux": 90
+              },
+              {
+                "jours": 30,
+                "taux": 75
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 8,
+            "periodes": [
+              {
+                "jours": 45,
+                "taux": 90
+              },
+              {
+                "jours": 45,
+                "taux": 75
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 13,
+            "periodes": [
+              {
+                "jours": 60,
+                "taux": 90
+              },
+              {
+                "jours": 60,
+                "taux": 75
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 18,
+            "periodes": [
+              {
+                "jours": 75,
+                "taux": 90
+              },
+              {
+                "jours": 75,
+                "taux": 75
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 23,
+            "periodes": [
+              {
+                "jours": 90,
+                "taux": 90
+              },
+              {
+                "jours": 90,
+                "taux": 75
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 28,
+            "periodes": [
+              {
+                "jours": 105,
+                "taux": 90
+              },
+              {
+                "jours": 105,
+                "taux": 75
+              }
+            ]
+          }
+        ]
+      },
+      "notes": [
+        "Carence de 3 jours en maladie, aucune en accident.",
+        "Entre 1 et 2 ans d'ancienneté : maintien légal."
+      ]
+    },
+    {
+      "id": "maladie.cadres",
+      "theme": "maladie",
+      "effet": {
+        "debut": "1985-07-31",
+        "condition": "Convention étendue par arrêté du 25 juillet 1985 ; article dans sa version en vigueur."
+      },
+      "champ": {
+        "categories": [
+          "cadre"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-18",
+      "source": [
+        {
+          "texte": "KALITEXT000005680932",
+          "titre_texte": "Annexe VI : Cadres",
+          "article": "KALIARTI000005853842",
+          "num": "8"
+        }
+      ],
+      "parametres": {
+        "origine": "toutes",
+        "carence_jours": 0,
+        "anciennete_min_mois": 12,
+        "periode_reference_mois": 12,
+        "deduction_ij": "brutes",
+        "assiette": "brut",
+        "base": "appointements qu'il aurait perçus, hors remboursements de frais",
+        "decompte": "cycle de 12 mois consécutifs",
+        "paliers": [
+          {
+            "anciennete_min_annees": 1,
+            "periodes": [
+              {
+                "jours": 30,
+                "taux": 100
+              },
+              {
+                "jours": 45,
+                "taux": 75
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 5,
+            "periodes": [
+              {
+                "jours": 45,
+                "taux": 100
+              },
+              {
+                "jours": 60,
+                "taux": 75
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 10,
+            "periodes": [
+              {
+                "jours": 60,
+                "taux": 100
+              },
+              {
+                "jours": 90,
+                "taux": 75
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 15,
+            "periodes": [
+              {
+                "jours": 90,
+                "taux": 100
+              },
+              {
+                "jours": 120,
+                "taux": 75
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 20,
+            "periodes": [
+              {
+                "jours": 120,
+                "taux": 100
+              },
+              {
+                "jours": 150,
+                "taux": 75
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "majorations",
+      "theme": "majorations",
+      "effet": {
+        "debut": "2004-07-01",
+        "condition": "Accords étendus du 25 septembre 2001 (nuit) et du 29 octobre 2003 (dimanche) ; article 9.05 (fériés)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-18",
+      "source": [
+        {
+          "texte": "KALITEXT000005680940",
+          "titre_texte": "Avenant du 25 septembre 2001 relatif au travail de nuit",
+          "article": "KALIARTI000005853871",
+          "num": "1er"
+        },
+        {
+          "texte": "KALITEXT000005680974",
+          "titre_texte": "Accord du 29 octobre 2003 relatif aux modalités de rémunération du travail du dimanche",
+          "article": "KALIARTI000005853996",
+          "num": "1er"
+        },
+        {
+          "texte": "KALITEXT000005680914",
+          "titre_texte": "Convention collective nationale des entreprises de prévention et de sécurité du 15 février 1985",
+          "article": "KALIARTI000005853757",
+          "num": "9.05"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "nuit",
+            "libelle": "Heures entre 21 h et 6 h (sur le taux horaire minimum conventionnel)",
+            "de_heure": 21,
+            "a_heure": 6,
+            "taux": 10,
+            "unite": "pourcent"
+          },
+          {
+            "type": "dimanche",
+            "libelle": "Heures du dimanche (0 h - 24 h), sur le taux horaire minimum conventionnel",
+            "taux": 10,
+            "unite": "pourcent"
+          },
+          {
+            "type": "jour_ferie",
+            "libelle": "Férié travaillé : indemnité égale au salaire du jour (ou repos équivalent dans le mois)",
+            "taux": 100,
+            "unite": "pourcent"
+          }
+        ]
+      },
+      "notes": [
+        "Majorations de nuit et de dimanche calculées sur le minimum conventionnel, non cumulées dans l'assiette l'une de l'autre.",
+        "Heures supplémentaires : régime légal."
+      ]
+    },
+    {
+      "id": "nuit",
+      "theme": "nuit",
+      "effet": {
+        "debut": "2002-06-01",
+        "condition": "Avenant du 25 septembre 2001 étendu par arrêté du 3 mai 2002 (JO du 31 mai 2002)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-18",
+      "source": [
+        {
+          "texte": "KALITEXT000005680940",
+          "titre_texte": "Avenant du 25 septembre 2001 relatif au travail de nuit",
+          "article": "KALIARTI000005853871",
+          "num": "1er"
+        },
+        {
+          "texte": "KALITEXT000005680940",
+          "titre_texte": "Avenant du 25 septembre 2001 relatif au travail de nuit",
+          "article": "KALIARTI000005853872",
+          "num": "2"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "plage",
+            "libelle": "Plage de nuit",
+            "valeur": "21 h - 6 h"
+          },
+          {
+            "type": "contrepartie_financiere",
+            "libelle": "Majoration",
+            "valeur": "+10 % du taux horaire minimum conventionnel"
+          },
+          {
+            "type": "contrepartie_repos",
+            "libelle": "Repos compensateur dès la 1re heure de nuit",
+            "valeur": "1 % par heure de nuit, mention distincte sur le bulletin"
+          },
+          {
+            "type": "duree_max",
+            "libelle": "Vacations jusqu'à 12 heures ; 44 heures en moyenne sur 12 semaines",
+            "valeur": "12 h / 44 h"
+          }
+        ]
+      }
+    },
+    {
+      "id": "feries",
+      "theme": "feries",
+      "effet": {
+        "debut": "1985-07-31",
+        "condition": "Convention étendue par arrêté du 25 juillet 1985 ; article dans sa version en vigueur."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-18",
+      "source": [
+        {
+          "texte": "KALITEXT000005680914",
+          "titre_texte": "Convention collective nationale des entreprises de prévention et de sécurité du 15 février 1985",
+          "article": "KALIARTI000005853757",
+          "num": "9.05"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "chomes",
+            "libelle": "Férié chômé sans perte de salaire, quelle que soit l'ancienneté",
+            "valeur": "Si présent la veille et le lendemain"
+          },
+          {
+            "type": "travaille",
+            "libelle": "Férié travaillé",
+            "valeur": "Salaire du jour + indemnité égale (ou repos équivalent pris dans le mois)"
+          }
+        ]
+      }
+    },
+    {
+      "id": "conges",
+      "theme": "conges",
+      "effet": {
+        "debut": "1985-07-31",
+        "condition": "Convention étendue par arrêté du 25 juillet 1985 ; article dans sa version en vigueur."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-18",
+      "source": [
+        {
+          "texte": "KALITEXT000005680930",
+          "titre_texte": "Annexe V : Agents de maîtrise",
+          "article": "KALIARTI000005853830",
+          "num": "6"
+        },
+        {
+          "texte": "KALITEXT000005680932",
+          "titre_texte": "Annexe VI : Cadres",
+          "article": "KALIARTI000005853841",
+          "num": "7"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "anciennete",
+            "libelle": "Agents de maîtrise : 5 ans comme agent de maîtrise",
+            "jours": 2,
+            "anciennete_min_annees": 5,
+            "categories": [
+              "agent_maitrise"
+            ]
+          },
+          {
+            "type": "anciennete",
+            "libelle": "Agents de maîtrise : 8 ans",
+            "jours": 3,
+            "anciennete_min_annees": 8,
+            "categories": [
+              "agent_maitrise"
+            ]
+          },
+          {
+            "type": "anciennete",
+            "libelle": "Agents de maîtrise : 12 ans",
+            "jours": 4,
+            "anciennete_min_annees": 12,
+            "categories": [
+              "agent_maitrise"
+            ]
+          },
+          {
+            "type": "cadre",
+            "libelle": "Cadres : 3 ans comme cadre",
+            "jours": 2,
+            "anciennete_min_annees": 3,
+            "categories": [
+              "cadre"
+            ]
+          },
+          {
+            "type": "cadre",
+            "libelle": "Cadres : 5 ans",
+            "jours": 3,
+            "anciennete_min_annees": 5,
+            "categories": [
+              "cadre"
+            ]
+          },
+          {
+            "type": "cadre",
+            "libelle": "Cadres : 8 ans",
+            "jours": 4,
+            "anciennete_min_annees": 8,
+            "categories": [
+              "cadre"
+            ]
+          }
+        ]
+      },
+      "notes": [
+        "Unité non précisée (jours) ; ancienneté dans la catégorie, appréciée au 1er juin pour les cadres."
+      ]
+    },
+    {
+      "id": "absences",
+      "theme": "absences",
+      "effet": {
+        "debut": "1985-07-31",
+        "condition": "Convention étendue par arrêté du 25 juillet 1985 ; article dans sa version en vigueur."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-18",
+      "source": [
+        {
+          "texte": "KALITEXT000005680914",
+          "titre_texte": "Convention collective nationale des entreprises de prévention et de sécurité du 15 février 1985",
+          "article": "KALIARTI000054226430",
+          "num": "7.05"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "evenement": "mariage_pacs",
+            "libelle": "Mariage du salarié (1 semaine calendaire)",
+            "jours": 7,
+            "unite": "calendaires",
+            "anciennete_min_mois": 12
+          },
+          {
+            "evenement": "mariage_enfant",
+            "libelle": "Mariage d'un enfant",
+            "jours": 2,
+            "unite": "ouvres",
+            "anciennete_min_mois": 12
+          },
+          {
+            "evenement": "autre",
+            "libelle": "Mariage d'un frère ou d'une sœur",
+            "jours": 1,
+            "unite": "ouvres",
+            "anciennete_min_mois": 12
+          },
+          {
+            "evenement": "deces_conjoint",
+            "libelle": "Décès du conjoint",
+            "jours": 3,
+            "unite": "ouvres",
+            "anciennete_min_mois": 12
+          },
+          {
+            "evenement": "deces_parent",
+            "libelle": "Décès du père ou de la mère",
+            "jours": 1,
+            "unite": "ouvres",
+            "anciennete_min_mois": 12
+          },
+          {
+            "evenement": "deces_enfant",
+            "libelle": "Décès d'un enfant (15 jours ouvrables si moins de 25 ans, lui-même parent, ou personne à charge de moins de 25 ans)",
+            "jours": 13,
+            "unite": "ouvrables",
+            "anciennete_min_mois": 12
+          },
+          {
+            "evenement": "deces_beau_parent",
+            "libelle": "Décès d'un beau-parent",
+            "jours": 1,
+            "unite": "ouvres",
+            "anciennete_min_mois": 12
+          },
+          {
+            "evenement": "deces_frere_soeur",
+            "libelle": "Décès d'un frère ou d'une sœur",
+            "jours": 1,
+            "unite": "ouvres",
+            "anciennete_min_mois": 12
+          },
+          {
+            "evenement": "naissance",
+            "libelle": "Naissance ou adoption",
+            "jours": 3,
+            "unite": "ouvres",
+            "anciennete_min_mois": 12
+          },
+          {
+            "evenement": "handicap_enfant",
+            "libelle": "Annonce du handicap ou d'une pathologie d'un enfant",
+            "jours": 6,
+            "unite": "ouvrables",
+            "anciennete_min_mois": 12
+          },
+          {
+            "evenement": "autre",
+            "libelle": "Présélection militaire",
+            "jours": 3,
+            "unite": "ouvres",
+            "anciennete_min_mois": 12
+          }
+        ]
+      },
+      "notes": [
+        "Condition d'un an d'ancienneté : le minimum légal (L3142-4) est dû sans ancienneté et l'emporte pour le PACS, les décès du conjoint, des parents, beaux-parents, frères et sœurs (3 jours) et le handicap d'un enfant (5 jours ouvrés)."
+      ]
+    },
+    {
+      "id": "avantages",
+      "theme": "avantages",
+      "effet": {
+        "debut": "2026-01-01",
+        "condition": "Accord triennal du 25 septembre 2023 étendu par arrêté du 20 décembre 2023 (JO du 22 décembre 2023) : palier du 1er janvier 2026 (+2,8 %), toutes les entreprises."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-18",
+      "source": [
+        {
+          "texte": "KALITEXT000049067287",
+          "titre_texte": "Accord collectif triennal du 25 septembre 2023 relatif aux revalorisations salariales pour 2024, 2025 et 2026",
+          "article": "KALIARTI000049067305",
+          "num": "Annexe (grille 2026)",
+          "extension": "2023-12-22"
+        },
+        {
+          "texte": "KALITEXT000005680928",
+          "titre_texte": "Annexe IV : Agents d'exploitation, employés administratifs et techniciens",
+          "article": "KALIARTI000054226438",
+          "num": "6"
+        },
+        {
+          "texte": "KALITEXT000005680928",
+          "titre_texte": "Annexe IV : Agents d'exploitation, employés administratifs et techniciens",
+          "article": "KALIARTI000039679583",
+          "num": "7"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "repas",
+            "libelle": "Indemnité de panier (6 heures de travail effectif au moins ; une seule pour 12 heures)",
+            "montant": 4.48,
+            "unite": "par vacation"
+          },
+          {
+            "type": "habillage",
+            "libelle": "Prime d'entretien des tenues",
+            "montant": 8.78,
+            "unite": "nets par mois"
+          },
+          {
+            "type": "autre",
+            "libelle": "Agents cynophiles : indemnité d'amortissement et d'entretien du chien",
+            "montant": 1.41,
+            "unite": "par heure de travail de l'équipe homme-chien",
+            "condition": "Plus une indemnité de transport du chien selon la distance (art. 7.2)"
+          }
+        ]
+      },
+      "notes": [
+        "Montants revalorisés comme la grille des salaires."
+      ]
+    },
+    {
+      "id": "contrats",
+      "theme": "contrats_particuliers",
+      "effet": {
+        "debut": "1985-07-31",
+        "condition": "Convention étendue par arrêté du 25 juillet 1985 ; article dans sa version en vigueur."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-18",
+      "source": [
+        {
+          "texte": "KALITEXT000005680914",
+          "titre_texte": "Convention collective nationale des entreprises de prévention et de sécurité du 15 février 1985",
+          "article": "KALIARTI000053470256",
+          "num": "6.01"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "autre",
+            "libelle": "CDD et temps partiel possibles pour des services limités dans le temps (salons, foires, expositions), renforts saisonniers",
+            "article": "6.01"
+          }
+        ]
+      },
+      "notes": [
+        "Pas de barème conventionnel pour l'apprentissage ou la professionnalisation : barèmes légaux."
+      ]
+    }
+  ],
+  "sans_disposition": {
+    "primes": "Pas de 13e mois conventionnel ; compléments salariaux de poste selon les compétences (art. 9.02), non chiffrés."
+  }
+}

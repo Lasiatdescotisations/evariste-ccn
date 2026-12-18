@@ -1,0 +1,1041 @@
+{
+  "idcc": "0759",
+  "titre": "Convention collective nationale des pompes funèbres du 1er mars 1974",
+  "titre_court": "Pompes funèbres",
+  "mots_cles": [
+    "pompes funèbres",
+    "funéraire",
+    "services funéraires",
+    "crématorium",
+    "marbrerie funéraire",
+    "thanatopracteur",
+    "porteur",
+    "conseiller funéraire",
+    "obsèques"
+  ],
+  "kali": {
+    "cont": "KALICONT000005635490",
+    "piste": "2026-12-18"
+  },
+  "classifications": [
+    {
+      "id": "classif",
+      "libelle": "Niveaux I à VII, positions 1 et 2 (barèmes nationaux)",
+      "niveaux": [
+        {
+          "id": "I.1",
+          "libelle": "Niveau I position 1 (ouvriers et employés)",
+          "categorie": "employe",
+          "coefficient": 1,
+          "alias_dsn": [
+            "^\\s*(I|1)\\s*[-./ ]?\\s*1\\s*$"
+          ]
+        },
+        {
+          "id": "II.1",
+          "libelle": "Niveau II position 1 (ouvriers et employés)",
+          "categorie": "employe",
+          "coefficient": 2,
+          "alias_dsn": [
+            "^\\s*(II|2)\\s*[-./ ]?\\s*1\\s*$"
+          ]
+        },
+        {
+          "id": "II.2",
+          "libelle": "Niveau II position 2 (ouvriers et employés)",
+          "categorie": "employe",
+          "coefficient": 3,
+          "alias_dsn": [
+            "^\\s*(II|2)\\s*[-./ ]?\\s*2\\s*$"
+          ]
+        },
+        {
+          "id": "III.1",
+          "libelle": "Niveau III position 1 (ouvriers et employés)",
+          "categorie": "employe",
+          "coefficient": 4,
+          "alias_dsn": [
+            "^\\s*(III|3)\\s*[-./ ]?\\s*1\\s*$"
+          ]
+        },
+        {
+          "id": "III.2",
+          "libelle": "Niveau III position 2 (ouvriers et employés)",
+          "categorie": "employe",
+          "coefficient": 5,
+          "alias_dsn": [
+            "^\\s*(III|3)\\s*[-./ ]?\\s*2\\s*$"
+          ]
+        },
+        {
+          "id": "IV.1",
+          "libelle": "Niveau IV position 1 (techniciens et agents de maîtrise)",
+          "categorie": "agent_maitrise",
+          "coefficient": 6,
+          "alias_dsn": [
+            "^\\s*(IV|4)\\s*[-./ ]?\\s*1\\s*$"
+          ]
+        },
+        {
+          "id": "IV.2",
+          "libelle": "Niveau IV position 2 (techniciens et agents de maîtrise)",
+          "categorie": "agent_maitrise",
+          "coefficient": 7,
+          "alias_dsn": [
+            "^\\s*(IV|4)\\s*[-./ ]?\\s*2\\s*$"
+          ]
+        },
+        {
+          "id": "V.1",
+          "libelle": "Niveau V position 1 (cadres)",
+          "categorie": "cadre",
+          "coefficient": 8,
+          "alias_dsn": [
+            "^\\s*(V|5)\\s*[-./ ]?\\s*1\\s*$"
+          ]
+        },
+        {
+          "id": "V.2",
+          "libelle": "Niveau V position 2 (cadres)",
+          "categorie": "cadre",
+          "coefficient": 9,
+          "alias_dsn": [
+            "^\\s*(V|5)\\s*[-./ ]?\\s*2\\s*$"
+          ]
+        },
+        {
+          "id": "VI.1",
+          "libelle": "Niveau VI position 1 (cadres)",
+          "categorie": "cadre",
+          "coefficient": 10,
+          "alias_dsn": [
+            "^\\s*(VI|6)\\s*[-./ ]?\\s*1\\s*$"
+          ]
+        },
+        {
+          "id": "VI.2",
+          "libelle": "Niveau VI position 2 (cadres)",
+          "categorie": "cadre",
+          "coefficient": 11,
+          "alias_dsn": [
+            "^\\s*(VI|6)\\s*[-./ ]?\\s*2\\s*$"
+          ]
+        },
+        {
+          "id": "VII.1",
+          "libelle": "Niveau VII position 1 (cadres)",
+          "categorie": "cadre",
+          "coefficient": 12,
+          "alias_dsn": [
+            "^\\s*(VII|7)\\s*[-./ ]?\\s*1\\s*$"
+          ]
+        }
+      ]
+    }
+  ],
+  "regles": [
+    {
+      "id": "minima.2026",
+      "theme": "minima",
+      "effet": {
+        "debut": "2026-04-11",
+        "condition": "Avenant du 13 janvier 2026 étendu par arrêté du 7 avril 2026 (JO du 10 avril 2026) : toutes les entreprises à l'extension (adhérents : 1er janvier 2026)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-18",
+      "source": [
+        {
+          "texte": "KALITEXT000054040202",
+          "titre_texte": "Avenant du 13 janvier 2026 relatif aux barèmes nationaux de salaires minima",
+          "article": "KALIARTI000054040217",
+          "num": "Annexe",
+          "extension": "2026-04-10"
+        }
+      ],
+      "parametres": {
+        "unite": "mensuel",
+        "base_horaire_mensuelle": 151.67,
+        "valeurs": [
+          {
+            "niveau": "I.1",
+            "montant": 1864
+          },
+          {
+            "niveau": "II.1",
+            "montant": 1871
+          },
+          {
+            "niveau": "II.2",
+            "montant": 1890
+          },
+          {
+            "niveau": "III.1",
+            "montant": 1909
+          },
+          {
+            "niveau": "III.2",
+            "montant": 1928
+          },
+          {
+            "niveau": "IV.1",
+            "montant": 2006
+          },
+          {
+            "niveau": "IV.2",
+            "montant": 2063
+          },
+          {
+            "niveau": "V.1",
+            "montant": 2501
+          },
+          {
+            "niveau": "V.2",
+            "montant": 2667
+          },
+          {
+            "niveau": "VI.1",
+            "montant": 2949
+          },
+          {
+            "niveau": "VI.2",
+            "montant": 3475
+          },
+          {
+            "niveau": "VII.1",
+            "montant": 4288
+          }
+        ]
+      },
+      "notes": [
+        "Niveaux I.1, II.1 et II.2 à l'embauche sous le SMIC au 1er décembre 2026 (1 897,35 €) : le SMIC s'applique.",
+        "Montants à l'embauche ; le minimum augmente avec l'ancienneté dans l'emploi (thème Ancienneté).",
+        "Salaire minimum hiérarchique établi sur la durée mensuelle légale (accord du 17 janvier 2024).",
+        "Nouvelle classification (accord du 28 avril 2026, étendu par arrêté du 23 septembre 2026, JO du 2 octobre 2026) : les SMH restent ceux du dernier avenant salaires étendu ; correspondance des niveaux à vérifier dans le guide de la branche."
+      ]
+    },
+    {
+      "id": "anciennete.2026",
+      "theme": "anciennete",
+      "effet": {
+        "debut": "2026-04-11",
+        "condition": "Avenant du 13 janvier 2026 étendu par arrêté du 7 avril 2026 (JO du 10 avril 2026) : toutes les entreprises à l'extension (adhérents : 1er janvier 2026)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-18",
+      "source": [
+        {
+          "texte": "KALITEXT000054040202",
+          "titre_texte": "Avenant du 13 janvier 2026 relatif aux barèmes nationaux de salaires minima",
+          "article": "KALIARTI000054040217",
+          "num": "Annexe",
+          "extension": "2026-04-10"
+        }
+      ],
+      "parametres": {
+        "base": "minimum_conventionnel",
+        "paliers": [
+          {
+            "annees": 3,
+            "taux": 0
+          },
+          {
+            "annees": 5,
+            "taux": 0
+          },
+          {
+            "annees": 10,
+            "taux": 0
+          },
+          {
+            "annees": 15,
+            "taux": 0
+          },
+          {
+            "annees": 20,
+            "taux": 0
+          },
+          {
+            "annees": 25,
+            "taux": 0
+          }
+        ],
+        "incluse_dans_minimum": true,
+        "formule": "Pas de prime d'ancienneté : le salaire minimum hiérarchique dépend du niveau ET de l'ancienneté dans l'emploi (embauche, 3, 5, 10, 15, 20, 25 ans ; cadres : embauche et 3 ans). Barème 2026 : I.1 : 1 864 / 1 921 / 1 940 / 1 980 / 2 019 / 2 060 / 2 102; II.1 : 1 871 / 1 928 / 1 947 / 1 987 / 2 027 / 2 068 / 2 110; II.2 : 1 890 / 1 947 / 1 967 / 2 006 / 2 047 / 2 088 / 2 131; III.1 : 1 909 / 1 967 / 1 987 / 2 027 / 2 068 / 2 110 / 2 152; III.2 : 1 928 / 1 986 / 2 006 / 2 047 / 2 088 / 2 131 / 2 174; IV.1 : 2 006 / 2 067 / 2 088 / 2 131 / 2 174 / 2 217 / 2 262; IV.2 : 2 063 / 2 126 / 2 147 / 2 191 / 2 236 / 2 281 / 2 327; V.1 : 2 501 / 2 577; V.2 : 2 667 / 2 748; VI.1 : 2 949 / 3 038; VI.2 : 3 475 / 3 579; VII.1 : 4 288 / 4 418 €."
+      },
+      "notes": [
+        "Les taux des paliers valent 0 : la progression se lit dans les minima par palier.",
+        "Ancienneté dans l'emploi occupé, pas dans l'entreprise."
+      ]
+    },
+    {
+      "id": "rag",
+      "theme": "assiette_minima",
+      "effet": {
+        "debut": "2024-06-02",
+        "condition": "Accord du 17 janvier 2024 étendu par arrêté du 17 mai 2024 (JO du 1er juin 2024)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-18",
+      "source": [
+        {
+          "texte": "KALITEXT000049438672",
+          "titre_texte": "Accord paritaire national du 17 janvier 2024 relatif aux salaires minima hiérarchiques",
+          "article": "KALIARTI000049438677",
+          "num": "2",
+          "extension": "2024-06-01"
+        }
+      ],
+      "parametres": {
+        "periode": "mensuelle",
+        "inclus": [
+          "Salaire de base",
+          "13e mois, ramené au mois quelle que soit sa périodicité"
+        ],
+        "exclus": [
+          "Primes de fin d'année et de vacances",
+          "Avantages en nature",
+          "Gratifications et primes d'entreprise, d'usage ou contractuelles",
+          "Remboursements de frais et primes forfaitaires de frais (panier, outillage, salissure, déplacements)",
+          "Majorations pour heures supplémentaires, dimanche, jours fériés et nuit",
+          "Primes d'ancienneté et d'assiduité",
+          "Primes de conditions particulières de travail",
+          "Primes collectives de résultats",
+          "Primes de transport",
+          "Participation et intéressement"
+        ],
+        "formule": "Salaire de base + 1/12 du 13e mois (au prorata du temps de présence) ≥ salaire minimum hiérarchique du niveau et de l'ancienneté."
+      }
+    },
+    {
+      "id": "essai",
+      "theme": "periode_essai",
+      "effet": {
+        "debut": "2009-06-24",
+        "debut_estime": true,
+        "condition": "Article 214 modifié par l'avenant du 27 janvier 2009, étendu."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-18",
+      "source": [
+        {
+          "texte": "KALITEXT000020960708",
+          "titre_texte": "Avenant du 27 janvier 2009 relatif à la période d'essai, à la démission et à la retraite",
+          "article": "KALIARTI000020975722",
+          "num": "214"
+        }
+      ],
+      "parametres": {
+        "conclu_le": "2009-01-27",
+        "lignes": [
+          {
+            "categories": [
+              "ouvrier",
+              "employe",
+              "technicien",
+              "agent_maitrise"
+            ],
+            "duree": 3,
+            "unite": "mois",
+            "renouvellement": 3
+          },
+          {
+            "categories": [
+              "cadre"
+            ],
+            "duree": 4,
+            "unite": "mois",
+            "renouvellement": 4
+          }
+        ]
+      },
+      "notes": [
+        "Renouvellement d'un commun accord, au plus pour la même durée.",
+        "Ouvriers et employés : 3 mois repris d'avant la loi du 25 juin 2008 ; le plafond légal (2 mois, L1221-19) s'applique si l'accord est postérieur au 26 juin 2008 (L1221-22) : à confirmer."
+      ]
+    },
+    {
+      "id": "preavis",
+      "theme": "preavis",
+      "effet": {
+        "debut": "2009-06-24",
+        "condition": "Articles 222.2 et 222.5 (avenant du 27 janvier 2009), étendus."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-18",
+      "source": [
+        {
+          "texte": "KALITEXT000005666342",
+          "titre_texte": "Convention collective nationale des pompes funèbres du 1er mars 1974",
+          "article": "KALIARTI000005816202",
+          "num": "222.2"
+        },
+        {
+          "texte": "KALITEXT000020960708",
+          "titre_texte": "Avenant du 27 janvier 2009 relatif à la période d'essai, à la démission et à la retraite",
+          "article": "KALIARTI000020975727",
+          "num": "222.5"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "motif": "tous",
+            "categories": [
+              "tous"
+            ],
+            "duree": 2,
+            "unite": "semaines",
+            "condition": "Du 3e au 6e mois d'ancienneté"
+          },
+          {
+            "motif": "tous",
+            "categories": [
+              "tous"
+            ],
+            "anciennete_min_annees": 0.5,
+            "duree": 1,
+            "unite": "mois"
+          },
+          {
+            "motif": "tous",
+            "categories": [
+              "tous"
+            ],
+            "anciennete_min_annees": 2,
+            "duree": 2,
+            "unite": "mois"
+          },
+          {
+            "motif": "tous",
+            "categories": [
+              "cadre"
+            ],
+            "anciennete_min_annees": 1,
+            "duree": 3,
+            "unite": "mois",
+            "condition": "Cadres niveaux 5, 6 et 7"
+          }
+        ]
+      },
+      "notes": [
+        "Licenciement : +1 mois après 50 ans, +2 mois après 55 ans (pas en cas de démission).",
+        "+1 mois en cas de clause de non-concurrence (licenciement).",
+        "Recherche d'emploi (licenciement seulement) : 40 heures par mois, 1 h 30 par jour, payées."
+      ]
+    },
+    {
+      "id": "maladie",
+      "theme": "maladie",
+      "effet": {
+        "debut": "1994-01-29",
+        "condition": "Convention étendue par arrêté du 17 décembre 1993 ; article dans sa version en vigueur."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-18",
+      "source": [
+        {
+          "texte": "KALITEXT000005666342",
+          "titre_texte": "Convention collective nationale des pompes funèbres du 1er mars 1974",
+          "article": "KALIARTI000005816268",
+          "num": "341.4"
+        }
+      ],
+      "parametres": {
+        "origine": "non_professionnelle",
+        "carence_jours": 10,
+        "anciennete_min_mois": 12,
+        "periode_reference_mois": 12,
+        "deduction_ij": "brutes",
+        "assiette": "brut",
+        "base": "rémunération brute qu'il aurait perçue",
+        "salaire_reference": "rémunération de la période retenue par la sécurité sociale",
+        "decompte": "12 mois précédents",
+        "paliers": [
+          {
+            "anciennete_min_annees": 1,
+            "periodes": [
+              {
+                "jours": 30,
+                "taux": 90
+              },
+              {
+                "jours": 60,
+                "taux": 75
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 6,
+            "periodes": [
+              {
+                "jours": 40,
+                "taux": 90
+              },
+              {
+                "jours": 65,
+                "taux": 75
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 11,
+            "periodes": [
+              {
+                "jours": 50,
+                "taux": 90
+              },
+              {
+                "jours": 70,
+                "taux": 75
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 16,
+            "periodes": [
+              {
+                "jours": 60,
+                "taux": 90
+              },
+              {
+                "jours": 75,
+                "taux": 75
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 21,
+            "periodes": [
+              {
+                "jours": 70,
+                "taux": 90
+              },
+              {
+                "jours": 80,
+                "taux": 75
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 26,
+            "periodes": [
+              {
+                "jours": 80,
+                "taux": 90
+              },
+              {
+                "jours": 85,
+                "taux": 75
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 31,
+            "periodes": [
+              {
+                "jours": 90,
+                "taux": 90
+              },
+              {
+                "jours": 90,
+                "taux": 75
+              }
+            ]
+          }
+        ]
+      },
+      "notes": [
+        "Indemnisation à partir du 11e jour d'absence (carence réductible à 3 jours ; aucune carence en maternité). La carence légale de 7 jours (D1226-3) est plus favorable : elle s'applique.",
+        "+10 jours à 90 % et +5 jours à 75 % par période de 5 ans d'ancienneté au-delà de la première année.",
+        "Plafond : rémunération nette qu'il aurait perçue."
+      ]
+    },
+    {
+      "id": "maladie.at",
+      "theme": "maladie",
+      "effet": {
+        "debut": "1994-01-29",
+        "condition": "Convention étendue par arrêté du 17 décembre 1993 ; article dans sa version en vigueur."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-18",
+      "source": [
+        {
+          "texte": "KALITEXT000005666342",
+          "titre_texte": "Convention collective nationale des pompes funèbres du 1er mars 1974",
+          "article": "KALIARTI000005816268",
+          "num": "341.4"
+        }
+      ],
+      "parametres": {
+        "origine": "professionnelle",
+        "carence_jours": 0,
+        "anciennete_min_mois": 12,
+        "deduction_ij": "brutes",
+        "assiette": "brut",
+        "base": "rémunération brute qu'il aurait perçue",
+        "paliers": [
+          {
+            "anciennete_min_annees": 1,
+            "periodes": [
+              {
+                "jours": 30,
+                "taux": 90
+              },
+              {
+                "jours": 60,
+                "taux": 75
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 6,
+            "periodes": [
+              {
+                "jours": 40,
+                "taux": 90
+              },
+              {
+                "jours": 65,
+                "taux": 75
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 11,
+            "periodes": [
+              {
+                "jours": 50,
+                "taux": 90
+              },
+              {
+                "jours": 70,
+                "taux": 75
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 16,
+            "periodes": [
+              {
+                "jours": 60,
+                "taux": 90
+              },
+              {
+                "jours": 75,
+                "taux": 75
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 21,
+            "periodes": [
+              {
+                "jours": 70,
+                "taux": 90
+              },
+              {
+                "jours": 80,
+                "taux": 75
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 26,
+            "periodes": [
+              {
+                "jours": 80,
+                "taux": 90
+              },
+              {
+                "jours": 85,
+                "taux": 75
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 31,
+            "periodes": [
+              {
+                "jours": 90,
+                "taux": 90
+              },
+              {
+                "jours": 90,
+                "taux": 75
+              }
+            ]
+          }
+        ]
+      },
+      "notes": [
+        "Accident du travail et maladie professionnelle (hors trajet) : indemnisation dès le 1er jour ; la journée de l'accident est payée par l'employeur (art. 313.3).",
+        "Le maintien légal sans condition d'ancienneté (L1226-1) reste dû aux salariés de moins d'un an."
+      ]
+    },
+    {
+      "id": "majorations",
+      "theme": "majorations",
+      "effet": {
+        "debut": "2020-09-11",
+        "condition": "Articles 314, 315.1 et 317 de la convention, étendus."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-18",
+      "source": [
+        {
+          "texte": "KALITEXT000005666342",
+          "titre_texte": "Convention collective nationale des pompes funèbres du 1er mars 1974",
+          "article": "KALIARTI000042369501",
+          "num": "314"
+        },
+        {
+          "texte": "KALITEXT000005666342",
+          "titre_texte": "Convention collective nationale des pompes funèbres du 1er mars 1974",
+          "article": "KALIARTI000019294369",
+          "num": "315.1"
+        },
+        {
+          "texte": "KALITEXT000005666342",
+          "titre_texte": "Convention collective nationale des pompes funèbres du 1er mars 1974",
+          "article": "KALIARTI000005816244",
+          "num": "317"
+        },
+        {
+          "texte": "KALITEXT000005666342",
+          "titre_texte": "Convention collective nationale des pompes funèbres du 1er mars 1974",
+          "article": "KALIARTI000005816246",
+          "num": "318"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "heures_supplementaires",
+            "libelle": "Heures supplémentaires : majorations légales (25 % puis 50 %)",
+            "taux": 25,
+            "unite": "pourcent"
+          },
+          {
+            "type": "nuit",
+            "libelle": "Intervention ponctuelle de nuit avec déplacement (21 h - 6 h)",
+            "de_heure": 21,
+            "a_heure": 6,
+            "taux": 100,
+            "unite": "pourcent"
+          },
+          {
+            "type": "dimanche",
+            "libelle": "Dimanche travaillé (dans l'horaire ou hors horaire, avec repos compensateur dans ce cas)",
+            "taux": 75,
+            "unite": "pourcent"
+          },
+          {
+            "type": "jour_ferie",
+            "libelle": "Jour férié travaillé : payé comme heures supplémentaires (25 % ou 50 %) ou récupéré",
+            "taux": 25,
+            "unite": "pourcent"
+          }
+        ]
+      },
+      "notes": [
+        "Cadres et techniciens : les appointements couvrent les dépassements occasionnels dans la limite de 5 % de la durée.",
+        "Contingent : 220 heures (150 en modulation, 200 pour les chauffeurs de route)."
+      ]
+    },
+    {
+      "id": "nuit",
+      "theme": "nuit",
+      "effet": {
+        "debut": "2008-03-17",
+        "condition": "Article 315 modifié par l'avenant du 17 mars 2008, étendu."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-18",
+      "source": [
+        {
+          "texte": "KALITEXT000005666342",
+          "titre_texte": "Convention collective nationale des pompes funèbres du 1er mars 1974",
+          "article": "KALIARTI000019294369",
+          "num": "315.1"
+        },
+        {
+          "texte": "KALITEXT000005666342",
+          "titre_texte": "Convention collective nationale des pompes funèbres du 1er mars 1974",
+          "article": "KALIARTI000042369499",
+          "num": "315.2"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "plage",
+            "libelle": "Plage de nuit",
+            "valeur": "21 h - 6 h"
+          },
+          {
+            "type": "contrepartie_repos",
+            "libelle": "Travailleurs de nuit : 1 nuit de repos par tranche de 270 heures de nuit",
+            "valeur": "6 nuits par an au plus, à prendre avant le 31 mars suivant"
+          },
+          {
+            "type": "autre",
+            "libelle": "Intervention ponctuelle de nuit avec déplacement",
+            "valeur": "+100 % (hors travailleurs de nuit)"
+          }
+        ]
+      }
+    },
+    {
+      "id": "feries",
+      "theme": "feries",
+      "effet": {
+        "debut": "1994-01-29",
+        "condition": "Convention étendue par arrêté du 17 décembre 1993 ; article dans sa version en vigueur."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-18",
+      "source": [
+        {
+          "texte": "KALITEXT000005666342",
+          "titre_texte": "Convention collective nationale des pompes funèbres du 1er mars 1974",
+          "article": "KALIARTI000005816238",
+          "num": "312"
+        },
+        {
+          "texte": "KALITEXT000005666342",
+          "titre_texte": "Convention collective nationale des pompes funèbres du 1er mars 1974",
+          "article": "KALIARTI000005816246",
+          "num": "318"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "chomes",
+            "libelle": "Fériés tombant un jour travaillé : pas de perte de salaire",
+            "valeur": "Dès 1 an d'ancienneté ; avant, si présent la veille et le lendemain"
+          },
+          {
+            "type": "travaille",
+            "libelle": "Férié travaillé",
+            "valeur": "Heures supplémentaires majorées (25 % ou 50 %) ou repos majoré équivalent, au choix du salarié"
+          }
+        ]
+      }
+    },
+    {
+      "id": "conges",
+      "theme": "conges",
+      "effet": {
+        "debut": "1994-01-29",
+        "condition": "Convention étendue par arrêté du 17 décembre 1993 ; article dans sa version en vigueur."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-18",
+      "source": [
+        {
+          "texte": "KALITEXT000005666342",
+          "titre_texte": "Convention collective nationale des pompes funèbres du 1er mars 1974",
+          "article": "KALIARTI000005816254",
+          "num": "331.4"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "anciennete",
+            "libelle": "10 ans de présence au 1er juin",
+            "jours": 2,
+            "unite": "ouvrables",
+            "anciennete_min_annees": 10
+          },
+          {
+            "type": "anciennete",
+            "libelle": "20 ans de présence au 1er juin",
+            "jours": 4,
+            "unite": "ouvrables",
+            "anciennete_min_annees": 20
+          }
+        ]
+      },
+      "notes": [
+        "Pas de jours de fractionnement sur ces jours d'ancienneté."
+      ]
+    },
+    {
+      "id": "absences",
+      "theme": "absences",
+      "effet": {
+        "debut": "2019-04-26",
+        "condition": "Article 332 modifié par l'avenant du 8 février 2019, étendu."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-18",
+      "source": [
+        {
+          "texte": "KALITEXT000038683779",
+          "titre_texte": "Avenant du 8 février 2019 portant révision des articles 331-1 et 332",
+          "article": "KALIARTI000038709631",
+          "num": "332"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "evenement": "mariage_pacs",
+            "libelle": "Mariage ou Pacs du salarié",
+            "jours": 6,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_enfant",
+            "libelle": "Décès d'un enfant",
+            "jours": 5,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "enfant_malade",
+            "libelle": "Maladie d'un enfant de moins de 16 ans",
+            "jours": 5,
+            "unite": "ouvrables",
+            "condition": "Sur certificat médical ; 15 jours sans solde en plus"
+          },
+          {
+            "evenement": "naissance",
+            "libelle": "Naissance ou arrivée d'un enfant adopté",
+            "jours": 3,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "handicap_enfant",
+            "libelle": "Annonce du handicap d'un enfant",
+            "jours": 3,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_conjoint",
+            "libelle": "Décès du conjoint ou du concubin",
+            "jours": 3,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_parent",
+            "libelle": "Décès d'un ascendant, descendant, frère ou sœur (du salarié ou du conjoint)",
+            "jours": 3,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_beau_parent",
+            "libelle": "Décès d'un beau-parent",
+            "jours": 3,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "autre",
+            "libelle": "Maladie du conjoint avec immobilisation ou hospitalisation",
+            "jours": 3,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "autre",
+            "libelle": "Préparation d'un examen (diplôme RNCP, hors permis)",
+            "jours": 3,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "mariage_enfant",
+            "libelle": "Mariage d'un enfant (du salarié ou du conjoint)",
+            "jours": 2,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "demenagement",
+            "libelle": "Déménagement pour mobilité interne",
+            "jours": 2,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "autre",
+            "libelle": "Convocation institutionnelle (tribunal, police, gendarmerie)",
+            "jours": 2,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "autre",
+            "libelle": "Mariage d'un frère ou d'une sœur",
+            "jours": 1,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "demenagement",
+            "libelle": "Déménagement hors mobilité interne (1 par an)",
+            "jours": 1,
+            "unite": "ouvrables"
+          }
+        ]
+      },
+      "notes": [
+        "Dès l'embauche. +1 jour pour décès ou mobilité interne si déplacement de plus de 500 km aller.",
+        "Décès d'un enfant, décès du conjoint et handicap d'un enfant : les durées légales (L3142-4) sont plus favorables et s'appliquent."
+      ]
+    },
+    {
+      "id": "primes",
+      "theme": "primes",
+      "effet": {
+        "debut": "2019-04-01",
+        "condition": "Accord du 7 décembre 2018 relatif aux astreintes, étendu (article 320)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-18",
+      "source": [
+        {
+          "texte": "KALITEXT000005666342",
+          "titre_texte": "Convention collective nationale des pompes funèbres du 1er mars 1974",
+          "article": "KALIARTI000038581167",
+          "num": "320"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "autre",
+            "libelle": "Astreinte de nuit (1/150 du SMIC mensuel, arrondi à l'euro supérieur)",
+            "taux": 0.6667,
+            "assiette": "SMIC mensuel brut (151,67 h)",
+            "periodicite": "par_evenement"
+          },
+          {
+            "type": "autre",
+            "libelle": "Astreinte de jour (pause déjeuner) (1/750 du SMIC mensuel, arrondi à l'euro supérieur)",
+            "taux": 0.1333,
+            "assiette": "SMIC mensuel brut (151,67 h)",
+            "periodicite": "par_evenement"
+          },
+          {
+            "type": "autre",
+            "libelle": "Astreinte de week-end ou de jour férié en semaine (1/50 du SMIC mensuel, arrondi à l'euro supérieur)",
+            "taux": 2.0,
+            "assiette": "SMIC mensuel brut (151,67 h)",
+            "periodicite": "par_evenement"
+          },
+          {
+            "type": "autre",
+            "libelle": "Astreinte de nuit veille ou lendemain de férié (en plus) (1/300 du SMIC mensuel, arrondi à l'euro supérieur)",
+            "taux": 0.3333,
+            "assiette": "SMIC mensuel brut (151,67 h)",
+            "periodicite": "par_evenement"
+          }
+        ]
+      },
+      "notes": [
+        "Au plus 2 week-ends d'astreinte par mois, 180 astreintes de nuit et 180 de jour par an ; programmation 15 jours à l'avance.",
+        "Interventions : temps de travail effectif, payées ou récupérées."
+      ]
+    }
+  ],
+  "sans_disposition": {
+    "avantages": "Pas d'avantage en nature conventionnel relevé (frais de déménagement en cas de mutation, art. 518)."
+  }
+}

@@ -1,0 +1,992 @@
+{
+  "idcc": "2941",
+  "titre": "Convention collective nationale de la branche de l'aide, de l'accompagnement, des soins et des services à domicile du 21 mai 2010",
+  "titre_court": "Aide, accompagnement, soins et services à domicile (BAD)",
+  "mots_cles": [
+    "aide à domicile",
+    "BAD",
+    "SAAD",
+    "SSIAD",
+    "auxiliaire de vie",
+    "aide-soignant à domicile",
+    "ADMR",
+    "UNA",
+    "garde d'enfants à domicile",
+    "TISF",
+    "services à la personne associatifs"
+  ],
+  "kali": {
+    "cont": "KALICONT000025805800",
+    "piste": "2026-12-18"
+  },
+  "classifications": [
+    {
+      "id": "classif",
+      "libelle": "Employés, techniciens-agents de maîtrise et cadres : degrés 1 et 2, échelons 1 à 3 (filières intervention et support)",
+      "niveaux": [
+        {
+          "id": "E.D1.E1",
+          "libelle": "Employé(e) degré 1 échelon 1 (coef. 319)",
+          "categorie": "employe",
+          "coefficient": 319,
+          "alias_dsn": []
+        },
+        {
+          "id": "E.D1.E2",
+          "libelle": "Employé(e) degré 1 échelon 2 (coef. 326)",
+          "categorie": "employe",
+          "coefficient": 326,
+          "alias_dsn": []
+        },
+        {
+          "id": "E.D1.E3",
+          "libelle": "Employé(e) degré 1 échelon 3 (coef. 342)",
+          "categorie": "employe",
+          "coefficient": 342,
+          "alias_dsn": []
+        },
+        {
+          "id": "E.D2.E1",
+          "libelle": "Employé(e) degré 2 échelon 1 (coef. 355)",
+          "categorie": "employe",
+          "coefficient": 355,
+          "alias_dsn": []
+        },
+        {
+          "id": "E.D2.E2",
+          "libelle": "Employé(e) degré 2 échelon 2 (coef. 370)",
+          "categorie": "employe",
+          "coefficient": 370,
+          "alias_dsn": []
+        },
+        {
+          "id": "E.D2.E3",
+          "libelle": "Employé(e) degré 2 échelon 3 (coef. 394)",
+          "categorie": "employe",
+          "coefficient": 394,
+          "alias_dsn": []
+        },
+        {
+          "id": "TAM.D1.E1",
+          "libelle": "Technicien(ne) - agent(e) de maîtrise degré 1 échelon 1 (coef. 374)",
+          "categorie": "agent_maitrise",
+          "coefficient": 374,
+          "alias_dsn": []
+        },
+        {
+          "id": "TAM.D1.E2",
+          "libelle": "Technicien(ne) - agent(e) de maîtrise degré 1 échelon 2 (coef. 390)",
+          "categorie": "agent_maitrise",
+          "coefficient": 390,
+          "alias_dsn": []
+        },
+        {
+          "id": "TAM.D1.E3",
+          "libelle": "Technicien(ne) - agent(e) de maîtrise degré 1 échelon 3 (coef. 415)",
+          "categorie": "agent_maitrise",
+          "coefficient": 415,
+          "alias_dsn": []
+        },
+        {
+          "id": "TAM.D2.E1",
+          "libelle": "Technicien(ne) - agent(e) de maîtrise degré 2 échelon 1 (coef. 447)",
+          "categorie": "agent_maitrise",
+          "coefficient": 447,
+          "alias_dsn": []
+        },
+        {
+          "id": "TAM.D2.E2",
+          "libelle": "Technicien(ne) - agent(e) de maîtrise degré 2 échelon 2 (coef. 467)",
+          "categorie": "agent_maitrise",
+          "coefficient": 467,
+          "alias_dsn": []
+        },
+        {
+          "id": "TAM.D2.E3",
+          "libelle": "Technicien(ne) - agent(e) de maîtrise degré 2 échelon 3 (coef. 496)",
+          "categorie": "agent_maitrise",
+          "coefficient": 496,
+          "alias_dsn": []
+        },
+        {
+          "id": "C.D1.E1",
+          "libelle": "Cadre degré 1 échelon 1 (coef. 496)",
+          "categorie": "cadre",
+          "coefficient": 496,
+          "alias_dsn": []
+        },
+        {
+          "id": "C.D1.E2",
+          "libelle": "Cadre degré 1 échelon 2 (coef. 518)",
+          "categorie": "cadre",
+          "coefficient": 518,
+          "alias_dsn": []
+        },
+        {
+          "id": "C.D1.E3",
+          "libelle": "Cadre degré 1 échelon 3 (coef. 551)",
+          "categorie": "cadre",
+          "coefficient": 551,
+          "alias_dsn": []
+        },
+        {
+          "id": "C.D2.E1",
+          "libelle": "Cadre degré 2 échelon 1 (coef. 594)",
+          "categorie": "cadre",
+          "coefficient": 594,
+          "alias_dsn": []
+        },
+        {
+          "id": "C.D2.E2",
+          "libelle": "Cadre degré 2 échelon 2 (coef. 621)",
+          "categorie": "cadre",
+          "coefficient": 621,
+          "alias_dsn": []
+        },
+        {
+          "id": "C.D2.E3",
+          "libelle": "Cadre degré 2 échelon 3 (coef. 660)",
+          "categorie": "cadre",
+          "coefficient": 660,
+          "alias_dsn": []
+        }
+      ]
+    }
+  ],
+  "regles": [
+    {
+      "id": "minima.2026",
+      "theme": "minima",
+      "effet": {
+        "debut": "2026-06-01",
+        "condition": "Titre III (grilles des articles 13 à 18 réécrites par l'avenant n° 74/2026, agréé et étendu) en vigueur depuis le 1er juin 2026 ; valeur du point 5,77 € (art. 12)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-18",
+      "source": [
+        {
+          "texte": "KALITEXT000025805457",
+          "titre_texte": "Convention collective nationale de la branche de l'aide, de l'accompagnement, des soins et des services à domicile du 21 mai 2010",
+          "article": "KALIARTI000047789002",
+          "num": "III-12"
+        },
+        {
+          "texte": "KALITEXT000025805457",
+          "titre_texte": "Convention collective nationale de la branche de l'aide, de l'accompagnement, des soins et des services à domicile du 21 mai 2010",
+          "article": "KALIARTI000054886636",
+          "num": "III-13"
+        },
+        {
+          "texte": "KALITEXT000025805457",
+          "titre_texte": "Convention collective nationale de la branche de l'aide, de l'accompagnement, des soins et des services à domicile du 21 mai 2010",
+          "article": "KALIARTI000054886632",
+          "num": "III-14"
+        },
+        {
+          "texte": "KALITEXT000025805457",
+          "titre_texte": "Convention collective nationale de la branche de l'aide, de l'accompagnement, des soins et des services à domicile du 21 mai 2010",
+          "article": "KALIARTI000054886628",
+          "num": "III-15"
+        }
+      ],
+      "parametres": {
+        "unite": "mensuel",
+        "valeur_point": 5.77,
+        "base_horaire_mensuelle": 151.67,
+        "valeurs": [
+          {
+            "niveau": "E.D1.E1",
+            "montant": 1840.63
+          },
+          {
+            "niveau": "E.D1.E2",
+            "montant": 1881.02
+          },
+          {
+            "niveau": "E.D1.E3",
+            "montant": 1973.34
+          },
+          {
+            "niveau": "E.D2.E1",
+            "montant": 2048.35
+          },
+          {
+            "niveau": "E.D2.E2",
+            "montant": 2134.9
+          },
+          {
+            "niveau": "E.D2.E3",
+            "montant": 2273.38
+          },
+          {
+            "niveau": "TAM.D1.E1",
+            "montant": 2157.98
+          },
+          {
+            "niveau": "TAM.D1.E2",
+            "montant": 2250.3
+          },
+          {
+            "niveau": "TAM.D1.E3",
+            "montant": 2394.55
+          },
+          {
+            "niveau": "TAM.D2.E1",
+            "montant": 2579.19
+          },
+          {
+            "niveau": "TAM.D2.E2",
+            "montant": 2694.59
+          },
+          {
+            "niveau": "TAM.D2.E3",
+            "montant": 2861.92
+          },
+          {
+            "niveau": "C.D1.E1",
+            "montant": 2861.92
+          },
+          {
+            "niveau": "C.D1.E2",
+            "montant": 2988.86
+          },
+          {
+            "niveau": "C.D1.E3",
+            "montant": 3179.27
+          },
+          {
+            "niveau": "C.D2.E1",
+            "montant": 3427.38
+          },
+          {
+            "niveau": "C.D2.E2",
+            "montant": 3583.17
+          },
+          {
+            "niveau": "C.D2.E3",
+            "montant": 3808.2
+          }
+        ],
+        "assiette": "Salaire de base (coefficient × valeur du point) + éléments complémentaires de rémunération (ECR)"
+      },
+      "notes": [
+        "Mêmes coefficients pour la filière intervention (art. 13-15) et la filière support (art. 16-18).",
+        "Le salaire de base ne peut être inférieur au SMIC (indemnité différentielle) : employés degré 1 échelons 1 et 2 (coef. 319 et 326) sous le SMIC au 1er décembre 2026.",
+        "Passage d'échelon : 48 mois de pratique ou heures de formation (voir articles).",
+        "Valeur du point inchangée depuis le 1er août 2022 dans KALI au 18/12/2026."
+      ]
+    },
+    {
+      "id": "anciennete",
+      "theme": "anciennete",
+      "effet": {
+        "debut": "2026-05-25",
+        "condition": "Article III-19 dans sa version en vigueur depuis le 25 mai 2026 (étendu)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-18",
+      "source": [
+        {
+          "texte": "KALITEXT000025805457",
+          "titre_texte": "Convention collective nationale de la branche de l'aide, de l'accompagnement, des soins et des services à domicile du 21 mai 2010",
+          "article": "KALIARTI000054886269",
+          "num": "III-19.1"
+        }
+      ],
+      "parametres": {
+        "base": "minimum_conventionnel",
+        "paliers": [
+          {
+            "annees": 5,
+            "taux": 2
+          },
+          {
+            "annees": 10,
+            "taux": 4
+          },
+          {
+            "annees": 15,
+            "taux": 8
+          },
+          {
+            "annees": 20,
+            "taux": 12
+          },
+          {
+            "annees": 25,
+            "taux": 16
+          },
+          {
+            "annees": 30,
+            "taux": 20
+          }
+        ],
+        "incluse_dans_minimum": true,
+        "annees_min": 5,
+        "annees_max": 30,
+        "formule": "ECR ancienneté dans la branche : 2 % (5 ans et 1 jour), 4 % (10 ans), 8 % (15 ans), 12 % (20 ans), 16 % (25 ans), 20 % (30 ans) du salaire de base, majoré le cas échéant de l'indemnité différentielle SMIC ; proratisé pour les temps partiels."
+      },
+      "notes": [
+        "Ancienneté dans la branche (reprise à l'embauche : art. II-17.1).",
+        "L'ECR fait partie du salaire minimum hiérarchique."
+      ]
+    },
+    {
+      "id": "primes",
+      "theme": "primes",
+      "effet": {
+        "debut": "2026-05-25",
+        "condition": "Article III-19 dans sa version en vigueur (étendu)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-18",
+      "source": [
+        {
+          "texte": "KALITEXT000025805457",
+          "titre_texte": "Convention collective nationale de la branche de l'aide, de l'accompagnement, des soins et des services à domicile du 21 mai 2010",
+          "article": "KALIARTI000054886269",
+          "num": "III-19"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "autre",
+            "libelle": "ECR diplôme (niveau 3 : 11 points ; 4 : 12 ; 5 : 14 ; 6 : 15 ; 7-8 : 17)",
+            "montant": 63.47,
+            "periodicite": "mensuelle",
+            "assiette": "Points × 5,77 €, au prorata du temps de travail (montant indiqué : niveau 3)"
+          },
+          {
+            "type": "autre",
+            "libelle": "ECR astreinte : 8 points par 24 h (10 points dimanche, férié, nuit ou fractionnée ; 12 points fractionnée dimanche/férié/nuit)",
+            "montant": 46.16,
+            "periodicite": "par_evenement"
+          },
+          {
+            "type": "autre",
+            "libelle": "ECR tutorat : 7 points (+2 pour un 2e tutoré) ; maître d'apprentissage : 11 points (+2)",
+            "montant": 40.39,
+            "periodicite": "mensuelle"
+          }
+        ]
+      },
+      "notes": [
+        "Cadres : 5 types d'ECR spécifiques (art. III-19.3), non détaillés."
+      ]
+    },
+    {
+      "id": "rag",
+      "theme": "assiette_minima",
+      "effet": {
+        "debut": "2026-05-25",
+        "condition": "Articles III-12 et III-19 (étendus)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-18",
+      "source": [
+        {
+          "texte": "KALITEXT000025805457",
+          "titre_texte": "Convention collective nationale de la branche de l'aide, de l'accompagnement, des soins et des services à domicile du 21 mai 2010",
+          "article": "KALIARTI000047789002",
+          "num": "III-12"
+        },
+        {
+          "texte": "KALITEXT000025805457",
+          "titre_texte": "Convention collective nationale de la branche de l'aide, de l'accompagnement, des soins et des services à domicile du 21 mai 2010",
+          "article": "KALIARTI000054886269",
+          "num": "III-19"
+        }
+      ],
+      "parametres": {
+        "periode": "mensuelle",
+        "inclus": [
+          "Salaire de base (coefficient × valeur du point, ou indemnité différentielle SMIC)",
+          "ECR pérennes (ancienneté, diplôme)",
+          "ECR ponctuels (dimanche, férié, nuit, astreinte, tutorat) pour le mois où ils sont dus"
+        ],
+        "formule": "Salaire minimum hiérarchique = salaire de base + ECR ; le salaire de base seul ne peut être inférieur au SMIC."
+      }
+    },
+    {
+      "id": "essai",
+      "theme": "periode_essai",
+      "effet": {
+        "debut": "2022-03-01",
+        "debut_estime": true,
+        "condition": "Article II-16 modifié par l'avenant n° 49-2021, agréé et étendu."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-18",
+      "source": [
+        {
+          "texte": "KALITEXT000044391994",
+          "titre_texte": "Avenant n° 49-2021 du 1er juillet 2021 relatif au CDI, à la démission et au travail de nuit",
+          "article": "KALIARTI000044392527",
+          "num": "II-16"
+        }
+      ],
+      "parametres": {
+        "conclu_le": "2021-07-01",
+        "lignes": [
+          {
+            "categories": [
+              "employe"
+            ],
+            "duree": 1,
+            "unite": "mois",
+            "renouvellement": 1
+          },
+          {
+            "categories": [
+              "agent_maitrise",
+              "technicien"
+            ],
+            "duree": 2,
+            "unite": "mois",
+            "renouvellement": 2
+          },
+          {
+            "categories": [
+              "cadre"
+            ],
+            "duree": 3,
+            "unite": "mois",
+            "renouvellement": 3
+          }
+        ]
+      },
+      "notes": [
+        "Renouvellement prévu au contrat.",
+        "Stage de dernière année déduit (la moitié au plus)."
+      ]
+    },
+    {
+      "id": "preavis",
+      "theme": "preavis",
+      "effet": {
+        "debut": "2022-03-01",
+        "debut_estime": true,
+        "condition": "Articles II-26 et II-27 modifiés par l'avenant n° 49-2021, agréé et étendu."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-18",
+      "source": [
+        {
+          "texte": "KALITEXT000044391994",
+          "titre_texte": "Avenant n° 49-2021 du 1er juillet 2021 relatif au CDI, à la démission et au travail de nuit",
+          "article": "KALIARTI000044392525",
+          "num": "II-26"
+        },
+        {
+          "texte": "KALITEXT000044391994",
+          "titre_texte": "Avenant n° 49-2021 du 1er juillet 2021 relatif au CDI, à la démission et au travail de nuit",
+          "article": "KALIARTI000044392523",
+          "num": "II-27"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "motif": "tous",
+            "categories": [
+              "employe"
+            ],
+            "duree": 1,
+            "unite": "semaines"
+          },
+          {
+            "motif": "tous",
+            "categories": [
+              "employe"
+            ],
+            "anciennete_min_annees": 0.5,
+            "duree": 1,
+            "unite": "mois"
+          },
+          {
+            "motif": "tous",
+            "categories": [
+              "employe"
+            ],
+            "anciennete_min_annees": 2,
+            "duree": 2,
+            "unite": "mois"
+          },
+          {
+            "motif": "tous",
+            "categories": [
+              "agent_maitrise",
+              "technicien"
+            ],
+            "duree": 1,
+            "unite": "mois"
+          },
+          {
+            "motif": "tous",
+            "categories": [
+              "agent_maitrise",
+              "technicien"
+            ],
+            "anciennete_min_annees": 2,
+            "duree": 2,
+            "unite": "mois"
+          },
+          {
+            "motif": "tous",
+            "categories": [
+              "cadre"
+            ],
+            "duree": 2,
+            "unite": "mois"
+          },
+          {
+            "motif": "tous",
+            "categories": [
+              "cadre"
+            ],
+            "anciennete_min_annees": 2,
+            "duree": 4,
+            "unite": "mois"
+          }
+        ]
+      },
+      "notes": [
+        "Recherche d'emploi : 2 heures par jour ou une journée par semaine (prorata temps partiel), payées seulement en cas de licenciement."
+      ]
+    },
+    {
+      "id": "maladie",
+      "theme": "maladie",
+      "effet": {
+        "debut": "2023-01-01",
+        "debut_estime": true,
+        "condition": "Titre VII, article 1er (version en vigueur), étendu sous réserve des articles L1226-1 et D1226-1."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-18",
+      "source": [
+        {
+          "texte": "KALITEXT000025805457",
+          "titre_texte": "Convention collective nationale de la branche de l'aide, de l'accompagnement, des soins et des services à domicile du 21 mai 2010",
+          "article": "KALIARTI000047789079",
+          "num": "VII-1"
+        }
+      ],
+      "parametres": {
+        "origine": "toutes",
+        "carence_jours": 3,
+        "anciennete_min_mois": 6,
+        "periode_reference_mois": 12,
+        "deduction_ij": "brutes",
+        "assiette": "brut",
+        "plafond_net": true,
+        "base": "salaire brut moyen des 12 derniers mois (tranches A et B)",
+        "salaire_reference": "salaire brut moyen des 12 derniers mois",
+        "decompte": "années mobiles (12 mois consécutifs)",
+        "paliers": [
+          {
+            "anciennete_min_annees": 0.5,
+            "periodes": [
+              {
+                "jours": 60,
+                "taux": 90
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 20,
+            "periodes": [
+              {
+                "jours": 90,
+                "taux": 90
+              }
+            ]
+          }
+        ]
+      },
+      "notes": [
+        "Carence 3 jours en maladie, aucune en accident du travail ou maladie professionnelle.",
+        "90 % du brut, IJ comprises, sans dépasser 100 % du net.",
+        "Extension sous réserve du légal : après 1 an, le légal ajoute 30 jours à 66,66 % et allonge les durées tous les 5 ans ; il s'applique s'il est plus favorable."
+      ]
+    },
+    {
+      "id": "majorations",
+      "theme": "majorations",
+      "effet": {
+        "debut": "2026-05-25",
+        "condition": "Articles III-19.2, V-18 et V-32 (étendus)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-18",
+      "source": [
+        {
+          "texte": "KALITEXT000025805457",
+          "titre_texte": "Convention collective nationale de la branche de l'aide, de l'accompagnement, des soins et des services à domicile du 21 mai 2010",
+          "article": "KALIARTI000054886269",
+          "num": "III-19.2"
+        },
+        {
+          "texte": "KALITEXT000025805457",
+          "titre_texte": "Convention collective nationale de la branche de l'aide, de l'accompagnement, des soins et des services à domicile du 21 mai 2010",
+          "article": "KALIARTI000044232697",
+          "num": "V-18"
+        },
+        {
+          "texte": "KALITEXT000025805457",
+          "titre_texte": "Convention collective nationale de la branche de l'aide, de l'accompagnement, des soins et des services à domicile du 21 mai 2010",
+          "article": "KALIARTI000044232693",
+          "num": "V-32"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "dimanche",
+            "libelle": "Heures du dimanche (ou repos de 45 %)",
+            "taux": 45,
+            "unite": "pourcent"
+          },
+          {
+            "type": "jour_ferie",
+            "libelle": "Heures d'un jour férié, hors 1er mai (ou repos de 45 %)",
+            "taux": 45,
+            "unite": "pourcent"
+          },
+          {
+            "type": "nuit",
+            "libelle": "Travailleurs de nuit (22 h - 7 h) : majoration de 5 % + repos de 5 %",
+            "de_heure": 22,
+            "a_heure": 7,
+            "taux": 5,
+            "unite": "pourcent"
+          }
+        ]
+      },
+      "notes": [
+        "Repos compensateur à prendre dans les 2 mois.",
+        "1er mai : régime légal."
+      ]
+    },
+    {
+      "id": "nuit",
+      "theme": "nuit",
+      "effet": {
+        "debut": "2022-03-01",
+        "condition": "Titre V, chapitre II, modifié par l'avenant n° 49-2021 (étendu)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-18",
+      "source": [
+        {
+          "texte": "KALITEXT000025805457",
+          "titre_texte": "Convention collective nationale de la branche de l'aide, de l'accompagnement, des soins et des services à domicile du 21 mai 2010",
+          "article": "KALIARTI000025805662",
+          "num": "V-25"
+        },
+        {
+          "texte": "KALITEXT000025805457",
+          "titre_texte": "Convention collective nationale de la branche de l'aide, de l'accompagnement, des soins et des services à domicile du 21 mai 2010",
+          "article": "KALIARTI000044392521",
+          "num": "V-26"
+        },
+        {
+          "texte": "KALITEXT000025805457",
+          "titre_texte": "Convention collective nationale de la branche de l'aide, de l'accompagnement, des soins et des services à domicile du 21 mai 2010",
+          "article": "KALIARTI000044232693",
+          "num": "V-32"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "plage",
+            "libelle": "Plage de nuit",
+            "valeur": "22 h - 7 h"
+          },
+          {
+            "type": "contrepartie_financiere",
+            "libelle": "Travailleurs de nuit",
+            "valeur": "+5 % du taux horaire"
+          },
+          {
+            "type": "contrepartie_repos",
+            "libelle": "Travailleurs de nuit",
+            "valeur": "Repos de 5 % du temps de nuit, sous 2 mois"
+          }
+        ]
+      }
+    },
+    {
+      "id": "conges",
+      "theme": "conges",
+      "effet": {
+        "debut": "2025-12-01",
+        "debut_estime": true,
+        "condition": "Article V-24 dans sa version en vigueur (étendu)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-18",
+      "source": [
+        {
+          "texte": "KALITEXT000025805457",
+          "titre_texte": "Convention collective nationale de la branche de l'aide, de l'accompagnement, des soins et des services à domicile du 21 mai 2010",
+          "article": "KALIARTI000054174018",
+          "num": "V-24.4"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "anciennete",
+            "libelle": "5 ans d'ancienneté dans l'entreprise",
+            "jours": 1,
+            "unite": "ouvres",
+            "anciennete_min_annees": 5
+          },
+          {
+            "type": "anciennete",
+            "libelle": "10 ans",
+            "jours": 2,
+            "unite": "ouvres",
+            "anciennete_min_annees": 10
+          },
+          {
+            "type": "anciennete",
+            "libelle": "15 ans",
+            "jours": 3,
+            "unite": "ouvres",
+            "anciennete_min_annees": 15
+          },
+          {
+            "type": "anciennete",
+            "libelle": "20 ans",
+            "jours": 5,
+            "unite": "ouvres",
+            "anciennete_min_annees": 20
+          },
+          {
+            "type": "anciennete",
+            "libelle": "30 ans",
+            "jours": 6,
+            "unite": "ouvres",
+            "anciennete_min_annees": 30
+          },
+          {
+            "type": "anciennete",
+            "libelle": "40 ans",
+            "jours": 7,
+            "unite": "ouvres",
+            "anciennete_min_annees": 40
+          }
+        ]
+      },
+      "notes": [
+        "Ancienneté réduite des absences non assimilées ; maladie assimilée dans la limite de 30 jours par période.",
+        "Date d'effet de la version en vigueur non relevée."
+      ]
+    },
+    {
+      "id": "absences",
+      "theme": "absences",
+      "effet": {
+        "debut": "2025-12-01",
+        "debut_estime": true,
+        "condition": "Article V-24.5 dans sa version en vigueur (étendu)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-18",
+      "source": [
+        {
+          "texte": "KALITEXT000025805457",
+          "titre_texte": "Convention collective nationale de la branche de l'aide, de l'accompagnement, des soins et des services à domicile du 21 mai 2010",
+          "article": "KALIARTI000054174018",
+          "num": "V-24.5"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "evenement": "mariage_pacs",
+            "libelle": "Mariage ou PACS du salarié",
+            "jours": 5,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "mariage_enfant",
+            "libelle": "Mariage d'un enfant",
+            "jours": 2,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "naissance",
+            "libelle": "Naissance ou adoption",
+            "jours": 3,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "handicap_enfant",
+            "libelle": "Annonce du handicap, d'une pathologie chronique ou d'un cancer chez l'enfant",
+            "jours": 5,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "deces_conjoint",
+            "libelle": "Décès du conjoint, concubin ou partenaire de PACS",
+            "jours": 5,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "deces_enfant",
+            "libelle": "Décès d'un enfant de moins de 25 ans (ou lui-même parent) ou d'une personne à charge de moins de 25 ans",
+            "jours": 14,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "deces_enfant",
+            "libelle": "Décès d'un enfant (autres cas)",
+            "jours": 12,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "deces_parent",
+            "libelle": "Décès du père ou de la mère",
+            "jours": 3,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "deces_beau_parent",
+            "libelle": "Décès d'un beau-parent",
+            "jours": 3,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "deces_petit_enfant",
+            "libelle": "Décès d'un petit-enfant",
+            "jours": 2,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "deces_grand_parent",
+            "libelle": "Décès d'un grand-parent ou arrière-grand-parent",
+            "jours": 1,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "deces_frere_soeur",
+            "libelle": "Décès d'un frère ou d'une sœur",
+            "jours": 3,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "autre",
+            "libelle": "Décès d'un demi-frère, d'une demi-sœur, d'un beau-frère ou d'une belle-sœur",
+            "jours": 1,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "autre",
+            "libelle": "Médaille du travail",
+            "jours": 1,
+            "unite": "ouvres",
+            "anciennete_min_mois": 6
+          },
+          {
+            "evenement": "demenagement",
+            "libelle": "Déménagement (une fois tous les 3 ans)",
+            "jours": 1,
+            "unite": "ouvres",
+            "anciennete_min_mois": 12
+          }
+        ]
+      },
+      "notes": [
+        "Les jours incluent les congés légaux pour chaque événement."
+      ]
+    },
+    {
+      "id": "avantages",
+      "theme": "avantages",
+      "effet": {
+        "debut": "2023-01-01",
+        "condition": "Article V-14 modifié par l'avenant n° 50-2022, agréé et étendu."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-18",
+      "source": [
+        {
+          "texte": "KALITEXT000046725916",
+          "titre_texte": "Avenant n° 50-2022 du 23 mars 2022 relatif à l'indemnité kilométrique",
+          "article": "KALIARTI000047495024",
+          "num": "V-14"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "autre",
+            "libelle": "Indemnité kilométrique, véhicule automobile",
+            "montant": 0.38,
+            "unite": "par km"
+          },
+          {
+            "type": "autre",
+            "libelle": "Indemnité kilométrique, deux-roues à moteur",
+            "montant": 0.16,
+            "unite": "par km"
+          },
+          {
+            "type": "autre",
+            "libelle": "Transports en commun (à partir d'un mi-temps)",
+            "valeur": "Abonnement pris en charge à 100 %"
+          },
+          {
+            "type": "autre",
+            "libelle": "Temps de déplacement entre deux interventions d'une même demi-journée",
+            "valeur": "Temps de travail effectif rémunéré"
+          }
+        ]
+      }
+    },
+    {
+      "id": "contrats",
+      "theme": "contrats_particuliers",
+      "effet": {
+        "debut": "2024-01-01",
+        "condition": "Titre V (CDI intermittent, art. 44 et suivants), étendu."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-18",
+      "source": [
+        {
+          "texte": "KALITEXT000025805457",
+          "titre_texte": "Convention collective nationale de la branche de l'aide, de l'accompagnement, des soins et des services à domicile du 21 mai 2010",
+          "article": "KALIARTI000051319906",
+          "num": "V-44"
+        },
+        {
+          "texte": "KALITEXT000025805457",
+          "titre_texte": "Convention collective nationale de la branche de l'aide, de l'accompagnement, des soins et des services à domicile du 21 mai 2010",
+          "article": "KALIARTI000025805687",
+          "num": "V-49"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "intermittent",
+            "libelle": "CDI intermittent (garde d'enfants notamment), rémunération lissable avec l'accord du salarié",
+            "article": "V-44 à V-49"
+          }
+        ]
+      },
+      "notes": [
+        "Apprentissage : rémunération conventionnelle majorée (art. 21.4 du titre formation), non modélisée ici."
+      ]
+    }
+  ],
+  "sans_disposition": {
+    "feries": "Pas de liste de jours fériés chômés : code du travail ; heures travaillées un jour férié majorées (thème Majorations)."
+  }
+}

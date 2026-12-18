@@ -1,0 +1,598 @@
+{
+  "idcc": "1261",
+  "titre": "Convention collective nationale des acteurs du lien social et familial : centres sociaux et socioculturels, associations d'accueil de jeunes enfants, associations de développement social local du 4 juin 1983",
+  "titre_court": "Acteurs du lien social et familial (ALISFA)",
+  "mots_cles": [
+    "ALISFA",
+    "centre social",
+    "centre socioculturel",
+    "crèche associative",
+    "halte-garderie",
+    "accueil de jeunes enfants",
+    "EAJE",
+    "développement social local",
+    "multi-accueil"
+  ],
+  "kali": {
+    "cont": "KALICONT000005635384",
+    "piste": "2026-12-18"
+  },
+  "classifications": [
+    {
+      "id": "pesee",
+      "libelle": "Classification par pesée des emplois (chapitre XII) : salaire socle + points",
+      "niveaux": [
+        {
+          "id": "socle",
+          "libelle": "Salaire socle (premier niveau de chaque critère) ; salaire additionnel = points de pesée × valeur du point",
+          "categorie": "employe",
+          "coefficient": 0,
+          "alias_dsn": []
+        }
+      ]
+    }
+  ],
+  "regles": [
+    {
+      "id": "minima.socle",
+      "theme": "minima",
+      "effet": {
+        "debut": "2025-01-01",
+        "condition": "Chapitre V (système de rémunération) dans sa version en vigueur depuis le 1er janvier 2025 (étendu)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-18",
+      "source": [
+        {
+          "texte": "KALITEXT000005677408",
+          "titre_texte": "Convention collective nationale des acteurs du lien social et familial : centres sociaux et socioculturels, associations d'accueil de jeunes enfants, associations de développement social local du 4 juin 1983",
+          "article": "KALIARTI000051320281",
+          "num": "V-1"
+        },
+        {
+          "texte": "KALITEXT000005677408",
+          "titre_texte": "Convention collective nationale des acteurs du lien social et familial : centres sociaux et socioculturels, associations d'accueil de jeunes enfants, associations de développement social local du 4 juin 1983",
+          "article": "KALIARTI000048577035",
+          "num": "V-4"
+        }
+      ],
+      "parametres": {
+        "unite": "annuel",
+        "valeur_point": 55,
+        "fixe": 22100,
+        "base_horaire_mensuelle": 151.67,
+        "valeurs": [
+          {
+            "niveau": "socle",
+            "montant": 22100
+          }
+        ],
+        "assiette": "Salaire socle + pesée de l'emploi × 55 € + points d'ancienneté de branche et de compétences × 55 €"
+      },
+      "notes": [
+        "Montants fixés « au 1er janvier 2024 » par le texte en vigueur : aucun avenant de revalorisation postérieur dans KALI au 18/12/2026 (à vérifier sur alisfa.fr).",
+        "Le salaire socle (22 100 € par an, 1 841,67 € par mois) est sous le SMIC au 1er décembre 2026 (22 768,20 € par an) : le SMIC s'applique.",
+        "Annuels, payés par douzième, sur un équivalent temps plein.",
+        "La pesée (points par critère) dépend de l'emploi : pas de grille fermée de niveaux."
+      ]
+    },
+    {
+      "id": "anciennete",
+      "theme": "anciennete",
+      "effet": {
+        "debut": "2025-01-01",
+        "condition": "Chapitre V (système de rémunération) dans sa version en vigueur depuis le 1er janvier 2025 (étendu)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-18",
+      "source": [
+        {
+          "texte": "KALITEXT000005677408",
+          "titre_texte": "Convention collective nationale des acteurs du lien social et familial : centres sociaux et socioculturels, associations d'accueil de jeunes enfants, associations de développement social local du 4 juin 1983",
+          "article": "KALIARTI000051320281",
+          "num": "V-1.2"
+        }
+      ],
+      "parametres": {
+        "base": "valeur_point",
+        "paliers": [
+          {
+            "annees": 1,
+            "taux": 0
+          }
+        ],
+        "incluse_dans_minimum": true,
+        "annees_min": 1,
+        "formule": "1 point par an (55 € par an) à la date anniversaire d'embauche, pour l'ancienneté dans la branche ALISFA (50 % du point de 0,23 à 0,50 ETP, 25 % en dessous). S'ajoute au salaire minimum hiérarchique, avec les points de compétences (4 paliers, tous les 24 mois)."
+      },
+      "notes": [
+        "Reprise obligatoire des points acquis chez un employeur ALISFA précédent (1 point par an au plus) ; 50 % après une interruption, sous conditions."
+      ]
+    },
+    {
+      "id": "rag",
+      "theme": "assiette_minima",
+      "effet": {
+        "debut": "2025-01-01",
+        "condition": "Chapitre V (système de rémunération) dans sa version en vigueur depuis le 1er janvier 2025 (étendu)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-18",
+      "source": [
+        {
+          "texte": "KALITEXT000005677408",
+          "titre_texte": "Convention collective nationale des acteurs du lien social et familial : centres sociaux et socioculturels, associations d'accueil de jeunes enfants, associations de développement social local du 4 juin 1983",
+          "article": "KALIARTI000048577035",
+          "num": "V-4"
+        }
+      ],
+      "parametres": {
+        "periode": "annuelle",
+        "inclus": [
+          "Salaire socle",
+          "Salaire additionnel (pesée de l'emploi)",
+          "Points d'ancienneté de branche et de compétences"
+        ],
+        "formule": "Rémunération de base + valorisation de l'expérience ≥ salaire minimum hiérarchique, sur un équivalent temps plein."
+      }
+    },
+    {
+      "id": "essai",
+      "theme": "periode_essai",
+      "effet": {
+        "debut": "2013-01-01",
+        "debut_estime": true,
+        "condition": "Article 4 du chapitre III modifié (version en vigueur), étendu."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-18",
+      "source": [
+        {
+          "texte": "KALITEXT000005677408",
+          "titre_texte": "Convention collective nationale des acteurs du lien social et familial : centres sociaux et socioculturels, associations d'accueil de jeunes enfants, associations de développement social local du 4 juin 1983",
+          "article": "KALIARTI000026702106",
+          "num": "III-4"
+        }
+      ],
+      "parametres": {
+        "conclu_le": "2012-10-01",
+        "lignes": [
+          {
+            "categories": [
+              "employe",
+              "technicien",
+              "agent_maitrise"
+            ],
+            "duree": 2,
+            "unite": "mois",
+            "renouvellement": 2
+          },
+          {
+            "categories": [
+              "cadre"
+            ],
+            "duree": 4,
+            "unite": "mois",
+            "renouvellement": 4
+          }
+        ]
+      },
+      "notes": [
+        "Renouvellement prévu au contrat initial, notifié lors d'un entretien.",
+        "Date de l'avenant non relevée (version en vigueur)."
+      ]
+    },
+    {
+      "id": "preavis",
+      "theme": "preavis",
+      "effet": {
+        "debut": "2005-01-14",
+        "condition": "Convention étendue ; article dans sa version en vigueur."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-18",
+      "source": [
+        {
+          "texte": "KALITEXT000005677408",
+          "titre_texte": "Convention collective nationale des acteurs du lien social et familial : centres sociaux et socioculturels, associations d'accueil de jeunes enfants, associations de développement social local du 4 juin 1983",
+          "article": "KALIARTI000005845445",
+          "num": "III-7"
+        },
+        {
+          "texte": "KALITEXT000005677408",
+          "titre_texte": "Convention collective nationale des acteurs du lien social et familial : centres sociaux et socioculturels, associations d'accueil de jeunes enfants, associations de développement social local du 4 juin 1983",
+          "article": "KALIARTI000052844883",
+          "num": "XI-4"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "motif": "tous",
+            "categories": [
+              "employe",
+              "technicien",
+              "agent_maitrise"
+            ],
+            "duree": 1,
+            "unite": "mois"
+          },
+          {
+            "motif": "licenciement",
+            "categories": [
+              "employe",
+              "technicien",
+              "agent_maitrise"
+            ],
+            "anciennete_min_annees": 2,
+            "duree": 2,
+            "unite": "mois"
+          },
+          {
+            "motif": "tous",
+            "categories": [
+              "cadre"
+            ],
+            "duree": 3,
+            "unite": "mois"
+          }
+        ]
+      },
+      "notes": [
+        "Recherche d'emploi : 2 heures par jour ou une journée par semaine, payées en cas de licenciement.",
+        "Coordinateurs responsables de crèche (annexe VI) : règles propres."
+      ]
+    },
+    {
+      "id": "maladie",
+      "theme": "maladie",
+      "effet": {
+        "debut": "2016-01-01",
+        "condition": "Article 1 du chapitre IX dans sa version en vigueur depuis le 1er janvier 2016 (étendu)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-18",
+      "source": [
+        {
+          "texte": "KALITEXT000005677408",
+          "titre_texte": "Convention collective nationale des acteurs du lien social et familial : centres sociaux et socioculturels, associations d'accueil de jeunes enfants, associations de développement social local du 4 juin 1983",
+          "article": "KALIARTI000031584001",
+          "num": "IX-1"
+        },
+        {
+          "texte": "KALITEXT000005677408",
+          "titre_texte": "Convention collective nationale des acteurs du lien social et familial : centres sociaux et socioculturels, associations d'accueil de jeunes enfants, associations de développement social local du 4 juin 1983",
+          "article": "KALIARTI000005845344",
+          "num": "IX-4"
+        }
+      ],
+      "parametres": {
+        "origine": "toutes",
+        "carence_jours": 0,
+        "anciennete_min_mois": 4,
+        "periode_reference_mois": 12,
+        "deduction_ij": "brutes",
+        "assiette": "net",
+        "base": "rémunération nette qu'il aurait perçue",
+        "salaire_reference": "rémunération nette",
+        "decompte": "12 mois précédents",
+        "paliers": [
+          {
+            "anciennete_min_annees": 0.33,
+            "periodes": [
+              {
+                "jours": 90,
+                "taux": 100
+              },
+              {
+                "jours": 90,
+                "taux": 75
+              }
+            ]
+          }
+        ]
+      },
+      "notes": [
+        "4 mois d'ancienneté consécutifs (pas de condition en Alsace-Moselle).",
+        "Dès le 1er jour pour 2 arrêts sur 12 mois ; au-delà, à partir du 4e jour (sauf AT/MP, ALD, grossesse).",
+        "Crèches de l'annexe VI : dispositions propres non modélisées."
+      ]
+    },
+    {
+      "id": "majorations",
+      "theme": "majorations",
+      "effet": {
+        "debut": "2003-03-27",
+        "condition": "Article 1.3.2 du chapitre IV (avenant du 27 mars 2003), étendu."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-18",
+      "source": [
+        {
+          "texte": "KALITEXT000005677408",
+          "titre_texte": "Convention collective nationale des acteurs du lien social et familial : centres sociaux et socioculturels, associations d'accueil de jeunes enfants, associations de développement social local du 4 juin 1983",
+          "article": "KALIARTI000028511420",
+          "num": "IV-1.3.2"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "dimanche",
+            "libelle": "Dimanche travaillé : repos compensateur majoré de 50 %",
+            "taux": 50,
+            "unite": "repos_pourcent"
+          },
+          {
+            "type": "jour_ferie",
+            "libelle": "Jour férié travaillé : repos compensateur majoré de 50 %",
+            "taux": 50,
+            "unite": "repos_pourcent"
+          },
+          {
+            "type": "heures_complementaires",
+            "libelle": "Temps partiel aménagé sur la période : heures complémentaires",
+            "taux": 15,
+            "unite": "pourcent"
+          }
+        ]
+      },
+      "notes": [
+        "Heures supplémentaires : repos compensateur de remplacement (heures + majorations légales), à prendre sous 2 mois par journée entière."
+      ]
+    },
+    {
+      "id": "feries",
+      "theme": "feries",
+      "effet": {
+        "debut": "2005-01-14",
+        "condition": "Convention étendue ; article dans sa version en vigueur."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-18",
+      "source": [
+        {
+          "texte": "KALITEXT000005677408",
+          "titre_texte": "Convention collective nationale des acteurs du lien social et familial : centres sociaux et socioculturels, associations d'accueil de jeunes enfants, associations de développement social local du 4 juin 1983",
+          "article": "KALIARTI000005845514",
+          "num": "VI-3"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "chomes",
+            "libelle": "Jours fériés conventionnels : 1er janvier, lundi de Pâques, 8 mai, Ascension, lundi de Pentecôte, 14 juillet, 15 août, 1er novembre, 11 novembre, 25 décembre (+ 1er mai légal)",
+            "jours": 11
+          },
+          {
+            "type": "travaille",
+            "libelle": "Férié travaillé",
+            "valeur": "Repos compensateur de durée équivalente majorée de 50 %"
+          }
+        ]
+      }
+    },
+    {
+      "id": "conges",
+      "theme": "conges",
+      "effet": {
+        "debut": "2010-10-01",
+        "condition": "Article 2 du chapitre VI (accord n° 04-09), étendu."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-18",
+      "source": [
+        {
+          "texte": "KALITEXT000005677408",
+          "titre_texte": "Convention collective nationale des acteurs du lien social et familial : centres sociaux et socioculturels, associations d'accueil de jeunes enfants, associations de développement social local du 4 juin 1983",
+          "article": "KALIARTI000005845506",
+          "num": "VI-1"
+        },
+        {
+          "texte": "KALITEXT000005677408",
+          "titre_texte": "Convention collective nationale des acteurs du lien social et familial : centres sociaux et socioculturels, associations d'accueil de jeunes enfants, associations de développement social local du 4 juin 1983",
+          "article": "KALIARTI000022090481",
+          "num": "VI-2"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "autre",
+            "libelle": "Congés supplémentaires : 1 jour par mois du 1er octobre au 31 mai",
+            "jours": 8,
+            "unite": "ouvres",
+            "condition": "Au prorata pour les temps partiels ; à prendre du 1er novembre au 30 juin. Pas dans les crèches de l'annexe VI"
+          },
+          {
+            "type": "autre",
+            "libelle": "Délai de route (salariés originaires d'outre-mer ou de l'étranger)",
+            "jours": 2,
+            "unite": "ouvres",
+            "condition": "Si le voyage aller dépasse 24 heures"
+          }
+        ]
+      },
+      "notes": [
+        "Congé principal exprimé en jours ouvrés : 25 jours."
+      ]
+    },
+    {
+      "id": "absences",
+      "theme": "absences",
+      "effet": {
+        "debut": "2005-01-14",
+        "condition": "Convention étendue ; article dans sa version en vigueur."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-18",
+      "source": [
+        {
+          "texte": "KALITEXT000005677408",
+          "titre_texte": "Convention collective nationale des acteurs du lien social et familial : centres sociaux et socioculturels, associations d'accueil de jeunes enfants, associations de développement social local du 4 juin 1983",
+          "article": "KALIARTI000005845517",
+          "num": "VI-4"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "evenement": "mariage_pacs",
+            "libelle": "Mariage du salarié",
+            "jours": 5,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "mariage_enfant",
+            "libelle": "Mariage d'un enfant",
+            "jours": 2,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "autre",
+            "libelle": "Mariage d'un frère, d'une sœur, d'un beau-frère, d'une belle-sœur",
+            "jours": 1,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "naissance",
+            "libelle": "Naissance ou adoption",
+            "jours": 3,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "deces_conjoint",
+            "libelle": "Décès du conjoint",
+            "jours": 5,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "deces_enfant",
+            "libelle": "Décès d'un enfant",
+            "jours": 5,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "deces_grand_parent",
+            "libelle": "Décès d'un grand-parent",
+            "jours": 2,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "deces_parent",
+            "libelle": "Décès du père ou de la mère",
+            "jours": 2,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "deces_beau_parent",
+            "libelle": "Décès d'un beau-parent",
+            "jours": 2,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "deces_frere_soeur",
+            "libelle": "Décès d'un frère, d'une sœur, d'un beau-frère, d'une belle-sœur",
+            "jours": 2,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "demenagement",
+            "libelle": "Déménagement",
+            "jours": 1,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "enfant_malade",
+            "libelle": "Enfant malade de moins de 16 ans",
+            "jours": 10,
+            "unite": "ouvres",
+            "condition": "Par an, rémunérés, sur certificat (pas dans les crèches de l'annexe VI)"
+          }
+        ]
+      },
+      "notes": [
+        "Le minimum légal (L3142-4) est plus favorable pour le PACS, les décès d'un enfant, des parents, beaux-parents, frères et sœurs (3 jours) et le handicap d'un enfant : il s'applique."
+      ]
+    },
+    {
+      "id": "avantages",
+      "theme": "avantages",
+      "effet": {
+        "debut": "2005-01-14",
+        "condition": "Convention étendue ; article dans sa version en vigueur."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-18",
+      "source": [
+        {
+          "texte": "KALITEXT000005677408",
+          "titre_texte": "Convention collective nationale des acteurs du lien social et familial : centres sociaux et socioculturels, associations d'accueil de jeunes enfants, associations de développement social local du 4 juin 1983",
+          "article": "KALIARTI000005845521",
+          "num": "VII"
+        },
+        {
+          "texte": "KALITEXT000005677408",
+          "titre_texte": "Convention collective nationale des acteurs du lien social et familial : centres sociaux et socioculturels, associations d'accueil de jeunes enfants, associations de développement social local du 4 juin 1983",
+          "article": "KALIARTI000039137574",
+          "num": "VII-1"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "autre",
+            "libelle": "Frais professionnels occasionnels remboursés ; véhicule personnel indemnisé",
+            "valeur": "Selon les modalités du chapitre VII"
+          }
+        ]
+      }
+    },
+    {
+      "id": "contrats",
+      "theme": "contrats_particuliers",
+      "effet": {
+        "debut": "2005-01-14",
+        "condition": "Convention étendue ; article dans sa version en vigueur."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-18",
+      "source": [
+        {
+          "texte": "KALITEXT000005677408",
+          "titre_texte": "Convention collective nationale des acteurs du lien social et familial : centres sociaux et socioculturels, associations d'accueil de jeunes enfants, associations de développement social local du 4 juin 1983",
+          "article": "KALIARTI000019140374",
+          "num": "IV-6"
+        },
+        {
+          "texte": "KALITEXT000005677408",
+          "titre_texte": "Convention collective nationale des acteurs du lien social et familial : centres sociaux et socioculturels, associations d'accueil de jeunes enfants, associations de développement social local du 4 juin 1983",
+          "article": "KALIARTI000005845477",
+          "num": "IV-3"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "intermittent",
+            "libelle": "CDI intermittent (activités liées aux rythmes scolaires et aux vacances)",
+            "article": "IV-6"
+          },
+          {
+            "type": "autre",
+            "libelle": "Camps et séjours : conditions particulières de temps de travail et de repos",
+            "article": "IV-3"
+          }
+        ]
+      },
+      "notes": [
+        "Pas de barème conventionnel pour l'apprentissage ou la professionnalisation : barèmes légaux."
+      ]
+    }
+  ],
+  "sans_disposition": {
+    "primes": "Pas de 13e mois ni de prime conventionnelle (valorisation par points).",
+    "nuit": "Pas de clause sur le travail de nuit : code du travail."
+  }
+}
