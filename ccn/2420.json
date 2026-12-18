@@ -807,6 +807,559 @@
         "Art. 7.13 (non étendu, comme le barème) : même rédaction que l'art. 8.13 des ETAM, maladie et accidents comptés. Fractions d'année arrondies au douzième le plus proche (non modélisé). Les autres absences suivent le Code du travail. (Relu sur Légifrance le 24/11/2026.)",
         "Repris de l’outil de calcul d’indemnités de rupture (V4.10), qui applique cette règle à l’ancienneté de l’indemnité. Les absences non citées suivent le Code du travail."
       ]
+    },
+    {
+      "id": "indemnites.2420",
+      "theme": "indemnites",
+      "effet": {
+        "debut": "2026-11-24",
+        "debut_estime": true,
+        "condition": "Règle en vigueur à la date de l'outil de calcul d'indemnités V4.10 (novembre 2026) ; date d'effet du texte non relevée."
+      },
+      "statut": "brouillon",
+      "source": [
+        {
+          "texte": "KALITEXT000017941844",
+          "article": "KALIARTI000017941934",
+          "num": "7.5",
+          "titre_texte": "Texte de base : Convention collective nationale des cadres du bâtiment du 1er juin 2004"
+        },
+        {
+          "texte": "KALITEXT000017941844",
+          "article": "KALIARTI000017941938",
+          "num": "7.7",
+          "titre_texte": "Texte de base : Convention collective nationale des cadres du bâtiment du 1er juin 2004"
+        },
+        {
+          "texte": "KALITEXT000017941844",
+          "article": "KALIARTI000017941939",
+          "num": "7.8",
+          "titre_texte": "Texte de base : Convention collective nationale des cadres du bâtiment du 1er juin 2004"
+        },
+        {
+          "texte": "KALITEXT000017941844",
+          "article": "KALIARTI000017941941",
+          "num": "7.10",
+          "titre_texte": "Texte de base : Convention collective nationale des cadres du bâtiment du 1er juin 2004"
+        }
+      ],
+      "parametres": {
+        "salaire_reference": "moyenne_12",
+        "lignes": [
+          {
+            "motifs": [
+              "licenciement",
+              "inaptitude_non_pro",
+              "rupture_conventionnelle",
+              "mise_retraite"
+            ],
+            "formule": "Bâtiment cadres (texte non étendu, entreprise non adhérente) : renvoi au calcul légal (1/4 de mois par année jusqu'à 10 ans, 1/3 au-delà) = 2,5 mois.",
+            "renvoi_legal": true,
+            "anciennete_min_mois": 8,
+            "comparaison_legal": "egal",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0.25,
+                "legal": 0.25
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0.5,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 1.25,
+                "legal": 1.25
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 2,
+                "legal": 2.0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 2.5,
+                "legal": 2.5
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 4.1667,
+                "legal": 4.1667
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 5.8333,
+                "legal": 5.8333
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 7.5,
+                "legal": 7.5
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 9.1667,
+                "legal": 9.1667
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 12.5,
+                "legal": 12.5
+              }
+            ]
+          },
+          {
+            "motifs": [
+              "inaptitude_pro"
+            ],
+            "formule": "Bâtiment cadres (texte non étendu, entreprise non adhérente) : renvoi au calcul légal (1/4 de mois par année jusqu'à 10 ans, 1/3 au-delà) = 2,5 mois.",
+            "renvoi_legal": true,
+            "anciennete_min_mois": 8,
+            "comparaison_legal": "moins_favorable",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0.25,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0.5,
+                "legal": 1.0
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 1.25,
+                "legal": 2.5
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 2,
+                "legal": 4.0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 2.5,
+                "legal": 5.0
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 4.1667,
+                "legal": 8.3333
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 5.8333,
+                "legal": 11.6667
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 7.5,
+                "legal": 15.0
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 9.1667,
+                "legal": 18.3333
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 12.5,
+                "legal": 25.0
+              }
+            ]
+          },
+          {
+            "motifs": [
+              "depart_retraite"
+            ],
+            "formule": "Bâtiment cadres (texte non étendu, entreprise non adhérente) : renvoi au barème légal (D1237-1) = 0,5 mois.",
+            "renvoi_legal": true,
+            "anciennete_min_mois": 120,
+            "comparaison_legal": "egal",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 0,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 0,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 0.5,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 1,
+                "legal": 1
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 1.5,
+                "legal": 1.5
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 1.5,
+                "legal": 1.5
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 2,
+                "legal": 2
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 2,
+                "legal": 2
+              }
+            ]
+          }
+        ],
+        "notes": [
+          "Relu sur Légifrance (art. 7.5, 7.7, 7.8, 7.10). Texte « en vigueur non étendu » : barème appliqué seulement si la case « entreprise adhérente » est cochée ; sinon, minimum légal.",
+          "Licenciement : 3/10 de mois par année dès 2 ans révolus jusqu'à 10 ans, 6/10 au-delà, plafond 15 mois, majoration de 10 % au-delà de 55 ans. Mise à la retraite (art. 7.7, y compris après 65 ans, art. 7.8) : 2/10 puis 5/10 au-delà de 10 ans, plafond 12 mois. Départ (art. 7.10, plus de 60 ans, ou dès 55 ans avec liquidation de la retraite) : 1,5/10 puis 3/10 au-delà de 10 ans, plafond 8 mois.",
+          "Rémunération de référence prévue par la convention : dernier mois avant notification + 1/12 de la part variable (vos fiches utilisent la moyenne des 12 mois).",
+          "Inaptitude d'origine professionnelle : l'indemnité conventionnelle est doublée (lecture de l'outil de calcul d'indemnités)."
+        ]
+      },
+      "notes": [
+        "Reprise automatique de l'outil de calcul d'indemnités V4.10 (moteur contrôlé contre le simulateur du Code du travail numérique). Barème en mois de salaire de référence, calculé pour un salarié de 45 ans (et 58 ans si l'âge change le montant).",
+        "Entreprises non adhérentes à une organisation signataire (texte non étendu) : la règle des adhérents est donnée à part."
+      ]
+    },
+    {
+      "id": "indemnites.2420.adherents",
+      "theme": "indemnites",
+      "effet": {
+        "debut": "2026-11-24",
+        "debut_estime": true,
+        "condition": "Règle en vigueur à la date de l'outil de calcul d'indemnités V4.10 (novembre 2026) ; date d'effet du texte non relevée."
+      },
+      "statut": "brouillon",
+      "source": [
+        {
+          "texte": "KALITEXT000017941844",
+          "article": "KALIARTI000017941938",
+          "num": "7.7",
+          "titre_texte": "Texte de base : Convention collective nationale des cadres du bâtiment du 1er juin 2004"
+        },
+        {
+          "texte": "KALITEXT000017941844",
+          "article": "KALIARTI000017941941",
+          "num": "7.10",
+          "titre_texte": "Texte de base : Convention collective nationale des cadres du bâtiment du 1er juin 2004"
+        },
+        {
+          "texte": "KALITEXT000017941844",
+          "article": "KALIARTI000017941934",
+          "num": "7.5",
+          "titre_texte": "Texte de base : Convention collective nationale des cadres du bâtiment du 1er juin 2004"
+        },
+        {
+          "texte": "KALITEXT000017941844",
+          "article": "KALIARTI000017941939",
+          "num": "7.8",
+          "titre_texte": "Texte de base : Convention collective nationale des cadres du bâtiment du 1er juin 2004"
+        }
+      ],
+      "parametres": {
+        "salaire_reference": "moyenne_12",
+        "lignes": [
+          {
+            "motifs": [
+              "licenciement",
+              "inaptitude_non_pro",
+              "rupture_conventionnelle"
+            ],
+            "formule": "Bâtiment cadres : 3/10 de mois par année jusqu'à 10 ans = 3 mois",
+            "anciennete_min_mois": 24,
+            "comparaison_legal": "variable",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0,
+                "legal": 0.25
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0.6,
+                "legal": 0.5,
+                "mois_58": 0.66
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 1.5,
+                "legal": 1.25,
+                "mois_58": 1.65
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 2.4,
+                "legal": 2.0,
+                "mois_58": 2.64
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 3,
+                "legal": 2.5,
+                "mois_58": 3.3
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 6,
+                "legal": 4.1667,
+                "mois_58": 6.6
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 9,
+                "legal": 5.8333,
+                "mois_58": 9.9
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 12,
+                "legal": 7.5,
+                "mois_58": 13.2
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 15,
+                "legal": 9.1667,
+                "mois_58": 16.5
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 15,
+                "legal": 12.5,
+                "mois_58": 16.5
+              }
+            ]
+          },
+          {
+            "motifs": [
+              "inaptitude_pro"
+            ],
+            "formule": "Bâtiment cadres : 3/10 de mois par année jusqu'à 10 ans = 3 mois",
+            "anciennete_min_mois": 24,
+            "comparaison_legal": "moins_favorable",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0.6,
+                "legal": 1.0,
+                "mois_58": 0.66
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 1.5,
+                "legal": 2.5,
+                "mois_58": 1.65
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 2.4,
+                "legal": 4.0,
+                "mois_58": 2.64
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 3,
+                "legal": 5.0,
+                "mois_58": 3.3
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 6,
+                "legal": 8.3333,
+                "mois_58": 6.6
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 9,
+                "legal": 11.6667,
+                "mois_58": 9.9
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 12,
+                "legal": 15.0,
+                "mois_58": 13.2
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 15,
+                "legal": 18.3333,
+                "mois_58": 16.5
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 15,
+                "legal": 25.0,
+                "mois_58": 16.5
+              }
+            ]
+          },
+          {
+            "motifs": [
+              "mise_retraite"
+            ],
+            "formule": "Bâtiment cadres mise à la retraite (art. 7.7) : 2/10 de mois par année jusqu'à 10 ans = 2 mois",
+            "anciennete_min_mois": 8,
+            "comparaison_legal": "variable",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0.25,
+                "legal": 0.25
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0.4,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 1,
+                "legal": 1.25
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 1.6,
+                "legal": 2.0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 2,
+                "legal": 2.5
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 4.5,
+                "legal": 4.1667
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 7,
+                "legal": 5.8333
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 9.5,
+                "legal": 7.5
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 12,
+                "legal": 9.1667
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 12,
+                "legal": 12.5
+              }
+            ]
+          },
+          {
+            "motifs": [
+              "depart_retraite"
+            ],
+            "formule": "Bâtiment cadres départ à la retraite (art. 7.10) : 1.5/10 de mois par année jusqu'à 10 ans = 1,5 mois",
+            "anciennete_min_mois": 24,
+            "comparaison_legal": "plus_favorable",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0.3,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 0.75,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 1.2,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 1.5,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 3,
+                "legal": 1
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 4.5,
+                "legal": 1.5
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 6,
+                "legal": 1.5
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 7.5,
+                "legal": 2
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 8,
+                "legal": 2
+              }
+            ]
+          }
+        ],
+        "majoration_age": true,
+        "notes": [
+          "Relu sur Légifrance (art. 7.5, 7.7, 7.8, 7.10). Texte « en vigueur non étendu » : barème appliqué seulement si la case « entreprise adhérente » est cochée ; sinon, minimum légal.",
+          "Licenciement : 3/10 de mois par année dès 2 ans révolus jusqu'à 10 ans, 6/10 au-delà, plafond 15 mois, majoration de 10 % au-delà de 55 ans. Mise à la retraite (art. 7.7, y compris après 65 ans, art. 7.8) : 2/10 puis 5/10 au-delà de 10 ans, plafond 12 mois. Départ (art. 7.10, plus de 60 ans, ou dès 55 ans avec liquidation de la retraite) : 1,5/10 puis 3/10 au-delà de 10 ans, plafond 8 mois.",
+          "Rémunération de référence prévue par la convention : dernier mois avant notification + 1/12 de la part variable (vos fiches utilisent la moyenne des 12 mois).",
+          "Inaptitude d'origine professionnelle : l'indemnité conventionnelle est doublée (lecture de l'outil de calcul d'indemnités)."
+        ]
+      },
+      "notes": [
+        "Reprise automatique de l'outil de calcul d'indemnités V4.10 (moteur contrôlé contre le simulateur du Code du travail numérique). Barème en mois de salaire de référence, calculé pour un salarié de 45 ans (et 58 ans si l'âge change le montant)."
+      ],
+      "champ": {
+        "adherents": [
+          "Organisations patronales signataires"
+        ]
+      }
     }
   ],
   "notes": [

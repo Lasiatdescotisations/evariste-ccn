@@ -1709,6 +1709,230 @@
         ],
         "formule": "Le salaire de base seul doit atteindre le minimum (lissage sur 6 mois possible dans le cas de l'article 6.04 d)."
       }
+    },
+    {
+      "id": "indemnites.1090",
+      "theme": "indemnites",
+      "effet": {
+        "debut": "2026-11-24",
+        "debut_estime": true,
+        "condition": "Règle en vigueur à la date de l'outil de calcul d'indemnités V4.10 (novembre 2026) ; date d'effet du texte non relevée."
+      },
+      "statut": "brouillon",
+      "source": [
+        {
+          "texte": "KALITEXT000005685156",
+          "article": "KALIARTI000037958848",
+          "num": "1.13",
+          "titre_texte": "Texte de base : Convention collective nationale du commerce et de la réparation de l'automobile, du cycle et du motocycle et des activités connexes, ainsi que du contrôle technique automobile du 15 janvier 1981. Etendue par arrêté du 30 octobre 1981 JONC 3 décembre 1981."
+        },
+        {
+          "texte": "KALITEXT000005685156",
+          "article": "KALIARTI000037964084",
+          "num": "2.13",
+          "titre_texte": "Texte de base : Convention collective nationale du commerce et de la réparation de l'automobile, du cycle et du motocycle et des activités connexes, ainsi que du contrôle technique automobile du 15 janvier 1981. Etendue par arrêté du 30 octobre 1981 JONC 3 décembre 1981."
+        }
+      ],
+      "parametres": {
+        "salaire_reference": "max_12_3",
+        "lignes": [
+          {
+            "motifs": [
+              "licenciement",
+              "inaptitude_non_pro",
+              "rupture_conventionnelle",
+              "mise_retraite"
+            ],
+            "formule": "Automobile (art. 2.13 et 4.11 : barème légal) : renvoi au calcul légal (1/4 de mois par année jusqu'à 10 ans, 1/3 au-delà) = 2,5 mois.",
+            "renvoi_legal": true,
+            "anciennete_min_mois": 8,
+            "comparaison_legal": "egal",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0.25,
+                "legal": 0.25
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0.5,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 1.25,
+                "legal": 1.25
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 2,
+                "legal": 2.0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 2.5,
+                "legal": 2.5
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 4.1667,
+                "legal": 4.1667
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 5.8333,
+                "legal": 5.8333
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 7.5,
+                "legal": 7.5
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 9.1667,
+                "legal": 9.1667
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 12.5,
+                "legal": 12.5
+              }
+            ]
+          },
+          {
+            "motifs": [
+              "inaptitude_pro"
+            ],
+            "formule": "Automobile (art. 2.13 et 4.11 : barème légal) : renvoi au calcul légal (1/4 de mois par année jusqu'à 10 ans, 1/3 au-delà) = 2,5 mois.",
+            "renvoi_legal": true,
+            "anciennete_min_mois": 8,
+            "comparaison_legal": "moins_favorable",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0.25,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0.5,
+                "legal": 1.0
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 1.25,
+                "legal": 2.5
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 2,
+                "legal": 4.0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 2.5,
+                "legal": 5.0
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 4.1667,
+                "legal": 8.3333
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 5.8333,
+                "legal": 11.6667
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 7.5,
+                "legal": 15.0
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 9.1667,
+                "legal": 18.3333
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 12.5,
+                "legal": 25.0
+              }
+            ]
+          },
+          {
+            "motifs": [
+              "depart_retraite"
+            ],
+            "formule": "Automobile (art. 2.13 et 4.11 : barème légal) : renvoi au barème légal (D1237-1) = 0,5 mois.",
+            "renvoi_legal": true,
+            "anciennete_min_mois": 120,
+            "comparaison_legal": "egal",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 0,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 0,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 0.5,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 1,
+                "legal": 1
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 1.5,
+                "legal": 1.5
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 1.5,
+                "legal": 1.5
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 2,
+                "legal": 2
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 2,
+                "legal": 2
+              }
+            ]
+          }
+        ],
+        "notes": [
+          "Relu sur Légifrance (art. 2.13 ouvriers et employés, art. 4.11 cadres, art. 1.23 retraite) : licenciement dès 8 mois, 1/4 de mois par année jusqu'à 10 ans et 1/3 à partir de la 11e année = barème légal, pour toutes les catégories (l'ancien barème 2/10 + 2/15 n'est plus en vigueur). Salaire : le plus favorable des 12 ou 3 derniers mois.",
+          "Départ à la retraite (art. 1.23 c) : le capital de fin de carrière est versé par l'organisme de prévoyance de la branche (IRP Auto), selon son règlement ; à défaut de fonds suffisant, il incombe à l'employeur. L'outil calcule le minimum légal dû par l'employeur.",
+          "Licenciement d'un salarié d'au moins 50 ans pour inaptitude d'origine professionnelle : règles particulières de l'art. 2.10 d, non calculées. Licenciement à 60 ans et plus : complément de capital de fin de carrière possible (règlement de prévoyance).",
+          "Inaptitude d'origine professionnelle : l'indemnité conventionnelle est doublée (lecture de l'outil de calcul d'indemnités)."
+        ]
+      },
+      "notes": [
+        "Reprise automatique de l'outil de calcul d'indemnités V4.10 (moteur contrôlé contre le simulateur du Code du travail numérique). Barème en mois de salaire de référence, calculé pour un salarié de 45 ans (et 58 ans si l'âge change le montant)."
+      ]
     }
   ],
   "sans_disposition": {

@@ -1170,6 +1170,552 @@
           }
         ]
       }
+    },
+    {
+      "id": "indemnites.1486",
+      "theme": "indemnites",
+      "effet": {
+        "debut": "2026-11-24",
+        "debut_estime": true,
+        "condition": "Règle en vigueur à la date de l'outil de calcul d'indemnités V4.10 (novembre 2026) ; date d'effet du texte non relevée."
+      },
+      "statut": "brouillon",
+      "source": [
+        {
+          "texte": "KALITEXT000005679885",
+          "article": "KALIARTI000047651985",
+          "num": "23 de l’Annexe IV. Enquêteurs. Accord du 16 décembre 1991",
+          "titre_texte": "Annexe IV. Enquêteurs. Accord du 16 décembre 1991"
+        },
+        {
+          "texte": "KALITEXT000005679885",
+          "article": "KALIARTI000005851322",
+          "num": "24 de l’Annexe IV. Enquêteurs. Accord du 16 décembre 1991",
+          "titre_texte": "Annexe IV. Enquêteurs. Accord du 16 décembre 1991"
+        },
+        {
+          "texte": "KALITEXT000044253019",
+          "article": "KALIARTI000047513827",
+          "num": "3.5",
+          "titre_texte": "Texte de base : Convention collective nationale des bureaux d'études techniques, des cabinets d'ingénieurs-conseils et des sociétés de conseils du 15 décembre 1987 mise à jour par avenant n° 46 du 16 juillet 2021 "
+        },
+        {
+          "texte": "KALITEXT000044253019",
+          "article": "KALIARTI000047513898",
+          "num": "11.6",
+          "titre_texte": "Texte de base : Convention collective nationale des bureaux d'études techniques, des cabinets d'ingénieurs-conseils et des sociétés de conseils du 15 décembre 1987 mise à jour par avenant n° 46 du 16 juillet 2021 "
+        },
+        {
+          "texte": "KALITEXT000044253019",
+          "article": "KALIARTI000047513839",
+          "num": "4.5 Avenant n°46",
+          "titre_texte": "Texte de base : Convention collective nationale des bureaux d'études techniques, des cabinets d'ingénieurs-conseils et des sociétés de conseils du 15 décembre 1987 mise à jour par avenant n° 46 du 16 juillet 2021 "
+        }
+      ],
+      "parametres": {
+        "salaire_reference": "moyenne_12",
+        "lignes": [
+          {
+            "motifs": [
+              "licenciement",
+              "inaptitude_non_pro",
+              "rupture_conventionnelle"
+            ],
+            "salaries": "ETAM",
+            "formule": "Syntec art. 4.5 ETAM : 10 an(s) × 1/4 + 0 an(s) × 1/3 = 2,5 mois de salaire (prorata des mois complets). Au-delà de 10 ans, lecture du simulateur du Code du travail numérique (1/3 sur les seules années au-delà de 10 ans), le texte pouvant se lire autrement.",
+            "anciennete_min_mois": 8,
+            "comparaison_legal": "egal",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0.25,
+                "legal": 0.25
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0.5,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 1.25,
+                "legal": 1.25
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 2,
+                "legal": 2.0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 2.5,
+                "legal": 2.5
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 4.1667,
+                "legal": 4.1667
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 5.8333,
+                "legal": 5.8333
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 7.5,
+                "legal": 7.5
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 9.1667,
+                "legal": 9.1667
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 12.5,
+                "legal": 12.5
+              }
+            ]
+          },
+          {
+            "motifs": [
+              "inaptitude_pro"
+            ],
+            "salaries": "ETAM",
+            "formule": "Syntec art. 4.5 ETAM : 10 an(s) × 1/4 + 0 an(s) × 1/3 = 2,5 mois de salaire (prorata des mois complets). Au-delà de 10 ans, lecture du simulateur du Code du travail numérique (1/3 sur les seules années au-delà de 10 ans), le texte pouvant se lire autrement.",
+            "anciennete_min_mois": 8,
+            "comparaison_legal": "moins_favorable",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0.25,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0.5,
+                "legal": 1.0
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 1.25,
+                "legal": 2.5
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 2,
+                "legal": 4.0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 2.5,
+                "legal": 5.0
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 4.1667,
+                "legal": 8.3333
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 5.8333,
+                "legal": 11.6667
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 7.5,
+                "legal": 15.0
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 9.1667,
+                "legal": 18.3333
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 12.5,
+                "legal": 25.0
+              }
+            ]
+          },
+          {
+            "motifs": [
+              "mise_retraite"
+            ],
+            "salaries": "ETAM",
+            "formule": "Syntec art. 4.5 ETAM : 10 an(s) × 1/4 + 0 an(s) × 1/3 = 2,5 mois de salaire (prorata des mois complets). Au-delà de 10 ans, lecture du simulateur du Code du travail numérique (1/3 sur les seules années au-delà de 10 ans), le texte pouvant se lire autrement. | Mise à la retraite : indemnité de l'art. 4.8, au moins égale à l'indemnité conventionnelle de licenciement (le plus élevé des deux retenu).",
+            "anciennete_min_mois": 6,
+            "comparaison_legal": "egal",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0.25,
+                "legal": 0.25
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0.5,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 1.25,
+                "legal": 1.25
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 2,
+                "legal": 2.0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 2.5,
+                "legal": 2.5
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 4.1667,
+                "legal": 4.1667
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 5.8333,
+                "legal": 5.8333
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 7.5,
+                "legal": 7.5
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 9.1667,
+                "legal": 9.1667
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 12.5,
+                "legal": 12.5
+              }
+            ]
+          },
+          {
+            "motifs": [
+              "depart_retraite"
+            ],
+            "salaries": "ETAM",
+            "formule": "Syntec art. 4.8 : 1 mois à 5 ans révolus + 5 année(s) × 1/5 = 2 mois",
+            "anciennete_min_mois": 60,
+            "comparaison_legal": "plus_favorable",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 1,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 1.6,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 2,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 3,
+                "legal": 1
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 4,
+                "legal": 1.5
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 5,
+                "legal": 1.5
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 6,
+                "legal": 2
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 8,
+                "legal": 2
+              }
+            ]
+          },
+          {
+            "motifs": [
+              "licenciement",
+              "inaptitude_non_pro",
+              "rupture_conventionnelle"
+            ],
+            "salaries": "Ingénieurs et cadres",
+            "formule": "Syntec art. 4.5 ingénieurs et cadres : ancienneté de 2 ans ou plus → 1/3 de mois par année de présence sur toute l'ancienneté : 10 an(s) × 1/3 = 3,3333 mois de salaire (prorata des mois complets)",
+            "anciennete_min_mois": 8,
+            "comparaison_legal": "plus_favorable",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0.25,
+                "legal": 0.25
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0.6667,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 1.6667,
+                "legal": 1.25
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 2.6667,
+                "legal": 2.0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 3.3333,
+                "legal": 2.5
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 5,
+                "legal": 4.1667
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 6.6667,
+                "legal": 5.8333
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 8.3333,
+                "legal": 7.5
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 10,
+                "legal": 9.1667
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 13.3333,
+                "legal": 12.5
+              }
+            ]
+          },
+          {
+            "motifs": [
+              "inaptitude_pro"
+            ],
+            "salaries": "Ingénieurs et cadres",
+            "formule": "Syntec art. 4.5 ingénieurs et cadres : ancienneté de 2 ans ou plus → 1/3 de mois par année de présence sur toute l'ancienneté : 10 an(s) × 1/3 = 3,3333 mois de salaire (prorata des mois complets)",
+            "anciennete_min_mois": 8,
+            "comparaison_legal": "moins_favorable",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0.25,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0.6667,
+                "legal": 1.0
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 1.6667,
+                "legal": 2.5
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 2.6667,
+                "legal": 4.0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 3.3333,
+                "legal": 5.0
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 5,
+                "legal": 8.3333
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 6.6667,
+                "legal": 11.6667
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 8.3333,
+                "legal": 15.0
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 10,
+                "legal": 18.3333
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 13.3333,
+                "legal": 25.0
+              }
+            ]
+          },
+          {
+            "motifs": [
+              "mise_retraite"
+            ],
+            "salaries": "Ingénieurs et cadres",
+            "formule": "Syntec art. 4.5 ingénieurs et cadres : ancienneté de 2 ans ou plus → 1/3 de mois par année de présence sur toute l'ancienneté : 10 an(s) × 1/3 = 3,3333 mois de salaire (prorata des mois complets) | Mise à la retraite : indemnité de l'art. 4.8, au moins égale à l'indemnité conventionnelle de licenciement (le plus élevé des deux retenu).",
+            "anciennete_min_mois": 6,
+            "comparaison_legal": "plus_favorable",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0.25,
+                "legal": 0.25
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0.6667,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 1.6667,
+                "legal": 1.25
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 2.6667,
+                "legal": 2.0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 3.3333,
+                "legal": 2.5
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 5,
+                "legal": 4.1667
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 6.6667,
+                "legal": 5.8333
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 8.3333,
+                "legal": 7.5
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 10,
+                "legal": 9.1667
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 13.3333,
+                "legal": 12.5
+              }
+            ]
+          },
+          {
+            "motifs": [
+              "depart_retraite"
+            ],
+            "salaries": "Ingénieurs et cadres",
+            "formule": "Syntec art. 4.8 : 1 mois à 5 ans révolus + 5 année(s) × 1/5 = 2 mois",
+            "anciennete_min_mois": 60,
+            "comparaison_legal": "plus_favorable",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 1,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 1.6,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 2,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 3,
+                "legal": 1
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 4,
+                "legal": 1.5
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 5,
+                "legal": 1.5
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 6,
+                "legal": 2
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 8,
+                "legal": 2
+              }
+            ]
+          }
+        ],
+        "notes": [
+          "Relu sur Légifrance (art. 4.5 et 4.8, texte mis à jour par l'avenant n° 46) : 8 mois d'ancienneté ; ETAM 1/4 de mois par année jusqu'à 10 ans, « après 10 ans d'ancienneté : 1/3 de mois pour chaque année de présence » (1/3 sur les seules années au-delà de 10 ans (lecture arbitrée par l'auteur)) ; cadres 1/4 sous 2 ans, 1/3 sur toutes les années dès 2 ans ; départ 1 mois à 5 ans révolus + 1/5 par année à partir de la 6e ; mise à la retraite au moins égale à l'indemnité conventionnelle de licenciement. Salaire de référence conventionnel : 1/12 de la rémunération des 12 derniers mois (primes prévues au contrat incluses ; majorations d'heures supplémentaires et indemnités de déplacement exclues) : la moyenne 3 mois n'est donc pas retenue pour le calcul conventionnel.",
+          "Aucun plafond ni majoration/minoration prévus par les articles 4.5 et 4.8. Ancienneté (art. 3.7) : maladie et accidents pris en compte dans la limite de 6 mois ininterrompus, seul l'excédent étant déduit (lecture arbitrée par l'auteur) ; maternité, adoption, congés de formation, congés payés ou exceptionnels d'un commun accord, détachements : pris en compte ; paternité, congé parental, congé sans solde, préavis : non précisés (règles légales)."
+        ]
+      },
+      "notes": [
+        "Reprise automatique de l'outil de calcul d'indemnités V4.10 (moteur contrôlé contre le simulateur du Code du travail numérique). Barème en mois de salaire de référence, calculé pour un salarié de 45 ans (et 58 ans si l'âge change le montant)."
+      ]
     }
   ],
   "sans_disposition": {

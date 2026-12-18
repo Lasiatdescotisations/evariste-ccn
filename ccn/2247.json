@@ -614,6 +614,558 @@
           }
         ]
       }
+    },
+    {
+      "id": "indemnites.2247",
+      "theme": "indemnites",
+      "effet": {
+        "debut": "2026-11-24",
+        "debut_estime": true,
+        "condition": "Règle en vigueur à la date de l'outil de calcul d'indemnités V4.10 (novembre 2026) ; date d'effet du texte non relevée."
+      },
+      "statut": "brouillon",
+      "source": [
+        {
+          "num": "Indemnités de rupture",
+          "url": "https://code.travail.gouv.fr/outils/indemnite-licenciement"
+        }
+      ],
+      "parametres": {
+        "salaire_reference": "max_12_3",
+        "lignes": [
+          {
+            "motifs": [
+              "licenciement",
+              "inaptitude_non_pro",
+              "rupture_conventionnelle"
+            ],
+            "formule": "Courtage (art. 37, version étendue) : tranche en cours au prorata (lecture arbitrée par l'auteur), 0,5 + 1 + 25 % / 50 % / 75 % par année = 3,25 mois",
+            "anciennete_min_mois": 12,
+            "comparaison_legal": "variable",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0.2,
+                "legal": 0.25
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0.8333,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 2,
+                "legal": 1.25
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 2.75,
+                "legal": 2.0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 3.25,
+                "legal": 2.5
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 5.75,
+                "legal": 4.1667
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 8.25,
+                "legal": 5.8333
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 12,
+                "legal": 7.5
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 15,
+                "legal": 9.1667
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 15,
+                "legal": 12.5
+              }
+            ]
+          },
+          {
+            "motifs": [
+              "inaptitude_pro"
+            ],
+            "formule": "Courtage (art. 37, version étendue) : tranche en cours au prorata (lecture arbitrée par l'auteur), 0,5 + 1 + 25 % / 50 % / 75 % par année = 3,25 mois",
+            "anciennete_min_mois": 12,
+            "comparaison_legal": "moins_favorable",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0.2,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0.8333,
+                "legal": 1.0
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 2,
+                "legal": 2.5
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 2.75,
+                "legal": 4.0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 3.25,
+                "legal": 5.0
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 5.75,
+                "legal": 8.3333
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 8.25,
+                "legal": 11.6667
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 12,
+                "legal": 15.0
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 15,
+                "legal": 18.3333
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 15,
+                "legal": 25.0
+              }
+            ]
+          },
+          {
+            "motifs": [
+              "mise_retraite"
+            ],
+            "formule": "Courtage mise à la retraite (art. 39, 2° = légal) : renvoi au calcul légal (1/4 de mois par année jusqu'à 10 ans, 1/3 au-delà) = 2,5 mois.",
+            "renvoi_legal": true,
+            "anciennete_min_mois": 8,
+            "comparaison_legal": "egal",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0.25,
+                "legal": 0.25
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0.5,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 1.25,
+                "legal": 1.25
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 2,
+                "legal": 2.0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 2.5,
+                "legal": 2.5
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 4.1667,
+                "legal": 4.1667
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 5.8333,
+                "legal": 5.8333
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 7.5,
+                "legal": 7.5
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 9.1667,
+                "legal": 9.1667
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 12.5,
+                "legal": 12.5
+              }
+            ]
+          },
+          {
+            "motifs": [
+              "depart_retraite"
+            ],
+            "formule": "Courtage départ retraite (art. 39) : 20 % de mois × 10 an(s) = 2 mois",
+            "anciennete_min_mois": 6,
+            "comparaison_legal": "plus_favorable",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0.2,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0.4,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 1,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 1.6,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 2,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 3,
+                "legal": 1
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 4,
+                "legal": 1.5
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 6.25,
+                "legal": 1.5
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 7.5,
+                "legal": 2
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 12,
+                "legal": 2
+              }
+            ]
+          }
+        ],
+        "notes": [
+          "Licenciement (art. 37, relu sur Légifrance) : 8 mois ; par tranches additionnelles : 0,5 mois de 8 à 18 mois, + 1 mois de 18 mois à 3 ans, puis 25 % de mois par année de 3 à 10 ans, 50 % de 10 à 20 ans, 75 % au-delà ; plafond 15 mois ; jamais moins que le légal. Année incomplète : la version étendue (avenant du 24 octobre 2019) prévoit un calcul pro rata temporis ; l'outil l'applique aussi à la tranche de 8 mois à 3 ans en cours (lecture arbitrée par l'auteur, autre lecture proposée). La version non étendue de 2026 verse les deux premières tranches en entier même incomplètes : appliquée si la case « entreprise adhérente » est cochée.",
+          "Départ volontaire (art. 39, 1°) : taux appliqué à toutes les années selon l'ancienneté totale : 20 % de mois par année jusqu'à 20 ans, 25 % de 20 à 30 ans, 30 % au-delà ; plafond 12 mois ; au moins le légal. Mise à la retraite (art. 39, 2°) : barème légal, plafonné à 12 mois dans le texte (le minimum légal reste dû).",
+          "Assiette : fixe + variable, hors éléments collectifs ou exceptionnels, plus favorable de 1/12 des 12 mois et 1/3 des 3 mois.",
+          "Inaptitude d'origine professionnelle : l'indemnité conventionnelle est doublée (lecture de l'outil de calcul d'indemnités)."
+        ]
+      },
+      "notes": [
+        "Reprise automatique de l'outil de calcul d'indemnités V4.10 (moteur contrôlé contre le simulateur du Code du travail numérique). Barème en mois de salaire de référence, calculé pour un salarié de 45 ans (et 58 ans si l'âge change le montant).",
+        "Entreprises non adhérentes à une organisation signataire (texte non étendu) : la règle des adhérents est donnée à part."
+      ]
+    },
+    {
+      "id": "indemnites.2247.adherents",
+      "theme": "indemnites",
+      "effet": {
+        "debut": "2026-11-24",
+        "debut_estime": true,
+        "condition": "Règle en vigueur à la date de l'outil de calcul d'indemnités V4.10 (novembre 2026) ; date d'effet du texte non relevée."
+      },
+      "statut": "brouillon",
+      "source": [
+        {
+          "num": "Indemnités de rupture",
+          "url": "https://code.travail.gouv.fr/outils/indemnite-licenciement"
+        }
+      ],
+      "parametres": {
+        "salaire_reference": "max_12_3",
+        "lignes": [
+          {
+            "motifs": [
+              "licenciement",
+              "inaptitude_non_pro",
+              "rupture_conventionnelle"
+            ],
+            "formule": "Courtage (art. 37, version non étendue, entreprise adhérente) : deux premières tranches versées en entier, 0,5 + 1 + 25 % / 50 % / 75 % par année = 3,25 mois",
+            "anciennete_min_mois": 8,
+            "comparaison_legal": "plus_favorable",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0.5,
+                "legal": 0.25
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 1.5,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 2,
+                "legal": 1.25
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 2.75,
+                "legal": 2.0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 3.25,
+                "legal": 2.5
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 5.75,
+                "legal": 4.1667
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 8.25,
+                "legal": 5.8333
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 12,
+                "legal": 7.5
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 15,
+                "legal": 9.1667
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 15,
+                "legal": 12.5
+              }
+            ]
+          },
+          {
+            "motifs": [
+              "inaptitude_pro"
+            ],
+            "formule": "Courtage (art. 37, version non étendue, entreprise adhérente) : deux premières tranches versées en entier, 0,5 + 1 + 25 % / 50 % / 75 % par année = 3,25 mois",
+            "anciennete_min_mois": 8,
+            "comparaison_legal": "variable",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0.5,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 1.5,
+                "legal": 1.0
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 2,
+                "legal": 2.5
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 2.75,
+                "legal": 4.0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 3.25,
+                "legal": 5.0
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 5.75,
+                "legal": 8.3333
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 8.25,
+                "legal": 11.6667
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 12,
+                "legal": 15.0
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 15,
+                "legal": 18.3333
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 15,
+                "legal": 25.0
+              }
+            ]
+          },
+          {
+            "motifs": [
+              "mise_retraite"
+            ],
+            "formule": "Courtage mise à la retraite (art. 39, 2° = légal) : renvoi au calcul légal (1/4 de mois par année jusqu'à 10 ans, 1/3 au-delà) = 2,5 mois.",
+            "renvoi_legal": true,
+            "anciennete_min_mois": 8,
+            "comparaison_legal": "egal",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0.25,
+                "legal": 0.25
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0.5,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 1.25,
+                "legal": 1.25
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 2,
+                "legal": 2.0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 2.5,
+                "legal": 2.5
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 4.1667,
+                "legal": 4.1667
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 5.8333,
+                "legal": 5.8333
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 7.5,
+                "legal": 7.5
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 9.1667,
+                "legal": 9.1667
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 12.5,
+                "legal": 12.5
+              }
+            ]
+          },
+          {
+            "motifs": [
+              "depart_retraite"
+            ],
+            "formule": "Courtage départ retraite (art. 39) : 20 % de mois × 10 an(s) = 2 mois",
+            "anciennete_min_mois": 6,
+            "comparaison_legal": "plus_favorable",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0.2,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0.4,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 1,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 1.6,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 2,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 3,
+                "legal": 1
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 4,
+                "legal": 1.5
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 6.25,
+                "legal": 1.5
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 7.5,
+                "legal": 2
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 12,
+                "legal": 2
+              }
+            ]
+          }
+        ],
+        "notes": [
+          "Licenciement (art. 37, relu sur Légifrance) : 8 mois ; par tranches additionnelles : 0,5 mois de 8 à 18 mois, + 1 mois de 18 mois à 3 ans, puis 25 % de mois par année de 3 à 10 ans, 50 % de 10 à 20 ans, 75 % au-delà ; plafond 15 mois ; jamais moins que le légal. Année incomplète : la version étendue (avenant du 24 octobre 2019) prévoit un calcul pro rata temporis ; l'outil l'applique aussi à la tranche de 8 mois à 3 ans en cours (lecture arbitrée par l'auteur, autre lecture proposée). La version non étendue de 2026 verse les deux premières tranches en entier même incomplètes : appliquée si la case « entreprise adhérente » est cochée.",
+          "Départ volontaire (art. 39, 1°) : taux appliqué à toutes les années selon l'ancienneté totale : 20 % de mois par année jusqu'à 20 ans, 25 % de 20 à 30 ans, 30 % au-delà ; plafond 12 mois ; au moins le légal. Mise à la retraite (art. 39, 2°) : barème légal, plafonné à 12 mois dans le texte (le minimum légal reste dû).",
+          "Assiette : fixe + variable, hors éléments collectifs ou exceptionnels, plus favorable de 1/12 des 12 mois et 1/3 des 3 mois.",
+          "Inaptitude d'origine professionnelle : l'indemnité conventionnelle est doublée (lecture de l'outil de calcul d'indemnités)."
+        ]
+      },
+      "notes": [
+        "Reprise automatique de l'outil de calcul d'indemnités V4.10 (moteur contrôlé contre le simulateur du Code du travail numérique). Barème en mois de salaire de référence, calculé pour un salarié de 45 ans (et 58 ans si l'âge change le montant)."
+      ],
+      "champ": {
+        "adherents": [
+          "organisation signataire"
+        ]
+      }
     }
   ],
   "sans_disposition": {

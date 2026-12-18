@@ -1340,6 +1340,559 @@
           "Prime d'ancienneté"
         ]
       }
+    },
+    {
+      "id": "indemnites.1483",
+      "theme": "indemnites",
+      "effet": {
+        "debut": "2026-11-24",
+        "debut_estime": true,
+        "condition": "Règle en vigueur à la date de l'outil de calcul d'indemnités V4.10 (novembre 2026) ; date d'effet du texte non relevée."
+      },
+      "statut": "brouillon",
+      "source": [
+        {
+          "texte": "KALITEXT000005675211",
+          "article": "KALIARTI000022017249",
+          "num": "17, Chapitre Ier",
+          "titre_texte": "Texte de base : Convention collective nationale du commerce de détail de l'habillement et des articles textiles du 25 novembre 1987, révisée par avenant du 17 juin 2004"
+        },
+        {
+          "texte": "KALITEXT000005675211",
+          "article": "KALIARTI000022017246",
+          "num": "18, Chapitre Ier",
+          "titre_texte": "Texte de base : Convention collective nationale du commerce de détail de l'habillement et des articles textiles du 25 novembre 1987, révisée par avenant du 17 juin 2004"
+        },
+        {
+          "texte": "KALITEXT000005675211",
+          "article": "KALIARTI000005840280",
+          "num": "31",
+          "titre_texte": "Texte de base : Convention collective nationale du commerce de détail de l'habillement et des articles textiles du 25 novembre 1987, révisée par avenant du 17 juin 2004"
+        },
+        {
+          "texte": "KALITEXT000005675211",
+          "article": "KALIARTI000022017243",
+          "num": "11, Chapitre II",
+          "titre_texte": "Texte de base : Convention collective nationale du commerce de détail de l'habillement et des articles textiles du 25 novembre 1987, révisée par avenant du 17 juin 2004"
+        }
+      ],
+      "parametres": {
+        "salaire_reference": "max_12_3",
+        "lignes": [
+          {
+            "motifs": [
+              "licenciement",
+              "inaptitude_non_pro",
+              "rupture_conventionnelle"
+            ],
+            "salaries": "Non-cadres",
+            "formule": "Habillement, non-cadres (art. 17) : 1/5 de mois par année jusqu'à 10 ans = 2 mois",
+            "anciennete_min_mois": 12,
+            "comparaison_legal": "moins_favorable",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0.2,
+                "legal": 0.25
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0.4,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 1,
+                "legal": 1.25
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 1.6,
+                "legal": 2.0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 2,
+                "legal": 2.5
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 3.6667,
+                "legal": 4.1667
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 5.3333,
+                "legal": 5.8333
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 7,
+                "legal": 7.5
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 8.6667,
+                "legal": 9.1667
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 12,
+                "legal": 12.5
+              }
+            ]
+          },
+          {
+            "motifs": [
+              "inaptitude_pro"
+            ],
+            "salaries": "Non-cadres",
+            "formule": "Habillement, non-cadres (art. 17) : 1/5 de mois par année jusqu'à 10 ans = 2 mois",
+            "anciennete_min_mois": 12,
+            "comparaison_legal": "moins_favorable",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0.2,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0.4,
+                "legal": 1.0
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 1,
+                "legal": 2.5
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 1.6,
+                "legal": 4.0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 2,
+                "legal": 5.0
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 3.6667,
+                "legal": 8.3333
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 5.3333,
+                "legal": 11.6667
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 7,
+                "legal": 15.0
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 8.6667,
+                "legal": 18.3333
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 12,
+                "legal": 25.0
+              }
+            ]
+          },
+          {
+            "motifs": [
+              "mise_retraite"
+            ],
+            "salaries": "Non-cadres",
+            "formule": "Habillement, allocation de fin de carrière (art. 19) : 10 an(s) d'ancienneté → 1 mois de salaire",
+            "anciennete_min_mois": 8,
+            "comparaison_legal": "moins_favorable",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0.25,
+                "legal": 0.25
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0.5,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 1.25,
+                "legal": 1.25
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 2,
+                "legal": 2.0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 1,
+                "legal": 2.5
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 1.5,
+                "legal": 4.1667
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 2,
+                "legal": 5.8333
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 2.5,
+                "legal": 7.5
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 3,
+                "legal": 9.1667
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 3,
+                "legal": 12.5
+              }
+            ]
+          },
+          {
+            "motifs": [
+              "depart_retraite"
+            ],
+            "salaries": "Non-cadres",
+            "formule": "Habillement, allocation de fin de carrière (art. 19) : 10 an(s) d'ancienneté → 1 mois de salaire",
+            "anciennete_min_mois": 120,
+            "comparaison_legal": "plus_favorable",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 0,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 0,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 1,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 1.5,
+                "legal": 1
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 2,
+                "legal": 1.5
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 2.5,
+                "legal": 1.5
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 3,
+                "legal": 2
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 3,
+                "legal": 2
+              }
+            ]
+          },
+          {
+            "motifs": [
+              "licenciement",
+              "inaptitude_non_pro",
+              "rupture_conventionnelle"
+            ],
+            "salaries": "Personnel d'encadrement",
+            "formule": "Habillement, encadrement (art. 11) : 1/4 par année = 2,5 mois",
+            "anciennete_min_mois": 12,
+            "comparaison_legal": "moins_favorable",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0.2,
+                "legal": 0.25
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0.4,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 1.25,
+                "legal": 1.25
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 2,
+                "legal": 2.0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 2.5,
+                "legal": 2.5
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 3.75,
+                "legal": 4.1667,
+                "mois_58": 4.6875
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 5.3333,
+                "legal": 5.8333,
+                "mois_58": 6.6667
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 7,
+                "legal": 7.5,
+                "mois_58": 8.75
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 8.6667,
+                "legal": 9.1667,
+                "mois_58": 10.8333
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 12,
+                "legal": 12.5,
+                "mois_58": 15
+              }
+            ]
+          },
+          {
+            "motifs": [
+              "inaptitude_pro"
+            ],
+            "salaries": "Personnel d'encadrement",
+            "formule": "Habillement, encadrement (art. 11) : 1/4 par année = 2,5 mois",
+            "anciennete_min_mois": 12,
+            "comparaison_legal": "moins_favorable",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0.2,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0.4,
+                "legal": 1.0
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 1.25,
+                "legal": 2.5
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 2,
+                "legal": 4.0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 2.5,
+                "legal": 5.0
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 3.75,
+                "legal": 8.3333,
+                "mois_58": 4.6875
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 5.3333,
+                "legal": 11.6667,
+                "mois_58": 6.6667
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 7,
+                "legal": 15.0,
+                "mois_58": 8.75
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 8.6667,
+                "legal": 18.3333,
+                "mois_58": 10.8333
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 12,
+                "legal": 25.0,
+                "mois_58": 15
+              }
+            ]
+          },
+          {
+            "motifs": [
+              "mise_retraite"
+            ],
+            "salaries": "Personnel d'encadrement",
+            "formule": "Habillement, allocation de fin de carrière encadrement (art. 12) : 10 an(s) d'ancienneté → 1,5 mois de salaire",
+            "anciennete_min_mois": 8,
+            "comparaison_legal": "moins_favorable",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0.25,
+                "legal": 0.25
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0.5,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 1.25,
+                "legal": 1.25
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 1,
+                "legal": 2.0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 1.5,
+                "legal": 2.5
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 2.5,
+                "legal": 4.1667
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 3.5,
+                "legal": 5.8333
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 5,
+                "legal": 7.5
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 5,
+                "legal": 9.1667
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 5,
+                "legal": 12.5
+              }
+            ]
+          },
+          {
+            "motifs": [
+              "depart_retraite"
+            ],
+            "salaries": "Personnel d'encadrement",
+            "formule": "Habillement, allocation de fin de carrière encadrement (art. 12) : 10 an(s) d'ancienneté → 1,5 mois de salaire",
+            "anciennete_min_mois": 96,
+            "comparaison_legal": "plus_favorable",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 0,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 1,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 1.5,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 2.5,
+                "legal": 1
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 3.5,
+                "legal": 1.5
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 5,
+                "legal": 1.5
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 5,
+                "legal": 2
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 5,
+                "legal": 2
+              }
+            ]
+          }
+        ],
+        "majoration_age": true,
+        "notes": [
+          "Licenciement (art. 17 et 18 chap. I, art. 11 chap. II) : non-cadres 1/5 de mois par année jusqu'à 10 ans puis 1/3 au-delà ; encadrement 1/5 de 1 à 5 ans, puis 1/4 par année dès la première année, 1/3 au-delà de 16 ans ; majoration de 25 % pour l'encadrement licencié à 50 ans et plus avec 15 ans de présence. Seuil de 1 an. Années incomplètes au prorata.",
+          "Allocation de fin de carrière, non-cadres (art. 19, relu sur Légifrance), départ dès 60 ans ou mise à la retraite : 1 mois à compter de 10 ans de présence, 1,5 à 15, 2 à 20, 2,5 à 25, 3 à 30 ; en mise à la retraite, jamais moins que l'indemnité légale de licenciement.",
+          "Encadrement (chap. II, art. 12) : 1 mois après 8 ans, 1,5 après 10, 2,5 après 15, 3,5 après 20, 5 après 25 (« après N ans » = N ans révolus, lecture arbitrée par l'auteur) ; même barème en départ et en mise à la retraite.",
+          "Inaptitude d'origine professionnelle : l'indemnité conventionnelle est doublée (lecture de l'outil de calcul d'indemnités)."
+        ]
+      },
+      "notes": [
+        "Reprise automatique de l'outil de calcul d'indemnités V4.10 (moteur contrôlé contre le simulateur du Code du travail numérique). Barème en mois de salaire de référence, calculé pour un salarié de 45 ans (et 58 ans si l'âge change le montant)."
+      ]
     }
   ],
   "sans_disposition": {

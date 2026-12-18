@@ -1479,6 +1479,222 @@
         "Comptent aussi : mutations entre établissements, transfert vers une autre entreprise de la branche à la demande de l'employeur, CDD ou apprentissage suivi immédiatement d'un CDI.",
         "Les autres absences suivent le Code du travail."
       ]
+    },
+    {
+      "id": "indemnites.0637",
+      "theme": "indemnites",
+      "effet": {
+        "debut": "2026-11-24",
+        "debut_estime": true,
+        "condition": "Règle en vigueur à la date de l'outil de calcul d'indemnités V4.10 (novembre 2026) ; date d'effet du texte non relevée."
+      },
+      "statut": "brouillon",
+      "source": [
+        {
+          "num": "Indemnités de rupture",
+          "url": "https://code.travail.gouv.fr/outils/indemnite-licenciement"
+        }
+      ],
+      "parametres": {
+        "salaire_reference": "max_12_3",
+        "lignes": [
+          {
+            "motifs": [
+              "licenciement",
+              "inaptitude_non_pro",
+              "rupture_conventionnelle",
+              "mise_retraite"
+            ],
+            "formule": "Récupération (art. 79 : barème légal) : renvoi au calcul légal (1/4 de mois par année jusqu'à 10 ans, 1/3 au-delà) = 2,5 mois.",
+            "renvoi_legal": true,
+            "anciennete_min_mois": 8,
+            "comparaison_legal": "egal",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0.25,
+                "legal": 0.25
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0.5,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 1.25,
+                "legal": 1.25
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 2,
+                "legal": 2.0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 2.5,
+                "legal": 2.5
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 4.1667,
+                "legal": 4.1667
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 5.8333,
+                "legal": 5.8333
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 7.5,
+                "legal": 7.5
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 9.1667,
+                "legal": 9.1667
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 12.5,
+                "legal": 12.5
+              }
+            ]
+          },
+          {
+            "motifs": [
+              "inaptitude_pro"
+            ],
+            "formule": "Récupération (art. 79 : barème légal) : renvoi au calcul légal (1/4 de mois par année jusqu'à 10 ans, 1/3 au-delà) = 2,5 mois.",
+            "renvoi_legal": true,
+            "anciennete_min_mois": 8,
+            "comparaison_legal": "moins_favorable",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0.25,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0.5,
+                "legal": 1.0
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 1.25,
+                "legal": 2.5
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 2,
+                "legal": 4.0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 2.5,
+                "legal": 5.0
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 4.1667,
+                "legal": 8.3333
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 5.8333,
+                "legal": 11.6667
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 7.5,
+                "legal": 15.0
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 9.1667,
+                "legal": 18.3333
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 12.5,
+                "legal": 25.0
+              }
+            ]
+          },
+          {
+            "motifs": [
+              "depart_retraite"
+            ],
+            "formule": "Récupération départ en retraite (art. 80) : 10 an(s) d'ancienneté → 1,5 mois de salaire",
+            "anciennete_min_mois": 120,
+            "comparaison_legal": "plus_favorable",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 0,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 0,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 1.5,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 2,
+                "legal": 1
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 3,
+                "legal": 1.5
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 3.5,
+                "legal": 1.5
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 4,
+                "legal": 2
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 5,
+                "legal": 2
+              }
+            ]
+          }
+        ],
+        "notes": [
+          "Relu sur Légifrance (art. 78, 79 et 80). Licenciement (art. 79, accord du 6 décembre 2017) : 8 mois d'ancienneté ininterrompue ; 1/4 de mois par année jusqu'à 10 ans, 1/3 à partir de 10 ans = barème légal ; salaire le plus favorable des 12 derniers mois ou du tiers des 3 derniers mois (primes annuelles ou exceptionnelles au prorata).",
+          "Départ volontaire (art. 80, avenant du 9 décembre 2020) : 1,5 mois après 10 ans, 2 après 15, 3 après 20, 3,5 après 25, 4 après 30, 4,5 après 35, 5 après 40 ans (seuils lus comme « N ans ou plus ») ; même salaire de référence.",
+          "Mise à la retraite (art. 80) : indemnité égale à l'indemnité de licenciement de l'article 79.",
+          "Préavis (art. 78) : 1 semaine avant 6 mois, 1 mois de 6 mois à 2 ans, puis 2 mois (niveaux I à IV) ou 3 mois (niveaux V à VII). En inaptitude non professionnelle, saisir 3 mois pour les niveaux V à VII.",
+          "Inaptitude d'origine professionnelle : l'indemnité conventionnelle est doublée (lecture de l'outil de calcul d'indemnités)."
+        ]
+      },
+      "notes": [
+        "Reprise automatique de l'outil de calcul d'indemnités V4.10 (moteur contrôlé contre le simulateur du Code du travail numérique). Barème en mois de salaire de référence, calculé pour un salarié de 45 ans (et 58 ans si l'âge change le montant)."
+      ]
     }
   ],
   "sans_disposition": {

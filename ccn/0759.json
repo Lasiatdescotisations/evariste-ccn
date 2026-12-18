@@ -1033,6 +1033,682 @@
         "Au plus 2 week-ends d'astreinte par mois, 180 astreintes de nuit et 180 de jour par an ; programmation 15 jours à l'avance.",
         "Interventions : temps de travail effectif, payées ou récupérées."
       ]
+    },
+    {
+      "id": "indemnites.0759",
+      "theme": "indemnites",
+      "effet": {
+        "debut": "2026-11-24",
+        "debut_estime": true,
+        "condition": "Règle en vigueur à la date de l'outil de calcul d'indemnités V4.10 (novembre 2026) ; date d'effet du texte non relevée."
+      },
+      "statut": "brouillon",
+      "source": [
+        {
+          "num": "Indemnités de rupture",
+          "url": "https://code.travail.gouv.fr/outils/indemnite-licenciement"
+        }
+      ],
+      "parametres": {
+        "salaire_reference": "max_12_3",
+        "lignes": [
+          {
+            "motifs": [
+              "licenciement",
+              "inaptitude_non_pro"
+            ],
+            "salaries": "Ouvriers, administratifs, techniciens, maîtrise",
+            "formule": "Pompes funèbres (art. 223.2) : 10 an(s) retenus (trimestre commencé compté) : 10 % + 25 % de 4 à 12 ans + 35 % au-delà = 2,5 mois",
+            "anciennete_min_mois": 8,
+            "comparaison_legal": "variable",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0.25,
+                "legal": 0.25
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0.2,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 0.75,
+                "legal": 1.25,
+                "mois_58": 2.75
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 1.8,
+                "legal": 2.0,
+                "mois_58": 3.8
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 2.5,
+                "legal": 2.5,
+                "mois_58": 4.5
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 4.55,
+                "legal": 4.1667,
+                "mois_58": 6.55
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 6.8,
+                "legal": 5.8333,
+                "mois_58": 8.8
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 9,
+                "legal": 7.5,
+                "mois_58": 11
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 9,
+                "legal": 9.1667,
+                "mois_58": 11
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 9,
+                "legal": 12.5,
+                "mois_58": 11
+              }
+            ]
+          },
+          {
+            "motifs": [
+              "inaptitude_pro"
+            ],
+            "salaries": "Ouvriers, administratifs, techniciens, maîtrise",
+            "formule": "Pompes funèbres (art. 223.2) : 10 an(s) retenus (trimestre commencé compté) : 10 % + 25 % de 4 à 12 ans + 35 % au-delà = 2,5 mois",
+            "anciennete_min_mois": 8,
+            "comparaison_legal": "moins_favorable",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0.25,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0.2,
+                "legal": 1.0
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 0.75,
+                "legal": 2.5,
+                "mois_58": 2.75
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 1.8,
+                "legal": 4.0,
+                "mois_58": 3.8
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 2.5,
+                "legal": 5.0,
+                "mois_58": 4.5
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 4.55,
+                "legal": 8.3333,
+                "mois_58": 6.55
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 6.8,
+                "legal": 11.6667,
+                "mois_58": 8.8
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 9,
+                "legal": 15.0,
+                "mois_58": 11
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 9,
+                "legal": 18.3333,
+                "mois_58": 11
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 9,
+                "legal": 25.0,
+                "mois_58": 11
+              }
+            ]
+          },
+          {
+            "motifs": [
+              "rupture_conventionnelle"
+            ],
+            "salaries": "Ouvriers, administratifs, techniciens, maîtrise",
+            "formule": "Pompes funèbres (art. 223.2) : 10 an(s) retenus (trimestre commencé compté) : 10 % + 25 % de 4 à 12 ans + 35 % au-delà = 2,5 mois",
+            "anciennete_min_mois": 6,
+            "comparaison_legal": "variable",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0.25,
+                "legal": 0.25
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0.2,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 0.75,
+                "legal": 1.25
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 1.8,
+                "legal": 2.0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 2.5,
+                "legal": 2.5
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 4.55,
+                "legal": 4.1667
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 6.8,
+                "legal": 5.8333
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 9,
+                "legal": 7.5
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 9,
+                "legal": 9.1667
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 9,
+                "legal": 12.5
+              }
+            ]
+          },
+          {
+            "motifs": [
+              "mise_retraite"
+            ],
+            "salaries": "Ouvriers, administratifs, techniciens, maîtrise",
+            "formule": "Pompes funèbres mise à la retraite (art. 224.2) : moitié de l'indemnité conventionnelle de licenciement = 1,25 mois (le légal reste dû s'il est supérieur)",
+            "anciennete_min_mois": 24,
+            "comparaison_legal": "moins_favorable",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0,
+                "legal": 0.25
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0.1,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 0.375,
+                "legal": 1.25
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 0.9,
+                "legal": 2.0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 1.25,
+                "legal": 2.5
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 2.275,
+                "legal": 4.1667
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 3.4,
+                "legal": 5.8333
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 4.5,
+                "legal": 7.5
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 4.5,
+                "legal": 9.1667
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 4.5,
+                "legal": 12.5
+              }
+            ]
+          },
+          {
+            "motifs": [
+              "depart_retraite"
+            ],
+            "salaries": "Ouvriers, administratifs, techniciens, maîtrise",
+            "formule": "Pompes funèbres départ retraite (art. 224.2) : le plus élevé de la moitié de l'indemnité de licenciement (1,25) et de 1/10 + 1/15 au-delà de 10 ans (1) = 1,25 mois",
+            "anciennete_min_mois": 6,
+            "comparaison_legal": "plus_favorable",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0.1,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0.2,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 0.5,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 0.9,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 1.25,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 2.275,
+                "legal": 1
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 3.4,
+                "legal": 1.5
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 4.5,
+                "legal": 1.5
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 4.5,
+                "legal": 2
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 6,
+                "legal": 2
+              }
+            ]
+          },
+          {
+            "motifs": [
+              "licenciement",
+              "inaptitude_non_pro"
+            ],
+            "salaries": "Cadres et assimilés",
+            "formule": "Pompes funèbres (art. 223.2) : 10 an(s) retenus (trimestre commencé compté) : 10 % + 25 % de 4 à 12 ans + 40 % au-delà = 2,5 mois",
+            "anciennete_min_mois": 8,
+            "comparaison_legal": "variable",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0.25,
+                "legal": 0.25
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0.2,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 0.75,
+                "legal": 1.25,
+                "mois_58": 2.75
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 1.8,
+                "legal": 2.0,
+                "mois_58": 3.8
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 2.5,
+                "legal": 2.5,
+                "mois_58": 4.5
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 4.7,
+                "legal": 4.1667,
+                "mois_58": 6.7
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 7.2,
+                "legal": 5.8333,
+                "mois_58": 9.2
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 9.7,
+                "legal": 7.5,
+                "mois_58": 11.7
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 12,
+                "legal": 9.1667,
+                "mois_58": 14
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 12,
+                "legal": 12.5,
+                "mois_58": 14
+              }
+            ]
+          },
+          {
+            "motifs": [
+              "inaptitude_pro"
+            ],
+            "salaries": "Cadres et assimilés",
+            "formule": "Pompes funèbres (art. 223.2) : 10 an(s) retenus (trimestre commencé compté) : 10 % + 25 % de 4 à 12 ans + 40 % au-delà = 2,5 mois",
+            "anciennete_min_mois": 8,
+            "comparaison_legal": "moins_favorable",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0.25,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0.2,
+                "legal": 1.0
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 0.75,
+                "legal": 2.5,
+                "mois_58": 2.75
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 1.8,
+                "legal": 4.0,
+                "mois_58": 3.8
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 2.5,
+                "legal": 5.0,
+                "mois_58": 4.5
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 4.7,
+                "legal": 8.3333,
+                "mois_58": 6.7
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 7.2,
+                "legal": 11.6667,
+                "mois_58": 9.2
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 9.7,
+                "legal": 15.0,
+                "mois_58": 11.7
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 12,
+                "legal": 18.3333,
+                "mois_58": 14
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 12,
+                "legal": 25.0,
+                "mois_58": 14
+              }
+            ]
+          },
+          {
+            "motifs": [
+              "rupture_conventionnelle"
+            ],
+            "salaries": "Cadres et assimilés",
+            "formule": "Pompes funèbres (art. 223.2) : 10 an(s) retenus (trimestre commencé compté) : 10 % + 25 % de 4 à 12 ans + 40 % au-delà = 2,5 mois",
+            "anciennete_min_mois": 6,
+            "comparaison_legal": "variable",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0.25,
+                "legal": 0.25
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0.2,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 0.75,
+                "legal": 1.25
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 1.8,
+                "legal": 2.0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 2.5,
+                "legal": 2.5
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 4.7,
+                "legal": 4.1667
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 7.2,
+                "legal": 5.8333
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 9.7,
+                "legal": 7.5
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 12,
+                "legal": 9.1667
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 12,
+                "legal": 12.5
+              }
+            ]
+          },
+          {
+            "motifs": [
+              "mise_retraite"
+            ],
+            "salaries": "Cadres et assimilés",
+            "formule": "Pompes funèbres mise à la retraite (art. 224.2) : moitié de l'indemnité conventionnelle de licenciement = 1,25 mois (le légal reste dû s'il est supérieur)",
+            "anciennete_min_mois": 24,
+            "comparaison_legal": "moins_favorable",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0,
+                "legal": 0.25
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0.1,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 0.375,
+                "legal": 1.25
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 0.9,
+                "legal": 2.0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 1.25,
+                "legal": 2.5
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 2.35,
+                "legal": 4.1667
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 3.6,
+                "legal": 5.8333
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 4.85,
+                "legal": 7.5
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 6,
+                "legal": 9.1667
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 6,
+                "legal": 12.5
+              }
+            ]
+          },
+          {
+            "motifs": [
+              "depart_retraite"
+            ],
+            "salaries": "Cadres et assimilés",
+            "formule": "Pompes funèbres départ retraite (art. 224.2) : le plus élevé de la moitié de l'indemnité de licenciement (1,25) et de 1/10 + 1/15 au-delà de 10 ans (1) = 1,25 mois",
+            "anciennete_min_mois": 6,
+            "comparaison_legal": "plus_favorable",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0.1,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0.2,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 0.5,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 0.9,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 1.25,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 2.35,
+                "legal": 1
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 3.6,
+                "legal": 1.5
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 4.85,
+                "legal": 1.5
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 6,
+                "legal": 2
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 6,
+                "legal": 2
+              }
+            ]
+          }
+        ],
+        "majoration_age": true,
+        "notes": [
+          "Licenciement (art. 223.2, relu sur Légifrance), à partir de 2 ans : 10 % de mois par année depuis l'embauche, plus 25 % par année de 4 à 12 ans, plus 35 % (40 % cadres) par année au-delà de 12 ans ; lecture cumulative de « en sus » (lecture arbitrée par l'auteur). Plafond 9 mois (12 cadres) ; jamais moins que le légal. Trimestre commencé compté comme complet.",
+          "Assiette conventionnelle : fixe moyen des 3 derniers mois + 1/12 des variables des 12 mois ; ici plus favorable des moyennes 12 / 3 mois.",
+          "Retraite (art. 224.2) : départ = moitié de l'indemnité conventionnelle de licenciement, au moins 1/10 de mois par année + 1/15 au-delà de 10 ans ; mise à la retraite = moitié de l'indemnité conventionnelle, au moins le légal.",
+          "Art. 223.1 supprimé : avant 2 ans, seul le légal s'applique. Art. 223.4 (relu) : avec 5 ans d'ancienneté, complément de 1 mois au-delà de 50 ans et de 2 mois au-delà de 55 ans, hors plafond ; non dû si le salarié bénéficie d'une garantie de ressources. Licenciement à 60 ans ou plus : l'indemnité de départ en retraite s'ajoute (calculée).",
+          "Inaptitude d'origine professionnelle : l'indemnité conventionnelle est doublée (lecture de l'outil de calcul d'indemnités)."
+        ]
+      },
+      "notes": [
+        "Reprise automatique de l'outil de calcul d'indemnités V4.10 (moteur contrôlé contre le simulateur du Code du travail numérique). Barème en mois de salaire de référence, calculé pour un salarié de 45 ans (et 58 ans si l'âge change le montant)."
+      ]
     }
   ],
   "sans_disposition": {

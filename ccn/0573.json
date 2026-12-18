@@ -1535,6 +1535,805 @@
           }
         ]
       }
+    },
+    {
+      "id": "indemnites.0573",
+      "theme": "indemnites",
+      "effet": {
+        "debut": "2026-11-24",
+        "debut_estime": true,
+        "condition": "Règle en vigueur à la date de l'outil de calcul d'indemnités V4.10 (novembre 2026) ; date d'effet du texte non relevée."
+      },
+      "statut": "brouillon",
+      "source": [
+        {
+          "texte": "KALITEXT000005673619",
+          "article": "KALIARTI000026802009",
+          "num": "37",
+          "titre_texte": "Texte de base : Convention collective nationale de commerces de gros du 23 juin 1970. Etendue par arrêté du 15 juin 1972 JONC 29 août 1972. Mise à jour par accord du 27 septembre 1984 étendu par arrêté du 4 février 1985 JORF 16 février 1985.\n"
+        },
+        {
+          "texte": "KALITEXT000026802073",
+          "article": "KALIARTI000026802068",
+          "num": "4 de l’Avenant II relatif aux agents de maîtrise et techniciens, secteur alimentaire",
+          "titre_texte": "Avenant II relatif aux agents de maîtrise et techniciens, secteur alimentaire"
+        },
+        {
+          "texte": "KALITEXT000026802090",
+          "article": "KALIARTI000026802084",
+          "num": "4 de l’Avenant II relatif aux agents de maîtrise et techniciens, secteur non alimentaire",
+          "titre_texte": "Avenant II relatif aux agents de maîtrise et techniciens, secteur non alimentaire"
+        },
+        {
+          "texte": "KALITEXT000005673629",
+          "article": "KALIARTI000026802057",
+          "num": "4 de l’Avenant I relatif aux cadres",
+          "titre_texte": "Avenant I relatif aux cadres"
+        }
+      ],
+      "parametres": {
+        "salaire_reference": "max_12_3",
+        "lignes": [
+          {
+            "motifs": [
+              "licenciement",
+              "inaptitude_non_pro",
+              "rupture_conventionnelle"
+            ],
+            "salaries": "Employés et ouvriers",
+            "formule": "Commerces de gros employés (art. 37) : 1/5 de mois par année + 2/15 au-delà de 10 ans = 2 mois",
+            "anciennete_min_mois": 12,
+            "comparaison_legal": "moins_favorable",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0.2,
+                "legal": 0.25
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0.4,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 1,
+                "legal": 1.25
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 1.6,
+                "legal": 2.0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 2,
+                "legal": 2.5
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 3.6667,
+                "legal": 4.1667
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 5.3333,
+                "legal": 5.8333
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 7,
+                "legal": 7.5
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 8.6667,
+                "legal": 9.1667
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 12,
+                "legal": 12.5
+              }
+            ]
+          },
+          {
+            "motifs": [
+              "inaptitude_pro"
+            ],
+            "salaries": "Employés et ouvriers",
+            "formule": "Commerces de gros employés (art. 37) : 1/5 de mois par année + 2/15 au-delà de 10 ans = 2 mois",
+            "anciennete_min_mois": 12,
+            "comparaison_legal": "moins_favorable",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0.2,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0.4,
+                "legal": 1.0
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 1,
+                "legal": 2.5
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 1.6,
+                "legal": 4.0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 2,
+                "legal": 5.0
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 3.6667,
+                "legal": 8.3333
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 5.3333,
+                "legal": 11.6667
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 7,
+                "legal": 15.0
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 8.6667,
+                "legal": 18.3333
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 12,
+                "legal": 25.0
+              }
+            ]
+          },
+          {
+            "motifs": [
+              "mise_retraite"
+            ],
+            "salaries": "Employés et ouvriers",
+            "formule": "Commerces de gros mise à la retraite — employés (art. 41) : 1/10 de mois par année = 1 mois",
+            "anciennete_min_mois": 8,
+            "comparaison_legal": "moins_favorable",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0.25,
+                "legal": 0.25
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0.2,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 0.5,
+                "legal": 1.25
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 0.8,
+                "legal": 2.0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 1,
+                "legal": 2.5
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 1.5,
+                "legal": 4.1667
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 2,
+                "legal": 5.8333
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 2.5,
+                "legal": 7.5
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 3,
+                "legal": 9.1667
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 3,
+                "legal": 12.5
+              }
+            ]
+          },
+          {
+            "motifs": [
+              "depart_retraite"
+            ],
+            "salaries": "Employés et ouvriers",
+            "formule": "Commerces de gros départ — employés (art. 41) : 1/10 de mois par année = 1 mois",
+            "anciennete_min_mois": 24,
+            "comparaison_legal": "plus_favorable",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0.2,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 0.5,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 0.8,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 1,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 1.5,
+                "legal": 1
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 2,
+                "legal": 1.5
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 2.5,
+                "legal": 1.5
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 3,
+                "legal": 2
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 3,
+                "legal": 2
+              }
+            ]
+          },
+          {
+            "motifs": [
+              "licenciement",
+              "inaptitude_non_pro",
+              "rupture_conventionnelle"
+            ],
+            "salaries": "Agents de maîtrise et techniciens",
+            "formule": "Commerces de gros agents de maîtrise (avenant II, art. 4) : 2/10 de mois par année + 2/15 au-delà de 10 ans = 2 mois",
+            "anciennete_min_mois": 12,
+            "comparaison_legal": "moins_favorable",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0.2,
+                "legal": 0.25
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0.4,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 1,
+                "legal": 1.25
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 1.6,
+                "legal": 2.0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 2,
+                "legal": 2.5
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 3.6667,
+                "legal": 4.1667
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 5.3333,
+                "legal": 5.8333
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 7,
+                "legal": 7.5
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 8.6667,
+                "legal": 9.1667
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 12,
+                "legal": 12.5
+              }
+            ]
+          },
+          {
+            "motifs": [
+              "inaptitude_pro"
+            ],
+            "salaries": "Agents de maîtrise et techniciens",
+            "formule": "Commerces de gros agents de maîtrise (avenant II, art. 4) : 2/10 de mois par année + 2/15 au-delà de 10 ans = 2 mois",
+            "anciennete_min_mois": 12,
+            "comparaison_legal": "moins_favorable",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0.2,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0.4,
+                "legal": 1.0
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 1,
+                "legal": 2.5
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 1.6,
+                "legal": 4.0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 2,
+                "legal": 5.0
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 3.6667,
+                "legal": 8.3333
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 5.3333,
+                "legal": 11.6667
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 7,
+                "legal": 15.0
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 8.6667,
+                "legal": 18.3333
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 12,
+                "legal": 25.0
+              }
+            ]
+          },
+          {
+            "motifs": [
+              "mise_retraite"
+            ],
+            "salaries": "Agents de maîtrise et techniciens",
+            "formule": "Commerces de gros mise à la retraite — agents de maîtrise (avenant II, art. 5) : 2/20 par année = 1 mois",
+            "anciennete_min_mois": 8,
+            "comparaison_legal": "moins_favorable",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0.25,
+                "legal": 0.25
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0.2,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 0.5,
+                "legal": 1.25
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 0.8,
+                "legal": 2.0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 1,
+                "legal": 2.5
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 1.5,
+                "legal": 4.1667
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 2.5,
+                "legal": 5.8333
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 3.25,
+                "legal": 7.5
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 4,
+                "legal": 9.1667
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 5.5,
+                "legal": 12.5
+              }
+            ]
+          },
+          {
+            "motifs": [
+              "depart_retraite"
+            ],
+            "salaries": "Agents de maîtrise et techniciens",
+            "formule": "Commerces de gros départ — agents de maîtrise (avenant II, art. 5) : 2/20 par année = 1 mois",
+            "anciennete_min_mois": 24,
+            "comparaison_legal": "plus_favorable",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0.2,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 0.5,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 0.8,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 1,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 1.5,
+                "legal": 1
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 2.5,
+                "legal": 1.5
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 3.25,
+                "legal": 1.5
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 4,
+                "legal": 2
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 5.5,
+                "legal": 2
+              }
+            ]
+          },
+          {
+            "motifs": [
+              "licenciement",
+              "inaptitude_non_pro",
+              "rupture_conventionnelle"
+            ],
+            "salaries": "Cadres",
+            "formule": "Commerces de gros cadres (avenant I, art. 4) : 3/10 par année jusqu'à 9 ans, 4/10 de la 10e à la 19e année, 5/10 à partir de la 20e = 3,1 mois",
+            "anciennete_min_mois": 12,
+            "comparaison_legal": "variable",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0.2,
+                "legal": 0.25
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0.4,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 1,
+                "legal": 1.25
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 2.4,
+                "legal": 2.0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 3.1,
+                "legal": 2.5
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 5.1,
+                "legal": 4.1667,
+                "mois_58": 6.12
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 7.2,
+                "legal": 5.8333,
+                "mois_58": 8.64
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 9.7,
+                "legal": 7.5,
+                "mois_58": 11.64
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 12,
+                "legal": 9.1667,
+                "mois_58": 14.4
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 12,
+                "legal": 12.5,
+                "mois_58": 14.4
+              }
+            ]
+          },
+          {
+            "motifs": [
+              "inaptitude_pro"
+            ],
+            "salaries": "Cadres",
+            "formule": "Commerces de gros cadres (avenant I, art. 4) : 3/10 par année jusqu'à 9 ans, 4/10 de la 10e à la 19e année, 5/10 à partir de la 20e = 3,1 mois",
+            "anciennete_min_mois": 12,
+            "comparaison_legal": "moins_favorable",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0.2,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0.4,
+                "legal": 1.0
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 1,
+                "legal": 2.5
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 2.4,
+                "legal": 4.0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 3.1,
+                "legal": 5.0
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 5.1,
+                "legal": 8.3333,
+                "mois_58": 6.12
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 7.2,
+                "legal": 11.6667,
+                "mois_58": 8.64
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 9.7,
+                "legal": 15.0,
+                "mois_58": 11.64
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 12,
+                "legal": 18.3333,
+                "mois_58": 14.4
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 12,
+                "legal": 25.0,
+                "mois_58": 14.4
+              }
+            ]
+          },
+          {
+            "motifs": [
+              "mise_retraite"
+            ],
+            "salaries": "Cadres",
+            "formule": "Commerces de gros mise à la retraite — cadres (avenant I, art. 5) : 3/20 de mois × 10 an(s) = 1,5 mois",
+            "anciennete_min_mois": 8,
+            "comparaison_legal": "moins_favorable",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0.25,
+                "legal": 0.25
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0.2,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 0.5,
+                "legal": 1.25
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 0.8,
+                "legal": 2.0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 1.5,
+                "legal": 2.5
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 2.25,
+                "legal": 4.1667
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 4,
+                "legal": 5.8333
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 5,
+                "legal": 7.5
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 6,
+                "legal": 9.1667
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 6,
+                "legal": 12.5
+              }
+            ]
+          },
+          {
+            "motifs": [
+              "depart_retraite"
+            ],
+            "salaries": "Cadres",
+            "formule": "Commerces de gros départ — cadres (avenant I, art. 5) : 3/20 de mois × 10 an(s) = 1,5 mois",
+            "anciennete_min_mois": 24,
+            "comparaison_legal": "plus_favorable",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0.2,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 0.5,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 0.8,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 1.5,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 2.25,
+                "legal": 1
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 4,
+                "legal": 1.5
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 5,
+                "legal": 1.5
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 6,
+                "legal": 2
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 6,
+                "legal": 2
+              }
+            ]
+          }
+        ],
+        "majoration_age": true,
+        "notes": [
+          "Licenciement (art. 37 et avenants I et II) : seuil de 1 an d'ancienneté ; employés 1/5 de mois par année + 2/15 au-delà de 10 ans ; agents de maîtrise 2/10 + 2/15 au-delà de 10 ans ; cadres 2/10 jusqu'à 5 ans, puis 3/10 (années 1 à 9), 4/10 (10e à 19e), 5/10 (à partir de la 20e), plafond 12 mois, majoration de 15 % (50 à 55 ans) ou 20 % (55 ans et plus) avec 15 ans d'ancienneté.",
+          "Agents de maîtrise licenciés pour motif économique à 55 ans et plus avec 15 ans d'ancienneté (licenciement pour motif économique) : 2/10 jusqu'à 9 ans, 3/10 ensuite, majoration de 20 %, plafond de 6 mois ; plafond majoration comprise (lecture arbitrée par l'auteur).",
+          "Relu sur Légifrance (art. 37, 41 ; avenant I cadres, art. 4 et 5 ; avenant II agents de maîtrise, art. 4 et 5). Allocation de retraite, départ ou mise (taux appliqué à toutes les années de présence, salaire des 12 derniers mois) : employés 1/10 de mois par année dès 2 ans, plafond 3 mois ; agents de maîtrise 2/20 par année, plus 1/20 par année au-delà de 10 ans pour ceux qui ont plus de 15 ans, plafond 6 mois ; cadres 2/20 par année de 2 à 9 ans, 3/20 de 10 à 19 ans, 4/20 à partir de 20 ans (taux de la tranche atteinte appliqué à toutes les années), plafond 6 mois. En mise à la retraite, jamais moins que l'indemnité légale.",
+          "Inaptitude d'origine professionnelle : l'indemnité conventionnelle est doublée (lecture de l'outil de calcul d'indemnités)."
+        ]
+      },
+      "notes": [
+        "Reprise automatique de l'outil de calcul d'indemnités V4.10 (moteur contrôlé contre le simulateur du Code du travail numérique). Barème en mois de salaire de référence, calculé pour un salarié de 45 ans (et 58 ans si l'âge change le montant)."
+      ]
     }
   ],
   "sans_disposition": {

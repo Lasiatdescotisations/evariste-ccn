@@ -926,6 +926,781 @@
         "Délais de route en plus.",
         "Décès d'un enfant : le légal (12 ou 14 jours ouvrables) est plus favorable."
       ]
+    },
+    {
+      "id": "indemnites.0086",
+      "theme": "indemnites",
+      "effet": {
+        "debut": "2026-11-24",
+        "debut_estime": true,
+        "condition": "Règle en vigueur à la date de l'outil de calcul d'indemnités V4.10 (novembre 2026) ; date d'effet du texte non relevée."
+      },
+      "statut": "brouillon",
+      "source": [
+        {
+          "texte": "KALITEXT000005682357",
+          "article": "KALIARTI000005857305",
+          "num": "31",
+          "titre_texte": "Texte de base : Convention collective nationale de travail des cadres, techniciens et employés de la publicité française du 22 avril 1955. Étendue par arrêté du 29 juillet 1955 JORF 19 août 1955"
+        },
+        {
+          "texte": "KALITEXT000005682357",
+          "article": "KALIARTI000036832772",
+          "num": "32",
+          "titre_texte": "Texte de base : Convention collective nationale de travail des cadres, techniciens et employés de la publicité française du 22 avril 1955. Étendue par arrêté du 29 juillet 1955 JORF 19 août 1955"
+        }
+      ],
+      "parametres": {
+        "salaire_reference": "max_12_3",
+        "lignes": [
+          {
+            "motifs": [
+              "licenciement",
+              "inaptitude_non_pro",
+              "rupture_conventionnelle"
+            ],
+            "salaries": "Employés",
+            "formule": "Publicité : 33 % de mois par année jusqu'à 15 ans = 3,3 mois (non cumulable avec l'indemnité légale : le plus favorable est retenu)",
+            "anciennete_min_mois": 24,
+            "comparaison_legal": "variable",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0,
+                "legal": 0.25
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0.66,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 1.65,
+                "legal": 1.25
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 2.64,
+                "legal": 2.0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 3.3,
+                "legal": 2.5
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 4.95,
+                "legal": 4.1667
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 6.95,
+                "legal": 5.8333
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 8.95,
+                "legal": 7.5
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 10.95,
+                "legal": 9.1667
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 14.95,
+                "legal": 12.5
+              }
+            ]
+          },
+          {
+            "motifs": [
+              "inaptitude_pro"
+            ],
+            "salaries": "Employés",
+            "formule": "Publicité : 33 % de mois par année jusqu'à 15 ans = 3,3 mois (non cumulable avec l'indemnité légale : le plus favorable est retenu)",
+            "anciennete_min_mois": 24,
+            "comparaison_legal": "moins_favorable",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0.66,
+                "legal": 1.0
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 1.65,
+                "legal": 2.5
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 2.64,
+                "legal": 4.0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 3.3,
+                "legal": 5.0
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 4.95,
+                "legal": 8.3333
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 6.95,
+                "legal": 11.6667
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 8.95,
+                "legal": 15.0
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 10.95,
+                "legal": 18.3333
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 14.95,
+                "legal": 25.0
+              }
+            ]
+          },
+          {
+            "motifs": [
+              "mise_retraite"
+            ],
+            "salaries": "Employés",
+            "formule": "Publicité (mise à la retraite) : 1/4 de mois par année = 2,5 mois",
+            "anciennete_min_mois": 6,
+            "comparaison_legal": "moins_favorable",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0.25,
+                "legal": 0.25
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0.5,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 1.25,
+                "legal": 1.25
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 2,
+                "legal": 2.0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 2.5,
+                "legal": 2.5
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 3.75,
+                "legal": 4.1667
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 5.25,
+                "legal": 5.8333
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 6.875,
+                "legal": 7.5
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 8.625,
+                "legal": 9.1667
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 12,
+                "legal": 12.5
+              }
+            ]
+          },
+          {
+            "motifs": [
+              "depart_retraite"
+            ],
+            "salaries": "Employés",
+            "formule": "Publicité (départ volontaire) : 1/4 de mois par année = 2,5 mois",
+            "anciennete_min_mois": 6,
+            "comparaison_legal": "plus_favorable",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0.25,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0.5,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 1.25,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 2,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 2.5,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 3.75,
+                "legal": 1
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 5.25,
+                "legal": 1.5
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 6.875,
+                "legal": 1.5
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 8.625,
+                "legal": 2
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 12,
+                "legal": 2
+              }
+            ]
+          },
+          {
+            "motifs": [
+              "licenciement",
+              "inaptitude_non_pro",
+              "rupture_conventionnelle"
+            ],
+            "salaries": "Techniciens et agents de maîtrise",
+            "formule": "Publicité : 33 % de mois par année jusqu'à 15 ans = 3,3 mois (non cumulable avec l'indemnité légale : le plus favorable est retenu)",
+            "anciennete_min_mois": 24,
+            "comparaison_legal": "variable",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0,
+                "legal": 0.25
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0.66,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 1.65,
+                "legal": 1.25
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 2.64,
+                "legal": 2.0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 3.3,
+                "legal": 2.5
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 4.95,
+                "legal": 4.1667
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 6.95,
+                "legal": 5.8333
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 8.95,
+                "legal": 7.5
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 10.95,
+                "legal": 9.1667
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 14.95,
+                "legal": 12.5
+              }
+            ]
+          },
+          {
+            "motifs": [
+              "inaptitude_pro"
+            ],
+            "salaries": "Techniciens et agents de maîtrise",
+            "formule": "Publicité : 33 % de mois par année jusqu'à 15 ans = 3,3 mois (non cumulable avec l'indemnité légale : le plus favorable est retenu)",
+            "anciennete_min_mois": 24,
+            "comparaison_legal": "moins_favorable",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0.66,
+                "legal": 1.0
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 1.65,
+                "legal": 2.5
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 2.64,
+                "legal": 4.0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 3.3,
+                "legal": 5.0
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 4.95,
+                "legal": 8.3333
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 6.95,
+                "legal": 11.6667
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 8.95,
+                "legal": 15.0
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 10.95,
+                "legal": 18.3333
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 14.95,
+                "legal": 25.0
+              }
+            ]
+          },
+          {
+            "motifs": [
+              "mise_retraite"
+            ],
+            "salaries": "Techniciens et agents de maîtrise",
+            "formule": "Publicité (mise à la retraite) : 1/4 de mois par année = 2,5 mois",
+            "anciennete_min_mois": 6,
+            "comparaison_legal": "moins_favorable",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0.25,
+                "legal": 0.25
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0.5,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 1.25,
+                "legal": 1.25
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 2,
+                "legal": 2.0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 2.5,
+                "legal": 2.5
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 3.75,
+                "legal": 4.1667
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 5.25,
+                "legal": 5.8333
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 6.875,
+                "legal": 7.5
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 8.625,
+                "legal": 9.1667
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 12,
+                "legal": 12.5
+              }
+            ]
+          },
+          {
+            "motifs": [
+              "depart_retraite"
+            ],
+            "salaries": "Techniciens et agents de maîtrise",
+            "formule": "Publicité (départ volontaire) : 1/4 de mois par année = 2,5 mois",
+            "anciennete_min_mois": 6,
+            "comparaison_legal": "plus_favorable",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0.25,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0.5,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 1.25,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 2,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 2.5,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 3.75,
+                "legal": 1
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 5.25,
+                "legal": 1.5
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 6.875,
+                "legal": 1.5
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 8.625,
+                "legal": 2
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 12,
+                "legal": 2
+              }
+            ]
+          },
+          {
+            "motifs": [
+              "licenciement",
+              "inaptitude_non_pro",
+              "rupture_conventionnelle"
+            ],
+            "salaries": "Cadres",
+            "formule": "Publicité : 33 % de mois par année jusqu'à 15 ans = 3,3 mois (non cumulable avec l'indemnité légale : le plus favorable est retenu)",
+            "anciennete_min_mois": 24,
+            "comparaison_legal": "variable",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0,
+                "legal": 0.25
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0.66,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 1.65,
+                "legal": 1.25
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 2.64,
+                "legal": 2.0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 3.3,
+                "legal": 2.5
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 4.95,
+                "legal": 4.1667
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 6.95,
+                "legal": 5.8333
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 8.95,
+                "legal": 7.5
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 10.95,
+                "legal": 9.1667
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 14.95,
+                "legal": 12.5
+              }
+            ]
+          },
+          {
+            "motifs": [
+              "inaptitude_pro"
+            ],
+            "salaries": "Cadres",
+            "formule": "Publicité : 33 % de mois par année jusqu'à 15 ans = 3,3 mois (non cumulable avec l'indemnité légale : le plus favorable est retenu)",
+            "anciennete_min_mois": 24,
+            "comparaison_legal": "moins_favorable",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0.66,
+                "legal": 1.0
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 1.65,
+                "legal": 2.5
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 2.64,
+                "legal": 4.0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 3.3,
+                "legal": 5.0
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 4.95,
+                "legal": 8.3333
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 6.95,
+                "legal": 11.6667
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 8.95,
+                "legal": 15.0
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 10.95,
+                "legal": 18.3333
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 14.95,
+                "legal": 25.0
+              }
+            ]
+          },
+          {
+            "motifs": [
+              "mise_retraite"
+            ],
+            "salaries": "Cadres",
+            "formule": "Publicité (mise à la retraite) : 1/4 de mois par année jusqu'à 10 ans, puis 1/3 = 2,5 mois",
+            "anciennete_min_mois": 6,
+            "comparaison_legal": "plus_favorable",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0.25,
+                "legal": 0.25
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0.5,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 1.25,
+                "legal": 1.25
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 2,
+                "legal": 2.0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 2.5,
+                "legal": 2.5
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 4.1667,
+                "legal": 4.1667
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 6.125,
+                "legal": 5.8333
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 8.25,
+                "legal": 7.5
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 10.5417,
+                "legal": 9.1667
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 15,
+                "legal": 12.5
+              }
+            ]
+          },
+          {
+            "motifs": [
+              "depart_retraite"
+            ],
+            "salaries": "Cadres",
+            "formule": "Publicité (départ volontaire) : 1/4 de mois par année jusqu'à 10 ans, puis 1/3 = 2,5 mois",
+            "anciennete_min_mois": 6,
+            "comparaison_legal": "plus_favorable",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0.25,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0.5,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 1.25,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 2,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 2.5,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 4.1667,
+                "legal": 1
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 6.125,
+                "legal": 1.5
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 8.25,
+                "legal": 1.5
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 10.5417,
+                "legal": 2
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 15,
+                "legal": 2
+              }
+            ]
+          }
+        ],
+        "notes": [
+          "Licenciement (art. 31, 50 et 69, relu sur Légifrance) : 2 ans d'ancienneté ; 33 % de mois par année jusqu'à 15 ans, 40 % au-delà ; fraction d'année au prorata des mois. Recoupé avec le simulateur officiel. « Derniers appointements » : le plus favorable des 12 ou 3 derniers mois (lecture arbitrée par l'auteur).",
+          "Départ volontaire et mise à la retraite (art. 32, 51 et 70) : 1/4 de mois par année de présence (cadres : 1/4 pendant 10 ans puis 1/3), majoré d'une prime de fidélité de 5 %, 10 %, 15 % ou 20 % après 20, 25, 30 ou 35 ans de présence (« après N ans » = N ans révolus, lecture arbitrée par l'auteur). Employés relus sur Légifrance (art. 31 et 32, nouvelle rédaction).",
+          "Inaptitude d'origine professionnelle : l'indemnité conventionnelle est doublée (lecture de l'outil de calcul d'indemnités)."
+        ]
+      },
+      "notes": [
+        "Reprise automatique de l'outil de calcul d'indemnités V4.10 (moteur contrôlé contre le simulateur du Code du travail numérique). Barème en mois de salaire de référence, calculé pour un salarié de 45 ans (et 58 ans si l'âge change le montant)."
+      ]
     }
   ],
   "sans_disposition": {

@@ -1523,6 +1523,548 @@
       "notes": [
         "Apprentis de 21 à 25 ans : le légal (53/61/78 %) se calcule sur le minimum conventionnel s'il est supérieur au SMIC, alors que le barème de branche se calcule sur le SMIC : comparer."
       ]
+    },
+    {
+      "id": "indemnites.3248",
+      "theme": "indemnites",
+      "effet": {
+        "debut": "2026-11-24",
+        "debut_estime": true,
+        "condition": "Règle en vigueur à la date de l'outil de calcul d'indemnités V4.10 (novembre 2026) ; date d'effet du texte non relevée."
+      },
+      "statut": "brouillon",
+      "source": [
+        {
+          "texte": "KALITEXT000046314281",
+          "article": "KALIARTI000046314538",
+          "num": "75.3.1.2",
+          "titre_texte": "Texte de base : Convention collective nationale de la métallurgie du 7 février 2022 - Étendue par arrêté du 14 décembre 2022 JORF 22 décembre 2022"
+        }
+      ],
+      "parametres": {
+        "salaire_reference": "max_12_3",
+        "lignes": [
+          {
+            "motifs": [
+              "licenciement",
+              "inaptitude_non_pro",
+              "rupture_conventionnelle"
+            ],
+            "salaries": "Groupes d'emplois A à E",
+            "formule": "Métallurgie groupes A à E (art. 75.3.1.1) : 10 an(s) × 1/4 + 0 an(s) × 1/3 = 2,5 mois de salaire (prorata des mois complets)",
+            "anciennete_min_mois": 8,
+            "comparaison_legal": "egal",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0.25,
+                "legal": 0.25
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0.5,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 1.25,
+                "legal": 1.25
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 2,
+                "legal": 2.0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 2.5,
+                "legal": 2.5
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 4.1667,
+                "legal": 4.1667
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 5.8333,
+                "legal": 5.8333
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 7.5,
+                "legal": 7.5
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 9.1667,
+                "legal": 9.1667
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 12.5,
+                "legal": 12.5
+              }
+            ]
+          },
+          {
+            "motifs": [
+              "inaptitude_pro"
+            ],
+            "salaries": "Groupes d'emplois A à E",
+            "formule": "Métallurgie groupes A à E (art. 75.3.1.1) : 10 an(s) × 1/4 + 0 an(s) × 1/3 = 2,5 mois de salaire (prorata des mois complets)",
+            "anciennete_min_mois": 8,
+            "comparaison_legal": "moins_favorable",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0.25,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0.5,
+                "legal": 1.0
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 1.25,
+                "legal": 2.5
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 2,
+                "legal": 4.0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 2.5,
+                "legal": 5.0
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 4.1667,
+                "legal": 8.3333
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 5.8333,
+                "legal": 11.6667
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 7.5,
+                "legal": 15.0
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 9.1667,
+                "legal": 18.3333
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 12.5,
+                "legal": 25.0
+              }
+            ]
+          },
+          {
+            "motifs": [
+              "mise_retraite"
+            ],
+            "salaries": "Groupes d'emplois A à E",
+            "formule": "Métallurgie mise à la retraite (au moins le légal) : renvoi au calcul légal (1/4 de mois par année jusqu'à 10 ans, 1/3 au-delà) = 2,5 mois.",
+            "renvoi_legal": true,
+            "anciennete_min_mois": 8,
+            "comparaison_legal": "egal",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0.25,
+                "legal": 0.25
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0.5,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 1.25,
+                "legal": 1.25
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 2,
+                "legal": 2.0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 2.5,
+                "legal": 2.5
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 4.1667,
+                "legal": 4.1667
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 5.8333,
+                "legal": 5.8333
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 7.5,
+                "legal": 7.5
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 9.1667,
+                "legal": 9.1667
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 12.5,
+                "legal": 12.5
+              }
+            ]
+          },
+          {
+            "motifs": [
+              "depart_retraite"
+            ],
+            "salaries": "Groupes d'emplois A à E",
+            "formule": "Métallurgie (art. 77.3) départ retraite : 10 an(s) d'ancienneté → 2 mois de salaire",
+            "anciennete_min_mois": 24,
+            "comparaison_legal": "plus_favorable",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0.5,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 1,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 1,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 2,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 2,
+                "legal": 1
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 3,
+                "legal": 1.5
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 3,
+                "legal": 1.5
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 4,
+                "legal": 2
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 6,
+                "legal": 2
+              }
+            ]
+          },
+          {
+            "motifs": [
+              "licenciement",
+              "inaptitude_non_pro",
+              "rupture_conventionnelle"
+            ],
+            "salaries": "Groupes d'emplois F à I",
+            "formule": "Métallurgie groupes F à I (art. 75.3.1.2) : ancienneté d'au moins 8 ans : 7 an(s) × 1/5 + 3 an(s) × 3/5 = 3,2 mois",
+            "anciennete_min_mois": 8,
+            "comparaison_legal": "plus_favorable",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0.25,
+                "legal": 0.25
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0.5,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 1.25,
+                "legal": 1.25,
+                "mois_58": 6
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 2,
+                "legal": 2.0,
+                "mois_58": 6
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 3.2,
+                "legal": 2.5,
+                "mois_58": 6
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 6.2,
+                "legal": 4.1667,
+                "mois_58": 8.06
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 9.2,
+                "legal": 5.8333,
+                "mois_58": 11.96
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 12.2,
+                "legal": 7.5,
+                "mois_58": 15.86
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 15.2,
+                "legal": 9.1667,
+                "mois_58": 18
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 18,
+                "legal": 12.5
+              }
+            ]
+          },
+          {
+            "motifs": [
+              "inaptitude_pro"
+            ],
+            "salaries": "Groupes d'emplois F à I",
+            "formule": "Métallurgie groupes F à I (art. 75.3.1.2) : ancienneté d'au moins 8 ans : 7 an(s) × 1/5 + 3 an(s) × 3/5 = 3,2 mois",
+            "anciennete_min_mois": 8,
+            "comparaison_legal": "moins_favorable",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0.25,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0.5,
+                "legal": 1.0
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 1.25,
+                "legal": 2.5,
+                "mois_58": 6
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 2,
+                "legal": 4.0,
+                "mois_58": 6
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 3.2,
+                "legal": 5.0,
+                "mois_58": 6
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 6.2,
+                "legal": 8.3333,
+                "mois_58": 8.06
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 9.2,
+                "legal": 11.6667,
+                "mois_58": 11.96
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 12.2,
+                "legal": 15.0,
+                "mois_58": 15.86
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 15.2,
+                "legal": 18.3333,
+                "mois_58": 18
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 18,
+                "legal": 25.0
+              }
+            ]
+          },
+          {
+            "motifs": [
+              "mise_retraite"
+            ],
+            "salaries": "Groupes d'emplois F à I",
+            "formule": "Métallurgie mise à la retraite (au moins le légal) : renvoi au calcul légal (1/4 de mois par année jusqu'à 10 ans, 1/3 au-delà) = 2,5 mois.",
+            "renvoi_legal": true,
+            "anciennete_min_mois": 8,
+            "comparaison_legal": "egal",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0.25,
+                "legal": 0.25
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0.5,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 1.25,
+                "legal": 1.25
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 2,
+                "legal": 2.0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 2.5,
+                "legal": 2.5
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 4.1667,
+                "legal": 4.1667
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 5.8333,
+                "legal": 5.8333
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 7.5,
+                "legal": 7.5
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 9.1667,
+                "legal": 9.1667
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 12.5,
+                "legal": 12.5
+              }
+            ]
+          },
+          {
+            "motifs": [
+              "depart_retraite"
+            ],
+            "salaries": "Groupes d'emplois F à I",
+            "formule": "Métallurgie (art. 77.3) départ retraite : 10 an(s) d'ancienneté → 2 mois de salaire",
+            "anciennete_min_mois": 24,
+            "comparaison_legal": "plus_favorable",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0.5,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 1,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 1,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 2,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 2,
+                "legal": 1
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 3,
+                "legal": 1.5
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 3,
+                "legal": 1.5
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 4,
+                "legal": 2
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 6,
+                "legal": 2
+              }
+            ]
+          }
+        ],
+        "majoration_age": true,
+        "notes": [
+          "Relu sur Légifrance (art. 75.3, 77.3, 78.3). Licenciement : art. 75.3.1.1 (groupes A à E : 1/4 de mois par année jusqu'à 10 ans, 1/3 au-delà) et 75.3.1.2 et 75.3.3 (groupes F à I : 1/4 par année sous 8 ans ; dès 8 ans, 1/5 jusqu'à 7 ans puis 3/5 au-delà ; majoration de 20 % de 50 à 55 ans et de 30 % de 55 à 60 ans avec 5 ans d'ancienneté, planchers de 3 et 6 mois, plafond de 18 mois). Âge apprécié à la date de rupture.",
+          "Minoration de 5 à 40 % à partir de 61 ans (groupes F à I, art. 75.3.3) appliquée par défaut ; une case de la fiche l'écarte si le salarié démontre ne pas remplir les conditions du taux plein. Majoration de 50 % pour licenciement motivé par des absences (case de la fiche, art. 91.2, appliquée à l'indemnité de l'art. 75.3, plafond compris). Non gérés : salarié anciennement cadre classé dans les groupes A à E, forfait jour, temps partiel.",
+          "Statut « modélisé » : tous les motifs et catégories sont calculés ; les cas non gérés listés ci-dessus restent à traiter à la main.",
+          "Départ volontaire (art. 77.3) : 0,5 mois dès 2 ans, 1 dès 5, 2 dès 10, 3 dès 20, 4 dès 30, 5 dès 35, 6 dès 40 ans. Mise à la retraite (art. 78.3) : indemnité légale de licenciement.",
+          "Inaptitude d'origine professionnelle : l'indemnité conventionnelle est doublée (lecture de l'outil de calcul d'indemnités)."
+        ]
+      },
+      "notes": [
+        "Reprise automatique de l'outil de calcul d'indemnités V4.10 (moteur contrôlé contre le simulateur du Code du travail numérique). Barème en mois de salaire de référence, calculé pour un salarié de 45 ans (et 58 ans si l'âge change le montant)."
+      ]
     }
   ],
   "sans_disposition": {

@@ -1822,6 +1822,286 @@
           }
         ]
       }
+    },
+    {
+      "id": "indemnites.3043",
+      "theme": "indemnites",
+      "effet": {
+        "debut": "2026-11-24",
+        "debut_estime": true,
+        "condition": "Règle en vigueur à la date de l'outil de calcul d'indemnités V4.10 (novembre 2026) ; date d'effet du texte non relevée."
+      },
+      "statut": "brouillon",
+      "source": [
+        {
+          "texte": "KALITEXT000027172340",
+          "article": "KALIARTI000027172424",
+          "num": "4.11.3",
+          "titre_texte": "Texte de base : Convention collective nationale des entreprises de propreté et services associés du 26 juillet 2011"
+        },
+        {
+          "texte": "KALITEXT000027172340",
+          "article": "KALIARTI000027172405",
+          "num": "4.2",
+          "titre_texte": "Texte de base : Convention collective nationale des entreprises de propreté et services associés du 26 juillet 2011"
+        }
+      ],
+      "parametres": {
+        "salaire_reference": "max_12_3",
+        "lignes": [
+          {
+            "motifs": [
+              "licenciement",
+              "inaptitude_non_pro",
+              "rupture_conventionnelle"
+            ],
+            "formule": "Propreté (art. 4.11.3) : 1/10 de mois par année jusqu'à 5 ans, 1/6 de 6 à 10 ans, 1/5 au-delà = 1,3333 mois ; l'indemnité légale, réservée par le texte, s'applique si elle est plus favorable.",
+            "anciennete_min_mois": 24,
+            "comparaison_legal": "moins_favorable",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0,
+                "legal": 0.25
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0.2,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 0.5,
+                "legal": 1.25
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 1,
+                "legal": 2.0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 1.3333,
+                "legal": 2.5
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 2.3333,
+                "legal": 4.1667
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 3.3333,
+                "legal": 5.8333
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 4.3333,
+                "legal": 7.5
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 5.3333,
+                "legal": 9.1667
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 7.3333,
+                "legal": 12.5
+              }
+            ]
+          },
+          {
+            "motifs": [
+              "inaptitude_pro"
+            ],
+            "formule": "Propreté (art. 4.11.3) : 1/10 de mois par année jusqu'à 5 ans, 1/6 de 6 à 10 ans, 1/5 au-delà = 1,3333 mois ; l'indemnité légale, réservée par le texte, s'applique si elle est plus favorable.",
+            "anciennete_min_mois": 24,
+            "comparaison_legal": "moins_favorable",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0.2,
+                "legal": 1.0
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 0.5,
+                "legal": 2.5
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 1,
+                "legal": 4.0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 1.3333,
+                "legal": 5.0
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 2.3333,
+                "legal": 8.3333
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 3.3333,
+                "legal": 11.6667
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 4.3333,
+                "legal": 15.0
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 5.3333,
+                "legal": 18.3333
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 7.3333,
+                "legal": 25.0
+              }
+            ]
+          },
+          {
+            "motifs": [
+              "mise_retraite"
+            ],
+            "formule": "Propreté (art. 4.11.3 et 4.12.2) : 1/10 de mois par année jusqu'à 5 ans, 1/6 de 6 à 10 ans, 1/5 au-delà = 1,3333 mois ; l'indemnité légale, réservée par le texte, s'applique si elle est plus favorable.",
+            "anciennete_min_mois": 8,
+            "comparaison_legal": "moins_favorable",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0.25,
+                "legal": 0.25
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0.2,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 0.5,
+                "legal": 1.25
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 1,
+                "legal": 2.0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 1.3333,
+                "legal": 2.5
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 2.3333,
+                "legal": 4.1667
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 3.3333,
+                "legal": 5.8333
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 4.3333,
+                "legal": 7.5
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 5.3333,
+                "legal": 9.1667
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 7.3333,
+                "legal": 12.5
+              }
+            ]
+          },
+          {
+            "motifs": [
+              "depart_retraite"
+            ],
+            "formule": "Propreté départ volontaire (art. 4.12.1) : 10 an(s) d'ancienneté → 0,5 mois de salaire",
+            "anciennete_min_mois": 120,
+            "comparaison_legal": "plus_favorable",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 0,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 0,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 0.5,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 1,
+                "legal": 1
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 1.5,
+                "legal": 1.5
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 1.5,
+                "legal": 1.5
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 2.5,
+                "legal": 2
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 2.5,
+                "legal": 2
+              }
+            ]
+          }
+        ],
+        "notes": [
+          "Relu sur Légifrance le 28/11/2026 (texte de base, art. 4.11.3 et 4.12). Licenciement (art. 4.11.3) : de 2 à 5 ans, 1/10 de mois par année ; de 6 à 10 ans, 1/10 pour les 5 premières années et 1/6 de la 6e à la 10e ; au-delà, + 1/5 par année après 10 ans. Ce barème est toujours inférieur à l'indemnité légale, que le texte réserve expressément : le légal s'applique.",
+          "Départ volontaire (art. 4.12.1) : 1/2 mois après 10 ans, 1 mois après 15 ans, 1,5 mois après 20 ans, 2,5 mois après 30 ans (plus favorable que le légal à partir de 30 ans) ; salaire le plus favorable des 12 ou 3 derniers mois, primes annuelles au prorata. Mise à la retraite (art. 4.12.2) : indemnité de licenciement de l'art. 4.11.3, donc au moins l'indemnité légale.",
+          "Ancienneté (art. 4.2) : seule compte l'ancienneté du contrat en cours.",
+          "Inaptitude d'origine professionnelle : l'indemnité conventionnelle est doublée (lecture de l'outil de calcul d'indemnités)."
+        ]
+      },
+      "notes": [
+        "Reprise automatique de l'outil de calcul d'indemnités V4.10 (moteur contrôlé contre le simulateur du Code du travail numérique). Barème en mois de salaire de référence, calculé pour un salarié de 45 ans (et 58 ans si l'âge change le montant)."
+      ]
     }
   ],
   "sans_disposition": {

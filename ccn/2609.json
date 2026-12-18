@@ -782,6 +782,315 @@
         "Art. 8.13 : maladies, accidents, maternités, congés payés et congés exceptionnels de courte durée comptés. Fractions d'année arrondies au douzième le plus proche (non modélisé : mois complets retenus). Les autres absences suivent le Code du travail. (Relu sur Légifrance le 24/11/2026.)",
         "Repris de l’outil de calcul d’indemnités de rupture (V4.10), qui applique cette règle à l’ancienneté de l’indemnité. Les absences non citées suivent le Code du travail."
       ]
+    },
+    {
+      "id": "indemnites.2609",
+      "theme": "indemnites",
+      "effet": {
+        "debut": "2026-11-24",
+        "debut_estime": true,
+        "condition": "Règle en vigueur à la date de l'outil de calcul d'indemnités V4.10 (novembre 2026) ; date d'effet du texte non relevée."
+      },
+      "statut": "brouillon",
+      "source": [
+        {
+          "texte": "KALITEXT000018773681",
+          "article": "KALIARTI000018773860",
+          "num": "8.4",
+          "titre_texte": "Texte de base : Convention collective nationale des employés, techniciens et agents de maîtrise du bâtiment du 12 juillet 2006"
+        },
+        {
+          "texte": "KALITEXT000018773681",
+          "article": "KALIARTI000018773861",
+          "num": "8.5",
+          "titre_texte": "Texte de base : Convention collective nationale des employés, techniciens et agents de maîtrise du bâtiment du 12 juillet 2006"
+        },
+        {
+          "texte": "KALITEXT000018773681",
+          "article": "KALIARTI000018773880",
+          "num": "8.13",
+          "titre_texte": "Texte de base : Convention collective nationale des employés, techniciens et agents de maîtrise du bâtiment du 12 juillet 2006"
+        },
+        {
+          "texte": "KALITEXT000018773681",
+          "article": "KALIARTI000018773870",
+          "num": "8.7",
+          "titre_texte": "Texte de base : Convention collective nationale des employés, techniciens et agents de maîtrise du bâtiment du 12 juillet 2006"
+        }
+      ],
+      "parametres": {
+        "salaire_reference": "max_12_3",
+        "lignes": [
+          {
+            "motifs": [
+              "licenciement",
+              "inaptitude_non_pro",
+              "rupture_conventionnelle"
+            ],
+            "formule": "ETAM licenciement (art. 8.5) : 2,5/10 de mois par année jusqu'à 15 ans + 3,5/10 au-delà = 2,5 mois",
+            "anciennete_min_mois": 24,
+            "comparaison_legal": "moins_favorable",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0,
+                "legal": 0.25
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0.5,
+                "legal": 0.5,
+                "mois_58": 0.55
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 1.25,
+                "legal": 1.25,
+                "mois_58": 1.375
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 2,
+                "legal": 2.0,
+                "mois_58": 2.2
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 2.5,
+                "legal": 2.5,
+                "mois_58": 2.75
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 3.75,
+                "legal": 4.1667,
+                "mois_58": 4.125
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 5.5,
+                "legal": 5.8333,
+                "mois_58": 6.05
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 7.25,
+                "legal": 7.5,
+                "mois_58": 7.975
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 9,
+                "legal": 9.1667,
+                "mois_58": 9.9
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 10,
+                "legal": 12.5,
+                "mois_58": 11
+              }
+            ]
+          },
+          {
+            "motifs": [
+              "inaptitude_pro"
+            ],
+            "formule": "ETAM licenciement (art. 8.5) : 2,5/10 de mois par année jusqu'à 15 ans + 3,5/10 au-delà = 2,5 mois",
+            "anciennete_min_mois": 24,
+            "comparaison_legal": "moins_favorable",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0.5,
+                "legal": 1.0,
+                "mois_58": 0.55
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 1.25,
+                "legal": 2.5,
+                "mois_58": 1.375
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 2,
+                "legal": 4.0,
+                "mois_58": 2.2
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 2.5,
+                "legal": 5.0,
+                "mois_58": 2.75
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 3.75,
+                "legal": 8.3333,
+                "mois_58": 4.125
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 5.5,
+                "legal": 11.6667,
+                "mois_58": 6.05
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 7.25,
+                "legal": 15.0,
+                "mois_58": 7.975
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 9,
+                "legal": 18.3333,
+                "mois_58": 9.9
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 10,
+                "legal": 25.0,
+                "mois_58": 11
+              }
+            ]
+          },
+          {
+            "motifs": [
+              "mise_retraite"
+            ],
+            "formule": "ETAM mise à la retraite (art. 8.7, < 65 ans) : 1,5/10 de mois par année jusqu'à 10 ans + 2,5/10 au-delà = 1,5 mois",
+            "anciennete_min_mois": 24,
+            "comparaison_legal": "moins_favorable",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0,
+                "legal": 0.25
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0.3,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 0.75,
+                "legal": 1.25
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 1.2,
+                "legal": 2.0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 1.5,
+                "legal": 2.5
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 2.75,
+                "legal": 4.1667
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 4,
+                "legal": 5.8333
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 5.25,
+                "legal": 7.5
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 6.5,
+                "legal": 9.1667
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 8,
+                "legal": 12.5
+              }
+            ]
+          },
+          {
+            "motifs": [
+              "depart_retraite"
+            ],
+            "formule": "ETAM départ volontaire (art. 8.10) : 1/10 de mois par année jusqu'à 10 ans + 1,5/10 au-delà = 1 mois",
+            "anciennete_min_mois": 24,
+            "comparaison_legal": "plus_favorable",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0.2,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 0.5,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 0.8,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 1,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 1.75,
+                "legal": 1
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 2.5,
+                "legal": 1.5
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 3.25,
+                "legal": 1.5
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 4,
+                "legal": 2
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 5,
+                "legal": 2
+              }
+            ]
+          }
+        ],
+        "majoration_age": true,
+        "notes": [
+          "Relu sur Légifrance (art. 8.5, 8.7, 8.10, 8.11). Licenciement : 2,5/10 de mois par année dès 2 ans révolus jusqu'à 15 ans, 3,5/10 sur les années au-delà (lecture par tranches retenue par l'auteur, modifiable), plafond 10 mois, majoration de 10 % au-delà de 55 ans (ajoutée au montant plafonné). Mise à la retraite avant 65 ans : 1,5/10 puis 2,5/10 au-delà de 10 ans, plafond 8 mois. Départ (plus de 60 ans, ou carrière longue) : 1/10 puis 1,5/10 au-delà de 10 ans, plafond 5 mois.",
+          "Assiette conventionnelle : rémunération du dernier mois avant la notification + 1/12 des éléments variables ; ici : plus favorable des moyennes 12 / 3 mois."
+        ]
+      },
+      "notes": [
+        "Reprise automatique de l'outil de calcul d'indemnités V4.10 (moteur contrôlé contre le simulateur du Code du travail numérique). Barème en mois de salaire de référence, calculé pour un salarié de 45 ans (et 58 ans si l'âge change le montant)."
+      ]
     }
   ],
   "sans_disposition": {

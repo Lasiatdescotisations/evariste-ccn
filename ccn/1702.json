@@ -1295,6 +1295,313 @@
         "Art. 10.4 : sont comptées les interruptions pour maladie, accident et maternité, les congés payés et les absences exceptionnelles autorisées (même règle que le bâtiment). Les autres absences suivent le Code du travail. (Relu sur Légifrance le 27/11/2026.)",
         "Repris de l’outil de calcul d’indemnités de rupture (V4.10), qui applique cette règle à l’ancienneté de l’indemnité. Les absences non citées suivent le Code du travail."
       ]
+    },
+    {
+      "id": "indemnites.1702",
+      "theme": "indemnites",
+      "effet": {
+        "debut": "2026-11-24",
+        "debut_estime": true,
+        "condition": "Règle en vigueur à la date de l'outil de calcul d'indemnités V4.10 (novembre 2026) ; date d'effet du texte non relevée."
+      },
+      "statut": "brouillon",
+      "source": [
+        {
+          "texte": "KALITEXT000005658951",
+          "article": "KALIARTI000005801849",
+          "num": "10.3",
+          "titre_texte": "Texte de base : Convention collective nationale des ouvriers des travaux publics du 15 décembre 1992"
+        },
+        {
+          "texte": "KALITEXT000005658951",
+          "article": "KALIARTI000005801851",
+          "num": "10.5",
+          "titre_texte": "Texte de base : Convention collective nationale des ouvriers des travaux publics du 15 décembre 1992"
+        },
+        {
+          "texte": "KALITEXT000005658961",
+          "article": "KALIARTI000005801911",
+          "num": "15",
+          "titre_texte": " Avenant n° 2 du 24 juillet 2002 portant modifications de certaines dispositions"
+        }
+      ],
+      "parametres": {
+        "salaire_reference": "max_12_3",
+        "lignes": [
+          {
+            "motifs": [
+              "licenciement",
+              "inaptitude_non_pro",
+              "rupture_conventionnelle"
+            ],
+            "formule": "TP ouvriers (art. 10.3) : 3/20 de mois par année depuis l'entrée = 1,5 mois",
+            "anciennete_min_mois": 24,
+            "comparaison_legal": "moins_favorable",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0,
+                "legal": 0.25
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0.2,
+                "legal": 0.5,
+                "mois_58": 0.22
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 0.5,
+                "legal": 1.25,
+                "mois_58": 0.55
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 1.2,
+                "legal": 2.0,
+                "mois_58": 1.32
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 1.5,
+                "legal": 2.5,
+                "mois_58": 1.65
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 2.25,
+                "legal": 4.1667,
+                "mois_58": 2.475
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 3.25,
+                "legal": 5.8333,
+                "mois_58": 3.575
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 4.25,
+                "legal": 7.5,
+                "mois_58": 4.675
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 5.25,
+                "legal": 9.1667,
+                "mois_58": 5.775
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 7.25,
+                "legal": 12.5,
+                "mois_58": 7.975
+              }
+            ]
+          },
+          {
+            "motifs": [
+              "inaptitude_pro"
+            ],
+            "formule": "TP ouvriers (art. 10.3) : 3/20 de mois par année depuis l'entrée = 1,5 mois",
+            "anciennete_min_mois": 24,
+            "comparaison_legal": "moins_favorable",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0.2,
+                "legal": 1.0,
+                "mois_58": 0.22
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 0.5,
+                "legal": 2.5,
+                "mois_58": 0.55
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 1.2,
+                "legal": 4.0,
+                "mois_58": 1.32
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 1.5,
+                "legal": 5.0,
+                "mois_58": 1.65
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 2.25,
+                "legal": 8.3333,
+                "mois_58": 2.475
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 3.25,
+                "legal": 11.6667,
+                "mois_58": 3.575
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 4.25,
+                "legal": 15.0,
+                "mois_58": 4.675
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 5.25,
+                "legal": 18.3333,
+                "mois_58": 5.775
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 7.25,
+                "legal": 25.0,
+                "mois_58": 7.975
+              }
+            ]
+          },
+          {
+            "motifs": [
+              "mise_retraite"
+            ],
+            "formule": "TP ouvriers (art. 10.3) : indemnité de départ servie par la CNPO, au moins égale au légal : renvoi au calcul légal (1/4 de mois par année jusqu'à 10 ans, 1/3 au-delà) = 2,5 mois.",
+            "renvoi_legal": true,
+            "anciennete_min_mois": 8,
+            "comparaison_legal": "egal",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0.25,
+                "legal": 0.25
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0.5,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 1.25,
+                "legal": 1.25
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 2,
+                "legal": 2.0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 2.5,
+                "legal": 2.5
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 4.1667,
+                "legal": 4.1667
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 5.8333,
+                "legal": 5.8333
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 7.5,
+                "legal": 7.5
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 9.1667,
+                "legal": 9.1667
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 12.5,
+                "legal": 12.5
+              }
+            ]
+          },
+          {
+            "motifs": [
+              "depart_retraite"
+            ],
+            "formule": "TP ouvriers (art. 10.3) : indemnité de départ servie par la CNPO, au moins égale au légal : renvoi au barème légal (D1237-1) = 0,5 mois.",
+            "renvoi_legal": true,
+            "anciennete_min_mois": 120,
+            "comparaison_legal": "egal",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 0,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 0,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 0.5,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 1,
+                "legal": 1
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 1.5,
+                "legal": 1.5
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 1.5,
+                "legal": 1.5
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 2,
+                "legal": 2
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 2,
+                "legal": 2
+              }
+            ]
+          }
+        ],
+        "majoration_age": true,
+        "notes": [
+          "Art. 10.3 : indemnité due à l'ouvrier qui ne peut pas prétendre à une pension vieillesse à taux plein (case « retraite à taux plein » de la fiche). Salaire : plus favorable des moyennes 3 et 12 mois (art. 10.5).",
+          "Majoration de 10 % au-delà de 55 ans (à l'expiration du préavis) ; licenciement économique : complément de 35/100 de mois (5 ans et plus) ou +70 % (2 à 5 ans).",
+          "Départ à la retraite (art. 10.3, relu sur Légifrance) : indemnité servie par la CNPO (PRO BTP, art. 15 du règlement du régime national de prévoyance), jamais inférieure aux indemnités légales ou conventionnelles de départ : l'outil affiche le minimum légal. Mise à la retraite : pas de disposition propre, légal.",
+          "Inaptitude d'origine professionnelle : l'indemnité conventionnelle est doublée (lecture de l'outil de calcul d'indemnités)."
+        ]
+      },
+      "notes": [
+        "Reprise automatique de l'outil de calcul d'indemnités V4.10 (moteur contrôlé contre le simulateur du Code du travail numérique). Barème en mois de salaire de référence, calculé pour un salarié de 45 ans (et 58 ans si l'âge change le montant)."
+      ]
     }
   ],
   "sans_disposition": {

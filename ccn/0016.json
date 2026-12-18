@@ -2865,6 +2865,1041 @@
       "notes": [
         "Le barème « 21 ans et plus » (55/65/85 %) est inférieur au légal à partir de 26 ans (100 % du SMIC) : le légal s'applique."
       ]
+    },
+    {
+      "id": "indemnites.0016",
+      "theme": "indemnites",
+      "effet": {
+        "debut": "2026-11-24",
+        "debut_estime": true,
+        "condition": "Règle en vigueur à la date de l'outil de calcul d'indemnités V4.10 (novembre 2026) ; date d'effet du texte non relevée."
+      },
+      "statut": "brouillon",
+      "source": [
+        {
+          "texte": "KALITEXT000005678895",
+          "article": "KALIARTI000005849373",
+          "num": "14 de l’Accord du 27 février 1951 relatif aux employés Annexe II",
+          "titre_texte": "Accord du 16 juin 1961 relatif aux ouvriers - annexe I"
+        },
+        {
+          "texte": "KALITEXT000005678889",
+          "article": "KALIARTI000005849264",
+          "num": "18 de l’Accord du 30 mars 1951 relatif aux techniciens et agents de maîtrise Annexe III",
+          "titre_texte": "Accord du 30 mars 1951 relatif aux techniciens et agents de maîtrise Annexe III"
+        },
+        {
+          "texte": "KALITEXT000005678909",
+          "article": "KALIARTI000005849570",
+          "num": "17 de l’Accord du 30 octobre 1951 relatif aux ingénieurs et cadres Annexe IV",
+          "titre_texte": " Accord du 30 octobre 1951 relatif aux ingénieurs et cadres - Annexe IV"
+        }
+      ],
+      "parametres": {
+        "salaire_reference": "max_12_3",
+        "lignes": [
+          {
+            "motifs": [
+              "licenciement",
+              "inaptitude_non_pro",
+              "rupture_conventionnelle"
+            ],
+            "salaries": "Ouvriers",
+            "formule": "Transports routiers ouvriers : 2/10 de mois par année × 10 an(s) = 2 mois (base : moyenne des 3 derniers mois)",
+            "anciennete_min_mois": 24,
+            "comparaison_legal": "moins_favorable",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0,
+                "legal": 0.25
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0.2,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 1,
+                "legal": 1.25
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 1.6,
+                "legal": 2.0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 2,
+                "legal": 2.5
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 3,
+                "legal": 4.1667
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 4,
+                "legal": 5.8333
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 5,
+                "legal": 7.5
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 6,
+                "legal": 9.1667
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 8,
+                "legal": 12.5
+              }
+            ]
+          },
+          {
+            "motifs": [
+              "inaptitude_pro"
+            ],
+            "salaries": "Ouvriers",
+            "formule": "Transports routiers ouvriers : 2/10 de mois par année × 10 an(s) = 2 mois (base : moyenne des 3 derniers mois)",
+            "anciennete_min_mois": 24,
+            "comparaison_legal": "moins_favorable",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0.2,
+                "legal": 1.0
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 1,
+                "legal": 2.5
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 1.6,
+                "legal": 4.0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 2,
+                "legal": 5.0
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 3,
+                "legal": 8.3333
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 4,
+                "legal": 11.6667
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 5,
+                "legal": 15.0
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 6,
+                "legal": 18.3333
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 8,
+                "legal": 25.0
+              }
+            ]
+          },
+          {
+            "motifs": [
+              "mise_retraite"
+            ],
+            "salaries": "Ouvriers",
+            "formule": "Transports routiers (annexes I à III) : avant 60 ans, pas d'indemnité conventionnelle de départ en retraite : renvoi au calcul légal (1/4 de mois par année jusqu'à 10 ans, 1/3 au-delà) = 2,5 mois.",
+            "renvoi_legal": true,
+            "anciennete_min_mois": 8,
+            "comparaison_legal": "egal",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0.25,
+                "legal": 0.25
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0.5,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 1.25,
+                "legal": 1.25
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 2,
+                "legal": 2.0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 2.5,
+                "legal": 2.5
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 4.1667,
+                "legal": 4.1667
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 5.8333,
+                "legal": 5.8333
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 7.5,
+                "legal": 7.5
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 9.1667,
+                "legal": 9.1667
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 12.5,
+                "legal": 12.5
+              }
+            ]
+          },
+          {
+            "motifs": [
+              "depart_retraite"
+            ],
+            "salaries": "Ouvriers",
+            "formule": "Transports routiers (annexes I à III) : avant 60 ans, pas d'indemnité conventionnelle de départ en retraite : renvoi au barème légal (D1237-1) = 0,5 mois.",
+            "renvoi_legal": true,
+            "anciennete_min_mois": 120,
+            "comparaison_legal": "egal",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 0,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 0,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 0.5,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 1,
+                "legal": 1
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 1.5,
+                "legal": 1.5
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 1.5,
+                "legal": 1.5
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 2,
+                "legal": 2
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 2,
+                "legal": 2
+              }
+            ]
+          },
+          {
+            "motifs": [
+              "licenciement",
+              "inaptitude_non_pro",
+              "rupture_conventionnelle"
+            ],
+            "salaries": "Employés",
+            "formule": "Transports routiers employés : 2/10 de mois par année × 10 an(s) = 2 mois (base : moyenne des 3 derniers mois)",
+            "anciennete_min_mois": 24,
+            "comparaison_legal": "moins_favorable",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0,
+                "legal": 0.25
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0.2,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 1,
+                "legal": 1.25
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 1.6,
+                "legal": 2.0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 2,
+                "legal": 2.5
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 3,
+                "legal": 4.1667
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 4,
+                "legal": 5.8333
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 5,
+                "legal": 7.5
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 6,
+                "legal": 9.1667
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 8,
+                "legal": 12.5
+              }
+            ]
+          },
+          {
+            "motifs": [
+              "inaptitude_pro"
+            ],
+            "salaries": "Employés",
+            "formule": "Transports routiers employés : 2/10 de mois par année × 10 an(s) = 2 mois (base : moyenne des 3 derniers mois)",
+            "anciennete_min_mois": 24,
+            "comparaison_legal": "moins_favorable",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0.2,
+                "legal": 1.0
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 1,
+                "legal": 2.5
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 1.6,
+                "legal": 4.0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 2,
+                "legal": 5.0
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 3,
+                "legal": 8.3333
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 4,
+                "legal": 11.6667
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 5,
+                "legal": 15.0
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 6,
+                "legal": 18.3333
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 8,
+                "legal": 25.0
+              }
+            ]
+          },
+          {
+            "motifs": [
+              "mise_retraite"
+            ],
+            "salaries": "Employés",
+            "formule": "Transports routiers (annexes I à III) : avant 60 ans, pas d'indemnité conventionnelle de départ en retraite : renvoi au calcul légal (1/4 de mois par année jusqu'à 10 ans, 1/3 au-delà) = 2,5 mois.",
+            "renvoi_legal": true,
+            "anciennete_min_mois": 8,
+            "comparaison_legal": "egal",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0.25,
+                "legal": 0.25
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0.5,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 1.25,
+                "legal": 1.25
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 2,
+                "legal": 2.0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 2.5,
+                "legal": 2.5
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 4.1667,
+                "legal": 4.1667
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 5.8333,
+                "legal": 5.8333
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 7.5,
+                "legal": 7.5
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 9.1667,
+                "legal": 9.1667
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 12.5,
+                "legal": 12.5
+              }
+            ]
+          },
+          {
+            "motifs": [
+              "depart_retraite"
+            ],
+            "salaries": "Employés",
+            "formule": "Transports routiers (annexes I à III) : avant 60 ans, pas d'indemnité conventionnelle de départ en retraite : renvoi au barème légal (D1237-1) = 0,5 mois.",
+            "renvoi_legal": true,
+            "anciennete_min_mois": 120,
+            "comparaison_legal": "egal",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 0,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 0,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 0.5,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 1,
+                "legal": 1
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 1.5,
+                "legal": 1.5
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 1.5,
+                "legal": 1.5
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 2,
+                "legal": 2
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 2,
+                "legal": 2
+              }
+            ]
+          },
+          {
+            "motifs": [
+              "licenciement",
+              "inaptitude_non_pro",
+              "rupture_conventionnelle"
+            ],
+            "salaries": "Techniciens et agents de maîtrise",
+            "formule": "Transports routiers ETAM : 3/10 de mois par année × 10 an(s) = 3 mois",
+            "anciennete_min_mois": 24,
+            "comparaison_legal": "variable",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0,
+                "legal": 0.25
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0.2,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 1.5,
+                "legal": 1.25
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 2.4,
+                "legal": 2.0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 3,
+                "legal": 2.5
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 4.5,
+                "legal": 4.1667
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 6,
+                "legal": 5.8333
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 7.5,
+                "legal": 7.5
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 9,
+                "legal": 9.1667
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 12,
+                "legal": 12.5
+              }
+            ]
+          },
+          {
+            "motifs": [
+              "inaptitude_pro"
+            ],
+            "salaries": "Techniciens et agents de maîtrise",
+            "formule": "Transports routiers ETAM : 3/10 de mois par année × 10 an(s) = 3 mois",
+            "anciennete_min_mois": 24,
+            "comparaison_legal": "moins_favorable",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0.2,
+                "legal": 1.0
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 1.5,
+                "legal": 2.5
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 2.4,
+                "legal": 4.0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 3,
+                "legal": 5.0
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 4.5,
+                "legal": 8.3333
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 6,
+                "legal": 11.6667
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 7.5,
+                "legal": 15.0
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 9,
+                "legal": 18.3333
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 12,
+                "legal": 25.0
+              }
+            ]
+          },
+          {
+            "motifs": [
+              "mise_retraite"
+            ],
+            "salaries": "Techniciens et agents de maîtrise",
+            "formule": "Transports routiers (annexes I à III) : avant 60 ans, pas d'indemnité conventionnelle de départ en retraite : renvoi au calcul légal (1/4 de mois par année jusqu'à 10 ans, 1/3 au-delà) = 2,5 mois.",
+            "renvoi_legal": true,
+            "anciennete_min_mois": 8,
+            "comparaison_legal": "egal",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0.25,
+                "legal": 0.25
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0.5,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 1.25,
+                "legal": 1.25
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 2,
+                "legal": 2.0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 2.5,
+                "legal": 2.5
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 4.1667,
+                "legal": 4.1667
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 5.8333,
+                "legal": 5.8333
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 7.5,
+                "legal": 7.5
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 9.1667,
+                "legal": 9.1667
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 12.5,
+                "legal": 12.5
+              }
+            ]
+          },
+          {
+            "motifs": [
+              "depart_retraite"
+            ],
+            "salaries": "Techniciens et agents de maîtrise",
+            "formule": "Transports routiers (annexes I à III) : avant 60 ans, pas d'indemnité conventionnelle de départ en retraite : renvoi au barème légal (D1237-1) = 0,5 mois.",
+            "renvoi_legal": true,
+            "anciennete_min_mois": 120,
+            "comparaison_legal": "egal",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 0,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 0,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 0.5,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 1,
+                "legal": 1
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 1.5,
+                "legal": 1.5
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 1.5,
+                "legal": 1.5
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 2,
+                "legal": 2
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 2,
+                "legal": 2
+              }
+            ]
+          },
+          {
+            "motifs": [
+              "licenciement",
+              "inaptitude_non_pro",
+              "rupture_conventionnelle"
+            ],
+            "salaries": "Ingénieurs et cadres",
+            "formule": "Transports ingénieurs et cadres (art. 17) : 4/10 de mois par année = 4 mois",
+            "anciennete_min_mois": 36,
+            "comparaison_legal": "variable",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0,
+                "legal": 0.25
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 2,
+                "legal": 1.25
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 3.2,
+                "legal": 2.0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 4,
+                "legal": 2.5
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 6,
+                "legal": 4.1667
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 8,
+                "legal": 5.8333
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 10,
+                "legal": 7.5
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 12,
+                "legal": 9.1667
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 16,
+                "legal": 12.5
+              }
+            ]
+          },
+          {
+            "motifs": [
+              "inaptitude_pro"
+            ],
+            "salaries": "Ingénieurs et cadres",
+            "formule": "Transports ingénieurs et cadres (art. 17) : 4/10 de mois par année = 4 mois",
+            "anciennete_min_mois": 36,
+            "comparaison_legal": "moins_favorable",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0,
+                "legal": 1.0
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 2,
+                "legal": 2.5
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 3.2,
+                "legal": 4.0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 4,
+                "legal": 5.0
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 6,
+                "legal": 8.3333
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 8,
+                "legal": 11.6667
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 10,
+                "legal": 15.0
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 12,
+                "legal": 18.3333
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 16,
+                "legal": 25.0
+              }
+            ]
+          },
+          {
+            "motifs": [
+              "mise_retraite"
+            ],
+            "salaries": "Ingénieurs et cadres",
+            "formule": "Transports routiers cadres (annexe IV, art. 18) : 4.5 % de la rémunération annuelle = 0,54 mois (12 derniers mois)",
+            "anciennete_min_mois": 8,
+            "comparaison_legal": "moins_favorable",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0.25,
+                "legal": 0.25
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0.5,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 1.25,
+                "legal": 1.25
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 2,
+                "legal": 2.0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 0.54,
+                "legal": 2.5
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 1.2,
+                "legal": 4.1667
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 2.04,
+                "legal": 5.8333
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 2.52,
+                "legal": 7.5
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 3,
+                "legal": 9.1667
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 3,
+                "legal": 12.5
+              }
+            ]
+          },
+          {
+            "motifs": [
+              "depart_retraite"
+            ],
+            "salaries": "Ingénieurs et cadres",
+            "formule": "Transports routiers cadres (annexe IV, art. 18) : 4.5 % de la rémunération annuelle = 0,54 mois (12 derniers mois)",
+            "anciennete_min_mois": 120,
+            "comparaison_legal": "plus_favorable",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 0,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 0,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 0.54,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 1.2,
+                "legal": 1
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 2.04,
+                "legal": 1.5
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 2.52,
+                "legal": 1.5
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 3,
+                "legal": 2
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 3,
+                "legal": 2
+              }
+            ]
+          }
+        ],
+        "notes": [
+          "Réduction possible de 20 % par année après 60 ans : case de la fiche (non appliquée par défaut).",
+          "Retraite (ouvriers, employés, techniciens et agents de maîtrise) : 1/2 mois après 10 ans, 1 mois après 15, 1,5 après 20, 2 après 25, 2,5 après 30, pour un salarié de 65 ans ou de 60 ans dans les cas prévus par le texte (inaptitude, retraite anticipée, retraite complémentaire liquidée) ; avant 60 ans, minimum légal ; de 60 à 64 ans, case de la fiche (cochée par défaut).",
+          "Ingénieurs et cadres (annexe IV, relue sur Légifrance) : licenciement (art. 17) dès 3 ans, 4/10 de mois par année comme cadre (3/10 pour les années comme ETAM ou employé : toute l'ancienneté saisie est comptée comme cadre). Réduction de 20 % par année au-delà de 60 ans et indemnité complémentaire des 61-64 ans : appliquées si la case de la fiche est cochée. Champ « dont ancienneté comme cadre » : répartit les années entre 4/10 et 3/10.",
+          "Retraite des cadres (art. 18), départ ou mise : 4,5 % de la rémunération réelle annuelle après 10 ans, 10 % après 15, 17 % après 20, 21 % après 25, 25 % après 30 ans (dont 5 ans comme cadre) ; plancher (10 à 33 % de la rémunération annuelle garantie du groupe) et plafond (100 à 170 % de celle du groupe 1) appliqués si ces montants sont saisis dans la fiche.",
+          "Inaptitude d'origine professionnelle : l'indemnité conventionnelle est doublée (lecture de l'outil de calcul d'indemnités)."
+        ]
+      },
+      "notes": [
+        "Reprise automatique de l'outil de calcul d'indemnités V4.10 (moteur contrôlé contre le simulateur du Code du travail numérique). Barème en mois de salaire de référence, calculé pour un salarié de 45 ans (et 58 ans si l'âge change le montant)."
+      ]
     }
   ],
   "notes": [

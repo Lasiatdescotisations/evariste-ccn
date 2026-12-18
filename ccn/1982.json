@@ -1061,6 +1061,565 @@
         "+1 jour si l'événement a lieu à plus de 400 km.",
         "Décès du conjoint : 3 jours ouvrés, le légal (3 jours ouvrables) est équivalent ou moins favorable selon le décompte."
       ]
+    },
+    {
+      "id": "indemnites.1982",
+      "theme": "indemnites",
+      "effet": {
+        "debut": "2026-11-24",
+        "debut_estime": true,
+        "condition": "Règle en vigueur à la date de l'outil de calcul d'indemnités V4.10 (novembre 2026) ; date d'effet du texte non relevée."
+      },
+      "statut": "brouillon",
+      "source": [
+        {
+          "num": "Indemnités de rupture",
+          "url": "https://code.travail.gouv.fr/outils/indemnite-licenciement"
+        }
+      ],
+      "parametres": {
+        "salaire_reference": "max_12_3",
+        "lignes": [
+          {
+            "motifs": [
+              "licenciement",
+              "inaptitude_non_pro",
+              "rupture_conventionnelle"
+            ],
+            "salaries": "Non-cadres",
+            "formule": "Médico-technique (art. 16.4) : 1/5 de mois par année = 2 mois",
+            "anciennete_min_mois": 24,
+            "comparaison_legal": "moins_favorable",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0,
+                "legal": 0.25
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0.4,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 1,
+                "legal": 1.25
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 1.6,
+                "legal": 2.0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 2,
+                "legal": 2.5
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 3,
+                "legal": 4.1667
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 4,
+                "legal": 5.8333
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 5,
+                "legal": 7.5
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 6,
+                "legal": 9.1667
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 8,
+                "legal": 12.5
+              }
+            ]
+          },
+          {
+            "motifs": [
+              "inaptitude_pro"
+            ],
+            "salaries": "Non-cadres",
+            "formule": "Médico-technique (art. 16.4) : 1/5 de mois par année = 2 mois",
+            "anciennete_min_mois": 24,
+            "comparaison_legal": "moins_favorable",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0.4,
+                "legal": 1.0
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 1,
+                "legal": 2.5
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 1.6,
+                "legal": 4.0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 2,
+                "legal": 5.0
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 3,
+                "legal": 8.3333
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 4,
+                "legal": 11.6667
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 5,
+                "legal": 15.0
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 6,
+                "legal": 18.3333
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 8,
+                "legal": 25.0
+              }
+            ]
+          },
+          {
+            "motifs": [
+              "mise_retraite"
+            ],
+            "salaries": "Non-cadres",
+            "formule": "Médico-technique mise à la retraite (art. 17.2) : totalité de l'indemnité de licenciement (2 mois) = 2 mois",
+            "anciennete_min_mois": 24,
+            "comparaison_legal": "moins_favorable",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0,
+                "legal": 0.25
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0.4,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 1,
+                "legal": 1.25
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 1.6,
+                "legal": 2.0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 2,
+                "legal": 2.5
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 3,
+                "legal": 4.1667
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 4,
+                "legal": 5.8333
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 5,
+                "legal": 7.5
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 6,
+                "legal": 9.1667
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 8,
+                "legal": 12.5
+              }
+            ]
+          },
+          {
+            "motifs": [
+              "depart_retraite"
+            ],
+            "salaries": "Non-cadres",
+            "formule": "Médico-technique départ (art. 17.1) : moitié de l'indemnité de licenciement (2 mois) = 1 mois",
+            "anciennete_min_mois": 24,
+            "comparaison_legal": "plus_favorable",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0.2,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 0.5,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 0.8,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 1,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 1.5,
+                "legal": 1
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 2,
+                "legal": 1.5
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 2.5,
+                "legal": 1.5
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 3,
+                "legal": 2
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 4,
+                "legal": 2
+              }
+            ]
+          },
+          {
+            "motifs": [
+              "licenciement",
+              "inaptitude_non_pro",
+              "rupture_conventionnelle"
+            ],
+            "salaries": "Cadres",
+            "formule": "Médico-technique (art. 16.4) : 1/5 de mois par année = 2 mois",
+            "anciennete_min_mois": 24,
+            "comparaison_legal": "moins_favorable",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0,
+                "legal": 0.25
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0.4,
+                "legal": 0.5,
+                "mois_58": 0.6
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 1,
+                "legal": 1.25,
+                "mois_58": 1.5
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 1.6,
+                "legal": 2.0,
+                "mois_58": 2.4
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 2,
+                "legal": 2.5,
+                "mois_58": 3
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 3,
+                "legal": 4.1667,
+                "mois_58": 4.5
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 4,
+                "legal": 5.8333,
+                "mois_58": 6
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 5,
+                "legal": 7.5,
+                "mois_58": 7.5
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 6,
+                "legal": 9.1667,
+                "mois_58": 9
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 8,
+                "legal": 12.5,
+                "mois_58": 12
+              }
+            ]
+          },
+          {
+            "motifs": [
+              "inaptitude_pro"
+            ],
+            "salaries": "Cadres",
+            "formule": "Médico-technique (art. 16.4) : 1/5 de mois par année = 2 mois",
+            "anciennete_min_mois": 24,
+            "comparaison_legal": "moins_favorable",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0.4,
+                "legal": 1.0,
+                "mois_58": 0.6
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 1,
+                "legal": 2.5,
+                "mois_58": 1.5
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 1.6,
+                "legal": 4.0,
+                "mois_58": 2.4
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 2,
+                "legal": 5.0,
+                "mois_58": 3
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 3,
+                "legal": 8.3333,
+                "mois_58": 4.5
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 4,
+                "legal": 11.6667,
+                "mois_58": 6
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 5,
+                "legal": 15.0,
+                "mois_58": 7.5
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 6,
+                "legal": 18.3333,
+                "mois_58": 9
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 8,
+                "legal": 25.0,
+                "mois_58": 12
+              }
+            ]
+          },
+          {
+            "motifs": [
+              "mise_retraite"
+            ],
+            "salaries": "Cadres",
+            "formule": "Médico-technique mise à la retraite (art. 17.2) : totalité de l'indemnité de licenciement (2 mois) = 2 mois",
+            "anciennete_min_mois": 24,
+            "comparaison_legal": "moins_favorable",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0,
+                "legal": 0.25
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0.4,
+                "legal": 0.5,
+                "mois_58": 0.6
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 1,
+                "legal": 1.25,
+                "mois_58": 1.5
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 1.6,
+                "legal": 2.0,
+                "mois_58": 2.4
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 2,
+                "legal": 2.5,
+                "mois_58": 3
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 3,
+                "legal": 4.1667,
+                "mois_58": 4.5
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 4,
+                "legal": 5.8333,
+                "mois_58": 6
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 5,
+                "legal": 7.5,
+                "mois_58": 7.5
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 6,
+                "legal": 9.1667,
+                "mois_58": 9
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 8,
+                "legal": 12.5,
+                "mois_58": 12
+              }
+            ]
+          },
+          {
+            "motifs": [
+              "depart_retraite"
+            ],
+            "salaries": "Cadres",
+            "formule": "Médico-technique départ (art. 17.1) : moitié de l'indemnité de licenciement (2 mois) = 1 mois",
+            "anciennete_min_mois": 24,
+            "comparaison_legal": "plus_favorable",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0.2,
+                "legal": 0,
+                "mois_58": 0.3
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 0.5,
+                "legal": 0,
+                "mois_58": 0.75
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 0.8,
+                "legal": 0,
+                "mois_58": 1.2
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 1,
+                "legal": 0.5,
+                "mois_58": 1.5
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 1.5,
+                "legal": 1,
+                "mois_58": 2.25
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 2,
+                "legal": 1.5,
+                "mois_58": 3
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 2.5,
+                "legal": 1.5,
+                "mois_58": 3.75
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 3,
+                "legal": 2,
+                "mois_58": 4.5
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 4,
+                "legal": 2,
+                "mois_58": 6
+              }
+            ]
+          }
+        ],
+        "majoration_age": true,
+        "notes": [
+          "Licenciement (art. 16.4, relu sur Légifrance) : 2 ans d'ancienneté ; 1/5 du salaire mensuel moyen par année complète ou proratisée ; majoration de 50 % pour les cadres de plus de 48 ans révolus.",
+          "Départ (art. 17.1), à partir de 60 ans : moitié de l'indemnité de licenciement. Mise à la retraite (art. 17.2) : indemnité calculée comme l'indemnité de licenciement.",
+          "Période de calcul de la moyenne mensuelle non précisée : assiette la plus favorable retenue.",
+          "Inaptitude d'origine professionnelle : l'indemnité conventionnelle est doublée (lecture de l'outil de calcul d'indemnités)."
+        ]
+      },
+      "notes": [
+        "Reprise automatique de l'outil de calcul d'indemnités V4.10 (moteur contrôlé contre le simulateur du Code du travail numérique). Barème en mois de salaire de référence, calculé pour un salarié de 45 ans (et 58 ans si l'âge change le montant)."
+      ]
     }
   ],
   "sans_disposition": {

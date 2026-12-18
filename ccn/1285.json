@@ -2414,6 +2414,278 @@
           }
         ]
       }
+    },
+    {
+      "id": "indemnites.1285",
+      "theme": "indemnites",
+      "effet": {
+        "debut": "2026-11-24",
+        "debut_estime": true,
+        "condition": "Règle en vigueur à la date de l'outil de calcul d'indemnités V4.10 (novembre 2026) ; date d'effet du texte non relevée."
+      },
+      "statut": "brouillon",
+      "source": [
+        {
+          "num": "Indemnités de rupture",
+          "url": "https://code.travail.gouv.fr/outils/indemnite-licenciement"
+        }
+      ],
+      "parametres": {
+        "salaire_reference": "max_12_3",
+        "lignes": [
+          {
+            "motifs": [
+              "licenciement",
+              "inaptitude_non_pro",
+              "rupture_conventionnelle"
+            ],
+            "formule": "Entreprises artistiques (art. V.11) : 1/2 de mois par année = 5 mois",
+            "anciennete_min_mois": 12,
+            "comparaison_legal": "variable",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0.2,
+                "legal": 0.25
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 1,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 2.5,
+                "legal": 1.25
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 4,
+                "legal": 2.0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 5,
+                "legal": 2.5
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 7.5,
+                "legal": 4.1667
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 10,
+                "legal": 5.8333
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 12.5,
+                "legal": 7.5
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 15,
+                "legal": 9.1667
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 20,
+                "legal": 12.5
+              }
+            ]
+          },
+          {
+            "motifs": [
+              "inaptitude_pro"
+            ],
+            "formule": "Entreprises artistiques (art. V.11) : 1/2 de mois par année = 5 mois",
+            "anciennete_min_mois": 12,
+            "comparaison_legal": "moins_favorable",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0.2,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 1,
+                "legal": 1.0
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 2.5,
+                "legal": 2.5
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 4,
+                "legal": 4.0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 5,
+                "legal": 5.0
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 7.5,
+                "legal": 8.3333
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 10,
+                "legal": 11.6667
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 12.5,
+                "legal": 15.0
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 15,
+                "legal": 18.3333
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 20,
+                "legal": 25.0
+              }
+            ]
+          },
+          {
+            "motifs": [
+              "mise_retraite"
+            ],
+            "formule": "Entreprises artistiques retraite (art. V.12) : 10 an(s) → 1 mois",
+            "anciennete_min_mois": 8,
+            "comparaison_legal": "moins_favorable",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0.25,
+                "legal": 0.25
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0.2,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 0.5,
+                "legal": 1.25
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 1,
+                "legal": 2.0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 1,
+                "legal": 2.5
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 1.5,
+                "legal": 4.1667
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 2.5,
+                "legal": 5.8333
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 3.5,
+                "legal": 7.5
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 4,
+                "legal": 9.1667
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 4.5,
+                "legal": 12.5
+              }
+            ]
+          },
+          {
+            "motifs": [
+              "depart_retraite"
+            ],
+            "formule": "Entreprises artistiques retraite (art. V.12) : 10 an(s) → 1 mois",
+            "anciennete_min_mois": 24,
+            "comparaison_legal": "plus_favorable",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0.2,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 0.5,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 1,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 1,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 1.5,
+                "legal": 1
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 2.5,
+                "legal": 1.5
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 3.5,
+                "legal": 1.5
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 4,
+                "legal": 2
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 4.5,
+                "legal": 2
+              }
+            ]
+          }
+        ],
+        "notes": [
+          "Licenciement (art. V.11, relu sur Légifrance) : 1 an d'ancienneté ; 1/5 de mois par année ; 1/2 mois par année dès 2 ans de présence (tous motifs individuels) et dès 1 an en licenciement économique ; années incomplètes au prorata. Texte relu : de 1 à 2 ans, 1/5 (motif non économique) ou 1/2 (motif économique) ; à partir de 2 ans, 1/2 mois par année quel que soit le motif.",
+          "Retraite (art. V.12), départ ou mise : de 2 à 5 ans, 1/10 de mois par année ; plus de 5 ans : 1 mois ; plus de 10 : 1,5 ; plus de 15 : 2,5 ; plus de 20 : 3,5 ; plus de 25 : 4 ; plus de 30 : 4,5.",
+          "Salaire de référence : le plus favorable entre 1/12 des 12 derniers mois et 1/3 des 3 derniers (primes annuelles au prorata).",
+          "Inaptitude d'origine professionnelle : l'indemnité conventionnelle est doublée (lecture de l'outil de calcul d'indemnités)."
+        ]
+      },
+      "notes": [
+        "Reprise automatique de l'outil de calcul d'indemnités V4.10 (moteur contrôlé contre le simulateur du Code du travail numérique). Barème en mois de salaire de référence, calculé pour un salarié de 45 ans (et 58 ans si l'âge change le montant)."
+      ]
     }
   ],
   "sans_disposition": {

@@ -2258,6 +2258,548 @@
         "Art. 1.18 : la maladie compte quand elle donne lieu à indemnisation conventionnelle par l'employeur : 60 jours de la 2e à la 6e année, 90 jours de la 7e à la 11e, 120 jours de la 12e à la 21e, 180 jours dès la 22e (tableau maladie et accident de trajet). AT/MP, maternité, adoption, paternité, congés payés comptés ; congé parental pour moitié. Approximation : durée par ligne d'absence, sans la carence de 2 jours. Les autres absences suivent le Code du travail. (Relu sur Légifrance le 27/11/2026.)",
         "Repris de l’outil de calcul d’indemnités de rupture (V4.10), qui applique cette règle à l’ancienneté de l’indemnité. Les absences non citées suivent le Code du travail."
       ]
+    },
+    {
+      "id": "indemnites.3216",
+      "theme": "indemnites",
+      "effet": {
+        "debut": "2026-11-24",
+        "debut_estime": true,
+        "condition": "Règle en vigueur à la date de l'outil de calcul d'indemnités V4.10 (novembre 2026) ; date d'effet du texte non relevée."
+      },
+      "statut": "brouillon",
+      "source": [
+        {
+          "num": "Indemnités de rupture",
+          "url": "https://code.travail.gouv.fr/outils/indemnite-licenciement"
+        }
+      ],
+      "parametres": {
+        "salaire_reference": "max_12_3",
+        "lignes": [
+          {
+            "motifs": [
+              "licenciement",
+              "inaptitude_non_pro",
+              "rupture_conventionnelle"
+            ],
+            "salaries": "Ouvriers, employés, agents de maîtrise",
+            "formule": "Matériaux non-cadres (art. 2.6.1.5) : 10 an(s) (mois entamé compté) = 2 mois",
+            "anciennete_min_mois": 6,
+            "comparaison_legal": "variable",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0.25,
+                "legal": 0.25
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0.5,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 1,
+                "legal": 1.25
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 1.6,
+                "legal": 2.0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 2,
+                "legal": 2.5
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 4,
+                "legal": 4.1667,
+                "mois_58": 4.4
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 6,
+                "legal": 5.8333,
+                "mois_58": 6.6
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 8.3333,
+                "legal": 7.5,
+                "mois_58": 9.1667
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 10.6667,
+                "legal": 9.1667,
+                "mois_58": 11.7333
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 16,
+                "legal": 12.5,
+                "mois_58": 17.6
+              }
+            ]
+          },
+          {
+            "motifs": [
+              "inaptitude_pro"
+            ],
+            "salaries": "Ouvriers, employés, agents de maîtrise",
+            "formule": "Matériaux non-cadres (art. 2.6.1.5) : 10 an(s) (mois entamé compté) = 2 mois",
+            "anciennete_min_mois": 6,
+            "comparaison_legal": "moins_favorable",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0.25,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0.5,
+                "legal": 1.0
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 1,
+                "legal": 2.5
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 1.6,
+                "legal": 4.0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 2,
+                "legal": 5.0
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 4,
+                "legal": 8.3333,
+                "mois_58": 4.4
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 6,
+                "legal": 11.6667,
+                "mois_58": 6.6
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 8.3333,
+                "legal": 15.0,
+                "mois_58": 9.1667
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 10.6667,
+                "legal": 18.3333,
+                "mois_58": 11.7333
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 16,
+                "legal": 25.0,
+                "mois_58": 17.6
+              }
+            ]
+          },
+          {
+            "motifs": [
+              "mise_retraite"
+            ],
+            "salaries": "Ouvriers, employés, agents de maîtrise",
+            "formule": "Matériaux retraite non-cadre (art. 2.7.2) : 1/10 de mois par année = 1 mois",
+            "anciennete_min_mois": 8,
+            "comparaison_legal": "moins_favorable",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0.25,
+                "legal": 0.25
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0.2,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 0.5,
+                "legal": 1.25
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 0.8,
+                "legal": 2.0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 1,
+                "legal": 2.5
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 1.5,
+                "legal": 4.1667
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 2,
+                "legal": 5.8333
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 2.5,
+                "legal": 7.5
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 3,
+                "legal": 9.1667
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 4,
+                "legal": 12.5
+              }
+            ]
+          },
+          {
+            "motifs": [
+              "depart_retraite"
+            ],
+            "salaries": "Ouvriers, employés, agents de maîtrise",
+            "formule": "Matériaux retraite non-cadre (art. 2.7.2) : 1/10 de mois par année = 1 mois",
+            "anciennete_min_mois": 24,
+            "comparaison_legal": "plus_favorable",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0.2,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 0.5,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 0.8,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 1,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 1.5,
+                "legal": 1
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 2,
+                "legal": 1.5
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 2.5,
+                "legal": 1.5
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 3,
+                "legal": 2
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 4,
+                "legal": 2
+              }
+            ]
+          },
+          {
+            "motifs": [
+              "licenciement",
+              "inaptitude_non_pro",
+              "rupture_conventionnelle"
+            ],
+            "salaries": "Cadres",
+            "formule": "Matériaux cadres (art. 3.8) : 3/10, 4/10, 6/10 de mois par tranche, 10 an(s) retenus = 3 mois",
+            "anciennete_min_mois": 6,
+            "comparaison_legal": "plus_favorable",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0.3,
+                "legal": 0.25
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0.6,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 1.5,
+                "legal": 1.25
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 2.4,
+                "legal": 2.0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 3,
+                "legal": 2.5
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 5,
+                "legal": 4.1667,
+                "mois_58": 7
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 8,
+                "legal": 5.8333,
+                "mois_58": 10
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 11,
+                "legal": 7.5,
+                "mois_58": 13
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 14,
+                "legal": 9.1667,
+                "mois_58": 15
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 15,
+                "legal": 12.5
+              }
+            ]
+          },
+          {
+            "motifs": [
+              "inaptitude_pro"
+            ],
+            "salaries": "Cadres",
+            "formule": "Matériaux cadres (art. 3.8) : 3/10, 4/10, 6/10 de mois par tranche, 10 an(s) retenus = 3 mois",
+            "anciennete_min_mois": 6,
+            "comparaison_legal": "moins_favorable",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0.3,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0.6,
+                "legal": 1.0
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 1.5,
+                "legal": 2.5
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 2.4,
+                "legal": 4.0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 3,
+                "legal": 5.0
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 5,
+                "legal": 8.3333,
+                "mois_58": 7
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 8,
+                "legal": 11.6667,
+                "mois_58": 10
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 11,
+                "legal": 15.0,
+                "mois_58": 13
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 14,
+                "legal": 18.3333,
+                "mois_58": 15
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 15,
+                "legal": 25.0
+              }
+            ]
+          },
+          {
+            "motifs": [
+              "mise_retraite"
+            ],
+            "salaries": "Cadres",
+            "formule": "Matériaux cadres retraite (art. 3.9.2) : 1/20, 2/20, 3/20, 5/20 par tranche, plafond 6 mois = 0,75 mois",
+            "anciennete_min_mois": 8,
+            "comparaison_legal": "moins_favorable",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0.25,
+                "legal": 0.25
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0.05,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 0.2,
+                "legal": 1.25
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 0.5,
+                "legal": 2.0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 0.75,
+                "legal": 2.5
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 1.5,
+                "legal": 4.1667
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 2.35,
+                "legal": 5.8333
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 3.6,
+                "legal": 7.5
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 4.85,
+                "legal": 9.1667
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 6,
+                "legal": 12.5
+              }
+            ]
+          },
+          {
+            "motifs": [
+              "depart_retraite"
+            ],
+            "salaries": "Cadres",
+            "formule": "Matériaux cadres retraite (art. 3.9.2) : 1/20, 2/20, 3/20, 5/20 par tranche, plafond 6 mois = 0,75 mois",
+            "anciennete_min_mois": 24,
+            "comparaison_legal": "plus_favorable",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0.05,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 0.2,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 0.5,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 0.75,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 1.5,
+                "legal": 1
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 2.35,
+                "legal": 1.5
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 3.6,
+                "legal": 1.5
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 4.85,
+                "legal": 2
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 6,
+                "legal": 2
+              }
+            ]
+          }
+        ],
+        "majoration_age": true,
+        "notes": [
+          "Non-cadres (art. 2.6.1.5, relu sur Légifrance) : sans condition d'ancienneté ; moins de 2 ans, 1/4 de mois par année (prorata) ; 1/2 mois à 2 ans ; au-delà, 1/5 de mois par année, plus 3/15 de 11 à 20 ans, 4/15 de 21 à 30 ans, 5/15 au-delà ; mois entamé compté ; majoration de 10 % à 50 ans et 20 % au-delà de 60 ans avec 15 ans de présence.",
+          "Cadres (art. 3.8) : 3/10 de mois par année jusqu'à 10 ans, 4/10 de la 11e à la 15e, 6/10 dès la 16e ; fraction de plus de 3 mois = année entière ; + 1 mois après 50 ans et + 2 mois après 55 ans (au-delà de 10 ans) ; plafond 15 mois, majoration incluse.",
+          "Départ à la retraite : non-cadres 1/10 de mois par année dès 2 ans (art. 2.7.2) ; cadres (art. 3.9.2) 1/20, 2/20, 3/20 puis 5/20 de mois par année par tranche (2-5, 6-9, 10-19, 20 ans et plus), plafond 6 mois : lecture par tranche (lecture arbitrée par l'auteur). Mise à la retraite : plus favorable du légal et du barème de départ (non-cadres); cadres (art. 3.9.2 b, relu) : plus favorable du légal et du barème de départ, dès 1 an.",
+          "Salaire de référence : le plus favorable entre 1/12 des 12 derniers mois et 1/3 des 3 derniers (primes annuelles au prorata).",
+          "Inaptitude d'origine professionnelle : l'indemnité conventionnelle est doublée (lecture de l'outil de calcul d'indemnités)."
+        ]
+      },
+      "notes": [
+        "Reprise automatique de l'outil de calcul d'indemnités V4.10 (moteur contrôlé contre le simulateur du Code du travail numérique). Barème en mois de salaire de référence, calculé pour un salarié de 45 ans (et 58 ans si l'âge change le montant)."
+      ]
     }
   ],
   "notes": [
