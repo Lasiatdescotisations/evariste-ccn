@@ -665,10 +665,112 @@
         "Art. 4.4.3.3 : les périodes assimilées à du travail effectif par l'art. 7.1.2 comptent : congés payés, maternité, paternité, adoption, accidents du travail et de trajet, maladie professionnelle, maladie indemnisée au titre de l'art. 4.3.1 (salarié d'au moins 1 an, maintien du 4e au 90e jour). Approximation : maladie comptée dans la limite de 90 jours par arrêt. Les autres absences suivent le Code du travail. (Relu sur Légifrance le 24/11/2026.)",
         "Repris de l’outil de calcul d’indemnités de rupture (V4.10), qui applique cette règle à l’ancienneté de l’indemnité. Les absences non citées suivent le Code du travail."
       ]
+    },
+    {
+      "id": "anciennete.2006",
+      "theme": "anciennete",
+      "effet": {
+        "debut": "2006-11-26",
+        "condition": "Texte de base étendu par arrêté du 21 novembre 2006 (JO du 25 novembre 2006) ; les 24 mois se comptent depuis cette date pour les salariés déjà en poste. Article 9.2 dans sa version du 1er juillet 2025 (avenant n° 210)."
+      },
+      "champ": {
+        "niveaux": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-18",
+      "source": [
+        {
+          "texte": "KALITEXT000017577657",
+          "titre_texte": "Convention collective nationale du sport du 7 juillet 2005",
+          "article": "KALIARTI000051946561",
+          "num": "9.2.3"
+        }
+      ],
+      "parametres": {
+        "base": "minimum_conventionnel",
+        "paliers": [
+          {
+            "annees": 2,
+            "taux": 1
+          },
+          {
+            "annees": 4,
+            "taux": 2
+          },
+          {
+            "annees": 6,
+            "taux": 3
+          },
+          {
+            "annees": 8,
+            "taux": 4
+          },
+          {
+            "annees": 10,
+            "taux": 5
+          },
+          {
+            "annees": 12,
+            "taux": 6
+          },
+          {
+            "annees": 14,
+            "taux": 7
+          },
+          {
+            "annees": 16,
+            "taux": 8
+          },
+          {
+            "annees": 18,
+            "taux": 9
+          },
+          {
+            "annees": 20,
+            "taux": 10
+          },
+          {
+            "annees": 22,
+            "taux": 11
+          },
+          {
+            "annees": 24,
+            "taux": 12
+          },
+          {
+            "annees": 26,
+            "taux": 13
+          },
+          {
+            "annees": 28,
+            "taux": 14
+          },
+          {
+            "annees": 30,
+            "taux": 15
+          }
+        ],
+        "annees_min": 2,
+        "annees_max": 30,
+        "formule": "1 % du salaire minimum conventionnel (SMC) du GROUPE 3, quel que soit le groupe du salarié, après 24 mois de travail effectif, puis +1 % par nouvelle période de 24 mois, jusqu'à 15 %. Versée chaque mois au prorata du temps de travail effectif, sur une ligne séparée du bulletin."
+      },
+      "notes": [
+        "Les années des paliers sont des périodes de 24 mois de travail effectif, pas d'ancienneté calendaire.",
+        "Groupe 1 : prime exceptionnelle d'ancienneté de 5 % du SMC du groupe 3 au bout de 3 ans d'ancienneté dans l'entreprise (9.2.3.1 a).",
+        "Disposition transitoire 9.2.3.2 (salariés sous le SMC de leur groupe à l'extension, sans dispositif d'ancienneté et avec 4 ans d'ancienneté) : départ à 2 %, non modélisée.",
+        "CDD saisonniers reconduits : la prime de l'article 4.7 est remplacée par la prime d'ancienneté dès que les conditions sont remplies.",
+        "Groupes 7 et 8 non concernés."
+      ]
     }
   ],
   "sans_disposition": {
-    "anciennete": "Pas de prime d'ancienneté conventionnelle.",
     "primes": "Pas de 13e mois ni de prime de vacances conventionnelle."
   },
   "notes": [

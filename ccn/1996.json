@@ -1100,9 +1100,57 @@
         "Art. 23-2 : comptés : congés payés, maternité, paternité, adoption, congé parental pour moitié, AT/MP, maladie ou accident non professionnels dans la limite de 6 mois par année civile (un même arrêt : 6 mois au plus). Approximation : 6 mois par ligne d'absence saisie ; la limite par année civile n'est pas vérifiée. Les autres absences suivent le Code du travail. (Relu sur Légifrance le 24/11/2026.)",
         "Repris de l’outil de calcul d’indemnités de rupture (V4.10), qui applique cette règle à l’ancienneté de l’indemnité. Les absences non citées suivent le Code du travail."
       ]
+    },
+    {
+      "id": "anciennete.2018",
+      "theme": "anciennete",
+      "effet": {
+        "debut": "2018-07-01",
+        "condition": "Article 11 dans sa version en vigueur étendue depuis le 1er juillet 2018 ; date d'extension de cette version non relevée."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-18",
+      "source": [
+        {
+          "texte": "KALITEXT000005671152",
+          "titre_texte": "Convention collective nationale de la pharmacie d'officine du 3 décembre 1997",
+          "article": "KALIARTI000038106382",
+          "num": "11 (point 3)"
+        }
+      ],
+      "parametres": {
+        "base": "minimum_conventionnel",
+        "incluse_dans_minimum": false,
+        "paliers": [
+          {
+            "annees": 3,
+            "taux": 3
+          },
+          {
+            "annees": 6,
+            "taux": 6
+          },
+          {
+            "annees": 9,
+            "taux": 9
+          },
+          {
+            "annees": 12,
+            "taux": 12
+          },
+          {
+            "annees": 15,
+            "taux": 15
+          }
+        ],
+        "annees_min": 3,
+        "annees_max": 15,
+        "formule": "Taux appliqué au salaire minimum du coefficient du salarié, au prorata des heures effectives de travail (hors majorations d'heures supplémentaires). Due à compter du 1er jour du mois anniversaire d'embauche ; ligne spécifique du bulletin."
+      },
+      "notes": [
+        "Exclue explicitement de la comparaison avec le salaire minimum du coefficient.",
+        "Elle n'entre pas dans la comparaison avec le salaire du salarié remplacé (art. 14)."
+      ]
     }
-  ],
-  "sans_disposition": {
-    "anciennete": "Pas de prime d'ancienneté conventionnelle relevée (l'article 11 définit l'ancienneté et les absences prises en compte)."
-  }
+  ]
 }
