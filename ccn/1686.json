@@ -1,0 +1,1142 @@
+{
+  "idcc": "1686",
+  "titre": "Convention collective nationale des commerces et services de l'audiovisuel, de l'électronique et de l'équipement ménager du 26 novembre 1992",
+  "titre_court": "Commerces de l'audiovisuel, électronique, électroménager",
+  "mots_cles": [
+    "électroménager",
+    "audiovisuel",
+    "électronique",
+    "multimédia",
+    "Darty",
+    "Boulanger",
+    "cuisiniste",
+    "réparateur",
+    "FENACEREM"
+  ],
+  "kali": {
+    "cont": "KALICONT000005635164",
+    "piste": "2026-12-18"
+  },
+  "classifications": [
+    {
+      "id": "oeam",
+      "libelle": "Ouvriers, employés, agents de maîtrise (avenant n° 22)",
+      "niveaux": [
+        {
+          "id": "I-1",
+          "libelle": "Niveau I, échelon 1",
+          "categorie": "employe",
+          "position": "I",
+          "coefficient": 120,
+          "alias_dsn": [
+            "\\bniv\\w*\\.?\\s*(I|1)\\b.*\\b[ée]ch\\w*\\.?\\s*1\\b",
+            "^\\s*(I|1)\\s*[-/. ]\\s*1\\s*$"
+          ]
+        },
+        {
+          "id": "I-2",
+          "libelle": "Niveau I, échelon 2",
+          "categorie": "employe",
+          "position": "I",
+          "coefficient": 126,
+          "alias_dsn": [
+            "\\bniv\\w*\\.?\\s*(I|1)\\b.*\\b[ée]ch\\w*\\.?\\s*2\\b",
+            "^\\s*(I|1)\\s*[-/. ]\\s*2\\s*$"
+          ]
+        },
+        {
+          "id": "I-3",
+          "libelle": "Niveau I, échelon 3",
+          "categorie": "employe",
+          "position": "I",
+          "coefficient": 134,
+          "alias_dsn": [
+            "\\bniv\\w*\\.?\\s*(I|1)\\b.*\\b[ée]ch\\w*\\.?\\s*3\\b",
+            "^\\s*(I|1)\\s*[-/. ]\\s*3\\s*$"
+          ]
+        },
+        {
+          "id": "II-1",
+          "libelle": "Niveau II, échelon 1",
+          "categorie": "employe",
+          "position": "II",
+          "coefficient": 158,
+          "alias_dsn": [
+            "\\bniv\\w*\\.?\\s*(II|2)\\b.*\\b[ée]ch\\w*\\.?\\s*1\\b",
+            "^\\s*(II|2)\\s*[-/. ]\\s*1\\s*$"
+          ]
+        },
+        {
+          "id": "II-2",
+          "libelle": "Niveau II, échelon 2",
+          "categorie": "employe",
+          "position": "II",
+          "coefficient": 180,
+          "alias_dsn": [
+            "\\bniv\\w*\\.?\\s*(II|2)\\b.*\\b[ée]ch\\w*\\.?\\s*2\\b",
+            "^\\s*(II|2)\\s*[-/. ]\\s*2\\s*$"
+          ]
+        },
+        {
+          "id": "II-3",
+          "libelle": "Niveau II, échelon 3",
+          "categorie": "employe",
+          "position": "II",
+          "coefficient": 190,
+          "alias_dsn": [
+            "\\bniv\\w*\\.?\\s*(II|2)\\b.*\\b[ée]ch\\w*\\.?\\s*3\\b",
+            "^\\s*(II|2)\\s*[-/. ]\\s*3\\s*$"
+          ]
+        },
+        {
+          "id": "III-1",
+          "libelle": "Niveau III, échelon 1",
+          "categorie": "employe",
+          "position": "III",
+          "coefficient": 205,
+          "alias_dsn": [
+            "\\bniv\\w*\\.?\\s*(III|3)\\b.*\\b[ée]ch\\w*\\.?\\s*1\\b",
+            "^\\s*(III|3)\\s*[-/. ]\\s*1\\s*$"
+          ]
+        },
+        {
+          "id": "III-2",
+          "libelle": "Niveau III, échelon 2",
+          "categorie": "employe",
+          "position": "III",
+          "coefficient": 213,
+          "alias_dsn": [
+            "\\bniv\\w*\\.?\\s*(III|3)\\b.*\\b[ée]ch\\w*\\.?\\s*2\\b",
+            "^\\s*(III|3)\\s*[-/. ]\\s*2\\s*$"
+          ]
+        },
+        {
+          "id": "III-3",
+          "libelle": "Niveau III, échelon 3",
+          "categorie": "employe",
+          "position": "III",
+          "coefficient": 230,
+          "alias_dsn": [
+            "\\bniv\\w*\\.?\\s*(III|3)\\b.*\\b[ée]ch\\w*\\.?\\s*3\\b",
+            "^\\s*(III|3)\\s*[-/. ]\\s*3\\s*$"
+          ]
+        },
+        {
+          "id": "IV-1",
+          "libelle": "Niveau IV, échelon 1",
+          "categorie": "agent_maitrise",
+          "position": "IV",
+          "coefficient": 246,
+          "alias_dsn": [
+            "\\bniv\\w*\\.?\\s*(IV|4)\\b.*\\b[ée]ch\\w*\\.?\\s*1\\b",
+            "^\\s*(IV|4)\\s*[-/. ]\\s*1\\s*$"
+          ]
+        },
+        {
+          "id": "IV-2",
+          "libelle": "Niveau IV, échelon 2",
+          "categorie": "agent_maitrise",
+          "position": "IV",
+          "coefficient": 271,
+          "alias_dsn": [
+            "\\bniv\\w*\\.?\\s*(IV|4)\\b.*\\b[ée]ch\\w*\\.?\\s*2\\b",
+            "^\\s*(IV|4)\\s*[-/. ]\\s*2\\s*$"
+          ]
+        },
+        {
+          "id": "IV-3",
+          "libelle": "Niveau IV, échelon 3",
+          "categorie": "agent_maitrise",
+          "position": "IV",
+          "coefficient": 290,
+          "alias_dsn": [
+            "\\bniv\\w*\\.?\\s*(IV|4)\\b.*\\b[ée]ch\\w*\\.?\\s*3\\b",
+            "^\\s*(IV|4)\\s*[-/. ]\\s*3\\s*$"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cadres",
+      "libelle": "Cadres (positions I à IV)",
+      "niveaux": [
+        {
+          "id": "CI",
+          "libelle": "Cadre position I",
+          "categorie": "cadre",
+          "position": "I",
+          "coefficient": 1,
+          "alias_dsn": [
+            "\\bcadre.*\\bpos\\w*\\.?\\s*(I|1)\\b",
+            "^\\s*C\\s*I\\s*$"
+          ]
+        },
+        {
+          "id": "CII",
+          "libelle": "Cadre position II",
+          "categorie": "cadre",
+          "position": "II",
+          "coefficient": 2,
+          "alias_dsn": [
+            "\\bcadre.*\\bpos\\w*\\.?\\s*(II|2)\\b",
+            "^\\s*C\\s*II\\s*$"
+          ]
+        },
+        {
+          "id": "CIII",
+          "libelle": "Cadre position III",
+          "categorie": "cadre",
+          "position": "III",
+          "coefficient": 3,
+          "alias_dsn": [
+            "\\bcadre.*\\bpos\\w*\\.?\\s*(III|3)\\b",
+            "^\\s*C\\s*III\\s*$"
+          ]
+        },
+        {
+          "id": "CIV",
+          "libelle": "Cadre position IV",
+          "categorie": "cadre",
+          "position": "IV",
+          "coefficient": 4,
+          "alias_dsn": [
+            "\\bcadre.*\\bpos\\w*\\.?\\s*(IV|4)\\b",
+            "^\\s*C\\s*IV\\s*$"
+          ]
+        }
+      ]
+    }
+  ],
+  "regles": [
+    {
+      "id": "minima.2025",
+      "theme": "minima",
+      "effet": {
+        "debut": "2025-06-01",
+        "condition": "Avenant n° 61 étendu par arrêté du 29 avril 2025 (JO du 3 mai 2025) : toutes les entreprises le 1er juin 2025 (adhérents : 1er mars 2025)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-18",
+      "source": [
+        {
+          "texte": "KALITEXT000051664820",
+          "titre_texte": "Avenant n° 61 du 13 février 2025 relatif aux rémunérations conventionnelles",
+          "article": "KALIARTI000051664824",
+          "num": "2",
+          "extension": "2025-05-03"
+        }
+      ],
+      "parametres": {
+        "unite": "mensuel",
+        "base_horaire_mensuelle": 151.67,
+        "valeurs": [
+          {
+            "niveau": "I-1",
+            "montant": 1801.8
+          },
+          {
+            "niveau": "I-2",
+            "montant": 1805.93
+          },
+          {
+            "niveau": "I-3",
+            "montant": 1817.66
+          },
+          {
+            "niveau": "II-1",
+            "montant": 1857.31
+          },
+          {
+            "niveau": "II-2",
+            "montant": 1902.09
+          },
+          {
+            "niveau": "II-3",
+            "montant": 1946.81
+          },
+          {
+            "niveau": "III-1",
+            "montant": 1987.84
+          },
+          {
+            "niveau": "III-2",
+            "montant": 2032.52
+          },
+          {
+            "niveau": "III-3",
+            "montant": 2077.15
+          },
+          {
+            "niveau": "IV-1",
+            "montant": 2141.26
+          },
+          {
+            "niveau": "IV-2",
+            "montant": 2385.91
+          },
+          {
+            "niveau": "IV-3",
+            "montant": 2628.65
+          },
+          {
+            "niveau": "CI",
+            "montant": 2396.2
+          },
+          {
+            "niveau": "CII",
+            "montant": 2962.95
+          },
+          {
+            "niveau": "CIII",
+            "montant": 3522.84
+          },
+          {
+            "niveau": "CIV",
+            "montant": 4081.36
+          }
+        ]
+      },
+      "notes": [
+        "Dernier avenant salaires dans KALI au 18/12/2026 : n° 61 (2025).",
+        "Cadres : minimum annuel position I 31742,66 €, position II 38667,28 €, position III 45974,21 €, position IV 53261,82 € (mensuel × 13,25 environ ; à comparer sur l'année).",
+        "Niveaux I-1 à II-1 sous le SMIC en vigueur (1 897,35 €) : le SMIC s'applique."
+      ]
+    },
+    {
+      "id": "anciennete",
+      "theme": "anciennete",
+      "effet": {
+        "debut": "2001-05-16",
+        "condition": "Convention étendue (arrêté du 9 mars 1993) ; article dans sa version en vigueur."
+      },
+      "champ": {
+        "niveaux": [
+          "I-1",
+          "I-2",
+          "I-3",
+          "II-1",
+          "II-2",
+          "II-3",
+          "III-1",
+          "III-2",
+          "III-3",
+          "IV-1",
+          "IV-2",
+          "IV-3",
+          "CI"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-18",
+      "source": [
+        {
+          "texte": "KALITEXT000005680147",
+          "titre_texte": "Convention collective nationale des commerces et services de l'audiovisuel, de l'électronique et de l'équipement ménager du 26 novembre 1992",
+          "article": "KALIARTI000005852048",
+          "num": "24"
+        },
+        {
+          "texte": "KALITEXT000005680147",
+          "titre_texte": "Convention collective nationale des commerces et services de l'audiovisuel, de l'électronique et de l'équipement ménager du 26 novembre 1992",
+          "article": "KALIARTI000005852082",
+          "num": "Avenant cadres, art. 5"
+        }
+      ],
+      "parametres": {
+        "base": "minimum_conventionnel",
+        "paliers": [
+          {
+            "annees": 3,
+            "taux": 3
+          },
+          {
+            "annees": 5,
+            "taux": 5
+          },
+          {
+            "annees": 7,
+            "taux": 7
+          },
+          {
+            "annees": 9,
+            "taux": 9
+          },
+          {
+            "annees": 11,
+            "taux": 11
+          },
+          {
+            "annees": 13,
+            "taux": 13
+          },
+          {
+            "annees": 15,
+            "taux": 15
+          }
+        ],
+        "incluse_dans_minimum": false,
+        "annees_min": 3,
+        "formule": "Pourcentage du minimum mensuel du niveau-échelon selon la présence continue : 3 % à 3 ans, 5 % à 5 ans, 7 % à 7 ans… 15 % à 15 ans ; plafonné aux mêmes pourcentages du minimum du niveau IV échelon 1. Ligne distincte du bulletin."
+      },
+      "notes": [
+        "Cadres : seule la position I y a droit (avenant cadres, art. 5).",
+        "Suspension de plus d'un mois continu : l'ancienneté cesse de progresser (art. 24.3)."
+      ]
+    },
+    {
+      "id": "essai",
+      "theme": "periode_essai",
+      "effet": {
+        "debut": "1993-01-01",
+        "condition": "Convention étendue (arrêté du 9 mars 1993) ; article dans sa version en vigueur."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-18",
+      "source": [
+        {
+          "texte": "KALITEXT000005680147",
+          "titre_texte": "Convention collective nationale des commerces et services de l'audiovisuel, de l'électronique et de l'équipement ménager du 26 novembre 1992",
+          "article": "KALIARTI000005852036",
+          "num": "16"
+        },
+        {
+          "texte": "KALITEXT000005680147",
+          "titre_texte": "Convention collective nationale des commerces et services de l'audiovisuel, de l'électronique et de l'équipement ménager du 26 novembre 1992",
+          "article": "KALIARTI000005852079",
+          "num": "Avenant cadres, art. 3"
+        }
+      ],
+      "parametres": {
+        "conclu_le": "1992-11-26",
+        "lignes": [
+          {
+            "niveaux": [
+              "I-1",
+              "I-2",
+              "I-3",
+              "II-1",
+              "II-2",
+              "II-3",
+              "III-1",
+              "III-2",
+              "III-3"
+            ],
+            "duree": 1,
+            "unite": "mois",
+            "renouvellement": 1,
+            "condition": "Coefficient inférieur à 246"
+          },
+          {
+            "niveaux": [
+              "IV-1",
+              "IV-2",
+              "IV-3"
+            ],
+            "duree": 2,
+            "unite": "mois",
+            "renouvellement": 2,
+            "condition": "Coefficient 246 et plus"
+          },
+          {
+            "categories": [
+              "cadre"
+            ],
+            "duree": 3,
+            "unite": "mois",
+            "renouvellement": 3
+          }
+        ]
+      },
+      "notes": [
+        "Accord antérieur au 26/06/2008 : durées plus courtes que le légal non applicables (L1221-22) ; durées légales.",
+        "Non-cadres : prolongation seulement pour une formation initiale, d'une durée égale à la formation."
+      ]
+    },
+    {
+      "id": "preavis",
+      "theme": "preavis",
+      "effet": {
+        "debut": "1993-01-01",
+        "condition": "Convention étendue (arrêté du 9 mars 1993) ; article dans sa version en vigueur."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-18",
+      "source": [
+        {
+          "texte": "KALITEXT000005680147",
+          "titre_texte": "Convention collective nationale des commerces et services de l'audiovisuel, de l'électronique et de l'équipement ménager du 26 novembre 1992",
+          "article": "KALIARTI000005852060",
+          "num": "34"
+        },
+        {
+          "texte": "KALITEXT000005680147",
+          "titre_texte": "Convention collective nationale des commerces et services de l'audiovisuel, de l'électronique et de l'équipement ménager du 26 novembre 1992",
+          "article": "KALIARTI000005852086",
+          "num": "Avenant cadres, art. 7"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "motif": "demission",
+            "categories": [
+              "employe",
+              "ouvrier"
+            ],
+            "duree": 1,
+            "unite": "mois"
+          },
+          {
+            "motif": "demission",
+            "categories": [
+              "agent_maitrise"
+            ],
+            "duree": 2,
+            "unite": "mois"
+          },
+          {
+            "motif": "licenciement",
+            "categories": [
+              "employe",
+              "ouvrier"
+            ],
+            "duree": 1,
+            "unite": "mois"
+          },
+          {
+            "motif": "licenciement",
+            "categories": [
+              "employe",
+              "ouvrier"
+            ],
+            "anciennete_min_annees": 2,
+            "duree": 2,
+            "unite": "mois"
+          },
+          {
+            "motif": "licenciement",
+            "categories": [
+              "agent_maitrise"
+            ],
+            "duree": 2,
+            "unite": "mois"
+          },
+          {
+            "motif": "tous",
+            "categories": [
+              "cadre"
+            ],
+            "duree": 3,
+            "unite": "mois"
+          }
+        ]
+      },
+      "notes": [
+        "Recherche d'emploi : 64 heures rémunérées pendant le préavis (art. 37)."
+      ]
+    },
+    {
+      "id": "maladie",
+      "theme": "maladie",
+      "effet": {
+        "debut": "1993-01-01",
+        "condition": "Convention étendue (arrêté du 9 mars 1993) ; article dans sa version en vigueur."
+      },
+      "champ": {
+        "categories": [
+          "employe",
+          "ouvrier",
+          "agent_maitrise"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-18",
+      "source": [
+        {
+          "texte": "KALITEXT000005680147",
+          "titre_texte": "Convention collective nationale des commerces et services de l'audiovisuel, de l'électronique et de l'équipement ménager du 26 novembre 1992",
+          "article": "KALIARTI000005852053",
+          "num": "29.3"
+        }
+      ],
+      "parametres": {
+        "origine": "non_professionnelle",
+        "carence_jours": 3,
+        "anciennete_min_mois": 36,
+        "periode_reference_mois": 12,
+        "deduction_ij": "brutes",
+        "assiette": "non_precise",
+        "plafond_net": false,
+        "salaire_reference": "salaire qu'il aurait perçu s'il avait travaillé (variables : moyenne des 12 derniers mois)",
+        "decompte": "période glissante de 12 mois",
+        "paliers": [
+          {
+            "anciennete_min_annees": 3,
+            "periodes": [
+              {
+                "jours": 30,
+                "taux": 100
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 5,
+            "periodes": [
+              {
+                "jours": 30,
+                "taux": 100
+              },
+              {
+                "jours": 27,
+                "taux": 80
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 8,
+            "periodes": [
+              {
+                "jours": 60,
+                "taux": 100
+              }
+            ]
+          }
+        ]
+      },
+      "notes": [
+        "Moins de 3 ans : régime de prévoyance (annexe IV, art. 3).",
+        "Plus de 22 ans : 15 % du salaire en plus des IJ et de la prévoyance du 61e au 70e jour (22-28 ans), au 80e (28-33 ans), au 90e (33 ans et plus).",
+        "Entre 1 et 3 ans, le maintien légal (L1226-1) s'applique s'il est plus favorable."
+      ]
+    },
+    {
+      "id": "maladie.at",
+      "theme": "maladie",
+      "effet": {
+        "debut": "1993-01-01",
+        "debut_estime": true,
+        "condition": "Convention étendue (arrêté du 9 mars 1993) ; article dans sa version en vigueur."
+      },
+      "champ": {
+        "categories": [
+          "employe",
+          "ouvrier",
+          "agent_maitrise"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-18",
+      "source": [
+        {
+          "texte": "KALITEXT000005680147",
+          "titre_texte": "Convention collective nationale des commerces et services de l'audiovisuel, de l'électronique et de l'équipement ménager du 26 novembre 1992",
+          "article": "KALIARTI000005852054",
+          "num": "30"
+        }
+      ],
+      "parametres": {
+        "origine": "professionnelle",
+        "carence_jours": 0,
+        "anciennete_min_mois": 0,
+        "periode_reference_mois": 12,
+        "deduction_ij": "brutes",
+        "assiette": "non_precise",
+        "paliers": [
+          {
+            "anciennete_min_annees": 0,
+            "periodes": [
+              {
+                "jours": 30,
+                "taux": 100
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 5,
+            "periodes": [
+              {
+                "jours": 30,
+                "taux": 100
+              },
+              {
+                "jours": 27,
+                "taux": 80
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 8,
+            "periodes": [
+              {
+                "jours": 60,
+                "taux": 100
+              }
+            ]
+          }
+        ]
+      },
+      "notes": [
+        "Sans condition d'ancienneté ni carence pour les 30 jours à 100 % ; paliers suivants dès 5 ans."
+      ]
+    },
+    {
+      "id": "maladie.cadres",
+      "theme": "maladie",
+      "effet": {
+        "debut": "2000-03-01",
+        "condition": "Convention étendue (arrêté du 9 mars 1993) ; article dans sa version en vigueur."
+      },
+      "champ": {
+        "categories": [
+          "cadre"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-18",
+      "source": [
+        {
+          "texte": "KALITEXT000005680147",
+          "titre_texte": "Convention collective nationale des commerces et services de l'audiovisuel, de l'électronique et de l'équipement ménager du 26 novembre 1992",
+          "article": "KALIARTI000005852084",
+          "num": "Avenant cadres, art. 6"
+        }
+      ],
+      "parametres": {
+        "origine": "non_professionnelle",
+        "carence_jours": 0,
+        "anciennete_min_mois": 24,
+        "periode_reference_mois": 12,
+        "deduction_ij": "brutes",
+        "assiette": "non_precise",
+        "paliers": [
+          {
+            "anciennete_min_annees": 2,
+            "periodes": [
+              {
+                "jours": 30,
+                "taux": 100
+              },
+              {
+                "jours": 30,
+                "taux": 75
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 5,
+            "periodes": [
+              {
+                "jours": 30,
+                "taux": 100
+              },
+              {
+                "jours": 30,
+                "taux": 90
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 8,
+            "periodes": [
+              {
+                "jours": 60,
+                "taux": 100
+              },
+              {
+                "jours": 30,
+                "taux": 90
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "maladie.at.cadres",
+      "theme": "maladie",
+      "effet": {
+        "debut": "2000-03-01",
+        "condition": "Convention étendue (arrêté du 9 mars 1993) ; article dans sa version en vigueur."
+      },
+      "champ": {
+        "categories": [
+          "cadre"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-18",
+      "source": [
+        {
+          "texte": "KALITEXT000005680147",
+          "titre_texte": "Convention collective nationale des commerces et services de l'audiovisuel, de l'électronique et de l'équipement ménager du 26 novembre 1992",
+          "article": "KALIARTI000005852084",
+          "num": "Avenant cadres, art. 6.2"
+        }
+      ],
+      "parametres": {
+        "origine": "professionnelle",
+        "carence_jours": 0,
+        "anciennete_min_mois": 0,
+        "periode_reference_mois": 12,
+        "deduction_ij": "brutes",
+        "assiette": "non_precise",
+        "paliers": [
+          {
+            "anciennete_min_annees": 0,
+            "periodes": [
+              {
+                "jours": 30,
+                "taux": 100
+              },
+              {
+                "jours": 30,
+                "taux": 90
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 8,
+            "periodes": [
+              {
+                "jours": 60,
+                "taux": 100
+              },
+              {
+                "jours": 30,
+                "taux": 90
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "temps",
+      "theme": "temps_travail",
+      "effet": {
+        "debut": "2016-05-01",
+        "debut_estime": true,
+        "condition": "Accord du 16 juin 2015 étendu par arrêté du 7 avril 2016 (JO du 15 avril 2016)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-18",
+      "source": [
+        {
+          "texte": "KALITEXT000031567677",
+          "titre_texte": "Accord du 16 juin 2015 relatif à l'organisation du travail à temps partiel",
+          "article": "KALIARTI000031567687",
+          "num": "3.1",
+          "extension": "2016-04-15"
+        },
+        {
+          "texte": "KALITEXT000031567677",
+          "titre_texte": "Accord du 16 juin 2015 relatif à l'organisation du travail à temps partiel",
+          "article": "KALIARTI000031567694",
+          "num": "5",
+          "extension": "2016-04-15"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "temps_partiel_min",
+            "libelle": "Durée minimale du temps partiel",
+            "heures": 24,
+            "condition": "Dérogations : demande écrite du salarié, étudiants de moins de 26 ans, remplacements, contrats de 7 jours au plus"
+          },
+          {
+            "type": "complementaires_limite",
+            "libelle": "Plafond des heures complémentaires",
+            "valeur": "1/3 de la durée du contrat"
+          },
+          {
+            "type": "complementaires_taux",
+            "libelle": "Jusqu'à 1/10 du contrat",
+            "taux": 10
+          },
+          {
+            "type": "complementaires_taux",
+            "libelle": "Au-delà de 1/10",
+            "taux": 25
+          },
+          {
+            "type": "autre",
+            "libelle": "Nocturne (19 h - 22 h, 2 h au moins)",
+            "valeur": "2 nocturnes par semaine au plus sauf demande écrite du salarié (art. 21)"
+          }
+        ]
+      }
+    },
+    {
+      "id": "feries",
+      "theme": "feries",
+      "effet": {
+        "debut": "2021-01-01",
+        "condition": "Article 25-2 révisé par avenant du 10 décembre 2020, étendu."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-18",
+      "source": [
+        {
+          "texte": "KALITEXT000005680147",
+          "titre_texte": "Convention collective nationale des commerces et services de l'audiovisuel, de l'électronique et de l'équipement ménager du 26 novembre 1992",
+          "article": "KALIARTI000043795089",
+          "num": "25"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "chomes",
+            "libelle": "1er mai + 7 autres jours fériés chômés et payés",
+            "jours": 8,
+            "anciennete_min_mois": 3,
+            "valeur": "Jours fixés au dernier trimestre pour l'année suivante"
+          },
+          {
+            "type": "garantis",
+            "libelle": "Férié chômé tombant un jour de repos",
+            "valeur": "Jour de repos compensateur rémunéré"
+          },
+          {
+            "type": "autre",
+            "libelle": "Condition de paiement",
+            "valeur": "Avoir travaillé la veille et le lendemain (sauf absence autorisée)"
+          }
+        ]
+      },
+      "notes": [
+        "Moins de 5 jours de travail par semaine : nombre de jours proratisé, arrondi au supérieur."
+      ]
+    },
+    {
+      "id": "conges",
+      "theme": "conges",
+      "effet": {
+        "debut": "2019-05-01",
+        "condition": "Convention étendue (arrêté du 9 mars 1993) ; article dans sa version en vigueur."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-18",
+      "source": [
+        {
+          "texte": "KALITEXT000005680147",
+          "titre_texte": "Convention collective nationale des commerces et services de l'audiovisuel, de l'électronique et de l'équipement ménager du 26 novembre 1992",
+          "article": "KALIARTI000038351150",
+          "num": "27.2"
+        },
+        {
+          "texte": "KALITEXT000005680147",
+          "titre_texte": "Convention collective nationale des commerces et services de l'audiovisuel, de l'électronique et de l'équipement ménager du 26 novembre 1992",
+          "article": "KALIARTI000005852050",
+          "num": "26 g"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "anciennete",
+            "libelle": "15 ans d'ancienneté",
+            "jours": 1,
+            "anciennete_min_annees": 15
+          },
+          {
+            "type": "anciennete",
+            "libelle": "20 ans d'ancienneté",
+            "jours": 3,
+            "anciennete_min_annees": 20
+          },
+          {
+            "type": "anciennete",
+            "libelle": "25 ans d'ancienneté",
+            "jours": 4,
+            "anciennete_min_annees": 25
+          },
+          {
+            "type": "autre",
+            "libelle": "Rappel pendant les congés",
+            "jours": 2,
+            "unite": "ouvrables",
+            "condition": "Salarié rappelé de congé : 2 jours en plus, frais remboursés"
+          }
+        ]
+      },
+      "notes": [
+        "Ouvrés ou ouvrables selon le choix de l'entreprise (art. 26 b)."
+      ]
+    },
+    {
+      "id": "absences",
+      "theme": "absences",
+      "effet": {
+        "debut": "2019-05-01",
+        "condition": "Convention étendue (arrêté du 9 mars 1993) ; article dans sa version en vigueur."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-18",
+      "source": [
+        {
+          "texte": "KALITEXT000005680147",
+          "titre_texte": "Convention collective nationale des commerces et services de l'audiovisuel, de l'électronique et de l'équipement ménager du 26 novembre 1992",
+          "article": "KALIARTI000038351150",
+          "num": "27.1"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "evenement": "mariage_pacs",
+            "libelle": "Mariage ou PACS du salarié (5 jours après 1 an d'ancienneté)",
+            "jours": 4,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "naissance",
+            "libelle": "Naissance",
+            "jours": 3,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "adoption",
+            "libelle": "Adoption",
+            "jours": 3,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "mariage_enfant",
+            "libelle": "Mariage d'un enfant",
+            "jours": 1,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_conjoint",
+            "libelle": "Décès du conjoint, partenaire de PACS ou concubin",
+            "jours": 5,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_enfant",
+            "libelle": "Décès d'un enfant",
+            "jours": 5,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_parent",
+            "libelle": "Décès du père ou de la mère",
+            "jours": 3,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_grand_parent",
+            "libelle": "Décès d'un autre ascendant",
+            "jours": 1,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_petit_enfant",
+            "libelle": "Décès d'un descendant autre qu'un enfant",
+            "jours": 1,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_beau_parent",
+            "libelle": "Décès d'un beau-parent",
+            "jours": 3,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_frere_soeur",
+            "libelle": "Décès d'un frère ou d'une sœur",
+            "jours": 3,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_autre",
+            "libelle": "Décès d'un beau-frère ou d'une belle-sœur",
+            "jours": 1,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "handicap_enfant",
+            "libelle": "Annonce du handicap d'un enfant",
+            "jours": 2,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "autre",
+            "libelle": "Rentrée en maternelle, CP ou 6e",
+            "jours": 2,
+            "unite": "heures"
+          },
+          {
+            "evenement": "autre",
+            "libelle": "Première communion d'un enfant",
+            "jours": 1,
+            "unite": "ouvrables",
+            "anciennete_min_mois": 12
+          },
+          {
+            "evenement": "demenagement",
+            "libelle": "Déménagement (1 fois tous les 4 ans)",
+            "jours": 1,
+            "unite": "ouvrables",
+            "anciennete_min_mois": 12
+          },
+          {
+            "evenement": "enfant_malade",
+            "libelle": "Enfant malade de moins de 12 ans (+2 jours si hospitalisation)",
+            "jours": 2,
+            "unite": "ouvrables",
+            "anciennete_min_mois": 12,
+            "condition": "Par année civile, sans perte de rémunération"
+          }
+        ]
+      },
+      "notes": [
+        "Ouvrés ou ouvrables selon le choix de l'entreprise. +1 jour si décès à plus de 300 km.",
+        "Légal plus favorable (L3142-4, décès d'un enfant 12/14 j) : il s'applique."
+      ]
+    },
+    {
+      "id": "rag",
+      "theme": "assiette_minima",
+      "effet": {
+        "debut": "2025-06-01",
+        "condition": "Avenant n° 61 étendu par arrêté du 29 avril 2025 (JO du 3 mai 2025) : toutes les entreprises le 1er juin 2025 (adhérents : 1er mars 2025)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-18",
+      "source": [
+        {
+          "texte": "KALITEXT000051664820",
+          "titre_texte": "Avenant n° 61 du 13 février 2025 relatif aux rémunérations conventionnelles",
+          "article": "KALIARTI000051664824",
+          "num": "2",
+          "extension": "2025-05-03"
+        },
+        {
+          "texte": "KALITEXT000005680147",
+          "titre_texte": "Convention collective nationale des commerces et services de l'audiovisuel, de l'électronique et de l'équipement ménager du 26 novembre 1992",
+          "article": "KALIARTI000005852048",
+          "num": "24"
+        }
+      ],
+      "parametres": {
+        "periode": "mixte",
+        "exclus": [
+          "Prime d'ancienneté (s'ajoute au minimum)"
+        ],
+        "formule": "Non-cadres : salaire mensuel hors prime d'ancienneté ≥ minimum mensuel ; cadres : rémunération annuelle ≥ minimum annuel de la position."
+      },
+      "notes": [
+        "Le texte ne liste pas les autres éléments : règle par défaut (éléments versés en contrepartie directe du travail)."
+      ]
+    }
+  ],
+  "sans_disposition": {
+    "primes": "Pas de 13e mois ni de prime conventionnelle relevée (hors ancienneté).",
+    "nuit": "Pas de majoration de nuit conventionnelle : régime légal ; la « nocturne » (19 h - 22 h) n'est pas majorée.",
+    "avantages": "Pas d'avantage en nature conventionnel relevé.",
+    "majorations": "Heures supplémentaires : majorations légales (art. 20.2) ; pas de majoration de nuit, dimanche ou férié relevée."
+  }
+}

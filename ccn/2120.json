@@ -1,0 +1,775 @@
+{
+  "idcc": "2120",
+  "titre": "Convention collective nationale de la banque du 10 janvier 2000",
+  "titre_court": "Banque",
+  "mots_cles": [
+    "banque",
+    "AFB",
+    "établissement de crédit",
+    "conseiller bancaire",
+    "BNP",
+    "Société Générale",
+    "LCL",
+    "HSBC"
+  ],
+  "kali": {
+    "cont": "KALICONT000005635780",
+    "kali_data": "3.540.0"
+  },
+  "classifications": [
+    {
+      "id": "ccb",
+      "libelle": "Classification de la convention (niveaux A à K)",
+      "niveaux": [
+        {
+          "id": "A",
+          "libelle": "Niveau A (technicien des métiers de la banque)",
+          "categorie": "technicien",
+          "position": "A",
+          "coefficient": 1,
+          "alias_dsn": [
+            "\\bniv\\w*\\.?\\s*A\\b",
+            "^\\s*A\\s*$"
+          ]
+        },
+        {
+          "id": "B",
+          "libelle": "Niveau B (technicien des métiers de la banque)",
+          "categorie": "technicien",
+          "position": "B",
+          "coefficient": 2,
+          "alias_dsn": [
+            "\\bniv\\w*\\.?\\s*B\\b",
+            "^\\s*B\\s*$"
+          ]
+        },
+        {
+          "id": "C",
+          "libelle": "Niveau C (technicien des métiers de la banque)",
+          "categorie": "technicien",
+          "position": "C",
+          "coefficient": 3,
+          "alias_dsn": [
+            "\\bniv\\w*\\.?\\s*C\\b",
+            "^\\s*C\\s*$"
+          ]
+        },
+        {
+          "id": "D",
+          "libelle": "Niveau D (technicien des métiers de la banque)",
+          "categorie": "technicien",
+          "position": "D",
+          "coefficient": 4,
+          "alias_dsn": [
+            "\\bniv\\w*\\.?\\s*D\\b",
+            "^\\s*D\\s*$"
+          ]
+        },
+        {
+          "id": "E",
+          "libelle": "Niveau E (technicien des métiers de la banque)",
+          "categorie": "technicien",
+          "position": "E",
+          "coefficient": 5,
+          "alias_dsn": [
+            "\\bniv\\w*\\.?\\s*E\\b",
+            "^\\s*E\\s*$"
+          ]
+        },
+        {
+          "id": "F",
+          "libelle": "Niveau F (technicien des métiers de la banque)",
+          "categorie": "technicien",
+          "position": "F",
+          "coefficient": 6,
+          "alias_dsn": [
+            "\\bniv\\w*\\.?\\s*F\\b",
+            "^\\s*F\\s*$"
+          ]
+        },
+        {
+          "id": "G",
+          "libelle": "Niveau G (technicien des métiers de la banque)",
+          "categorie": "technicien",
+          "position": "G",
+          "coefficient": 7,
+          "alias_dsn": [
+            "\\bniv\\w*\\.?\\s*G\\b",
+            "^\\s*G\\s*$"
+          ]
+        },
+        {
+          "id": "H",
+          "libelle": "Niveau H (cadre)",
+          "categorie": "cadre",
+          "position": "H",
+          "coefficient": 8,
+          "alias_dsn": [
+            "\\bniv\\w*\\.?\\s*H\\b",
+            "^\\s*H\\s*$"
+          ]
+        },
+        {
+          "id": "I",
+          "libelle": "Niveau I (cadre)",
+          "categorie": "cadre",
+          "position": "I",
+          "coefficient": 9,
+          "alias_dsn": [
+            "\\bniv\\w*\\.?\\s*I\\b",
+            "^\\s*I\\s*$"
+          ]
+        },
+        {
+          "id": "J",
+          "libelle": "Niveau J (cadre)",
+          "categorie": "cadre",
+          "position": "J",
+          "coefficient": 10,
+          "alias_dsn": [
+            "\\bniv\\w*\\.?\\s*J\\b",
+            "^\\s*J\\s*$"
+          ]
+        },
+        {
+          "id": "K",
+          "libelle": "Niveau K (cadre)",
+          "categorie": "cadre",
+          "position": "K",
+          "coefficient": 11,
+          "alias_dsn": [
+            "\\bniv\\w*\\.?\\s*K\\b",
+            "^\\s*K\\s*$"
+          ]
+        }
+      ]
+    }
+  ],
+  "regles": [
+    {
+      "id": "minima.2026",
+      "theme": "minima",
+      "effet": {
+        "debut": "2026-06-28",
+        "condition": "Accord du 16 avril 2026 étendu par arrêté du 11 juin 2026 (JO du 27 juin 2026) : toutes les entreprises le 28 juin 2026 (adhérents de l'AFB : 1er avril 2026)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-18",
+      "source": [
+        {
+          "texte": "KALITEXT000054802084",
+          "titre_texte": "Accord du 16 avril 2026 relatif aux salaires",
+          "article": "KALIARTI000054802100",
+          "num": "Annexe VI",
+          "extension": "2026-06-27"
+        },
+        {
+          "texte": "KALITEXT000005678018",
+          "titre_texte": "Convention collective nationale de la banque du 10 janvier 2000",
+          "article": "KALIARTI000005802231",
+          "num": "40"
+        }
+      ],
+      "parametres": {
+        "unite": "annuel",
+        "valeurs": [
+          {
+            "niveau": "A",
+            "montant": 23387
+          },
+          {
+            "niveau": "B",
+            "montant": 23387
+          },
+          {
+            "niveau": "C",
+            "montant": 23387
+          },
+          {
+            "niveau": "D",
+            "montant": 23387
+          },
+          {
+            "niveau": "E",
+            "montant": 24240
+          },
+          {
+            "niveau": "F",
+            "montant": 26272
+          },
+          {
+            "niveau": "G",
+            "montant": 28929
+          },
+          {
+            "niveau": "H",
+            "montant": 31801
+          },
+          {
+            "niveau": "I",
+            "montant": 38734
+          },
+          {
+            "niveau": "J",
+            "montant": 46764
+          },
+          {
+            "niveau": "K",
+            "montant": 55641
+          }
+        ],
+        "assiette": "Salaire de base annuel (13 mensualités), hors primes fixes ou exceptionnelles et éléments variables (art. 39)."
+      },
+      "notes": [
+        "Minima annuels hors ancienneté, pour la durée légale ; les minima à 5, 10, 15 et 20 ans d'ancienneté sont au thème Ancienneté.",
+        "Cadres de plus de 50 ans : salaire annuel plancher de 36 500 € (art. 2 de l'accord).",
+        "Niveaux A à D : 23 387 € par an dépassent le SMIC annuel (22 768 €), mais versés en 13 mensualités (1 799 €) la mensualité est sous le SMIC mensuel : un complément est dû chaque mois (le 13e mois ne compte que le mois où il est versé)."
+      ]
+    },
+    {
+      "id": "anciennete.2026",
+      "theme": "anciennete",
+      "effet": {
+        "debut": "2026-06-28",
+        "condition": "Accord du 16 avril 2026 étendu par arrêté du 11 juin 2026 (JO du 27 juin 2026) : toutes les entreprises le 28 juin 2026 (adhérents de l'AFB : 1er avril 2026)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-18",
+      "source": [
+        {
+          "texte": "KALITEXT000054802084",
+          "titre_texte": "Accord du 16 avril 2026 relatif aux salaires",
+          "article": "KALIARTI000054802100",
+          "num": "Annexe VII",
+          "extension": "2026-06-27"
+        },
+        {
+          "texte": "KALITEXT000005678018",
+          "titre_texte": "Convention collective nationale de la banque du 10 janvier 2000",
+          "article": "KALIARTI000005802231",
+          "num": "40"
+        }
+      ],
+      "parametres": {
+        "base": "montant_fixe",
+        "paliers": [
+          {
+            "annees": 5,
+            "taux": 0
+          },
+          {
+            "annees": 10,
+            "taux": 0
+          },
+          {
+            "annees": 15,
+            "taux": 0
+          },
+          {
+            "annees": 20,
+            "taux": 0
+          }
+        ],
+        "incluse_dans_minimum": true,
+        "formule": "Pas de prime d'ancienneté : le salaire de base annuel doit atteindre le minimum du niveau ET du palier d'ancienneté dans l'entreprise (5, 10, 15, 20 ans). Barème 2026 (hors anc. / 5 / 10 / 15 / 20 ans) : A 23 387 / 23 387 / 23 387 / 23 387 / 23 387 ; B 23 387 / 23 387 / 23 387 / 23 387 / 23 649 ; C 23 387 / 23 387 / 23 387 / 23 456 / 24 100 ; D 23 387 / 23 768 / 24 424 / 25 090 / 25 788 ; E 24 240 / 24 800 / 25 487 / 26 196 / 26 928 ; F 26 272 / 26 874 / 27 626 / 28 401 / 29 216 ; G 28 929 / 29 624 / 30 478 / 31 364 / 32 270 ; H 31 801 / 32 560 / 33 532 / 34 518 / 35 541 ; I 38 734 / 39 690 / 40 868 / 42 088 / 43 352 ; J 46 764 / 47 923 / 49 363 / 50 852 / 52 378 ; K 55 641 / 57 038 / 58 739 / 60 508 / 62 323 €."
+      },
+      "notes": [
+        "Les taux des paliers valent 0 : la progression se lit dans les minima annuels par palier.",
+        "Garantie salariale individuelle (art. 41) : rattrapage si l'évolution sur 5 ans est inférieure à 3,3 % du minimum (exercices 2023 à 2027) et le salaire de base ≤ 35 000 €."
+      ]
+    },
+    {
+      "id": "rag",
+      "theme": "assiette_minima",
+      "effet": {
+        "debut": "2004-12-12",
+        "condition": "Convention étendue par arrêté du 17 novembre 2004 (JO du 11 décembre 2004)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-18",
+      "source": [
+        {
+          "texte": "KALITEXT000005678018",
+          "titre_texte": "Convention collective nationale de la banque du 10 janvier 2000",
+          "article": "KALIARTI000005801232",
+          "num": "39"
+        },
+        {
+          "texte": "KALITEXT000005678018",
+          "titre_texte": "Convention collective nationale de la banque du 10 janvier 2000",
+          "article": "KALIARTI000005802231",
+          "num": "40"
+        }
+      ],
+      "parametres": {
+        "periode": "annuelle",
+        "inclus": [
+          "Salaire de base annuel, 13e mois compris"
+        ],
+        "exclus": [
+          "Primes fixes ou exceptionnelles",
+          "Éléments variables"
+        ],
+        "formule": "Salaire de base annuel (temps complet) > minimum du niveau et du palier d'ancienneté."
+      }
+    },
+    {
+      "id": "primes",
+      "theme": "primes",
+      "effet": {
+        "debut": "2004-12-12",
+        "condition": "Convention étendue par arrêté du 17 novembre 2004 (JO du 11 décembre 2004)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-18",
+      "source": [
+        {
+          "texte": "KALITEXT000005678018",
+          "titre_texte": "Convention collective nationale de la banque du 10 janvier 2000",
+          "article": "KALIARTI000005801232",
+          "num": "39"
+        },
+        {
+          "texte": "KALITEXT000005678018",
+          "titre_texte": "Convention collective nationale de la banque du 10 janvier 2000",
+          "article": "KALIARTI000020406871",
+          "num": "43"
+        },
+        {
+          "texte": "KALITEXT000005678018",
+          "titre_texte": "Convention collective nationale de la banque du 10 janvier 2000",
+          "article": "KALIARTI000005807362",
+          "num": "44"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "treizieme_mois",
+            "libelle": "13e mensualité",
+            "assiette": "Salaire de base annuel versé en 13 mensualités égales",
+            "periodicite": "annuelle",
+            "versement": "Avec le salaire de décembre, au prorata temporis",
+            "incluse_dans_minimum": true,
+            "categories": [
+              "tous"
+            ]
+          },
+          {
+            "type": "autre",
+            "libelle": "Prime de diplôme (BP Banque, ITB, CESB, BTS Banque…)",
+            "periodicite": "ponctuelle",
+            "versement": "En une fois à l'obtention ; montant fixé par accord de branche"
+          },
+          {
+            "type": "autre",
+            "libelle": "Prime de transport (Île-de-France sans transports en commun, grandes agglomérations)",
+            "periodicite": "mensuelle",
+            "versement": "30 F ou 23 F par mois dans le texte (montants en francs non actualisés)"
+          }
+        ]
+      },
+      "notes": [
+        "Montant de la prime de diplôme : accord de branche non relu ici."
+      ]
+    },
+    {
+      "id": "essai",
+      "theme": "periode_essai",
+      "effet": {
+        "debut": "2023-09-09",
+        "debut_estime": true,
+        "condition": "Article 19 dans sa version issue de l'avenant de 2023, étendu."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-18",
+      "source": [
+        {
+          "texte": "KALITEXT000005678018",
+          "titre_texte": "Convention collective nationale de la banque du 10 janvier 2000",
+          "article": "KALIARTI000047955550",
+          "num": "19"
+        }
+      ],
+      "parametres": {
+        "conclu_le": "2023-06-01",
+        "lignes": [
+          {
+            "categories": [
+              "technicien"
+            ],
+            "duree": 3,
+            "unite": "mois",
+            "renouvellement": 3
+          },
+          {
+            "categories": [
+              "cadre"
+            ],
+            "duree": 4,
+            "unite": "mois",
+            "renouvellement": 4
+          }
+        ]
+      },
+      "notes": [
+        "Présence effective : absences de plus de 7 jours cumulés prolongent l'essai.",
+        "Entretien au moins 5 jours ouvrés avant la fin ; préavis de rupture de 2 jours ouvrés le 1er mois, 5 jours ensuite.",
+        "Date de conclusion estimée (version de l'article au 9/09/2023)."
+      ]
+    },
+    {
+      "id": "preavis",
+      "theme": "preavis",
+      "effet": {
+        "debut": "2004-12-12",
+        "condition": "Convention étendue par arrêté du 17 novembre 2004 (JO du 11 décembre 2004)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-18",
+      "source": [
+        {
+          "texte": "KALITEXT000005678018",
+          "titre_texte": "Convention collective nationale de la banque du 10 janvier 2000",
+          "article": "KALIARTI000005784453",
+          "num": "30"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "motif": "demission",
+            "categories": [
+              "technicien"
+            ],
+            "duree": 1,
+            "unite": "mois"
+          },
+          {
+            "motif": "demission",
+            "categories": [
+              "cadre"
+            ],
+            "duree": 3,
+            "unite": "mois"
+          },
+          {
+            "motif": "licenciement",
+            "categories": [
+              "technicien"
+            ],
+            "duree": 1,
+            "unite": "mois"
+          },
+          {
+            "motif": "licenciement",
+            "categories": [
+              "technicien"
+            ],
+            "anciennete_min_annees": 2,
+            "duree": 2,
+            "unite": "mois"
+          },
+          {
+            "motif": "licenciement",
+            "categories": [
+              "cadre"
+            ],
+            "duree": 3,
+            "unite": "mois"
+          }
+        ]
+      },
+      "notes": [
+        "Licenciement : 2 heures par jour pour rechercher un emploi, rémunérées."
+      ]
+    },
+    {
+      "id": "maladie",
+      "theme": "maladie",
+      "effet": {
+        "debut": "2010-01-01",
+        "condition": "Article 54 modifié, étendu."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-18",
+      "source": [
+        {
+          "texte": "KALITEXT000005678018",
+          "titre_texte": "Convention collective nationale de la banque du 10 janvier 2000",
+          "article": "KALIARTI000022008281",
+          "num": "54"
+        }
+      ],
+      "parametres": {
+        "origine": "toutes",
+        "carence_jours": 0,
+        "anciennete_min_mois": 12,
+        "periode_reference_mois": 12,
+        "deduction_ij": "brutes",
+        "assiette": "brut",
+        "base": "salaire mensuel de base",
+        "salaire_reference": "salaire mensuel de base",
+        "decompte": "12 mois glissants",
+        "paliers": [
+          {
+            "anciennete_min_annees": 1,
+            "periodes": [
+              {
+                "jours": 60,
+                "taux": 100
+              },
+              {
+                "jours": 60,
+                "taux": 50
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 5,
+            "periodes": [
+              {
+                "jours": 90,
+                "taux": 100
+              },
+              {
+                "jours": 90,
+                "taux": 50
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 10,
+            "periodes": [
+              {
+                "jours": 120,
+                "taux": 100
+              },
+              {
+                "jours": 120,
+                "taux": 50
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 15,
+            "periodes": [
+              {
+                "jours": 150,
+                "taux": 100
+              },
+              {
+                "jours": 150,
+                "taux": 50
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 20,
+            "periodes": [
+              {
+                "jours": 180,
+                "taux": 100
+              },
+              {
+                "jours": 180,
+                "taux": 50
+              }
+            ]
+          }
+        ]
+      },
+      "notes": [
+        "Carence : aucune pour les 2 premiers arrêts (sur 12 mois glissants), 3 jours ensuite ; aucune pour AT/MP.",
+        "Enfant à charge : demi-salaire porté à 5 mois (1-5 ans), 6 mois (5-10 ans), 8 mois (plus de 10 ans).",
+        "3 ans d'ancienneté bancaire chez les précédents employeurs : 2 mois à 100 % et 2 mois à 50 % dès l'embauche."
+      ]
+    },
+    {
+      "id": "feries",
+      "theme": "feries",
+      "effet": {
+        "debut": "2004-12-12",
+        "condition": "Convention étendue par arrêté du 17 novembre 2004 (JO du 11 décembre 2004)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-18",
+      "source": [
+        {
+          "texte": "KALITEXT000005678018",
+          "titre_texte": "Convention collective nationale de la banque du 10 janvier 2000",
+          "article": "KALIARTI000005830667",
+          "num": "67"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "chomes",
+            "libelle": "Jours fériés légaux",
+            "valeur": "1er mai chômé ; fériés légaux = jours de repos rémunérés"
+          },
+          {
+            "type": "maintien_salaire",
+            "libelle": "Rémunération",
+            "valeur": "Jours fériés rémunérés"
+          }
+        ]
+      }
+    },
+    {
+      "id": "conges",
+      "theme": "conges",
+      "effet": {
+        "debut": "2004-12-12",
+        "condition": "Convention étendue par arrêté du 17 novembre 2004 (JO du 11 décembre 2004)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-18",
+      "source": [
+        {
+          "texte": "KALITEXT000005678018",
+          "titre_texte": "Convention collective nationale de la banque du 10 janvier 2000",
+          "article": "KALIARTI000005830302",
+          "num": "64"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "autre",
+            "libelle": "26e jour de congé payé",
+            "jours": 1,
+            "unite": "ouvres",
+            "condition": "Période de référence complète ; base de 25 jours ouvrés"
+          }
+        ]
+      },
+      "notes": [
+        "Congé annuel : 25 jours ouvrés + 1 jour, soit 26 jours ouvrés."
+      ]
+    },
+    {
+      "id": "absences",
+      "theme": "absences",
+      "effet": {
+        "debut": "2017-11-01",
+        "condition": "Convention étendue par arrêté du 17 novembre 2004 (JO du 11 décembre 2004)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-18",
+      "source": [
+        {
+          "texte": "KALITEXT000005678018",
+          "titre_texte": "Convention collective nationale de la banque du 10 janvier 2000",
+          "article": "KALIARTI000036551975",
+          "num": "59"
+        },
+        {
+          "texte": "KALITEXT000005678018",
+          "titre_texte": "Convention collective nationale de la banque du 10 janvier 2000",
+          "article": "KALIARTI000005826876",
+          "num": "60"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "evenement": "mariage_pacs",
+            "libelle": "Mariage ou PACS du salarié",
+            "jours": 5,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "mariage_enfant",
+            "libelle": "Mariage d'un descendant",
+            "jours": 2,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "naissance",
+            "libelle": "Naissance",
+            "jours": 3,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "adoption",
+            "libelle": "Adoption",
+            "jours": 3,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "deces_conjoint",
+            "libelle": "Décès du conjoint ou partenaire de PACS",
+            "jours": 5,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "deces_parent",
+            "libelle": "Décès du père ou de la mère (du salarié ou du conjoint)",
+            "jours": 3,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "deces_beau_parent",
+            "libelle": "Décès d'un beau-parent",
+            "jours": 3,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "deces_enfant",
+            "libelle": "Décès d'un enfant",
+            "jours": 5,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "deces_frere_soeur",
+            "libelle": "Décès d'un frère ou d'une sœur (du salarié ou du conjoint)",
+            "jours": 3,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "deces_grand_parent",
+            "libelle": "Décès d'un autre ascendant",
+            "jours": 2,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "deces_petit_enfant",
+            "libelle": "Décès d'un autre descendant",
+            "jours": 2,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "demenagement",
+            "libelle": "Déménagement (1 fois par an)",
+            "jours": 2,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "handicap_enfant",
+            "libelle": "Annonce du handicap d'un enfant",
+            "jours": 2,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "enfant_malade",
+            "libelle": "Enfant malade de moins de 14 ans (6 j pour 2 enfants, 9 j pour 3 ; +2 j hospitalisation)",
+            "jours": 3,
+            "unite": "ouvres",
+            "condition": "Par an, rémunéré, sur certificat médical"
+          }
+        ]
+      },
+      "notes": [
+        "Rémunération maintenue après 1 an d'ancienneté ; avant, à hauteur des durées légales.",
+        "Congé paternité : complément employeur jusqu'au plafond de la sécurité sociale (art. 59.3)."
+      ]
+    }
+  ],
+  "sans_disposition": {
+    "majorations": "Heures supplémentaires : régime légal (art. 62) ; pas de majoration de nuit, dimanche ou férié conventionnelle relevée.",
+    "nuit": "Pas de disposition conventionnelle sur le travail de nuit relevée.",
+    "avantages": "Pas d'avantage en nature conventionnel relevé."
+  }
+}

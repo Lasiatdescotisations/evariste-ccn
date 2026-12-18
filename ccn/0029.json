@@ -1,0 +1,1104 @@
+{
+  "idcc": "0029",
+  "titre": "Convention collective nationale des établissements privés d'hospitalisation, de soins, de cure et de garde à but non lucratif du 31 octobre 1951",
+  "titre_court": "Hospitalisation privée non lucrative (CCN 51, FEHAP)",
+  "mots_cles": [
+    "CCN 51",
+    "FEHAP",
+    "hôpital privé non lucratif",
+    "clinique associative",
+    "EHPAD associatif",
+    "médico-social",
+    "sanitaire",
+    "Croix-Rouge"
+  ],
+  "kali": {
+    "cont": "KALICONT000005635234",
+    "kali_data": "3.540.0"
+  },
+  "classifications": [
+    {
+      "id": "smc",
+      "libelle": "Salaire minimum conventionnel (commun à tous les métiers)",
+      "niveaux": [
+        {
+          "id": "SMC",
+          "libelle": "Tous métiers (SMC)",
+          "categorie": "tous",
+          "position": "SMC",
+          "coefficient": 0,
+          "alias_dsn": [
+            ".*"
+          ]
+        }
+      ]
+    }
+  ],
+  "regles": [
+    {
+      "id": "minima.smc.2026",
+      "theme": "minima",
+      "effet": {
+        "debut": "2026-06-01",
+        "condition": "Recommandation patronale FEHAP du 17 juin 2026, agréée par arrêté du 10 juillet 2026 (JO du 11 juillet 2026) ; non étendue."
+      },
+      "champ": {
+        "adherents": [
+          "FEHAP"
+        ]
+      },
+      "statut": "brouillon",
+      "verifie_le": "2026-12-18",
+      "source": [
+        {
+          "num": "Recommandations patronales des 25 mars et 17 juin 2026",
+          "url": "https://www.juristique.org/conventionnel/salaires-ccn-51-2026"
+        }
+      ],
+      "parametres": {
+        "unite": "mensuel",
+        "base_horaire_mensuelle": 151.67,
+        "valeurs": [
+          {
+            "niveau": "SMC",
+            "montant": 1867.02
+          }
+        ],
+        "assiette": "Ensemble des éléments de rémunération perçus en contrepartie ou à l'occasion du travail, hors prime d'ancienneté (art. 08.02)."
+      },
+      "notes": [
+        "Montant relevé sur un site secondaire, recommandation absente de KALI au 18/12/2026 : à confirmer sur le texte agréé.",
+        "Salaire de base réel = coefficient de base conventionnel du métier (annexe I, regroupements de métiers) × valeur du point ; la valeur du point n'est pas publiée dans KALI.",
+        "SMC inférieur au SMIC en vigueur (1 897,35 €) : le SMIC s'applique."
+      ]
+    },
+    {
+      "id": "rag",
+      "theme": "assiette_minima",
+      "effet": {
+        "debut": "2014-06-01",
+        "condition": "Convention non étendue : ne s'applique qu'aux établissements adhérents de la FEHAP (ou qui l'appliquent volontairement). Article dans sa version en vigueur."
+      },
+      "champ": {
+        "adherents": [
+          "FEHAP"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-18",
+      "source": [
+        {
+          "texte": "KALITEXT000029787837",
+          "titre_texte": "Convention collective nationale des établissements privés d'hospitalisation, de soins, de cure et de garde à but non lucratif du 31 octobre 1951",
+          "article": "KALIARTI000029952706",
+          "num": "08.02"
+        }
+      ],
+      "parametres": {
+        "periode": "mensuelle",
+        "inclus": [
+          "Ensemble des éléments de rémunération perçus en contrepartie ou à l'occasion du travail"
+        ],
+        "exclus": [
+          "Prime d'ancienneté"
+        ],
+        "formule": "Rémunération mensuelle hors prime d'ancienneté comparée au salaire minimal conventionnel (et au SMIC) ; un complément « indemnité garantissant le SMC » est versé si besoin."
+      }
+    },
+    {
+      "id": "anciennete",
+      "theme": "anciennete",
+      "effet": {
+        "debut": "2014-06-01",
+        "condition": "Convention non étendue : ne s'applique qu'aux établissements adhérents de la FEHAP (ou qui l'appliquent volontairement). Article dans sa version en vigueur."
+      },
+      "champ": {
+        "adherents": [
+          "FEHAP"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-18",
+      "source": [
+        {
+          "texte": "KALITEXT000029787837",
+          "titre_texte": "Convention collective nationale des établissements privés d'hospitalisation, de soins, de cure et de garde à but non lucratif du 31 octobre 1951",
+          "article": "KALIARTI000029952708",
+          "num": "08.01.1"
+        }
+      ],
+      "parametres": {
+        "base": "salaire_reel",
+        "paliers": [
+          {
+            "annees": 1,
+            "taux": 1
+          },
+          {
+            "annees": 2,
+            "taux": 2
+          },
+          {
+            "annees": 3,
+            "taux": 3
+          },
+          {
+            "annees": 4,
+            "taux": 4
+          },
+          {
+            "annees": 5,
+            "taux": 5
+          },
+          {
+            "annees": 6,
+            "taux": 6
+          },
+          {
+            "annees": 7,
+            "taux": 7
+          },
+          {
+            "annees": 8,
+            "taux": 8
+          },
+          {
+            "annees": 9,
+            "taux": 9
+          },
+          {
+            "annees": 10,
+            "taux": 10
+          },
+          {
+            "annees": 11,
+            "taux": 11
+          },
+          {
+            "annees": 12,
+            "taux": 12
+          },
+          {
+            "annees": 14,
+            "taux": 14
+          },
+          {
+            "annees": 16,
+            "taux": 16
+          },
+          {
+            "annees": 18,
+            "taux": 18
+          },
+          {
+            "annees": 20,
+            "taux": 20
+          },
+          {
+            "annees": 22,
+            "taux": 22
+          },
+          {
+            "annees": 24,
+            "taux": 24
+          },
+          {
+            "annees": 26,
+            "taux": 26
+          },
+          {
+            "annees": 28,
+            "taux": 28
+          },
+          {
+            "annees": 30,
+            "taux": 30
+          },
+          {
+            "annees": 32,
+            "taux": 32
+          },
+          {
+            "annees": 34,
+            "taux": 34
+          }
+        ],
+        "incluse_dans_minimum": false,
+        "annees_max": 34,
+        "formule": "Prime d'ancienneté appliquée au salaire de base (majoré le cas échéant du complément technicité, de l'indemnité garantissant le SMC et de l'indemnité de promotion), selon l'année d'exercice : 1 % la 2e année, +1 % par an jusqu'à 12 %, puis +2 % toutes les 2 ans jusqu'à 34 % (36e année)."
+      },
+      "notes": [
+        "Ancienneté = travail effectif ou assimilé (art. 08.01.6) ; reprise d'au moins 30 % de l'expérience antérieure à l'embauche (art. 08.03.2).",
+        "Base : salaire de base du métier (pas le minimum conventionnel)."
+      ]
+    },
+    {
+      "id": "essai",
+      "theme": "periode_essai",
+      "effet": {
+        "debut": "2009-04-03",
+        "debut_estime": true,
+        "condition": "Convention non étendue : ne s'applique qu'aux établissements adhérents de la FEHAP (ou qui l'appliquent volontairement). Article dans sa version en vigueur."
+      },
+      "champ": {
+        "adherents": [
+          "FEHAP"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-18",
+      "source": [
+        {
+          "texte": "KALITEXT000029787837",
+          "titre_texte": "Convention collective nationale des établissements privés d'hospitalisation, de soins, de cure et de garde à but non lucratif du 31 octobre 1951",
+          "article": "KALIARTI000021959019",
+          "num": "04.06.1"
+        }
+      ],
+      "parametres": {
+        "conclu_le": "2009-04-03",
+        "lignes": [
+          {
+            "categories": [
+              "employe",
+              "technicien",
+              "agent_maitrise",
+              "ouvrier"
+            ],
+            "duree": 2,
+            "unite": "mois",
+            "renouvellement": 0
+          },
+          {
+            "categories": [
+              "cadre"
+            ],
+            "duree": 4,
+            "unite": "mois",
+            "renouvellement": 0
+          }
+        ]
+      },
+      "notes": [
+        "CDI uniquement ; CDD : durées légales. Pas de renouvellement prévu.",
+        "Date de conclusion estimée (avenant 2009-01 du 3 avril 2009)."
+      ]
+    },
+    {
+      "id": "preavis",
+      "theme": "preavis",
+      "effet": {
+        "debut": "2020-11-01",
+        "condition": "Convention non étendue : ne s'applique qu'aux établissements adhérents de la FEHAP (ou qui l'appliquent volontairement). Article dans sa version en vigueur."
+      },
+      "champ": {
+        "adherents": [
+          "FEHAP"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-18",
+      "source": [
+        {
+          "texte": "KALITEXT000029787837",
+          "titre_texte": "Convention collective nationale des établissements privés d'hospitalisation, de soins, de cure et de garde à but non lucratif du 31 octobre 1951",
+          "article": "KALIARTI000049216376",
+          "num": "15.02.2.1"
+        },
+        {
+          "texte": "KALITEXT000029787837",
+          "titre_texte": "Convention collective nationale des établissements privés d'hospitalisation, de soins, de cure et de garde à but non lucratif du 31 octobre 1951",
+          "article": "KALIARTI000029952847",
+          "num": "15.02.2.2"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "motif": "demission",
+            "categories": [
+              "employe",
+              "technicien",
+              "agent_maitrise",
+              "ouvrier"
+            ],
+            "duree": 1,
+            "unite": "mois"
+          },
+          {
+            "motif": "demission",
+            "categories": [
+              "cadre"
+            ],
+            "duree": 2,
+            "unite": "mois"
+          },
+          {
+            "motif": "demission",
+            "categories": [
+              "cadre"
+            ],
+            "anciennete_min_annees": 2,
+            "duree": 3,
+            "unite": "mois",
+            "condition": "Directeurs, médecins, pharmaciens, biologistes et cadres de coefficient ≥ 715"
+          },
+          {
+            "motif": "licenciement",
+            "categories": [
+              "employe",
+              "technicien",
+              "agent_maitrise",
+              "ouvrier"
+            ],
+            "duree": 1,
+            "unite": "mois"
+          },
+          {
+            "motif": "licenciement",
+            "categories": [
+              "employe",
+              "technicien",
+              "agent_maitrise",
+              "ouvrier"
+            ],
+            "anciennete_min_annees": 2,
+            "duree": 2,
+            "unite": "mois"
+          },
+          {
+            "motif": "licenciement",
+            "categories": [
+              "cadre"
+            ],
+            "duree": 4,
+            "unite": "mois"
+          },
+          {
+            "motif": "licenciement",
+            "categories": [
+              "cadre"
+            ],
+            "anciennete_min_annees": 2,
+            "duree": 6,
+            "unite": "mois",
+            "condition": "Directeurs, médecins, pharmaciens, biologistes et cadres de coefficient ≥ 715"
+          }
+        ]
+      },
+      "notes": [
+        "Recherche d'emploi : non-cadres 2 h par jour ou 1 journée par semaine ; cadres 50 h par mois ; rémunérées en cas de licenciement seulement."
+      ]
+    },
+    {
+      "id": "maladie",
+      "theme": "maladie",
+      "effet": {
+        "debut": "2020-11-01",
+        "condition": "Convention non étendue : ne s'applique qu'aux établissements adhérents de la FEHAP (ou qui l'appliquent volontairement). Article dans sa version en vigueur."
+      },
+      "champ": {
+        "adherents": [
+          "FEHAP"
+        ],
+        "categories": [
+          "employe",
+          "technicien",
+          "agent_maitrise",
+          "ouvrier"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-18",
+      "source": [
+        {
+          "texte": "KALITEXT000029787837",
+          "titre_texte": "Convention collective nationale des établissements privés d'hospitalisation, de soins, de cure et de garde à but non lucratif du 31 octobre 1951",
+          "article": "KALIARTI000029952811",
+          "num": "13.01.2.1"
+        },
+        {
+          "texte": "KALITEXT000029787837",
+          "titre_texte": "Convention collective nationale des établissements privés d'hospitalisation, de soins, de cure et de garde à but non lucratif du 31 octobre 1951",
+          "article": "KALIARTI000049216369",
+          "num": "13.01.2.2"
+        },
+        {
+          "texte": "KALITEXT000029787837",
+          "titre_texte": "Convention collective nationale des établissements privés d'hospitalisation, de soins, de cure et de garde à but non lucratif du 31 octobre 1951",
+          "article": "KALIARTI000049216364",
+          "num": "13.01.2.4"
+        }
+      ],
+      "parametres": {
+        "origine": "non_professionnelle",
+        "carence_jours": 3,
+        "anciennete_min_mois": 12,
+        "periode_reference_mois": 12,
+        "deduction_ij": "brutes",
+        "assiette": "net",
+        "plafond_net": true,
+        "salaire_reference": "salaire net entier (hors prime décentralisée)",
+        "decompte": "période quelconque de 12 mois consécutifs",
+        "paliers": [
+          {
+            "anciennete_min_annees": 1,
+            "periodes": [
+              {
+                "jours": 180,
+                "taux": 100
+              }
+            ]
+          }
+        ]
+      },
+      "notes": [
+        "12 mois de travail effectif. Carence de 3 jours (heures non effectuées déduites), supprimée en cas d'hospitalisation.",
+        "Fin : droits IJ épuisés ou plus de 180 jours d'absence sur 12 mois ; droits rouverts après 6 mois de reprise."
+      ]
+    },
+    {
+      "id": "maladie.cadres",
+      "theme": "maladie",
+      "effet": {
+        "debut": "2020-11-01",
+        "condition": "Convention non étendue : ne s'applique qu'aux établissements adhérents de la FEHAP (ou qui l'appliquent volontairement). Article dans sa version en vigueur."
+      },
+      "champ": {
+        "adherents": [
+          "FEHAP"
+        ],
+        "categories": [
+          "cadre"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-18",
+      "source": [
+        {
+          "texte": "KALITEXT000029787837",
+          "titre_texte": "Convention collective nationale des établissements privés d'hospitalisation, de soins, de cure et de garde à but non lucratif du 31 octobre 1951",
+          "article": "KALIARTI000049216364",
+          "num": "13.01.2.4"
+        },
+        {
+          "texte": "KALITEXT000029787837",
+          "titre_texte": "Convention collective nationale des établissements privés d'hospitalisation, de soins, de cure et de garde à but non lucratif du 31 octobre 1951",
+          "article": "KALIARTI000049216369",
+          "num": "13.01.2.2"
+        }
+      ],
+      "parametres": {
+        "origine": "non_professionnelle",
+        "carence_jours": 3,
+        "anciennete_min_mois": 12,
+        "deduction_ij": "brutes",
+        "assiette": "net",
+        "plafond_net": true,
+        "salaire_reference": "salaire net entier (hors prime décentralisée)",
+        "decompte": "12 mois consécutifs d'absence",
+        "paliers": [
+          {
+            "anciennete_min_annees": 1,
+            "periodes": [
+              {
+                "jours": 180,
+                "taux": 100
+              },
+              {
+                "jours": 180,
+                "taux": 50
+              }
+            ]
+          }
+        ]
+      },
+      "notes": [
+        "Net entier pendant 6 mois puis demi-salaire 6 mois ; droits rouverts après 12 mois de reprise."
+      ]
+    },
+    {
+      "id": "maladie.at",
+      "theme": "maladie",
+      "effet": {
+        "debut": "2014-06-01",
+        "condition": "Convention non étendue : ne s'applique qu'aux établissements adhérents de la FEHAP (ou qui l'appliquent volontairement). Article dans sa version en vigueur."
+      },
+      "champ": {
+        "adherents": [
+          "FEHAP"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-18",
+      "source": [
+        {
+          "texte": "KALITEXT000029787837",
+          "titre_texte": "Convention collective nationale des établissements privés d'hospitalisation, de soins, de cure et de garde à but non lucratif du 31 octobre 1951",
+          "article": "KALIARTI000029952770",
+          "num": "14.01.4"
+        },
+        {
+          "texte": "KALITEXT000029787837",
+          "titre_texte": "Convention collective nationale des établissements privés d'hospitalisation, de soins, de cure et de garde à but non lucratif du 31 octobre 1951",
+          "article": "KALIARTI000029952775",
+          "num": "14.01.2"
+        }
+      ],
+      "parametres": {
+        "origine": "professionnelle",
+        "carence_jours": 0,
+        "anciennete_min_mois": 0,
+        "deduction_ij": "brutes",
+        "assiette": "net",
+        "plafond_net": true,
+        "salaire_reference": "salaire net entier (hors prime décentralisée)",
+        "paliers": [
+          {
+            "anciennete_min_annees": 0,
+            "periodes": [
+              {
+                "jours": 1095,
+                "taux": 100
+              }
+            ]
+          }
+        ]
+      },
+      "notes": [
+        "Dès le 1er jour et tant que la sécurité sociale verse les IJ (durée codée 3 ans pour le calcul)."
+      ]
+    },
+    {
+      "id": "majorations",
+      "theme": "majorations",
+      "effet": {
+        "debut": "2016-01-01",
+        "debut_estime": true,
+        "condition": "Convention non étendue : ne s'applique qu'aux établissements adhérents de la FEHAP (ou qui l'appliquent volontairement). Article dans sa version en vigueur."
+      },
+      "champ": {
+        "adherents": [
+          "FEHAP"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-18",
+      "source": [
+        {
+          "texte": "KALITEXT000029787837",
+          "titre_texte": "Convention collective nationale des établissements privés d'hospitalisation, de soins, de cure et de garde à but non lucratif du 31 octobre 1951",
+          "article": "KALIARTI000034257637",
+          "num": "05.06.2"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "heures_supplementaires",
+            "libelle": "Cycle de 2 semaines : 71e à 86e heure",
+            "taux": 25,
+            "unite": "pourcent"
+          },
+          {
+            "type": "heures_supplementaires",
+            "libelle": "Cycle de 2 semaines : au-delà de la 86e heure",
+            "taux": 50,
+            "unite": "pourcent"
+          }
+        ]
+      },
+      "notes": [
+        "Hors cycle de 2 semaines : majorations légales.",
+        "Nuit, dimanche et fériés : indemnités en points (thème Primes)."
+      ]
+    },
+    {
+      "id": "primes",
+      "theme": "primes",
+      "effet": {
+        "debut": "2020-11-01",
+        "condition": "Convention non étendue : ne s'applique qu'aux établissements adhérents de la FEHAP (ou qui l'appliquent volontairement). Article dans sa version en vigueur."
+      },
+      "champ": {
+        "adherents": [
+          "FEHAP"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-18",
+      "source": [
+        {
+          "texte": "KALITEXT000005652668",
+          "titre_texte": "Annexe III : Indemnités et primes - Avantages en nature",
+          "article": "KALIARTI000049229585",
+          "num": "A3.1.2"
+        },
+        {
+          "texte": "KALITEXT000005652668",
+          "titre_texte": "Annexe III : Indemnités et primes - Avantages en nature",
+          "article": "KALIARTI000029953007",
+          "num": "A3.2.1"
+        },
+        {
+          "texte": "KALITEXT000005652668",
+          "titre_texte": "Annexe III : Indemnités et primes - Avantages en nature",
+          "article": "KALIARTI000029953005",
+          "num": "A3.2.2"
+        },
+        {
+          "texte": "KALITEXT000005652668",
+          "titre_texte": "Annexe III : Indemnités et primes - Avantages en nature",
+          "article": "KALIARTI000049229634",
+          "num": "A3.3"
+        },
+        {
+          "texte": "KALITEXT000005652668",
+          "titre_texte": "Annexe III : Indemnités et primes - Avantages en nature",
+          "article": "KALIARTI000029952999",
+          "num": "A3.4.2"
+        },
+        {
+          "texte": "KALITEXT000005652668",
+          "titre_texte": "Annexe III : Indemnités et primes - Avantages en nature",
+          "article": "KALIARTI000049229658",
+          "num": "A3.4.3"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "annuelle",
+            "libelle": "Prime décentralisée : 5 % de la masse salariale brute (3 % dans les établissements pour handicapés avec congés trimestriels)",
+            "taux": 5,
+            "assiette": "Masse des salaires bruts, répartie selon le protocole de l'établissement",
+            "periodicite": "annuelle"
+          },
+          {
+            "type": "autre",
+            "libelle": "Indemnité de nuit : 1,03 point par nuit (service entre 21 h et 6 h, 5 h au moins)",
+            "periodicite": "par_evenement"
+          },
+          {
+            "type": "autre",
+            "libelle": "Nuit entière travaillée : 1,68 point par nuit en plus",
+            "periodicite": "par_evenement"
+          },
+          {
+            "type": "autre",
+            "libelle": "Dimanche et fériés travaillés : 1,54 point par heure (indemnité de sujétion spéciale)",
+            "periodicite": "par_evenement"
+          },
+          {
+            "type": "autre",
+            "libelle": "Prime d'internat (établissements pour handicapés : 5 % ; autres : 3 %)",
+            "taux": 5,
+            "assiette": "Salaire de base + ancienneté + primes fonctionnelles",
+            "periodicite": "mensuelle",
+            "versement": "3 contraintes dans le mois (nuit, dimanche/férié, travail après 20 h)"
+          },
+          {
+            "type": "autre",
+            "libelle": "Prime pour contraintes conventionnelles particulières",
+            "taux": 5,
+            "assiette": "Salaire de base + ancienneté + primes fonctionnelles",
+            "periodicite": "mensuelle",
+            "versement": "4 contraintes dans le mois (coupures, séquences < 3 h, amplitude > 11 h, repos < 12 h)"
+          }
+        ]
+      },
+      "notes": [
+        "Les montants en points supposent la valeur du point CCN 51, non publiée dans KALI.",
+        "Prime décentralisée : abattue pour certaines absences (A3.1.3), pas pour AT/MP, congés payés, maternité, congés familiaux."
+      ]
+    },
+    {
+      "id": "conges",
+      "theme": "conges",
+      "effet": {
+        "debut": "2014-06-01",
+        "condition": "Convention non étendue : ne s'applique qu'aux établissements adhérents de la FEHAP (ou qui l'appliquent volontairement). Article dans sa version en vigueur."
+      },
+      "champ": {
+        "adherents": [
+          "FEHAP"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-18",
+      "source": [
+        {
+          "texte": "KALITEXT000029787837",
+          "titre_texte": "Convention collective nationale des établissements privés d'hospitalisation, de soins, de cure et de garde à but non lucratif du 31 octobre 1951",
+          "article": "KALIARTI000029952751",
+          "num": "09.05.1"
+        },
+        {
+          "texte": "KALITEXT000029787837",
+          "titre_texte": "Convention collective nationale des établissements privés d'hospitalisation, de soins, de cure et de garde à but non lucratif du 31 octobre 1951",
+          "article": "KALIARTI000029952753",
+          "num": "09.05.2"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "autre",
+            "libelle": "Congés trimestriels (établissements pour handicapés, prime décentralisée à 3 %) : personnels éducatifs",
+            "jours": 18,
+            "unite": "ouvrables",
+            "condition": "6 jours ouvrables consécutifs par trimestre hors congé annuel, au prorata du travail effectif"
+          },
+          {
+            "type": "autre",
+            "libelle": "Congés trimestriels : autres personnels",
+            "jours": 9,
+            "unite": "ouvrables",
+            "condition": "3 jours ouvrables consécutifs par trimestre hors congé annuel"
+          }
+        ]
+      }
+    },
+    {
+      "id": "absences",
+      "theme": "absences",
+      "effet": {
+        "debut": "2020-11-01",
+        "condition": "Convention non étendue : ne s'applique qu'aux établissements adhérents de la FEHAP (ou qui l'appliquent volontairement). Article dans sa version en vigueur."
+      },
+      "champ": {
+        "adherents": [
+          "FEHAP"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-18",
+      "source": [
+        {
+          "texte": "KALITEXT000029787837",
+          "titre_texte": "Convention collective nationale des établissements privés d'hospitalisation, de soins, de cure et de garde à but non lucratif du 31 octobre 1951",
+          "article": "KALIARTI000049216350",
+          "num": "11.03"
+        },
+        {
+          "texte": "KALITEXT000029787837",
+          "titre_texte": "Convention collective nationale des établissements privés d'hospitalisation, de soins, de cure et de garde à but non lucratif du 31 octobre 1951",
+          "article": "KALIARTI000021959351",
+          "num": "11.02"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "evenement": "deces_conjoint",
+            "libelle": "Décès du conjoint",
+            "jours": 5,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_enfant",
+            "libelle": "Décès d'un enfant (ou de celui du conjoint)",
+            "jours": 5,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_parent",
+            "libelle": "Décès du père ou de la mère",
+            "jours": 3,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_grand_parent",
+            "libelle": "Décès d'un autre ascendant",
+            "jours": 2,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_petit_enfant",
+            "libelle": "Décès d'un autre descendant",
+            "jours": 2,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_frere_soeur",
+            "libelle": "Décès d'un frère ou d'une sœur",
+            "jours": 3,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_autre",
+            "libelle": "Décès d'un gendre ou d'une bru",
+            "jours": 2,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_beau_parent",
+            "libelle": "Décès du beau-père ou de la belle-mère",
+            "jours": 3,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "mariage_enfant",
+            "libelle": "Mariage d'un enfant",
+            "jours": 2,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "autre",
+            "libelle": "Mariage d'un frère ou d'une sœur",
+            "jours": 1,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "mariage_pacs",
+            "libelle": "Mariage du salarié",
+            "jours": 5,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "adoption",
+            "libelle": "Arrivée d'un enfant adopté",
+            "jours": 3,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "handicap_enfant",
+            "libelle": "Annonce du handicap d'un enfant",
+            "jours": 2,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "naissance",
+            "libelle": "Naissance",
+            "jours": 3,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "enfant_malade",
+            "libelle": "Enfant malade de moins de 13 ans (20 ans si handicapé)",
+            "jours": 4,
+            "unite": "ouvrables",
+            "condition": "Par enfant et par année civile, rémunéré"
+          }
+        ]
+      },
+      "notes": [
+        "Unité non précisée (jours) : ouvrables retenus. +1 ou 2 jours si cérémonie à plus de 300 ou 600 km.",
+        "Durées légales plus favorables (L3142-4, ex. décès d'un enfant) : elles s'appliquent."
+      ]
+    },
+    {
+      "id": "feries",
+      "theme": "feries",
+      "effet": {
+        "debut": "2012-09-04",
+        "condition": "Convention non étendue : ne s'applique qu'aux établissements adhérents de la FEHAP (ou qui l'appliquent volontairement). Article dans sa version en vigueur."
+      },
+      "champ": {
+        "adherents": [
+          "FEHAP"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-18",
+      "source": [
+        {
+          "texte": "KALITEXT000029787837",
+          "titre_texte": "Convention collective nationale des établissements privés d'hospitalisation, de soins, de cure et de garde à but non lucratif du 31 octobre 1951",
+          "article": "KALIARTI000034258082",
+          "num": "11.01.3"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "maintien_salaire",
+            "libelle": "Fériés chômés sans réduction de salaire",
+            "valeur": "Chaque fois que le service le permet"
+          },
+          {
+            "type": "travaille",
+            "libelle": "Férié travaillé",
+            "valeur": "1 jour de repos compensateur (au moins 1/5 de la durée hebdomadaire) ou indemnité compensatrice, en plus de l'indemnité de 1,54 point par heure"
+          }
+        ]
+      }
+    },
+    {
+      "id": "avantages",
+      "theme": "avantages",
+      "effet": {
+        "debut": "2014-06-01",
+        "condition": "Convention non étendue : ne s'applique qu'aux établissements adhérents de la FEHAP (ou qui l'appliquent volontairement). Article dans sa version en vigueur."
+      },
+      "champ": {
+        "adherents": [
+          "FEHAP"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-18",
+      "source": [
+        {
+          "texte": "KALITEXT000005652668",
+          "titre_texte": "Annexe III : Indemnités et primes - Avantages en nature",
+          "article": "KALIARTI000049229716",
+          "num": "A3.6.1"
+        },
+        {
+          "texte": "KALITEXT000005652668",
+          "titre_texte": "Annexe III : Indemnités et primes - Avantages en nature",
+          "article": "KALIARTI000029952983",
+          "num": "A3.6.2"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "repas",
+            "libelle": "Repas gratuits (cuisiniers : 2 par jour ; personnels de cuisine présents aux heures de repas ; éducateurs prenant leur repas avec les enfants)"
+          },
+          {
+            "type": "logement",
+            "libelle": "Concierge logé, chauffé, éclairé ; enseignants spécialisés logés ou indemnité de 30 points"
+          }
+        ]
+      }
+    },
+    {
+      "id": "temps",
+      "theme": "temps_travail",
+      "effet": {
+        "debut": "2014-06-01",
+        "condition": "Convention non étendue : ne s'applique qu'aux établissements adhérents de la FEHAP (ou qui l'appliquent volontairement). Article dans sa version en vigueur."
+      },
+      "champ": {
+        "adherents": [
+          "FEHAP"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-18",
+      "source": [
+        {
+          "texte": "KALITEXT000029787837",
+          "titre_texte": "Convention collective nationale des établissements privés d'hospitalisation, de soins, de cure et de garde à but non lucratif du 31 octobre 1951",
+          "article": "KALIARTI000029952615",
+          "num": "05.07.2.3"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "astreinte",
+            "libelle": "Astreinte à domicile de jour",
+            "valeur": "1 heure d'astreinte = 15 minutes de travail au tarif normal"
+          },
+          {
+            "type": "astreinte",
+            "libelle": "Astreinte de nuit, dimanche ou férié",
+            "valeur": "1 heure d'astreinte = 20 minutes de travail au tarif normal"
+          },
+          {
+            "type": "autre",
+            "libelle": "Limite des astreintes",
+            "valeur": "10 nuits par mois au plus (art. 05.07.2.2)"
+          }
+        ]
+      }
+    },
+    {
+      "id": "nuit",
+      "theme": "nuit",
+      "effet": {
+        "debut": "2020-11-01",
+        "condition": "Convention non étendue : ne s'applique qu'aux établissements adhérents de la FEHAP (ou qui l'appliquent volontairement). Article dans sa version en vigueur."
+      },
+      "champ": {
+        "adherents": [
+          "FEHAP"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-18",
+      "source": [
+        {
+          "texte": "KALITEXT000029787837",
+          "titre_texte": "Convention collective nationale des établissements privés d'hospitalisation, de soins, de cure et de garde à but non lucratif du 31 octobre 1951",
+          "article": "KALIARTI000049216285",
+          "num": "05.04.2"
+        },
+        {
+          "texte": "KALITEXT000005652668",
+          "titre_texte": "Annexe III : Indemnités et primes - Avantages en nature",
+          "article": "KALIARTI000029953007",
+          "num": "A3.2.1"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "plage",
+            "libelle": "Plage de l'indemnité de nuit",
+            "valeur": "21 h - 6 h, 5 heures au moins"
+          },
+          {
+            "type": "autre",
+            "libelle": "Contreparties",
+            "valeur": "Accord de branche sanitaire, social et médico-social non lucratif sur le travail de nuit (BASS) ou accord d'entreprise"
+          }
+        ]
+      }
+    },
+    {
+      "id": "contrats",
+      "theme": "contrats_particuliers",
+      "effet": {
+        "debut": "2014-06-01",
+        "condition": "Convention non étendue : ne s'applique qu'aux établissements adhérents de la FEHAP (ou qui l'appliquent volontairement). Article dans sa version en vigueur."
+      },
+      "champ": {
+        "adherents": [
+          "FEHAP"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-18",
+      "source": [
+        {
+          "texte": "KALITEXT000029787837",
+          "titre_texte": "Convention collective nationale des établissements privés d'hospitalisation, de soins, de cure et de garde à but non lucratif du 31 octobre 1951",
+          "article": "KALIARTI000029952739",
+          "num": "08.01.3"
+        },
+        {
+          "texte": "KALITEXT000029787837",
+          "titre_texte": "Convention collective nationale des établissements privés d'hospitalisation, de soins, de cure et de garde à but non lucratif du 31 octobre 1951",
+          "article": "KALIARTI000021959019",
+          "num": "04.06.1"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "autre",
+            "libelle": "Jeunes de 16 à 18 ans : abattement de 10 % au plus, supprimé après 6 mois de service",
+            "article": "08.01.3"
+          },
+          {
+            "type": "autre",
+            "libelle": "CDD puis CDI : services antérieurs déduits de la période d'essai",
+            "article": "04.06.1"
+          }
+        ]
+      },
+      "notes": [
+        "Apprentissage et professionnalisation : barèmes légaux."
+      ]
+    }
+  ],
+  "notes": [
+    "Convention non étendue : toutes les règles visent les adhérents de la FEHAP.",
+    "Classification par regroupements de métiers et coefficients (annexe I) non détaillée : la valeur du point n'est pas dans KALI."
+  ]
+}

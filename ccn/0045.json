@@ -1,0 +1,1591 @@
+{
+  "idcc": "0045",
+  "titre": "Convention collective nationale du caoutchouc du 6 mars 1953",
+  "titre_court": "Caoutchouc",
+  "mots_cles": [
+    "caoutchouc",
+    "pneumatique",
+    "élastomère",
+    "joint",
+    "SNCP",
+    "Michelin",
+    "Hutchinson"
+  ],
+  "kali": {
+    "cont": "KALICONT000005635597",
+    "kali_data": "3.540.0"
+  },
+  "classifications": [
+    {
+      "id": "ouvriers",
+      "libelle": "Ouvriers (accord du 20 avril 1984)",
+      "niveaux": [
+        {
+          "id": "O11",
+          "libelle": "Ouvrier échelon 11 (coef. 130)",
+          "categorie": "ouvrier",
+          "position": "I",
+          "coefficient": 130,
+          "alias_dsn": [
+            "\\b(coef\\w*\\.?\\s*)?130\\b",
+            "\\b[ée]ch\\w*\\.?\\s*11\\b"
+          ]
+        },
+        {
+          "id": "O12",
+          "libelle": "Ouvrier échelon 12 (coef. 140)",
+          "categorie": "ouvrier",
+          "position": "I",
+          "coefficient": 140,
+          "alias_dsn": [
+            "\\b(coef\\w*\\.?\\s*)?140\\b",
+            "\\b[ée]ch\\w*\\.?\\s*12\\b"
+          ]
+        },
+        {
+          "id": "O13",
+          "libelle": "Ouvrier échelon 13 (coef. 150)",
+          "categorie": "ouvrier",
+          "position": "I",
+          "coefficient": 150,
+          "alias_dsn": [
+            "\\b(coef\\w*\\.?\\s*)?150\\b",
+            "\\b[ée]ch\\w*\\.?\\s*13\\b"
+          ]
+        },
+        {
+          "id": "O21",
+          "libelle": "Ouvrier échelon 21 (coef. 160)",
+          "categorie": "ouvrier",
+          "position": "II",
+          "coefficient": 160,
+          "alias_dsn": [
+            "\\b(coef\\w*\\.?\\s*)?160\\b",
+            "\\b[ée]ch\\w*\\.?\\s*21\\b"
+          ]
+        },
+        {
+          "id": "O22",
+          "libelle": "Ouvrier échelon 22 (coef. 170)",
+          "categorie": "ouvrier",
+          "position": "II",
+          "coefficient": 170,
+          "alias_dsn": [
+            "\\b(coef\\w*\\.?\\s*)?170\\b",
+            "\\b[ée]ch\\w*\\.?\\s*22\\b"
+          ]
+        },
+        {
+          "id": "O23",
+          "libelle": "Ouvrier échelon 23 (coef. 180)",
+          "categorie": "ouvrier",
+          "position": "II",
+          "coefficient": 180,
+          "alias_dsn": [
+            "\\b(coef\\w*\\.?\\s*)?180\\b",
+            "\\b[ée]ch\\w*\\.?\\s*23\\b"
+          ]
+        },
+        {
+          "id": "O24",
+          "libelle": "Ouvrier échelon 24 (coef. 190)",
+          "categorie": "ouvrier",
+          "position": "II",
+          "coefficient": 190,
+          "alias_dsn": [
+            "\\b(coef\\w*\\.?\\s*)?190\\b",
+            "\\b[ée]ch\\w*\\.?\\s*24\\b"
+          ]
+        },
+        {
+          "id": "O31",
+          "libelle": "Ouvrier échelon 31 (coef. 215)",
+          "categorie": "ouvrier",
+          "position": "III",
+          "coefficient": 215,
+          "alias_dsn": [
+            "\\b(coef\\w*\\.?\\s*)?215\\b",
+            "\\b[ée]ch\\w*\\.?\\s*31\\b"
+          ]
+        },
+        {
+          "id": "O33",
+          "libelle": "Ouvrier échelon 33 (coef. 240)",
+          "categorie": "ouvrier",
+          "position": "III",
+          "coefficient": 240,
+          "alias_dsn": [
+            "\\b(coef\\w*\\.?\\s*)?240\\b",
+            "\\b[ée]ch\\w*\\.?\\s*33\\b"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "collaborateurs",
+      "libelle": "Collaborateurs : employés, techniciens, agents de maîtrise (niveaux I à V)",
+      "niveaux": [
+        {
+          "id": "C11",
+          "libelle": "Collaborateur échelon 11 (coef. 130)",
+          "categorie": "employe",
+          "position": "I",
+          "coefficient": 130,
+          "alias_dsn": [
+            "\\b(coef\\w*\\.?\\s*)?130\\b",
+            "\\b[ée]ch\\w*\\.?\\s*11\\b"
+          ]
+        },
+        {
+          "id": "C12",
+          "libelle": "Collaborateur échelon 12 (coef. 140)",
+          "categorie": "employe",
+          "position": "I",
+          "coefficient": 140,
+          "alias_dsn": [
+            "\\b(coef\\w*\\.?\\s*)?140\\b",
+            "\\b[ée]ch\\w*\\.?\\s*12\\b"
+          ]
+        },
+        {
+          "id": "C13",
+          "libelle": "Collaborateur échelon 13 (coef. 150)",
+          "categorie": "employe",
+          "position": "I",
+          "coefficient": 150,
+          "alias_dsn": [
+            "\\b(coef\\w*\\.?\\s*)?150\\b",
+            "\\b[ée]ch\\w*\\.?\\s*13\\b"
+          ]
+        },
+        {
+          "id": "C21",
+          "libelle": "Collaborateur échelon 21 (coef. 160)",
+          "categorie": "employe",
+          "position": "II",
+          "coefficient": 160,
+          "alias_dsn": [
+            "\\b(coef\\w*\\.?\\s*)?160\\b",
+            "\\b[ée]ch\\w*\\.?\\s*21\\b"
+          ]
+        },
+        {
+          "id": "C22",
+          "libelle": "Collaborateur échelon 22 (coef. 170)",
+          "categorie": "employe",
+          "position": "II",
+          "coefficient": 170,
+          "alias_dsn": [
+            "\\b(coef\\w*\\.?\\s*)?170\\b",
+            "\\b[ée]ch\\w*\\.?\\s*22\\b"
+          ]
+        },
+        {
+          "id": "C23",
+          "libelle": "Collaborateur échelon 23 (coef. 180)",
+          "categorie": "employe",
+          "position": "II",
+          "coefficient": 180,
+          "alias_dsn": [
+            "\\b(coef\\w*\\.?\\s*)?180\\b",
+            "\\b[ée]ch\\w*\\.?\\s*23\\b"
+          ]
+        },
+        {
+          "id": "C24",
+          "libelle": "Collaborateur échelon 24 (coef. 190)",
+          "categorie": "employe",
+          "position": "II",
+          "coefficient": 190,
+          "alias_dsn": [
+            "\\b(coef\\w*\\.?\\s*)?190\\b",
+            "\\b[ée]ch\\w*\\.?\\s*24\\b"
+          ]
+        },
+        {
+          "id": "C31",
+          "libelle": "Collaborateur échelon 31 (coef. 215)",
+          "categorie": "etam",
+          "position": "III",
+          "coefficient": 215,
+          "alias_dsn": [
+            "\\b(coef\\w*\\.?\\s*)?215\\b",
+            "\\b[ée]ch\\w*\\.?\\s*31\\b"
+          ]
+        },
+        {
+          "id": "C32",
+          "libelle": "Collaborateur échelon 32 (coef. 225)",
+          "categorie": "etam",
+          "position": "III",
+          "coefficient": 225,
+          "alias_dsn": [
+            "\\b(coef\\w*\\.?\\s*)?225\\b",
+            "\\b[ée]ch\\w*\\.?\\s*32\\b"
+          ]
+        },
+        {
+          "id": "C33",
+          "libelle": "Collaborateur échelon 33 (coef. 240)",
+          "categorie": "etam",
+          "position": "III",
+          "coefficient": 240,
+          "alias_dsn": [
+            "\\b(coef\\w*\\.?\\s*)?240\\b",
+            "\\b[ée]ch\\w*\\.?\\s*33\\b"
+          ]
+        },
+        {
+          "id": "C41",
+          "libelle": "Collaborateur échelon 41 (coef. 255)",
+          "categorie": "etam",
+          "position": "IV",
+          "coefficient": 255,
+          "alias_dsn": [
+            "\\b(coef\\w*\\.?\\s*)?255\\b",
+            "\\b[ée]ch\\w*\\.?\\s*41\\b"
+          ]
+        },
+        {
+          "id": "C42",
+          "libelle": "Collaborateur échelon 42 (coef. 270)",
+          "categorie": "etam",
+          "position": "IV",
+          "coefficient": 270,
+          "alias_dsn": [
+            "\\b(coef\\w*\\.?\\s*)?270\\b",
+            "\\b[ée]ch\\w*\\.?\\s*42\\b"
+          ]
+        },
+        {
+          "id": "C43",
+          "libelle": "Collaborateur échelon 43 (coef. 285)",
+          "categorie": "etam",
+          "position": "IV",
+          "coefficient": 285,
+          "alias_dsn": [
+            "\\b(coef\\w*\\.?\\s*)?285\\b",
+            "\\b[ée]ch\\w*\\.?\\s*43\\b"
+          ]
+        },
+        {
+          "id": "C51",
+          "libelle": "Collaborateur échelon 51 (coef. 305)",
+          "categorie": "etam",
+          "position": "V",
+          "coefficient": 305,
+          "alias_dsn": [
+            "\\b(coef\\w*\\.?\\s*)?305\\b",
+            "\\b[ée]ch\\w*\\.?\\s*51\\b"
+          ]
+        },
+        {
+          "id": "C52",
+          "libelle": "Collaborateur échelon 52 (coef. 335)",
+          "categorie": "etam",
+          "position": "V",
+          "coefficient": 335,
+          "alias_dsn": [
+            "\\b(coef\\w*\\.?\\s*)?335\\b",
+            "\\b[ée]ch\\w*\\.?\\s*52\\b"
+          ]
+        },
+        {
+          "id": "C53",
+          "libelle": "Collaborateur échelon 53 (coef. 370)",
+          "categorie": "etam",
+          "position": "V",
+          "coefficient": 370,
+          "alias_dsn": [
+            "\\b(coef\\w*\\.?\\s*)?370\\b",
+            "\\b[ée]ch\\w*\\.?\\s*53\\b"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cadres",
+      "libelle": "Ingénieurs et cadres (niveaux V à VII)",
+      "niveaux": [
+        {
+          "id": "I51",
+          "libelle": "Ingénieur/cadre échelon 51 (coef. 305)",
+          "categorie": "cadre",
+          "position": "V",
+          "coefficient": 305,
+          "alias_dsn": [
+            "\\b(coef\\w*\\.?\\s*)?305\\b",
+            "\\b[ée]ch\\w*\\.?\\s*51\\b"
+          ]
+        },
+        {
+          "id": "I52",
+          "libelle": "Ingénieur/cadre échelon 52 (coef. 335)",
+          "categorie": "cadre",
+          "position": "V",
+          "coefficient": 335,
+          "alias_dsn": [
+            "\\b(coef\\w*\\.?\\s*)?335\\b",
+            "\\b[ée]ch\\w*\\.?\\s*52\\b"
+          ]
+        },
+        {
+          "id": "I53",
+          "libelle": "Ingénieur/cadre échelon 53 (coef. 370)",
+          "categorie": "cadre",
+          "position": "V",
+          "coefficient": 370,
+          "alias_dsn": [
+            "\\b(coef\\w*\\.?\\s*)?370\\b",
+            "\\b[ée]ch\\w*\\.?\\s*53\\b"
+          ]
+        },
+        {
+          "id": "I61",
+          "libelle": "Ingénieur/cadre échelon 61 (coef. 420)",
+          "categorie": "cadre",
+          "position": "VI",
+          "coefficient": 420,
+          "alias_dsn": [
+            "\\b(coef\\w*\\.?\\s*)?420\\b",
+            "\\b[ée]ch\\w*\\.?\\s*61\\b"
+          ]
+        },
+        {
+          "id": "I62",
+          "libelle": "Ingénieur/cadre échelon 62 (coef. 480)",
+          "categorie": "cadre",
+          "position": "VI",
+          "coefficient": 480,
+          "alias_dsn": [
+            "\\b(coef\\w*\\.?\\s*)?480\\b",
+            "\\b[ée]ch\\w*\\.?\\s*62\\b"
+          ]
+        },
+        {
+          "id": "I63",
+          "libelle": "Ingénieur/cadre échelon 63 (coef. 560)",
+          "categorie": "cadre",
+          "position": "VI",
+          "coefficient": 560,
+          "alias_dsn": [
+            "\\b(coef\\w*\\.?\\s*)?560\\b",
+            "\\b[ée]ch\\w*\\.?\\s*63\\b"
+          ]
+        },
+        {
+          "id": "I71",
+          "libelle": "Ingénieur/cadre échelon 71 (coef. 660)",
+          "categorie": "cadre",
+          "position": "VII",
+          "coefficient": 660,
+          "alias_dsn": [
+            "\\b(coef\\w*\\.?\\s*)?660\\b",
+            "\\b[ée]ch\\w*\\.?\\s*71\\b"
+          ]
+        },
+        {
+          "id": "I72",
+          "libelle": "Ingénieur/cadre échelon 72 (coef. 770)",
+          "categorie": "cadre",
+          "position": "VII",
+          "coefficient": 770,
+          "alias_dsn": [
+            "\\b(coef\\w*\\.?\\s*)?770\\b",
+            "\\b[ée]ch\\w*\\.?\\s*72\\b"
+          ]
+        },
+        {
+          "id": "I73",
+          "libelle": "Ingénieur/cadre échelon 73 (coef. 880)",
+          "categorie": "cadre",
+          "position": "VII",
+          "coefficient": 880,
+          "alias_dsn": [
+            "\\b(coef\\w*\\.?\\s*)?880\\b",
+            "\\b[ée]ch\\w*\\.?\\s*73\\b"
+          ]
+        }
+      ]
+    }
+  ],
+  "regles": [
+    {
+      "id": "minima.2025",
+      "theme": "minima",
+      "effet": {
+        "debut": "2025-05-01",
+        "condition": "Accord du 29 janvier 2025 étendu par arrêté du 9 avril 2025 (JO du 26 avril 2025) : toutes les entreprises le 1er mai 2025."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-18",
+      "source": [
+        {
+          "texte": "KALITEXT000051493574",
+          "titre_texte": "Accord du 29 janvier 2025 relatif aux salaires minima",
+          "article": "KALIARTI000051493582",
+          "num": "3",
+          "extension": "2025-04-26"
+        },
+        {
+          "texte": "KALITEXT000051493574",
+          "titre_texte": "Accord du 29 janvier 2025 relatif aux salaires minima",
+          "article": "KALIARTI000051493581",
+          "num": "2",
+          "extension": "2025-04-26"
+        },
+        {
+          "texte": "KALITEXT000005673838",
+          "titre_texte": "Convention collective nationale du caoutchouc du 6 mars 1953",
+          "article": "KALIARTI000029466507",
+          "num": "15"
+        }
+      ],
+      "parametres": {
+        "unite": "mensuel",
+        "base_horaire_mensuelle": 151.67,
+        "valeur_point": 7.45,
+        "valeurs": [
+          {
+            "niveau": "O11",
+            "montant": 1819.67
+          },
+          {
+            "niveau": "O12",
+            "montant": 1833.37
+          },
+          {
+            "niveau": "O13",
+            "montant": 1847.07
+          },
+          {
+            "niveau": "O21",
+            "montant": 1860.78
+          },
+          {
+            "niveau": "O22",
+            "montant": 1874.48
+          },
+          {
+            "niveau": "O23",
+            "montant": 1888.18
+          },
+          {
+            "niveau": "O24",
+            "montant": 1901.88
+          },
+          {
+            "niveau": "O31",
+            "montant": 1936.14
+          },
+          {
+            "niveau": "O33",
+            "montant": 1970.39
+          },
+          {
+            "niveau": "C11",
+            "montant": 1819.67
+          },
+          {
+            "niveau": "C12",
+            "montant": 1833.37
+          },
+          {
+            "niveau": "C13",
+            "montant": 1847.07
+          },
+          {
+            "niveau": "C21",
+            "montant": 1860.78
+          },
+          {
+            "niveau": "C22",
+            "montant": 1874.48
+          },
+          {
+            "niveau": "C23",
+            "montant": 1888.18
+          },
+          {
+            "niveau": "C24",
+            "montant": 1901.88
+          },
+          {
+            "niveau": "C31",
+            "montant": 1936.14
+          },
+          {
+            "niveau": "C32",
+            "montant": 1949.84
+          },
+          {
+            "niveau": "C33",
+            "montant": 1970.39
+          },
+          {
+            "niveau": "C41",
+            "montant": 1990.95
+          },
+          {
+            "niveau": "C42",
+            "montant": 2011.5
+          },
+          {
+            "niveau": "C43",
+            "montant": 2123.25
+          },
+          {
+            "niveau": "C51",
+            "montant": 2272.25
+          },
+          {
+            "niveau": "C52",
+            "montant": 2495.75
+          },
+          {
+            "niveau": "C53",
+            "montant": 2756.5
+          },
+          {
+            "niveau": "I51",
+            "montant": 2272.25
+          },
+          {
+            "niveau": "I52",
+            "montant": 2495.75
+          },
+          {
+            "niveau": "I53",
+            "montant": 2756.5
+          },
+          {
+            "niveau": "I61",
+            "montant": 3129.0
+          },
+          {
+            "niveau": "I62",
+            "montant": 3576.0
+          },
+          {
+            "niveau": "I63",
+            "montant": 4172.0
+          },
+          {
+            "niveau": "I71",
+            "montant": 4917.0
+          },
+          {
+            "niveau": "I72",
+            "montant": 5736.5
+          },
+          {
+            "niveau": "I73",
+            "montant": 6556.0
+          }
+        ],
+        "assiette": "Garantie : salaire minimum hiérarchique (coefficient × 7,45 €) et, jusqu'au coefficient 255, taux effectif garanti (TEG) s'il est plus élevé."
+      },
+      "notes": [
+        "Dernier accord de salaires dans KALI au 18/12/2026 : 29 janvier 2025.",
+        "Minimum retenu = plus élevé du SMH et du TEG. TEG des coefficients 130 à 180 sous le SMIC en vigueur (1 897,35 €) : le SMIC s'applique.",
+        "Les valeurs mensuelles tiennent compte des indemnités différentielles et compensations liées à la réduction du temps de travail."
+      ]
+    },
+    {
+      "id": "anciennete",
+      "theme": "anciennete",
+      "effet": {
+        "debut": "2016-01-24",
+        "condition": "Clauses issues de l'accord du 19 décembre 2013 (actualisation), étendu par arrêté du 8 janvier 2016 (JO du 23 janvier 2016) ; adhérents : 26 février 2014."
+      },
+      "champ": {
+        "categories": [
+          "ouvrier",
+          "employe",
+          "etam"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-18",
+      "source": [
+        {
+          "texte": "KALITEXT000005673836",
+          "titre_texte": "Avenant ouvriers de la convention collective nationale du caoutchouc",
+          "article": "KALIARTI000029466557",
+          "num": "Avenant ouvriers, art. 19"
+        },
+        {
+          "texte": "KALITEXT000005673864",
+          "titre_texte": "Avenant collaborateurs de la convention collective nationale du caoutchouc",
+          "article": "KALIARTI000029466669",
+          "num": "Avenant collaborateurs, art. 13"
+        }
+      ],
+      "parametres": {
+        "base": "valeur_point",
+        "paliers": [
+          {
+            "annees": 3,
+            "taux": 3
+          },
+          {
+            "annees": 6,
+            "taux": 6
+          },
+          {
+            "annees": 9,
+            "taux": 9
+          },
+          {
+            "annees": 12,
+            "taux": 12
+          },
+          {
+            "annees": 15,
+            "taux": 15
+          }
+        ],
+        "incluse_dans_minimum": false,
+        "annees_min": 3,
+        "formule": "3 % après 3 ans, 6 % après 6 ans, 9 % après 9 ans, 12 % après 12 ans, 15 % après 15 ans, calculés sur le salaire minimum hiérarchique (coefficient × valeur du point, sans le TEG), selon l'horaire de travail hors heures supplémentaires. Ligne distincte du bulletin."
+      },
+      "notes": [
+        "Ingénieurs et cadres : pas de prime d'ancienneté."
+      ]
+    },
+    {
+      "id": "rag",
+      "theme": "assiette_minima",
+      "effet": {
+        "debut": "2016-01-24",
+        "debut_estime": true,
+        "condition": "Clauses issues de l'accord du 19 décembre 2013 (actualisation), étendu par arrêté du 8 janvier 2016 (JO du 23 janvier 2016) ; adhérents : 26 février 2014."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-18",
+      "source": [
+        {
+          "texte": "KALITEXT000005673870",
+          "titre_texte": "Avenant ingénieurs et cadres de la convention collective nationale du caoutchouc",
+          "article": "KALIARTI000029466727",
+          "num": "Avenant cadres, art. 18"
+        },
+        {
+          "texte": "KALITEXT000005673838",
+          "titre_texte": "Convention collective nationale du caoutchouc du 6 mars 1953",
+          "article": "KALIARTI000029466507",
+          "num": "15"
+        }
+      ],
+      "parametres": {
+        "periode": "mensuelle",
+        "inclus": [
+          "Traitement de base",
+          "Gratifications contractuelles ou d'usage constant",
+          "Avantages en nature qui ne sont pas la contrepartie d'une sujétion"
+        ],
+        "exclus": [
+          "Primes d'intéressement, de productivité, de prospérité",
+          "Gratifications exceptionnelles et bénévoles",
+          "Remboursements de frais",
+          "Prime d'ancienneté (s'ajoute aux rémunérations effectives)",
+          "Primes de travaux salissants, pénibles, dangereux"
+        ],
+        "formule": "Rémunération mensuelle hors exclusions ≥ minimum du coefficient (SMH ou TEG)."
+      },
+      "notes": [
+        "Liste écrite pour les ingénieurs et cadres (art. 18), reprise par défaut pour les autres catégories."
+      ]
+    },
+    {
+      "id": "essai",
+      "theme": "periode_essai",
+      "effet": {
+        "debut": "2016-01-24",
+        "condition": "Clauses issues de l'accord du 19 décembre 2013 (actualisation), étendu par arrêté du 8 janvier 2016 (JO du 23 janvier 2016) ; adhérents : 26 février 2014."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-18",
+      "source": [
+        {
+          "texte": "KALITEXT000005673864",
+          "titre_texte": "Avenant collaborateurs de la convention collective nationale du caoutchouc",
+          "article": "KALIARTI000029466713",
+          "num": "Avenant collaborateurs, art. 2"
+        },
+        {
+          "texte": "KALITEXT000005673836",
+          "titre_texte": "Avenant ouvriers de la convention collective nationale du caoutchouc",
+          "article": "KALIARTI000029466631",
+          "num": "Avenant ouvriers, art. 1er"
+        },
+        {
+          "texte": "KALITEXT000005673870",
+          "titre_texte": "Avenant ingénieurs et cadres de la convention collective nationale du caoutchouc",
+          "article": "KALIARTI000029466787",
+          "num": "Avenant cadres, art. 3"
+        }
+      ],
+      "parametres": {
+        "conclu_le": "2013-12-19",
+        "lignes": [
+          {
+            "niveaux": [
+              "C31",
+              "C32",
+              "C33",
+              "C41",
+              "C42",
+              "C43",
+              "C51",
+              "C52",
+              "C53"
+            ],
+            "duree": 3,
+            "unite": "mois",
+            "renouvellement": 0,
+            "condition": "Collaborateurs des niveaux III à V"
+          }
+        ]
+      },
+      "notes": [
+        "Ouvriers, collaborateurs des niveaux I et II, ingénieurs et cadres : durées légales.",
+        "Collaborateurs III à V : 3 mois au plus (renouvellement : seulement si le contrat le prévoit, dans les limites légales)."
+      ]
+    },
+    {
+      "id": "preavis",
+      "theme": "preavis",
+      "effet": {
+        "debut": "2016-01-24",
+        "condition": "Clauses issues de l'accord du 19 décembre 2013 (actualisation), étendu par arrêté du 8 janvier 2016 (JO du 23 janvier 2016) ; adhérents : 26 février 2014."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-18",
+      "source": [
+        {
+          "texte": "KALITEXT000005673836",
+          "titre_texte": "Avenant ouvriers de la convention collective nationale du caoutchouc",
+          "article": "KALIARTI000029466569",
+          "num": "Avenant ouvriers, art. 16"
+        },
+        {
+          "texte": "KALITEXT000005673864",
+          "titre_texte": "Avenant collaborateurs de la convention collective nationale du caoutchouc",
+          "article": "KALIARTI000029466653",
+          "num": "Avenant collaborateurs, art. 17"
+        },
+        {
+          "texte": "KALITEXT000005673870",
+          "titre_texte": "Avenant ingénieurs et cadres de la convention collective nationale du caoutchouc",
+          "article": "KALIARTI000029466783",
+          "num": "Avenant cadres, art. 4"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "motif": "demission",
+            "categories": [
+              "ouvrier"
+            ],
+            "duree": 1,
+            "unite": "semaines"
+          },
+          {
+            "motif": "licenciement",
+            "categories": [
+              "ouvrier"
+            ],
+            "duree": 1,
+            "unite": "semaines",
+            "condition": "Moins de 6 mois d'ancienneté ; ensuite préavis légal"
+          },
+          {
+            "motif": "tous",
+            "niveaux": [
+              "C11",
+              "C12",
+              "C13",
+              "C21",
+              "C22",
+              "C23",
+              "C24"
+            ],
+            "duree": 1,
+            "unite": "mois"
+          },
+          {
+            "motif": "tous",
+            "niveaux": [
+              "C31",
+              "C32",
+              "C33",
+              "C41",
+              "C42",
+              "C43"
+            ],
+            "duree": 2,
+            "unite": "mois"
+          },
+          {
+            "motif": "tous",
+            "niveaux": [
+              "C51",
+              "C52",
+              "C53"
+            ],
+            "duree": 3,
+            "unite": "mois"
+          },
+          {
+            "motif": "tous",
+            "categories": [
+              "cadre"
+            ],
+            "duree": 3,
+            "unite": "mois"
+          }
+        ]
+      },
+      "notes": [
+        "Licenciement : préavis légal s'il est plus favorable (2 mois après 2 ans).",
+        "Recherche d'emploi : ouvriers et collaborateurs 2 h par jour ; cadres l'équivalent de la durée hebdomadaire par mois."
+      ]
+    },
+    {
+      "id": "maladie.ouvriers",
+      "theme": "maladie",
+      "effet": {
+        "debut": "2016-01-24",
+        "condition": "Clauses issues de l'accord du 19 décembre 2013 (actualisation), étendu par arrêté du 8 janvier 2016 (JO du 23 janvier 2016) ; adhérents : 26 février 2014."
+      },
+      "champ": {
+        "categories": [
+          "ouvrier"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-18",
+      "source": [
+        {
+          "texte": "KALITEXT000005673836",
+          "titre_texte": "Avenant ouvriers de la convention collective nationale du caoutchouc",
+          "article": "KALIARTI000029466581",
+          "num": "Avenant ouvriers, art. 13"
+        }
+      ],
+      "parametres": {
+        "origine": "non_professionnelle",
+        "carence_jours": 3,
+        "paliers": [
+          {
+            "anciennete_min_annees": 1,
+            "periodes": [
+              {
+                "jours": 45,
+                "taux": 100
+              },
+              {
+                "jours": 45,
+                "taux": 50
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 5,
+            "periodes": [
+              {
+                "jours": 60,
+                "taux": 100
+              },
+              {
+                "jours": 60,
+                "taux": 50
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 10,
+            "periodes": [
+              {
+                "jours": 75,
+                "taux": 100
+              },
+              {
+                "jours": 75,
+                "taux": 50
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 15,
+            "periodes": [
+              {
+                "jours": 90,
+                "taux": 100
+              },
+              {
+                "jours": 90,
+                "taux": 50
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 20,
+            "periodes": [
+              {
+                "jours": 105,
+                "taux": 100
+              },
+              {
+                "jours": 105,
+                "taux": 50
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 25,
+            "periodes": [
+              {
+                "jours": 120,
+                "taux": 100
+              },
+              {
+                "jours": 120,
+                "taux": 50
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 30,
+            "periodes": [
+              {
+                "jours": 135,
+                "taux": 100
+              },
+              {
+                "jours": 135,
+                "taux": 50
+              }
+            ]
+          }
+        ],
+        "decompte": "par maladie (3 mois de travail continu entre deux arrêts pour un nouveau droit)",
+        "deduction_ij": "brutes",
+        "assiette": "non_precise",
+        "salaire_reference": "rémunération qu'il aurait perçue s'il avait continué à travailler",
+        "anciennete_min_mois": 12
+      },
+      "notes": [
+        "45 jours à 100 % puis 45 jours à 50 %, +15 jours à chaque taux par période de 5 ans (paliers codés jusqu'à 30 ans).",
+        "Indemnisation à partir du 4e jour ; extension sous réserve de L1226-1 (carence légale de 7 jours) : le plus favorable s'applique."
+      ]
+    },
+    {
+      "id": "maladie.at.ouvriers",
+      "theme": "maladie",
+      "effet": {
+        "debut": "2016-01-24",
+        "condition": "Clauses issues de l'accord du 19 décembre 2013 (actualisation), étendu par arrêté du 8 janvier 2016 (JO du 23 janvier 2016) ; adhérents : 26 février 2014."
+      },
+      "champ": {
+        "categories": [
+          "ouvrier"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-18",
+      "source": [
+        {
+          "texte": "KALITEXT000005673836",
+          "titre_texte": "Avenant ouvriers de la convention collective nationale du caoutchouc",
+          "article": "KALIARTI000029466577",
+          "num": "Avenant ouvriers, art. 14"
+        }
+      ],
+      "parametres": {
+        "origine": "professionnelle",
+        "carence_jours": 0,
+        "paliers": [
+          {
+            "anciennete_min_annees": 1,
+            "periodes": [
+              {
+                "jours": 45,
+                "taux": 100
+              },
+              {
+                "jours": 45,
+                "taux": 50
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 5,
+            "periodes": [
+              {
+                "jours": 60,
+                "taux": 100
+              },
+              {
+                "jours": 60,
+                "taux": 50
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 10,
+            "periodes": [
+              {
+                "jours": 75,
+                "taux": 100
+              },
+              {
+                "jours": 75,
+                "taux": 50
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 15,
+            "periodes": [
+              {
+                "jours": 90,
+                "taux": 100
+              },
+              {
+                "jours": 90,
+                "taux": 50
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 20,
+            "periodes": [
+              {
+                "jours": 105,
+                "taux": 100
+              },
+              {
+                "jours": 105,
+                "taux": 50
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 25,
+            "periodes": [
+              {
+                "jours": 120,
+                "taux": 100
+              },
+              {
+                "jours": 120,
+                "taux": 50
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 30,
+            "periodes": [
+              {
+                "jours": 135,
+                "taux": 100
+              },
+              {
+                "jours": 135,
+                "taux": 50
+              }
+            ]
+          }
+        ],
+        "deduction_ij": "brutes",
+        "assiette": "non_precise",
+        "salaire_reference": "rémunération qu'il aurait perçue s'il avait continué à travailler",
+        "anciennete_min_mois": 12
+      }
+    },
+    {
+      "id": "maladie.collaborateurs",
+      "theme": "maladie",
+      "effet": {
+        "debut": "2016-01-24",
+        "condition": "Clauses issues de l'accord du 19 décembre 2013 (actualisation), étendu par arrêté du 8 janvier 2016 (JO du 23 janvier 2016) ; adhérents : 26 février 2014."
+      },
+      "champ": {
+        "categories": [
+          "employe",
+          "etam"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-18",
+      "source": [
+        {
+          "texte": "KALITEXT000005673864",
+          "titre_texte": "Avenant collaborateurs de la convention collective nationale du caoutchouc",
+          "article": "KALIARTI000029466693",
+          "num": "Avenant collaborateurs, art. 7"
+        }
+      ],
+      "parametres": {
+        "origine": "toutes",
+        "carence_jours": 0,
+        "paliers": [
+          {
+            "anciennete_min_annees": 1,
+            "periodes": [
+              {
+                "jours": 45,
+                "taux": 100
+              },
+              {
+                "jours": 45,
+                "taux": 50
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 5,
+            "periodes": [
+              {
+                "jours": 60,
+                "taux": 100
+              },
+              {
+                "jours": 60,
+                "taux": 50
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 10,
+            "periodes": [
+              {
+                "jours": 75,
+                "taux": 100
+              },
+              {
+                "jours": 75,
+                "taux": 50
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 15,
+            "periodes": [
+              {
+                "jours": 90,
+                "taux": 100
+              },
+              {
+                "jours": 90,
+                "taux": 50
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 20,
+            "periodes": [
+              {
+                "jours": 105,
+                "taux": 100
+              },
+              {
+                "jours": 105,
+                "taux": 50
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 25,
+            "periodes": [
+              {
+                "jours": 120,
+                "taux": 100
+              },
+              {
+                "jours": 120,
+                "taux": 50
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 30,
+            "periodes": [
+              {
+                "jours": 135,
+                "taux": 100
+              },
+              {
+                "jours": 135,
+                "taux": 50
+              }
+            ]
+          }
+        ],
+        "decompte": "par maladie (3 mois de travail continu entre deux arrêts) ; chaque accident du travail ouvre un nouveau droit",
+        "deduction_ij": "brutes",
+        "assiette": "non_precise",
+        "salaire_reference": "rémunération qu'il aurait perçue s'il avait continué à travailler",
+        "anciennete_min_mois": 12
+      },
+      "notes": [
+        "1 mois et demi à 100 % puis 1 mois et demi à 50 %, +1/2 mois à chaque taux par 5 ans de présence."
+      ]
+    },
+    {
+      "id": "maladie.cadres",
+      "theme": "maladie",
+      "effet": {
+        "debut": "2016-01-24",
+        "condition": "Clauses issues de l'accord du 19 décembre 2013 (actualisation), étendu par arrêté du 8 janvier 2016 (JO du 23 janvier 2016) ; adhérents : 26 février 2014."
+      },
+      "champ": {
+        "categories": [
+          "cadre"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-18",
+      "source": [
+        {
+          "texte": "KALITEXT000005673870",
+          "titre_texte": "Avenant ingénieurs et cadres de la convention collective nationale du caoutchouc",
+          "article": "KALIARTI000029466771",
+          "num": "Avenant cadres, art. 7"
+        }
+      ],
+      "parametres": {
+        "origine": "toutes",
+        "carence_jours": 0,
+        "periode_reference_mois": 12,
+        "paliers": [
+          {
+            "anciennete_min_annees": 1,
+            "periodes": [
+              {
+                "jours": 90,
+                "taux": 100
+              },
+              {
+                "jours": 90,
+                "taux": 50
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 5,
+            "periodes": [
+              {
+                "jours": 120,
+                "taux": 100
+              },
+              {
+                "jours": 120,
+                "taux": 50
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 10,
+            "periodes": [
+              {
+                "jours": 150,
+                "taux": 100
+              },
+              {
+                "jours": 150,
+                "taux": 50
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 15,
+            "periodes": [
+              {
+                "jours": 180,
+                "taux": 100
+              },
+              {
+                "jours": 180,
+                "taux": 50
+              }
+            ]
+          }
+        ],
+        "decompte": "12 mois consécutifs",
+        "deduction_ij": "brutes",
+        "assiette": "non_precise",
+        "salaire_reference": "rémunération qu'il aurait perçue s'il avait continué à travailler",
+        "anciennete_min_mois": 12
+      },
+      "notes": [
+        "3 mois à 100 % puis 3 mois à 50 %, +1 mois à chaque taux par 5 ans, 6 mois au plus chacun."
+      ]
+    },
+    {
+      "id": "majorations",
+      "theme": "majorations",
+      "effet": {
+        "debut": "2016-01-24",
+        "condition": "Clauses issues de l'accord du 19 décembre 2013 (actualisation), étendu par arrêté du 8 janvier 2016 (JO du 23 janvier 2016) ; adhérents : 26 février 2014."
+      },
+      "champ": {
+        "categories": [
+          "ouvrier"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-18",
+      "source": [
+        {
+          "texte": "KALITEXT000005673836",
+          "titre_texte": "Avenant ouvriers de la convention collective nationale du caoutchouc",
+          "article": "KALIARTI000029466601",
+          "num": "Avenant ouvriers, art. 8"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "heures_supplementaires",
+            "libelle": "8 premières heures",
+            "taux": 25,
+            "unite": "pourcent"
+          },
+          {
+            "type": "heures_supplementaires",
+            "libelle": "Au-delà",
+            "taux": 50,
+            "unite": "pourcent"
+          }
+        ]
+      },
+      "notes": [
+        "Taux identiques aux taux légaux ; collaborateurs : travaux de nuit ou fériés à prendre en compte dans la rémunération (sans taux)."
+      ]
+    },
+    {
+      "id": "primes",
+      "theme": "primes",
+      "effet": {
+        "debut": "2016-01-24",
+        "condition": "Clauses issues de l'accord du 19 décembre 2013 (actualisation), étendu par arrêté du 8 janvier 2016 (JO du 23 janvier 2016) ; adhérents : 26 février 2014."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-18",
+      "source": [
+        {
+          "texte": "KALITEXT000005673836",
+          "titre_texte": "Avenant ouvriers de la convention collective nationale du caoutchouc",
+          "article": "KALIARTI000029466609",
+          "num": "Avenant ouvriers, art. 6"
+        },
+        {
+          "texte": "KALITEXT000005673838",
+          "titre_texte": "Convention collective nationale du caoutchouc du 6 mars 1953",
+          "article": "KALIARTI000029466507",
+          "num": "15 b"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "panier",
+            "libelle": "Indemnité de panier (poste encadrant minuit)",
+            "periodicite": "par_jour",
+            "versement": "Montant fixé dans l'entreprise",
+            "categories": [
+              "ouvrier"
+            ]
+          },
+          {
+            "type": "autre",
+            "libelle": "Primes pour travaux salissants, insalubres ou dangereux",
+            "assiette": "En % du salaire minimum horaire, fixées dans l'entreprise",
+            "periodicite": "par_evenement"
+          }
+        ]
+      }
+    },
+    {
+      "id": "absences",
+      "theme": "absences",
+      "effet": {
+        "debut": "2016-01-24",
+        "condition": "Clauses issues de l'accord du 19 décembre 2013 (actualisation), étendu par arrêté du 8 janvier 2016 (JO du 23 janvier 2016) ; adhérents : 26 février 2014."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-18",
+      "source": [
+        {
+          "texte": "KALITEXT000005673836",
+          "titre_texte": "Avenant ouvriers de la convention collective nationale du caoutchouc",
+          "article": "KALIARTI000029466589",
+          "num": "Avenant ouvriers, art. 11"
+        },
+        {
+          "texte": "KALITEXT000005673864",
+          "titre_texte": "Avenant collaborateurs de la convention collective nationale du caoutchouc",
+          "article": "KALIARTI000029466681",
+          "num": "Avenant collaborateurs, art. 10"
+        },
+        {
+          "texte": "KALITEXT000005673870",
+          "titre_texte": "Avenant ingénieurs et cadres de la convention collective nationale du caoutchouc",
+          "article": "KALIARTI000029466755",
+          "num": "Avenant cadres, art. 11"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "evenement": "mariage_pacs",
+            "libelle": "Mariage du salarié (1 semaine)",
+            "jours": 6,
+            "unite": "ouvrables",
+            "anciennete_min_mois": 12
+          },
+          {
+            "evenement": "mariage_enfant",
+            "libelle": "Mariage d'un enfant (ouvriers)",
+            "jours": 1,
+            "unite": "ouvrables",
+            "anciennete_min_mois": 12,
+            "categories": [
+              "ouvrier"
+            ]
+          },
+          {
+            "evenement": "deces_conjoint",
+            "libelle": "Décès du conjoint (ouvriers)",
+            "jours": 3,
+            "unite": "ouvrables",
+            "anciennete_min_mois": 12,
+            "categories": [
+              "ouvrier"
+            ]
+          },
+          {
+            "evenement": "deces_parent",
+            "libelle": "Décès du père, de la mère ou du tuteur (ouvriers)",
+            "jours": 2,
+            "unite": "ouvrables",
+            "anciennete_min_mois": 12,
+            "categories": [
+              "ouvrier"
+            ]
+          },
+          {
+            "evenement": "deces_enfant",
+            "libelle": "Décès d'un enfant (ouvriers)",
+            "jours": 2,
+            "unite": "ouvrables",
+            "anciennete_min_mois": 12,
+            "categories": [
+              "ouvrier"
+            ]
+          },
+          {
+            "evenement": "deces_frere_soeur",
+            "libelle": "Décès d'un frère ou d'une sœur (ouvriers)",
+            "jours": 1,
+            "unite": "ouvrables",
+            "anciennete_min_mois": 12,
+            "categories": [
+              "ouvrier"
+            ]
+          },
+          {
+            "evenement": "deces_beau_parent",
+            "libelle": "Décès d'un beau-parent (ouvriers)",
+            "jours": 1,
+            "unite": "ouvrables",
+            "anciennete_min_mois": 12,
+            "categories": [
+              "ouvrier"
+            ]
+          }
+        ]
+      },
+      "notes": [
+        "Clauses en dessous du légal pour plusieurs événements : les durées légales (L3142-4) s'appliquent.",
+        "Collaborateurs et cadres : seul le mariage est prévu (payé après 1 an) ; légal pour le reste."
+      ]
+    },
+    {
+      "id": "feries",
+      "theme": "feries",
+      "effet": {
+        "debut": "2016-01-24",
+        "condition": "Clauses issues de l'accord du 19 décembre 2013 (actualisation), étendu par arrêté du 8 janvier 2016 (JO du 23 janvier 2016) ; adhérents : 26 février 2014."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-18",
+      "source": [
+        {
+          "texte": "KALITEXT000005673836",
+          "titre_texte": "Avenant ouvriers de la convention collective nationale du caoutchouc",
+          "article": "KALIARTI000029466585",
+          "num": "Avenant ouvriers, art. 12"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "maintien_salaire",
+            "libelle": "Férié chômé tombant un jour travaillé",
+            "anciennete_min_mois": 1,
+            "valeur": "Indemnité égale au salaire perdu",
+            "categories": [
+              "ouvrier"
+            ]
+          }
+        ]
+      },
+      "notes": [
+        "Condition de présence la veille et le lendemain exclue de l'extension."
+      ]
+    },
+    {
+      "id": "conges",
+      "theme": "conges",
+      "effet": {
+        "debut": "2016-01-24",
+        "condition": "Clauses issues de l'accord du 19 décembre 2013 (actualisation), étendu par arrêté du 8 janvier 2016 (JO du 23 janvier 2016) ; adhérents : 26 février 2014."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-18",
+      "source": [
+        {
+          "texte": "KALITEXT000005673838",
+          "titre_texte": "Convention collective nationale du caoutchouc du 6 mars 1953",
+          "article": "KALIARTI000029466522",
+          "num": "19"
+        },
+        {
+          "texte": "KALITEXT000005673870",
+          "titre_texte": "Avenant ingénieurs et cadres de la convention collective nationale du caoutchouc",
+          "article": "KALIARTI000029466755",
+          "num": "Avenant cadres, art. 11"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "autre",
+            "libelle": "Rappel pendant le congé",
+            "jours": 2,
+            "condition": "Salarié rappelé pour les besoins du service : 2 jours nets en plus, frais remboursés"
+          }
+        ]
+      }
+    }
+  ],
+  "sans_disposition": {
+    "nuit": "Pas de majoration de nuit chiffrée : panier de nuit pour les ouvriers (thème Primes).",
+    "avantages": "Pas d'avantage en nature conventionnel relevé."
+  }
+}
