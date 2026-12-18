@@ -2334,6 +2334,71 @@
       "notes": [
         "Reprise automatique de l'outil de calcul d'indemnités V4.10 (moteur contrôlé contre le simulateur du Code du travail numérique). Barème en mois de salaire de référence, calculé pour un salarié de 45 ans (et 58 ans si l'âge change le montant)."
       ]
+    },
+    {
+      "id": "taux.prevoyance.2025",
+      "theme": "taux",
+      "effet": {
+        "debut": "2025-12-11",
+        "fin": null,
+        "condition": "Accord du 17 septembre 2025 (prévoyance cadres), étendu le 11 décembre 2025 ; Date d'effet non relevée : date de l'arrêté d'extension",
+        "debut_estime": true
+      },
+      "statut": "brouillon",
+      "source": [
+        {
+          "texte": "KALITEXT000053320369",
+          "article": "KALIARTI000053320382",
+          "num": "8",
+          "titre_texte": "Accord du 17 septembre 2025 relatif à la mise en place d'un régime de prévoyance pour les salariés cadres",
+          "extension": "2025-12-11"
+        }
+      ],
+      "parametres": {
+        "type": "prevoyance",
+        "lignes": [
+          {
+            "libelle": "Prévoyance cadres : cotisation patronale obligatoire (pas de cotisation conventionnelle en plus)",
+            "salaries": "Cadres",
+            "assiette": "Tranche 1",
+            "taux": 1.5,
+            "taux_employeur": 1.5,
+            "unite": "pourcent",
+            "condition": "Dont au moins 0,76 % pour la garantie décès"
+          }
+        ]
+      }
+    },
+    {
+      "id": "taux.paritarisme.2025",
+      "theme": "taux",
+      "effet": {
+        "debut": "2025-09-26",
+        "fin": null,
+        "condition": "Avenant n° 1 du 15 mai 2025 à l'accord du 23 juin 2020"
+      },
+      "statut": "brouillon",
+      "source": [
+        {
+          "texte": "KALITEXT000042463567",
+          "article": "KALIARTI000052285377",
+          "num": "2.2",
+          "titre_texte": "Accord du 23 juin 2020 relatif au développement du dialogue social",
+          "extension": "2025-09-18"
+        }
+      ],
+      "parametres": {
+        "type": "paritarisme",
+        "lignes": [
+          {
+            "libelle": "Contribution patronale au dialogue social",
+            "salaries": "Par entreprise",
+            "montant": 190,
+            "unite": "euros_an",
+            "condition": "Évolue comme les minima conventionnels"
+          }
+        ]
+      }
     }
   ],
   "sans_disposition": {

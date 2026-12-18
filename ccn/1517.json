@@ -994,6 +994,45 @@
       "notes": [
         "Reprise automatique de l'outil de calcul d'indemnités V4.10 (moteur contrôlé contre le simulateur du Code du travail numérique). Barème en mois de salaire de référence, calculé pour un salarié de 45 ans (et 58 ans si l'âge change le montant)."
       ]
+    },
+    {
+      "id": "taux.paritarisme.2020",
+      "theme": "taux",
+      "effet": {
+        "debut": "2020-11-06",
+        "fin": null,
+        "condition": "Accord du 27 juin 2019, étendu le 6 novembre 2020 ; Date d'effet non relevée : date de l'arrêté d'extension",
+        "debut_estime": true
+      },
+      "statut": "brouillon",
+      "source": [
+        {
+          "texte": "KALITEXT000041439724",
+          "article": "KALIARTI000041439731",
+          "num": "3",
+          "titre_texte": "Accord du 27 juin 2019 relatif au développement du dialogue social et à l'organisation du paritarisme",
+          "extension": "2020-11-06"
+        }
+      ],
+      "parametres": {
+        "type": "paritarisme",
+        "lignes": [
+          {
+            "libelle": "Contribution au dialogue social : part fixe",
+            "salaries": "Par établissement",
+            "montant": 50,
+            "unite": "euros_an"
+          },
+          {
+            "libelle": "Contribution au dialogue social : part proportionnelle",
+            "assiette": "Masse salariale brute",
+            "taux": 0.07,
+            "taux_employeur": 0.07,
+            "unite": "pourcent",
+            "condition": "Plafonnée par établissement selon l'effectif (500 € par an pour les plus petits)"
+          }
+        ]
+      }
     }
   ],
   "sans_disposition": {

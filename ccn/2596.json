@@ -1258,6 +1258,93 @@
       "notes": [
         "Reprise automatique de l'outil de calcul d'indemnités V4.10 (moteur contrôlé contre le simulateur du Code du travail numérique). Barème en mois de salaire de référence, calculé pour un salarié de 45 ans (et 58 ans si l'âge change le montant)."
       ]
+    },
+    {
+      "id": "taux.sante.2025",
+      "theme": "taux",
+      "effet": {
+        "debut": "2025-07-01",
+        "fin": null,
+        "condition": "1er juillet 2025 (avenant n° 9 du 12 mars 2025)"
+      },
+      "statut": "brouillon",
+      "source": [
+        {
+          "texte": "KALITEXT000051787163",
+          "article": "KALIARTI000051787173",
+          "num": "3",
+          "titre_texte": "Avenant n° 9 du 12 mars 2025 à l'avenant n° 11 du 16 avril 2008 relatif au régime frais de santé",
+          "extension": "2025-05-27"
+        }
+      ],
+      "parametres": {
+        "type": "sante",
+        "lignes": [
+          {
+            "libelle": "Base conventionnelle salarié + enfants",
+            "salaries": "Régime général",
+            "assiette": "PMSS",
+            "taux": 1.5,
+            "unite": "pourcent_pmss"
+          },
+          {
+            "libelle": "Conjoint (facultatif)",
+            "salaries": "Régime général",
+            "assiette": "PMSS",
+            "taux": 1.09,
+            "unite": "pourcent_pmss"
+          },
+          {
+            "libelle": "Base conventionnelle salarié + enfants",
+            "salaries": "Alsace-Moselle",
+            "assiette": "PMSS",
+            "taux": 1.222,
+            "unite": "pourcent_pmss"
+          },
+          {
+            "libelle": "Conjoint (facultatif)",
+            "salaries": "Alsace-Moselle",
+            "assiette": "PMSS",
+            "taux": 0.887,
+            "unite": "pourcent_pmss"
+          }
+        ],
+        "notes": [
+          "L'employeur prend en charge au moins 59 % de la cotisation globale de la couverture obligatoire.",
+          "Options : confort 0,859 % (adulte) / 0,534 % (enfant), confort plus 1,231 % / 0,784 % du PMSS."
+        ]
+      }
+    },
+    {
+      "id": "taux.paritarisme.2022",
+      "theme": "taux",
+      "effet": {
+        "debut": "2022-11-14",
+        "fin": null,
+        "condition": "Avenant n° 5 du 16 mars 2022, étendu le 14 novembre 2022 ; Date d'effet non relevée : date de l'arrêté d'extension",
+        "debut_estime": true
+      },
+      "statut": "brouillon",
+      "source": [
+        {
+          "texte": "KALITEXT000046033760",
+          "article": "KALIARTI000046033788",
+          "num": "Article",
+          "titre_texte": "Avenant n° 5 du 16 mars 2022 à l'avenant n° 11 du 16 avril 2008 relatif au régime frais de santé",
+          "extension": "2022-11-14"
+        }
+      ],
+      "parametres": {
+        "type": "paritarisme",
+        "lignes": [
+          {
+            "libelle": "Cotisation conventionnelle de dialogue social",
+            "assiette": "Rémunération annuelle (masse salariale)",
+            "taux": 0.08,
+            "unite": "pourcent"
+          }
+        ]
+      }
     }
   ],
   "sans_disposition": {

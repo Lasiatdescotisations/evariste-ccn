@@ -851,6 +851,129 @@
       "notes": [
         "Reprise automatique de l'outil de calcul d'indemnités V4.10 (moteur contrôlé contre le simulateur du Code du travail numérique). Barème en mois de salaire de référence, calculé pour un salarié de 45 ans (et 58 ans si l'âge change le montant)."
       ]
+    },
+    {
+      "id": "taux.prevoyance.2023",
+      "theme": "taux",
+      "effet": {
+        "debut": "2023-04-01",
+        "fin": null,
+        "condition": "1er avril 2023 (avenant n° 88 du 27 janvier 2023)"
+      },
+      "statut": "brouillon",
+      "source": [
+        {
+          "texte": "KALITEXT000047514720",
+          "article": "KALIARTI000047514727",
+          "num": "2",
+          "titre_texte": "Avenant n° 88 du 27 janvier 2023 modifiant l'article 9 de l'annexe I relative au régime de prévoyance",
+          "extension": "2023-07-10"
+        }
+      ],
+      "parametres": {
+        "type": "prevoyance",
+        "lignes": [
+          {
+            "libelle": "Prévoyance",
+            "salaries": "Cadres (ANI 2017, art. 2.1 et 2.2)",
+            "assiette": "T1 + T2 (dans la limite de 4 PASS)",
+            "taux": 3.13,
+            "taux_employeur": 2.14,
+            "taux_salarie": 0.99,
+            "unite": "pourcent"
+          },
+          {
+            "libelle": "Prévoyance",
+            "salaries": "Non-cadres",
+            "assiette": "T1 + T2 (dans la limite de 4 PASS)",
+            "taux": 2.56,
+            "taux_employeur": 1.54,
+            "taux_salarie": 1.02,
+            "unite": "pourcent"
+          }
+        ]
+      }
+    },
+    {
+      "id": "taux.formation.2022",
+      "theme": "taux",
+      "effet": {
+        "debut": "2022-05-23",
+        "fin": null,
+        "condition": "Avenant n° 83 du 4 novembre 2021, étendu le 23 mai 2022 ; Date d'effet non relevée : date de l'arrêté d'extension",
+        "debut_estime": true
+      },
+      "statut": "brouillon",
+      "source": [
+        {
+          "texte": "KALITEXT000045694497",
+          "article": "KALIARTI000045694501",
+          "num": "1er",
+          "titre_texte": "Avenant n° 83 du 4 novembre 2021 relatif à la contribution conventionnelle",
+          "extension": "2022-05-23"
+        }
+      ],
+      "parametres": {
+        "type": "formation",
+        "lignes": [
+          {
+            "libelle": "Contribution conventionnelle formation",
+            "salaries": "Moins de 11 salariés",
+            "assiette": "Masse salariale brute",
+            "taux": 0.05,
+            "taux_employeur": 0.05,
+            "unite": "pourcent"
+          },
+          {
+            "libelle": "Contribution conventionnelle formation",
+            "salaries": "11 à 49 salariés",
+            "assiette": "Masse salariale brute",
+            "taux": 0.25,
+            "taux_employeur": 0.25,
+            "unite": "pourcent"
+          },
+          {
+            "libelle": "Contribution conventionnelle formation",
+            "salaries": "50 salariés et plus",
+            "assiette": "Masse salariale brute",
+            "taux": 0.45,
+            "taux_employeur": 0.45,
+            "unite": "pourcent"
+          }
+        ]
+      }
+    },
+    {
+      "id": "taux.paritarisme.2012",
+      "theme": "taux",
+      "effet": {
+        "debut": "2012-04-02",
+        "fin": null,
+        "condition": "Avenant n° 56 du 24 août 2011, étendu le 2 avril 2012 ; Date d'effet non relevée : date de l'arrêté d'extension",
+        "debut_estime": true
+      },
+      "statut": "brouillon",
+      "source": [
+        {
+          "texte": "KALITEXT000024983918",
+          "article": "KALIARTI000024983933",
+          "num": "Article",
+          "titre_texte": "Avenant n° 56 du 24 août 2011 relatif au paritarisme et à la négociation collective",
+          "extension": "2012-04-02"
+        }
+      ],
+      "parametres": {
+        "type": "paritarisme",
+        "lignes": [
+          {
+            "libelle": "Cotisation paritarisme",
+            "assiette": "Masse salariale brute",
+            "taux": 0.02,
+            "taux_employeur": 0.02,
+            "unite": "pourcent"
+          }
+        ]
+      }
     }
   ],
   "sans_disposition": {

@@ -1091,6 +1091,44 @@
       "notes": [
         "Reprise automatique de l'outil de calcul d'indemnités V4.10 (moteur contrôlé contre le simulateur du Code du travail numérique). Barème en mois de salaire de référence, calculé pour un salarié de 45 ans (et 58 ans si l'âge change le montant)."
       ]
+    },
+    {
+      "id": "taux.formation.2020",
+      "theme": "taux",
+      "effet": {
+        "debut": "2020-01-01",
+        "fin": null,
+        "condition": "Accord du 22 novembre 2019 relatif à l'apprentissage (non étendu) ; date d'effet non relevée",
+        "debut_estime": true
+      },
+      "statut": "brouillon",
+      "source": [
+        {
+          "texte": "KALITEXT000042126559",
+          "article": "KALIARTI000042126562",
+          "num": "1er",
+          "titre_texte": "Accord du 22 novembre 2019 relatif à l'apprentissage",
+          "extension": null
+        }
+      ],
+      "parametres": {
+        "type": "formation",
+        "organisme": "CCCA-BTP (collecte BTP Prévoyance)",
+        "lignes": [
+          {
+            "libelle": "Cotisation apprentissage BTP (CCCA-BTP)",
+            "assiette": "Rémunérations versées dans l'année",
+            "taux": 0.15,
+            "taux_employeur": 0.15,
+            "unite": "pourcent",
+            "condition": "Même taux pour toutes les tailles d'entreprise"
+          }
+        ]
+      },
+      "notes": [
+        "Cotisation spécifique des employeurs du BTP prévue par le Code du travail ; son taux est fixé par cet accord.",
+        "Prévoyance et frais de santé du BTP (PRO BTP) : taux fixés hors convention collective, non relevés."
+      ]
     }
   ],
   "sans_disposition": {

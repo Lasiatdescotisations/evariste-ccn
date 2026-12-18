@@ -1036,6 +1036,201 @@
       "notes": [
         "Reprise automatique de l'outil de calcul d'indemnités V4.10 (moteur contrôlé contre le simulateur du Code du travail numérique). Barème en mois de salaire de référence, calculé pour un salarié de 45 ans (et 58 ans si l'âge change le montant)."
       ]
+    },
+    {
+      "id": "taux.prevoyance.2026",
+      "theme": "taux",
+      "effet": {
+        "debut": "2026-04-01",
+        "fin": null,
+        "condition": "1er avril 2026 (avenant n° 109 du 25 février 2026, étendu le 13 novembre 2026)"
+      },
+      "statut": "brouillon",
+      "source": [
+        {
+          "texte": "KALITEXT000054303844",
+          "article": "KALIARTI000054303850",
+          "num": "1er",
+          "titre_texte": "Avenant n° 109 du 25 février 2026 relatif aux régimes de prévoyance et remboursement de frais de santé",
+          "extension": "2026-11-13"
+        }
+      ],
+      "parametres": {
+        "type": "prevoyance",
+        "lignes": [
+          {
+            "libelle": "Prévoyance lourde (décès 0,20 %, incapacité 0,23 %, invalidité 0,23 %)",
+            "assiette": "Traitement de base limité à 4 PMSS",
+            "taux": 0.66,
+            "unite": "pourcent"
+          }
+        ]
+      }
+    },
+    {
+      "id": "taux.sante.2026",
+      "theme": "taux",
+      "effet": {
+        "debut": "2026-04-01",
+        "fin": null,
+        "condition": "1er avril 2026 (avenant n° 109)"
+      },
+      "statut": "brouillon",
+      "source": [
+        {
+          "texte": "KALITEXT000054303844",
+          "article": "KALIARTI000054303850",
+          "num": "1er",
+          "titre_texte": "Avenant n° 109 du 25 février 2026 relatif aux régimes de prévoyance et remboursement de frais de santé",
+          "extension": "2026-11-13"
+        }
+      ],
+      "parametres": {
+        "type": "sante",
+        "lignes": [
+          {
+            "libelle": "Frais de santé obligatoire adulte",
+            "salaries": "Régime général",
+            "assiette": "PMSS",
+            "taux": 1.81,
+            "unite": "pourcent_pmss"
+          },
+          {
+            "libelle": "Frais de santé obligatoire enfant",
+            "salaries": "Régime général",
+            "assiette": "PMSS",
+            "taux": 1.01,
+            "unite": "pourcent_pmss"
+          },
+          {
+            "libelle": "Frais de santé obligatoire adulte",
+            "salaries": "Alsace-Moselle",
+            "assiette": "PMSS",
+            "taux": 0.92,
+            "unite": "pourcent_pmss"
+          },
+          {
+            "libelle": "Frais de santé obligatoire enfant",
+            "salaries": "Alsace-Moselle",
+            "assiette": "PMSS",
+            "taux": 0.6,
+            "unite": "pourcent_pmss"
+          }
+        ]
+      }
+    },
+    {
+      "id": "taux.formation.2026",
+      "theme": "taux",
+      "effet": {
+        "debut": "2026-01-01",
+        "fin": null,
+        "condition": "Avenant n° 105 du 28 mai 2025, étendu le 7 novembre 2025"
+      },
+      "statut": "brouillon",
+      "source": [
+        {
+          "texte": "KALITEXT000052018197",
+          "article": "KALIARTI000052018203",
+          "num": "3",
+          "titre_texte": "Avenant n° 105 du 28 mai 2025 relatif à la contribution conventionnelle formation professionnelle",
+          "extension": "2025-11-07"
+        }
+      ],
+      "parametres": {
+        "type": "formation",
+        "lignes": [
+          {
+            "libelle": "Contribution conventionnelle formation",
+            "salaries": "1 à 10 salariés",
+            "assiette": "Masse salariale brute N-1",
+            "taux": 0.1125,
+            "unite": "pourcent"
+          },
+          {
+            "libelle": "Contribution conventionnelle formation",
+            "salaries": "11 à 49 salariés",
+            "assiette": "Masse salariale brute N-1",
+            "taux": 0.0675,
+            "unite": "pourcent"
+          },
+          {
+            "libelle": "Contribution conventionnelle formation",
+            "salaries": "50 à 299 salariés",
+            "assiette": "Masse salariale brute N-1",
+            "taux": 0.045,
+            "unite": "pourcent"
+          },
+          {
+            "libelle": "Contribution conventionnelle formation",
+            "salaries": "300 salariés et plus",
+            "assiette": "Masse salariale brute N-1",
+            "taux": 0.0135,
+            "unite": "pourcent"
+          }
+        ]
+      }
+    },
+    {
+      "id": "taux.paritarisme.2025",
+      "theme": "taux",
+      "effet": {
+        "debut": "2025-09-18",
+        "fin": null,
+        "condition": "Avenant n° 106 du 28 mai 2025, étendu le 18 septembre 2025 ; Date d'effet non relevée : date de l'arrêté d'extension",
+        "debut_estime": true
+      },
+      "statut": "brouillon",
+      "source": [
+        {
+          "texte": "KALITEXT000052018210",
+          "article": "KALIARTI000052018216",
+          "num": "3",
+          "titre_texte": "Avenant n° 106 du 28 mai 2025 relatif à la gestion et au développement du dialogue social",
+          "extension": "2025-09-18"
+        }
+      ],
+      "parametres": {
+        "type": "paritarisme",
+        "lignes": [
+          {
+            "libelle": "Contribution au dialogue social",
+            "salaries": "1 à 10 salariés",
+            "assiette": "Masse salariale brute N-1",
+            "taux": 0.0125,
+            "taux_employeur": 0.0125,
+            "unite": "pourcent",
+            "condition": "Minimum de 10 à 30 € par an"
+          },
+          {
+            "libelle": "Contribution au dialogue social",
+            "salaries": "11 à 49 salariés",
+            "assiette": "Masse salariale brute N-1",
+            "taux": 0.0075,
+            "taux_employeur": 0.0075,
+            "unite": "pourcent",
+            "condition": "Minimum de 10 à 30 € par an"
+          },
+          {
+            "libelle": "Contribution au dialogue social",
+            "salaries": "50 à 299 salariés",
+            "assiette": "Masse salariale brute N-1",
+            "taux": 0.005,
+            "taux_employeur": 0.005,
+            "unite": "pourcent",
+            "condition": "Minimum de 10 à 30 € par an"
+          },
+          {
+            "libelle": "Contribution au dialogue social",
+            "salaries": "Plus de 300 salariés",
+            "assiette": "Masse salariale brute N-1",
+            "taux": 0.0015,
+            "taux_employeur": 0.0015,
+            "unite": "pourcent",
+            "condition": "Minimum de 10 à 30 € par an"
+          }
+        ]
+      }
     }
   ],
   "sans_disposition": {

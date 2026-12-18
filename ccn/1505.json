@@ -1052,6 +1052,39 @@
       "notes": [
         "Reprise automatique de l'outil de calcul d'indemnités V4.10 (moteur contrôlé contre le simulateur du Code du travail numérique). Barème en mois de salaire de référence, calculé pour un salarié de 45 ans (et 58 ans si l'âge change le montant)."
       ]
+    },
+    {
+      "id": "taux.paritarisme.2026",
+      "theme": "taux",
+      "effet": {
+        "debut": "2026-02-06",
+        "fin": null,
+        "condition": "Accord du 8 juillet 2025, étendu le 6 février 2026 ; Date d'effet non relevée : date de l'arrêté d'extension",
+        "debut_estime": true
+      },
+      "statut": "brouillon",
+      "source": [
+        {
+          "texte": "KALITEXT000053049839",
+          "article": "KALIARTI000053049847",
+          "num": "5",
+          "titre_texte": "Accord du 8 juillet 2025 à l'accord du 19 mai 2021 relatif au financement du paritarisme",
+          "extension": "2026-02-06"
+        }
+      ],
+      "parametres": {
+        "type": "paritarisme",
+        "organisme": "APDDS 1505",
+        "lignes": [
+          {
+            "libelle": "Cotisation au financement du paritarisme",
+            "assiette": "Salaires soumis à cotisations",
+            "taux": 0.15,
+            "taux_employeur": 0.15,
+            "unite": "pourcent"
+          }
+        ]
+      }
     }
   ],
   "sans_disposition": {

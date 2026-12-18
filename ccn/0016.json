@@ -3900,6 +3900,78 @@
       "notes": [
         "Reprise automatique de l'outil de calcul d'indemnités V4.10 (moteur contrôlé contre le simulateur du Code du travail numérique). Barème en mois de salaire de référence, calculé pour un salarié de 45 ans (et 58 ans si l'âge change le montant)."
       ]
+    },
+    {
+      "id": "taux.prevoyance.2022",
+      "theme": "taux",
+      "effet": {
+        "debut": "2022-06-20",
+        "fin": null,
+        "condition": "Accord du 28 mars 2022 (transport sanitaire), étendu le 20 juin 2022 ; Date d'effet non relevée : date de l'arrêté d'extension",
+        "debut_estime": true
+      },
+      "statut": "brouillon",
+      "source": [
+        {
+          "texte": "KALITEXT000046043318",
+          "article": "KALIARTI000046043329",
+          "num": "4",
+          "titre_texte": "Accord collectif du 28 mars 2022 portant création d'un régime de prévoyance dans les entreprises exerçant des activités de transport sanitaire",
+          "extension": "2022-06-20"
+        }
+      ],
+      "parametres": {
+        "type": "prevoyance",
+        "lignes": [
+          {
+            "libelle": "Régime de prévoyance",
+            "salaries": "Transport sanitaire",
+            "assiette": "Rémunérations brutes limitées à 3 PASS",
+            "taux": 1.2,
+            "taux_employeur": 0.6,
+            "taux_salarie": 0.6,
+            "unite": "pourcent",
+            "repartition": "Au moins 50 % employeur ; dont 0,05 % pour le haut degré de solidarité"
+          }
+        ]
+      },
+      "champ": {
+        "activite": "Transport sanitaire"
+      }
+    },
+    {
+      "id": "taux.paritarisme.2019",
+      "theme": "taux",
+      "effet": {
+        "debut": "2019-12-13",
+        "fin": null,
+        "condition": "Accord du 13 décembre 2018, étendu le 13 décembre 2019 ; Date d'effet non relevée : date de l'arrêté d'extension",
+        "debut_estime": true
+      },
+      "statut": "brouillon",
+      "source": [
+        {
+          "texte": "KALITEXT000038545362",
+          "article": "KALIARTI000038545373",
+          "num": "3",
+          "titre_texte": "Accord du 13 décembre 2018 relatif au fonctionnement et au financement du dialogue social",
+          "extension": "2019-12-13"
+        }
+      ],
+      "parametres": {
+        "type": "paritarisme",
+        "lignes": [
+          {
+            "libelle": "Contribution au dialogue social",
+            "assiette": "Rémunérations brutes limitées à 3 PASS, hors apprentis et alternants",
+            "taux": 0.05,
+            "taux_employeur": 0.025,
+            "taux_salarie": 0.025,
+            "unite": "pourcent",
+            "repartition": "Parts égales employeur et salarié"
+          }
+        ]
+      }
     }
   ],
   "notes": [

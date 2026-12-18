@@ -2065,6 +2065,49 @@
       "notes": [
         "Reprise automatique de l'outil de calcul d'indemnités V4.10 (moteur contrôlé contre le simulateur du Code du travail numérique). Barème en mois de salaire de référence, calculé pour un salarié de 45 ans (et 58 ans si l'âge change le montant)."
       ]
+    },
+    {
+      "id": "taux.prevoyance.2023",
+      "theme": "taux",
+      "effet": {
+        "debut": "2023-01-01",
+        "fin": null,
+        "condition": "1er janvier 2023 (art. 166.2 de la CCN, rédaction de l'avenant du 11 juillet 2023)"
+      },
+      "statut": "brouillon",
+      "source": [
+        {
+          "texte": "KALITEXT000048437108",
+          "article": "KALIARTI000048437198",
+          "num": "23",
+          "titre_texte": "Avenant du 11 juillet 2023 relatif à la modification de la convention collective",
+          "extension": "2023-12-12"
+        }
+      ],
+      "parametres": {
+        "type": "prevoyance",
+        "lignes": [
+          {
+            "libelle": "Cotisation garantie de branche",
+            "salaries": "Cadres (art. 166.1)",
+            "assiette": "Rémunération brute soumise à cotisations, jusqu'à la tranche 2",
+            "taux": 1.12,
+            "taux_employeur": 1.12,
+            "unite": "pourcent"
+          },
+          {
+            "libelle": "Cotisation garantie de branche",
+            "salaries": "Non-cadres",
+            "assiette": "Rémunération brute soumise à cotisations, jusqu'à la tranche 2",
+            "taux": 0.6,
+            "taux_employeur": 0.6,
+            "unite": "pourcent"
+          }
+        ],
+        "notes": [
+          "À la charge exclusive de l'employeur ; taux minorés possibles quand le contrat a constitué des réserves."
+        ]
+      }
     }
   ],
   "sans_disposition": {

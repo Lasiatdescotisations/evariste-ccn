@@ -1227,6 +1227,84 @@
       "notes": [
         "Reprise automatique de l'outil de calcul d'indemnités V4.10 (moteur contrôlé contre le simulateur du Code du travail numérique). Barème en mois de salaire de référence, calculé pour un salarié de 45 ans (et 58 ans si l'âge change le montant)."
       ]
+    },
+    {
+      "id": "taux.sante.2025",
+      "theme": "taux",
+      "effet": {
+        "debut": "2025-01-01",
+        "fin": null,
+        "condition": "1er janvier 2025 (avenant n° 33 du 5 décembre 2024, étendu le 16 mai 2025)"
+      },
+      "statut": "brouillon",
+      "source": [
+        {
+          "texte": "KALITEXT000051472331",
+          "article": "KALIARTI000051472335",
+          "num": "1er",
+          "titre_texte": "Avenant n° 33 du 5 décembre 2024 relatif aux frais de santé",
+          "extension": "2025-05-16"
+        }
+      ],
+      "parametres": {
+        "type": "sante",
+        "lignes": [
+          {
+            "libelle": "Frais de santé",
+            "salaries": "Régime général",
+            "assiette": "PMSS",
+            "taux": 1.6,
+            "unite": "pourcent_pmss",
+            "condition": "62,80 € par mois au 1er janvier 2025"
+          },
+          {
+            "libelle": "Frais de santé",
+            "salaries": "Alsace-Moselle",
+            "assiette": "PMSS",
+            "taux": 1.15,
+            "unite": "pourcent_pmss",
+            "condition": "45,14 € par mois au 1er janvier 2025"
+          }
+        ]
+      }
+    },
+    {
+      "id": "taux.paritarisme.2025",
+      "theme": "taux",
+      "effet": {
+        "debut": "2025-06-08",
+        "fin": null,
+        "condition": "Avenant n° 4 du 26 février 2025 à l'accord du 13 juillet 2000, étendu le 15 mai 2025"
+      },
+      "statut": "brouillon",
+      "source": [
+        {
+          "texte": "KALITEXT000051664619",
+          "article": "KALIARTI000051664623",
+          "num": "1er",
+          "titre_texte": "Avenant n° 4 du 26 février 2025 à l'accord du 13 juillet 2000 relatif au financement du paritarisme",
+          "extension": "2025-05-15"
+        }
+      ],
+      "parametres": {
+        "type": "paritarisme",
+        "lignes": [
+          {
+            "libelle": "Cotisation paritarisme",
+            "assiette": "Salaires soumis à cotisations",
+            "taux": 0.15,
+            "taux_employeur": 0.15,
+            "unite": "pourcent"
+          },
+          {
+            "libelle": "Cotisation dialogue social renforcé",
+            "assiette": "Salaires soumis à cotisations",
+            "taux": 0.1,
+            "taux_employeur": 0.1,
+            "unite": "pourcent"
+          }
+        ]
+      }
     }
   ],
   "sans_disposition": {

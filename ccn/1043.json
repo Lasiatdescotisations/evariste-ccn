@@ -1436,6 +1436,110 @@
       "notes": [
         "Reprise automatique de l'outil de calcul d'indemnités V4.10 (moteur contrôlé contre le simulateur du Code du travail numérique). Barème en mois de salaire de référence, calculé pour un salarié de 45 ans (et 58 ans si l'âge change le montant)."
       ]
+    },
+    {
+      "id": "taux.sante.2026",
+      "theme": "taux",
+      "effet": {
+        "debut": "2026-07-01",
+        "fin": null,
+        "condition": "1er juillet 2026 (avenant n° 6 du 9 mars 2026, étendu le 21 mai 2026)"
+      },
+      "statut": "brouillon",
+      "source": [
+        {
+          "texte": "KALITEXT000054337295",
+          "article": "KALIARTI000054337301",
+          "num": "2",
+          "titre_texte": "Avenant n° 6 du 9 mars 2026 à l'accord du 6 décembre 2013 relatif au régime de prévoyance et de frais de soins de santé",
+          "extension": "2026-05-21"
+        }
+      ],
+      "parametres": {
+        "type": "sante",
+        "lignes": [
+          {
+            "libelle": "Frais de santé : répartition",
+            "salaries": "Salarié isolé",
+            "taux_employeur": 55,
+            "taux_salarie": 45,
+            "repartition": "55 % employeur, 45 % salarié"
+          },
+          {
+            "libelle": "Frais de santé : répartition",
+            "salaries": "Enfant ou conjoint",
+            "taux_salarie": 100,
+            "repartition": "100 % salarié"
+          }
+        ],
+        "notes": [
+          "Montants des cotisations non relevés ; les parts sont exprimées en % de la cotisation."
+        ]
+      }
+    },
+    {
+      "id": "taux.formation.2026",
+      "theme": "taux",
+      "effet": {
+        "debut": "2026-01-01",
+        "fin": null,
+        "condition": "Cotisations appelées à partir du 1er janvier 2026 (avenant n° 112 du 14 février 2025)"
+      },
+      "statut": "brouillon",
+      "source": [
+        {
+          "texte": "KALITEXT000051834530",
+          "article": "KALIARTI000051834535",
+          "num": "2",
+          "titre_texte": "Avenant n° 112 du 14 février 2025 relatif à la cotisation conventionnelle pour la formation professionnelle des personnels d'immeubles",
+          "extension": "2025-06-27"
+        }
+      ],
+      "parametres": {
+        "type": "formation",
+        "lignes": [
+          {
+            "libelle": "Cotisation conventionnelle formation",
+            "salaries": "Établissements de moins de 11 salariés",
+            "assiette": "Masse salariale brute N-1",
+            "taux": 0.13,
+            "taux_employeur": 0.13,
+            "unite": "pourcent",
+            "condition": "En plus de la contribution légale de 0,55 % (total 0,68 %)"
+          }
+        ]
+      }
+    },
+    {
+      "id": "taux.paritarisme.2026",
+      "theme": "taux",
+      "effet": {
+        "debut": "2026-01-01",
+        "fin": null,
+        "condition": "1er janvier 2026 (avenant n° 113 du 14 février 2025)"
+      },
+      "statut": "brouillon",
+      "source": [
+        {
+          "texte": "KALITEXT000051834538",
+          "article": "KALIARTI000051834544",
+          "num": "2",
+          "titre_texte": "Avenant n° 113 du 14 février 2025 relatif au droit syndical national et au financement du dialogue social",
+          "extension": "2025-06-27"
+        }
+      ],
+      "parametres": {
+        "type": "paritarisme",
+        "lignes": [
+          {
+            "libelle": "Contribution conventionnelle au paritarisme",
+            "assiette": "Salaires bruts de l'année précédente",
+            "taux": 0.02,
+            "taux_employeur": 0.02,
+            "unite": "pourcent"
+          }
+        ]
+      }
     }
   ],
   "notes": [
