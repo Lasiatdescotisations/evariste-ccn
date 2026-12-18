@@ -172,6 +172,7 @@ ul.syn li.m-warn{list-style:none;margin-left:-1.1rem;padding:4px 10px;border-lef
 @keyframes c3bob{50%{translate:0 -6px}}
 @media(max-width:600px){.c3s{height:360px}.cb.g{--w:72px;--h:96px;--d:20px;--fz:15px}.c3f{max-height:none}}
 @media(prefers-reduced-motion:reduce){.cb,.cb.p{animation:none;transition:none}}
+.qw{position:relative;display:flex;flex:1 1 280px;max-width:560px}.qw input{flex:1 1 auto;max-width:none;width:100%;padding-right:36px!important}.qw input::-webkit-search-cancel-button{-webkit-appearance:none;display:none}.rech #qx{position:absolute;right:4px;top:50%;transform:translateY(-50%);min-height:0;width:28px;height:28px;padding:0;border:0;border-radius:50%;background:transparent;color:var(--ink);font-size:20px;line-height:1;cursor:pointer;opacity:.6}.rech #qx:hover,.rech #qx:focus-visible{opacity:1;background:rgba(127,127,127,.18)}.rech #qx[hidden]{display:none}
 </style>
 <script>{let d="a";try{d=localStorage.getItem("ccnx_da")||"a"}catch(_){}if(d==="a"||d==="b"||d==="o")document.documentElement.dataset.da=d}</script>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
@@ -184,7 +185,7 @@ ul.syn li.m-warn{list-style:none;margin-left:-1.1rem;padding:4px 10px;border-lef
 <p id="sous">Règles conventionnelles sourcées article par article, avec leurs périodes d'effet.</p>
 <button id="favb" class="favb" type="button" aria-pressed="false" hidden>☆ Ajouter à mes favoris</button>
 <div class="vues" id="vues" role="group" aria-label="Vue"><button data-v="ccn">Conventions</button><button data-v="ct">Code du travail</button><button data-v="par">Paramètres</button></div>
-<div class="rech" id="rech"><input id="q" type="search" placeholder="Rechercher une convention : IDCC, nom, abréviation, métier (ex. 1486, syntec, coiffeur, HCR)" aria-label="Rechercher une convention" autocomplete="off"><button id="favf" type="button" aria-pressed="false">★ Mes favoris</button><span id="qn"></span></div>
+<div class="rech" id="rech"><span class="qw"><input id="q" type="search" placeholder="Rechercher une convention : IDCC, nom, abréviation, métier (ex. 1486, syntec, coiffeur, HCR)" aria-label="Rechercher une convention" autocomplete="off"><button id="qx" type="button" aria-label="Effacer la recherche" title="Effacer la recherche" hidden>×</button></span><button id="favf" type="button" aria-pressed="false">★ Mes favoris</button><span id="qn"></span></div>
 <div class="ccns" id="ccns" role="group" aria-label="Convention"></div>
 <div class="c3d" id="c3d" hidden></div>
 <label id="adhl" class="adh" hidden><input type="checkbox" id="adh"> Entreprise adhérente à une organisation signataire des textes non étendus</label>
@@ -415,8 +416,9 @@ function draw(){
   <div class="src">Sources : ${r.source.map(s=>(s.article?`<a href="https://www.legifrance.gouv.fr/conv_coll/id/${e(s.article)}" target="_blank" rel="noopener">art. ${e(s.num)}</a>`:`<a href="${e(s.url)}" target="_blank" rel="noopener">${e(s.num)} (source secondaire)</a>`)+` ${e(s.titre_texte||"")}${s.extension?" (extension publiée le "+e(fd(s.extension))+")":""}`).join(" ; ")}</div>
   ${r.notes?.length?`<ul>${r.notes.map(n=>`<li>${e(n)}</li>`).join("")}</ul>`:""}${ghLiens(c,r)}</section>`}).join(""):"")+(sd?`<p class="none">${e(sd)}</p>`:"")+(!rs.length&&th==="absences"?absLegal(sd):"")+(!rs.length&&th==="anciennete_absences"?ancLegalTab(sd):"")+(!rs.length&&th==="assiette_minima"?ragLegal():"")+(!rs.length&&th==="contrats_particuliers"?contratsLegal():"")+(!rs.length&&!sd&&!["absences","anciennete_absences","assiette_minima","contrats_particuliers"].includes(th)?`<p class="none">Thème pas encore relevé pour cette convention.</p>`:"")+(!rs.length?ghLiens(c,null):"")+(c.notes?.length&&th==="minima"?`<ul>${c.notes.map(n=>`<li>${e(n)}</li>`).join("")}</ul>`:"");
 }
-document.getElementById("q").addEventListener("input",ev=>{q=ev.target.value;const L=IX.map(ix=>[ix.c,score(ix,q)]).filter(x=>x[1]>0).sort((a,b)=>b[1]-a[1]);if(q.trim()&&L.length&&!L.some(([c])=>c.idcc===cur))cur=L[0][0].idcc;draw()});
-document.getElementById("q").addEventListener("keydown",ev=>{if(ev.key==="Enter"){const b=document.querySelector("#ccns button");if(b){cur=b.dataset.c;draw()}}});
+document.getElementById("q").addEventListener("input",ev=>{q=ev.target.value;document.getElementById("qx").hidden=!q;const L=IX.map(ix=>[ix.c,score(ix,q)]).filter(x=>x[1]>0).sort((a,b)=>b[1]-a[1]);if(q.trim()&&L.length&&!L.some(([c])=>c.idcc===cur))cur=L[0][0].idcc;draw()});
+document.getElementById("qx").addEventListener("click",()=>{const i=document.getElementById("q");i.value="";i.dispatchEvent(new Event("input"));i.focus()});
+document.getElementById("q").addEventListener("keydown",ev=>{if(ev.key==="Escape"&&ev.target.value){ev.preventDefault();document.getElementById("qx").click();return}if(ev.key==="Enter"){const b=document.querySelector("#ccns button");if(b){cur=b.dataset.c;draw()}}});
 document.getElementById("ccns").addEventListener("click",ev=>{const b=ev.target.closest("button");if(b){cur=b.dataset.c;draw()}});
 document.getElementById("themes").addEventListener("click",ev=>{const b=ev.target.closest("button");if(!b)return;if(b.dataset.s)cts=b.dataset.s;else th=b.dataset.t;draw()});
 document.getElementById("vues").addEventListener("click",ev=>{const b=ev.target.closest("button");if(b){vue=b.dataset.v;draw()}});
