@@ -1,0 +1,1450 @@
+{
+  "idcc": "3013",
+  "titre": "Convention collective nationale de la librairie du 24 mars 2011",
+  "titre_court": "Librairie",
+  "mots_cles": [
+    "librairie",
+    "libraire",
+    "livres",
+    "vente de livres",
+    "SLF"
+  ],
+  "kali": {
+    "cont": "KALICONT000027180935",
+    "piste": "2026-12-19"
+  },
+  "classifications": [
+    {
+      "id": "classif",
+      "libelle": "Niveaux 1 à 12 (accord de classification de la branche)",
+      "niveaux": [
+        {
+          "id": "1",
+          "libelle": "Niveau 1",
+          "categorie": "employe",
+          "alias_dsn": [
+            "^\\s*(niv(eau)?)?\\s*0?1\\s*$"
+          ]
+        },
+        {
+          "id": "2",
+          "libelle": "Niveau 2",
+          "categorie": "employe",
+          "alias_dsn": [
+            "^\\s*(niv(eau)?)?\\s*0?2\\s*$"
+          ]
+        },
+        {
+          "id": "3",
+          "libelle": "Niveau 3",
+          "categorie": "employe",
+          "alias_dsn": [
+            "^\\s*(niv(eau)?)?\\s*0?3\\s*$"
+          ]
+        },
+        {
+          "id": "4",
+          "libelle": "Niveau 4",
+          "categorie": "employe",
+          "alias_dsn": [
+            "^\\s*(niv(eau)?)?\\s*0?4\\s*$"
+          ]
+        },
+        {
+          "id": "5",
+          "libelle": "Niveau 5",
+          "categorie": "employe",
+          "alias_dsn": [
+            "^\\s*(niv(eau)?)?\\s*0?5\\s*$"
+          ]
+        },
+        {
+          "id": "6",
+          "libelle": "Niveau 6",
+          "categorie": "agent_maitrise",
+          "alias_dsn": [
+            "^\\s*(niv(eau)?)?\\s*0?6\\s*$"
+          ]
+        },
+        {
+          "id": "7",
+          "libelle": "Niveau 7",
+          "categorie": "agent_maitrise",
+          "alias_dsn": [
+            "^\\s*(niv(eau)?)?\\s*0?7\\s*$"
+          ]
+        },
+        {
+          "id": "8",
+          "libelle": "Niveau 8",
+          "categorie": "agent_maitrise",
+          "alias_dsn": [
+            "^\\s*(niv(eau)?)?\\s*0?8\\s*$"
+          ]
+        },
+        {
+          "id": "9",
+          "libelle": "Niveau 9",
+          "categorie": "cadre",
+          "alias_dsn": [
+            "^\\s*(niv(eau)?)?\\s*0?9\\s*$"
+          ]
+        },
+        {
+          "id": "10",
+          "libelle": "Niveau 10",
+          "categorie": "cadre",
+          "alias_dsn": [
+            "^\\s*(niv(eau)?)?\\s*0?10\\s*$"
+          ]
+        },
+        {
+          "id": "11",
+          "libelle": "Niveau 11",
+          "categorie": "cadre",
+          "alias_dsn": [
+            "^\\s*(niv(eau)?)?\\s*0?11\\s*$"
+          ]
+        },
+        {
+          "id": "12",
+          "libelle": "Niveau 12",
+          "categorie": "cadre",
+          "alias_dsn": [
+            "^\\s*(niv(eau)?)?\\s*0?12\\s*$"
+          ]
+        }
+      ]
+    }
+  ],
+  "regles": [
+    {
+      "id": "minima.2026-04",
+      "theme": "minima",
+      "effet": {
+        "debut": "2026-04-01",
+        "condition": "Accord du 25 novembre 2025, en vigueur le 1er jour du mois suivant la publication de l'arrêté d'extension (JO du 5 mars 2026)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-19",
+      "source": [
+        {
+          "texte": "KALITEXT000054034034",
+          "titre_texte": "Accord du 25 novembre 2025 relatif aux salaires minima et à la prime d'ancienneté",
+          "article": "KALIARTI000054034040",
+          "num": "3",
+          "extension": "2026-03-05"
+        }
+      ],
+      "parametres": {
+        "unite": "mensuel",
+        "base_horaire_mensuelle": 151.67,
+        "valeurs": [
+          {
+            "niveau": "1",
+            "montant": 1834
+          },
+          {
+            "niveau": "2",
+            "montant": 1848
+          },
+          {
+            "niveau": "3",
+            "montant": 1862
+          },
+          {
+            "niveau": "4",
+            "montant": 1876
+          },
+          {
+            "niveau": "5",
+            "montant": 1952
+          },
+          {
+            "niveau": "6",
+            "montant": 2037
+          },
+          {
+            "niveau": "7",
+            "montant": 2209
+          },
+          {
+            "niveau": "8",
+            "montant": 2426
+          },
+          {
+            "niveau": "9",
+            "montant": 2635
+          },
+          {
+            "niveau": "10",
+            "montant": 3175
+          },
+          {
+            "niveau": "11",
+            "montant": 3620
+          },
+          {
+            "niveau": "12",
+            "montant": 3965
+          }
+        ]
+      },
+      "notes": [
+        "Rémunération minimum mensuelle brute garantie pour 151,67 heures en moyenne, hors heures supplémentaires et complémentaires.",
+        "Niveaux 1 à 4 (1 834 € à 1 876 €) sous le SMIC mensuel (1 897,35 € au 1er décembre 2026) : le SMIC s'applique."
+      ]
+    },
+    {
+      "id": "rag",
+      "theme": "assiette_minima",
+      "effet": {
+        "debut": "2026-04-01",
+        "condition": "Accord du 25 novembre 2025, en vigueur le 1er jour du mois suivant la publication de l'arrêté d'extension (JO du 5 mars 2026)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-19",
+      "source": [
+        {
+          "texte": "KALITEXT000054034034",
+          "titre_texte": "Accord du 25 novembre 2025 relatif aux salaires minima et à la prime d'ancienneté",
+          "article": "KALIARTI000054034039",
+          "num": "2",
+          "extension": "2026-03-05"
+        }
+      ],
+      "parametres": {
+        "periode": "mensuelle",
+        "inclus": [
+          "Rémunération mensuelle brute"
+        ],
+        "exclus": [
+          "Heures supplémentaires et leurs majorations",
+          "Heures complémentaires",
+          "Prime d'ancienneté (barème distinct)"
+        ],
+        "formule": "Rémunération mensuelle brute hors heures supplémentaires et complémentaires ≥ minimum du niveau (au prorata pour le temps partiel)."
+      }
+    },
+    {
+      "id": "essai",
+      "theme": "periode_essai",
+      "effet": {
+        "debut": "2012-09-01",
+        "condition": "Convention du 24 mars 2011 étendue par arrêté (JO du 21 août 2012)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-19",
+      "source": [
+        {
+          "texte": "KALITEXT000027180940",
+          "titre_texte": "Convention collective nationale de la librairie du 24 mars 2011",
+          "article": "KALIARTI000027180984",
+          "num": "17",
+          "extension": "2012-08-21"
+        }
+      ],
+      "parametres": {
+        "conclu_le": "2011-03-24",
+        "lignes": [
+          {
+            "categories": [
+              "employe"
+            ],
+            "duree": 2,
+            "unite": "mois",
+            "renouvellement": 1
+          },
+          {
+            "categories": [
+              "agent_maitrise"
+            ],
+            "duree": 3,
+            "unite": "mois",
+            "renouvellement": 1
+          },
+          {
+            "categories": [
+              "cadre"
+            ],
+            "duree": 4,
+            "unite": "mois",
+            "renouvellement": 2
+          }
+        ]
+      },
+      "notes": [
+        "Toute absence suspend et prolonge la période d'essai."
+      ]
+    },
+    {
+      "id": "preavis",
+      "theme": "preavis",
+      "effet": {
+        "debut": "2012-09-01",
+        "condition": "Convention du 24 mars 2011 étendue par arrêté (JO du 21 août 2012)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-19",
+      "source": [
+        {
+          "texte": "KALITEXT000027180940",
+          "titre_texte": "Convention collective nationale de la librairie du 24 mars 2011",
+          "article": "KALIARTI000027180999",
+          "num": "28",
+          "extension": "2012-08-21"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "motif": "demission",
+            "categories": [
+              "employe"
+            ],
+            "duree": 1,
+            "unite": "mois"
+          },
+          {
+            "motif": "licenciement",
+            "categories": [
+              "employe"
+            ],
+            "duree": 1,
+            "unite": "mois"
+          },
+          {
+            "motif": "licenciement",
+            "categories": [
+              "employe"
+            ],
+            "anciennete_min_annees": 2,
+            "duree": 2,
+            "unite": "mois"
+          },
+          {
+            "motif": "demission",
+            "categories": [
+              "agent_maitrise"
+            ],
+            "duree": 2,
+            "unite": "mois"
+          },
+          {
+            "motif": "licenciement",
+            "categories": [
+              "agent_maitrise"
+            ],
+            "duree": 2,
+            "unite": "mois"
+          },
+          {
+            "motif": "demission",
+            "categories": [
+              "cadre"
+            ],
+            "duree": 3,
+            "unite": "mois"
+          },
+          {
+            "motif": "licenciement",
+            "categories": [
+              "cadre"
+            ],
+            "duree": 3,
+            "unite": "mois"
+          }
+        ]
+      }
+    },
+    {
+      "id": "maladie",
+      "theme": "maladie",
+      "effet": {
+        "debut": "2012-09-01",
+        "condition": "Convention du 24 mars 2011 étendue par arrêté (JO du 21 août 2012)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-19",
+      "source": [
+        {
+          "texte": "KALITEXT000027180940",
+          "titre_texte": "Convention collective nationale de la librairie du 24 mars 2011",
+          "article": "KALIARTI000027180993",
+          "num": "23",
+          "extension": "2012-08-21"
+        }
+      ],
+      "parametres": {
+        "origine": "non_professionnelle",
+        "carence_jours": 7,
+        "anciennete_min_mois": 12,
+        "deduction_ij": "brutes",
+        "assiette": "brut",
+        "base": "rémunération brute qu'il aurait perçue",
+        "periode_reference_mois": 12,
+        "paliers": [
+          {
+            "anciennete_min_annees": 1,
+            "periodes": [
+              {
+                "jours": 30,
+                "taux": 90
+              },
+              {
+                "jours": 30,
+                "taux": 66
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 6,
+            "periodes": [
+              {
+                "jours": 40,
+                "taux": 90
+              },
+              {
+                "jours": 40,
+                "taux": 66
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 11,
+            "periodes": [
+              {
+                "jours": 50,
+                "taux": 90
+              },
+              {
+                "jours": 50,
+                "taux": 66
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 16,
+            "periodes": [
+              {
+                "jours": 60,
+                "taux": 90
+              },
+              {
+                "jours": 60,
+                "taux": 66
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 21,
+            "periodes": [
+              {
+                "jours": 70,
+                "taux": 90
+              },
+              {
+                "jours": 70,
+                "taux": 66
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 26,
+            "periodes": [
+              {
+                "jours": 80,
+                "taux": 90
+              },
+              {
+                "jours": 80,
+                "taux": 66
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 31,
+            "periodes": [
+              {
+                "jours": 90,
+                "taux": 90
+              },
+              {
+                "jours": 90,
+                "taux": 66
+              }
+            ]
+          }
+        ]
+      },
+      "notes": [
+        "Non-cadres et cadres : 30 jours à 90 % puis 30 jours à 66 % à partir du 8e jour, +10 jours par tranche de 5 ans au-delà de la 1re année, 90 jours au plus par période.",
+        "Cadres : après 3 ans, dès le 1er jour, 90 jours à 90 % ; après 10 ans, + 60 jours à 66 % ; après 15 ans, + 90 jours à 66 %."
+      ]
+    },
+    {
+      "id": "maladie.cadres",
+      "theme": "maladie",
+      "effet": {
+        "debut": "2012-09-01",
+        "condition": "Convention du 24 mars 2011 étendue par arrêté (JO du 21 août 2012)."
+      },
+      "champ": {
+        "categories": [
+          "cadre"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-19",
+      "source": [
+        {
+          "texte": "KALITEXT000027180940",
+          "titre_texte": "Convention collective nationale de la librairie du 24 mars 2011",
+          "article": "KALIARTI000027180993",
+          "num": "23",
+          "extension": "2012-08-21"
+        }
+      ],
+      "parametres": {
+        "origine": "non_professionnelle",
+        "carence_jours": 0,
+        "anciennete_min_mois": 36,
+        "deduction_ij": "brutes",
+        "assiette": "brut",
+        "base": "rémunération brute qu'il aurait perçue",
+        "periode_reference_mois": 12,
+        "paliers": [
+          {
+            "anciennete_min_annees": 3,
+            "periodes": [
+              {
+                "jours": 90,
+                "taux": 90
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 10,
+            "periodes": [
+              {
+                "jours": 90,
+                "taux": 90
+              },
+              {
+                "jours": 60,
+                "taux": 66
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 15,
+            "periodes": [
+              {
+                "jours": 90,
+                "taux": 90
+              },
+              {
+                "jours": 90,
+                "taux": 66
+              }
+            ]
+          }
+        ]
+      },
+      "notes": [
+        "Régime propre aux cadres à partir de 3 ans d'ancienneté ; avant, régime général de l'article."
+      ]
+    },
+    {
+      "id": "maladie.at",
+      "theme": "maladie",
+      "effet": {
+        "debut": "2012-09-01",
+        "condition": "Convention du 24 mars 2011 étendue par arrêté (JO du 21 août 2012)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-19",
+      "source": [
+        {
+          "texte": "KALITEXT000027180940",
+          "titre_texte": "Convention collective nationale de la librairie du 24 mars 2011",
+          "article": "KALIARTI000027180994",
+          "num": "24",
+          "extension": "2012-08-21"
+        },
+        {
+          "texte": "KALITEXT000027180940",
+          "titre_texte": "Convention collective nationale de la librairie du 24 mars 2011",
+          "article": "KALIARTI000027180993",
+          "num": "23",
+          "extension": "2012-08-21"
+        }
+      ],
+      "parametres": {
+        "origine": "professionnelle",
+        "carence_jours": 0,
+        "anciennete_min_mois": 0,
+        "deduction_ij": "brutes",
+        "assiette": "brut",
+        "base": "rémunération brute qu'il aurait perçue",
+        "periode_reference_mois": 12,
+        "paliers": [
+          {
+            "anciennete_min_annees": 0,
+            "periodes": [
+              {
+                "jours": 30,
+                "taux": 90
+              },
+              {
+                "jours": 30,
+                "taux": 66
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 6,
+            "periodes": [
+              {
+                "jours": 40,
+                "taux": 90
+              },
+              {
+                "jours": 40,
+                "taux": 66
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 11,
+            "periodes": [
+              {
+                "jours": 50,
+                "taux": 90
+              },
+              {
+                "jours": 50,
+                "taux": 66
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 16,
+            "periodes": [
+              {
+                "jours": 60,
+                "taux": 90
+              },
+              {
+                "jours": 60,
+                "taux": 66
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 21,
+            "periodes": [
+              {
+                "jours": 70,
+                "taux": 90
+              },
+              {
+                "jours": 70,
+                "taux": 66
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 26,
+            "periodes": [
+              {
+                "jours": 80,
+                "taux": 90
+              },
+              {
+                "jours": 80,
+                "taux": 66
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 31,
+            "periodes": [
+              {
+                "jours": 90,
+                "taux": 90
+              },
+              {
+                "jours": 90,
+                "taux": 66
+              }
+            ]
+          }
+        ]
+      },
+      "notes": [
+        "Accident du travail ou de trajet, maladie professionnelle : sans condition d'ancienneté, dès le 1er jour."
+      ]
+    },
+    {
+      "id": "majorations",
+      "theme": "majorations",
+      "effet": {
+        "debut": "2012-09-01",
+        "condition": "Convention du 24 mars 2011 étendue par arrêté (JO du 21 août 2012)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-19",
+      "source": [
+        {
+          "texte": "KALITEXT000027180940",
+          "titre_texte": "Convention collective nationale de la librairie du 24 mars 2011",
+          "article": "KALIARTI000027181021",
+          "num": "44",
+          "extension": "2012-08-21"
+        },
+        {
+          "texte": "KALITEXT000027180940",
+          "titre_texte": "Convention collective nationale de la librairie du 24 mars 2011",
+          "article": "KALIARTI000027181034",
+          "num": "55",
+          "extension": "2012-08-21"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "heures_complementaires",
+            "libelle": "Heures complémentaires au-delà du dixième (jusqu'au tiers)",
+            "taux": 25,
+            "unite": "pourcent"
+          },
+          {
+            "type": "jour_ferie",
+            "libelle": "Heures travaillées un jour de fête légale",
+            "taux": 50,
+            "unite": "pourcent"
+          }
+        ]
+      },
+      "notes": [
+        "Heures supplémentaires : taux légaux.",
+        "Librairies distribuant la presse et ouvertes les jours fériés : régime dérogatoire (art. 55)."
+      ]
+    },
+    {
+      "id": "temps",
+      "theme": "temps_travail",
+      "effet": {
+        "debut": "2012-09-01",
+        "condition": "Convention du 24 mars 2011 étendue par arrêté (JO du 21 août 2012)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-19",
+      "source": [
+        {
+          "texte": "KALITEXT000027180940",
+          "titre_texte": "Convention collective nationale de la librairie du 24 mars 2011",
+          "article": "KALIARTI000027181021",
+          "num": "44",
+          "extension": "2012-08-21"
+        },
+        {
+          "texte": "KALITEXT000027180940",
+          "titre_texte": "Convention collective nationale de la librairie du 24 mars 2011",
+          "article": "KALIARTI000027181019",
+          "num": "42",
+          "extension": "2012-08-21"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "complementaires_limite",
+            "libelle": "Heures complémentaires",
+            "valeur": "Jusqu'au tiers de la durée contractuelle"
+          },
+          {
+            "type": "autre",
+            "libelle": "Variation sur 4 semaines",
+            "valeur": "35 à 39 h par semaine, jusqu'à 2 jours de repos par mois pour 39 h"
+          }
+        ]
+      }
+    },
+    {
+      "id": "feries",
+      "theme": "feries",
+      "effet": {
+        "debut": "2012-09-01",
+        "condition": "Convention du 24 mars 2011 étendue par arrêté (JO du 21 août 2012)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-19",
+      "source": [
+        {
+          "texte": "KALITEXT000027180940",
+          "titre_texte": "Convention collective nationale de la librairie du 24 mars 2011",
+          "article": "KALIARTI000027181034",
+          "num": "55",
+          "extension": "2012-08-21"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "chomes",
+            "libelle": "Jours fériés chômés garantis",
+            "jours": 5,
+            "valeur": "Au moins 5 jours de fête légale chômés en plus du 1er mai"
+          },
+          {
+            "type": "maintien_salaire",
+            "libelle": "Chômage des jours fériés",
+            "valeur": "Sans réduction de rémunération, sous condition de présence la veille et le lendemain"
+          },
+          {
+            "type": "travaille",
+            "libelle": "Jour férié travaillé",
+            "valeur": "Majoration de 50 %"
+          },
+          {
+            "type": "autre",
+            "libelle": "Jour férié chômé coïncidant avec le repos habituel",
+            "valeur": "1 jour de compensation"
+          }
+        ]
+      }
+    },
+    {
+      "id": "conges",
+      "theme": "conges",
+      "effet": {
+        "debut": "2012-09-01",
+        "condition": "Convention du 24 mars 2011 étendue par arrêté (JO du 21 août 2012)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-19",
+      "source": [
+        {
+          "texte": "KALITEXT000027180940",
+          "titre_texte": "Convention collective nationale de la librairie du 24 mars 2011",
+          "article": "KALIARTI000027181032",
+          "num": "53",
+          "extension": "2012-08-21"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "anciennete",
+            "libelle": "Congé d'ancienneté",
+            "jours": 1,
+            "anciennete_min_annees": 10
+          },
+          {
+            "type": "anciennete",
+            "libelle": "Congé d'ancienneté",
+            "jours": 2,
+            "anciennete_min_annees": 15
+          },
+          {
+            "type": "anciennete",
+            "libelle": "Congé d'ancienneté",
+            "jours": 3,
+            "anciennete_min_annees": 20
+          },
+          {
+            "type": "anciennete",
+            "libelle": "Congé d'ancienneté",
+            "jours": 4,
+            "anciennete_min_annees": 25
+          },
+          {
+            "type": "anciennete",
+            "libelle": "Congé d'ancienneté",
+            "jours": 5,
+            "anciennete_min_annees": 30
+          },
+          {
+            "type": "anciennete",
+            "libelle": "Congé d'ancienneté",
+            "jours": 6,
+            "anciennete_min_annees": 35
+          }
+        ]
+      },
+      "notes": [
+        "1 jour à 10 ans, 2 à 15 ans, 3 à 20 ans, 4 à 25 ans, 5 à 30 ans, 6 à 35 ans ; pris hors calendrier des congés principaux."
+      ]
+    },
+    {
+      "id": "absences",
+      "theme": "absences",
+      "effet": {
+        "debut": "2012-09-01",
+        "condition": "Convention du 24 mars 2011 étendue par arrêté (JO du 21 août 2012)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-19",
+      "source": [
+        {
+          "texte": "KALITEXT000027180940",
+          "titre_texte": "Convention collective nationale de la librairie du 24 mars 2011",
+          "article": "KALIARTI000027181033",
+          "num": "54",
+          "extension": "2012-08-21"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "evenement": "mariage_pacs",
+            "libelle": "Mariage ou PACS du salarié",
+            "jours": 4,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "deces_conjoint",
+            "libelle": "Décès du conjoint",
+            "jours": 4,
+            "unite": "ouvres",
+            "condition": "+ temps de voyage aller-retour"
+          },
+          {
+            "evenement": "deces_parent",
+            "libelle": "Décès du père ou de la mère",
+            "jours": 4,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "deces_enfant",
+            "libelle": "Décès d'un enfant",
+            "jours": 4,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "deces_frere_soeur",
+            "libelle": "Décès d'un frère, d'une sœur, d'un beau-frère ou d'une belle-sœur",
+            "jours": 2,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "deces_beau_parent",
+            "libelle": "Décès d'un beau-parent",
+            "jours": 2,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "mariage_enfant",
+            "libelle": "Mariage d'un enfant, du père ou de la mère",
+            "jours": 1,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "naissance",
+            "libelle": "Naissance ou adoption",
+            "jours": 3,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "enfant_malade",
+            "libelle": "Enfant malade de moins de 12 ans (1 an d'ancienneté)",
+            "jours": 1,
+            "unite": "ouvrables",
+            "anciennete_min_mois": 12,
+            "condition": "1 jour par maladie, 6 jours par an"
+          },
+          {
+            "evenement": "demenagement",
+            "libelle": "Déménagement (1 an d'ancienneté)",
+            "jours": 1,
+            "unite": "ouvrables",
+            "anciennete_min_mois": 12
+          }
+        ]
+      },
+      "notes": [
+        "Le minimum légal (L3142-4) s'applique pour le décès d'un enfant (12 ou 14 jours ouvrés), du conjoint et des parents (3 j), d'un frère ou d'une sœur (3 j), et le handicap d'un enfant (5 j)."
+      ]
+    },
+    {
+      "id": "anciennete",
+      "theme": "anciennete",
+      "effet": {
+        "debut": "2026-04-01",
+        "condition": "Accord du 25 novembre 2025, en vigueur le 1er jour du mois suivant la publication de l'arrêté d'extension (JO du 5 mars 2026)."
+      },
+      "champ": {
+        "categories": [
+          "employe",
+          "agent_maitrise"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-19",
+      "source": [
+        {
+          "texte": "KALITEXT000054034034",
+          "titre_texte": "Accord du 25 novembre 2025 relatif aux salaires minima et à la prime d'ancienneté",
+          "article": "KALIARTI000054034042",
+          "num": "4.1",
+          "extension": "2026-03-05"
+        }
+      ],
+      "parametres": {
+        "base": "montant_fixe",
+        "annees_min": 3,
+        "incluse_dans_minimum": false,
+        "paliers": [
+          {
+            "annees": 3,
+            "taux": 30
+          },
+          {
+            "annees": 6,
+            "taux": 50
+          },
+          {
+            "annees": 9,
+            "taux": 60
+          },
+          {
+            "annees": 12,
+            "taux": 80
+          },
+          {
+            "annees": 15,
+            "taux": 100
+          },
+          {
+            "annees": 20,
+            "taux": 120
+          }
+        ]
+      },
+      "notes": [
+        "Niveaux 1 à 8 : montant brut mensuel pour 151,67 heures, au prorata du temps partiel."
+      ]
+    },
+    {
+      "id": "anciennete.cadres",
+      "theme": "anciennete",
+      "effet": {
+        "debut": "2026-04-01",
+        "condition": "Accord du 25 novembre 2025, en vigueur le 1er jour du mois suivant la publication de l'arrêté d'extension (JO du 5 mars 2026)."
+      },
+      "champ": {
+        "categories": [
+          "cadre"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-19",
+      "source": [
+        {
+          "texte": "KALITEXT000054034034",
+          "titre_texte": "Accord du 25 novembre 2025 relatif aux salaires minima et à la prime d'ancienneté",
+          "article": "KALIARTI000054034043",
+          "num": "4.2",
+          "extension": "2026-03-05"
+        }
+      ],
+      "parametres": {
+        "base": "montant_fixe",
+        "annees_min": 12,
+        "incluse_dans_minimum": false,
+        "paliers": [
+          {
+            "annees": 12,
+            "taux": 26
+          },
+          {
+            "annees": 15,
+            "taux": 33
+          },
+          {
+            "annees": 20,
+            "taux": 40
+          }
+        ]
+      },
+      "notes": [
+        "Niveaux 9 à 12 : mise en place sur 3 ans ; montants année N (avril 2026) : 26 / 33 / 40 € ; N+1 (avril 2027) : 53 / 66 / 80 € ; N+2 (avril 2028) : 80 / 100 / 120 €."
+      ]
+    },
+    {
+      "id": "indemnites.3013",
+      "theme": "indemnites",
+      "effet": {
+        "debut": "2026-11-24",
+        "debut_estime": true,
+        "condition": "Règle en vigueur à la date de l'outil de calcul d'indemnités V4.10 (novembre 2026) ; date d'effet du texte non relevée."
+      },
+      "statut": "brouillon",
+      "source": [
+        {
+          "texte": "KALITEXT000027180940",
+          "titre_texte": "Convention collective nationale de la librairie du 24 mars 2011",
+          "article": "KALIARTI000027181000",
+          "num": "29",
+          "extension": "2012-08-21"
+        },
+        {
+          "texte": "KALITEXT000027180940",
+          "titre_texte": "Convention collective nationale de la librairie du 24 mars 2011",
+          "article": "KALIARTI000027181003",
+          "num": "31",
+          "extension": "2012-08-21"
+        }
+      ],
+      "parametres": {
+        "salaire_reference": "max_12_3",
+        "lignes": [
+          {
+            "motifs": [
+              "licenciement",
+              "inaptitude_non_pro",
+              "rupture_conventionnelle"
+            ],
+            "formule": "Librairie (art. 29) : 1/5 de mois par année = 2 mois",
+            "anciennete_min_mois": 12,
+            "comparaison_legal": "moins_favorable",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0.2,
+                "legal": 0.25
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0.4,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 1,
+                "legal": 1.25
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 1.6,
+                "legal": 2.0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 2,
+                "legal": 2.5
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 3.6667,
+                "legal": 4.1667
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 5.3333,
+                "legal": 5.8333
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 7,
+                "legal": 7.5
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 8.6667,
+                "legal": 9.1667
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 12,
+                "legal": 12.5
+              }
+            ]
+          },
+          {
+            "motifs": [
+              "inaptitude_pro"
+            ],
+            "formule": "Librairie (art. 29) : 1/5 de mois par année = 2 mois",
+            "anciennete_min_mois": 12,
+            "comparaison_legal": "moins_favorable",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0.2,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0.4,
+                "legal": 1.0
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 1,
+                "legal": 2.5
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 1.6,
+                "legal": 4.0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 2,
+                "legal": 5.0
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 3.6667,
+                "legal": 8.3333
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 5.3333,
+                "legal": 11.6667
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 7,
+                "legal": 15.0
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 8.6667,
+                "legal": 18.3333
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 12,
+                "legal": 25.0
+              }
+            ]
+          },
+          {
+            "motifs": [
+              "mise_retraite"
+            ],
+            "formule": "Librairie (art. 31) : 1/5 de mois par année = 2 mois",
+            "anciennete_min_mois": 12,
+            "comparaison_legal": "moins_favorable",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0.2,
+                "legal": 0.25
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0.4,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 1,
+                "legal": 1.25
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 1.6,
+                "legal": 2.0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 2,
+                "legal": 2.5
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 3.6667,
+                "legal": 4.1667
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 5.3333,
+                "legal": 5.8333
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 7,
+                "legal": 7.5
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 8.6667,
+                "legal": 9.1667
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 12,
+                "legal": 12.5
+              }
+            ]
+          },
+          {
+            "motifs": [
+              "depart_retraite"
+            ],
+            "formule": "Librairie départ retraite (art. 31) : 10 an(s) d'ancienneté → 1,5 mois de salaire",
+            "anciennete_min_mois": 60,
+            "comparaison_legal": "plus_favorable",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 0.5,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 0.5,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 1.5,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 2,
+                "legal": 1
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 2.5,
+                "legal": 1.5
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 2.5,
+                "legal": 1.5
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 3,
+                "legal": 2
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 3,
+                "legal": 2
+              }
+            ]
+          }
+        ],
+        "notes": [
+          "Relu sur Légifrance (art. 29 et 31). Licenciement : dès 1 an, 1/5 de mois par année + 2/15 au-delà de 10 ans (inférieur au légal) ; salaire le plus favorable des 12 ou 3 derniers mois. Mise à la retraite : au moins l'indemnité conventionnelle de licenciement.",
+          "Départ volontaire (art. 31) : 1/2 mois après 5 ans, 1,5 après 10, 2 après 15, 2,5 après 20, 3 après 30 (« après N ans » = N ans révolus, lecture arbitrée par l'auteur).",
+          "Inaptitude d'origine professionnelle : l'indemnité conventionnelle est doublée (lecture de l'outil de calcul d'indemnités)."
+        ]
+      },
+      "notes": [
+        "Reprise automatique de l'outil de calcul d'indemnités V4.10 (moteur contrôlé contre le simulateur du Code du travail numérique). Barème en mois de salaire de référence, calculé pour un salarié de 45 ans (et 58 ans si l'âge change le montant)."
+      ]
+    },
+    {
+      "id": "taux.prevoyance.2021",
+      "theme": "taux",
+      "effet": {
+        "debut": "2021-01-01",
+        "fin": null,
+        "condition": "Accord du 2 juillet 2018, art. 8, réécrit par l'avenant n° 1 du 8 décembre 2020"
+      },
+      "statut": "brouillon",
+      "source": [
+        {
+          "texte": "KALITEXT000043710199",
+          "article": "KALIARTI000043710204",
+          "num": "2",
+          "titre_texte": "Avenant n° 1 du 8 décembre 2020 à l'accord du 2 juillet 2018 relatif au régime de prévoyance",
+          "extension": null
+        }
+      ],
+      "parametres": {
+        "type": "prevoyance",
+        "lignes": [
+          {
+            "libelle": "Prévoyance (décès, rente, incapacité, invalidité)",
+            "salaries": "Cadres",
+            "assiette": "Tranche 1",
+            "taux": 2.38,
+            "unite": "pourcent",
+            "condition": "Employeur 1,50 % puis 50 % du différentiel"
+          },
+          {
+            "libelle": "Prévoyance (décès, rente, incapacité, invalidité)",
+            "salaries": "Cadres",
+            "assiette": "Tranche 2",
+            "taux": 1.58,
+            "unite": "pourcent",
+            "condition": "50 % employeur, 50 % salarié"
+          },
+          {
+            "libelle": "Prévoyance (décès, rente, incapacité, invalidité)",
+            "salaries": "Non-cadres",
+            "assiette": "Tranches 1 et 2",
+            "taux": 1.1,
+            "taux_employeur": 0.55,
+            "taux_salarie": 0.55,
+            "unite": "pourcent"
+          }
+        ]
+      },
+      "notes": [
+        "Taux fixés pour 2021 et 2022 ; l'avenant n° 2 du 19 septembre 2024 modifie les prestations sans nouveau taux dans KALI."
+      ]
+    },
+    {
+      "id": "taux.formation.2016",
+      "theme": "taux",
+      "effet": {
+        "debut": "2016-01-01",
+        "fin": null,
+        "condition": "Accord du 16 septembre 2015, art. 4"
+      },
+      "statut": "brouillon",
+      "source": [
+        {
+          "texte": "KALITEXT000032003321",
+          "article": "KALIARTI000045535348",
+          "num": "4",
+          "titre_texte": "Accord du 16 septembre 2015 relatif à la formation professionnelle",
+          "extension": null
+        }
+      ],
+      "parametres": {
+        "type": "formation",
+        "lignes": [
+          {
+            "libelle": "Contribution conventionnelle de formation",
+            "salaries": "Employeurs de 10 salariés et plus",
+            "assiette": "Rémunérations",
+            "taux": 0.1,
+            "taux_employeur": 0.1,
+            "unite": "pourcent"
+          }
+        ]
+      },
+      "notes": [
+        "En plus des contributions légales (0,55 % et 1 %)."
+      ]
+    }
+  ],
+  "sans_disposition": {
+    "primes": "Pas de 13e mois ni de prime conventionnelle (hors prime d'ancienneté).",
+    "nuit": "Pas de majoration de nuit ni du dimanche dans la convention.",
+    "avantages": "Pas de disposition sur les repas, la tenue ou le logement."
+  }
+}

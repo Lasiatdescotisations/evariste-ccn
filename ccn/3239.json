@@ -1,0 +1,1124 @@
+{
+  "idcc": "3239",
+  "titre": "Convention collective nationale de la branche du secteur des particuliers employeurs et de l'emploi à domicile du 15 mars 2021",
+  "titre_court": "Particuliers employeurs et emploi à domicile",
+  "mots_cles": [
+    "particulier employeur",
+    "emploi à domicile",
+    "salarié du particulier employeur",
+    "assistant de vie",
+    "employé familial",
+    "garde d'enfants",
+    "CESU",
+    "assistant maternel",
+    "FEPEM"
+  ],
+  "kali": {
+    "cont": "KALICONT000044594539",
+    "piste": "2026-12-19"
+  },
+  "classifications": [
+    {
+      "id": "classif",
+      "libelle": "Niveaux I à XII (emplois-repères de l'annexe n° 7, salariés du particulier employeur)",
+      "niveaux": [
+        {
+          "id": "I",
+          "libelle": "Niveau I",
+          "categorie": "employe",
+          "alias_dsn": [
+            "^\\s*(niv(eau)?)?\\s*(I|0?1)\\s*$"
+          ]
+        },
+        {
+          "id": "II",
+          "libelle": "Niveau II",
+          "categorie": "employe",
+          "alias_dsn": [
+            "^\\s*(niv(eau)?)?\\s*(II|0?2)\\s*$"
+          ]
+        },
+        {
+          "id": "III",
+          "libelle": "Niveau III",
+          "categorie": "employe",
+          "alias_dsn": [
+            "^\\s*(niv(eau)?)?\\s*(III|0?3)\\s*$"
+          ]
+        },
+        {
+          "id": "IV",
+          "libelle": "Niveau IV",
+          "categorie": "employe",
+          "alias_dsn": [
+            "^\\s*(niv(eau)?)?\\s*(IV|0?4)\\s*$"
+          ]
+        },
+        {
+          "id": "V",
+          "libelle": "Niveau V",
+          "categorie": "employe",
+          "alias_dsn": [
+            "^\\s*(niv(eau)?)?\\s*(V|0?5)\\s*$"
+          ]
+        },
+        {
+          "id": "VI",
+          "libelle": "Niveau VI",
+          "categorie": "employe",
+          "alias_dsn": [
+            "^\\s*(niv(eau)?)?\\s*(VI|0?6)\\s*$"
+          ]
+        },
+        {
+          "id": "VII",
+          "libelle": "Niveau VII",
+          "categorie": "employe",
+          "alias_dsn": [
+            "^\\s*(niv(eau)?)?\\s*(VII|0?7)\\s*$"
+          ]
+        },
+        {
+          "id": "VIII",
+          "libelle": "Niveau VIII",
+          "categorie": "employe",
+          "alias_dsn": [
+            "^\\s*(niv(eau)?)?\\s*(VIII|0?8)\\s*$"
+          ]
+        },
+        {
+          "id": "IX",
+          "libelle": "Niveau IX",
+          "categorie": "employe",
+          "alias_dsn": [
+            "^\\s*(niv(eau)?)?\\s*(IX|0?9)\\s*$"
+          ]
+        },
+        {
+          "id": "X",
+          "libelle": "Niveau X",
+          "categorie": "employe",
+          "alias_dsn": [
+            "^\\s*(niv(eau)?)?\\s*(X|0?10)\\s*$"
+          ]
+        },
+        {
+          "id": "XI",
+          "libelle": "Niveau XI",
+          "categorie": "employe",
+          "alias_dsn": [
+            "^\\s*(niv(eau)?)?\\s*(XI|0?11)\\s*$"
+          ]
+        },
+        {
+          "id": "XII",
+          "libelle": "Niveau XII",
+          "categorie": "employe",
+          "alias_dsn": [
+            "^\\s*(niv(eau)?)?\\s*(XII|0?12)\\s*$"
+          ]
+        }
+      ]
+    }
+  ],
+  "regles": [
+    {
+      "id": "minima.2026-11",
+      "theme": "minima",
+      "effet": {
+        "debut": "2026-11-01",
+        "condition": "Avenant n° 11 du 22 mai 2026, applicable le 1er jour du mois civil suivant la publication de l'arrêté d'extension (JO du 2 octobre 2026)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-19",
+      "source": [
+        {
+          "texte": "KALITEXT000054952048",
+          "titre_texte": "Avenant n° 11 du 22 mai 2026 relatif aux salaires minima conventionnels",
+          "article": "KALIARTI000054952053",
+          "num": "1er",
+          "extension": "2026-10-02"
+        }
+      ],
+      "parametres": {
+        "unite": "horaire",
+        "base_horaire_mensuelle": 173.33,
+        "valeurs": [
+          {
+            "niveau": "I",
+            "montant": 12.68
+          },
+          {
+            "niveau": "II",
+            "montant": 12.82
+          },
+          {
+            "niveau": "III",
+            "montant": 12.97
+          },
+          {
+            "niveau": "IV",
+            "montant": 13.16
+          },
+          {
+            "niveau": "V",
+            "montant": 13.36
+          },
+          {
+            "niveau": "VI",
+            "montant": 13.88
+          },
+          {
+            "niveau": "VII",
+            "montant": 14.19
+          },
+          {
+            "niveau": "VIII",
+            "montant": 14.61
+          },
+          {
+            "niveau": "IX",
+            "montant": 15.38
+          },
+          {
+            "niveau": "X",
+            "montant": 16.22
+          },
+          {
+            "niveau": "XI",
+            "montant": 17.16
+          },
+          {
+            "niveau": "XII",
+            "montant": 18.18
+          }
+        ]
+      },
+      "notes": [
+        "Salaire horaire brut minimum des salariés du particulier employeur (annexe n° 6), pour une durée conventionnelle de 40 heures par semaine.",
+        "Majoration pour certification de branche de niveau 3 ou 4 : + 4 % aux niveaux I à IV, + 5 % aux niveaux V et VI (art. 144.1 et avenant).",
+        "Assistants maternels (socle spécifique « assistant maternel ») non modélisés : rémunération par enfant accueilli.",
+        "Niveaux I à III au-dessus du SMIC horaire (12,51 €) de peu ; le SMIC s'applique s'il est revalorisé."
+      ]
+    },
+    {
+      "id": "rag",
+      "theme": "assiette_minima",
+      "effet": {
+        "debut": "2022-01-01",
+        "condition": "Convention du 15 mars 2021 étendue par arrêté du 6 octobre 2021 (JO du 16 octobre 2021), applicable au 1er janvier 2022."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-19",
+      "source": [
+        {
+          "texte": "KALITEXT000043941642",
+          "titre_texte": "Convention collective nationale de la branche du secteur des particuliers employeurs et de l'emploi à domicile du 15 mars 2021",
+          "article": "KALIARTI000043942383",
+          "num": "144.1",
+          "extension": "2021-10-16"
+        }
+      ],
+      "parametres": {
+        "periode": "mensuelle",
+        "inclus": [
+          "Salaire horaire brut contractuel"
+        ],
+        "exclus": [
+          "Majorations d'heures supplémentaires, de dimanche et de jour férié",
+          "Prestations en nature (déduites du net, art. 156)"
+        ],
+        "formule": "Salaire horaire brut ≥ salaire horaire minimum du niveau, majoré le cas échéant pour certification, et ≥ SMIC horaire."
+      }
+    },
+    {
+      "id": "essai",
+      "theme": "periode_essai",
+      "effet": {
+        "debut": "2022-01-01",
+        "condition": "Convention du 15 mars 2021 étendue par arrêté du 6 octobre 2021 (JO du 16 octobre 2021), applicable au 1er janvier 2022."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-19",
+      "source": [
+        {
+          "texte": "KALITEXT000043941642",
+          "titre_texte": "Convention collective nationale de la branche du secteur des particuliers employeurs et de l'emploi à domicile du 15 mars 2021",
+          "article": "KALIARTI000046111999",
+          "num": "131.1",
+          "extension": "2021-10-16"
+        }
+      ],
+      "parametres": {
+        "conclu_le": "2021-03-15",
+        "lignes": [
+          {
+            "categories": [
+              "tous"
+            ],
+            "duree": 1,
+            "unite": "mois",
+            "renouvellement": 1
+          }
+        ]
+      },
+      "notes": [
+        "Essai prévu par écrit, renouvelable une fois après information écrite du salarié ; étendu sous réserve des articles L1221-25 et L1221-26 (délai de prévenance)."
+      ]
+    },
+    {
+      "id": "preavis",
+      "theme": "preavis",
+      "effet": {
+        "debut": "2022-01-01",
+        "condition": "Convention du 15 mars 2021 étendue par arrêté du 6 octobre 2021 (JO du 16 octobre 2021), applicable au 1er janvier 2022."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-19",
+      "source": [
+        {
+          "texte": "KALITEXT000043941642",
+          "titre_texte": "Convention collective nationale de la branche du secteur des particuliers employeurs et de l'emploi à domicile du 15 mars 2021",
+          "article": "KALIARTI000043942452",
+          "num": "162.4.1",
+          "extension": "2021-10-16"
+        },
+        {
+          "texte": "KALITEXT000043941642",
+          "titre_texte": "Convention collective nationale de la branche du secteur des particuliers employeurs et de l'emploi à domicile du 15 mars 2021",
+          "article": "KALIARTI000043942455",
+          "num": "162.6",
+          "extension": "2021-10-16"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "motif": "licenciement",
+            "duree": 1,
+            "unite": "semaines",
+            "condition": "Moins de 6 mois d'ancienneté"
+          },
+          {
+            "motif": "licenciement",
+            "anciennete_min_annees": 0.5,
+            "duree": 1,
+            "unite": "mois"
+          },
+          {
+            "motif": "licenciement",
+            "anciennete_min_annees": 2,
+            "duree": 2,
+            "unite": "mois"
+          },
+          {
+            "motif": "demission",
+            "duree": 1,
+            "unite": "semaines",
+            "condition": "Moins de 6 mois d'ancienneté"
+          },
+          {
+            "motif": "demission",
+            "anciennete_min_annees": 0.5,
+            "duree": 2,
+            "unite": "semaines"
+          },
+          {
+            "motif": "demission",
+            "anciennete_min_annees": 2,
+            "duree": 1,
+            "unite": "mois"
+          }
+        ]
+      },
+      "notes": [
+        "Départ et mise à la retraite : même préavis que le licenciement (art. 162.5).",
+        "Recherche d'emploi pendant le préavis (40 h et plus par semaine) : 2 heures par jour pendant 6 jours ouvrables (moins de 2 ans) ou 10 jours ouvrables (2 ans et plus), art. 162.4.2."
+      ]
+    },
+    {
+      "id": "majorations",
+      "theme": "majorations",
+      "effet": {
+        "debut": "2022-01-01",
+        "condition": "Convention du 15 mars 2021 étendue par arrêté du 6 octobre 2021 (JO du 16 octobre 2021), applicable au 1er janvier 2022."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-19",
+      "source": [
+        {
+          "texte": "KALITEXT000043941642",
+          "titre_texte": "Convention collective nationale de la branche du secteur des particuliers employeurs et de l'emploi à domicile du 15 mars 2021",
+          "article": "KALIARTI000043942391",
+          "num": "147",
+          "extension": "2021-10-16"
+        },
+        {
+          "texte": "KALITEXT000043941642",
+          "titre_texte": "Convention collective nationale de la branche du secteur des particuliers employeurs et de l'emploi à domicile du 15 mars 2021",
+          "article": "KALIARTI000043942113",
+          "num": "46",
+          "extension": "2021-10-16"
+        },
+        {
+          "texte": "KALITEXT000043941642",
+          "titre_texte": "Convention collective nationale de la branche du secteur des particuliers employeurs et de l'emploi à domicile du 15 mars 2021",
+          "article": "KALIARTI000043942117",
+          "num": "47.2",
+          "extension": "2021-10-16"
+        },
+        {
+          "texte": "KALITEXT000043941642",
+          "titre_texte": "Convention collective nationale de la branche du secteur des particuliers employeurs et de l'emploi à domicile du 15 mars 2021",
+          "article": "KALIARTI000043942116",
+          "num": "47.1",
+          "extension": "2021-10-16"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "heures_supplementaires",
+            "libelle": "Heures au-delà de 40 h et jusqu'à 48 h",
+            "taux": 25,
+            "unite": "pourcent"
+          },
+          {
+            "type": "heures_supplementaires",
+            "libelle": "Heures au-delà de 48 h et jusqu'à 50 h",
+            "taux": 50,
+            "unite": "pourcent"
+          },
+          {
+            "type": "dimanche",
+            "libelle": "Travail pendant le repos hebdomadaire",
+            "taux": 25,
+            "unite": "pourcent"
+          },
+          {
+            "type": "jour_ferie",
+            "libelle": "Jour férié ordinaire travaillé",
+            "taux": 10,
+            "unite": "pourcent"
+          },
+          {
+            "type": "jour_ferie",
+            "libelle": "1er mai travaillé",
+            "taux": 100,
+            "unite": "pourcent"
+          }
+        ]
+      },
+      "notes": [
+        "Heures supplémentaires : au-delà de 40 h par semaine (durée conventionnelle), payées ou récupérées avec la même majoration.",
+        "Repos hebdomadaire travaillé : majoration ou repos rémunéré majoré de 25 %."
+      ]
+    },
+    {
+      "id": "temps",
+      "theme": "temps_travail",
+      "effet": {
+        "debut": "2022-01-01",
+        "condition": "Convention du 15 mars 2021 étendue par arrêté du 6 octobre 2021 (JO du 16 octobre 2021), applicable au 1er janvier 2022."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-19",
+      "source": [
+        {
+          "texte": "KALITEXT000043941642",
+          "titre_texte": "Convention collective nationale de la branche du secteur des particuliers employeurs et de l'emploi à domicile du 15 mars 2021",
+          "article": "KALIARTI000043942352",
+          "num": "133.1",
+          "extension": "2021-10-16"
+        },
+        {
+          "texte": "KALITEXT000043941642",
+          "titre_texte": "Convention collective nationale de la branche du secteur des particuliers employeurs et de l'emploi à domicile du 15 mars 2021",
+          "article": "KALIARTI000043942355",
+          "num": "134",
+          "extension": "2021-10-16"
+        },
+        {
+          "texte": "KALITEXT000043941642",
+          "titre_texte": "Convention collective nationale de la branche du secteur des particuliers employeurs et de l'emploi à domicile du 15 mars 2021",
+          "article": "KALIARTI000043942359",
+          "num": "137.1",
+          "extension": "2021-10-16"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "duree_hebdo",
+            "libelle": "Durée conventionnelle",
+            "heures": 40,
+            "valeur": "40 heures par semaine (35 h pour les 16-18 ans)"
+          },
+          {
+            "type": "duree_max",
+            "libelle": "Durée maximale",
+            "valeur": "48 h en moyenne sur 12 semaines, 50 h sur une semaine"
+          },
+          {
+            "type": "autre",
+            "libelle": "Présence responsable de jour",
+            "valeur": "1 heure de présence responsable = 2/3 d'heure de travail effectif (domaines adulte et enfant)"
+          }
+        ]
+      }
+    },
+    {
+      "id": "nuit",
+      "theme": "nuit",
+      "effet": {
+        "debut": "2022-01-01",
+        "condition": "Convention du 15 mars 2021 étendue par arrêté du 6 octobre 2021 (JO du 16 octobre 2021), applicable au 1er janvier 2022."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-19",
+      "source": [
+        {
+          "texte": "KALITEXT000043941642",
+          "titre_texte": "Convention collective nationale de la branche du secteur des particuliers employeurs et de l'emploi à domicile du 15 mars 2021",
+          "article": "KALIARTI000043942361",
+          "num": "137.2",
+          "extension": "2021-10-16"
+        },
+        {
+          "texte": "KALITEXT000043941642",
+          "titre_texte": "Convention collective nationale de la branche du secteur des particuliers employeurs et de l'emploi à domicile du 15 mars 2021",
+          "article": "KALIARTI000043942362",
+          "num": "137.3",
+          "extension": "2021-10-16"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "plage",
+            "libelle": "Présence de nuit",
+            "valeur": "Entre 20 h et 6 h 30 (aménageable d'1 h 30), salarié dormant sur place dans une pièce séparée, 12 h consécutives au plus"
+          },
+          {
+            "type": "contrepartie_financiere",
+            "libelle": "Présence de nuit",
+            "valeur": "Indemnité forfaitaire prévue au contrat ; les interventions sont du travail effectif"
+          },
+          {
+            "type": "autre",
+            "libelle": "Garde malade de nuit (assistant de vie C et D)",
+            "valeur": "Heures de travail effectif payées au salaire horaire contractuel, 12 h consécutives au plus"
+          }
+        ]
+      }
+    },
+    {
+      "id": "feries",
+      "theme": "feries",
+      "effet": {
+        "debut": "2022-01-01",
+        "condition": "Convention du 15 mars 2021 étendue par arrêté du 6 octobre 2021 (JO du 16 octobre 2021), applicable au 1er janvier 2022."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-19",
+      "source": [
+        {
+          "texte": "KALITEXT000043941642",
+          "titre_texte": "Convention collective nationale de la branche du secteur des particuliers employeurs et de l'emploi à domicile du 15 mars 2021",
+          "article": "KALIARTI000043942116",
+          "num": "47.1",
+          "extension": "2021-10-16"
+        },
+        {
+          "texte": "KALITEXT000043941642",
+          "titre_texte": "Convention collective nationale de la branche du secteur des particuliers employeurs et de l'emploi à domicile du 15 mars 2021",
+          "article": "KALIARTI000043942117",
+          "num": "47.2",
+          "extension": "2021-10-16"
+        },
+        {
+          "texte": "KALITEXT000043941642",
+          "titre_texte": "Convention collective nationale de la branche du secteur des particuliers employeurs et de l'emploi à domicile du 15 mars 2021",
+          "article": "KALIARTI000043942366",
+          "num": "139.2",
+          "extension": "2021-10-16"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "chomes",
+            "libelle": "1er mai",
+            "valeur": "Chômé et payé s'il tombe un jour habituellement travaillé ; travaillé par accord, majoré de 100 %"
+          },
+          {
+            "type": "maintien_salaire",
+            "libelle": "Jour férié ordinaire chômé",
+            "valeur": "Rémunération maintenue s'il tombe un jour habituellement travaillé, sous condition de présence la veille et le lendemain"
+          },
+          {
+            "type": "travaille",
+            "libelle": "Jour férié ordinaire travaillé",
+            "valeur": "Prévu au contrat ou par accord écrit, majoré de 10 %"
+          }
+        ]
+      }
+    },
+    {
+      "id": "conges",
+      "theme": "conges",
+      "effet": {
+        "debut": "2022-01-01",
+        "condition": "Convention du 15 mars 2021 étendue par arrêté du 6 octobre 2021 (JO du 16 octobre 2021), applicable au 1er janvier 2022."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-19",
+      "source": [
+        {
+          "texte": "KALITEXT000043941642",
+          "titre_texte": "Convention collective nationale de la branche du secteur des particuliers employeurs et de l'emploi à domicile du 15 mars 2021",
+          "article": "KALIARTI000043942124",
+          "num": "48.1.1.4",
+          "extension": "2021-10-16"
+        },
+        {
+          "texte": "KALITEXT000043941642",
+          "titre_texte": "Convention collective nationale de la branche du secteur des particuliers employeurs et de l'emploi à domicile du 15 mars 2021",
+          "article": "KALIARTI000043942143",
+          "num": "48.1.3.3",
+          "extension": "2021-10-16"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "fractionnement",
+            "libelle": "Fractionnement du congé principal (6 jours ou plus hors période)",
+            "jours": 2
+          },
+          {
+            "type": "fractionnement",
+            "libelle": "Fractionnement du congé principal (3 à 5 jours hors période)",
+            "jours": 1
+          },
+          {
+            "type": "enfants",
+            "libelle": "Enfant à charge",
+            "jours": 2,
+            "condition": "Par enfant, dans la limite de 30 jours ouvrables à partir de 21 ans"
+          }
+        ]
+      },
+      "notes": [
+        "Période de référence du 1er juin au 31 mai ; prise du congé principal du 1er mai au 31 octobre.",
+        "Salariés déclarés au CESU : congés payés possibles par majoration de 10 % du salaire horaire net (art. 140.1.2)."
+      ]
+    },
+    {
+      "id": "absences",
+      "theme": "absences",
+      "effet": {
+        "debut": "2022-01-01",
+        "condition": "Convention du 15 mars 2021 étendue par arrêté du 6 octobre 2021 (JO du 16 octobre 2021), applicable au 1er janvier 2022."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-19",
+      "source": [
+        {
+          "texte": "KALITEXT000043941642",
+          "titre_texte": "Convention collective nationale de la branche du secteur des particuliers employeurs et de l'emploi à domicile du 15 mars 2021",
+          "article": "KALIARTI000049401339",
+          "num": "48.1.3.1.1",
+          "extension": "2024-04-03"
+        },
+        {
+          "texte": "KALITEXT000043941642",
+          "titre_texte": "Convention collective nationale de la branche du secteur des particuliers employeurs et de l'emploi à domicile du 15 mars 2021",
+          "article": "KALIARTI000043942147",
+          "num": "48.2.2",
+          "extension": "2021-10-16"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "evenement": "mariage_pacs",
+            "libelle": "Mariage ou PACS du salarié",
+            "jours": 4,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "mariage_enfant",
+            "libelle": "Mariage ou PACS d'un enfant",
+            "jours": 1,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "naissance",
+            "libelle": "Naissance ou arrivée d'un enfant adopté",
+            "jours": 3,
+            "unite": "ouvrables",
+            "condition": "Dans les 15 jours entourant l'événement"
+          },
+          {
+            "evenement": "deces_enfant",
+            "libelle": "Décès d'un enfant",
+            "jours": 12,
+            "unite": "ouvrables",
+            "condition": "14 jours si l'enfant avait moins de 25 ans ou était lui-même parent ; + 8 jours de congé de deuil"
+          },
+          {
+            "evenement": "deces_conjoint",
+            "libelle": "Décès du conjoint, partenaire de PACS ou concubin",
+            "jours": 3,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_parent",
+            "libelle": "Décès du père ou de la mère",
+            "jours": 3,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_beau_parent",
+            "libelle": "Décès du beau-père ou de la belle-mère",
+            "jours": 3,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_frere_soeur",
+            "libelle": "Décès d'un frère ou d'une sœur",
+            "jours": 3,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "handicap_enfant",
+            "libelle": "Annonce du handicap, d'une pathologie chronique ou d'un cancer d'un enfant",
+            "jours": 5,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_petit_enfant",
+            "libelle": "Décès d'un petit-enfant ou arrière-petit-enfant",
+            "jours": 1,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_grand_parent",
+            "libelle": "Décès d'un grand-parent ou arrière-grand-parent",
+            "jours": 1,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "enfant_malade",
+            "libelle": "Enfant malade de moins de 16 ans (non rémunéré)",
+            "jours": 3,
+            "unite": "ouvrables",
+            "condition": "Par année civile ; 5 jours si l'enfant a moins d'un an ou pour 3 enfants ou plus"
+          }
+        ]
+      },
+      "notes": [
+        "1 jour ouvrable supplémentaire non rémunéré, sur demande, si l'événement impose un déplacement de plus de 600 km aller-retour."
+      ]
+    },
+    {
+      "id": "avantages",
+      "theme": "avantages",
+      "effet": {
+        "debut": "2026-11-01",
+        "condition": "Avenant n° 11 du 22 mai 2026, applicable le 1er jour du mois civil suivant la publication de l'arrêté d'extension (JO du 2 octobre 2026)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-19",
+      "source": [
+        {
+          "texte": "KALITEXT000054952048",
+          "titre_texte": "Avenant n° 11 du 22 mai 2026 relatif aux salaires minima conventionnels",
+          "article": "KALIARTI000054952054",
+          "num": "2",
+          "extension": "2026-10-02"
+        },
+        {
+          "texte": "KALITEXT000043941642",
+          "titre_texte": "Convention collective nationale de la branche du secteur des particuliers employeurs et de l'emploi à domicile du 15 mars 2021",
+          "article": "KALIARTI000043942370",
+          "num": "140.1.2",
+          "extension": "2021-10-16"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "repas",
+            "libelle": "Repas fourni",
+            "montant": 4.7,
+            "unite": "par repas",
+            "valeur": "Prestation en nature déduite du salaire net"
+          },
+          {
+            "type": "logement",
+            "libelle": "Logement fourni",
+            "montant": 71.0,
+            "unite": "par mois",
+            "valeur": "Prestation en nature déduite du salaire net"
+          }
+        ]
+      },
+      "notes": [
+        "Les prestations en nature dont le salarié cesse de bénéficier pendant ses congés ne sont pas déduites."
+      ]
+    },
+    {
+      "id": "indemnites.3239",
+      "theme": "indemnites",
+      "effet": {
+        "debut": "2026-11-24",
+        "debut_estime": true,
+        "condition": "Règle en vigueur à la date de l'outil de calcul d'indemnités V4.10 (novembre 2026) ; date d'effet du texte non relevée."
+      },
+      "statut": "brouillon",
+      "source": [
+        {
+          "texte": "KALITEXT000043941642",
+          "article": "KALIARTI000043942458",
+          "num": "163.1",
+          "titre_texte": "Texte de base : Convention collective de la branche du secteur des particuliers employeurs et de l'emploi à domicile du 15 mars 2021 - Étendue par arrêté du 6 octobre 2021 JORF 16 octobre 2021"
+        },
+        {
+          "texte": "KALITEXT000043941642",
+          "article": "KALIARTI000043942459",
+          "num": "163.2",
+          "titre_texte": "Texte de base : Convention collective de la branche du secteur des particuliers employeurs et de l'emploi à domicile du 15 mars 2021 - Étendue par arrêté du 6 octobre 2021 JORF 16 octobre 2021"
+        },
+        {
+          "texte": "KALITEXT000043941642",
+          "article": "KALIARTI000043942427",
+          "num": "161",
+          "titre_texte": "Texte de base : Convention collective de la branche du secteur des particuliers employeurs et de l'emploi à domicile du 15 mars 2021 - Étendue par arrêté du 6 octobre 2021 JORF 16 octobre 2021"
+        },
+        {
+          "texte": "KALITEXT000043941642",
+          "article": "KALIARTI000043942320",
+          "num": "121",
+          "titre_texte": "Texte de base : Convention collective de la branche du secteur des particuliers employeurs et de l'emploi à domicile du 15 mars 2021 - Étendue par arrêté du 6 octobre 2021 JORF 16 octobre 2021"
+        }
+      ],
+      "parametres": {
+        "salaire_reference": "max_12_3",
+        "lignes": [
+          {
+            "motifs": [
+              "licenciement",
+              "inaptitude_non_pro",
+              "rupture_conventionnelle"
+            ],
+            "formule": "Particuliers employeurs (art. 163.1 : barème légal) : renvoi au calcul légal (1/4 de mois par année jusqu'à 10 ans, 1/3 au-delà) = 2,5 mois.",
+            "renvoi_legal": true,
+            "anciennete_min_mois": 8,
+            "comparaison_legal": "egal",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0.25,
+                "legal": 0.25
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0.5,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 1.25,
+                "legal": 1.25
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 2,
+                "legal": 2.0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 2.5,
+                "legal": 2.5
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 4.1667,
+                "legal": 4.1667
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 5.8333,
+                "legal": 5.8333
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 7.5,
+                "legal": 7.5
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 9.1667,
+                "legal": 9.1667
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 12.5,
+                "legal": 12.5
+              }
+            ]
+          },
+          {
+            "motifs": [
+              "inaptitude_pro"
+            ],
+            "formule": "Particuliers employeurs (art. 163.1 : barème légal) : renvoi au calcul légal (1/4 de mois par année jusqu'à 10 ans, 1/3 au-delà) = 2,5 mois.",
+            "renvoi_legal": true,
+            "anciennete_min_mois": 8,
+            "comparaison_legal": "moins_favorable",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0.25,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0.5,
+                "legal": 1.0
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 1.25,
+                "legal": 2.5
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 2,
+                "legal": 4.0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 2.5,
+                "legal": 5.0
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 4.1667,
+                "legal": 8.3333
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 5.8333,
+                "legal": 11.6667
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 7.5,
+                "legal": 15.0
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 9.1667,
+                "legal": 18.3333
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 12.5,
+                "legal": 25.0
+              }
+            ]
+          },
+          {
+            "motifs": [
+              "mise_retraite"
+            ],
+            "formule": "Particuliers employeurs mise à la retraite (art. 163.2) : calcul du licenciement, sans condition d'ancienneté = 2,5 mois",
+            "anciennete_min_mois": 6,
+            "comparaison_legal": "egal",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0.25,
+                "legal": 0.25
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0.5,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 1.25,
+                "legal": 1.25
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 2,
+                "legal": 2.0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 2.5,
+                "legal": 2.5
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 4.1667,
+                "legal": 4.1667
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 5.8333,
+                "legal": 5.8333
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 7.5,
+                "legal": 7.5
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 9.1667,
+                "legal": 9.1667
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 12.5,
+                "legal": 12.5
+              }
+            ]
+          },
+          {
+            "motifs": [
+              "depart_retraite"
+            ],
+            "formule": "Particuliers employeurs (départ : indemnité versée par l'organisme assureur) : renvoi au barème légal (D1237-1) = 0,5 mois.",
+            "renvoi_legal": true,
+            "anciennete_min_mois": 120,
+            "comparaison_legal": "egal",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 0,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 0,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 0.5,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 1,
+                "legal": 1
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 1.5,
+                "legal": 1.5
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 1.5,
+                "legal": 1.5
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 2,
+                "legal": 2
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 2,
+                "legal": 2
+              }
+            ]
+          }
+        ],
+        "notes": [
+          "Relu sur Légifrance (socle spécifique salarié du particulier employeur, art. 161 à 163 ; assistant maternel, art. 121 ; annexe 4). Licenciement (art. 163.1) : 8 mois ; 1/4 de mois par année jusqu'à 10 ans, 1/3 au-delà = barème légal ; salaire le plus favorable des 12 ou 3 derniers mois. Inaptitude d'origine professionnelle : indemnité doublée. Rupture conventionnelle : au moins l'indemnité de licenciement.",
+          "Mise à la retraite (art. 163.2) : même calcul que le licenciement, quelle que soit l'ancienneté (aussi avant 8 mois).",
+          "Départ volontaire (art. 163.3 et annexe 4) : indemnité versée par l'organisme assureur de la branche, non par l'employeur (1 mois dès 10 ans d'emploi dans le secteur, 1,5 dès 15, 2 dès 20, 2,5 dès 30). L'outil calcule le minimum légal.",
+          "Assistants maternels : la rupture par retrait d'enfant donne une indemnité de 1/80 du total des salaires bruts du contrat, dès 9 mois d'accueil (art. 121.1, relu le 05/12/2026) : case et montant à saisir dans la fiche (motif licenciement).",
+          "Inaptitude d'origine professionnelle : l'indemnité conventionnelle est doublée (lecture de l'outil de calcul d'indemnités)."
+        ]
+      },
+      "notes": [
+        "Reprise automatique de l'outil de calcul d'indemnités V4.10 (moteur contrôlé contre le simulateur du Code du travail numérique). Barème en mois de salaire de référence, calculé pour un salarié de 45 ans (et 58 ans si l'âge change le montant)."
+      ]
+    },
+    {
+      "id": "taux.prevoyance.2024",
+      "theme": "taux",
+      "effet": {
+        "debut": "2024-11-30",
+        "fin": null,
+        "condition": "Annexe n° 3, art. 4.1 et annexe B, version étendue en novembre 2024"
+      },
+      "statut": "brouillon",
+      "source": [
+        {
+          "texte": "KALITEXT000043941642",
+          "article": "KALIARTI000050724248",
+          "num": "4.1 (annexe 3)",
+          "titre_texte": "Convention collective nationale de la branche du secteur des particuliers employeurs et de l'emploi à domicile du 15 mars 2021",
+          "extension": "2024-11-30"
+        },
+        {
+          "texte": "KALITEXT000043941642",
+          "article": "KALIARTI000050724262",
+          "num": "Annexe B (annexe 3)",
+          "titre_texte": "Convention collective nationale de la branche du secteur des particuliers employeurs et de l'emploi à domicile du 15 mars 2021",
+          "extension": "2024-11-30"
+        }
+      ],
+      "parametres": {
+        "type": "prevoyance",
+        "lignes": [
+          {
+            "libelle": "Prévoyance (incapacité, invalidité, décès, rente éducation, maladies redoutées)",
+            "assiette": "Salaire brut limité au PASS",
+            "taux": 2.2,
+            "taux_employeur": 1.18,
+            "taux_salarie": 1.02,
+            "unite": "pourcent"
+          },
+          {
+            "libelle": "Section prévoyance de l'APNI",
+            "assiette": "Salaire brut limité au PASS",
+            "taux": 0.04,
+            "taux_employeur": 0.02,
+            "taux_salarie": 0.02,
+            "unite": "pourcent"
+          }
+        ]
+      },
+      "notes": [
+        "Total 2,24 % (1,20 % employeur, 1,04 % salarié), collecté par l'URSSAF (CESU, Pajemploi)."
+      ]
+    }
+  ],
+  "sans_disposition": {
+    "anciennete": "Pas de prime d'ancienneté : l'ancienneté (art. 60 et 158) sert au préavis et aux indemnités.",
+    "maladie": "Pas de maintien de salaire par le particulier employeur (le maintien légal L1226-1 ne s'applique pas aux salariés du particulier employeur) : indemnités complémentaires versées par le régime de prévoyance de branche (annexe n° 3, tableau des prestations non reproduit dans KALI).",
+    "primes": "Pas de 13e mois ni de prime conventionnelle."
+  }
+}

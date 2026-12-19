@@ -1,0 +1,1304 @@
+{
+  "idcc": "1951",
+  "titre": "Convention collective nationale des cabinets ou entreprises d'expertises en automobile du 20 novembre 1996",
+  "titre_court": "Expertises en automobile",
+  "mots_cles": [
+    "expertise automobile",
+    "expert automobile",
+    "cabinet d'expertise",
+    "BCA",
+    "assurance automobile"
+  ],
+  "kali": {
+    "cont": "KALICONT000005636009",
+    "piste": "2026-12-19"
+  },
+  "classifications": [
+    {
+      "id": "classif",
+      "libelle": "Niveaux 1 à 10 (titre XII)",
+      "niveaux": [
+        {
+          "id": "1",
+          "libelle": "Niveau 1",
+          "categorie": "employe",
+          "alias_dsn": [
+            "^\\s*(niv(eau)?)?\\s*0?1\\s*$"
+          ]
+        },
+        {
+          "id": "2",
+          "libelle": "Niveau 2",
+          "categorie": "employe",
+          "alias_dsn": [
+            "^\\s*(niv(eau)?)?\\s*0?2\\s*$"
+          ]
+        },
+        {
+          "id": "3",
+          "libelle": "Niveau 3",
+          "categorie": "employe",
+          "alias_dsn": [
+            "^\\s*(niv(eau)?)?\\s*0?3\\s*$"
+          ]
+        },
+        {
+          "id": "4",
+          "libelle": "Niveau 4",
+          "categorie": "employe",
+          "alias_dsn": [
+            "^\\s*(niv(eau)?)?\\s*0?4\\s*$"
+          ]
+        },
+        {
+          "id": "5",
+          "libelle": "Niveau 5",
+          "categorie": "agent_maitrise",
+          "alias_dsn": [
+            "^\\s*(niv(eau)?)?\\s*0?5\\s*$"
+          ]
+        },
+        {
+          "id": "6",
+          "libelle": "Niveau 6",
+          "categorie": "agent_maitrise",
+          "alias_dsn": [
+            "^\\s*(niv(eau)?)?\\s*0?6\\s*$"
+          ]
+        },
+        {
+          "id": "7",
+          "libelle": "Niveau 7",
+          "categorie": "cadre",
+          "alias_dsn": [
+            "^\\s*(niv(eau)?)?\\s*0?7\\s*$"
+          ]
+        },
+        {
+          "id": "8",
+          "libelle": "Niveau 8",
+          "categorie": "cadre",
+          "alias_dsn": [
+            "^\\s*(niv(eau)?)?\\s*0?8\\s*$"
+          ]
+        },
+        {
+          "id": "9",
+          "libelle": "Niveau 9",
+          "categorie": "cadre",
+          "alias_dsn": [
+            "^\\s*(niv(eau)?)?\\s*0?9\\s*$"
+          ]
+        },
+        {
+          "id": "10",
+          "libelle": "Niveau 10",
+          "categorie": "cadre",
+          "alias_dsn": [
+            "^\\s*(niv(eau)?)?\\s*0?10\\s*$"
+          ]
+        }
+      ]
+    }
+  ],
+  "regles": [
+    {
+      "id": "minima.2025",
+      "theme": "minima",
+      "effet": {
+        "debut": "2025-09-11",
+        "condition": "Avenant n° 92 du 19 juin 2025, étendu (JO du 10 septembre 2025) ; pas de grille 2026 dans KALI au 19 décembre 2026."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-19",
+      "source": [
+        {
+          "texte": "KALITEXT000052283601",
+          "titre_texte": "Avenant n° 92 du 19 juin 2025 relatif à la grille des salaires",
+          "article": "KALIARTI000052283604",
+          "num": "1er",
+          "extension": "2025-09-10"
+        }
+      ],
+      "parametres": {
+        "unite": "annuel",
+        "valeurs": [
+          {
+            "niveau": "1",
+            "montant": 22111
+          },
+          {
+            "niveau": "2",
+            "montant": 23635
+          },
+          {
+            "niveau": "3",
+            "montant": 27153
+          },
+          {
+            "niveau": "4",
+            "montant": 31917
+          },
+          {
+            "niveau": "5",
+            "montant": 34776
+          },
+          {
+            "niveau": "6",
+            "montant": 38323
+          },
+          {
+            "niveau": "7",
+            "montant": 46228
+          },
+          {
+            "niveau": "8",
+            "montant": 46432
+          },
+          {
+            "niveau": "9",
+            "montant": 48553
+          },
+          {
+            "niveau": "10",
+            "montant": 52071
+          }
+        ]
+      },
+      "notes": [
+        "Revenu minimal annuel (RMA), salaire de base et variable contractuel compris.",
+        "Forfait annuel en jours : RMA majoré de 5 % (art. 12.16).",
+        "Niveau 1 (22 111 €) sous le SMIC annuel (22 768,20 € au 1er décembre 2026) : le SMIC s'applique."
+      ]
+    },
+    {
+      "id": "rag",
+      "theme": "assiette_minima",
+      "effet": {
+        "debut": "2021-04-13",
+        "condition": "Article 12.16, étendu (JO du 13 avril 2021)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-19",
+      "source": [
+        {
+          "texte": "KALITEXT000005670316",
+          "titre_texte": "Convention collective nationale des cabinets ou entreprises d'expertises en automobile du 20 novembre 1996",
+          "article": "KALIARTI000039005678",
+          "num": "12.16",
+          "extension": "2021-04-13"
+        }
+      ],
+      "parametres": {
+        "periode": "annuelle",
+        "inclus": [
+          "Salaire de base",
+          "Variable contractuellement prévu"
+        ],
+        "exclus": [
+          "Autres primes et gratifications"
+        ],
+        "formule": "Salaire de base + variable contractuel sur l'année ≥ RMA du niveau (×1,05 en forfait jours)."
+      }
+    },
+    {
+      "id": "essai",
+      "theme": "periode_essai",
+      "effet": {
+        "debut": "2025-05-30",
+        "condition": "Article modifié par avenant, étendu (JO du 29 mai 2025)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-19",
+      "source": [
+        {
+          "texte": "KALITEXT000005670316",
+          "titre_texte": "Convention collective nationale des cabinets ou entreprises d'expertises en automobile du 20 novembre 1996",
+          "article": "KALIARTI000051310850",
+          "num": "3.3",
+          "extension": "2025-05-29"
+        }
+      ],
+      "parametres": {
+        "conclu_le": "2024-01-01",
+        "lignes": [
+          {
+            "categories": [
+              "employe"
+            ],
+            "duree": 1,
+            "unite": "mois",
+            "renouvellement": 1
+          },
+          {
+            "categories": [
+              "agent_maitrise"
+            ],
+            "duree": 3,
+            "unite": "mois",
+            "renouvellement": 1
+          },
+          {
+            "categories": [
+              "cadre"
+            ],
+            "duree": 4,
+            "unite": "mois",
+            "renouvellement": 2
+          }
+        ]
+      },
+      "notes": [
+        "Par niveau : 1 à 4 (1 mois + 1), 5 à 7 (3 mois + 1, 4 mois au plus), 8 à 10 (4 mois + 2, 6 mois au plus). Le niveau 7 (cadre) suit le régime des niveaux 5 à 6.",
+        "Date de conclusion de l'avenant non relevée (étendu en 2025, donc postérieur à 2008)."
+      ]
+    },
+    {
+      "id": "preavis",
+      "theme": "preavis",
+      "effet": {
+        "debut": "2025-05-30",
+        "condition": "Article modifié par avenant, étendu (JO du 29 mai 2025)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-19",
+      "source": [
+        {
+          "texte": "KALITEXT000005670316",
+          "titre_texte": "Convention collective nationale des cabinets ou entreprises d'expertises en automobile du 20 novembre 1996",
+          "article": "KALIARTI000051310852",
+          "num": "5.7",
+          "extension": "2025-05-29"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "motif": "demission",
+            "categories": [
+              "employe"
+            ],
+            "duree": 2,
+            "unite": "mois",
+            "condition": "Niveaux 1 à 4 (maximum)"
+          },
+          {
+            "motif": "demission",
+            "categories": [
+              "agent_maitrise"
+            ],
+            "duree": 3,
+            "unite": "mois",
+            "condition": "Niveaux 5 à 7 (maximum)"
+          },
+          {
+            "motif": "demission",
+            "categories": [
+              "cadre"
+            ],
+            "duree": 4,
+            "unite": "mois",
+            "condition": "Niveaux 8 à 10 (niveau 7 : 3 mois)"
+          },
+          {
+            "motif": "licenciement",
+            "duree": 2,
+            "unite": "mois",
+            "condition": "Quels que soient l'ancienneté et le niveau"
+          }
+        ]
+      },
+      "notes": [
+        "Licenciement : 2 mois pour tous ; le préavis légal (1 mois avant 2 ans) est moins favorable."
+      ]
+    },
+    {
+      "id": "maladie",
+      "theme": "maladie",
+      "effet": {
+        "debut": "2015-07-03",
+        "condition": "Article 4.2, étendu (JO du 3 juillet 2015)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-19",
+      "source": [
+        {
+          "texte": "KALITEXT000005670316",
+          "titre_texte": "Convention collective nationale des cabinets ou entreprises d'expertises en automobile du 20 novembre 1996",
+          "article": "KALIARTI000030373160",
+          "num": "4.2",
+          "extension": "2015-07-03"
+        }
+      ],
+      "parametres": {
+        "origine": "non_professionnelle",
+        "carence_jours": 0,
+        "anciennete_min_mois": 12,
+        "deduction_ij": "brutes",
+        "assiette": "net",
+        "base": "rémunération nette mensuelle qu'il aurait perçue",
+        "periode_reference_mois": 12,
+        "paliers": [
+          {
+            "anciennete_min_annees": 1,
+            "periodes": [
+              {
+                "jours": 30,
+                "taux": 100
+              },
+              {
+                "jours": 30,
+                "taux": 90
+              },
+              {
+                "jours": 30,
+                "taux": 80
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 11,
+            "periodes": [
+              {
+                "jours": 30,
+                "taux": 100
+              },
+              {
+                "jours": 30,
+                "taux": 90
+              },
+              {
+                "jours": 40,
+                "taux": 80
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 16,
+            "periodes": [
+              {
+                "jours": 30,
+                "taux": 100
+              },
+              {
+                "jours": 30,
+                "taux": 90
+              },
+              {
+                "jours": 60,
+                "taux": 80
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 21,
+            "periodes": [
+              {
+                "jours": 30,
+                "taux": 100
+              },
+              {
+                "jours": 40,
+                "taux": 90
+              },
+              {
+                "jours": 70,
+                "taux": 80
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 26,
+            "periodes": [
+              {
+                "jours": 30,
+                "taux": 100
+              },
+              {
+                "jours": 50,
+                "taux": 90
+              },
+              {
+                "jours": 80,
+                "taux": 80
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 31,
+            "periodes": [
+              {
+                "jours": 30,
+                "taux": 100
+              },
+              {
+                "jours": 60,
+                "taux": 90
+              },
+              {
+                "jours": 90,
+                "taux": 80
+              }
+            ]
+          }
+        ]
+      },
+      "notes": [
+        "Carence de 3 jours à partir du 4e arrêt sur 12 mois consécutifs.",
+        "Taux appliqués au salaire net : 100 % puis 90 % puis 80 %."
+      ]
+    },
+    {
+      "id": "maladie.at",
+      "theme": "maladie",
+      "effet": {
+        "debut": "2015-07-03",
+        "condition": "Article 4.2, étendu."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-19",
+      "source": [
+        {
+          "texte": "KALITEXT000005670316",
+          "titre_texte": "Convention collective nationale des cabinets ou entreprises d'expertises en automobile du 20 novembre 1996",
+          "article": "KALIARTI000030373160",
+          "num": "4.2",
+          "extension": "2015-07-03"
+        }
+      ],
+      "parametres": {
+        "origine": "professionnelle",
+        "carence_jours": 0,
+        "anciennete_min_mois": 0,
+        "deduction_ij": "brutes",
+        "assiette": "net",
+        "base": "rémunération nette mensuelle qu'il aurait perçue",
+        "periode_reference_mois": 12,
+        "paliers": [
+          {
+            "anciennete_min_annees": 0,
+            "periodes": [
+              {
+                "jours": 30,
+                "taux": 100
+              },
+              {
+                "jours": 30,
+                "taux": 90
+              },
+              {
+                "jours": 30,
+                "taux": 80
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 11,
+            "periodes": [
+              {
+                "jours": 30,
+                "taux": 100
+              },
+              {
+                "jours": 30,
+                "taux": 90
+              },
+              {
+                "jours": 40,
+                "taux": 80
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 16,
+            "periodes": [
+              {
+                "jours": 30,
+                "taux": 100
+              },
+              {
+                "jours": 30,
+                "taux": 90
+              },
+              {
+                "jours": 60,
+                "taux": 80
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 21,
+            "periodes": [
+              {
+                "jours": 30,
+                "taux": 100
+              },
+              {
+                "jours": 40,
+                "taux": 90
+              },
+              {
+                "jours": 70,
+                "taux": 80
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 26,
+            "periodes": [
+              {
+                "jours": 30,
+                "taux": 100
+              },
+              {
+                "jours": 50,
+                "taux": 90
+              },
+              {
+                "jours": 80,
+                "taux": 80
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 31,
+            "periodes": [
+              {
+                "jours": 30,
+                "taux": 100
+              },
+              {
+                "jours": 60,
+                "taux": 90
+              },
+              {
+                "jours": 90,
+                "taux": 80
+              }
+            ]
+          }
+        ]
+      },
+      "notes": [
+        "Accident du travail (hors trajet) ou maladie professionnelle : sans condition d'ancienneté ni carence."
+      ]
+    },
+    {
+      "id": "majorations",
+      "theme": "majorations",
+      "effet": {
+        "debut": "1997-04-08",
+        "condition": "Convention du 20 novembre 1996 étendue par arrêté du 8 avril 1997 ; article dans sa version étendue en vigueur."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-19",
+      "source": [
+        {
+          "texte": "KALITEXT000005670316",
+          "titre_texte": "Convention collective nationale des cabinets ou entreprises d'expertises en automobile du 20 novembre 1996",
+          "article": "KALIARTI000005826897",
+          "num": "3.11"
+        },
+        {
+          "texte": "KALITEXT000005670316",
+          "titre_texte": "Convention collective nationale des cabinets ou entreprises d'expertises en automobile du 20 novembre 1996",
+          "article": "KALIARTI000005826906",
+          "num": "3.17"
+        },
+        {
+          "texte": "KALITEXT000005670316",
+          "titre_texte": "Convention collective nationale des cabinets ou entreprises d'expertises en automobile du 20 novembre 1996",
+          "article": "KALIARTI000005826907",
+          "num": "3.18"
+        },
+        {
+          "texte": "KALITEXT000005670316",
+          "titre_texte": "Convention collective nationale des cabinets ou entreprises d'expertises en automobile du 20 novembre 1996",
+          "article": "KALIARTI000005826909",
+          "num": "3.20"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "heures_supplementaires",
+            "libelle": "8 premières heures au-delà de 35 h",
+            "taux": 25,
+            "unite": "pourcent"
+          },
+          {
+            "type": "heures_supplementaires",
+            "libelle": "Heures suivantes",
+            "taux": 50,
+            "unite": "pourcent"
+          },
+          {
+            "type": "nuit",
+            "libelle": "Heure exceptionnelle entre 22 h et 6 h (en plus des heures supplémentaires)",
+            "de_heure": 22,
+            "a_heure": 6,
+            "taux": 25,
+            "unite": "pourcent"
+          },
+          {
+            "type": "dimanche",
+            "libelle": "Heure exceptionnelle le dimanche (en plus des heures supplémentaires)",
+            "taux": 25,
+            "unite": "pourcent"
+          },
+          {
+            "type": "jour_ferie",
+            "libelle": "Jour férié travaillé : indemnité égale au salaire du jour (ou repos)",
+            "taux": 100,
+            "unite": "pourcent"
+          }
+        ]
+      }
+    },
+    {
+      "id": "temps",
+      "theme": "temps_travail",
+      "effet": {
+        "debut": "2015-12-03",
+        "condition": "Articles 3.11 et 3.16, étendus."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-19",
+      "source": [
+        {
+          "texte": "KALITEXT000005670316",
+          "titre_texte": "Convention collective nationale des cabinets ou entreprises d'expertises en automobile du 20 novembre 1996",
+          "article": "KALIARTI000005826897",
+          "num": "3.11"
+        },
+        {
+          "texte": "KALITEXT000005670316",
+          "titre_texte": "Convention collective nationale des cabinets ou entreprises d'expertises en automobile du 20 novembre 1996",
+          "article": "KALIARTI000030994043",
+          "num": "3.16",
+          "extension": "2015-12-03"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "contingent_hs",
+            "libelle": "Contingent annuel d'heures supplémentaires",
+            "heures": 180,
+            "valeur": "180 h ; au-delà, repos de 50 % (20 salariés au plus) ou 100 %"
+          },
+          {
+            "type": "temps_partiel_min",
+            "libelle": "Temps partiel",
+            "heures": 24,
+            "valeur": "24 h par semaine en principe (dérogations légales et contractuelles)"
+          }
+        ]
+      }
+    },
+    {
+      "id": "nuit",
+      "theme": "nuit",
+      "effet": {
+        "debut": "1997-04-08",
+        "condition": "Convention du 20 novembre 1996 étendue par arrêté du 8 avril 1997 ; article dans sa version étendue en vigueur."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-19",
+      "source": [
+        {
+          "texte": "KALITEXT000005670316",
+          "titre_texte": "Convention collective nationale des cabinets ou entreprises d'expertises en automobile du 20 novembre 1996",
+          "article": "KALIARTI000005826906",
+          "num": "3.17"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "plage",
+            "libelle": "Plage de nuit",
+            "valeur": "22 h - 6 h (heures exceptionnelles)"
+          },
+          {
+            "type": "contrepartie_financiere",
+            "libelle": "Majoration",
+            "taux": 25,
+            "valeur": "25 % ou repos compensateur majoré"
+          }
+        ]
+      }
+    },
+    {
+      "id": "feries",
+      "theme": "feries",
+      "effet": {
+        "debut": "1997-04-08",
+        "condition": "Convention du 20 novembre 1996 étendue par arrêté du 8 avril 1997 ; article dans sa version étendue en vigueur."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-19",
+      "source": [
+        {
+          "texte": "KALITEXT000005670316",
+          "titre_texte": "Convention collective nationale des cabinets ou entreprises d'expertises en automobile du 20 novembre 1996",
+          "article": "KALIARTI000005826908",
+          "num": "3.19"
+        },
+        {
+          "texte": "KALITEXT000005670316",
+          "titre_texte": "Convention collective nationale des cabinets ou entreprises d'expertises en automobile du 20 novembre 1996",
+          "article": "KALIARTI000005826909",
+          "num": "3.20"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "chomes",
+            "libelle": "10 jours fériés indemnisables",
+            "valeur": "Sans réduction de la rémunération, sans condition d'ancienneté"
+          },
+          {
+            "type": "autre",
+            "libelle": "Jour férié tombant un jour habituellement non travaillé",
+            "valeur": "Un jour de repos compensateur"
+          },
+          {
+            "type": "travaille",
+            "libelle": "Jour férié travaillé",
+            "valeur": "Indemnité égale au salaire du jour, ou repos compensateur"
+          }
+        ]
+      }
+    },
+    {
+      "id": "conges",
+      "theme": "conges",
+      "effet": {
+        "debut": "1997-04-08",
+        "condition": "Convention du 20 novembre 1996 étendue par arrêté du 8 avril 1997 ; article dans sa version étendue en vigueur."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-19",
+      "source": [
+        {
+          "texte": "KALITEXT000005670316",
+          "titre_texte": "Convention collective nationale des cabinets ou entreprises d'expertises en automobile du 20 novembre 1996",
+          "article": "KALIARTI000005826959",
+          "num": "8.4"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "fractionnement",
+            "libelle": "Fractionnement à l'initiative de l'employeur",
+            "jours": 2,
+            "unite": "ouvrables",
+            "condition": "1 jour pour 3 à 5 jours hors période, 2 jours pour 6 jours et plus ; renonciation possible si le salarié le demande"
+          }
+        ]
+      }
+    },
+    {
+      "id": "absences",
+      "theme": "absences",
+      "effet": {
+        "debut": "2024-10-08",
+        "condition": "Article 4.12, étendu (JO du 8 octobre 2024)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-19",
+      "source": [
+        {
+          "texte": "KALITEXT000005670316",
+          "titre_texte": "Convention collective nationale des cabinets ou entreprises d'expertises en automobile du 20 novembre 1996",
+          "article": "KALIARTI000049882069",
+          "num": "4.12",
+          "extension": "2024-10-08"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "evenement": "mariage_pacs",
+            "libelle": "Mariage ou PACS du salarié",
+            "jours": 5,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "mariage_enfant",
+            "libelle": "Mariage d'un enfant",
+            "jours": 2,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "naissance",
+            "libelle": "Naissance",
+            "jours": 3,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "adoption",
+            "libelle": "Arrivée d'un enfant adopté",
+            "jours": 3,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "handicap_enfant",
+            "libelle": "Annonce du handicap, d'une pathologie chronique ou d'un cancer d'un enfant",
+            "jours": 5,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_grand_parent",
+            "libelle": "Décès d'un grand-parent",
+            "jours": 1,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_conjoint",
+            "libelle": "Décès du conjoint, concubin ou partenaire de PACS",
+            "jours": 4,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_parent",
+            "libelle": "Décès du père ou de la mère",
+            "jours": 3,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_beau_parent",
+            "libelle": "Décès d'un beau-parent",
+            "jours": 3,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_frere_soeur",
+            "libelle": "Décès d'un frère ou d'une sœur",
+            "jours": 3,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_enfant",
+            "libelle": "Décès d'un enfant",
+            "jours": 12,
+            "unite": "ouvrables",
+            "condition": "14 jours si moins de 25 ans ou s'il était lui-même parent ; + congé de deuil de 8 jours"
+          }
+        ]
+      },
+      "notes": [
+        "Jours ouvrables ; la loi compte des jours ouvrés pour le décès d'un enfant (12 ou 14 jours ouvrés) : vérifier au cas par cas."
+      ]
+    },
+    {
+      "id": "avantages",
+      "theme": "avantages",
+      "effet": {
+        "debut": "1997-04-08",
+        "condition": "Convention du 20 novembre 1996 étendue par arrêté du 8 avril 1997 ; article dans sa version étendue en vigueur."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-19",
+      "source": [
+        {
+          "texte": "KALITEXT000005670316",
+          "titre_texte": "Convention collective nationale des cabinets ou entreprises d'expertises en automobile du 20 novembre 1996",
+          "article": "KALIARTI000005826978",
+          "num": "10.6"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "repas",
+            "libelle": "Local de restauration ou titres-restaurant",
+            "valeur": "Local dès 25 salariés déjeunant sur place ; emplacement en dessous ; titres-restaurant si l'employeur ne peut fournir le local"
+          }
+        ]
+      }
+    },
+    {
+      "id": "indemnites.1951",
+      "theme": "indemnites",
+      "effet": {
+        "debut": "2026-11-24",
+        "debut_estime": true,
+        "condition": "Règle en vigueur à la date de l'outil de calcul d'indemnités V4.10 (novembre 2026) ; date d'effet du texte non relevée."
+      },
+      "statut": "brouillon",
+      "source": [
+        {
+          "texte": "KALITEXT000005670316",
+          "titre_texte": "Convention collective nationale des cabinets ou entreprises d'expertises en automobile du 20 novembre 1996",
+          "article": "KALIARTI000005826937",
+          "num": "5.5"
+        },
+        {
+          "texte": "KALITEXT000005670316",
+          "titre_texte": "Convention collective nationale des cabinets ou entreprises d'expertises en automobile du 20 novembre 1996",
+          "article": "KALIARTI000022761791",
+          "num": "6.1",
+          "extension": "2010-07-28"
+        },
+        {
+          "texte": "KALITEXT000005670316",
+          "titre_texte": "Convention collective nationale des cabinets ou entreprises d'expertises en automobile du 20 novembre 1996",
+          "article": "KALIARTI000022761794",
+          "num": "6.2",
+          "extension": "2010-07-28"
+        }
+      ],
+      "parametres": {
+        "salaire_reference": "max_12_3",
+        "lignes": [
+          {
+            "motifs": [
+              "licenciement",
+              "inaptitude_non_pro",
+              "rupture_conventionnelle"
+            ],
+            "formule": "Expertises automobile (art. 5.5) : 2/10 de mois par année = 2 mois",
+            "anciennete_min_mois": 12,
+            "comparaison_legal": "moins_favorable",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0.1,
+                "legal": 0.25
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0.2,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 0.5,
+                "legal": 1.25
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 1.6,
+                "legal": 2.0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 2,
+                "legal": 2.5
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 3,
+                "legal": 4.1667
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 4.5,
+                "legal": 5.8333
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 6,
+                "legal": 7.5
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 7.5,
+                "legal": 9.1667
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 10.5,
+                "legal": 12.5
+              }
+            ]
+          },
+          {
+            "motifs": [
+              "inaptitude_pro"
+            ],
+            "formule": "Expertises automobile (art. 5.5) : 2/10 de mois par année = 2 mois",
+            "anciennete_min_mois": 12,
+            "comparaison_legal": "moins_favorable",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0.1,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0.2,
+                "legal": 1.0
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 0.5,
+                "legal": 2.5
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 1.6,
+                "legal": 4.0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 2,
+                "legal": 5.0
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 3,
+                "legal": 8.3333
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 4.5,
+                "legal": 11.6667
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 6,
+                "legal": 15.0
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 7.5,
+                "legal": 18.3333
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 10.5,
+                "legal": 25.0
+              }
+            ]
+          },
+          {
+            "motifs": [
+              "mise_retraite"
+            ],
+            "formule": "Expertises automobile (10 ans ou moins) : renvoi au calcul légal (1/4 de mois par année jusqu'à 10 ans, 1/3 au-delà) = 2,5 mois.",
+            "renvoi_legal": true,
+            "anciennete_min_mois": 8,
+            "comparaison_legal": "moins_favorable",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0.25,
+                "legal": 0.25
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0.5,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 1.25,
+                "legal": 1.25
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 2,
+                "legal": 2.0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 2.5,
+                "legal": 2.5
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 2,
+                "legal": 4.1667
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 2,
+                "legal": 5.8333
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 3,
+                "legal": 7.5
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 3,
+                "legal": 9.1667
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 4,
+                "legal": 12.5
+              }
+            ]
+          },
+          {
+            "motifs": [
+              "depart_retraite"
+            ],
+            "formule": "Expertises automobile (10 ans ou moins) : renvoi au barème légal (D1237-1) = 0,5 mois.",
+            "renvoi_legal": true,
+            "anciennete_min_mois": 120,
+            "comparaison_legal": "plus_favorable",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 0,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 0,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 0.5,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 2,
+                "legal": 1
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 2,
+                "legal": 1.5
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 3,
+                "legal": 1.5
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 3,
+                "legal": 2
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 4,
+                "legal": 2
+              }
+            ]
+          }
+        ],
+        "notes": [
+          "Relu sur Légifrance (art. 5.5, 6.1 à 6.4). Licenciement : dès 1 an, 1/10 de mois par année, 2/10 dès 7 ans (depuis l'entrée), plus 1/10 par année au-delà de la 15e ; salaire moyen des 12 derniers mois : inférieur au légal dans la plupart des cas.",
+          "Départ et mise à la retraite (art. 6.1 et 6.2) : 1 mois au-delà de 10 ans d'ancienneté dans la profession, 2 dès 15 ans, 3 après 20, 4 après 30 ; plafond de 16 000 € ; jamais moins que l'indemnité légale ; salaire le plus favorable des 12 ou 3 derniers mois. Ancienneté dans la profession (art. 6.4) : champ facultatif de la fiche (vide : ancienneté dans l'entreprise).",
+          "Inaptitude d'origine professionnelle : l'indemnité conventionnelle est doublée (lecture de l'outil de calcul d'indemnités)."
+        ]
+      },
+      "notes": [
+        "Reprise automatique de l'outil de calcul d'indemnités V4.10 (moteur contrôlé contre le simulateur du Code du travail numérique). Barème en mois de salaire de référence, calculé pour un salarié de 45 ans (et 58 ans si l'âge change le montant)."
+      ]
+    },
+    {
+      "id": "taux.formation.2020",
+      "theme": "taux",
+      "effet": {
+        "debut": "2020-01-01",
+        "fin": null,
+        "condition": "Avenant n° 73 du 25 juin 2019, étendu en février 2021",
+        "debut_estime": true
+      },
+      "statut": "brouillon",
+      "source": [
+        {
+          "texte": "KALITEXT000041458642",
+          "article": "KALIARTI000041458646",
+          "num": "1er",
+          "titre_texte": "Avenant n° 73 du 25 juin 2019 relatif à la contribution conventionnelle et à l'ouverture de dispositifs de formation par alternance",
+          "extension": "2021-02-11"
+        }
+      ],
+      "parametres": {
+        "type": "formation",
+        "lignes": [
+          {
+            "libelle": "Contribution conventionnelle de formation",
+            "salaries": "Entreprises de moins de 11 salariés",
+            "assiette": "Masse salariale brute",
+            "taux": 0.45,
+            "taux_employeur": 0.45,
+            "unite": "pourcent"
+          },
+          {
+            "libelle": "Contribution conventionnelle de formation",
+            "salaries": "Entreprises de 11 à 1 000 salariés",
+            "assiette": "Masse salariale brute",
+            "taux": 0.65,
+            "taux_employeur": 0.65,
+            "unite": "pourcent"
+          }
+        ]
+      },
+      "notes": [
+        "Plus de 1 000 salariés : contribution volontaire. Date d'effet non relevée : 1er janvier 2020 estimé."
+      ]
+    },
+    {
+      "id": "taux.paritarisme.2007",
+      "theme": "taux",
+      "effet": {
+        "debut": "2007-01-01",
+        "fin": null,
+        "condition": "Avenant n° 25 du 19 décembre 2006 (art. 14.4)",
+        "debut_estime": true
+      },
+      "statut": "brouillon",
+      "source": [
+        {
+          "texte": "KALITEXT000018084898",
+          "article": "KALIARTI000018084901",
+          "num": "14.4",
+          "titre_texte": "Avenant n° 25 du 19 décembre 2006 portant modification de l'article 14.4 relatif au paritarisme",
+          "extension": null
+        }
+      ],
+      "parametres": {
+        "type": "paritarisme",
+        "lignes": [
+          {
+            "libelle": "Formation des élus et désignés",
+            "assiette": "Masse salariale",
+            "taux": 0.08,
+            "taux_employeur": 0.08,
+            "unite": "pour_mille"
+          },
+          {
+            "libelle": "Formation des élus et désignés (forfait annuel)",
+            "assiette": "PMSS au 1er janvier",
+            "taux": 1,
+            "taux_employeur": 1,
+            "unite": "pourcent_pmss"
+          }
+        ]
+      },
+      "notes": [
+        "Taux de prévoyance (avenant n° 90 du 5 juin 2024) non relevés dans KALI."
+      ]
+    }
+  ],
+  "sans_disposition": {
+    "anciennete": "Pas de prime d'ancienneté conventionnelle (texte relu).",
+    "primes": "Pas de 13e mois ni de prime conventionnelle."
+  }
+}

@@ -1,0 +1,1454 @@
+{
+  "idcc": "1606",
+  "titre": "Convention collective nationale du bricolage (vente au détail en libre-service) du 30 septembre 1991",
+  "titre_court": "Bricolage",
+  "mots_cles": [
+    "bricolage",
+    "magasin de bricolage",
+    "libre-service",
+    "FMB",
+    "grande surface de bricolage"
+  ],
+  "kali": {
+    "cont": "KALICONT000005635871",
+    "piste": "2026-12-19"
+  },
+  "classifications": [
+    {
+      "id": "classif",
+      "libelle": "Niveaux 1 à 5, degrés B à N",
+      "niveaux": [
+        {
+          "id": "B",
+          "libelle": "Niveau 1, degré B (coefficient 120)",
+          "categorie": "employe",
+          "coefficient": 120,
+          "alias_dsn": [
+            "^\\s*120\\s*$",
+            "^\\s*B\\s*$"
+          ]
+        },
+        {
+          "id": "C",
+          "libelle": "Niveau 2, degré C (coefficient 140)",
+          "categorie": "employe",
+          "coefficient": 140,
+          "alias_dsn": [
+            "^\\s*140\\s*$",
+            "^\\s*C\\s*$"
+          ]
+        },
+        {
+          "id": "D",
+          "libelle": "Niveau 2, degré D (coefficient 150)",
+          "categorie": "employe",
+          "coefficient": 150,
+          "alias_dsn": [
+            "^\\s*150\\s*$",
+            "^\\s*D\\s*$"
+          ]
+        },
+        {
+          "id": "E",
+          "libelle": "Niveau 2, degré E (coefficient 160)",
+          "categorie": "employe",
+          "coefficient": 160,
+          "alias_dsn": [
+            "^\\s*160\\s*$",
+            "^\\s*E\\s*$"
+          ]
+        },
+        {
+          "id": "F",
+          "libelle": "Niveau 3, degré F (coefficient 190)",
+          "categorie": "employe",
+          "coefficient": 190,
+          "alias_dsn": [
+            "^\\s*190\\s*$",
+            "^\\s*F\\s*$"
+          ]
+        },
+        {
+          "id": "G",
+          "libelle": "Niveau 3, degré G (coefficient 200)",
+          "categorie": "employe",
+          "coefficient": 200,
+          "alias_dsn": [
+            "^\\s*200\\s*$",
+            "^\\s*G\\s*$"
+          ]
+        },
+        {
+          "id": "H",
+          "libelle": "Niveau 4, degré H (coefficient 220)",
+          "categorie": "agent_maitrise",
+          "coefficient": 220,
+          "alias_dsn": [
+            "^\\s*220\\s*$",
+            "^\\s*H\\s*$"
+          ]
+        },
+        {
+          "id": "I",
+          "libelle": "Niveau 4, degré I (coefficient 250)",
+          "categorie": "agent_maitrise",
+          "coefficient": 250,
+          "alias_dsn": [
+            "^\\s*250\\s*$",
+            "^\\s*I\\s*$"
+          ]
+        },
+        {
+          "id": "J",
+          "libelle": "Niveau 4, degré J (coefficient 280)",
+          "categorie": "agent_maitrise",
+          "coefficient": 280,
+          "alias_dsn": [
+            "^\\s*280\\s*$",
+            "^\\s*J\\s*$"
+          ]
+        },
+        {
+          "id": "K",
+          "libelle": "Niveau 5, degré K (coefficient 320)",
+          "categorie": "cadre",
+          "coefficient": 320,
+          "alias_dsn": [
+            "^\\s*320\\s*$",
+            "^\\s*K\\s*$"
+          ]
+        },
+        {
+          "id": "L",
+          "libelle": "Niveau 5, degré L (coefficient 400)",
+          "categorie": "cadre",
+          "coefficient": 400,
+          "alias_dsn": [
+            "^\\s*400\\s*$",
+            "^\\s*L\\s*$"
+          ]
+        },
+        {
+          "id": "M",
+          "libelle": "Niveau 5, degré M (coefficient 500)",
+          "categorie": "cadre",
+          "coefficient": 500,
+          "alias_dsn": [
+            "^\\s*500\\s*$",
+            "^\\s*M\\s*$"
+          ]
+        },
+        {
+          "id": "N",
+          "libelle": "Niveau 5, degré N (coefficient 600)",
+          "categorie": "cadre",
+          "coefficient": 600,
+          "alias_dsn": [
+            "^\\s*600\\s*$",
+            "^\\s*N\\s*$"
+          ]
+        }
+      ]
+    }
+  ],
+  "regles": [
+    {
+      "id": "minima.2026-09",
+      "theme": "minima",
+      "effet": {
+        "debut": "2026-09-01",
+        "condition": "Accord du 29 juillet 2026, applicable le 1er septembre 2026, étendu (JO du 22 octobre 2026)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-19",
+      "source": [
+        {
+          "texte": "KALITEXT000055126770",
+          "titre_texte": "Accord du 29 juillet 2026 relatif aux salaires minima conventionnels",
+          "article": "KALIARTI000055126776",
+          "num": "3",
+          "extension": "2026-10-22"
+        }
+      ],
+      "parametres": {
+        "unite": "mensuel",
+        "base_horaire_mensuelle": 151.67,
+        "valeurs": [
+          {
+            "niveau": "B",
+            "montant": 1867.02
+          },
+          {
+            "niveau": "C",
+            "montant": 1870
+          },
+          {
+            "niveau": "D",
+            "montant": 1873
+          },
+          {
+            "niveau": "E",
+            "montant": 1877
+          },
+          {
+            "niveau": "F",
+            "montant": 1901
+          },
+          {
+            "niveau": "G",
+            "montant": 1961
+          },
+          {
+            "niveau": "H",
+            "montant": 2061
+          },
+          {
+            "niveau": "I",
+            "montant": 2127
+          },
+          {
+            "niveau": "J",
+            "montant": 2266
+          },
+          {
+            "niveau": "K",
+            "montant": 2835
+          },
+          {
+            "niveau": "L",
+            "montant": 2967
+          },
+          {
+            "niveau": "M",
+            "montant": 3322
+          },
+          {
+            "niveau": "N",
+            "montant": 3578
+          }
+        ]
+      },
+      "notes": [
+        "Salaire mensuel minimum hiérarchique pour 151,67 heures.",
+        "Degrés B à E (1 867,02 € à 1 877 €) sous le SMIC mensuel (1 897,35 € au 1er décembre 2026) : le SMIC s'applique.",
+        "Prime conventionnelle différentielle exceptionnelle pour la période du 1er mars au 1er septembre 2026 (art. 4)."
+      ]
+    },
+    {
+      "id": "essai",
+      "theme": "periode_essai",
+      "effet": {
+        "debut": "1991-09-30",
+        "condition": "Convention du 30 septembre 1991, étendue ; article dans sa version étendue en vigueur."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-19",
+      "source": [
+        {
+          "texte": "KALITEXT000005687520",
+          "titre_texte": "Convention collective nationale du bricolage (vente au détail en libre-service) du 30 septembre 1991",
+          "article": "KALIARTI000026231889",
+          "num": "6.2"
+        },
+        {
+          "texte": "KALITEXT000005687528",
+          "titre_texte": "Annexe : Agents de maîtrise",
+          "article": "KALIARTI000005870764",
+          "num": "3"
+        },
+        {
+          "texte": "KALITEXT000005687530",
+          "titre_texte": "Annexe : Cadres",
+          "article": "KALIARTI000005870776",
+          "num": "3"
+        }
+      ],
+      "parametres": {
+        "conclu_le": "1991-09-30",
+        "lignes": [
+          {
+            "categories": [
+              "employe"
+            ],
+            "duree": 1,
+            "unite": "mois",
+            "renouvellement": 1
+          },
+          {
+            "categories": [
+              "agent_maitrise"
+            ],
+            "duree": 2,
+            "unite": "mois",
+            "renouvellement": 2
+          },
+          {
+            "categories": [
+              "cadre"
+            ],
+            "duree": 3,
+            "unite": "mois",
+            "renouvellement": 3
+          }
+        ]
+      },
+      "notes": [
+        "Accord antérieur au 26 juin 2008 : la durée légale (2, 3 et 4 mois) s'applique si elle est plus longue (L1221-22).",
+        "Renouvellement exceptionnel, par écrit ; délai de prévenance réciproque d'1 semaine (employés), 15 jours (maîtrise), 1 mois (cadres)."
+      ]
+    },
+    {
+      "id": "preavis",
+      "theme": "preavis",
+      "effet": {
+        "debut": "1991-09-30",
+        "condition": "Convention du 30 septembre 1991, étendue ; article dans sa version étendue en vigueur."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-19",
+      "source": [
+        {
+          "texte": "KALITEXT000005687520",
+          "titre_texte": "Convention collective nationale du bricolage (vente au détail en libre-service) du 30 septembre 1991",
+          "article": "KALIARTI000005870732",
+          "num": "9.1"
+        },
+        {
+          "texte": "KALITEXT000005687520",
+          "titre_texte": "Convention collective nationale du bricolage (vente au détail en libre-service) du 30 septembre 1991",
+          "article": "KALIARTI000005870734",
+          "num": "9.2"
+        },
+        {
+          "texte": "KALITEXT000005687528",
+          "titre_texte": "Annexe : Agents de maîtrise",
+          "article": "KALIARTI000005870771",
+          "num": "8"
+        },
+        {
+          "texte": "KALITEXT000005687528",
+          "titre_texte": "Annexe : Agents de maîtrise",
+          "article": "KALIARTI000005870772",
+          "num": "9"
+        },
+        {
+          "texte": "KALITEXT000005687530",
+          "titre_texte": "Annexe : Cadres",
+          "article": "KALIARTI000005870786",
+          "num": "8"
+        },
+        {
+          "texte": "KALITEXT000005687530",
+          "titre_texte": "Annexe : Cadres",
+          "article": "KALIARTI000005870787",
+          "num": "9"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "motif": "demission",
+            "categories": [
+              "employe"
+            ],
+            "duree": 1,
+            "unite": "mois"
+          },
+          {
+            "motif": "demission",
+            "categories": [
+              "agent_maitrise"
+            ],
+            "duree": 2,
+            "unite": "mois"
+          },
+          {
+            "motif": "demission",
+            "categories": [
+              "cadre"
+            ],
+            "duree": 3,
+            "unite": "mois"
+          },
+          {
+            "motif": "licenciement",
+            "categories": [
+              "employe"
+            ],
+            "duree": 15,
+            "unite": "jours"
+          },
+          {
+            "motif": "licenciement",
+            "categories": [
+              "employe"
+            ],
+            "anciennete_min_annees": 0.5,
+            "duree": 1,
+            "unite": "mois"
+          },
+          {
+            "motif": "licenciement",
+            "categories": [
+              "employe"
+            ],
+            "anciennete_min_annees": 2,
+            "duree": 2,
+            "unite": "mois"
+          },
+          {
+            "motif": "licenciement",
+            "categories": [
+              "agent_maitrise",
+              "cadre"
+            ],
+            "duree": 1,
+            "unite": "mois"
+          },
+          {
+            "motif": "licenciement",
+            "categories": [
+              "agent_maitrise"
+            ],
+            "anciennete_min_annees": 0.5,
+            "duree": 2,
+            "unite": "mois"
+          },
+          {
+            "motif": "licenciement",
+            "categories": [
+              "cadre"
+            ],
+            "anciennete_min_annees": 0.5,
+            "duree": 3,
+            "unite": "mois"
+          }
+        ]
+      },
+      "notes": [
+        "Recherche d'emploi : 2 demi-journées ou 1 journée par semaine (payées en cas de licenciement)."
+      ]
+    },
+    {
+      "id": "maladie",
+      "theme": "maladie",
+      "effet": {
+        "debut": "1991-09-30",
+        "condition": "Convention du 30 septembre 1991, étendue ; article dans sa version étendue en vigueur."
+      },
+      "champ": {
+        "categories": [
+          "employe",
+          "ouvrier"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-19",
+      "source": [
+        {
+          "texte": "KALITEXT000005687520",
+          "titre_texte": "Convention collective nationale du bricolage (vente au détail en libre-service) du 30 septembre 1991",
+          "article": "KALIARTI000005870715",
+          "num": "7.1"
+        }
+      ],
+      "parametres": {
+        "origine": "non_professionnelle",
+        "carence_jours": 3,
+        "anciennete_min_mois": 24,
+        "deduction_ij": "brutes",
+        "assiette": "brut",
+        "base": "appointements",
+        "periode_reference_mois": 12,
+        "paliers": [
+          {
+            "anciennete_min_annees": 2,
+            "periodes": [
+              {
+                "jours": 30,
+                "taux": 90
+              },
+              {
+                "jours": 30,
+                "taux": 70
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 6,
+            "periodes": [
+              {
+                "jours": 40,
+                "taux": 90
+              },
+              {
+                "jours": 30,
+                "taux": 70
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 11,
+            "periodes": [
+              {
+                "jours": 60,
+                "taux": 90
+              },
+              {
+                "jours": 30,
+                "taux": 70
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 15,
+            "periodes": [
+              {
+                "jours": 90,
+                "taux": 90
+              },
+              {
+                "jours": 30,
+                "taux": 70
+              }
+            ]
+          }
+        ]
+      },
+      "notes": [
+        "Employés : complément à partir du 4e jour (1er arrêt), du 6e (2e arrêt), du 8e (3e arrêt) sur 12 mois.",
+        "Pas d'indemnisation avant 2 ans d'ancienneté : la loi (1 an, 90 % puis 2/3, 7 jours de carence) est alors plus favorable.",
+        "Accident de trajet : même régime."
+      ]
+    },
+    {
+      "id": "maladie.encadrement",
+      "theme": "maladie",
+      "effet": {
+        "debut": "1991-09-30",
+        "condition": "Annexes agents de maîtrise et cadres, article 7, étendues."
+      },
+      "champ": {
+        "categories": [
+          "agent_maitrise",
+          "cadre"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-19",
+      "source": [
+        {
+          "texte": "KALITEXT000005687528",
+          "titre_texte": "Annexe : Agents de maîtrise",
+          "article": "KALIARTI000005870770",
+          "num": "7"
+        },
+        {
+          "texte": "KALITEXT000005687530",
+          "titre_texte": "Annexe : Cadres",
+          "article": "KALIARTI000005870785",
+          "num": "7"
+        }
+      ],
+      "parametres": {
+        "origine": "non_professionnelle",
+        "carence_jours": 0,
+        "anciennete_min_mois": 24,
+        "deduction_ij": "brutes",
+        "assiette": "brut",
+        "base": "appointements",
+        "periode_reference_mois": 12,
+        "paliers": [
+          {
+            "anciennete_min_annees": 2,
+            "periodes": [
+              {
+                "jours": 30,
+                "taux": 100
+              },
+              {
+                "jours": 30,
+                "taux": 90
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 6,
+            "periodes": [
+              {
+                "jours": 40,
+                "taux": 100
+              },
+              {
+                "jours": 30,
+                "taux": 90
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 11,
+            "periodes": [
+              {
+                "jours": 60,
+                "taux": 100
+              },
+              {
+                "jours": 40,
+                "taux": 90
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 15,
+            "periodes": [
+              {
+                "jours": 90,
+                "taux": 100
+              },
+              {
+                "jours": 40,
+                "taux": 90
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 28,
+            "periodes": [
+              {
+                "jours": 90,
+                "taux": 100
+              },
+              {
+                "jours": 70,
+                "taux": 70
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 33,
+            "periodes": [
+              {
+                "jours": 90,
+                "taux": 100
+              },
+              {
+                "jours": 90,
+                "taux": 70
+              }
+            ]
+          }
+        ]
+      },
+      "notes": [
+        "Agents de maîtrise et cadres : sans carence ; tranches « plus de 6 ans », « plus de 11 ans », etc."
+      ]
+    },
+    {
+      "id": "maladie.at",
+      "theme": "maladie",
+      "effet": {
+        "debut": "1991-09-30",
+        "condition": "Convention du 30 septembre 1991, étendue ; article dans sa version étendue en vigueur."
+      },
+      "champ": {
+        "categories": [
+          "employe",
+          "ouvrier"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-19",
+      "source": [
+        {
+          "texte": "KALITEXT000005687520",
+          "titre_texte": "Convention collective nationale du bricolage (vente au détail en libre-service) du 30 septembre 1991",
+          "article": "KALIARTI000005870716",
+          "num": "7.2"
+        }
+      ],
+      "parametres": {
+        "origine": "professionnelle",
+        "carence_jours": 0,
+        "anciennete_min_mois": 0,
+        "deduction_ij": "brutes",
+        "assiette": "brut",
+        "base": "appointements",
+        "paliers": [
+          {
+            "anciennete_min_annees": 0,
+            "periodes": [
+              {
+                "jours": 30,
+                "taux": 90
+              },
+              {
+                "jours": 30,
+                "taux": 70
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 6,
+            "periodes": [
+              {
+                "jours": 40,
+                "taux": 90
+              },
+              {
+                "jours": 30,
+                "taux": 70
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 11,
+            "periodes": [
+              {
+                "jours": 60,
+                "taux": 90
+              },
+              {
+                "jours": 30,
+                "taux": 70
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 15,
+            "periodes": [
+              {
+                "jours": 90,
+                "taux": 90
+              },
+              {
+                "jours": 30,
+                "taux": 70
+              }
+            ]
+          }
+        ]
+      },
+      "notes": [
+        "Accident du travail sur les lieux de travail : sans carence ni condition d'ancienneté ; durées de la maladie."
+      ]
+    },
+    {
+      "id": "majorations",
+      "theme": "majorations",
+      "effet": {
+        "debut": "1991-09-30",
+        "condition": "Convention du 30 septembre 1991, étendue ; article dans sa version étendue en vigueur."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-19",
+      "source": [
+        {
+          "texte": "KALITEXT000005687520",
+          "titre_texte": "Convention collective nationale du bricolage (vente au détail en libre-service) du 30 septembre 1991",
+          "article": "KALIARTI000026478970",
+          "num": "6.5"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "nuit",
+            "libelle": "Travail de nuit exceptionnel d'un salarié de jour (22 h - 6 h)",
+            "de_heure": 22,
+            "a_heure": 6,
+            "taux": 100,
+            "unite": "pourcent"
+          },
+          {
+            "type": "nuit",
+            "libelle": "Salarié embauché pour des tâches de nuit (ou inventaires, travaux)",
+            "taux": 25,
+            "unite": "pourcent"
+          },
+          {
+            "type": "jour_ferie",
+            "libelle": "Jour férié travaillé (hors 1er mai) : paiement des heures en plus de la mensualisation",
+            "taux": 100,
+            "unite": "pourcent"
+          }
+        ]
+      },
+      "notes": [
+        "Heures supplémentaires : taux légaux."
+      ]
+    },
+    {
+      "id": "temps",
+      "theme": "temps_travail",
+      "effet": {
+        "debut": "2021-11-16",
+        "condition": "Article 6.4, version étendue (JO du 16 novembre 2021)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-19",
+      "source": [
+        {
+          "texte": "KALITEXT000005687520",
+          "titre_texte": "Convention collective nationale du bricolage (vente au détail en libre-service) du 30 septembre 1991",
+          "article": "KALIARTI000043077980",
+          "num": "6.4",
+          "extension": "2021-11-16"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "autre",
+            "libelle": "Repos hebdomadaire",
+            "valeur": "2 jours, par journées ou demi-journées dont une journée complète"
+          },
+          {
+            "type": "contingent_hs",
+            "libelle": "Contingent annuel",
+            "heures": 220,
+            "valeur": "220 heures (mention « en vigueur jusqu'au 31 décembre 2022 » ; à défaut, contingent légal de 220 h)"
+          }
+        ]
+      }
+    },
+    {
+      "id": "nuit",
+      "theme": "nuit",
+      "effet": {
+        "debut": "1991-09-30",
+        "condition": "Convention du 30 septembre 1991, étendue ; article dans sa version étendue en vigueur."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-19",
+      "source": [
+        {
+          "texte": "KALITEXT000005687520",
+          "titre_texte": "Convention collective nationale du bricolage (vente au détail en libre-service) du 30 septembre 1991",
+          "article": "KALIARTI000026478970",
+          "num": "6.5"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "plage",
+            "libelle": "Plage de nuit",
+            "valeur": "22 h - 6 h"
+          },
+          {
+            "type": "contrepartie_financiere",
+            "libelle": "Majoration",
+            "taux": 100,
+            "valeur": "100 % pour un salarié de jour appelé exceptionnellement ; 25 % pour les salariés embauchés pour la nuit"
+          }
+        ]
+      }
+    },
+    {
+      "id": "feries",
+      "theme": "feries",
+      "effet": {
+        "debut": "1991-09-30",
+        "condition": "Convention du 30 septembre 1991, étendue ; article dans sa version étendue en vigueur."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-19",
+      "source": [
+        {
+          "texte": "KALITEXT000005687520",
+          "titre_texte": "Convention collective nationale du bricolage (vente au détail en libre-service) du 30 septembre 1991",
+          "article": "KALIARTI000026478970",
+          "num": "6.5"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "maintien_salaire",
+            "libelle": "Jours fériés chômés",
+            "valeur": "Sans réduction de la rémunération, sans condition d'ancienneté"
+          },
+          {
+            "type": "chomes",
+            "libelle": "Jours fériés chômés garantis",
+            "jours": 4,
+            "valeur": "Au moins 4 jours fériés chômés et payés, en plus du 1er mai"
+          },
+          {
+            "type": "autre",
+            "libelle": "Jour férié fixe coïncidant avec le repos habituel",
+            "valeur": "1 journée ou 1/2 journée de repos décalée"
+          }
+        ]
+      }
+    },
+    {
+      "id": "absences",
+      "theme": "absences",
+      "effet": {
+        "debut": "2024-10-08",
+        "condition": "Article 6.7 modifié par l'avenant du 13 février 2024, étendu (JO du 8 octobre 2024)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-19",
+      "source": [
+        {
+          "texte": "KALITEXT000005687520",
+          "titre_texte": "Convention collective nationale du bricolage (vente au détail en libre-service) du 30 septembre 1991",
+          "article": "KALIARTI000050342238",
+          "num": "6.7",
+          "extension": "2024-10-08"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "evenement": "mariage_pacs",
+            "libelle": "Mariage ou PACS (moins d'un an d'ancienneté)",
+            "jours": 4,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "mariage_pacs",
+            "libelle": "Mariage ou PACS (1 an d'ancienneté et plus)",
+            "jours": 6,
+            "unite": "ouvrables",
+            "anciennete_min_mois": 12
+          },
+          {
+            "evenement": "deces_conjoint",
+            "libelle": "Décès du conjoint",
+            "jours": 6,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_enfant",
+            "libelle": "Décès d'un enfant",
+            "jours": 6,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "naissance",
+            "libelle": "Naissance ou adoption",
+            "jours": 5,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "mariage_enfant",
+            "libelle": "Mariage d'un enfant",
+            "jours": 2,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_parent",
+            "libelle": "Décès du père ou de la mère",
+            "jours": 3,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_frere_soeur",
+            "libelle": "Décès d'un frère ou d'une sœur",
+            "jours": 2,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_beau_parent",
+            "libelle": "Décès d'un beau-parent",
+            "jours": 2,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_grand_parent",
+            "libelle": "Décès d'un grand-parent",
+            "jours": 1,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "demenagement",
+            "libelle": "Déménagement lié à une mobilité interne",
+            "jours": 1,
+            "unite": "ouvrables"
+          }
+        ]
+      },
+      "notes": [
+        "Le minimum légal (L3142-4) s'applique pour le décès d'un enfant (12 ou 14 jours ouvrés), d'un frère ou d'une sœur (3 jours) et le handicap d'un enfant (5 jours)."
+      ]
+    },
+    {
+      "id": "indemnites.1606",
+      "theme": "indemnites",
+      "effet": {
+        "debut": "2026-11-24",
+        "debut_estime": true,
+        "condition": "Règle en vigueur à la date de l'outil de calcul d'indemnités V4.10 (novembre 2026) ; date d'effet du texte non relevée."
+      },
+      "statut": "brouillon",
+      "source": [
+        {
+          "texte": "KALITEXT000005687530",
+          "article": "KALIARTI000005870788",
+          "num": "10",
+          "titre_texte": "Annexe : Cadres - Convention collective nationale du 30 septembre 1991"
+        }
+      ],
+      "parametres": {
+        "salaire_reference": "max_12_3",
+        "lignes": [
+          {
+            "motifs": [
+              "licenciement",
+              "inaptitude_non_pro",
+              "rupture_conventionnelle",
+              "mise_retraite"
+            ],
+            "salaries": "Employés et agents de maîtrise",
+            "formule": "Bricolage licenciement (art. 9.2.4) : 2 % des salaires de 12 mois × 10 an(s) = 2,4 mois",
+            "anciennete_min_mois": 12,
+            "comparaison_legal": "moins_favorable",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0.24,
+                "legal": 0.25
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0.48,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 1.2,
+                "legal": 1.25
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 1.92,
+                "legal": 2.0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 2.4,
+                "legal": 2.5
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 3.6,
+                "legal": 4.1667
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 4.8,
+                "legal": 5.8333
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 6,
+                "legal": 7.5
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 7.2,
+                "legal": 9.1667
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 9.6,
+                "legal": 12.5
+              }
+            ]
+          },
+          {
+            "motifs": [
+              "inaptitude_pro"
+            ],
+            "salaries": "Employés et agents de maîtrise",
+            "formule": "Bricolage licenciement (art. 9.2.4) : 2 % des salaires de 12 mois × 10 an(s) = 2,4 mois",
+            "anciennete_min_mois": 12,
+            "comparaison_legal": "moins_favorable",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0.24,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0.48,
+                "legal": 1.0
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 1.2,
+                "legal": 2.5
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 1.92,
+                "legal": 4.0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 2.4,
+                "legal": 5.0
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 3.6,
+                "legal": 8.3333
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 4.8,
+                "legal": 11.6667
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 6,
+                "legal": 15.0
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 7.2,
+                "legal": 18.3333
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 9.6,
+                "legal": 25.0
+              }
+            ]
+          },
+          {
+            "motifs": [
+              "depart_retraite"
+            ],
+            "salaries": "Employés et agents de maîtrise",
+            "formule": "Bricolage fin de carrière (art. 9.3.4) : 1 % des salaires de 12 mois × 10 an(s) = 1,2 mois",
+            "anciennete_min_mois": 6,
+            "comparaison_legal": "plus_favorable",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0.12,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0.24,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 0.6,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 0.96,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 1.2,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 1.8,
+                "legal": 1
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 2.4,
+                "legal": 1.5
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 3,
+                "legal": 1.5
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 3.6,
+                "legal": 2
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 4.8,
+                "legal": 2
+              }
+            ]
+          },
+          {
+            "motifs": [
+              "licenciement",
+              "inaptitude_non_pro",
+              "rupture_conventionnelle",
+              "mise_retraite"
+            ],
+            "salaries": "Cadres",
+            "formule": "Bricolage licenciement (art. 9.2.4) : 2 % des salaires de 12 mois × 10 an(s) = 2,4 mois",
+            "anciennete_min_mois": 12,
+            "comparaison_legal": "moins_favorable",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0.24,
+                "legal": 0.25,
+                "mois_58": 0.36
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0.48,
+                "legal": 0.5,
+                "mois_58": 0.72
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 1.2,
+                "legal": 1.25,
+                "mois_58": 1.8
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 1.92,
+                "legal": 2.0,
+                "mois_58": 2.88
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 2.4,
+                "legal": 2.5,
+                "mois_58": 3.6
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 3.6,
+                "legal": 4.1667,
+                "mois_58": 5.4
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 4.8,
+                "legal": 5.8333,
+                "mois_58": 7.2
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 6,
+                "legal": 7.5,
+                "mois_58": 9
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 7.2,
+                "legal": 9.1667,
+                "mois_58": 10.8
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 9.6,
+                "legal": 12.5,
+                "mois_58": 14.4
+              }
+            ]
+          },
+          {
+            "motifs": [
+              "inaptitude_pro"
+            ],
+            "salaries": "Cadres",
+            "formule": "Bricolage licenciement (art. 9.2.4) : 2 % des salaires de 12 mois × 10 an(s) = 2,4 mois",
+            "anciennete_min_mois": 12,
+            "comparaison_legal": "moins_favorable",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0.24,
+                "legal": 0.5,
+                "mois_58": 0.36
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0.48,
+                "legal": 1.0,
+                "mois_58": 0.72
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 1.2,
+                "legal": 2.5,
+                "mois_58": 1.8
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 1.92,
+                "legal": 4.0,
+                "mois_58": 2.88
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 2.4,
+                "legal": 5.0,
+                "mois_58": 3.6
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 3.6,
+                "legal": 8.3333,
+                "mois_58": 5.4
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 4.8,
+                "legal": 11.6667,
+                "mois_58": 7.2
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 6,
+                "legal": 15.0,
+                "mois_58": 9
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 7.2,
+                "legal": 18.3333,
+                "mois_58": 10.8
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 9.6,
+                "legal": 25.0,
+                "mois_58": 14.4
+              }
+            ]
+          },
+          {
+            "motifs": [
+              "depart_retraite"
+            ],
+            "salaries": "Cadres",
+            "formule": "Bricolage fin de carrière (art. 9.3.4, majorée de 50 % pour les cadres) : 1,5 % des salaires de 12 mois × 10 an(s) = 1,8 mois",
+            "anciennete_min_mois": 6,
+            "comparaison_legal": "plus_favorable",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0.18,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0.36,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 0.9,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 1.44,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 1.8,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 2.7,
+                "legal": 1
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 3.6,
+                "legal": 1.5
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 4.5,
+                "legal": 1.5
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 5.4,
+                "legal": 2
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 7.2,
+                "legal": 2
+              }
+            ]
+          }
+        ],
+        "majoration_age": true,
+        "notes": [
+          "Relu sur Légifrance (art. 9.2.4 et 9.3.4 ; annexe cadres, art. 10 et 11). Licenciement : dès 1 an, 2 % du total des salaires des 12 derniers mois par année de présence, soit 0,24 mois par année (inférieur au légal) ; cadres de 50 ans et plus : majoration de 50 %.",
+          "Fin de carrière (départ à la retraite, mise à la retraite dès 55 ans pour sauvegarder l'emploi, départ pour inaptitude) : 1 % du total des salaires des 12 derniers mois par année de présence, soit 0,12 mois par année ; cadres : majoration de 50 % (0,18 mois par année). Jamais moins que le légal. Autre mise à la retraite : indemnité de licenciement.",
+          "Inaptitude d'origine professionnelle : l'indemnité conventionnelle est doublée (lecture de l'outil de calcul d'indemnités)."
+        ]
+      },
+      "notes": [
+        "Reprise automatique de l'outil de calcul d'indemnités V4.10 (moteur contrôlé contre le simulateur du Code du travail numérique). Barème en mois de salaire de référence, calculé pour un salarié de 45 ans (et 58 ans si l'âge change le montant)."
+      ]
+    },
+    {
+      "id": "taux.prevoyance.2025",
+      "theme": "taux",
+      "effet": {
+        "debut": "2025-01-01",
+        "fin": null,
+        "condition": "Accord du 11 décembre 2018, art. 5, modifié par l'avenant n° 1 du 18 décembre 2024 (étendu en juin 2025)"
+      },
+      "statut": "brouillon",
+      "source": [
+        {
+          "texte": "KALITEXT000038550620",
+          "article": "KALIARTI000051354486",
+          "num": "5",
+          "titre_texte": "Accord du 11 décembre 2018 relatif à la prévoyance",
+          "extension": "2025-06-11"
+        }
+      ],
+      "parametres": {
+        "type": "prevoyance",
+        "lignes": [
+          {
+            "libelle": "Prévoyance (cotisation minimale)",
+            "salaries": "Cadres",
+            "assiette": "Tranche A",
+            "taux": 1.7,
+            "taux_employeur": 1.6,
+            "taux_salarie": 0.1,
+            "unite": "pourcent"
+          },
+          {
+            "libelle": "Prévoyance (cotisation minimale)",
+            "salaries": "Cadres",
+            "assiette": "Tranche B",
+            "taux": 0.32,
+            "taux_employeur": 0.16,
+            "taux_salarie": 0.16,
+            "unite": "pourcent"
+          }
+        ]
+      },
+      "notes": [
+        "Non-cadres : répartition 50 % employeur, 50 % salarié (art. 4.4) ; taux fixés par la convention de gestion avec l'assureur, hors KALI."
+      ]
+    }
+  ],
+  "sans_disposition": {
+    "anciennete": "Pas de prime d'ancienneté conventionnelle (texte relu).",
+    "primes": "Pas de 13e mois ni de prime conventionnelle permanente.",
+    "conges": "Régime légal (art. 6.6).",
+    "avantages": "Pas de disposition sur les repas, la tenue ou le logement."
+  }
+}
