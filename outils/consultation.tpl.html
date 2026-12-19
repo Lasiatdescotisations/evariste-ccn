@@ -166,7 +166,7 @@ ul.syn li.m-warn{list-style:none;margin-left:-1.1rem;padding:4px 10px;border-lef
 :root[data-da=a] .c3d{--fc:"Source Serif 4",Georgia,serif;--brad:2px 4px 4px 2px}:root[data-da=b] .c3d{--brad:2px 5px 5px 2px}:root[data-da=o] .c3d{--fc:"Space Grotesk",Inter,sans-serif;--brad:4px 12px 12px 4px;--ci:#0b0b0b}
 .c3d h2{font-size:20px;margin:0 0 6px}.c3d h2 span{font-family:var(--fn);opacity:.7;margin-left:6px}
 .c3f{flex:0 1 360px;background:var(--soft);color:var(--ink);border-radius:min(var(--rad),14px);padding:14px 10px;display:flex;flex-direction:column;gap:4px;max-height:600px;overflow-y:auto}
-.c3f h2{margin:0 8px 6px}.c3e{margin:4px 8px;font-size:14px;color:var(--mut)}
+.c3f h2{margin:0 8px 6px}.c3tg{border:0;background:none;color:inherit;font:inherit;padding:0;margin:0;min-height:40px;cursor:pointer;text-align:left}.c3tg:hover{text-decoration:underline}.c3tg span{font-family:var(--fn);font-weight:400;opacity:.7;margin-left:6px}.c3rp{font-size:14px;color:var(--hd-mut)}.c3k .c3r{width:100%;background:var(--bg);color:var(--ink)}.c3k .c3r small,.c3k .c3r i{color:var(--mut)}.c3e{margin:4px 8px;font-size:14px;color:var(--mut)}
 .c3r{display:flex;align-items:center;gap:18px;width:100%;min-height:82px;border:0;background:none;color:inherit;text-align:left;padding:6px 10px 6px 20px;perspective:600px;border-radius:min(var(--rad),10px)}
 .c3r:hover,.c3r[aria-pressed=true]{background:var(--bg)}.c3r[aria-pressed=true]{box-shadow:inset 4px 0 0 var(--acc)}
 .c3r>span:last-child{display:flex;flex-direction:column;gap:1px}.c3r small{font:500 13px var(--fn);color:var(--mut)}.c3r b{font:700 17px/1.15 var(--fh)}.c3r i{font-style:normal;font-size:13px;color:var(--mut)}
@@ -304,18 +304,18 @@ const favS=id=>fav.has(id),favA=id=>fav.has(id+":a"),favAny=id=>favS(id)||favA(i
 const orgAdh=c=>c.regles.find(r=>r.champ?.adherents)?.champ.adherents[0]||"";
 const favKey=()=>adh&&hasAdh(D.find(x=>x.idcc===cur))?cur+":a":cur;
 let fa="c";try{if(localStorage.getItem("ccnx_fa")==="d")fa="d"}catch(_){}
-let lsOpen=false,lsTri="alpha",tri3="secteur";try{const o=JSON.parse(localStorage.getItem("ccnx_liste")||"{}");lsOpen=!!o.open;if(["alpha","idcc","secteur"].includes(o.tri))lsTri=o.tri;if(["secteur","nom","idcc"].includes(o.tri3))tri3=o.tri3}catch(_){}
+let lsOpen=false,lsTri="alpha",tri3="secteur",open3=true;try{const o=JSON.parse(localStorage.getItem("ccnx_liste")||"{}");lsOpen=!!o.open;if(o.open3===false)open3=false;if(["alpha","idcc","secteur"].includes(o.tri))lsTri=o.tri;if(["secteur","nom","idcc"].includes(o.tri3))tri3=o.tri3}catch(_){}
 let adhui="inter";try{if(localStorage.getItem("ccnx_adhui")==="sceau")adhui="sceau"}catch(_){}
 const adhCtl=()=>adhui==="sceau"?`<button type="button" class="sxc" data-adhset="${adh?0:1}" aria-pressed="${adh}" aria-label="Version adhérente" title="${adh?"Version adhérente affichée : cliquer pour revenir au standard":"Passer en version adhérente"}">A</button>`:`<span class="sxv" role="group" aria-label="Version de la convention"><button type="button" data-adhset="0" aria-pressed="${!adh}">Standard</button><button type="button" data-adhset="1" aria-pressed="${adh}">Adhérente</button></span>`;
 function adhUI3(){const box=document.getElementById("c3d");box.querySelectorAll(".sxv,.sxs").forEach(x=>x.remove());box.querySelectorAll(".sl[data-adhset]").forEach(x=>{x.removeAttribute("data-adhset");x.removeAttribute("role");x.removeAttribute("tabindex");x.removeAttribute("aria-label")});
  const c=D.find(x=>x.idcc===cur);if(!hasAdh(c))return;const sel=CSS.escape(cur);
- const hc=box.querySelector(`.c3x .cb.g[data-c="${sel}"]`),rows=[...box.querySelectorAll(`.c3f .c3r[data-c="${sel}"]`)],row=rows.find(r=>r.getAttribute("aria-pressed")==="true")||rows[0];
+ const hc=box.querySelector(`.c3x .cb.g[data-c="${sel}"]`),rows=[...box.querySelectorAll(`.c3r[data-c="${sel}"]`)],row=rows.find(r=>r.getAttribute("aria-pressed")==="true")||rows[0];
  const seal=(cb)=>{let s=cb.querySelector(":scope>.sl");if(!s){s=document.createElement("span");s.className="sxs";s.textContent="A";cb.appendChild(s)}s.classList.toggle("on",adh);s.dataset.adhset=adh?"0":"1";s.setAttribute("role","button");s.tabIndex=0;s.setAttribute("aria-label",adh?"Revenir à la version standard":"Passer en version adhérente")};
  if(adhui==="sceau"){if(hc)seal(hc);if(row){const cbs=row.querySelectorAll(".cb.p");if(cbs.length)seal(cbs[cbs.length-1])}return}
  const mk=()=>{const t=document.createElement("div");t.innerHTML=adhCtl();return t.firstChild};
  if(hc)box.querySelector(".c3s").appendChild(mk());
  if(row&&!row.nextElementSibling?.classList.contains("c3sub"))row.after(mk())}
-const saveLs=()=>{try{localStorage.setItem("ccnx_liste",JSON.stringify({open:lsOpen,tri:lsTri,tri3}))}catch(_){}};
+const saveLs=()=>{try{localStorage.setItem("ccnx_liste",JSON.stringify({open:lsOpen,tri:lsTri,tri3,open3}))}catch(_){}};
 let cur=D[0]?.idcc,th="synthese",adh=false,vue="ccn",cts=CT?.sections?.[0]?.id;
 try{const s=JSON.parse(localStorage.getItem("ccnx")||"{}");if(D.some(c=>c.idcc===s.c))cur=s.c;if(s.t)th=s.t;adh=!!s.a;if(s.v==="ct"&&CT?.sections?.length)vue="ct";if(CT?.sections?.some(x=>x.id===s.s))cts=s.s}catch(_){}
 const lib=(c,id)=>{for(const g of c.classifications)for(const n of g.niveaux)if(n.id===id)return n.libelle;return id};
@@ -456,21 +456,20 @@ function favRows(fl){const T=c=>`<small>IDCC ${e(c.idcc)}</small><b>${e(c.titre_
 function draw3d(L){
  const box=document.getElementById("c3d"),fl=L.map(x=>x[0]).filter(c=>favAny(c.idcc));
  const k3n=c=>nrm(c.titre_court||c.titre),ol=L.map(x=>x[0]).filter(c=>!favAny(c.idcc)).sort(tri3==="nom"?(a,b)=>k3n(a).localeCompare(k3n(b)):tri3==="idcc"?(a,b)=>a.idcc.localeCompare(b.idcc):(a,b)=>FAM.findIndex(f=>f[0]===secOf(a))-FAM.findIndex(f=>f[0]===secOf(b))||a.idcc.localeCompare(b.idcc));
- const n=ol.length,key=fa+[...fav].sort().join()+"|"+fl.map(c=>c.idcc).join()+"|"+ol.map(c=>c.idcc).join();ol3=ol;
+ const o3=open3||!!q.trim(),n=ol.length,key=fa+[...fav].sort().join()+"|"+fl.map(c=>c.idcc).join()+"|"+ol.map(c=>c.idcc).join()+"|"+o3+(o3?"":"|"+cur);ol3=o3?ol:[];const cc=ol.find(c=>c.idcc===cur);
  const ic=ol.findIndex(c=>c.idcc===cur);if(ic>=0)t3=ic;else if(t3>=n)t3=0;
  const neuf=key!==k3;k3=key;
  if(neuf){const secs=FAM.filter(f=>ol.some(c=>secOf(c)===f[0]));
   box.innerHTML=`<div class="c3f"><h2 title="Glissez un carnet ici pour l'ajouter, ou un favori vers l'hélice pour le retirer">Mes favoris<span>${fa==="d"?fl.length:fl.reduce((n,c)=>n+favS(c.idcc)+favA(c.idcc),0)}</span></h2>${fl.length?favRows(fl):`<div class="c3e">${q.trim()?"Aucun favori ne correspond à la recherche.":"Aucun favori pour l'instant : glissez ici un carnet de l'hélice, ou choisissez une convention puis « Ajouter à mes favoris »."}</div>`}</div>
-<div class="c3h"><div class="c3hd"><h2>Autres conventions<span>${n}</span></h2><div><label class="lstri">Trier par <select id="tri3">${[["secteur","secteur"],["nom","nom"],["idcc","n° IDCC"]].map(([k,t])=>`<option value="${k}"${k===tri3?" selected":""}>${t}</option>`).join("")}</select></label><button type="button" data-m="-1" aria-label="Convention précédente">↑</button><button type="button" data-m="1" aria-label="Convention suivante">↓</button></div></div>
-<div class="c3s nt">${n?`<div class="c3x">${ol.map(c=>`<button class="cb g s-${secOf(c)}" draggable="true" data-c="${e(c.idcc)}" aria-label="IDCC ${e(c.idcc)} · ${e(c.titre_court||c.titre)}" title="${e(c.titre)}">${carnet(c)}</button>`).join("")}</div>`:`<div class="c3e">Aucune autre convention ne correspond à la recherche.</div>`}</div>
+<div class="c3h"><div class="c3hd"><h2><button type="button" class="c3tg" data-tg3="1" aria-expanded="${o3}" title="${o3?"Replier":"Déplier"} les autres conventions">${o3?"▾":"▸"} Autres conventions<span>${n}</span></button></h2>${o3?`<div><label class="lstri">Trier par <select id="tri3">${[["secteur","secteur"],["nom","nom"],["idcc","n° IDCC"]].map(([k,t])=>`<option value="${k}"${k===tri3?" selected":""}>${t}</option>`).join("")}</select></label><button type="button" data-m="-1" aria-label="Convention précédente">↑</button><button type="button" data-m="1" aria-label="Convention suivante">↓</button></div>`:`<span class="c3rp">Repliée</span>`}</div>${o3?"":(cc?`<div class="c3k"><button class="c3r" data-c="${e(cc.idcc)}">${cbP(cc)}<span><small>IDCC ${e(cc.idcc)}</small><b>${e(cc.titre_court||cc.titre)}</b><i>${e(famOf(cc))}</i></span></button></div>`:"")+"</div>"}${!o3?"":`<div class="c3s nt">${n?`<div class="c3x">${ol.map(c=>`<button class="cb g s-${secOf(c)}" draggable="true" data-c="${e(c.idcc)}" aria-label="IDCC ${e(c.idcc)} · ${e(c.titre_court||c.titre)}" title="${e(c.titre)}">${carnet(c)}</button>`).join("")}</div>`:`<div class="c3e">Aucune autre convention ne correspond à la recherche.</div>`}</div>
 ${n>1?`<input type="range" id="c3t" min="0" max="${n-1}" step="1" aria-label="Faire tourner l'hélice des conventions">`:""}
-<div class="c3c" role="group" aria-label="Aller au secteur"${tri3==="secteur"?"":" hidden"}>${secs.map(f=>`<button type="button" class="s-${f[0]}" data-f="${f[0]}">${e(f[1])}</button>`).join("")}</div></div>`}
+<div class="c3c" role="group" aria-label="Aller au secteur"${tri3==="secteur"?"":" hidden"}>${secs.map(f=>`<button type="button" class="s-${f[0]}" data-f="${f[0]}">${e(f[1])}</button>`).join("")}</div></div>`}`}
  pos3();
- if(neuf){const st=box.querySelector(".c3s");void st.offsetWidth;st.classList.remove("nt")}}
+ if(neuf){const st=box.querySelector(".c3s");if(st){void st.offsetWidth;st.classList.remove("nt")}}}
 function pos3(){pos3b();adhUI3()}
 function pos3b(){const box=document.getElementById("c3d"),n=ol3.length;
  for(const b of box.querySelectorAll(".c3r,.c3sub button"))b.setAttribute("aria-pressed",b.dataset.c===cur&&(b.dataset.a==null||(b.dataset.a==="1")===adh));
- const st=box.querySelector(".c3s"),R=Math.round(Math.min(330,Math.max(150,st.clientWidth*.36))),rg=document.getElementById("c3t");if(rg)rg.value=t3;
+ const st=box.querySelector(".c3s");if(!st)return;const R=Math.round(Math.min(330,Math.max(150,st.clientWidth*.36))),rg=document.getElementById("c3t");if(rg)rg.value=t3;
  box.querySelectorAll(".cb.g").forEach((b,i)=>{let d=((i-t3)%n+n)%n;if(d>n/2)d-=n;const a=Math.abs(d),vis=a<=9;
   b.style.transform=`translateY(${d*20}px) rotateY(${-d*20}deg) translateZ(${R}px)`;b.style.opacity=vis?1-a/11:0;b.style.visibility=vis?"visible":"hidden";b.tabIndex=a<=3?0:-1;b.setAttribute("aria-pressed",b.dataset.c===cur)})}
 let tm3=0;
@@ -560,7 +559,7 @@ B.addEventListener("drop",ev=>{if(!dg)return;const z=ev.target.closest(dg.from==
  else{const ks=dg.a==null?[id,id+":a"].filter(k=>fav.has(k)):[dg.a==="1"?id+":a":id];msg=`Voulez-vous retirer ${t}${ks.length>1?" (versions standard et adhérente)":ks[0].endsWith(":a")?", version adhérente,":""} de vos favoris ?`;act=()=>ks.forEach(k=>fav.delete(k))}
  dg=null;clr();confirme(msg,()=>{act();saveFav();draw()})})}
 B.addEventListener("keydown",ev=>{const t=ev.target.closest?.("span[data-adhset]");if(t&&(ev.key==="Enter"||ev.key===" ")){ev.preventDefault();ev.stopPropagation();adhSet(t)}});
-B.addEventListener("click",ev=>{const t=ev.target.closest("[data-adhset]");if(t){ev.preventDefault();adhSet(t);return}const b=ev.target.closest("button");if(!b)return;if(b.dataset.c){cur=b.dataset.c;if(b.dataset.a)adh=b.dataset.a==="1";draw()}else if(b.dataset.m)go3(t3+ +b.dataset.m);else if(b.dataset.f)go3(ol3.findIndex(c=>secOf(c)===b.dataset.f))});
+B.addEventListener("click",ev=>{const t=ev.target.closest("[data-adhset]");if(t){ev.preventDefault();adhSet(t);return}const b=ev.target.closest("button");if(!b)return;if(b.dataset.tg3){open3=!open3;saveLs();draw();document.querySelector("#c3d .c3tg")?.focus();return}if(b.dataset.c){cur=b.dataset.c;if(b.dataset.a)adh=b.dataset.a==="1";draw()}else if(b.dataset.m)go3(t3+ +b.dataset.m);else if(b.dataset.f)go3(ol3.findIndex(c=>secOf(c)===b.dataset.f))});
 B.addEventListener("input",ev=>{if(ev.target.id==="c3t")go3(+ev.target.value)});
 B.addEventListener("change",ev=>{if(ev.target.id==="tri3"){tri3=ev.target.value;saveLs();draw();document.getElementById("tri3")?.focus()}});
 let lw=0;B.addEventListener("wheel",ev=>{if(!ev.target.closest(".c3s")||!ol3.length)return;ev.preventDefault();const n=Date.now();if(n-lw<90)return;lw=n;go3(t3+(ev.deltaY>0?1:-1))},{passive:false});
