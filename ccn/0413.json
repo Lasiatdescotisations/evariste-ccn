@@ -1575,6 +1575,87 @@
           "Nexem (ou établissement appliquant volontairement la CCN 66)"
         ]
       }
+    },
+    {
+      "id": "taux.prevoyance.2022",
+      "theme": "taux",
+      "effet": {
+        "debut": "2022-01-01",
+        "fin": null,
+        "condition": "Exercice 2022 (avenant n° 362 du 16 septembre 2021, non étendu)"
+      },
+      "statut": "brouillon",
+      "source": [
+        {
+          "texte": "KALITEXT000045396275",
+          "article": "KALIARTI000045396282",
+          "num": "2",
+          "titre_texte": "Avenant n° 362 du 16 septembre 2021 relatif au régime de prévoyance collectif et obligatoire",
+          "extension": null
+        }
+      ],
+      "parametres": {
+        "type": "prevoyance",
+        "lignes": [
+          {
+            "libelle": "Prévoyance (taux d'appel auprès des assureurs recommandés)",
+            "assiette": "Tranche A",
+            "taux": 2.49,
+            "unite": "pourcent"
+          },
+          {
+            "libelle": "Prévoyance (taux d'appel auprès des assureurs recommandés)",
+            "assiette": "Tranche B",
+            "taux": 2.49,
+            "unite": "pourcent"
+          }
+        ]
+      },
+      "champ": {
+        "adherents": [
+          "Nexem (ou établissement appliquant volontairement la CCN 66)"
+        ]
+      },
+      "notes": [
+        "Taux annoncés pour 2022 et 2023 ; à revoir."
+      ]
+    },
+    {
+      "id": "taux.paritarisme.2020",
+      "theme": "taux",
+      "effet": {
+        "debut": "2020-12-10",
+        "fin": null,
+        "condition": "Avenant n° 360 du 10 décembre 2020 (non étendu)"
+      },
+      "statut": "brouillon",
+      "source": [
+        {
+          "texte": "KALITEXT000043942517",
+          "article": "KALIARTI000043942521",
+          "num": "1er",
+          "titre_texte": "Avenant n° 360 du 10 décembre 2020 relatif à la modification des titres IV, V et VII de la convention collective",
+          "extension": null
+        }
+      ],
+      "parametres": {
+        "type": "paritarisme",
+        "lignes": [
+          {
+            "libelle": "Contribution au fonds paritaire",
+            "assiette": "Masse salariale brute N-1",
+            "taux": 0.0061,
+            "taux_employeur": 0.0061,
+            "unite": "pourcent",
+            "condition": "0,0033 % de base, portée à 0,0061 % pour les actions de l'article 3"
+          }
+        ]
+      },
+      "champ": {
+        "adherents": [
+          "Nexem (ou établissement appliquant volontairement la CCN 66)"
+        ]
+      }
     }
   ],
   "notes": [

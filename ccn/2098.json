@@ -1669,6 +1669,126 @@
       "notes": [
         "Reprise automatique de l'outil de calcul d'indemnités V4.10 (moteur contrôlé contre le simulateur du Code du travail numérique). Barème en mois de salaire de référence, calculé pour un salarié de 45 ans (et 58 ans si l'âge change le montant)."
       ]
+    },
+    {
+      "id": "taux.sante.2026",
+      "theme": "taux",
+      "effet": {
+        "debut": "2026-01-01",
+        "fin": null,
+        "condition": "1er janvier 2026 (avenant du 9 septembre 2025, étendu le 16 décembre 2025)"
+      },
+      "statut": "brouillon",
+      "source": [
+        {
+          "texte": "KALITEXT000053320543",
+          "article": "KALIARTI000053320548",
+          "num": "2",
+          "titre_texte": "Avenant du 9 septembre 2025 à l'accord du 25 septembre 2015 relatif au régime de frais de santé",
+          "extension": "2025-12-16"
+        }
+      ],
+      "parametres": {
+        "type": "sante",
+        "lignes": [
+          {
+            "libelle": "Frais de santé : base 1",
+            "salaries": "Régime général",
+            "assiette": "Salaire brut fixe de base",
+            "taux": 1.86,
+            "unite": "pourcent",
+            "condition": "Cotisation plafonnée à 1,86 % du PMSS"
+          }
+        ]
+      },
+      "notes": [
+        "Seul le taux de la base 1 est cité dans le texte relu ; bases 2 et 3 et régime local à relever."
+      ]
+    },
+    {
+      "id": "taux.formation.2026",
+      "theme": "taux",
+      "effet": {
+        "debut": "2026-07-03",
+        "fin": null,
+        "condition": "Avenant du 24 mars 2026, étendu le 3 juillet 2026 ; Date d'effet non relevée : date de l'arrêté d'extension",
+        "debut_estime": true
+      },
+      "statut": "brouillon",
+      "source": [
+        {
+          "texte": "KALITEXT000054337542",
+          "article": "KALIARTI000054337548",
+          "num": "2.1",
+          "titre_texte": "Avenant du 24 mars 2026 relatif aux contributions des entreprises à la formation professionnelle continue",
+          "extension": "2026-07-03"
+        }
+      ],
+      "parametres": {
+        "type": "formation",
+        "lignes": [
+          {
+            "libelle": "Contribution conventionnelle formation",
+            "salaries": "1 à 10 salariés",
+            "taux": 0.2,
+            "unite": "pourcent",
+            "assiette": "Masse salariale brute"
+          },
+          {
+            "libelle": "Contribution conventionnelle formation",
+            "salaries": "11 à 49 salariés",
+            "taux": 0.1,
+            "unite": "pourcent",
+            "assiette": "Masse salariale brute"
+          },
+          {
+            "libelle": "Contribution conventionnelle formation",
+            "salaries": "50 à 299 salariés",
+            "taux": 0.05,
+            "unite": "pourcent",
+            "assiette": "Masse salariale brute"
+          },
+          {
+            "libelle": "Contribution conventionnelle formation",
+            "salaries": "300 salariés et plus",
+            "taux": 0.05,
+            "unite": "pourcent",
+            "assiette": "Masse salariale brute"
+          }
+        ]
+      }
+    },
+    {
+      "id": "taux.paritarisme.2015",
+      "theme": "taux",
+      "effet": {
+        "debut": "2015-01-01",
+        "fin": null,
+        "condition": "1er janvier 2015 (avenant du 24 novembre 2014 à l'accord du 28 octobre 2003)"
+      },
+      "statut": "brouillon",
+      "source": [
+        {
+          "texte": "KALITEXT000030483215",
+          "article": "KALIARTI000030483221",
+          "num": "2",
+          "titre_texte": "Avenant du 24 novembre 2014 à l'accord du 28 octobre 2003 relatif au fonds d'aide au paritarisme",
+          "extension": "2015-05-05"
+        }
+      ],
+      "parametres": {
+        "type": "paritarisme",
+        "lignes": [
+          {
+            "libelle": "Fonds d'aide au paritarisme",
+            "assiette": "Masse salariale brute au 31 décembre",
+            "taux": 0.03,
+            "taux_employeur": 0.03,
+            "unite": "pourcent",
+            "condition": "Minimum de 23 € par an"
+          }
+        ]
+      }
     }
   ],
   "sans_disposition": {

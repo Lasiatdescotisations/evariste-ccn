@@ -1783,6 +1783,39 @@
       "notes": [
         "Reprise automatique de l'outil de calcul d'indemnités V4.10 (moteur contrôlé contre le simulateur du Code du travail numérique). Barème en mois de salaire de référence, calculé pour un salarié de 45 ans (et 58 ans si l'âge change le montant)."
       ]
+    },
+    {
+      "id": "taux.prevoyance.2019",
+      "theme": "taux",
+      "effet": {
+        "debut": "2019-01-01",
+        "fin": null,
+        "condition": "1er janvier 2019 (avenant n° 69 du 14 décembre 2018, étendu le 3 décembre 2019)"
+      },
+      "statut": "brouillon",
+      "source": [
+        {
+          "texte": "KALITEXT000038544997",
+          "article": "KALIARTI000038545003",
+          "num": "3",
+          "titre_texte": "Avenant n° 69 du 14 décembre 2018 relatif au régime de prévoyance invalidité-décès des salariés non cadres",
+          "extension": "2019-12-03"
+        }
+      ],
+      "parametres": {
+        "type": "prevoyance",
+        "lignes": [
+          {
+            "libelle": "Prévoyance invalidité-décès",
+            "salaries": "Non-cadres",
+            "assiette": "Tranches 1 et 2, limite 4 PSS",
+            "taux": 0.56,
+            "taux_employeur": 0.31,
+            "taux_salarie": 0.25,
+            "unite": "pourcent"
+          }
+        ]
+      }
     }
   ],
   "sans_disposition": {

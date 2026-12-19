@@ -811,6 +811,56 @@
       "notes": [
         "Reprise automatique de l'outil de calcul d'indemnités V4.10 (moteur contrôlé contre le simulateur du Code du travail numérique). Barème en mois de salaire de référence, calculé pour un salarié de 45 ans (et 58 ans si l'âge change le montant)."
       ]
+    },
+    {
+      "id": "taux.formation.2023",
+      "theme": "taux",
+      "effet": {
+        "debut": "2023-07-13",
+        "fin": null,
+        "condition": "Avenant du 20 octobre 2022, étendu le 13 juillet 2023 ; Date d'effet non relevée : date de l'arrêté d'extension",
+        "debut_estime": true
+      },
+      "statut": "brouillon",
+      "source": [
+        {
+          "texte": "KALITEXT000047086823",
+          "article": "KALIARTI000047086827",
+          "num": "1er",
+          "titre_texte": "Avenant du 20 octobre 2022 relatif à la révision du titre VII « Formation professionnelle » de la convention collective",
+          "extension": "2023-07-13"
+        }
+      ],
+      "parametres": {
+        "type": "formation",
+        "organisme": "OPCO EP",
+        "lignes": [
+          {
+            "libelle": "Contribution formation (légale + conventionnelle)",
+            "salaries": "1 à moins de 11 salariés",
+            "taux": 0.55,
+            "unite": "pourcent",
+            "assiette": "Masse salariale brute N-1"
+          },
+          {
+            "libelle": "Contribution formation (légale + conventionnelle)",
+            "salaries": "11 à 49 salariés",
+            "taux": 1.1,
+            "unite": "pourcent",
+            "assiette": "Masse salariale brute N-1"
+          },
+          {
+            "libelle": "Contribution formation (légale + conventionnelle)",
+            "salaries": "50 salariés et plus",
+            "taux": 1.65,
+            "unite": "pourcent",
+            "assiette": "Masse salariale brute N-1"
+          }
+        ]
+      },
+      "notes": [
+        "Taux globaux : la part conventionnelle est l'écart avec le taux légal (0,55 % ou 1 %)."
+      ]
     }
   ],
   "sans_disposition": {

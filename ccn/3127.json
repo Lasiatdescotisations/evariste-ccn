@@ -598,6 +598,82 @@
       "notes": [
         "Reprise automatique de l'outil de calcul d'indemnités V4.10 (moteur contrôlé contre le simulateur du Code du travail numérique). Barème en mois de salaire de référence, calculé pour un salarié de 45 ans (et 58 ans si l'âge change le montant)."
       ]
+    },
+    {
+      "id": "taux.prevoyance.2025",
+      "theme": "taux",
+      "effet": {
+        "debut": "2025-12-19",
+        "fin": null,
+        "condition": "Accord du 6 février 2025, étendu le 19 décembre 2025 ; Date d'effet non relevée : date de l'arrêté d'extension",
+        "debut_estime": true
+      },
+      "statut": "brouillon",
+      "source": [
+        {
+          "texte": "KALITEXT000051843463",
+          "article": "KALIARTI000051843483",
+          "num": "8",
+          "titre_texte": "Accord du 6 février 2025 relatif au régime de prévoyance",
+          "extension": "2025-12-19"
+        }
+      ],
+      "parametres": {
+        "type": "prevoyance",
+        "lignes": [
+          {
+            "libelle": "Prévoyance non-cadres",
+            "salaries": "Non-cadres",
+            "assiette": "Tranche 1",
+            "taux": 0.9,
+            "unite": "pourcent"
+          },
+          {
+            "libelle": "Prévoyance non-cadres",
+            "salaries": "Non-cadres",
+            "assiette": "Tranche 2",
+            "taux": 1.16,
+            "unite": "pourcent"
+          }
+        ]
+      },
+      "notes": [
+        "Taux garantis 3 ans par les assureurs co-recommandés ; répartition à l'art. 8.2."
+      ]
+    },
+    {
+      "id": "taux.paritarisme.2010",
+      "theme": "taux",
+      "effet": {
+        "debut": "2010-04-20",
+        "fin": null,
+        "condition": "Accord du 18 décembre 2009, étendu le 20 avril 2010 ; Date d'effet non relevée : date de l'arrêté d'extension",
+        "debut_estime": true
+      },
+      "statut": "brouillon",
+      "source": [
+        {
+          "texte": "KALITEXT000022271536",
+          "article": "KALIARTI000022271540",
+          "num": "2",
+          "titre_texte": "Accord du 18 décembre 2009 relatif au financement du paritarisme",
+          "extension": "2010-04-20"
+        }
+      ],
+      "parametres": {
+        "type": "paritarisme",
+        "lignes": [
+          {
+            "libelle": "Financement du paritarisme",
+            "assiette": "Masse salariale brute",
+            "taux": 0.1,
+            "unite": "pourcent"
+          }
+        ]
+      },
+      "notes": [
+        "Avenant de révision du 9 novembre 2018 non relu : taux à confirmer."
+      ]
     }
   ],
   "sans_disposition": {

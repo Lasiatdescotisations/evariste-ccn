@@ -1602,6 +1602,41 @@
       "notes": [
         "Reprise automatique de l'outil de calcul d'indemnités V4.10 (moteur contrôlé contre le simulateur du Code du travail numérique). Barème en mois de salaire de référence, calculé pour un salarié de 45 ans (et 58 ans si l'âge change le montant)."
       ]
+    },
+    {
+      "id": "taux.prevoyance.2026",
+      "theme": "taux",
+      "effet": {
+        "debut": "2026-01-01",
+        "fin": null,
+        "condition": "Taux 2026 de BTP Prévoyance (travaux publics), relevés sur une source secondaire"
+      },
+      "statut": "brouillon",
+      "source": [
+        {
+          "num": "Barèmes et taux 2026 (FNTP)",
+          "url": "https://www.fntp.fr/baremes-et-taux-2026/"
+        }
+      ],
+      "parametres": {
+        "type": "prevoyance",
+        "organisme": "BTP Prévoyance (PRO BTP)",
+        "lignes": [
+          {
+            "libelle": "Prévoyance conventionnelle TP",
+            "salaries": "Ouvriers",
+            "assiette": "Totalité du salaire (limite 3 PSS)",
+            "taux": 2.59,
+            "taux_employeur": 1.72,
+            "taux_salarie": 0.87,
+            "unite": "pourcent",
+            "condition": "Base 2,29 % (1,54 / 0,75) + surbase 0,30 % (0,18 / 0,12)"
+          }
+        ]
+      },
+      "notes": [
+        "Taux fixés par le régime BTP Prévoyance, hors texte de la convention ; lus sur le site de la FNTP, à confirmer auprès de PRO BTP."
+      ]
     }
   ],
   "sans_disposition": {

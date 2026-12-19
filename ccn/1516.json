@@ -1415,6 +1415,138 @@
       "notes": [
         "Reprise automatique de l'outil de calcul d'indemnités V4.10 (moteur contrôlé contre le simulateur du Code du travail numérique). Barème en mois de salaire de référence, calculé pour un salarié de 45 ans (et 58 ans si l'âge change le montant)."
       ]
+    },
+    {
+      "id": "taux.prevoyance.2026",
+      "theme": "taux",
+      "effet": {
+        "debut": "2026-01-01",
+        "fin": null,
+        "condition": "1er janvier 2026 (avenant du 14 novembre 2025, étendu le 3 juillet 2026)"
+      },
+      "statut": "brouillon",
+      "source": [
+        {
+          "texte": "KALITEXT000053715828",
+          "article": "KALIARTI000053715851",
+          "num": "2.6",
+          "titre_texte": "Avenant du 14 novembre 2025 à l'accord du 3 juillet 1992 relatif à la mise en place d'un régime de prévoyance",
+          "extension": "2026-07-03"
+        }
+      ],
+      "parametres": {
+        "type": "prevoyance",
+        "lignes": [
+          {
+            "libelle": "Prévoyance",
+            "salaries": "Cadres (ANI 2017)",
+            "assiette": "Tranche 1",
+            "taux": 2.095,
+            "unite": "pourcent"
+          },
+          {
+            "libelle": "Prévoyance",
+            "salaries": "Cadres (ANI 2017)",
+            "assiette": "Tranche 2",
+            "taux": 2.87,
+            "unite": "pourcent"
+          },
+          {
+            "libelle": "Prévoyance",
+            "salaries": "Non-cadres",
+            "assiette": "Tranche 1",
+            "taux": 1.94,
+            "unite": "pourcent"
+          },
+          {
+            "libelle": "Prévoyance",
+            "salaries": "Non-cadres",
+            "assiette": "Tranche 2",
+            "taux": 2.87,
+            "unite": "pourcent"
+          }
+        ],
+        "notes": [
+          "Répartition 50 % employeur, 50 % salarié (annexe, point 3)."
+        ]
+      }
+    },
+    {
+      "id": "taux.sante.2026",
+      "theme": "taux",
+      "effet": {
+        "debut": "2026-01-01",
+        "fin": null,
+        "condition": "1er janvier 2026 (avenant du 24 octobre 2025, non étendu)"
+      },
+      "statut": "brouillon",
+      "source": [
+        {
+          "texte": "KALITEXT000053434121",
+          "article": "KALIARTI000053434142",
+          "num": "2.5",
+          "titre_texte": "Avenant du 24 octobre 2025 à l'accord du 19 novembre 2015 relatif à la couverture complémentaire obligatoire frais de santé",
+          "extension": null
+        }
+      ],
+      "parametres": {
+        "type": "sante",
+        "lignes": [
+          {
+            "libelle": "Frais de santé niveau 1 : salarié obligatoire",
+            "salaries": "Régime général",
+            "assiette": "PMSS",
+            "taux": 1.49,
+            "unite": "pourcent_pmss"
+          },
+          {
+            "libelle": "Frais de santé niveau 1 : salarié obligatoire",
+            "salaries": "Alsace-Moselle",
+            "assiette": "PMSS",
+            "taux": 0.82,
+            "unite": "pourcent_pmss"
+          }
+        ]
+      },
+      "champ": {
+        "adherents": [
+          "organisations patronales signataires de l'avenant du 24 octobre 2025"
+        ]
+      },
+      "notes": [
+        "Niveaux 2 (1,85 %) et 3 (2,22 % du PMSS, régime général) au choix de l'entreprise."
+      ]
+    },
+    {
+      "id": "taux.paritarisme.2023",
+      "theme": "taux",
+      "effet": {
+        "debut": "2023-06-27",
+        "fin": null,
+        "condition": "Avenant du 27 juin 2023 (art. 18.4.2), étendu le 2 février 2024"
+      },
+      "statut": "brouillon",
+      "source": [
+        {
+          "texte": "KALITEXT000048182952",
+          "article": "KALIARTI000048182958",
+          "num": "2",
+          "titre_texte": "Avenant du 27 juin 2023 relatif à la réécriture à droit constant de l'article 18",
+          "extension": "2024-02-02"
+        }
+      ],
+      "parametres": {
+        "type": "paritarisme",
+        "lignes": [
+          {
+            "libelle": "Cotisation paritarisme",
+            "assiette": "Masse salariale brute",
+            "taux": 0.05,
+            "taux_employeur": 0.05,
+            "unite": "pourcent"
+          }
+        ]
+      }
     }
   ],
   "sans_disposition": {

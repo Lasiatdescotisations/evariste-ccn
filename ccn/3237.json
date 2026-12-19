@@ -1000,6 +1000,152 @@
       "notes": [
         "Reprise automatique de l'outil de calcul d'indemnités V4.10 (moteur contrôlé contre le simulateur du Code du travail numérique). Barème en mois de salaire de référence, calculé pour un salarié de 45 ans (et 58 ans si l'âge change le montant)."
       ]
+    },
+    {
+      "id": "taux.prevoyance.2026",
+      "theme": "taux",
+      "effet": {
+        "debut": "2026-01-01",
+        "fin": null,
+        "condition": "1er janvier 2026 (avenant n° 1 du 17 décembre 2025, étendu le 2 avril 2026)"
+      },
+      "statut": "brouillon",
+      "source": [
+        {
+          "texte": "KALITEXT000053748441",
+          "article": "KALIARTI000053748445",
+          "num": "1er",
+          "titre_texte": "Avenant n° 1 du 17 décembre 2025 à l'accord du 29 août 2023 relatif à la prévoyance complémentaire",
+          "extension": "2026-04-02"
+        }
+      ],
+      "parametres": {
+        "type": "prevoyance",
+        "lignes": [
+          {
+            "libelle": "Prévoyance non-cadres (dont indemnité de départ à la retraite 0,07 %)",
+            "salaries": "Non-cadres",
+            "assiette": "Tranches 1 et 2",
+            "taux": 1.06,
+            "taux_employeur": 0.63,
+            "taux_salarie": 0.43,
+            "unite": "pourcent"
+          }
+        ]
+      },
+      "notes": [
+        "Taux des cadres (art. 8.2) non relevés."
+      ]
+    },
+    {
+      "id": "taux.sante.2023",
+      "theme": "taux",
+      "effet": {
+        "debut": "2023-12-27",
+        "fin": null,
+        "condition": "Accord du 29 août 2023, étendu le 27 décembre 2023 ; Date d'effet non relevée : date de l'arrêté d'extension",
+        "debut_estime": true
+      },
+      "statut": "brouillon",
+      "source": [
+        {
+          "texte": "KALITEXT000048558113",
+          "article": "KALIARTI000048558143",
+          "num": "7",
+          "titre_texte": "Accord du 29 août 2023 relatif au régime frais de santé",
+          "extension": "2023-12-27"
+        }
+      ],
+      "parametres": {
+        "type": "sante",
+        "lignes": [
+          {
+            "libelle": "Frais de santé : base obligatoire",
+            "salaries": "Régime général",
+            "assiette": "PMSS",
+            "taux": 1.49,
+            "unite": "pourcent_pmss"
+          },
+          {
+            "libelle": "Frais de santé : base obligatoire",
+            "salaries": "Alsace-Moselle",
+            "assiette": "PMSS",
+            "taux": 1.0,
+            "unite": "pourcent_pmss"
+          }
+        ],
+        "notes": [
+          "Employeur : au moins 50 % de la cotisation."
+        ]
+      }
+    },
+    {
+      "id": "taux.formation.2021",
+      "theme": "taux",
+      "effet": {
+        "debut": "2021-12-23",
+        "fin": null,
+        "condition": "Accord du 19 avril 2021, étendu le 23 décembre 2021 ; Date d'effet non relevée : date de l'arrêté d'extension",
+        "debut_estime": true
+      },
+      "statut": "brouillon",
+      "source": [
+        {
+          "texte": "KALITEXT000044065250",
+          "article": "KALIARTI000044065406",
+          "num": "24.1.1",
+          "titre_texte": "Accord du 19 avril 2021 relatif à la formation professionnelle et à l'alternance",
+          "extension": "2021-12-23"
+        }
+      ],
+      "parametres": {
+        "type": "formation",
+        "lignes": [
+          {
+            "libelle": "Contribution conventionnelle supplémentaire",
+            "salaries": "Moins de 20 salariés",
+            "assiette": "Masse salariale",
+            "taux": 0.15,
+            "taux_employeur": 0.15,
+            "unite": "pourcent"
+          }
+        ]
+      },
+      "notes": [
+        "Taux pour 20 salariés et plus (art. 24.1.2) non relevé."
+      ]
+    },
+    {
+      "id": "taux.paritarisme.2021",
+      "theme": "taux",
+      "effet": {
+        "debut": "2021-12-23",
+        "fin": null,
+        "condition": "Accord du 19 mai 2021, étendu le 23 décembre 2021 ; Date d'effet non relevée : date de l'arrêté d'extension",
+        "debut_estime": true
+      },
+      "statut": "brouillon",
+      "source": [
+        {
+          "texte": "KALITEXT000044085496",
+          "article": "KALIARTI000044085502",
+          "num": "4",
+          "titre_texte": "Accord du 19 mai 2021 relatif au financement du paritarisme",
+          "extension": "2021-12-23"
+        }
+      ],
+      "parametres": {
+        "type": "paritarisme",
+        "lignes": [
+          {
+            "libelle": "Cotisation paritarisme",
+            "assiette": "Salaires soumis à cotisations",
+            "taux": 0.15,
+            "taux_employeur": 0.15,
+            "unite": "pourcent"
+          }
+        ]
+      }
     }
   ],
   "sans_disposition": {

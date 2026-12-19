@@ -1710,6 +1710,49 @@
       "notes": [
         "Reprise automatique de l'outil de calcul d'indemnités V4.10 (moteur contrôlé contre le simulateur du Code du travail numérique). Barème en mois de salaire de référence, calculé pour un salarié de 45 ans (et 58 ans si l'âge change le montant)."
       ]
+    },
+    {
+      "id": "taux.sante.2026",
+      "theme": "taux",
+      "effet": {
+        "debut": "2026-01-01",
+        "fin": null,
+        "condition": "1er janvier 2026 (avenant du 13 octobre 2025, étendu le 13 novembre 2026)"
+      },
+      "statut": "brouillon",
+      "source": [
+        {
+          "texte": "KALITEXT000053497426",
+          "article": "KALIARTI000053497434",
+          "num": "1er",
+          "titre_texte": "Avenant du 13 octobre 2025 relatif aux régimes de prévoyance et aux régimes de frais de soins de santé",
+          "extension": "2026-11-13"
+        }
+      ],
+      "parametres": {
+        "type": "sante",
+        "lignes": [
+          {
+            "libelle": "Régime de base obligatoire non-cadres (RPO), adulte non retraité",
+            "salaries": "Hors Alsace-Moselle",
+            "montant": 78.61,
+            "unite": "euros_mois"
+          },
+          {
+            "libelle": "Régime de base obligatoire non-cadres (RPO), adulte non retraité",
+            "salaries": "Alsace-Moselle",
+            "montant": 55.03,
+            "unite": "euros_mois"
+          },
+          {
+            "libelle": "Régime supplémentaire frais de santé",
+            "salaries": "Tous",
+            "montant": 23.58,
+            "unite": "euros_mois",
+            "repartition": "11,79 € employeur, 11,79 € salarié"
+          }
+        ]
+      }
     }
   ]
 }

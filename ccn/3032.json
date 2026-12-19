@@ -1265,6 +1265,123 @@
       "notes": [
         "Reprise automatique de l'outil de calcul d'indemnités V4.10 (moteur contrôlé contre le simulateur du Code du travail numérique). Barème en mois de salaire de référence, calculé pour un salarié de 45 ans (et 58 ans si l'âge change le montant)."
       ]
+    },
+    {
+      "id": "taux.prevoyance.2019",
+      "theme": "taux",
+      "effet": {
+        "debut": "2019-01-01",
+        "fin": null,
+        "condition": "1er janvier 2019 (avenant n° 19 du 25 octobre 2018)"
+      },
+      "statut": "brouillon",
+      "source": [
+        {
+          "texte": "KALITEXT000038377834",
+          "article": "KALIARTI000038377838",
+          "num": "1er",
+          "titre_texte": "Avenant n° 19 du 25 octobre 2018 à l'accord du 16 mars 2009 relatif au régime de prévoyance collective",
+          "extension": "2020-01-10"
+        }
+      ],
+      "parametres": {
+        "type": "prevoyance",
+        "lignes": [
+          {
+            "libelle": "Prévoyance",
+            "taux": 0.8,
+            "taux_employeur": 0.4,
+            "taux_salarie": 0.4,
+            "unite": "pourcent",
+            "repartition": "50 / 50 ; maintien de salaire 2e période (0,13 %) à la charge exclusive de l'employeur"
+          }
+        ]
+      }
+    },
+    {
+      "id": "taux.sante.2024",
+      "theme": "taux",
+      "effet": {
+        "debut": "2024-10-08",
+        "fin": null,
+        "condition": "Avenant n° 5 du 6 juin 2024, étendu le 8 octobre 2024 ; Date d'effet non relevée : date de l'arrêté d'extension",
+        "debut_estime": true
+      },
+      "statut": "brouillon",
+      "source": [
+        {
+          "texte": "KALITEXT000050145322",
+          "article": "KALIARTI000050145326",
+          "num": "1er",
+          "titre_texte": "Avenant n° 5 du 6 juin 2024 à l'accord du 7 octobre 2015 relatif à la généralisation de la couverture frais de santé",
+          "extension": "2024-10-08"
+        }
+      ],
+      "parametres": {
+        "type": "sante",
+        "lignes": [
+          {
+            "libelle": "Frais de santé : base obligatoire",
+            "salaries": "Régime général",
+            "assiette": "PMSS",
+            "taux": 1.28,
+            "unite": "pourcent_pmss",
+            "repartition": "50 / 50"
+          },
+          {
+            "libelle": "Frais de santé : base obligatoire",
+            "salaries": "Alsace-Moselle",
+            "assiette": "PMSS",
+            "taux": 0.74,
+            "unite": "pourcent_pmss",
+            "repartition": "50 / 50"
+          }
+        ]
+      },
+      "notes": [
+        "Options obligatoires possibles : option 1 1,81 %, option 2 2,08 % du PMSS (régime général)."
+      ]
+    },
+    {
+      "id": "taux.formation.2020",
+      "theme": "taux",
+      "effet": {
+        "debut": "2020-12-24",
+        "fin": null,
+        "condition": "Avenant n° 26 du 14 mai 2020, étendu le 24 décembre 2020 ; Date d'effet non relevée : date de l'arrêté d'extension",
+        "debut_estime": true
+      },
+      "statut": "brouillon",
+      "source": [
+        {
+          "texte": "KALITEXT000042598145",
+          "article": "KALIARTI000042598149",
+          "num": "2",
+          "titre_texte": "Avenant n° 26 du 14 mai 2020 relatif à la formation professionnelle continue (contribution conventionnelle)",
+          "extension": "2020-12-24"
+        }
+      ],
+      "parametres": {
+        "type": "formation",
+        "lignes": [
+          {
+            "libelle": "Formation : taux global minimal (légal + conventionnel)",
+            "salaries": "Moins de 11 salariés",
+            "taux": 0.95,
+            "unite": "pourcent",
+            "assiette": "Rémunérations imposables et avantages en nature",
+            "condition": "Dont 0,40 % de contribution conventionnelle"
+          },
+          {
+            "libelle": "Formation : taux global minimal (légal + conventionnel)",
+            "salaries": "11 salariés et plus",
+            "taux": 1.4,
+            "unite": "pourcent",
+            "assiette": "Rémunérations imposables et avantages en nature",
+            "condition": "Dont 0,40 % de contribution conventionnelle"
+          }
+        ]
+      }
     }
   ],
   "sans_disposition": {
