@@ -29,6 +29,7 @@
       "auto_smic": true,
       "items": [
         {
+          "groupe": "Plafond de la Sécurité sociale",
           "libelle": "Plafond mensuel de la Sécurité sociale (PMSS)",
           "valeur": "4 005 €",
           "source": "Arrêté du 22 décembre 2025 ; service-public.gouv.fr",
@@ -42,6 +43,7 @@
           }
         },
         {
+          "groupe": "Plafond de la Sécurité sociale",
           "libelle": "Plafond annuel",
           "valeur": "48 060 €",
           "source": "PMSS × 12",
@@ -53,6 +55,7 @@
           }
         },
         {
+          "groupe": "Plafond de la Sécurité sociale",
           "libelle": "Plafond journalier / horaire",
           "valeur": "220 € / 30 €",
           "source": "Arrêté du 22 décembre 2025 ; service-public.gouv.fr (gratification = 15 % de 30 €)",
@@ -66,6 +69,7 @@
           }
         },
         {
+          "groupe": "Comparaison avec les minima",
           "libelle": "Rémunération comparée au minimum conventionnel (convention muette)",
           "valeur": "Éléments versés en contrepartie directe du travail, avantages en nature compris. Exclus : remboursements de frais, majorations d'heures supplémentaires, primes liées à l'ancienneté, à l'assiduité ou à des conditions particulières de travail, primes exceptionnelles, intéressement et participation (règle du SMIC et jurisprudence, à défaut de clause de la convention).",
           "source": "C. trav., art. D. 3231-6 (SMIC) ; jurisprudence de la Cour de cassation",
@@ -79,36 +83,42 @@
       "titre": "Durée du travail et repos",
       "items": [
         {
+          "groupe": "Durées du travail",
           "libelle": "Durée légale",
           "valeur": "35 h par semaine",
           "source": "C. trav., art. L. 3121-27",
           "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000033020376"
         },
         {
+          "groupe": "Durées du travail",
           "libelle": "Durée maximale quotidienne",
           "valeur": "10 h (dérogations : inspecteur, urgence, accord jusqu’à 12 h)",
           "source": "C. trav., art. L. 3121-18",
           "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000033020428"
         },
         {
+          "groupe": "Durées du travail",
           "libelle": "Durée maximale hebdomadaire",
           "valeur": "48 h sur une semaine ; 44 h en moyenne sur 12 semaines",
           "source": "C. trav., art. L. 3121-20, L. 3121-22",
           "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000033020414"
         },
         {
+          "groupe": "Durées du travail",
           "libelle": "Pause",
           "valeur": "20 min consécutives dès 6 h de travail",
           "source": "C. trav., art. L. 3121-16",
           "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000033020444"
         },
         {
+          "groupe": "Repos",
           "libelle": "Repos quotidien",
           "valeur": "11 h consécutives",
           "source": "C. trav., art. L. 3131-1",
           "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000033020918"
         },
         {
+          "groupe": "Repos",
           "libelle": "Repos hebdomadaire",
           "valeur": "24 h + 11 h de repos quotidien, soit 35 h consécutives",
           "source": "C. trav., art. L. 3132-2",
@@ -121,34 +131,39 @@
       "titre": "Heures supplémentaires",
       "items": [
         {
+          "groupe": "Majorations",
           "libelle": "Majoration à défaut d’accord",
           "valeur": "+25 % de la 36e à la 43e heure ; +50 % au-delà",
           "source": "C. trav., art. L. 3121-36",
           "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000033020341"
         },
         {
+          "groupe": "Majorations",
           "libelle": "Majoration fixée par accord",
           "valeur": "Taux librement fixé, au moins 10 % (l’accord d’entreprise prime sur la branche)",
           "source": "C. trav., art. L. 3121-33",
           "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000038610166"
         },
         {
+          "groupe": "Contingent et contrepartie en repos",
           "libelle": "Contingent annuel à défaut d’accord",
           "valeur": "220 h par salarié ; au-delà, contrepartie obligatoire en repos",
           "source": "C. trav., art. D. 3121-24",
           "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000033509251"
         },
         {
-          "libelle": "Exonérations",
-          "valeur": "Réduction de cotisations salariales (11,31 % max) et exonération d’impôt sur le revenu dans la limite de 7 500 € nets par an",
-          "source": "CSS, art. L. 241-17 ; CGI, art. 81 quater",
-          "note": "Montants à revérifier si la loi de finances les modifie."
-        },
-        {
+          "groupe": "Contingent et contrepartie en repos",
           "libelle": "Contrepartie obligatoire en repos à défaut d’accord",
           "valeur": "Au-delà du contingent : repos égal à 50 % des heures dans les entreprises de 20 salariés au plus, 100 % au-delà de 20 salariés",
           "source": "C. trav., art. L. 3121-30, L. 3121-38",
           "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000038610163"
+        },
+        {
+          "groupe": "Exonérations",
+          "libelle": "Exonérations",
+          "valeur": "Réduction de cotisations salariales (11,31 % max) et exonération d’impôt sur le revenu dans la limite de 7 500 € nets par an",
+          "source": "CSS, art. L. 241-17 ; CGI, art. 81 quater",
+          "note": "Montants à revérifier si la loi de finances les modifie."
         }
       ]
     },
@@ -187,40 +202,46 @@
       "titre": "Temps partiel",
       "items": [
         {
+          "groupe": "Durée et organisation",
           "libelle": "Durée minimale",
           "valeur": "24 h par semaine (ou équivalent mensuel) ; un accord de branche étendu peut fixer moins ; dérogation sur demande écrite et motivée du salarié",
           "source": "C. trav., art. L. 3123-27, L. 3123-19, L. 3123-7",
           "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000033019953"
         },
         {
-          "libelle": "Plafond des heures complémentaires",
-          "valeur": "1/10 de la durée du contrat ; jusqu’à 1/3 si un accord le prévoit ; jamais jusqu’à la durée légale",
-          "source": "C. trav., art. L. 3123-28, L. 3123-20, L. 3123-9",
-          "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000033019950"
-        },
-        {
-          "libelle": "Majoration des heures complémentaires",
-          "valeur": "10 % dans la limite du 1/10 ; 25 % au-delà ; un accord de branche étendu peut fixer un autre taux, au moins 10 %",
-          "source": "C. trav., art. L. 3123-29, L. 3123-21",
-          "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000033019947"
-        },
-        {
+          "groupe": "Durée et organisation",
           "libelle": "Coupure",
           "valeur": "À défaut d’accord : une seule interruption par jour, de 2 heures au plus ; un accord qui va au-delà doit prévoir des contreparties",
           "source": "C. trav., art. L. 3123-30, L. 3123-23",
           "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000033019943"
         },
         {
-          "libelle": "Compléments d’heures par avenant",
-          "valeur": "Seulement si un accord de branche étendu le prévoit : 8 avenants par an au plus (hors remplacement d’un salarié absent nommément désigné) ; heures accomplies au-delà de l’avenant majorées d’au moins 25 %",
-          "source": "C. trav., art. L. 3123-22",
-          "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000033019984"
-        },
-        {
+          "groupe": "Durée et organisation",
           "libelle": "Délai de prévenance",
           "valeur": "7 jours ouvrés pour modifier la répartition des horaires ; un accord peut le réduire à 3 jours ouvrés au moins, avec des contreparties",
           "source": "C. trav., art. L. 3123-31, L. 3123-24",
           "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000033019939"
+        },
+        {
+          "groupe": "Heures complémentaires",
+          "libelle": "Plafond des heures complémentaires",
+          "valeur": "1/10 de la durée du contrat ; jusqu’à 1/3 si un accord le prévoit ; jamais jusqu’à la durée légale",
+          "source": "C. trav., art. L. 3123-28, L. 3123-20, L. 3123-9",
+          "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000033019950"
+        },
+        {
+          "groupe": "Heures complémentaires",
+          "libelle": "Majoration des heures complémentaires",
+          "valeur": "10 % dans la limite du 1/10 ; 25 % au-delà ; un accord de branche étendu peut fixer un autre taux, au moins 10 %",
+          "source": "C. trav., art. L. 3123-29, L. 3123-21",
+          "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000033019947"
+        },
+        {
+          "groupe": "Heures complémentaires",
+          "libelle": "Compléments d’heures par avenant",
+          "valeur": "Seulement si un accord de branche étendu le prévoit : 8 avenants par an au plus (hors remplacement d’un salarié absent nommément désigné) ; heures accomplies au-delà de l’avenant majorées d’au moins 25 %",
+          "source": "C. trav., art. L. 3123-22",
+          "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000033019984"
         }
       ]
     },
@@ -229,36 +250,42 @@
       "titre": "Travail de nuit et du dimanche",
       "items": [
         {
+          "groupe": "Travail de nuit",
           "libelle": "Travail de nuit",
           "valeur": "Toute période d’au moins 9 h incluant minuit-5 h, entre 21 h et 7 h",
           "source": "C. trav., art. L. 3122-2",
           "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000033020186"
         },
         {
+          "groupe": "Travail de nuit",
           "libelle": "Travailleur de nuit",
           "valeur": "3 h de nuit au moins 2 fois par semaine, ou 270 h sur 12 mois à défaut d’accord",
           "source": "C. trav., art. L. 3122-5, L. 3122-23",
           "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000033020171"
         },
         {
+          "groupe": "Travail de nuit",
           "libelle": "Durées maximales du travailleur de nuit",
           "valeur": "8 h par jour ; 40 h en moyenne sur 12 semaines",
           "source": "C. trav., art. L. 3122-6, L. 3122-7",
           "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000035653023"
         },
         {
+          "groupe": "Travail de nuit",
           "libelle": "Contreparties",
           "valeur": "Repos compensateur obligatoire, et compensation salariale le cas échéant (montant fixé par accord : voir la CCN)",
           "source": "C. trav., art. L. 3122-8",
           "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000033020162"
         },
         {
+          "groupe": "Travail du dimanche",
           "libelle": "Dimanche",
           "valeur": "Repos hebdomadaire donné le dimanche ; pas de majoration légale générale (voir la CCN)",
           "source": "C. trav., art. L. 3132-3",
           "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000020967733"
         },
         {
+          "groupe": "Travail du dimanche",
           "libelle": "Dimanches du maire (commerce de détail)",
           "valeur": "Salaire doublé + repos compensateur équivalent",
           "source": "C. trav., art. L. 3132-27",
@@ -301,12 +328,14 @@
       "titre": "Congés payés",
       "items": [
         {
+          "groupe": "Acquisition et report",
           "libelle": "Acquisition",
           "valeur": "2,5 jours ouvrables par mois de travail effectif, 30 jours maximum",
           "source": "C. trav., art. L. 3141-3",
           "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000033020826"
         },
         {
+          "groupe": "Acquisition et report",
           "libelle": "Maladie non professionnelle",
           "valeur": "2 jours ouvrables par mois d’arrêt, 24 jours maximum par période de référence",
           "source": "C. trav., art. L. 3141-5-1",
@@ -314,6 +343,7 @@
           "depuis": "2024-04-24"
         },
         {
+          "groupe": "Acquisition et report",
           "libelle": "Report",
           "valeur": "15 mois si la maladie empêche la prise des congés acquis",
           "source": "C. trav., art. L. 3141-19-1",
@@ -321,24 +351,28 @@
           "depuis": "2024-04-24"
         },
         {
+          "groupe": "Prise des congés",
           "libelle": "Période de prise",
           "valeur": "Comprend dans tous les cas la période du 1er mai au 31 octobre ; à défaut d’accord, l’employeur la fixe après avis du CSE et ne peut modifier les dates moins d’un mois avant le départ (sauf circonstances exceptionnelles)",
           "source": "C. trav., art. L. 3141-13, L. 3141-16",
           "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000035652687"
         },
         {
+          "groupe": "Prise des congés",
           "libelle": "Congé principal",
           "valeur": "24 jours ouvrables au plus en une seule fois ; continu s’il ne dépasse pas 12 jours ; s’il est fractionné, une fraction d’au moins 12 jours continus",
           "source": "C. trav., art. L. 3141-17 à L. 3141-19",
           "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000033020751"
         },
         {
+          "groupe": "Prise des congés",
           "libelle": "Jours de fractionnement à défaut d’accord",
           "valeur": "2 jours ouvrables de plus si au moins 6 jours du congé principal sont pris hors de la période du 1er mai au 31 octobre ; 1 jour pour 3 à 5 jours (la 5e semaine ne compte pas) ; le salarié peut y renoncer individuellement",
           "source": "C. trav., art. L. 3141-23",
           "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000033020705"
         },
         {
+          "groupe": "Indemnité",
           "libelle": "Indemnité de congés payés",
           "valeur": "La plus favorable de deux méthodes : 1/10 de la rémunération brute de la période de référence, ou maintien du salaire qu’aurait perçu le salarié ; arrêts maladie non professionnels pris en compte à 80 %",
           "source": "C. trav., art. L. 3141-24",
@@ -352,30 +386,35 @@
       "titre": "Congés pour événements familiaux",
       "items": [
         {
+          "groupe": "Mariage",
           "libelle": "Mariage ou PACS du salarié",
           "valeur": "4 jours",
           "source": "C. trav., art. L. 3142-4",
           "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054251220"
         },
         {
+          "groupe": "Mariage",
           "libelle": "Mariage d’un enfant",
           "valeur": "1 jour",
           "source": "C. trav., art. L. 3142-4",
           "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054251220"
         },
         {
+          "groupe": "Naissance et adoption",
           "libelle": "Naissance",
           "valeur": "3 jours (à partir du jour de la naissance ou du 1er jour ouvrable suivant)",
           "source": "C. trav., art. L. 3142-4",
           "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054251220"
         },
         {
+          "groupe": "Naissance et adoption",
           "libelle": "Arrivée d’un enfant placé en vue d’adoption",
           "valeur": "3 jours",
           "source": "C. trav., art. L. 3142-4",
           "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054251220"
         },
         {
+          "groupe": "Décès",
           "libelle": "Décès d’un enfant",
           "valeur": "12 jours ; 14 jours si l’enfant avait moins de 25 ans ou était lui-même parent, ou décès d’une personne de moins de 25 ans à charge",
           "source": "C. trav., art. L. 3142-4",
@@ -384,18 +423,21 @@
           "note": "S’y ajoute un congé de deuil de 8 jours (fractionnable, dans l’année) pour un enfant de moins de 25 ans (art. L3142-1-1)."
         },
         {
+          "groupe": "Décès",
           "libelle": "Décès du conjoint, partenaire de PACS, concubin",
           "valeur": "3 jours",
           "source": "C. trav., art. L. 3142-4",
           "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054251220"
         },
         {
+          "groupe": "Décès",
           "libelle": "Décès du père, de la mère, du beau-père, de la belle-mère, d’un frère ou d’une sœur",
           "valeur": "3 jours",
           "source": "C. trav., art. L. 3142-4",
           "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054251220"
         },
         {
+          "groupe": "Enfant malade ou handicapé",
           "libelle": "Annonce d’un handicap, d’une pathologie chronique ou d’un cancer chez un enfant",
           "valeur": "10 jours",
           "source": "C. trav., art. L. 3142-4",
@@ -403,6 +445,7 @@
           "depuis": "2026-06-14"
         },
         {
+          "groupe": "Règles communes",
           "libelle": "Règles communes",
           "valeur": "Jours ouvrables, sans perte de salaire et assimilés à du travail effectif pour les congés payés ; une convention peut prévoir plus, jamais moins",
           "source": "C. trav., art. L. 3142-4, L. 3142-1",
@@ -415,6 +458,7 @@
       "titre": "Maternité, paternité et naissance",
       "items": [
         {
+          "groupe": "Maternité",
           "libelle": "Congé de maternité",
           "valeur": "16 semaines : 6 avant la date présumée de l’accouchement, 10 après ; jusqu’à 3 semaines du congé prénatal reportables après la naissance sur avis médical",
           "source": "C. trav., art. L. 1225-17",
@@ -422,18 +466,21 @@
           "note": "Durées plus longues à partir du 3e enfant, pour naissances multiples ou état pathologique (art. L. 1225-18 et suivants)."
         },
         {
+          "groupe": "Paternité",
           "libelle": "Congé de paternité et d’accueil de l’enfant",
           "valeur": "25 jours calendaires (32 en cas de naissances multiples) : 4 jours consécutifs juste après le congé de naissance de 3 jours, puis 21 jours (28) fractionnables",
           "source": "C. trav., art. L. 1225-35",
           "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000042685498"
         },
         {
+          "groupe": "Paternité",
           "libelle": "Interdiction d’emploi",
           "valeur": "Pendant le congé de naissance de 3 jours et les 4 premiers jours du congé de paternité",
           "source": "C. trav., art. L. 1225-35-1",
           "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000042679120"
         },
         {
+          "groupe": "Congé supplémentaire de naissance",
           "libelle": "Congé supplémentaire de naissance",
           "valeur": "1 ou 2 mois au choix de chaque parent, fractionnable en deux périodes d’un mois, après le congé de maternité, de paternité ou d’adoption ; à prendre dans les 9 mois suivant la naissance ou l’arrivée de l’enfant ; prévenance d’un mois (15 jours s’il suit immédiatement le congé de paternité ou d’adoption)",
           "source": "C. trav., art. L. 1225-46-2, D. 1225-11-3, D. 1225-11-4",
@@ -442,6 +489,7 @@
           "note": "Créé par la loi de financement de la Sécurité sociale pour 2026 ; délais de prise et de prévenance fixés par les décrets en vigueur depuis juin 2026. Indemnisé par la Sécurité sociale : vérifier le montant de l’indemnité journalière en vigueur."
         },
         {
+          "groupe": "Congé supplémentaire de naissance",
           "libelle": "Congé supplémentaire de naissance et ancienneté",
           "valeur": "Assimilé à du travail effectif pour les droits liés à l’ancienneté ; avantages acquis conservés",
           "source": "C. trav., art. L. 1225-46-3",
@@ -455,36 +503,42 @@
       "titre": "Maladie",
       "items": [
         {
+          "groupe": "Maintien de salaire par l’employeur",
           "libelle": "Maintien de salaire légal",
           "valeur": "Dès 1 an d’ancienneté ; 90 % les 30 premiers jours puis 2/3 les 30 suivants",
           "source": "C. trav., art. L. 1226-1, D. 1226-1",
           "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054331868"
         },
         {
+          "groupe": "Maintien de salaire par l’employeur",
           "libelle": "Allongement",
           "valeur": "+10 jours par période de 5 ans d’ancienneté au-delà d’1 an, 90 jours maximum par période",
           "source": "C. trav., art. D. 1226-2",
           "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000019225871"
         },
         {
+          "groupe": "Maintien de salaire par l’employeur",
           "libelle": "Carence employeur",
           "valeur": "7 jours (sauf accident du travail ou maladie professionnelle)",
           "source": "C. trav., art. D. 1226-3",
           "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000019225874"
         },
         {
+          "groupe": "Maintien de salaire par l’employeur",
           "libelle": "Assiette du maintien légal",
           "valeur": "En brut : 90 % puis 2/3 de la rémunération brute que le salarié aurait perçue s’il avait continué à travailler, sous déduction des IJSS (et de la part patronale des prestations de prévoyance)",
           "source": "C. trav., art. D. 1226-1",
           "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000018537770"
         },
         {
+          "groupe": "Maintien de salaire par l’employeur",
           "libelle": "Décompte des droits",
           "valeur": "Les indemnités déjà perçues au cours des 12 mois antérieurs sont prises en compte : la durée totale d’indemnisation sur 12 mois ne dépasse pas celle des art. D. 1226-1 et D. 1226-2",
           "source": "C. trav., art. D. 1226-4",
           "url": "https://code.travail.gouv.fr/code-du-travail/d1226-4"
         },
         {
+          "groupe": "Sécurité sociale",
           "libelle": "Indemnités journalières de Sécurité sociale",
           "valeur": "Dès le 4e jour (3 jours de carence) ; 50 % du salaire journalier de base, revenu retenu plafonné à 1,4 SMIC",
           "source": "CSS, art. R. 323-1 et R. 323-4",
@@ -498,70 +552,82 @@
       "titre": "Absences et ancienneté",
       "items": [
         {
+          "groupe": "Famille et parentalité",
           "libelle": "Congé de maternité",
           "valeur": "Comptée en totalité : Assimilé à du travail effectif pour les droits liés à l’ancienneté",
           "source": "C. trav., art. L. 1225-24",
           "url": "https://code.travail.gouv.fr/code-du-travail/l1225-24"
         },
         {
+          "groupe": "Famille et parentalité",
           "libelle": "Congé de paternité et d’accueil de l’enfant",
           "valeur": "Comptée en totalité : Assimilé à du travail effectif pour les droits liés à l’ancienneté",
           "source": "C. trav., art. L. 1225-35-2",
           "url": "https://code.travail.gouv.fr/code-du-travail/l1225-35-2"
         },
         {
+          "groupe": "Famille et parentalité",
           "libelle": "Congé d’adoption",
           "valeur": "Comptée en totalité : Assimilé à du travail effectif pour les droits liés à l’ancienneté",
           "source": "C. trav., art. L. 1225-42",
           "url": "https://code.travail.gouv.fr/code-du-travail/l1225-42"
         },
         {
-          "libelle": "Accident du travail",
-          "valeur": "Comptée en totalité : Suspension prise en compte pour tous les avantages légaux et conventionnels liés à l’ancienneté",
-          "source": "C. trav., art. L. 1226-7",
-          "url": "https://code.travail.gouv.fr/code-du-travail/l1226-7"
-        },
-        {
-          "libelle": "Maladie professionnelle",
-          "valeur": "Comptée en totalité : Suspension prise en compte pour tous les avantages légaux et conventionnels liés à l’ancienneté",
-          "source": "C. trav., art. L. 1226-7",
-          "url": "https://code.travail.gouv.fr/code-du-travail/l1226-7"
-        },
-        {
+          "groupe": "Famille et parentalité",
           "libelle": "Congé parental d’éducation à temps plein",
           "valeur": "Comptée pour moitié : Pris en compte pour moitié",
           "source": "C. trav., art. L. 1225-54",
           "url": "https://code.travail.gouv.fr/code-du-travail/l1225-54"
         },
         {
+          "groupe": "Famille et parentalité",
           "libelle": "Congé parental à temps partiel",
           "valeur": "Comptée en totalité : Activité à temps partiel assimilée à du travail effectif",
           "source": "C. trav., art. L. 1225-54",
           "url": "https://code.travail.gouv.fr/code-du-travail/l1225-54"
         },
         {
+          "groupe": "Famille et parentalité",
           "libelle": "Congé de présence parentale",
           "valeur": "Comptée en totalité : Pris en compte en totalité",
           "source": "C. trav., art. L. 1225-65",
           "url": "https://code.travail.gouv.fr/code-du-travail/l1225-65"
         },
         {
-          "libelle": "Maladie non professionnelle",
-          "valeur": "Non comptée : Rien dans la loi : la suspension n’est pas comptée, sauf disposition conventionnelle",
-          "source": "Jurisprudence (suspension du contrat)"
+          "groupe": "Maladie et accident",
+          "libelle": "Accident du travail",
+          "valeur": "Comptée en totalité : Suspension prise en compte pour tous les avantages légaux et conventionnels liés à l’ancienneté",
+          "source": "C. trav., art. L. 1226-7",
+          "url": "https://code.travail.gouv.fr/code-du-travail/l1226-7"
         },
         {
+          "groupe": "Maladie et accident",
+          "libelle": "Maladie professionnelle",
+          "valeur": "Comptée en totalité : Suspension prise en compte pour tous les avantages légaux et conventionnels liés à l’ancienneté",
+          "source": "C. trav., art. L. 1226-7",
+          "url": "https://code.travail.gouv.fr/code-du-travail/l1226-7"
+        },
+        {
+          "groupe": "Maladie et accident",
           "libelle": "Accident de trajet",
           "valeur": "Non comptée : Exclu de L. 1226-7 : non compté, sauf disposition conventionnelle",
           "source": "C. trav., art. L. 1226-7 (a contrario)",
           "url": "https://code.travail.gouv.fr/code-du-travail/l1226-7"
         },
         {
+          "groupe": "Maladie et accident",
+          "libelle": "Maladie non professionnelle",
+          "valeur": "Non comptée : Rien dans la loi : la suspension n’est pas comptée, sauf disposition conventionnelle",
+          "source": "Jurisprudence (suspension du contrat)"
+        },
+        {
+          "groupe": "Autres absences",
           "libelle": "Congé sans solde",
           "valeur": "Non comptée : Suspension du contrat : non comptée, sauf accord",
           "source": "Jurisprudence (suspension du contrat)"
         },
         {
+          "groupe": "Autres absences",
           "libelle": "Grève",
           "valeur": "Non comptée : Suspension du contrat : non comptée",
           "source": "Jurisprudence (suspension du contrat)"
@@ -573,84 +639,98 @@
       "titre": "Rupture du contrat : préavis, indemnités et documents",
       "items": [
         {
+          "groupe": "Licenciement",
           "libelle": "Préavis de licenciement",
           "valeur": "Moins de 6 mois : CCN ou usage ; 6 mois à 2 ans : 1 mois ; 2 ans et plus : 2 mois (sauf CCN plus favorable)",
           "source": "C. trav., art. L. 1234-1",
           "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006901112"
         },
         {
+          "groupe": "Licenciement",
           "libelle": "Indemnité légale",
           "valeur": "Dès 8 mois d’ancienneté ; 1/4 de mois par année jusqu’à 10 ans, 1/3 de mois par année au-delà",
           "source": "C. trav., art. L. 1234-9, R. 1234-2",
           "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000035644154"
         },
         {
+          "groupe": "Licenciement",
           "libelle": "Salaire de référence de l’indemnité",
           "valeur": "Formule la plus favorable : moyenne mensuelle des 12 derniers mois (ou de tous les mois si moins de 12), ou 1/3 des 3 derniers mois (primes annuelles ou exceptionnelles prises au prorata)",
           "source": "C. trav., art. R. 1234-4",
           "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000035644695"
         },
         {
+          "groupe": "Licenciement",
           "libelle": "Ancienneté et suspensions du contrat",
           "valeur": "Les suspensions (maladie, etc.) ne rompent pas l’ancienneté mais n’entrent pas dans sa durée pour le préavis, sauf disposition contraire",
           "source": "C. trav., art. L. 1234-8",
           "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000053153317"
         },
         {
+          "groupe": "Licenciement",
           "libelle": "Indemnité compensatrice de préavis",
           "valeur": "Due si le préavis n’est pas exécuté (dispense de l’employeur), sauf faute grave ; salaires et avantages, congés payés compris, comme si le salarié avait travaillé ; se cumule avec l’indemnité de licenciement",
           "source": "C. trav., art. L. 1234-5",
           "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006901118"
         },
         {
+          "groupe": "Démission",
           "libelle": "Préavis de démission",
           "valeur": "Aucune durée légale générale : convention collective, à défaut usages de la localité et de la profession",
           "source": "C. trav., art. L. 1237-1",
           "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006901174"
         },
         {
+          "groupe": "Rupture conventionnelle",
           "libelle": "Rupture conventionnelle : indemnité",
           "valeur": "Au moins égale à l’indemnité légale de licenciement",
           "source": "C. trav., art. L. 1237-13",
           "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000019071182"
         },
         {
+          "groupe": "Rupture conventionnelle",
           "libelle": "Rupture conventionnelle : délais",
           "valeur": "Rétractation : 15 jours calendaires après la signature ; homologation : instruction de 15 jours ouvrables, accord implicite à défaut de réponse ; rupture au plus tôt le lendemain de l’homologation",
           "source": "C. trav., art. L. 1237-13, L. 1237-14",
           "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000019071180"
         },
         {
+          "groupe": "Retraite",
           "libelle": "Départ volontaire à la retraite : indemnité",
           "valeur": "1/2 mois de salaire après 10 ans d’ancienneté ; 1 mois après 15 ans ; 1 mois et demi après 20 ans ; 2 mois après 30 ans",
           "source": "C. trav., art. L. 1237-9, D. 1237-1",
           "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000018537484"
         },
         {
+          "groupe": "Retraite",
           "libelle": "Départ à la retraite : salaire de référence",
           "valeur": "Formule la plus favorable : 1/12 des 12 derniers mois ou 1/3 des 3 derniers mois (primes au prorata)",
           "source": "C. trav., art. D. 1237-2",
           "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000018537482"
         },
         {
+          "groupe": "Retraite",
           "libelle": "Mise à la retraite",
           "valeur": "Possible à l’âge du taux plein automatique (67 ans, CSS art. L. 351-8) si le salarié, interrogé par écrit, ne s’y oppose pas ; procédure renouvelée chaque année jusqu’à 69 ans, puis mise à la retraite possible sans son accord ; indemnité au moins égale à l’indemnité légale de licenciement",
           "source": "C. trav., art. L. 1237-5, L. 1237-7",
           "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000052437183"
         },
         {
+          "groupe": "Solde de tout compte",
           "libelle": "Indemnité compensatrice de congés payés",
           "valeur": "Due pour les congés acquis non pris à la rupture, quel qu’en soit l’auteur (y compris faute grave) ; calculée comme l’indemnité de congés (1/10 ou maintien)",
           "source": "C. trav., art. L. 3141-28",
           "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000033020681"
         },
         {
+          "groupe": "Solde de tout compte",
           "libelle": "Contrepartie obligatoire en repos non prise",
           "valeur": "Indemnisée en espèces à la rupture ; elle a le caractère de salaire",
           "source": "C. trav., art. D. 3121-23",
           "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000033509163"
         },
         {
+          "groupe": "Solde de tout compte",
           "libelle": "Documents de fin de contrat",
           "valeur": "Certificat de travail ; attestation France Travail remise au salarié et transmise sans délai (par voie électronique à partir de 11 salariés) ; reçu pour solde de tout compte, dénonçable dans les 6 mois de sa signature",
           "source": "C. trav., art. L. 1234-19, R. 1234-9, L. 1234-20",
@@ -688,12 +768,14 @@
       "titre": "Contrat à durée déterminée (CDD)",
       "items": [
         {
+          "groupe": "Cas de recours",
           "libelle": "Principe",
           "valeur": "Un CDD ne peut pourvoir durablement un emploi lié à l’activité normale et permanente de l’entreprise ; il est réservé à une tâche précise et temporaire",
           "source": "C. trav., art. L. 1242-1",
           "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006901194"
         },
         {
+          "groupe": "Cas de recours",
           "libelle": "Cas de recours",
           "valeur": "Remplacement d’un salarié absent, passé à temps partiel, suspendu, parti avant suppression du poste ou en attente du titulaire en CDI ; accroissement temporaire d’activité ; emploi saisonnier ou d’usage ; remplacement d’un chef d’entreprise ou d’exploitation ; CDD à objet défini (ingénieurs et cadres)",
           "source": "C. trav., art. L. 1242-2",
@@ -701,24 +783,36 @@
           "note": "Contrats aidés, complément de formation, recherche et période de reconversion : art. L. 1242-3."
         },
         {
+          "groupe": "Cas de recours",
           "libelle": "Interdictions",
           "valeur": "Remplacer un gréviste ; travaux particulièrement dangereux ; accroissement d’activité sur un poste touché par un licenciement économique dans les 6 mois (sauf contrat de 3 mois au plus non renouvelable, ou commande exceptionnelle à l’export)",
           "source": "C. trav., art. L. 1242-5, L. 1242-6",
           "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006901199"
         },
         {
+          "groupe": "Cas de recours",
+          "libelle": "Secteurs du CDD d’usage",
+          "valeur": "Liste réglementaire (hôtellerie-restauration, spectacle, enseignement, sport professionnel, déménagement, etc.), complétée par les accords de branche étendus",
+          "source": "C. trav., art. D. 1242-1",
+          "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000051768762",
+          "note": "Le recours doit aussi être justifié par le caractère par nature temporaire de l’emploi."
+        },
+        {
+          "groupe": "Conclusion du contrat",
           "libelle": "Contrat écrit",
           "valeur": "Écrit avec motif précis, sinon réputé CDI ; mentions : personne remplacée, terme ou durée minimale, clause de renouvellement, poste, convention collective, période d’essai, rémunération, caisses de retraite et de prévoyance",
           "source": "C. trav., art. L. 1242-12",
           "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006901206"
         },
         {
+          "groupe": "Conclusion du contrat",
           "libelle": "Transmission au salarié",
           "valeur": "Au plus tard dans les 2 jours ouvrables suivant l’embauche ; le retard seul n’entraîne pas la requalification mais ouvre droit à une indemnité d’un mois de salaire au plus",
           "source": "C. trav., art. L. 1242-13, L. 1245-1",
           "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006901207"
         },
         {
+          "groupe": "Conclusion du contrat",
           "libelle": "Période d’essai",
           "valeur": "1 jour par semaine de contrat, dans la limite de 2 semaines si la durée initiale est de 6 mois au plus, 1 mois au-delà (sauf usage ou convention plus courts) ; contrat sans terme précis : calcul sur la durée minimale",
           "source": "C. trav., art. L. 1242-10",
@@ -726,18 +820,28 @@
           "note": "Exemple : CDD de 3 mois (13 semaines) → 13 jours au plus ; CDD de 8 mois → 1 mois au plus."
         },
         {
+          "groupe": "Conclusion du contrat",
+          "libelle": "Égalité de traitement",
+          "valeur": "Mêmes droits légaux, conventionnels et d’usage que les salariés en CDI (sauf rupture) ; rémunération au moins égale à celle d’un salarié en CDI de qualification équivalente occupant les mêmes fonctions, après période d’essai",
+          "source": "C. trav., art. L. 1242-14, L. 1242-15",
+          "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006901209"
+        },
+        {
+          "groupe": "Durée, terme et renouvellement",
           "libelle": "Terme",
           "valeur": "Terme précis dès la conclusion ; terme imprécis possible pour un remplacement, l’attente d’un salarié en CDI, un emploi saisonnier ou d’usage, ou un CDD à objet défini, avec une durée minimale",
           "source": "C. trav., art. L. 1242-7",
           "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000033024651"
         },
         {
+          "groupe": "Durée, terme et renouvellement",
           "libelle": "Report du terme (remplacement)",
           "valeur": "Le terme peut être reporté jusqu’au surlendemain du retour de la personne remplacée",
           "source": "C. trav., art. L. 1243-7",
           "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006901218"
         },
         {
+          "groupe": "Durée, terme et renouvellement",
           "libelle": "Durée maximale à défaut d’accord de branche",
           "valeur": "18 mois, renouvellements compris ; 9 mois en attente d’un salarié en CDI ou pour des travaux urgents de sécurité ; 24 mois pour un contrat exécuté à l’étranger, un départ définitif avant suppression du poste ou une commande exceptionnelle à l’export",
           "source": "C. trav., art. L. 1242-8-1",
@@ -745,12 +849,7 @@
           "note": "Un accord de branche étendu peut fixer une autre durée (art. L. 1242-8). Ne s’applique pas aux CDD de l’art. L. 1242-3 ni au CDD à objet défini."
         },
         {
-          "libelle": "CDD à objet défini (ingénieurs et cadres)",
-          "valeur": "18 mois au moins, 36 mois au plus, non renouvelable ; fin à la réalisation de l’objet avec un délai de prévenance de 2 mois ; rupture possible pour motif réel et sérieux à 18 mois puis à chaque date anniversaire",
-          "source": "C. trav., art. L. 1242-8-2, L. 1243-5, L. 1243-1",
-          "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000035639344"
-        },
-        {
+          "groupe": "Durée, terme et renouvellement",
           "libelle": "Renouvellement à défaut d’accord de branche",
           "valeur": "2 renouvellements au plus, durée totale dans la limite de la durée maximale ; conditions prévues au contrat ou par avenant soumis au salarié avant le terme",
           "source": "C. trav., art. L. 1243-13-1",
@@ -758,12 +857,14 @@
           "note": "Un accord de branche étendu peut fixer un autre nombre (art. L. 1243-13)."
         },
         {
-          "libelle": "Égalité de traitement",
-          "valeur": "Mêmes droits légaux, conventionnels et d’usage que les salariés en CDI (sauf rupture) ; rémunération au moins égale à celle d’un salarié en CDI de qualification équivalente occupant les mêmes fonctions, après période d’essai",
-          "source": "C. trav., art. L. 1242-14, L. 1242-15",
-          "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006901209"
+          "groupe": "Durée, terme et renouvellement",
+          "libelle": "CDD à objet défini (ingénieurs et cadres)",
+          "valeur": "18 mois au moins, 36 mois au plus, non renouvelable ; fin à la réalisation de l’objet avec un délai de prévenance de 2 mois ; rupture possible pour motif réel et sérieux à 18 mois puis à chaque date anniversaire",
+          "source": "C. trav., art. L. 1242-8-2, L. 1243-5, L. 1243-1",
+          "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000035639344"
         },
         {
+          "groupe": "Fin du contrat et indemnités",
           "libelle": "Indemnité de fin de contrat (précarité)",
           "valeur": "10 % de la rémunération totale brute versée, payée avec le dernier salaire et portée sur le dernier bulletin, si le CDD n’est pas suivi d’un CDI",
           "source": "C. trav., art. L. 1243-8",
@@ -771,12 +872,14 @@
           "note": "Taux limité à 6 % si un accord de branche étendu ou d’entreprise offre des contreparties, notamment un accès privilégié à la formation (art. L. 1243-9)."
         },
         {
+          "groupe": "Fin du contrat et indemnités",
           "libelle": "Indemnité de fin de contrat : cas où elle n’est pas due",
           "valeur": "CDD saisonnier ou d’usage et contrats de l’art. L. 1242-3 (sauf convention plus favorable) ; jeune pendant ses vacances scolaires ou universitaires ; refus d’un CDI pour le même emploi ou un emploi similaire à rémunération au moins équivalente ; rupture anticipée à l’initiative du salarié, pour faute grave ou force majeure ; CDD suivi d’un CDI",
           "source": "C. trav., art. L. 1243-10",
           "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006901221"
         },
         {
+          "groupe": "Fin du contrat et indemnités",
           "libelle": "Indemnité compensatrice de congés payés",
           "valeur": "Au moins 1/10 de la rémunération totale brute perçue pendant le contrat, quelle que soit sa durée, versée à la fin du contrat pour les congés non pris (sauf CDD suivi d’un CDI)",
           "source": "C. trav., art. L. 1242-16",
@@ -784,49 +887,14 @@
           "note": "En pratique, l’assiette comprend l’indemnité de fin de contrat (jurisprudence de la Cour de cassation)."
         },
         {
-          "libelle": "Rupture anticipée",
-          "valeur": "Seulement par accord des parties, faute grave, force majeure ou inaptitude constatée par le médecin du travail ; le salarié peut aussi partir s’il justifie d’une embauche en CDI",
-          "source": "C. trav., art. L. 1243-1, L. 1243-2",
-          "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000029946319"
-        },
-        {
-          "libelle": "Préavis du salarié embauché en CDI",
-          "valeur": "1 jour par semaine (durée totale du contrat avec renouvellements si terme précis, durée effectuée sinon), 2 semaines au plus, sauf accord des parties",
-          "source": "C. trav., art. L. 1243-2",
-          "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000031087476"
-        },
-        {
-          "libelle": "Rupture anticipée irrégulière par l’employeur",
-          "valeur": "Dommages et intérêts au moins égaux aux rémunérations restant dues jusqu’au terme, en plus de l’indemnité de fin de contrat",
-          "source": "C. trav., art. L. 1243-4",
-          "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000024026880"
-        },
-        {
-          "libelle": "Délai de carence à défaut d’accord de branche",
-          "valeur": "Avant un nouveau CDD ou un intérim sur le même poste : 1/3 de la durée du contrat échu (renouvellements compris) s’il a duré 14 jours ou plus ; la moitié s’il a duré moins de 14 jours ; décompté en jours d’ouverture de l’entreprise ou de l’établissement",
-          "source": "C. trav., art. L. 1244-3, L. 1244-3-1",
-          "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000035639421",
-          "note": "Exemple : CDD de 30 jours → 10 jours d’ouverture ; CDD de 10 jours → 5 jours d’ouverture. Un accord de branche étendu peut fixer d’autres modalités."
-        },
-        {
-          "libelle": "Délai de carence : cas où il ne s’applique pas (à défaut d’accord)",
-          "valeur": "Nouvelle absence du salarié remplacé ; travaux urgents de sécurité ; emploi saisonnier ou d’usage ; remplacement d’un chef d’entreprise ou d’exploitation ; contrats de l’art. L. 1242-3 ; rupture anticipée à l’initiative du salarié ; refus du renouvellement par le salarié (pour la durée non renouvelée)",
-          "source": "C. trav., art. L. 1244-4-1",
-          "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000035639433"
-        },
-        {
-          "libelle": "CDD successifs sans carence",
-          "valeur": "Possibles avec le même salarié pour un remplacement, un emploi saisonnier ou d’usage, ou le remplacement d’un chef d’entreprise ou d’exploitation",
-          "source": "C. trav., art. L. 1244-1",
-          "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000033024646"
-        },
-        {
+          "groupe": "Fin du contrat et indemnités",
           "libelle": "Poursuite après le terme",
           "valeur": "Le contrat devient un CDI ; l’ancienneté est conservée et la durée du CDD est déduite de la période d’essai du nouveau contrat",
           "source": "C. trav., art. L. 1243-11",
           "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006901222"
         },
         {
+          "groupe": "Fin du contrat et indemnités",
           "libelle": "Proposition de CDI refusée",
           "valeur": "Proposition écrite avant le terme (même emploi ou similaire, rémunération et durée équivalentes, même classification et même lieu) ; en cas de refus, information de France Travail sous un mois, par voie dématérialisée",
           "source": "C. trav., art. L. 1243-11-1, R. 1243-2",
@@ -834,6 +902,7 @@
           "depuis": "2024-01-01"
         },
         {
+          "groupe": "Fin du contrat et indemnités",
           "libelle": "Information sur les postes en CDI",
           "valeur": "À sa demande, le salarié en CDD ayant 6 mois d’ancienneté continue est informé des postes en CDI à pourvoir",
           "source": "C. trav., art. L. 1242-17",
@@ -841,17 +910,54 @@
           "depuis": "2023-03-11"
         },
         {
+          "groupe": "Rupture anticipée",
+          "libelle": "Rupture anticipée",
+          "valeur": "Seulement par accord des parties, faute grave, force majeure ou inaptitude constatée par le médecin du travail ; le salarié peut aussi partir s’il justifie d’une embauche en CDI",
+          "source": "C. trav., art. L. 1243-1, L. 1243-2",
+          "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000029946319"
+        },
+        {
+          "groupe": "Rupture anticipée",
+          "libelle": "Préavis du salarié embauché en CDI",
+          "valeur": "1 jour par semaine (durée totale du contrat avec renouvellements si terme précis, durée effectuée sinon), 2 semaines au plus, sauf accord des parties",
+          "source": "C. trav., art. L. 1243-2",
+          "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000031087476"
+        },
+        {
+          "groupe": "Rupture anticipée",
+          "libelle": "Rupture anticipée irrégulière par l’employeur",
+          "valeur": "Dommages et intérêts au moins égaux aux rémunérations restant dues jusqu’au terme, en plus de l’indemnité de fin de contrat",
+          "source": "C. trav., art. L. 1243-4",
+          "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000024026880"
+        },
+        {
+          "groupe": "Délai de carence et contrats successifs",
+          "libelle": "Délai de carence à défaut d’accord de branche",
+          "valeur": "Avant un nouveau CDD ou un intérim sur le même poste : 1/3 de la durée du contrat échu (renouvellements compris) s’il a duré 14 jours ou plus ; la moitié s’il a duré moins de 14 jours ; décompté en jours d’ouverture de l’entreprise ou de l’établissement",
+          "source": "C. trav., art. L. 1244-3, L. 1244-3-1",
+          "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000035639421",
+          "note": "Exemple : CDD de 30 jours → 10 jours d’ouverture ; CDD de 10 jours → 5 jours d’ouverture. Un accord de branche étendu peut fixer d’autres modalités."
+        },
+        {
+          "groupe": "Délai de carence et contrats successifs",
+          "libelle": "Délai de carence : cas où il ne s’applique pas (à défaut d’accord)",
+          "valeur": "Nouvelle absence du salarié remplacé ; travaux urgents de sécurité ; emploi saisonnier ou d’usage ; remplacement d’un chef d’entreprise ou d’exploitation ; contrats de l’art. L. 1242-3 ; rupture anticipée à l’initiative du salarié ; refus du renouvellement par le salarié (pour la durée non renouvelée)",
+          "source": "C. trav., art. L. 1244-4-1",
+          "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000035639433"
+        },
+        {
+          "groupe": "Délai de carence et contrats successifs",
+          "libelle": "CDD successifs sans carence",
+          "valeur": "Possibles avec le même salarié pour un remplacement, un emploi saisonnier ou d’usage, ou le remplacement d’un chef d’entreprise ou d’exploitation",
+          "source": "C. trav., art. L. 1244-1",
+          "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000033024646"
+        },
+        {
+          "groupe": "Requalification",
           "libelle": "Requalification en CDI",
           "valeur": "Encourue notamment si le motif est irrégulier, sans écrit, au-delà de la durée maximale ou du nombre de renouvellements, ou si le délai de carence n’est pas respecté ; indemnité d’au moins un mois de salaire",
           "source": "C. trav., art. L. 1245-1, L. 1245-2",
           "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000036262152"
-        },
-        {
-          "libelle": "Secteurs du CDD d’usage",
-          "valeur": "Liste réglementaire (hôtellerie-restauration, spectacle, enseignement, sport professionnel, déménagement, etc.), complétée par les accords de branche étendus",
-          "source": "C. trav., art. D. 1242-1",
-          "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000051768762",
-          "note": "Le recours doit aussi être justifié par le caractère par nature temporaire de l’emploi."
         }
       ]
     },
@@ -860,18 +966,21 @@
       "titre": "Travail temporaire (intérim)",
       "items": [
         {
+          "groupe": "Recours, essai et durée",
           "libelle": "Cas de recours",
           "valeur": "Les mêmes que pour le CDD (remplacement, accroissement temporaire d’activité, saisonnier ou d’usage, remplacement d’un chef d’entreprise) ; jamais pour pourvoir durablement un emploi permanent de l’entreprise utilisatrice",
           "source": "C. trav., art. L. 1251-5, L. 1251-6",
           "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000035652955"
         },
         {
+          "groupe": "Recours, essai et durée",
           "libelle": "Période d’essai à défaut d’accord",
           "valeur": "2 jours pour une mission d’un mois au plus ; 3 jours de plus d’un mois à 2 mois ; 5 jours au-delà de 2 mois",
           "source": "C. trav., art. L. 1251-14",
           "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006901265"
         },
         {
+          "groupe": "Recours, essai et durée",
           "libelle": "Durée maximale à défaut d’accord de branche",
           "valeur": "18 mois, renouvellements compris ; 9 mois en attente d’un salarié en CDI ou pour des travaux urgents ; 24 mois à l’étranger, départ définitif avant suppression du poste, commande exceptionnelle à l’export ; 36 mois pour un apprenti",
           "source": "C. trav., art. L. 1251-12-1",
@@ -879,36 +988,42 @@
           "note": "La branche de l’entreprise utilisatrice peut fixer une autre durée (art. L. 1251-12)."
         },
         {
+          "groupe": "Recours, essai et durée",
           "libelle": "Renouvellement à défaut d’accord de branche",
           "valeur": "2 renouvellements au plus, dans la limite de la durée maximale",
           "source": "C. trav., art. L. 1251-35-1",
           "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000035638917"
         },
         {
+          "groupe": "Fin de mission et indemnités",
           "libelle": "Indemnité de fin de mission",
           "valeur": "10 % de la rémunération totale brute, versée par l’entreprise de travail temporaire avec le dernier salaire de la mission, si la mission n’est pas suivie immédiatement d’un CDI chez l’utilisateur",
           "source": "C. trav., art. L. 1251-32",
           "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006901285"
         },
         {
+          "groupe": "Fin de mission et indemnités",
           "libelle": "Indemnité de fin de mission : cas où elle n’est pas due",
           "valeur": "Emploi saisonnier ou d’usage si un accord de la branche du travail temporaire le prévoit ; contrats liés à l’art. L. 1251-57 ; rupture anticipée à l’initiative du salarié, pour faute grave ou force majeure",
           "source": "C. trav., art. L. 1251-33",
           "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000019869550"
         },
         {
+          "groupe": "Fin de mission et indemnités",
           "libelle": "Indemnité compensatrice de congés payés",
           "valeur": "Au moins 1/10 de la rémunération totale brute de chaque mission, quelle que soit sa durée",
           "source": "C. trav., art. L. 1251-19",
           "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000049461625"
         },
         {
+          "groupe": "Délai de carence",
           "libelle": "Délai de carence à défaut d’accord de branche",
           "valeur": "1/3 de la durée de la mission échue si elle a duré 14 jours ou plus, la moitié en dessous ; en jours d’ouverture de l’entreprise utilisatrice",
           "source": "C. trav., art. L. 1251-36-1",
           "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000035638964"
         },
         {
+          "groupe": "Délai de carence",
           "libelle": "Délai de carence : cas où il ne s’applique pas (à défaut d’accord)",
           "valeur": "Nouvelle absence du salarié remplacé ; travaux urgents ; emploi saisonnier ou d’usage ; remplacement d’un chef d’entreprise ; rupture anticipée à l’initiative du salarié ; refus du renouvellement",
           "source": "C. trav., art. L. 1251-37-1",
@@ -921,30 +1036,35 @@
       "titre": "Paiement du salaire et saisies",
       "items": [
         {
+          "groupe": "Paiement du salaire",
           "libelle": "Mensualisation",
           "valeur": "Salaire mensuel indépendant du nombre de jours du mois : taux horaire × 52/12 de l’horaire hebdomadaire (151,67 h pour 35 h) ; exclus : travailleurs à domicile, saisonniers, intermittents, temporaires",
           "source": "C. trav., art. L. 3242-1",
           "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006902858"
         },
         {
+          "groupe": "Paiement du salaire",
           "libelle": "Périodicité et acompte",
           "valeur": "Paiement au moins une fois par mois ; acompte d’une quinzaine (moitié du salaire mensuel) à la demande du salarié",
           "source": "C. trav., art. L. 3242-1",
           "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006902858"
         },
         {
+          "groupe": "Paiement du salaire",
           "libelle": "Bulletin de paie",
           "valeur": "Remis à chaque paiement ; forme électronique possible sauf opposition du salarié",
           "source": "C. trav., art. L. 3243-2",
           "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000033024092"
         },
         {
+          "groupe": "Paiement du salaire",
           "libelle": "Prescription des salaires",
           "valeur": "3 ans à compter du jour où le salarié a connu ou aurait dû connaître ses droits ; demande limitée aux 3 dernières années (ou aux 3 années avant la rupture)",
           "source": "C. trav., art. L. 3245-1",
           "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000027566295"
         },
         {
+          "groupe": "Saisie sur salaire",
           "libelle": "Saisie sur salaire : barème annuel",
           "valeur": "Fraction saisissable : 1/20 jusqu’à 4 480 € ; 1/10 jusqu’à 8 730 € ; 1/5 jusqu’à 13 000 € ; 1/4 jusqu’à 17 230 € ; 1/3 jusqu’à 21 470 € ; 2/3 jusqu’à 25 810 € ; totalité au-delà (tranches de rémunération annuelle nette)",
           "source": "C. trav., art. R. 3252-2",
@@ -953,6 +1073,7 @@
           "note": "Barème revalorisé chaque année par décret : à revérifier en janvier."
         },
         {
+          "groupe": "Saisie sur salaire",
           "libelle": "Saisie : personnes à charge",
           "valeur": "Chaque seuil est relevé de 1 740 € par personne à charge (conjoint ou ascendant aux ressources inférieures au RSA, enfant à charge ou bénéficiaire d’une pension alimentaire)",
           "source": "C. trav., art. R. 3252-3",
@@ -960,6 +1081,7 @@
           "depuis": "2026-01-01"
         },
         {
+          "groupe": "Saisie sur salaire",
           "libelle": "Somme toujours laissée au salarié",
           "valeur": "Le montant forfaitaire du RSA pour une personne seule, même en cas de pension alimentaire prélevée sur l’intégralité du salaire",
           "source": "C. trav., art. L. 3252-5, R. 3252-5",
@@ -972,78 +1094,91 @@
       "titre": "Frais de transport domicile-travail",
       "items": [
         {
+          "groupe": "Abonnement de transports publics",
           "libelle": "Abonnement de transports publics",
           "valeur": "Prise en charge obligatoire de 50 % du prix des abonnements (transports publics, location publique de vélos), sur la base du tarif de 2e classe et du trajet le plus court",
           "source": "C. trav., art. L. 3261-2, R. 3261-1, R. 3261-3",
           "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000020080272"
         },
         {
+          "groupe": "Abonnement de transports publics",
           "libelle": "Titres concernés",
           "valeur": "Abonnements à nombre de voyages illimité (annuels, mensuels, hebdomadaires ou à renouvellement tacite) et cartes à voyages limités des réseaux publics ; abonnements de vélos en libre-service public",
           "source": "C. trav., art. R. 3261-2",
           "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000020080269"
         },
         {
+          "groupe": "Abonnement de transports publics",
           "libelle": "Délai et justificatifs",
           "valeur": "Remboursement au plus tard à la fin du mois suivant celui de validité du titre ; abonnement annuel réparti chaque mois ; remise ou présentation du titre nominatif (attestation sur l’honneur pour les intérimaires et le vélo) ; changement de modalités annoncé un mois avant",
           "source": "C. trav., art. R. 3261-4, R. 3261-5, R. 3261-7",
           "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000020080265"
         },
         {
+          "groupe": "Abonnement de transports publics",
           "libelle": "Refus possible",
           "valeur": "Si le salarié perçoit déjà des indemnités de trajet d’un montant au moins égal à la prise en charge légale",
           "source": "C. trav., art. R. 3261-8",
           "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000020080253"
         },
         {
+          "groupe": "Abonnement de transports publics",
           "libelle": "Temps partiel",
           "valeur": "À mi-temps ou plus : même prise en charge qu’à temps complet ; en dessous : au prorata des heures par rapport au mi-temps (même règle pour la prime de transport et le forfait mobilités durables)",
           "source": "C. trav., art. R. 3261-9, R. 3261-14",
           "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000020080251"
         },
         {
+          "groupe": "Abonnement de transports publics",
           "libelle": "Plusieurs lieux de travail",
           "valeur": "Prise en charge des titres nécessaires pour tous les trajets imposés entre domicile et lieux de travail, et entre ces lieux",
           "source": "C. trav., art. R. 3261-10, R. 3261-15",
           "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000020080248"
         },
         {
+          "groupe": "Abonnement de transports publics",
           "libelle": "Abonnement : exonération",
           "valeur": "La prise en charge obligatoire est exonérée de cotisations, CSG-CRDS et impôt sur le revenu, sans plafond",
           "source": "CGI, art. 81, 19° ter a ; CSS, art. L. 136-1-1",
           "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000055032575"
         },
         {
+          "groupe": "Prime de transport (carburant, recharge)",
           "libelle": "Prime de transport (carburant, recharge électrique)",
           "valeur": "Facultative ; réservée aux salariés dont le domicile ou le lieu de travail n’est pas desservi par les transports collectifs (ou hors périmètre d’un plan de mobilité obligatoire), ou dont les horaires imposent le véhicule personnel ; non cumulable avec la prise en charge de l’abonnement",
           "source": "C. trav., art. L. 3261-3",
           "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000039785085"
         },
         {
+          "groupe": "Prime de transport (carburant, recharge)",
           "libelle": "Prime de transport : attribution",
           "valeur": "Mêmes modalités pour tous les salariés remplissant les conditions, selon la distance domicile-travail ; exclus : véhicule de fonction avec carburant payé, logement sans frais de trajet, transport gratuit assuré par l’employeur",
           "source": "C. trav., art. R. 3261-11, R. 3261-12",
           "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000041865032"
         },
         {
+          "groupe": "Forfait mobilités durables",
           "libelle": "Forfait mobilités durables",
           "valeur": "Facultatif ; frais de vélo (classique ou électrique), engin de déplacement personnel motorisé, covoiturage (conducteur ou passager), transports publics hors abonnement, autopartage et engins en libre-service à motorisation non thermique ; allocation forfaitaire versée à tous les salariés éligibles selon les mêmes modalités",
           "source": "C. trav., art. L. 3261-3-1, R. 3261-13-1, R. 3261-13-2",
           "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000041863015"
         },
         {
+          "groupe": "Forfait mobilités durables",
           "libelle": "Forfait mobilités durables : justificatif",
           "valeur": "Justificatif de paiement ou attestation sur l’honneur recueilli chaque année civile",
           "source": "C. trav., art. R. 3261-13-2",
           "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000041863015"
         },
         {
+          "groupe": "Règles communes à la prime et au forfait",
           "libelle": "Mise en place",
           "valeur": "Montant et critères fixés par accord d’entreprise ou interentreprises, à défaut de branche, à défaut par décision unilatérale après consultation du CSE ; versement possible en « titre-mobilité » prépayé",
           "source": "C. trav., art. L. 3261-4, L. 3261-5",
           "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000039785077"
         },
         {
+          "groupe": "Règles communes à la prime et au forfait",
           "libelle": "Plafond d’exonération : prime de transport et forfait mobilités durables",
           "valeur": "600 € par an et par salarié au total, dont 300 € au plus pour le carburant ; en cumul avec l’abonnement : 900 € par an, ou le montant de la prise en charge de l’abonnement s’il est plus élevé",
           "source": "CGI, art. 81, 19° ter b ; CSS, art. L. 136-1-1",
@@ -1057,6 +1192,7 @@
       "titre": "Barèmes URSSAF : repas et déplacements",
       "items": [
         {
+          "groupe": "Repas",
           "libelle": "Repas sur le lieu de travail",
           "valeur": "7,50 €",
           "source": "Arrêté du 20 décembre 2002 (barème revalorisé) ; service-public.gouv.fr",
@@ -1064,6 +1200,7 @@
           "depuis": "2026-01-01"
         },
         {
+          "groupe": "Repas",
           "libelle": "Repas hors locaux (chantier, déplacement)",
           "valeur": "10,40 €",
           "source": "service-public.gouv.fr",
@@ -1071,6 +1208,7 @@
           "depuis": "2026-01-01"
         },
         {
+          "groupe": "Repas",
           "libelle": "Repas au restaurant en déplacement",
           "valeur": "21,40 €",
           "source": "service-public.gouv.fr",
@@ -1078,6 +1216,7 @@
           "depuis": "2026-01-01"
         },
         {
+          "groupe": "Déplacements",
           "libelle": "Grand déplacement : logement et petit-déjeuner",
           "valeur": "Paris et 92, 93, 94 : 76,60 € ; autres départements : 56,80 € ; repas 21,40 €",
           "source": "Barème URSSAF 2026 (relevé sur travail-industrie.com)",
@@ -1086,6 +1225,7 @@
           "note": "Abattement de 15 % après 3 mois sur le même lieu, 30 % après 24 mois ; exonération exclue au-delà de 6 ans. Source secondaire : à confirmer sur urssaf.fr."
         },
         {
+          "groupe": "Déplacements",
           "libelle": "Indemnités kilométriques",
           "valeur": "Barème fiscal non revalorisé pour 2026 : mêmes formules que 2025 (ex. 5 CV jusqu’à 5 000 km : 0,636 €/km ; 7 CV et plus : 0,697 €/km ; +20 % pour un véhicule électrique)",
           "source": "Arrêté du 27 mars 2023 ; Éditions Tissot",
@@ -1093,6 +1233,7 @@
           "note": "Pas de nouvel arrêté publié pour 2026 à la date de vérification."
         },
         {
+          "groupe": "Déplacements",
           "libelle": "Petits déplacements",
           "valeur": "Voir le thème « Déplacements » de la CCN (BTP : barème par zone)",
           "source": "CCN"
@@ -1104,6 +1245,7 @@
       "titre": "Avantages en nature, titres-restaurant et chèques-vacances",
       "items": [
         {
+          "groupe": "Avantages en nature",
           "libelle": "Avantage en nature repas (cas général)",
           "valeur": "5,50 € par repas, 11,00 € par jour (évaluation forfaitaire URSSAF)",
           "source": "Barème URSSAF 2026 (relevé sur culture-rh.com, à confirmer sur urssaf.fr)",
@@ -1111,6 +1253,7 @@
           "depuis": "2026-01-01"
         },
         {
+          "groupe": "Avantages en nature",
           "libelle": "Minimum garanti (MG)",
           "valeur": "4,39 € (4,35 € du 1er juin au 30 novembre 2026)",
           "source": "Décret n° 2026-1082 du 25 novembre 2026",
@@ -1119,6 +1262,7 @@
           "note": "Valeur de référence de l’avantage repas en hôtels-cafés-restaurants : 1 MG par repas."
         },
         {
+          "groupe": "Avantages en nature",
           "libelle": "Avantage en nature logement (1re tranche)",
           "valeur": "79,70 € par mois pour une pièce, 42,60 € par pièce principale au-delà (rémunération inférieure à 1 962,50 € par mois)",
           "source": "Barème URSSAF 2026 (relevé sur culture-rh.com, à confirmer sur urssaf.fr)",
@@ -1126,6 +1270,7 @@
           "depuis": "2026-01-01"
         },
         {
+          "groupe": "Titres-restaurant",
           "libelle": "Titre-restaurant : part patronale exonérée",
           "valeur": "7,32 € maximum par titre",
           "source": "service-public.gouv.fr",
@@ -1133,6 +1278,7 @@
           "depuis": "2026-01-01"
         },
         {
+          "groupe": "Titres-restaurant",
           "libelle": "Titre-restaurant : participation employeur",
           "valeur": "Entre 50 % et 60 % de la valeur du titre (valeur de 12,20 € à 14,64 € pour une exonération maximale)",
           "source": "CSS, art. L. 136-1-1 ; CGI, art. 81, 19°",
@@ -1140,6 +1286,7 @@
           "depuis": "2026-01-01"
         },
         {
+          "groupe": "Titres-restaurant",
           "libelle": "Titre-restaurant : utilisation",
           "valeur": "25 € maximum par jour ; un titre par repas compris dans l’horaire de travail",
           "source": "C. trav., art. R. 3262-10",
@@ -1147,6 +1294,7 @@
           "depuis": "2022-10-01"
         },
         {
+          "groupe": "Chèques-vacances",
           "libelle": "Chèques-vacances : contribution maximale de l’employeur",
           "valeur": "80 % de la valeur des titres si la rémunération moyenne du salarié sur les 3 mois précédant l’attribution est inférieure au PMSS (4 005 € par mois en 2026) ; 50 % au-delà",
           "source": "C. tourisme, art. D. 411-6-1 (Légifrance, vérifié le 14/12/2026)",
@@ -1160,6 +1308,7 @@
           }
         },
         {
+          "groupe": "Chèques-vacances",
           "libelle": "Chèques-vacances : enfants à charge",
           "valeur": "Taux maximal majoré de 5 % par enfant à charge et de 10 % par enfant handicapé (carte d’invalidité ou carte « priorité pour personne handicapée »), dans la limite de 15 % au total (majorations en points de pourcentage) : jusqu’à 95 % (rémunération sous le PMSS) ou 65 % (au-dessus)",
           "source": "C. tourisme, art. D. 411-6-1 (Légifrance, vérifié le 14/12/2026)",
@@ -1168,12 +1317,14 @@
           "note": "Exemples : 2 enfants à charge, rémunération sous le PMSS → 90 % ; 1 enfant handicapé et 1 enfant → 95 % (plafond de 15 % atteint) ; 3 enfants, rémunération au-dessus du PMSS → 65 %."
         },
         {
+          "groupe": "Chèques-vacances",
           "libelle": "Chèques-vacances : modulation",
           "valeur": "Condition de l’exonération (moins de 50 salariés) : part de l’employeur plus élevée pour les salariés aux rémunérations les plus faibles ; montant et modulation fixés par accord de branche, accord interentreprises ou accord d’entreprise, ou à défaut par une proposition du chef d’entreprise soumise à l’ensemble des salariés ; pas de substitution à un élément de salaire. Le décret module aussi selon la situation de famille (voir enfants à charge)",
           "source": "C. tourisme, art. L. 411-10 et L. 411-11 (Légifrance, vérifié le 14/12/2026)",
           "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000037075122"
         },
         {
+          "groupe": "Chèques-vacances",
           "libelle": "Chèques-vacances : plafond global de l’entreprise",
           "valeur": "Contribution annuelle totale de l’employeur limitée à la moitié du produit du nombre total de salariés par le SMIC mensuel, charges sociales comprises (évalué au 1er janvier)",
           "source": "C. tourisme, art. L. 411-11 (Légifrance, vérifié le 14/12/2026)",
@@ -1182,6 +1333,7 @@
           "pct_smic_mensuel": 50
         },
         {
+          "groupe": "Chèques-vacances",
           "libelle": "Chèques-vacances : exonération (moins de 50 salariés)",
           "valeur": "Entreprises de moins de 50 salariés sans comité ni organisme paritaire, et particuliers employeurs : contribution exonérée de cotisations (sauf CSG-CRDS) dans la limite de 30 % du SMIC mensuel par bénéficiaire et par an, sous les conditions de l’art. L. 411-10",
           "source": "C. tourisme, art. L. 411-9 (Légifrance, vérifié le 14/12/2026)",
@@ -1189,6 +1341,7 @@
           "pct_smic_mensuel": 30
         },
         {
+          "groupe": "Chèques-vacances",
           "libelle": "Chèques-vacances : impôt sur le revenu",
           "valeur": "Contribution de l’employeur non imposable pour le salarié dans la limite d’un SMIC mensuel brut par an",
           "source": "CGI, art. 81, 19° bis ; LégiSocial (21/11/2026)",
@@ -1196,12 +1349,14 @@
           "pct_smic_mensuel": 100
         },
         {
+          "groupe": "Chèques-vacances",
           "libelle": "Chèques-vacances : 50 salariés et plus",
           "valeur": "Exonération de cotisations seulement si les chèques sont financés par le CSE ; contribution directe de l’employeur soumise à cotisations",
           "source": "economie.gouv.fr ; Pluxee (mai 2026)",
           "url": "https://www.pluxee.fr/blog/montant-maximum-des-cheques-vacances-en-2026-ce-que-les-entreprises-doivent-savoir/"
         },
         {
+          "groupe": "Chèques-vacances",
           "libelle": "Chèques-vacances : bénéficiaires",
           "valeur": "Salariés (y compris de particuliers employeurs), chefs d’entreprise de moins de 50 salariés sans CSE, et leurs conjoint, partenaire de PACS ou concubin et personnes à charge",
           "source": "C. tourisme, art. L. 411-1 (Légifrance, vérifié le 14/12/2026)",
@@ -1214,6 +1369,7 @@
       "titre": "Apprentis, contrats de professionnalisation et stagiaires",
       "items": [
         {
+          "groupe": "Apprentissage",
           "libelle": "Apprenti 16-17 ans",
           "valeur": "27 % / 39 % / 55 % du SMIC (1re / 2e / 3e année)",
           "source": "C. trav., art. D. 6222-26",
@@ -1226,6 +1382,7 @@
           "cle": "app_16_17"
         },
         {
+          "groupe": "Apprentissage",
           "libelle": "Apprenti 18-20 ans",
           "valeur": "43 % / 51 % / 67 % du SMIC",
           "source": "C. trav., art. D. 6222-26",
@@ -1238,6 +1395,7 @@
           "cle": "app_18_20"
         },
         {
+          "groupe": "Apprentissage",
           "libelle": "Apprenti 21-25 ans",
           "valeur": "53 % / 61 % / 78 % du SMIC ou du minimum conventionnel s’il est supérieur",
           "source": "C. trav., art. D. 6222-26",
@@ -1250,6 +1408,7 @@
           "cle": "app_21_25"
         },
         {
+          "groupe": "Apprentissage",
           "libelle": "Apprenti 26 ans et plus",
           "valeur": "100 % du SMIC ou du minimum conventionnel s’il est supérieur",
           "source": "C. trav., art. D. 6222-26",
@@ -1260,6 +1419,7 @@
           "cle": "app_26"
         },
         {
+          "groupe": "Contrat de professionnalisation",
           "libelle": "Contrat de professionnalisation, moins de 21 ans",
           "valeur": "55 % du SMIC (65 % si bac professionnel ou titre de même niveau)",
           "source": "C. trav., art. D. 6325-15",
@@ -1273,6 +1433,7 @@
           "cle": "pro_moins_21"
         },
         {
+          "groupe": "Contrat de professionnalisation",
           "libelle": "Contrat de professionnalisation, 21 à 25 ans",
           "valeur": "70 % du SMIC (80 % si bac professionnel ou titre de même niveau)",
           "source": "C. trav., art. D. 6325-15",
@@ -1286,6 +1447,7 @@
           "cle": "pro_21_25"
         },
         {
+          "groupe": "Contrat de professionnalisation",
           "libelle": "Contrat de professionnalisation, 26 ans et plus",
           "valeur": "Le SMIC, et au moins 85 % du minimum conventionnel",
           "source": "C. trav., art. L. 6325-9 et D. 6325-18",
@@ -1296,6 +1458,7 @@
           "cle": "pro_26"
         },
         {
+          "groupe": "Stage",
           "libelle": "Gratification de stage",
           "valeur": "4,50 € par heure de présence (15 % du plafond horaire) ; obligatoire au-delà de 2 mois (308 h) dans l’année d’enseignement",
           "source": "C. éduc., art. L. 124-6 ; service-public.gouv.fr",
