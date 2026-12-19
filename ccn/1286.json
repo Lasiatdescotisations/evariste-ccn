@@ -1,0 +1,1477 @@
+{
+  "idcc": "1286",
+  "titre": "Convention collective nationale des détaillants et détaillants-fabricants de la confiserie, chocolaterie, biscuiterie du 1er janvier 1984",
+  "titre_court": "Confiserie, chocolaterie (détaillants)",
+  "mots_cles": [
+    "confiserie",
+    "chocolaterie",
+    "chocolatier",
+    "biscuiterie",
+    "confiseur",
+    "détaillant"
+  ],
+  "kali": {
+    "cont": "KALICONT000005635899",
+    "piste": "2026-12-19"
+  },
+  "classifications": [
+    {
+      "id": "classif",
+      "libelle": "Classes 1 à 4, maîtrise et cadres (annexe II et avenant 44)",
+      "niveaux": [
+        {
+          "id": "1A",
+          "libelle": "Classe 1 A (SMC, débutants 6 mois)",
+          "categorie": "employe",
+          "coefficient": 120,
+          "alias_dsn": [
+            "^\\s*120\\s*$",
+            "^\\s*1A\\s*$"
+          ]
+        },
+        {
+          "id": "1B",
+          "libelle": "Classe 1 B",
+          "categorie": "employe",
+          "coefficient": 130,
+          "alias_dsn": [
+            "^\\s*130\\s*$",
+            "^\\s*1B\\s*$"
+          ]
+        },
+        {
+          "id": "1C",
+          "libelle": "Classe 1 C",
+          "categorie": "employe",
+          "coefficient": 140,
+          "alias_dsn": [
+            "^\\s*140\\s*$",
+            "^\\s*1C\\s*$"
+          ]
+        },
+        {
+          "id": "2",
+          "libelle": "Classe 2",
+          "categorie": "employe",
+          "coefficient": 150,
+          "alias_dsn": [
+            "^\\s*150\\s*$",
+            "^\\s*2\\s*$"
+          ]
+        },
+        {
+          "id": "3A",
+          "libelle": "Classe 3 A (CAP)",
+          "categorie": "employe",
+          "coefficient": 160,
+          "alias_dsn": [
+            "^\\s*160\\s*$",
+            "^\\s*3A\\s*$"
+          ]
+        },
+        {
+          "id": "3B",
+          "libelle": "Classe 3 B",
+          "categorie": "employe",
+          "coefficient": 170,
+          "alias_dsn": [
+            "^\\s*170\\s*$",
+            "^\\s*3B\\s*$"
+          ]
+        },
+        {
+          "id": "4",
+          "libelle": "Classe 4 (BTM)",
+          "categorie": "employe",
+          "coefficient": 190,
+          "alias_dsn": [
+            "^\\s*190\\s*$",
+            "^\\s*4\\s*$"
+          ]
+        },
+        {
+          "id": "AM1",
+          "libelle": "Agent de maîtrise 1er échelon",
+          "categorie": "agent_maitrise",
+          "coefficient": 210,
+          "alias_dsn": [
+            "^\\s*210\\s*$",
+            "^\\s*AM1\\s*$"
+          ]
+        },
+        {
+          "id": "AM2",
+          "libelle": "Agent de maîtrise 2e échelon",
+          "categorie": "agent_maitrise",
+          "coefficient": 250,
+          "alias_dsn": [
+            "^\\s*250\\s*$",
+            "^\\s*AM2\\s*$"
+          ]
+        },
+        {
+          "id": "CD",
+          "libelle": "Cadre débutant",
+          "categorie": "cadre",
+          "coefficient": 350,
+          "alias_dsn": [
+            "^\\s*350\\s*$",
+            "^\\s*CD\\s*$"
+          ]
+        },
+        {
+          "id": "CC",
+          "libelle": "Cadre confirmé",
+          "categorie": "cadre",
+          "coefficient": 400,
+          "alias_dsn": [
+            "^\\s*400\\s*$",
+            "^\\s*CC\\s*$"
+          ]
+        },
+        {
+          "id": "CE",
+          "libelle": "Cadre expert",
+          "categorie": "cadre",
+          "coefficient": 500,
+          "alias_dsn": [
+            "^\\s*500\\s*$",
+            "^\\s*CE\\s*$"
+          ]
+        }
+      ]
+    }
+  ],
+  "regles": [
+    {
+      "id": "minima.2026-11",
+      "theme": "minima",
+      "effet": {
+        "debut": "2026-11-01",
+        "condition": "Avenant n° 44, applicable le mois de la publication de l'arrêté d'extension (JO du 3 novembre 2026)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-19",
+      "source": [
+        {
+          "texte": "KALITEXT000055142229",
+          "titre_texte": "Avenant n° 44 du 5 juin 2026 relatif aux salaires (annexe III)",
+          "article": "KALIARTI000055142232",
+          "num": "1er",
+          "extension": "2026-11-03"
+        }
+      ],
+      "parametres": {
+        "unite": "mensuel",
+        "base_horaire_mensuelle": 151.67,
+        "valeurs": [
+          {
+            "niveau": "1A",
+            "montant": 1870.09
+          },
+          {
+            "niveau": "1B",
+            "montant": 1883.74
+          },
+          {
+            "niveau": "1C",
+            "montant": 1938.34
+          },
+          {
+            "niveau": "2",
+            "montant": 1999.01
+          },
+          {
+            "niveau": "3A",
+            "montant": 2070.3
+          },
+          {
+            "niveau": "3B",
+            "montant": 2102.15
+          },
+          {
+            "niveau": "4",
+            "montant": 2193.15
+          },
+          {
+            "niveau": "AM1",
+            "montant": 2399.42
+          },
+          {
+            "niveau": "AM2",
+            "montant": 2625.41
+          },
+          {
+            "niveau": "CD",
+            "montant": 3916.12
+          },
+          {
+            "niveau": "CC",
+            "montant": 4284.68
+          },
+          {
+            "niveau": "CE",
+            "montant": 4864.06
+          }
+        ]
+      },
+      "notes": [
+        "Grille pour 35 heures par semaine ; rémunération annuelle brute (RAB) = 12 mois.",
+        "Agents de maîtrise et cadres : montants donnés « à titre indicatif » par l'avenant.",
+        "Classes 1 A et 1 B (1 870,09 € et 1 883,74 €) sous le SMIC mensuel (1 897,35 € au 1er décembre 2026) : le SMIC s'applique.",
+        "Classe 1 A : salaire minimum conventionnel servant de base aux apprentis."
+      ]
+    },
+    {
+      "id": "rag",
+      "theme": "assiette_minima",
+      "effet": {
+        "debut": "1984-10-21",
+        "condition": "Convention du 1er janvier 1984 étendue par arrêté du 2 octobre 1984 ; article dans sa version en vigueur."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-19",
+      "source": [
+        {
+          "texte": "KALITEXT000055142229",
+          "titre_texte": "Avenant n° 44 du 5 juin 2026 relatif aux salaires (annexe III)",
+          "article": "KALIARTI000055142232",
+          "num": "1er",
+          "extension": "2026-11-03"
+        }
+      ],
+      "parametres": {
+        "periode": "annuelle",
+        "inclus": [
+          "Rémunération annuelle brute"
+        ],
+        "exclus": [],
+        "formule": "Rémunération annuelle brute ≥ RAB du coefficient ; la convention ne liste pas les éléments à inclure : à défaut, règle générale de la jurisprudence."
+      },
+      "notes": [
+        "Grille exprimée en rémunération annuelle brute et en équivalent mensuel."
+      ]
+    },
+    {
+      "id": "essai",
+      "theme": "periode_essai",
+      "effet": {
+        "debut": "1984-10-21",
+        "condition": "Convention du 1er janvier 1984 étendue par arrêté du 2 octobre 1984 ; article dans sa version en vigueur."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-19",
+      "source": [
+        {
+          "texte": "KALITEXT000005643372",
+          "titre_texte": "Convention collective nationale des détaillants et détaillants-fabricants de la confiserie, chocolaterie, biscuiterie du 1er janvier 1984",
+          "article": "KALIARTI000005772841",
+          "num": "13"
+        },
+        {
+          "texte": "KALITEXT000005643374",
+          "titre_texte": "Annexe I : Personnel d'encadrement",
+          "article": "KALIARTI000005772888",
+          "num": "1er"
+        }
+      ],
+      "parametres": {
+        "conclu_le": "1984-01-01",
+        "lignes": [
+          {
+            "categories": [
+              "employe",
+              "ouvrier"
+            ],
+            "duree": 1,
+            "unite": "mois"
+          },
+          {
+            "categories": [
+              "agent_maitrise"
+            ],
+            "duree": 2,
+            "unite": "mois"
+          },
+          {
+            "categories": [
+              "cadre"
+            ],
+            "duree": 3,
+            "unite": "mois"
+          }
+        ]
+      },
+      "notes": [
+        "Accord antérieur au 26 juin 2008 : la durée légale (2, 3 et 4 mois) s'applique si elle est plus longue (L1221-22).",
+        "CDD : 1 jour par semaine (2 semaines au plus) jusqu'à 6 mois ; 1 mois au-delà."
+      ]
+    },
+    {
+      "id": "preavis",
+      "theme": "preavis",
+      "effet": {
+        "debut": "1984-10-21",
+        "condition": "Convention du 1er janvier 1984 étendue par arrêté du 2 octobre 1984 ; article dans sa version en vigueur."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-19",
+      "source": [
+        {
+          "texte": "KALITEXT000005643372",
+          "titre_texte": "Convention collective nationale des détaillants et détaillants-fabricants de la confiserie, chocolaterie, biscuiterie du 1er janvier 1984",
+          "article": "KALIARTI000005772845",
+          "num": "17"
+        },
+        {
+          "texte": "KALITEXT000005643374",
+          "titre_texte": "Annexe I : Personnel d'encadrement",
+          "article": "KALIARTI000005772892",
+          "num": "5"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "motif": "licenciement",
+            "categories": [
+              "employe",
+              "ouvrier"
+            ],
+            "duree": 1,
+            "unite": "semaines",
+            "condition": "Classe 1"
+          },
+          {
+            "motif": "licenciement",
+            "categories": [
+              "employe",
+              "ouvrier"
+            ],
+            "anciennete_min_annees": 0.5,
+            "duree": 1,
+            "unite": "mois",
+            "condition": "Classe 1"
+          },
+          {
+            "motif": "licenciement",
+            "categories": [
+              "employe",
+              "ouvrier"
+            ],
+            "anciennete_min_annees": 2,
+            "duree": 2,
+            "unite": "mois",
+            "condition": "Classe 1"
+          },
+          {
+            "motif": "licenciement",
+            "categories": [
+              "employe",
+              "ouvrier"
+            ],
+            "duree": 1,
+            "unite": "mois",
+            "condition": "Classes 2 et 3"
+          },
+          {
+            "motif": "licenciement",
+            "categories": [
+              "employe",
+              "ouvrier"
+            ],
+            "anciennete_min_annees": 2,
+            "duree": 2,
+            "unite": "mois",
+            "condition": "Classes 2 et 3"
+          },
+          {
+            "motif": "licenciement",
+            "categories": [
+              "employe",
+              "ouvrier"
+            ],
+            "duree": 2,
+            "unite": "mois",
+            "condition": "Classe 4"
+          },
+          {
+            "motif": "demission",
+            "categories": [
+              "employe",
+              "ouvrier"
+            ],
+            "duree": 1,
+            "unite": "semaines",
+            "condition": "Classe 1"
+          },
+          {
+            "motif": "demission",
+            "categories": [
+              "employe",
+              "ouvrier"
+            ],
+            "anciennete_min_annees": 0.5,
+            "duree": 1,
+            "unite": "mois",
+            "condition": "Classe 1"
+          },
+          {
+            "motif": "demission",
+            "categories": [
+              "employe",
+              "ouvrier"
+            ],
+            "duree": 1,
+            "unite": "mois",
+            "condition": "Classes 2 et 3"
+          },
+          {
+            "motif": "demission",
+            "categories": [
+              "employe",
+              "ouvrier"
+            ],
+            "duree": 2,
+            "unite": "mois",
+            "condition": "Classe 4"
+          },
+          {
+            "motif": "licenciement",
+            "categories": [
+              "agent_maitrise"
+            ],
+            "duree": 2,
+            "unite": "mois"
+          },
+          {
+            "motif": "demission",
+            "categories": [
+              "agent_maitrise"
+            ],
+            "duree": 2,
+            "unite": "mois"
+          },
+          {
+            "motif": "licenciement",
+            "categories": [
+              "cadre"
+            ],
+            "duree": 3,
+            "unite": "mois"
+          },
+          {
+            "motif": "demission",
+            "categories": [
+              "cadre"
+            ],
+            "duree": 3,
+            "unite": "mois"
+          }
+        ]
+      },
+      "notes": [
+        "Encadrement licencié : 2 heures par jour pour recherche d'emploi, rémunérées (annexe I, art. 5)."
+      ]
+    },
+    {
+      "id": "maladie",
+      "theme": "maladie",
+      "effet": {
+        "debut": "2010-03-18",
+        "condition": "Article 40 modifié, étendu (JO du 18 mars 2010)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-19",
+      "source": [
+        {
+          "texte": "KALITEXT000005643372",
+          "titre_texte": "Convention collective nationale des détaillants et détaillants-fabricants de la confiserie, chocolaterie, biscuiterie du 1er janvier 1984",
+          "article": "KALIARTI000021138122",
+          "num": "40"
+        }
+      ],
+      "parametres": {
+        "origine": "non_professionnelle",
+        "carence_jours": 7,
+        "anciennete_min_mois": 12,
+        "deduction_ij": "brutes",
+        "assiette": "brut",
+        "base": "salaire brut de l'horaire pratiqué",
+        "periode_reference_mois": 12,
+        "decompte": "annee_civile",
+        "paliers": [
+          {
+            "anciennete_min_annees": 1,
+            "periodes": [
+              {
+                "jours": 40,
+                "taux": 90
+              },
+              {
+                "jours": 30,
+                "taux": 66.67
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 6,
+            "periodes": [
+              {
+                "jours": 40,
+                "taux": 90
+              },
+              {
+                "jours": 40,
+                "taux": 66.67
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 8,
+            "periodes": [
+              {
+                "jours": 50,
+                "taux": 90
+              },
+              {
+                "jours": 40,
+                "taux": 66.67
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 11,
+            "periodes": [
+              {
+                "jours": 50,
+                "taux": 90
+              },
+              {
+                "jours": 50,
+                "taux": 66.67
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 13,
+            "periodes": [
+              {
+                "jours": 60,
+                "taux": 90
+              },
+              {
+                "jours": 50,
+                "taux": 66.67
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 16,
+            "periodes": [
+              {
+                "jours": 60,
+                "taux": 90
+              },
+              {
+                "jours": 60,
+                "taux": 66.67
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 18,
+            "periodes": [
+              {
+                "jours": 70,
+                "taux": 90
+              },
+              {
+                "jours": 60,
+                "taux": 66.67
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 21,
+            "periodes": [
+              {
+                "jours": 70,
+                "taux": 90
+              },
+              {
+                "jours": 70,
+                "taux": 66.67
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 23,
+            "periodes": [
+              {
+                "jours": 80,
+                "taux": 90
+              },
+              {
+                "jours": 70,
+                "taux": 66.67
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 28,
+            "periodes": [
+              {
+                "jours": 90,
+                "taux": 90
+              },
+              {
+                "jours": 80,
+                "taux": 66.67
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 31,
+            "periodes": [
+              {
+                "jours": 90,
+                "taux": 90
+              },
+              {
+                "jours": 90,
+                "taux": 66.67
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 33,
+            "periodes": [
+              {
+                "jours": 100,
+                "taux": 90
+              },
+              {
+                "jours": 90,
+                "taux": 66.67
+              }
+            ]
+          }
+        ]
+      },
+      "notes": [
+        "90 % du salaire brut puis 2/3 de la rémunération brute ; crédit renouvelé chaque 1er janvier.",
+        "Plafond : rémunération nette que le salarié aurait perçue.",
+        "IJ complémentaires déduites seulement pour la part financée par l'employeur."
+      ]
+    },
+    {
+      "id": "maladie.at",
+      "theme": "maladie",
+      "effet": {
+        "debut": "2010-03-18",
+        "condition": "Article 40, étendu."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-19",
+      "source": [
+        {
+          "texte": "KALITEXT000005643372",
+          "titre_texte": "Convention collective nationale des détaillants et détaillants-fabricants de la confiserie, chocolaterie, biscuiterie du 1er janvier 1984",
+          "article": "KALIARTI000021138122",
+          "num": "40"
+        }
+      ],
+      "parametres": {
+        "origine": "professionnelle",
+        "carence_jours": 0,
+        "anciennete_min_mois": 12,
+        "deduction_ij": "brutes",
+        "assiette": "brut",
+        "base": "salaire brut de l'horaire pratiqué",
+        "decompte": "annee_civile",
+        "paliers": [
+          {
+            "anciennete_min_annees": 1,
+            "periodes": [
+              {
+                "jours": 40,
+                "taux": 90
+              },
+              {
+                "jours": 30,
+                "taux": 66.67
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 3,
+            "periodes": [
+              {
+                "jours": 50,
+                "taux": 90
+              },
+              {
+                "jours": 40,
+                "taux": 66.67
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 8,
+            "periodes": [
+              {
+                "jours": 60,
+                "taux": 90
+              },
+              {
+                "jours": 50,
+                "taux": 66.67
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 13,
+            "periodes": [
+              {
+                "jours": 70,
+                "taux": 90
+              },
+              {
+                "jours": 60,
+                "taux": 66.67
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 18,
+            "periodes": [
+              {
+                "jours": 80,
+                "taux": 90
+              },
+              {
+                "jours": 70,
+                "taux": 66.67
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 23,
+            "periodes": [
+              {
+                "jours": 90,
+                "taux": 90
+              },
+              {
+                "jours": 80,
+                "taux": 66.67
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 28,
+            "periodes": [
+              {
+                "jours": 100,
+                "taux": 90
+              },
+              {
+                "jours": 90,
+                "taux": 66.67
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 33,
+            "periodes": [
+              {
+                "jours": 110,
+                "taux": 90
+              },
+              {
+                "jours": 100,
+                "taux": 66.67
+              }
+            ]
+          }
+        ]
+      },
+      "notes": [
+        "Accident du travail ou de trajet : indemnisation dès la prise en charge par la sécurité sociale, le 1er jour restant à la charge de l'employeur."
+      ]
+    },
+    {
+      "id": "majorations",
+      "theme": "majorations",
+      "effet": {
+        "debut": "1984-10-21",
+        "condition": "Convention du 1er janvier 1984 étendue par arrêté du 2 octobre 1984 ; article dans sa version en vigueur."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-19",
+      "source": [
+        {
+          "texte": "KALITEXT000005643372",
+          "titre_texte": "Convention collective nationale des détaillants et détaillants-fabricants de la confiserie, chocolaterie, biscuiterie du 1er janvier 1984",
+          "article": "KALIARTI000005772854",
+          "num": "24"
+        },
+        {
+          "texte": "KALITEXT000005643372",
+          "titre_texte": "Convention collective nationale des détaillants et détaillants-fabricants de la confiserie, chocolaterie, biscuiterie du 1er janvier 1984",
+          "article": "KALIARTI000005772855",
+          "num": "25"
+        },
+        {
+          "texte": "KALITEXT000005643372",
+          "titre_texte": "Convention collective nationale des détaillants et détaillants-fabricants de la confiserie, chocolaterie, biscuiterie du 1er janvier 1984",
+          "article": "KALIARTI000005772856",
+          "num": "26"
+        },
+        {
+          "texte": "KALITEXT000005643372",
+          "titre_texte": "Convention collective nationale des détaillants et détaillants-fabricants de la confiserie, chocolaterie, biscuiterie du 1er janvier 1984",
+          "article": "KALIARTI000005772857",
+          "num": "27"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "dimanche",
+            "libelle": "Heures travaillées le dimanche",
+            "taux": 50,
+            "unite": "pourcent"
+          },
+          {
+            "type": "nuit",
+            "libelle": "Heure de nuit (22 h - 5 h)",
+            "de_heure": 22,
+            "a_heure": 5,
+            "taux": 25,
+            "unite": "pourcent"
+          },
+          {
+            "type": "nuit",
+            "libelle": "Nuit du dimanche (0 h - 5 h et 22 h - 24 h)",
+            "taux": 87.5,
+            "unite": "pourcent"
+          },
+          {
+            "type": "jour_ferie",
+            "libelle": "Jour férié travaillé (hors 1er mai)",
+            "taux": 25,
+            "unite": "pourcent"
+          },
+          {
+            "type": "jour_ferie",
+            "libelle": "1er mai travaillé : indemnité égale au salaire (100 % au plus du salaire de base)",
+            "taux": 100,
+            "unite": "pourcent"
+          }
+        ]
+      },
+      "notes": [
+        "Jour férié tombant un dimanche : règles du dimanche (50 %)."
+      ]
+    },
+    {
+      "id": "temps",
+      "theme": "temps_travail",
+      "effet": {
+        "debut": "1984-10-21",
+        "condition": "Convention du 1er janvier 1984 étendue par arrêté du 2 octobre 1984 ; article dans sa version en vigueur."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-19",
+      "source": [
+        {
+          "texte": "KALITEXT000005643372",
+          "titre_texte": "Convention collective nationale des détaillants et détaillants-fabricants de la confiserie, chocolaterie, biscuiterie du 1er janvier 1984",
+          "article": "KALIARTI000005772853",
+          "num": "23"
+        },
+        {
+          "texte": "KALITEXT000005643374",
+          "titre_texte": "Annexe I : Personnel d'encadrement",
+          "article": "KALIARTI000005772894",
+          "num": "7"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "autre",
+            "libelle": "Repos hebdomadaire",
+            "valeur": "1 journée calendaire au minimum"
+          },
+          {
+            "type": "forfait_heures",
+            "libelle": "Encadrement : salaire forfaitaire",
+            "valeur": "Tient compte des dépassements d'horaire ; 2 jours de repos compensateur par trimestre (non accolés aux congés payés)"
+          }
+        ]
+      }
+    },
+    {
+      "id": "nuit",
+      "theme": "nuit",
+      "effet": {
+        "debut": "1984-10-21",
+        "condition": "Convention du 1er janvier 1984 étendue par arrêté du 2 octobre 1984 ; article dans sa version en vigueur."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-19",
+      "source": [
+        {
+          "texte": "KALITEXT000005643372",
+          "titre_texte": "Convention collective nationale des détaillants et détaillants-fabricants de la confiserie, chocolaterie, biscuiterie du 1er janvier 1984",
+          "article": "KALIARTI000005772855",
+          "num": "25"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "plage",
+            "libelle": "Plage de nuit",
+            "valeur": "22 h - 5 h"
+          },
+          {
+            "type": "contrepartie_financiere",
+            "libelle": "Majoration",
+            "taux": 25,
+            "valeur": "25 % par heure de nuit ; 87,5 % la nuit du dimanche"
+          }
+        ]
+      }
+    },
+    {
+      "id": "feries",
+      "theme": "feries",
+      "effet": {
+        "debut": "1984-10-21",
+        "condition": "Convention du 1er janvier 1984 étendue par arrêté du 2 octobre 1984 ; article dans sa version en vigueur."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-19",
+      "source": [
+        {
+          "texte": "KALITEXT000005643372",
+          "titre_texte": "Convention collective nationale des détaillants et détaillants-fabricants de la confiserie, chocolaterie, biscuiterie du 1er janvier 1984",
+          "article": "KALIARTI000005772857",
+          "num": "27"
+        },
+        {
+          "texte": "KALITEXT000005643372",
+          "titre_texte": "Convention collective nationale des détaillants et détaillants-fabricants de la confiserie, chocolaterie, biscuiterie du 1er janvier 1984",
+          "article": "KALIARTI000005772856",
+          "num": "26"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "travaille",
+            "libelle": "Jour férié travaillé (hors 1er mai)",
+            "valeur": "Majoration de 25 %"
+          },
+          {
+            "type": "travaille",
+            "libelle": "1er mai travaillé",
+            "valeur": "Indemnité égale au salaire du jour, 100 % du salaire de base au plus"
+          }
+        ]
+      },
+      "notes": [
+        "La convention liste 10 jours fériés (hors 1er mai) sans prévoir de maintien du salaire en cas de chômage : à défaut, loi (L3133-3, 3 mois d'ancienneté)."
+      ]
+    },
+    {
+      "id": "absences",
+      "theme": "absences",
+      "effet": {
+        "debut": "2026-10-03",
+        "condition": "Article 35 modifié par l'avenant n° 3 du 24 octobre 2025, étendu (JO du 3 octobre 2026)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-19",
+      "source": [
+        {
+          "texte": "KALITEXT000005643372",
+          "titre_texte": "Convention collective nationale des détaillants et détaillants-fabricants de la confiserie, chocolaterie, biscuiterie du 1er janvier 1984",
+          "article": "KALIARTI000054952696",
+          "num": "35"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "evenement": "mariage_pacs",
+            "libelle": "Mariage ou PACS du salarié",
+            "jours": 7,
+            "unite": "calendaires"
+          },
+          {
+            "evenement": "mariage_enfant",
+            "libelle": "Mariage d'un enfant",
+            "jours": 2,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "naissance",
+            "libelle": "Naissance ou adoption",
+            "jours": 3,
+            "unite": "ouvres",
+            "condition": "Dans les 15 jours qui suivent"
+          },
+          {
+            "evenement": "deces_enfant",
+            "libelle": "Décès d'un enfant",
+            "jours": 12,
+            "unite": "ouvres",
+            "condition": "14 jours ouvrés si l'enfant a moins de 25 ans ou était lui-même parent ; + congé de deuil de 8 jours ouvrés"
+          },
+          {
+            "evenement": "deces_conjoint",
+            "libelle": "Décès du conjoint, concubin ou partenaire de PACS",
+            "jours": 3,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "deces_parent",
+            "libelle": "Décès du père ou de la mère",
+            "jours": 3,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "deces_beau_parent",
+            "libelle": "Décès du beau-père ou de la belle-mère",
+            "jours": 3,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "deces_frere_soeur",
+            "libelle": "Décès d'un frère ou d'une sœur",
+            "jours": 3,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "handicap_enfant",
+            "libelle": "Annonce du handicap, d'une pathologie chronique ou d'un cancer d'un enfant",
+            "jours": 5,
+            "unite": "ouvres"
+          }
+        ]
+      },
+      "notes": [
+        "Reprend les minima légaux de L3142-4 (version 2026, handicap 5 jours) ; décès d'un enfant : 12 ou 14 jours ouvrés comme la loi."
+      ]
+    },
+    {
+      "id": "contrats",
+      "theme": "contrats_particuliers",
+      "effet": {
+        "debut": "1984-10-21",
+        "condition": "Convention du 1er janvier 1984 étendue par arrêté du 2 octobre 1984 ; article dans sa version en vigueur."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-19",
+      "source": [
+        {
+          "texte": "KALITEXT000055142229",
+          "titre_texte": "Avenant n° 44 du 5 juin 2026 relatif aux salaires (annexe III)",
+          "article": "KALIARTI000055142232",
+          "num": "1er",
+          "extension": "2026-11-03"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "apprentissage",
+            "libelle": "Apprentis : pourcentages légaux appliqués au salaire minimum conventionnel de la classe 1 A (SMC)",
+            "article": "Avenant 44, art. 1er",
+            "texte": "Base : SMC 1 870,09 € au 1er novembre 2026, inférieur au SMIC : le SMIC sert de base tant qu'il est plus élevé."
+          }
+        ]
+      }
+    },
+    {
+      "id": "indemnites.1286",
+      "theme": "indemnites",
+      "effet": {
+        "debut": "2026-11-24",
+        "debut_estime": true,
+        "condition": "Règle en vigueur à la date de l'outil de calcul d'indemnités V4.10 (novembre 2026) ; date d'effet du texte non relevée."
+      },
+      "statut": "brouillon",
+      "source": [
+        {
+          "texte": "KALITEXT000005643372",
+          "titre_texte": "Convention collective nationale des détaillants et détaillants-fabricants de la confiserie, chocolaterie, biscuiterie du 1er janvier 1984",
+          "article": "KALIARTI000005772846",
+          "num": "18"
+        },
+        {
+          "texte": "KALITEXT000005643372",
+          "titre_texte": "Convention collective nationale des détaillants et détaillants-fabricants de la confiserie, chocolaterie, biscuiterie du 1er janvier 1984",
+          "article": "KALIARTI000043765875",
+          "num": "19",
+          "extension": "2021-12-23"
+        },
+        {
+          "texte": "KALITEXT000005643374",
+          "titre_texte": "Annexe I : Personnel d'encadrement",
+          "article": "KALIARTI000005772896",
+          "num": "8 (annexe I)"
+        }
+      ],
+      "parametres": {
+        "salaire_reference": "max_12_3",
+        "lignes": [
+          {
+            "motifs": [
+              "licenciement",
+              "inaptitude_non_pro",
+              "rupture_conventionnelle"
+            ],
+            "formule": "Confiserie licenciement (art. 18) : 1/5 de mois × 10 an(s) = 2 mois",
+            "anciennete_min_mois": 24,
+            "comparaison_legal": "moins_favorable",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0,
+                "legal": 0.25
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0.2,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 1,
+                "legal": 1.25
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 1.6,
+                "legal": 2.0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 2,
+                "legal": 2.5
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 3,
+                "legal": 4.1667
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 4,
+                "legal": 5.8333
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 5,
+                "legal": 7.5
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 6,
+                "legal": 9.1667
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 8,
+                "legal": 12.5
+              }
+            ]
+          },
+          {
+            "motifs": [
+              "inaptitude_pro"
+            ],
+            "formule": "Confiserie licenciement (art. 18) : 1/5 de mois × 10 an(s) = 2 mois",
+            "anciennete_min_mois": 24,
+            "comparaison_legal": "moins_favorable",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0.2,
+                "legal": 1.0
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 1,
+                "legal": 2.5
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 1.6,
+                "legal": 4.0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 2,
+                "legal": 5.0
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 3,
+                "legal": 8.3333
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 4,
+                "legal": 11.6667
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 5,
+                "legal": 15.0
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 6,
+                "legal": 18.3333
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 8,
+                "legal": 25.0
+              }
+            ]
+          },
+          {
+            "motifs": [
+              "mise_retraite"
+            ],
+            "formule": "Confiserie fin de carrière (art. 19.4) : 4/20 jusqu'à 10 ans, 5/20 de 10 à 20 ans, 6/20 de 20 à 30 ans = 2 mois",
+            "anciennete_min_mois": 6,
+            "comparaison_legal": "moins_favorable",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0.2,
+                "legal": 0.25
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0.4,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 1,
+                "legal": 1.25
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 1.6,
+                "legal": 2.0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 2,
+                "legal": 2.5
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 3.25,
+                "legal": 4.1667
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 4.5,
+                "legal": 5.8333
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 6,
+                "legal": 7.5
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 7.5,
+                "legal": 9.1667
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 7.5,
+                "legal": 12.5
+              }
+            ]
+          },
+          {
+            "motifs": [
+              "depart_retraite"
+            ],
+            "formule": "Confiserie fin de carrière (art. 19.4) : 4/20 jusqu'à 10 ans, 5/20 de 10 à 20 ans, 6/20 de 20 à 30 ans = 2 mois",
+            "anciennete_min_mois": 6,
+            "comparaison_legal": "plus_favorable",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0.2,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0.4,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 1,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 1.6,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 2,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 3.25,
+                "legal": 1
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 4.5,
+                "legal": 1.5
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 6,
+                "legal": 1.5
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 7.5,
+                "legal": 2
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 7.5,
+                "legal": 2
+              }
+            ]
+          }
+        ],
+        "notes": [
+          "Relu sur Légifrance (art. 18 et 19). Licenciement (art. 18) : dès 2 ans, 1/10 de mois par année sous 5 ans, 1/5 de mois par année dès 5 ans (depuis la 1re année) : inférieur au légal, qui l'emporte.",
+          "Départ volontaire et mise à la retraite (art. 19.4) : indemnité de fin de carrière par tranches d'ancienneté dans la branche : 4/20 de mois par année jusqu'à 10 ans, 5/20 de 10 à 20 ans, 6/20 de 20 à 30 ans (30 ans au plus), salaire le plus favorable des 12 ou 3 derniers mois ; plafond de 50 000 € ; jamais moins que l'indemnité légale de licenciement (mise) ou de départ (départ). Ancienneté dans la branche : champ facultatif de la fiche (vide : ancienneté dans l'entreprise).",
+          "Inaptitude d'origine professionnelle : l'indemnité conventionnelle est doublée (lecture de l'outil de calcul d'indemnités)."
+        ]
+      },
+      "notes": [
+        "Reprise automatique de l'outil de calcul d'indemnités V4.10 (moteur contrôlé contre le simulateur du Code du travail numérique). Barème en mois de salaire de référence, calculé pour un salarié de 45 ans (et 58 ans si l'âge change le montant).",
+        "Agents de maîtrise et cadres : barème propre de l'annexe I, art. 8 (3/10 puis 4/10 ; cadres 4/10, 5/10, 6/10 de mois par année)."
+      ]
+    },
+    {
+      "id": "taux.prevoyance.2026",
+      "theme": "taux",
+      "effet": {
+        "debut": "2026-01-01",
+        "fin": null,
+        "condition": "Avenant n° 11 du 16 décembre 2025, étendu en juin 2026"
+      },
+      "statut": "brouillon",
+      "source": [
+        {
+          "texte": "KALITEXT000053973079",
+          "article": "KALIARTI000053973083",
+          "num": "1er",
+          "titre_texte": "Avenant n° 11 du 16 décembre 2025 à l'avenant n° 18 du 16 janvier 2013 relatif au régime de prévoyance",
+          "extension": "2026-06-05"
+        }
+      ],
+      "parametres": {
+        "type": "prevoyance",
+        "lignes": [
+          {
+            "libelle": "Maintien de salaire",
+            "assiette": "Tranches 1 et 2",
+            "taux": 0.24,
+            "taux_employeur": 0.24,
+            "unite": "pourcent"
+          },
+          {
+            "libelle": "Indemnité de départ à la retraite",
+            "assiette": "Tranches 1 et 2",
+            "taux": 0.08,
+            "taux_employeur": 0.08,
+            "unite": "pourcent",
+            "condition": "Appelée à 0,01 % en 2026"
+          },
+          {
+            "libelle": "Fonds de péréquation",
+            "assiette": "Tranches 1 et 2",
+            "taux": 0.04,
+            "taux_employeur": 0.04,
+            "unite": "pourcent",
+            "condition": "Appelé à 0,005 % en 2026"
+          }
+        ]
+      },
+      "notes": [
+        "Cotisations à la charge exclusive de l'employeur ; total 0,36 %, appelé à 0,255 % du 1er janvier au 31 décembre 2026.",
+        "Taux des garanties décès, incapacité et invalidité (avenant n° 10 du 18 avril 2025) non relevés."
+      ]
+    },
+    {
+      "id": "taux.paritarisme.2025",
+      "theme": "taux",
+      "effet": {
+        "debut": "2025-07-04",
+        "fin": null,
+        "condition": "Avenant n° 1 du 10 avril 2025, étendu en juillet 2025"
+      },
+      "statut": "brouillon",
+      "source": [
+        {
+          "texte": "KALITEXT000051947464",
+          "article": "KALIARTI000051947469",
+          "num": "2",
+          "titre_texte": "Avenant n° 1 du 10 avril 2025 à l'avenant n° 9 du 8 juin 2004 relatif à la constitution d'un fonds d'aide au paritarisme",
+          "extension": "2025-07-04"
+        }
+      ],
+      "parametres": {
+        "type": "paritarisme",
+        "lignes": [
+          {
+            "libelle": "Fonds d'aide au paritarisme",
+            "assiette": "Rémunérations (L242-1 CSS)",
+            "taux": 0.15,
+            "taux_employeur": 0.15,
+            "unite": "pourcent"
+          }
+        ]
+      }
+    }
+  ],
+  "sans_disposition": {
+    "anciennete": "Pas de prime d'ancienneté conventionnelle (texte relu).",
+    "primes": "Pas de 13e mois ni de prime conventionnelle.",
+    "conges": "Régime légal des congés payés (art. 32 à 34), pas de jours supplémentaires.",
+    "avantages": "Pas de disposition sur les repas, la tenue ou le logement."
+  }
+}

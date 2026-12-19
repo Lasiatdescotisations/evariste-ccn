@@ -1,0 +1,1329 @@
+{
+  "idcc": "0953",
+  "titre": "Convention collective nationale de la charcuterie de détail du 1er décembre 1977, réécrite par l'avenant n° 106 du 18 janvier 2007",
+  "titre_court": "Charcuterie de détail",
+  "mots_cles": [
+    "charcuterie",
+    "charcutier",
+    "traiteur",
+    "charcutier-traiteur",
+    "CNCT"
+  ],
+  "kali": {
+    "cont": "KALICONT000005635375",
+    "piste": "2026-12-19"
+  },
+  "classifications": [
+    {
+      "id": "classif",
+      "libelle": "Coefficients 150 à 330 (annexe I à l'article 36)",
+      "niveaux": [
+        {
+          "id": "150",
+          "libelle": "Coefficient 150",
+          "categorie": "ouvrier",
+          "coefficient": 150,
+          "alias_dsn": [
+            "^\\s*150\\s*$"
+          ]
+        },
+        {
+          "id": "160",
+          "libelle": "Coefficient 160",
+          "categorie": "ouvrier",
+          "coefficient": 160,
+          "alias_dsn": [
+            "^\\s*160\\s*$"
+          ]
+        },
+        {
+          "id": "170",
+          "libelle": "Coefficient 170",
+          "categorie": "ouvrier",
+          "coefficient": 170,
+          "alias_dsn": [
+            "^\\s*170\\s*$"
+          ]
+        },
+        {
+          "id": "180",
+          "libelle": "Coefficient 180",
+          "categorie": "ouvrier",
+          "coefficient": 180,
+          "alias_dsn": [
+            "^\\s*180\\s*$"
+          ]
+        },
+        {
+          "id": "190",
+          "libelle": "Coefficient 190",
+          "categorie": "ouvrier",
+          "coefficient": 190,
+          "alias_dsn": [
+            "^\\s*190\\s*$"
+          ]
+        },
+        {
+          "id": "200",
+          "libelle": "Coefficient 200",
+          "categorie": "ouvrier",
+          "coefficient": 200,
+          "alias_dsn": [
+            "^\\s*200\\s*$"
+          ]
+        },
+        {
+          "id": "210",
+          "libelle": "Coefficient 210",
+          "categorie": "agent_maitrise",
+          "coefficient": 210,
+          "alias_dsn": [
+            "^\\s*210\\s*$"
+          ]
+        },
+        {
+          "id": "220",
+          "libelle": "Coefficient 220",
+          "categorie": "agent_maitrise",
+          "coefficient": 220,
+          "alias_dsn": [
+            "^\\s*220\\s*$"
+          ]
+        },
+        {
+          "id": "230",
+          "libelle": "Coefficient 230",
+          "categorie": "agent_maitrise",
+          "coefficient": 230,
+          "alias_dsn": [
+            "^\\s*230\\s*$"
+          ]
+        },
+        {
+          "id": "240",
+          "libelle": "Coefficient 240",
+          "categorie": "agent_maitrise",
+          "coefficient": 240,
+          "alias_dsn": [
+            "^\\s*240\\s*$"
+          ]
+        },
+        {
+          "id": "260",
+          "libelle": "Coefficient 260",
+          "categorie": "agent_maitrise",
+          "coefficient": 260,
+          "alias_dsn": [
+            "^\\s*260\\s*$"
+          ]
+        },
+        {
+          "id": "300",
+          "libelle": "Coefficient 300",
+          "categorie": "cadre",
+          "coefficient": 300,
+          "alias_dsn": [
+            "^\\s*300\\s*$"
+          ]
+        },
+        {
+          "id": "330",
+          "libelle": "Coefficient 330",
+          "categorie": "cadre",
+          "coefficient": 330,
+          "alias_dsn": [
+            "^\\s*330\\s*$"
+          ]
+        }
+      ]
+    }
+  ],
+  "regles": [
+    {
+      "id": "minima.2026-06",
+      "theme": "minima",
+      "effet": {
+        "debut": "2026-10-23",
+        "condition": "Avenant n° 65 étendu par arrêté du 19 octobre 2026 (JO du 22 octobre 2026) : toutes les entreprises à l'extension (adhérents : 1er juin 2026)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-19",
+      "source": [
+        {
+          "texte": "KALITEXT000055126663",
+          "titre_texte": "Avenant n° 65 du 4 juin 2026 relatif aux salaires au 1er juin 2026",
+          "article": "KALIARTI000055126666",
+          "num": "1er",
+          "extension": "2026-10-22"
+        }
+      ],
+      "parametres": {
+        "unite": "horaire",
+        "base_horaire_mensuelle": 151.67,
+        "valeurs": [
+          {
+            "niveau": "150",
+            "montant": 12.52
+          },
+          {
+            "niveau": "160",
+            "montant": 12.68
+          },
+          {
+            "niveau": "170",
+            "montant": 12.82
+          },
+          {
+            "niveau": "180",
+            "montant": 13.2
+          },
+          {
+            "niveau": "190",
+            "montant": 13.74
+          },
+          {
+            "niveau": "200",
+            "montant": 14.22
+          },
+          {
+            "niveau": "210",
+            "montant": 14.48
+          },
+          {
+            "niveau": "220",
+            "montant": 14.93
+          },
+          {
+            "niveau": "230",
+            "montant": 15.43
+          },
+          {
+            "niveau": "240",
+            "montant": 15.94
+          },
+          {
+            "niveau": "260",
+            "montant": 16.96
+          },
+          {
+            "niveau": "300",
+            "montant": 19.32
+          },
+          {
+            "niveau": "330",
+            "montant": 20.84
+          }
+        ]
+      },
+      "notes": [
+        "Mensuel = horaire × 151,67 h (art. 36).",
+        "Coefficients 150 à 200 : personnel de fabrication et de vente (ouvriers et employés).",
+        "Coefficient 150 : 12,52 €, à peine au-dessus du SMIC horaire (12,51 € au 1er décembre 2026)."
+      ]
+    },
+    {
+      "id": "rag",
+      "theme": "assiette_minima",
+      "effet": {
+        "debut": "2008-08-08",
+        "condition": "Convention réécrite par l'avenant n° 106, étendue (arrêté du 30 juillet 2008, JO du 7 août 2008) ; article dans sa version en vigueur."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-19",
+      "source": [
+        {
+          "texte": "KALITEXT000017842201",
+          "titre_texte": "Convention collective nationale de la charcuterie de détail du 1er décembre 1977, réécrite par l'avenant n° 106 du 18 janvier 2007",
+          "article": "KALIARTI000017856849",
+          "num": "36"
+        }
+      ],
+      "parametres": {
+        "periode": "mensuelle",
+        "inclus": [
+          "Salaire de base"
+        ],
+        "exclus": [],
+        "formule": "Salaire horaire de base ≥ salaire horaire minimum du coefficient (art. 36) ; la convention ne précise pas d'autres éléments à inclure : à défaut, règle générale de la jurisprudence."
+      }
+    },
+    {
+      "id": "essai",
+      "theme": "periode_essai",
+      "effet": {
+        "debut": "2010-02-06",
+        "condition": "Article 10 modifié par l'avenant n° 7 du 22 juin 2009, étendu."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-19",
+      "source": [
+        {
+          "texte": "KALITEXT000017842201",
+          "titre_texte": "Convention collective nationale de la charcuterie de détail du 1er décembre 1977, réécrite par l'avenant n° 106 du 18 janvier 2007",
+          "article": "KALIARTI000021699491",
+          "num": "10"
+        }
+      ],
+      "parametres": {
+        "conclu_le": "2009-06-22",
+        "lignes": [
+          {
+            "categories": [
+              "ouvrier",
+              "employe"
+            ],
+            "duree": 1,
+            "unite": "mois",
+            "renouvellement": 1
+          },
+          {
+            "categories": [
+              "agent_maitrise",
+              "technicien"
+            ],
+            "duree": 2,
+            "unite": "mois",
+            "renouvellement": 2
+          },
+          {
+            "categories": [
+              "cadre"
+            ],
+            "duree": 3,
+            "unite": "mois",
+            "renouvellement": 3
+          }
+        ]
+      },
+      "notes": [
+        "Renouvellement une fois, convenu par écrit avant la fin de la période initiale.",
+        "CDD : 1 jour par semaine (2 semaines au plus) jusqu'à 6 mois ; 1 mois au-delà.",
+        "Durées plus courtes que la loi pour les ouvriers, employés et agents de maîtrise : accord conclu après le 26 juin 2008, elles s'appliquent."
+      ]
+    },
+    {
+      "id": "preavis",
+      "theme": "preavis",
+      "effet": {
+        "debut": "2010-02-06",
+        "condition": "Article 12.2 modifié par l'avenant n° 7, étendu."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-19",
+      "source": [
+        {
+          "texte": "KALITEXT000017842201",
+          "titre_texte": "Convention collective nationale de la charcuterie de détail du 1er décembre 1977, réécrite par l'avenant n° 106 du 18 janvier 2007",
+          "article": "KALIARTI000021699622",
+          "num": "12.2"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "motif": "demission",
+            "duree": 8,
+            "unite": "jours"
+          },
+          {
+            "motif": "demission",
+            "categories": [
+              "ouvrier",
+              "employe",
+              "agent_maitrise",
+              "technicien"
+            ],
+            "anciennete_min_annees": 0.5,
+            "duree": 1,
+            "unite": "mois"
+          },
+          {
+            "motif": "demission",
+            "categories": [
+              "cadre"
+            ],
+            "anciennete_min_annees": 0.5,
+            "duree": 2,
+            "unite": "mois"
+          },
+          {
+            "motif": "licenciement",
+            "duree": 8,
+            "unite": "jours"
+          },
+          {
+            "motif": "licenciement",
+            "anciennete_min_annees": 0.5,
+            "duree": 1,
+            "unite": "mois"
+          },
+          {
+            "motif": "licenciement",
+            "anciennete_min_annees": 2,
+            "duree": 2,
+            "unite": "mois"
+          }
+        ]
+      },
+      "notes": [
+        "Heures pour recherche d'emploi : article 13."
+      ]
+    },
+    {
+      "id": "maladie",
+      "theme": "maladie",
+      "effet": {
+        "debut": "2015-07-03",
+        "condition": "Article 20.2.A (avenant prévoyance), étendu."
+      },
+      "champ": {
+        "categories": [
+          "ouvrier",
+          "employe",
+          "agent_maitrise",
+          "technicien"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-19",
+      "source": [
+        {
+          "texte": "KALITEXT000017842201",
+          "titre_texte": "Convention collective nationale de la charcuterie de détail du 1er décembre 1977, réécrite par l'avenant n° 106 du 18 janvier 2007",
+          "article": "KALIARTI000030668535",
+          "num": "20.2.A"
+        }
+      ],
+      "parametres": {
+        "origine": "non_professionnelle",
+        "carence_jours": 7,
+        "anciennete_min_mois": 12,
+        "deduction_ij": "brutes",
+        "assiette": "brut",
+        "base": "gain journalier (IJSS brutes comprises)",
+        "paliers": [
+          {
+            "anciennete_min_annees": 1,
+            "periodes": [
+              {
+                "jours": 30,
+                "taux": 90
+              },
+              {
+                "jours": 210,
+                "taux": 75
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 5,
+            "periodes": [
+              {
+                "jours": 40,
+                "taux": 90
+              },
+              {
+                "jours": 200,
+                "taux": 75
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 10,
+            "periodes": [
+              {
+                "jours": 50,
+                "taux": 90
+              },
+              {
+                "jours": 315,
+                "taux": 75
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 15,
+            "periodes": [
+              {
+                "jours": 60,
+                "taux": 90
+              },
+              {
+                "jours": 305,
+                "taux": 75
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 20,
+            "periodes": [
+              {
+                "jours": 70,
+                "taux": 90
+              },
+              {
+                "jours": 295,
+                "taux": 75
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 25,
+            "periodes": [
+              {
+                "jours": 80,
+                "taux": 90
+              },
+              {
+                "jours": 285,
+                "taux": 75
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 30,
+            "periodes": [
+              {
+                "jours": 90,
+                "taux": 90
+              },
+              {
+                "jours": 275,
+                "taux": 75
+              }
+            ]
+          }
+        ]
+      },
+      "notes": [
+        "Non-cadres : 90 % pendant 30 jours (+10 jours par tranche de 5 ans), puis 75 % jusqu'au 240e jour (365e jour après 10 ans), puis 66 % jusqu'au 1 095e jour (prévoyance).",
+        "Indemnisation à partir du 8e jour."
+      ]
+    },
+    {
+      "id": "maladie.cadres",
+      "theme": "maladie",
+      "effet": {
+        "debut": "2015-07-03",
+        "condition": "Article 20.2.A, étendu."
+      },
+      "champ": {
+        "categories": [
+          "cadre"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-19",
+      "source": [
+        {
+          "texte": "KALITEXT000017842201",
+          "titre_texte": "Convention collective nationale de la charcuterie de détail du 1er décembre 1977, réécrite par l'avenant n° 106 du 18 janvier 2007",
+          "article": "KALIARTI000030668535",
+          "num": "20.2.A"
+        }
+      ],
+      "parametres": {
+        "origine": "non_professionnelle",
+        "carence_jours": 7,
+        "anciennete_min_mois": 12,
+        "deduction_ij": "brutes",
+        "assiette": "brut",
+        "base": "gain journalier (IJSS brutes comprises)",
+        "paliers": [
+          {
+            "anciennete_min_annees": 1,
+            "periodes": [
+              {
+                "jours": 365,
+                "taux": 90
+              }
+            ]
+          }
+        ]
+      },
+      "notes": [
+        "Cadres : 90 % jusqu'au 365e jour, puis 66 % jusqu'au 1 095e jour."
+      ]
+    },
+    {
+      "id": "maladie.at",
+      "theme": "maladie",
+      "effet": {
+        "debut": "2015-07-03",
+        "condition": "Article 20.2.A, étendu."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-19",
+      "source": [
+        {
+          "texte": "KALITEXT000017842201",
+          "titre_texte": "Convention collective nationale de la charcuterie de détail du 1er décembre 1977, réécrite par l'avenant n° 106 du 18 janvier 2007",
+          "article": "KALIARTI000030668535",
+          "num": "20.2.A"
+        }
+      ],
+      "parametres": {
+        "origine": "professionnelle",
+        "carence_jours": 1,
+        "anciennete_min_mois": 12,
+        "deduction_ij": "brutes",
+        "assiette": "brut",
+        "base": "gain journalier",
+        "paliers": [
+          {
+            "anciennete_min_annees": 1,
+            "periodes": [
+              {
+                "jours": 30,
+                "taux": 90
+              },
+              {
+                "jours": 210,
+                "taux": 75
+              }
+            ]
+          }
+        ]
+      },
+      "notes": [
+        "Accident du travail ou maladie professionnelle : 1er jour à la charge de l'employeur, indemnités complémentaires dès le 2e jour ; mêmes durées que la maladie."
+      ]
+    },
+    {
+      "id": "majorations",
+      "theme": "majorations",
+      "effet": {
+        "debut": "2008-08-08",
+        "condition": "Convention réécrite par l'avenant n° 106, étendue (arrêté du 30 juillet 2008, JO du 7 août 2008) ; article dans sa version en vigueur."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-19",
+      "source": [
+        {
+          "texte": "KALITEXT000017842201",
+          "titre_texte": "Convention collective nationale de la charcuterie de détail du 1er décembre 1977, réécrite par l'avenant n° 106 du 18 janvier 2007",
+          "article": "KALIARTI000018819588",
+          "num": "16.8"
+        },
+        {
+          "texte": "KALITEXT000017842201",
+          "titre_texte": "Convention collective nationale de la charcuterie de détail du 1er décembre 1977, réécrite par l'avenant n° 106 du 18 janvier 2007",
+          "article": "KALIARTI000017855831",
+          "num": "22"
+        },
+        {
+          "texte": "KALITEXT000017842201",
+          "titre_texte": "Convention collective nationale de la charcuterie de détail du 1er décembre 1977, réécrite par l'avenant n° 106 du 18 janvier 2007",
+          "article": "KALIARTI000017856158",
+          "num": "27"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "heures_supplementaires",
+            "libelle": "36e à 43e heure",
+            "taux": 25,
+            "unite": "pourcent"
+          },
+          {
+            "type": "heures_supplementaires",
+            "libelle": "Au-delà de la 43e heure",
+            "taux": 50,
+            "unite": "pourcent"
+          },
+          {
+            "type": "nuit",
+            "libelle": "Heure de nuit (21 h - 6 h), ou repos équivalent",
+            "de_heure": 21,
+            "a_heure": 6,
+            "taux": 25,
+            "unite": "pourcent"
+          },
+          {
+            "type": "jour_ferie",
+            "libelle": "4 jours fériés travaillés par an (hors 1er mai) : majoration ou congé équivalent",
+            "taux": 100,
+            "unite": "pourcent"
+          }
+        ]
+      }
+    },
+    {
+      "id": "temps",
+      "theme": "temps_travail",
+      "effet": {
+        "debut": "2019-06-27",
+        "condition": "Article 19 (temps partiel), version étendue."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-19",
+      "source": [
+        {
+          "texte": "KALITEXT000017842201",
+          "titre_texte": "Convention collective nationale de la charcuterie de détail du 1er décembre 1977, réécrite par l'avenant n° 106 du 18 janvier 2007",
+          "article": "KALIARTI000036551965",
+          "num": "19"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "temps_partiel_min",
+            "libelle": "Durée minimale du temps partiel",
+            "heures": 16,
+            "valeur": "16 h par semaine, horaires regroupés en journées ou demi-journées (dérogations : étudiants de moins de 26 ans, CDD de 7 jours au plus, demande écrite du salarié)"
+          }
+        ]
+      }
+    },
+    {
+      "id": "nuit",
+      "theme": "nuit",
+      "effet": {
+        "debut": "2008-08-08",
+        "condition": "Convention réécrite par l'avenant n° 106, étendue (arrêté du 30 juillet 2008, JO du 7 août 2008) ; article dans sa version en vigueur."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-19",
+      "source": [
+        {
+          "texte": "KALITEXT000017842201",
+          "titre_texte": "Convention collective nationale de la charcuterie de détail du 1er décembre 1977, réécrite par l'avenant n° 106 du 18 janvier 2007",
+          "article": "KALIARTI000017855831",
+          "num": "22"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "plage",
+            "libelle": "Plage de nuit",
+            "valeur": "21 h - 6 h"
+          },
+          {
+            "type": "travailleur_nuit",
+            "libelle": "Travailleur de nuit",
+            "valeur": "3 h au moins 2 fois par semaine, ou 270 h sur 12 mois"
+          },
+          {
+            "type": "contrepartie_financiere",
+            "libelle": "Majoration",
+            "taux": 25,
+            "valeur": "25 % par heure de nuit, ou repos équivalent"
+          }
+        ]
+      }
+    },
+    {
+      "id": "feries",
+      "theme": "feries",
+      "effet": {
+        "debut": "2008-08-08",
+        "condition": "Convention réécrite par l'avenant n° 106, étendue (arrêté du 30 juillet 2008, JO du 7 août 2008) ; article dans sa version en vigueur."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-19",
+      "source": [
+        {
+          "texte": "KALITEXT000017842201",
+          "titre_texte": "Convention collective nationale de la charcuterie de détail du 1er décembre 1977, réécrite par l'avenant n° 106 du 18 janvier 2007",
+          "article": "KALIARTI000017856158",
+          "num": "27"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "maintien_salaire",
+            "libelle": "Chômage des fêtes légales",
+            "anciennete_min_mois": 3,
+            "valeur": "Sans perte de salaire",
+            "condition": "200 heures de présence dans les 2 mois précédents ; présence la veille et le lendemain"
+          },
+          {
+            "type": "travaille",
+            "libelle": "4 jours fériés travaillables par an (hors 1er mai)",
+            "jours": 4,
+            "valeur": "Majoration de 100 % ou congé supplémentaire dans la quinzaine"
+          }
+        ]
+      }
+    },
+    {
+      "id": "conges",
+      "theme": "conges",
+      "effet": {
+        "debut": "2008-08-08",
+        "condition": "Convention réécrite par l'avenant n° 106, étendue (arrêté du 30 juillet 2008, JO du 7 août 2008) ; article dans sa version en vigueur."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-19",
+      "source": [
+        {
+          "texte": "KALITEXT000017842201",
+          "titre_texte": "Convention collective nationale de la charcuterie de détail du 1er décembre 1977, réécrite par l'avenant n° 106 du 18 janvier 2007",
+          "article": "KALIARTI000017884871",
+          "num": "23.3"
+        },
+        {
+          "texte": "KALITEXT000017842201",
+          "titre_texte": "Convention collective nationale de la charcuterie de détail du 1er décembre 1977, réécrite par l'avenant n° 106 du 18 janvier 2007",
+          "article": "KALIARTI000017886977",
+          "num": "31.7"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "fractionnement",
+            "libelle": "Fractionnement hors de la période du 1er mai au 31 octobre",
+            "jours": 2,
+            "unite": "ouvrables",
+            "condition": "2 jours pour 6 jours et plus hors période, 1 jour de 3 à 5 jours (comme la loi)"
+          },
+          {
+            "type": "enfants",
+            "libelle": "Salariées de moins de 21 ans",
+            "jours": 2,
+            "unite": "ouvrables",
+            "condition": "Par enfant à charge (comme la loi)"
+          }
+        ]
+      },
+      "notes": [
+        "Reprend le régime légal."
+      ]
+    },
+    {
+      "id": "absences",
+      "theme": "absences",
+      "effet": {
+        "debut": "2008-08-08",
+        "condition": "Convention réécrite par l'avenant n° 106, étendue (arrêté du 30 juillet 2008, JO du 7 août 2008) ; article dans sa version en vigueur."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-19",
+      "source": [
+        {
+          "texte": "KALITEXT000017842201",
+          "titre_texte": "Convention collective nationale de la charcuterie de détail du 1er décembre 1977, réécrite par l'avenant n° 106 du 18 janvier 2007",
+          "article": "KALIARTI000017886108",
+          "num": "26.1"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "evenement": "naissance",
+            "libelle": "Naissance ou adoption",
+            "jours": 3,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "mariage_pacs",
+            "libelle": "Mariage du salarié (moins de 2 ans d'ancienneté)",
+            "jours": 4,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "mariage_pacs",
+            "libelle": "Mariage du salarié (2 ans d'ancienneté et plus)",
+            "jours": 7,
+            "unite": "calendaires",
+            "anciennete_min_mois": 24,
+            "condition": "1 semaine, repos hebdomadaire compris"
+          },
+          {
+            "evenement": "mariage_enfant",
+            "libelle": "Mariage d'un enfant (moins de 1 an d'ancienneté)",
+            "jours": 1,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "mariage_enfant",
+            "libelle": "Mariage d'un enfant (1 an d'ancienneté et plus)",
+            "jours": 3,
+            "unite": "ouvrables",
+            "anciennete_min_mois": 12
+          },
+          {
+            "evenement": "deces_conjoint",
+            "libelle": "Décès du conjoint ou du partenaire de PACS",
+            "jours": 4,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_enfant",
+            "libelle": "Décès d'un enfant",
+            "jours": 4,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_parent",
+            "libelle": "Décès du père ou de la mère",
+            "jours": 4,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_beau_parent",
+            "libelle": "Décès d'un beau-parent",
+            "jours": 2,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_frere_soeur",
+            "libelle": "Décès d'un frère, d'une sœur, d'un beau-frère ou d'une belle-sœur",
+            "jours": 1,
+            "unite": "ouvrables"
+          }
+        ]
+      },
+      "notes": [
+        "Le minimum légal (L3142-4) est plus favorable pour le PACS, le décès d'un enfant, du conjoint, d'un frère ou d'une sœur, et le handicap d'un enfant : il s'applique."
+      ]
+    },
+    {
+      "id": "avantages",
+      "theme": "avantages",
+      "effet": {
+        "debut": "2008-08-08",
+        "condition": "Convention réécrite par l'avenant n° 106, étendue (arrêté du 30 juillet 2008, JO du 7 août 2008) ; article dans sa version en vigueur."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-19",
+      "source": [
+        {
+          "texte": "KALITEXT000017842201",
+          "titre_texte": "Convention collective nationale de la charcuterie de détail du 1er décembre 1977, réécrite par l'avenant n° 106 du 18 janvier 2007",
+          "article": "KALIARTI000017856192",
+          "num": "30"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "habillage",
+            "libelle": "Vêtements de travail, toques et coiffes",
+            "valeur": "Fournis et entretenus par l'entreprise ; chaussures adaptées pour le personnel de laboratoire"
+          }
+        ]
+      }
+    },
+    {
+      "id": "contrats",
+      "theme": "contrats_particuliers",
+      "effet": {
+        "debut": "2010-01-01",
+        "condition": "Convention réécrite par l'avenant n° 106, étendue (arrêté du 30 juillet 2008, JO du 7 août 2008) ; article dans sa version en vigueur."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-19",
+      "source": [
+        {
+          "texte": "KALITEXT000017842201",
+          "titre_texte": "Convention collective nationale de la charcuterie de détail du 1er décembre 1977, réécrite par l'avenant n° 106 du 18 janvier 2007",
+          "article": "KALIARTI000021688731",
+          "num": "35.5"
+        },
+        {
+          "texte": "KALITEXT000017842201",
+          "titre_texte": "Convention collective nationale de la charcuterie de détail du 1er décembre 1977, réécrite par l'avenant n° 106 du 18 janvier 2007",
+          "article": "KALIARTI000017885817",
+          "num": "25.3"
+        },
+        {
+          "texte": "KALITEXT000017842201",
+          "titre_texte": "Convention collective nationale de la charcuterie de détail du 1er décembre 1977, réécrite par l'avenant n° 106 du 18 janvier 2007",
+          "article": "KALIARTI000017885827",
+          "num": "25.4"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "professionnalisation",
+            "libelle": "Titulaire d'un CAP, BEP ou titre supérieur reconnu dans la grille : 100 % du SMIC",
+            "article": "35.5",
+            "texte": "26 ans et plus : au moins le SMIC et 85 % du minimum conventionnel (loi)."
+          },
+          {
+            "type": "autre",
+            "libelle": "Extras de l'activité traiteur de réception : salaire de la grille, +25 % de nuit, indemnité de congés payés de 10 %",
+            "article": "25.3",
+            "texte": "Requalification au-delà de 1 050 heures de vacations sur 12 mois (art. 25.4)."
+          }
+        ]
+      }
+    },
+    {
+      "id": "indemnites.0953",
+      "theme": "indemnites",
+      "effet": {
+        "debut": "2026-11-24",
+        "debut_estime": true,
+        "condition": "Règle en vigueur à la date de l'outil de calcul d'indemnités V4.10 (novembre 2026) ; date d'effet du texte non relevée."
+      },
+      "statut": "brouillon",
+      "source": [
+        {
+          "texte": "KALITEXT000017842201",
+          "titre_texte": "Convention collective nationale de la charcuterie de détail du 1er décembre 1977, réécrite par l'avenant n° 106 du 18 janvier 2007",
+          "article": "KALIARTI000021685720",
+          "num": "15",
+          "extension": "2010-01-01"
+        },
+        {
+          "texte": "KALITEXT000017842201",
+          "titre_texte": "Convention collective nationale de la charcuterie de détail du 1er décembre 1977, réécrite par l'avenant n° 106 du 18 janvier 2007",
+          "article": "KALIARTI000017886304",
+          "num": "28.1",
+          "extension": "2008-08-07"
+        }
+      ],
+      "parametres": {
+        "salaire_reference": "max_12_3",
+        "lignes": [
+          {
+            "motifs": [
+              "licenciement",
+              "inaptitude_non_pro",
+              "rupture_conventionnelle",
+              "mise_retraite"
+            ],
+            "formule": "Charcuterie de détail (art. 15 : formule légale) : renvoi au calcul légal (1/4 de mois par année jusqu'à 10 ans, 1/3 au-delà) = 2,5 mois.",
+            "renvoi_legal": true,
+            "anciennete_min_mois": 8,
+            "comparaison_legal": "egal",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0.25,
+                "legal": 0.25
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0.5,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 1.25,
+                "legal": 1.25
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 2,
+                "legal": 2.0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 2.5,
+                "legal": 2.5
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 4.1667,
+                "legal": 4.1667
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 5.8333,
+                "legal": 5.8333
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 7.5,
+                "legal": 7.5
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 9.1667,
+                "legal": 9.1667
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 12.5,
+                "legal": 12.5
+              }
+            ]
+          },
+          {
+            "motifs": [
+              "inaptitude_pro"
+            ],
+            "formule": "Charcuterie de détail (art. 15 : formule légale) : renvoi au calcul légal (1/4 de mois par année jusqu'à 10 ans, 1/3 au-delà) = 2,5 mois.",
+            "renvoi_legal": true,
+            "anciennete_min_mois": 8,
+            "comparaison_legal": "moins_favorable",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0.25,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0.5,
+                "legal": 1.0
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 1.25,
+                "legal": 2.5
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 2,
+                "legal": 4.0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 2.5,
+                "legal": 5.0
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 4.1667,
+                "legal": 8.3333
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 5.8333,
+                "legal": 11.6667
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 7.5,
+                "legal": 15.0
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 9.1667,
+                "legal": 18.3333
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 12.5,
+                "legal": 25.0
+              }
+            ]
+          },
+          {
+            "motifs": [
+              "depart_retraite"
+            ],
+            "formule": "Charcuterie de détail départ retraite (art. 28.1) : 1/20 de mois × 10 an(s) = 0,5 mois (jamais moins que l'indemnité légale)",
+            "anciennete_min_mois": 6,
+            "comparaison_legal": "variable",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0.05,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0.1,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 0.25,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 0.4,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 0.5,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 0.75,
+                "legal": 1
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 1,
+                "legal": 1.5
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 1.25,
+                "legal": 1.5
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 1.5,
+                "legal": 2
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 2,
+                "legal": 2
+              }
+            ]
+          }
+        ],
+        "notes": [
+          "Relu sur Légifrance (art. 15, 28.1 et 28.2). Convention distincte de la boucherie (3254). Licenciement (art. 15) : « calculé selon la formule légale » ; le texte étendu cite encore l'ancien barème légal (1 an, 1/5 + 2/15), la rédaction de l'avenant n° 61 du 22 octobre 2025 (8 mois, 1/4 « auquel s'ajoutent 1/3 » au-delà de 10 ans) n'est pas étendue : barème légal par défaut ; si l'entreprise est adhérente, l'avenant est appliqué sans cumul (lecture arbitrée par l'auteur) : 1/4 de mois par année jusqu'à 10 ans, puis 1/3 au-delà, soit le barème légal actuel ; la lecture en cumul (1/4 sur toutes les années + 1/3 au-delà de 10 ans) reste sélectionnable dans la fiche.",
+          "Départ volontaire (art. 28.1) : 1/20 de mois par année de présence, dès la première année, sans pouvoir être inférieure à l'indemnité légale ; salaire le plus favorable des 3 ou 12 derniers mois. Mise à la retraite (art. 28.2, pas avant 65 ans) : indemnité de licenciement.",
+          "Inaptitude d'origine professionnelle : l'indemnité conventionnelle est doublée (lecture de l'outil de calcul d'indemnités)."
+        ]
+      },
+      "notes": [
+        "Reprise automatique de l'outil de calcul d'indemnités V4.10 (moteur contrôlé contre le simulateur du Code du travail numérique). Barème en mois de salaire de référence, calculé pour un salarié de 45 ans (et 58 ans si l'âge change le montant).",
+        "Article 15 réécrit (1/4 de mois jusqu'à 10 ans, 1/3 au-delà, dès 8 mois) : version non étendue, appliquée seulement aux adhérents ; la version étendue (1/5 + 2/15 après 10 ans, dès 1 an) est moins favorable que la loi."
+      ]
+    },
+    {
+      "id": "taux.prevoyance.2025",
+      "theme": "taux",
+      "effet": {
+        "debut": "2025-06-12",
+        "fin": null,
+        "condition": "Art. 20.2.C, version étendue en juin 2025"
+      },
+      "statut": "brouillon",
+      "source": [
+        {
+          "texte": "KALITEXT000017842201",
+          "article": "KALIARTI000051566861",
+          "num": "20.2.C",
+          "titre_texte": "Convention collective nationale de la charcuterie de détail du 1er décembre 1977, réécrite par l'avenant n° 106 du 18 janvier 2007",
+          "extension": "2025-06-12"
+        }
+      ],
+      "parametres": {
+        "type": "prevoyance",
+        "lignes": [
+          {
+            "libelle": "Prévoyance",
+            "salaries": "Non-cadres, régime général",
+            "assiette": "Tranches 1 et 2",
+            "taux": 1.24,
+            "unite": "pourcent",
+            "condition": "Employeur au moins 69 %, dont 0,75 % pour le maintien de salaire"
+          },
+          {
+            "libelle": "Prévoyance",
+            "salaries": "Non-cadres, Alsace-Moselle",
+            "assiette": "Tranches 1 et 2",
+            "taux": 2.02,
+            "unite": "pourcent",
+            "condition": "Employeur au moins 69 %"
+          },
+          {
+            "libelle": "Prévoyance",
+            "salaries": "Cadres, régime général",
+            "assiette": "Tranche 1",
+            "taux": 2.16,
+            "unite": "pourcent",
+            "condition": "Employeur au moins 97 %"
+          },
+          {
+            "libelle": "Prévoyance",
+            "salaries": "Cadres, régime général",
+            "assiette": "Tranche 2",
+            "taux": 2.88,
+            "unite": "pourcent",
+            "condition": "Employeur au moins 53,5 %"
+          },
+          {
+            "libelle": "Prévoyance",
+            "salaries": "Cadres, Alsace-Moselle",
+            "assiette": "Tranche 1",
+            "taux": 2.91,
+            "unite": "pourcent"
+          },
+          {
+            "libelle": "Prévoyance",
+            "salaries": "Cadres, Alsace-Moselle",
+            "assiette": "Tranche 2",
+            "taux": 3.56,
+            "unite": "pourcent"
+          }
+        ]
+      }
+    },
+    {
+      "id": "taux.sante.2026",
+      "theme": "taux",
+      "effet": {
+        "debut": "2026-11-19",
+        "fin": null,
+        "condition": "Avenant n° 62 du 22 octobre 2025, étendu en novembre 2026",
+        "debut_estime": true
+      },
+      "statut": "brouillon",
+      "source": [
+        {
+          "texte": "KALITEXT000054553948",
+          "article": "KALIARTI000054553952",
+          "num": "1er",
+          "titre_texte": "Avenant n° 62 du 22 octobre 2025 relatif au régime de remboursement de frais de soins de santé",
+          "extension": "2026-11-19"
+        }
+      ],
+      "parametres": {
+        "type": "sante",
+        "lignes": [
+          {
+            "libelle": "Frais de santé : base actifs",
+            "salaries": "Régime général",
+            "montant": 66.0,
+            "unite": "euros_mois",
+            "repartition": "Au moins 50 % employeur"
+          },
+          {
+            "libelle": "Frais de santé : base actifs",
+            "salaries": "Alsace-Moselle",
+            "montant": 42.2,
+            "unite": "euros_mois",
+            "repartition": "Au moins 50 % employeur"
+          }
+        ]
+      }
+    },
+    {
+      "id": "taux.paritarisme.2025",
+      "theme": "taux",
+      "effet": {
+        "debut": "2025-06-07",
+        "fin": null,
+        "condition": "Art. 38.4, étendu en juin 2025"
+      },
+      "statut": "brouillon",
+      "source": [
+        {
+          "texte": "KALITEXT000017842201",
+          "article": "KALIARTI000051928152",
+          "num": "38.4",
+          "titre_texte": "Convention collective nationale de la charcuterie de détail du 1er décembre 1977, réécrite par l'avenant n° 106 du 18 janvier 2007",
+          "extension": "2025-06-07"
+        }
+      ],
+      "parametres": {
+        "type": "paritarisme",
+        "lignes": [
+          {
+            "libelle": "Financement du paritarisme et du dialogue social",
+            "assiette": "Revenus d'activité (L242-1 CSS)",
+            "taux": 0.45,
+            "taux_employeur": 0.45,
+            "unite": "pourcent"
+          }
+        ]
+      }
+    }
+  ],
+  "sans_disposition": {
+    "anciennete": "Pas de prime d'ancienneté conventionnelle (texte relu).",
+    "primes": "Pas de 13e mois ni de prime conventionnelle."
+  }
+}

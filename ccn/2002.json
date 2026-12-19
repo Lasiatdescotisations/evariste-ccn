@@ -1,0 +1,1816 @@
+{
+  "idcc": "2002",
+  "titre": "Convention collective nationale de la blanchisserie, laverie, location de linge, nettoyage à sec, pressing et teinturerie du 17 novembre 1997, actualisée par l'accord du 21 juin 2022",
+  "titre_court": "Blanchisserie, pressing",
+  "mots_cles": [
+    "blanchisserie",
+    "pressing",
+    "laverie",
+    "location de linge",
+    "nettoyage à sec",
+    "teinturerie",
+    "GEIST"
+  ],
+  "kali": {
+    "cont": "KALICONT000005635491",
+    "piste": "2026-12-19"
+  },
+  "classifications": [
+    {
+      "id": "loc",
+      "libelle": "Filière location de linge / blanchisseurs",
+      "niveaux": [
+        {
+          "id": "1-1",
+          "libelle": "Coefficient 1-1",
+          "categorie": "ouvrier",
+          "alias_dsn": [
+            "^\\s*1\\-1\\s*$"
+          ]
+        },
+        {
+          "id": "2-1",
+          "libelle": "Coefficient 2-1",
+          "categorie": "ouvrier",
+          "alias_dsn": [
+            "^\\s*2\\-1\\s*$"
+          ]
+        },
+        {
+          "id": "2-2",
+          "libelle": "Coefficient 2-2",
+          "categorie": "ouvrier",
+          "alias_dsn": [
+            "^\\s*2\\-2\\s*$"
+          ]
+        },
+        {
+          "id": "2-3",
+          "libelle": "Coefficient 2-3",
+          "categorie": "ouvrier",
+          "alias_dsn": [
+            "^\\s*2\\-3\\s*$"
+          ]
+        },
+        {
+          "id": "3-1",
+          "libelle": "Coefficient 3-1",
+          "categorie": "ouvrier",
+          "alias_dsn": [
+            "^\\s*3\\-1\\s*$"
+          ]
+        },
+        {
+          "id": "3-2",
+          "libelle": "Coefficient 3-2",
+          "categorie": "ouvrier",
+          "alias_dsn": [
+            "^\\s*3\\-2\\s*$"
+          ]
+        },
+        {
+          "id": "4-1",
+          "libelle": "Coefficient 4-1",
+          "categorie": "ouvrier",
+          "alias_dsn": [
+            "^\\s*4\\-1\\s*$"
+          ]
+        },
+        {
+          "id": "5-1",
+          "libelle": "Coefficient 5-1",
+          "categorie": "agent_maitrise",
+          "alias_dsn": [
+            "^\\s*5\\-1\\s*$"
+          ]
+        },
+        {
+          "id": "5-2",
+          "libelle": "Coefficient 5-2",
+          "categorie": "agent_maitrise",
+          "alias_dsn": [
+            "^\\s*5\\-2\\s*$"
+          ]
+        },
+        {
+          "id": "6-1",
+          "libelle": "Coefficient 6-1",
+          "categorie": "agent_maitrise",
+          "alias_dsn": [
+            "^\\s*6\\-1\\s*$"
+          ]
+        },
+        {
+          "id": "7-1",
+          "libelle": "Coefficient 7-1",
+          "categorie": "cadre",
+          "alias_dsn": [
+            "^\\s*7\\-1\\s*$"
+          ]
+        },
+        {
+          "id": "8-1",
+          "libelle": "Coefficient 8-1",
+          "categorie": "cadre",
+          "alias_dsn": [
+            "^\\s*8\\-1\\s*$"
+          ]
+        },
+        {
+          "id": "9-1",
+          "libelle": "Coefficient 9-1",
+          "categorie": "cadre",
+          "alias_dsn": [
+            "^\\s*9\\-1\\s*$"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pre",
+      "libelle": "Filière pressings, laveries",
+      "niveaux": [
+        {
+          "id": "A1",
+          "libelle": "Catégorie A1",
+          "categorie": "ouvrier",
+          "alias_dsn": [
+            "^\\s*A1\\s*$"
+          ]
+        },
+        {
+          "id": "A2",
+          "libelle": "Catégorie A2",
+          "categorie": "ouvrier",
+          "alias_dsn": [
+            "^\\s*A2\\s*$"
+          ]
+        },
+        {
+          "id": "A3",
+          "libelle": "Catégorie A3",
+          "categorie": "ouvrier",
+          "alias_dsn": [
+            "^\\s*A3\\s*$"
+          ]
+        },
+        {
+          "id": "B1",
+          "libelle": "Catégorie B1",
+          "categorie": "ouvrier",
+          "alias_dsn": [
+            "^\\s*B1\\s*$"
+          ]
+        },
+        {
+          "id": "B2",
+          "libelle": "Catégorie B2",
+          "categorie": "ouvrier",
+          "alias_dsn": [
+            "^\\s*B2\\s*$"
+          ]
+        },
+        {
+          "id": "B3",
+          "libelle": "Catégorie B3",
+          "categorie": "ouvrier",
+          "alias_dsn": [
+            "^\\s*B3\\s*$"
+          ]
+        },
+        {
+          "id": "C1",
+          "libelle": "Catégorie C1",
+          "categorie": "ouvrier",
+          "alias_dsn": [
+            "^\\s*C1\\s*$"
+          ]
+        },
+        {
+          "id": "E1-1",
+          "libelle": "Employé coefficient 1-1",
+          "categorie": "employe",
+          "alias_dsn": [
+            "^\\s*1\\-1\\s*$"
+          ]
+        },
+        {
+          "id": "E2-1",
+          "libelle": "Employé coefficient 2-1",
+          "categorie": "employe",
+          "alias_dsn": [
+            "^\\s*2\\-1\\s*$"
+          ]
+        },
+        {
+          "id": "E3-1",
+          "libelle": "Employé coefficient 3-1",
+          "categorie": "employe",
+          "alias_dsn": [
+            "^\\s*3\\-1\\s*$"
+          ]
+        },
+        {
+          "id": "E4-1",
+          "libelle": "Employé coefficient 4-1",
+          "categorie": "employe",
+          "alias_dsn": [
+            "^\\s*4\\-1\\s*$"
+          ]
+        },
+        {
+          "id": "C2",
+          "libelle": "Catégorie C2",
+          "categorie": "agent_maitrise",
+          "alias_dsn": [
+            "^\\s*C2\\s*$"
+          ]
+        },
+        {
+          "id": "C3",
+          "libelle": "Catégorie C3",
+          "categorie": "agent_maitrise",
+          "alias_dsn": [
+            "^\\s*C3\\s*$"
+          ]
+        },
+        {
+          "id": "D1",
+          "libelle": "Catégorie D1",
+          "categorie": "agent_maitrise",
+          "alias_dsn": [
+            "^\\s*D1\\s*$"
+          ]
+        },
+        {
+          "id": "D2",
+          "libelle": "Catégorie D2",
+          "categorie": "agent_maitrise",
+          "alias_dsn": [
+            "^\\s*D2\\s*$"
+          ]
+        },
+        {
+          "id": "7-1",
+          "libelle": "Coefficient 7-1",
+          "categorie": "cadre",
+          "alias_dsn": [
+            "^\\s*7\\-1\\s*$"
+          ]
+        },
+        {
+          "id": "8-1",
+          "libelle": "Coefficient 8-1",
+          "categorie": "cadre",
+          "alias_dsn": [
+            "^\\s*8\\-1\\s*$"
+          ]
+        },
+        {
+          "id": "9-1",
+          "libelle": "Coefficient 9-1",
+          "categorie": "cadre",
+          "alias_dsn": [
+            "^\\s*9\\-1\\s*$"
+          ]
+        }
+      ]
+    }
+  ],
+  "regles": [
+    {
+      "id": "minima.loc.2026",
+      "theme": "minima",
+      "effet": {
+        "debut": "2026-05-11",
+        "condition": "Avenant du 11 février 2026, étendu (JO du 10 mai 2026) : toutes les entreprises à l'extension."
+      },
+      "champ": {
+        "grille": "loc"
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-19",
+      "source": [
+        {
+          "texte": "KALITEXT000054303889",
+          "titre_texte": "Avenant du 11 février 2026 relatif aux barèmes conventionnels de salaires au 1er janvier 2026",
+          "article": "KALIARTI000054303892",
+          "num": "1er",
+          "extension": "2026-05-10"
+        }
+      ],
+      "parametres": {
+        "unite": "mensuel",
+        "base_horaire_mensuelle": 151.67,
+        "valeurs": [
+          {
+            "niveau": "1-1",
+            "montant": 1823.03
+          },
+          {
+            "niveau": "2-1",
+            "montant": 1839.07
+          },
+          {
+            "niveau": "2-2",
+            "montant": 1855.37
+          },
+          {
+            "niveau": "2-3",
+            "montant": 1880.87
+          },
+          {
+            "niveau": "3-1",
+            "montant": 1886.65
+          },
+          {
+            "niveau": "3-2",
+            "montant": 1912.71
+          },
+          {
+            "niveau": "4-1",
+            "montant": 1967.22
+          },
+          {
+            "niveau": "5-1",
+            "montant": 1986.35
+          },
+          {
+            "niveau": "5-2",
+            "montant": 2092.24
+          },
+          {
+            "niveau": "6-1",
+            "montant": 2216.81
+          },
+          {
+            "niveau": "7-1",
+            "montant": 2614.28
+          },
+          {
+            "niveau": "8-1",
+            "montant": 3454.71
+          },
+          {
+            "niveau": "9-1",
+            "montant": 3837.85
+          }
+        ]
+      },
+      "notes": [
+        "Filière location de linge / blanchisseurs, base 35 heures. Employés : mêmes montants que les ouvriers aux coefficients 1-1, 2-1, 3-1 et 4-1.",
+        "Coefficients 1-1 à 3-1 (1 823,03 € à 1 886,65 €) sous le SMIC mensuel (1 897,35 € au 1er décembre 2026) : le SMIC s'applique."
+      ]
+    },
+    {
+      "id": "minima.pre.2026",
+      "theme": "minima",
+      "effet": {
+        "debut": "2026-05-11",
+        "condition": "Avenant du 11 février 2026, étendu (JO du 10 mai 2026) : toutes les entreprises à l'extension."
+      },
+      "champ": {
+        "grille": "pre"
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-19",
+      "source": [
+        {
+          "texte": "KALITEXT000054303889",
+          "titre_texte": "Avenant du 11 février 2026 relatif aux barèmes conventionnels de salaires au 1er janvier 2026",
+          "article": "KALIARTI000054303892",
+          "num": "1er",
+          "extension": "2026-05-10"
+        }
+      ],
+      "parametres": {
+        "unite": "mensuel",
+        "base_horaire_mensuelle": 151.67,
+        "valeurs": [
+          {
+            "niveau": "A1",
+            "montant": 1823.03
+          },
+          {
+            "niveau": "A2",
+            "montant": 1827.86
+          },
+          {
+            "niveau": "A3",
+            "montant": 1838.63
+          },
+          {
+            "niveau": "B1",
+            "montant": 1856.08
+          },
+          {
+            "niveau": "B2",
+            "montant": 1865.57
+          },
+          {
+            "niveau": "B3",
+            "montant": 1881.95
+          },
+          {
+            "niveau": "C1",
+            "montant": 1898.37
+          },
+          {
+            "niveau": "E1-1",
+            "montant": 1823.03
+          },
+          {
+            "niveau": "E2-1",
+            "montant": 1839.07
+          },
+          {
+            "niveau": "E3-1",
+            "montant": 1886.65
+          },
+          {
+            "niveau": "E4-1",
+            "montant": 1967.22
+          },
+          {
+            "niveau": "C2",
+            "montant": 1888.8
+          },
+          {
+            "niveau": "C3",
+            "montant": 1914.24
+          },
+          {
+            "niveau": "D1",
+            "montant": 2159.16
+          },
+          {
+            "niveau": "D2",
+            "montant": 2186.89
+          },
+          {
+            "niveau": "7-1",
+            "montant": 2614.28
+          },
+          {
+            "niveau": "8-1",
+            "montant": 3454.71
+          },
+          {
+            "niveau": "9-1",
+            "montant": 3837.85
+          }
+        ]
+      },
+      "notes": [
+        "Filière pressings, laveries, base 35 heures.",
+        "Catégories A1 à B3, C2 et employés 1-1 à 3-1 sous le SMIC mensuel au 1er décembre 2026 : le SMIC s'applique.",
+        "Nouvelle classification (accord du 20 octobre 2025) : pas encore de barème dans KALI."
+      ]
+    },
+    {
+      "id": "rag",
+      "theme": "assiette_minima",
+      "effet": {
+        "debut": "2023-11-29",
+        "condition": "Convention actualisée par l'accord du 21 juin 2022, étendue par arrêté du 10 novembre 2023 (JO du 28 novembre 2023)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-19",
+      "source": [
+        {
+          "texte": "KALITEXT000047011182",
+          "titre_texte": "Convention collective nationale de la blanchisserie, laverie, location de linge, nettoyage à sec, pressing et teinturerie du 17 novembre 1997, actualisée par l'accord du 21 juin 2022",
+          "article": "KALIARTI000047043883",
+          "num": "8.2.4",
+          "extension": "2023-11-28"
+        }
+      ],
+      "parametres": {
+        "periode": "mensuelle",
+        "inclus": [
+          "Salaire de base",
+          "Éléments de salaire garantis contractuellement ou perçus et contractualisés"
+        ],
+        "exclus": [
+          "Frais professionnels",
+          "Majorations pour heures supplémentaires",
+          "Éléments exclus par la loi ou la jurisprudence"
+        ],
+        "formule": "Rémunération effective (hors frais professionnels et majorations d'heures supplémentaires) ≥ salaire minimum conventionnel du coefficient."
+      }
+    },
+    {
+      "id": "essai",
+      "theme": "periode_essai",
+      "effet": {
+        "debut": "2023-11-29",
+        "condition": "Convention actualisée par l'accord du 21 juin 2022, étendue par arrêté du 10 novembre 2023 (JO du 28 novembre 2023)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-19",
+      "source": [
+        {
+          "texte": "KALITEXT000047011182",
+          "titre_texte": "Convention collective nationale de la blanchisserie, laverie, location de linge, nettoyage à sec, pressing et teinturerie du 17 novembre 1997, actualisée par l'accord du 21 juin 2022",
+          "article": "KALIARTI000047178192",
+          "num": "5.1.2",
+          "extension": "2023-11-28"
+        }
+      ],
+      "parametres": {
+        "conclu_le": "2022-06-21",
+        "lignes": [
+          {
+            "categories": [
+              "ouvrier"
+            ],
+            "duree": 2,
+            "unite": "mois"
+          },
+          {
+            "categories": [
+              "employe"
+            ],
+            "duree": 2,
+            "unite": "mois",
+            "renouvellement": 2
+          },
+          {
+            "categories": [
+              "technicien",
+              "agent_maitrise"
+            ],
+            "duree": 3,
+            "unite": "mois",
+            "renouvellement": 3
+          },
+          {
+            "categories": [
+              "cadre"
+            ],
+            "duree": 4,
+            "unite": "mois",
+            "renouvellement": 4
+          }
+        ]
+      },
+      "notes": [
+        "Renouvellement prévu au contrat, proposé et accepté par le salarié avant la fin de la période initiale (accord exprès).",
+        "Ouvriers : pas de renouvellement."
+      ]
+    },
+    {
+      "id": "preavis",
+      "theme": "preavis",
+      "effet": {
+        "debut": "2025-11-23",
+        "condition": "Article modifié par l'avenant du 18 novembre 2024, étendu par arrêté du 7 novembre 2025 (JO du 22 novembre 2025)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-19",
+      "source": [
+        {
+          "texte": "KALITEXT000047011182",
+          "titre_texte": "Convention collective nationale de la blanchisserie, laverie, location de linge, nettoyage à sec, pressing et teinturerie du 17 novembre 1997, actualisée par l'accord du 21 juin 2022",
+          "article": "KALIARTI000051390482",
+          "num": "5.3.1",
+          "extension": "2025-11-22"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "motif": "demission",
+            "categories": [
+              "ouvrier"
+            ],
+            "duree": 2,
+            "unite": "semaines"
+          },
+          {
+            "motif": "demission",
+            "categories": [
+              "ouvrier"
+            ],
+            "anciennete_min_annees": 2,
+            "duree": 1,
+            "unite": "mois"
+          },
+          {
+            "motif": "demission",
+            "categories": [
+              "employe",
+              "technicien",
+              "agent_maitrise"
+            ],
+            "duree": 1,
+            "unite": "mois"
+          },
+          {
+            "motif": "demission",
+            "categories": [
+              "cadre"
+            ],
+            "duree": 3,
+            "unite": "mois"
+          },
+          {
+            "motif": "licenciement",
+            "categories": [
+              "ouvrier",
+              "employe",
+              "technicien",
+              "agent_maitrise"
+            ],
+            "duree": 1,
+            "unite": "mois"
+          },
+          {
+            "motif": "licenciement",
+            "categories": [
+              "ouvrier",
+              "employe",
+              "technicien",
+              "agent_maitrise"
+            ],
+            "anciennete_min_annees": 2,
+            "duree": 2,
+            "unite": "mois"
+          },
+          {
+            "motif": "licenciement",
+            "categories": [
+              "cadre"
+            ],
+            "duree": 3,
+            "unite": "mois"
+          }
+        ]
+      }
+    },
+    {
+      "id": "maladie",
+      "theme": "maladie",
+      "effet": {
+        "debut": "2025-11-23",
+        "condition": "Article modifié par l'avenant du 18 novembre 2024, étendu par arrêté du 7 novembre 2025 (JO du 22 novembre 2025)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-19",
+      "source": [
+        {
+          "texte": "KALITEXT000047011182",
+          "titre_texte": "Convention collective nationale de la blanchisserie, laverie, location de linge, nettoyage à sec, pressing et teinturerie du 17 novembre 1997, actualisée par l'accord du 21 juin 2022",
+          "article": "KALIARTI000051390493",
+          "num": "9.4",
+          "extension": "2025-11-22"
+        }
+      ],
+      "parametres": {
+        "origine": "non_professionnelle",
+        "carence_jours": 7,
+        "anciennete_min_mois": 12,
+        "deduction_ij": "brutes",
+        "assiette": "brut",
+        "base": "rémunération brute que le salarié aurait perçue",
+        "decompte": "365_jours_glissants",
+        "paliers": [
+          {
+            "anciennete_min_annees": 1,
+            "periodes": [
+              {
+                "jours": 30,
+                "taux": 90
+              },
+              {
+                "jours": 40,
+                "taux": 66.66
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 6,
+            "periodes": [
+              {
+                "jours": 40,
+                "taux": 90
+              },
+              {
+                "jours": 50,
+                "taux": 66.66
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 11,
+            "periodes": [
+              {
+                "jours": 50,
+                "taux": 90
+              },
+              {
+                "jours": 60,
+                "taux": 66.66
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 16,
+            "periodes": [
+              {
+                "jours": 60,
+                "taux": 90
+              },
+              {
+                "jours": 70,
+                "taux": 66.66
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 21,
+            "periodes": [
+              {
+                "jours": 70,
+                "taux": 90
+              },
+              {
+                "jours": 80,
+                "taux": 66.66
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 26,
+            "periodes": [
+              {
+                "jours": 80,
+                "taux": 90
+              },
+              {
+                "jours": 90,
+                "taux": 66.66
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 31,
+            "periodes": [
+              {
+                "jours": 90,
+                "taux": 90
+              },
+              {
+                "jours": 100,
+                "taux": 66.66
+              }
+            ]
+          }
+        ]
+      },
+      "notes": [
+        "Maladie et accident de trajet : 1 an d'ancienneté, indemnisation à partir du 8e jour calendaire.",
+        "Durées maximales sur 365 jours glissants.",
+        "Prévoyance : déduite pour la part financée par l'employeur."
+      ]
+    },
+    {
+      "id": "maladie.at",
+      "theme": "maladie",
+      "effet": {
+        "debut": "2025-11-23",
+        "condition": "Article modifié par l'avenant du 18 novembre 2024, étendu par arrêté du 7 novembre 2025 (JO du 22 novembre 2025)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-19",
+      "source": [
+        {
+          "texte": "KALITEXT000047011182",
+          "titre_texte": "Convention collective nationale de la blanchisserie, laverie, location de linge, nettoyage à sec, pressing et teinturerie du 17 novembre 1997, actualisée par l'accord du 21 juin 2022",
+          "article": "KALIARTI000051390493",
+          "num": "9.4",
+          "extension": "2025-11-22"
+        }
+      ],
+      "parametres": {
+        "origine": "professionnelle",
+        "carence_jours": 0,
+        "anciennete_min_mois": 6,
+        "deduction_ij": "brutes",
+        "assiette": "brut",
+        "base": "rémunération brute que le salarié aurait perçue",
+        "decompte": "365_jours_glissants",
+        "paliers": [
+          {
+            "anciennete_min_annees": 0.5,
+            "periodes": [
+              {
+                "jours": 30,
+                "taux": 90
+              },
+              {
+                "jours": 40,
+                "taux": 66.66
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 6,
+            "periodes": [
+              {
+                "jours": 40,
+                "taux": 90
+              },
+              {
+                "jours": 50,
+                "taux": 66.66
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 11,
+            "periodes": [
+              {
+                "jours": 50,
+                "taux": 90
+              },
+              {
+                "jours": 60,
+                "taux": 66.66
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 16,
+            "periodes": [
+              {
+                "jours": 60,
+                "taux": 90
+              },
+              {
+                "jours": 70,
+                "taux": 66.66
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 21,
+            "periodes": [
+              {
+                "jours": 70,
+                "taux": 90
+              },
+              {
+                "jours": 80,
+                "taux": 66.66
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 26,
+            "periodes": [
+              {
+                "jours": 80,
+                "taux": 90
+              },
+              {
+                "jours": 90,
+                "taux": 66.66
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 31,
+            "periodes": [
+              {
+                "jours": 90,
+                "taux": 90
+              },
+              {
+                "jours": 100,
+                "taux": 66.66
+              }
+            ]
+          }
+        ]
+      },
+      "notes": [
+        "Accident du travail ou maladie professionnelle : 6 mois d'ancienneté, dès le 1er jour d'absence."
+      ]
+    },
+    {
+      "id": "majorations",
+      "theme": "majorations",
+      "effet": {
+        "debut": "2025-11-23",
+        "condition": "Article modifié par l'avenant du 18 novembre 2024, étendu par arrêté du 7 novembre 2025 (JO du 22 novembre 2025)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-19",
+      "source": [
+        {
+          "texte": "KALITEXT000047011182",
+          "titre_texte": "Convention collective nationale de la blanchisserie, laverie, location de linge, nettoyage à sec, pressing et teinturerie du 17 novembre 1997, actualisée par l'accord du 21 juin 2022",
+          "article": "KALIARTI000051390486",
+          "num": "6.1.2",
+          "extension": "2025-11-22"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "heures_supplementaires",
+            "libelle": "8 premières heures supplémentaires",
+            "taux": 25,
+            "unite": "pourcent"
+          },
+          {
+            "type": "heures_supplementaires",
+            "libelle": "Au-delà",
+            "taux": 50,
+            "unite": "pourcent"
+          }
+        ]
+      },
+      "notes": [
+        "Hors aménagement du temps de travail ; un accord d'entreprise peut prévoir d'autres taux. Accord du 14 mars 2002 sur les heures supplémentaires bonifiées."
+      ]
+    },
+    {
+      "id": "temps",
+      "theme": "temps_travail",
+      "effet": {
+        "debut": "2025-11-23",
+        "condition": "Article modifié par l'avenant du 18 novembre 2024, étendu par arrêté du 7 novembre 2025 (JO du 22 novembre 2025)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-19",
+      "source": [
+        {
+          "texte": "KALITEXT000047011182",
+          "titre_texte": "Convention collective nationale de la blanchisserie, laverie, location de linge, nettoyage à sec, pressing et teinturerie du 17 novembre 1997, actualisée par l'accord du 21 juin 2022",
+          "article": "KALIARTI000051390486",
+          "num": "6.1.2",
+          "extension": "2025-11-22"
+        },
+        {
+          "texte": "KALITEXT000047011182",
+          "titre_texte": "Convention collective nationale de la blanchisserie, laverie, location de linge, nettoyage à sec, pressing et teinturerie du 17 novembre 1997, actualisée par l'accord du 21 juin 2022",
+          "article": "KALIARTI000051390491",
+          "num": "6.1.4",
+          "extension": "2025-11-22"
+        },
+        {
+          "texte": "KALITEXT000047011182",
+          "titre_texte": "Convention collective nationale de la blanchisserie, laverie, location de linge, nettoyage à sec, pressing et teinturerie du 17 novembre 1997, actualisée par l'accord du 21 juin 2022",
+          "article": "KALIARTI000047043422",
+          "num": "6.2",
+          "extension": "2023-11-28"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "contingent_hs",
+            "libelle": "Contingent annuel d'heures supplémentaires",
+            "heures": 220,
+            "valeur": "220 heures par salarié (hors forfait annuel en heures)"
+          },
+          {
+            "type": "complementaires_limite",
+            "libelle": "Heures complémentaires",
+            "valeur": "Jusqu'à 33 % de la durée contractuelle, avec l'accord du salarié"
+          },
+          {
+            "type": "coupure",
+            "libelle": "Temps partiel : interruptions",
+            "valeur": "Journée continue si possible jusqu'à 6 h ; aucune coupure sous 2 h ; une seule au-delà"
+          },
+          {
+            "type": "pause",
+            "libelle": "Pause",
+            "valeur": "20 minutes consécutives dès 6 heures de travail consécutives (non rémunérées)"
+          },
+          {
+            "type": "forfait_jours",
+            "libelle": "Forfait jours des cadres",
+            "valeur": "Accord du 8 mars 2019 (avenant du 17 décembre 2020)"
+          }
+        ]
+      }
+    },
+    {
+      "id": "feries",
+      "theme": "feries",
+      "effet": {
+        "debut": "2023-11-29",
+        "condition": "Convention actualisée par l'accord du 21 juin 2022, étendue par arrêté du 10 novembre 2023 (JO du 28 novembre 2023)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-19",
+      "source": [
+        {
+          "texte": "KALITEXT000047011182",
+          "titre_texte": "Convention collective nationale de la blanchisserie, laverie, location de linge, nettoyage à sec, pressing et teinturerie du 17 novembre 1997, actualisée par l'accord du 21 juin 2022",
+          "article": "KALIARTI000047044109",
+          "num": "9.2",
+          "extension": "2023-11-28"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "maintien_salaire",
+            "libelle": "Jours fériés chômés",
+            "anciennete_min_mois": 3,
+            "valeur": "Sans réduction de la rémunération"
+          }
+        ]
+      },
+      "notes": [
+        "Comme la loi (L3133-3). Jour férié chômé pendant les congés : non décompté."
+      ]
+    },
+    {
+      "id": "conges",
+      "theme": "conges",
+      "effet": {
+        "debut": "2023-11-29",
+        "condition": "Convention actualisée par l'accord du 21 juin 2022, étendue par arrêté du 10 novembre 2023 (JO du 28 novembre 2023)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-19",
+      "source": [
+        {
+          "texte": "KALITEXT000047011182",
+          "titre_texte": "Convention collective nationale de la blanchisserie, laverie, location de linge, nettoyage à sec, pressing et teinturerie du 17 novembre 1997, actualisée par l'accord du 21 juin 2022",
+          "article": "KALIARTI000047043987",
+          "num": "9.1.3",
+          "extension": "2023-11-28"
+        },
+        {
+          "texte": "KALITEXT000047011182",
+          "titre_texte": "Convention collective nationale de la blanchisserie, laverie, location de linge, nettoyage à sec, pressing et teinturerie du 17 novembre 1997, actualisée par l'accord du 21 juin 2022",
+          "article": "KALIARTI000047044062",
+          "num": "9.1.9",
+          "extension": "2023-11-28"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "enfants",
+            "libelle": "Salariées de moins de 21 ans",
+            "jours": 2,
+            "unite": "ouvrables",
+            "condition": "Par enfant à charge (1 jour si le congé légal ne dépasse pas 6 jours)"
+          },
+          {
+            "type": "fractionnement",
+            "libelle": "Fractionnement à l'initiative de l'employeur",
+            "jours": 2,
+            "unite": "ouvrables",
+            "condition": "1 jour pour 3 à 5 jours hors période, 2 jours au-delà ; pas de jours si le fractionnement vient du salarié"
+          }
+        ]
+      },
+      "notes": [
+        "Jours de fractionnement réservés au fractionnement voulu par l'employeur (dérogation à L3141-23 permise par accord)."
+      ]
+    },
+    {
+      "id": "absences",
+      "theme": "absences",
+      "effet": {
+        "debut": "2023-11-29",
+        "condition": "Convention actualisée par l'accord du 21 juin 2022, étendue par arrêté du 10 novembre 2023 (JO du 28 novembre 2023)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-19",
+      "source": [
+        {
+          "texte": "KALITEXT000047011182",
+          "titre_texte": "Convention collective nationale de la blanchisserie, laverie, location de linge, nettoyage à sec, pressing et teinturerie du 17 novembre 1997, actualisée par l'accord du 21 juin 2022",
+          "article": "KALIARTI000047044127",
+          "num": "9.3",
+          "extension": "2023-11-28"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "evenement": "naissance",
+            "libelle": "Naissance ou adoption",
+            "jours": 3,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "mariage_pacs",
+            "libelle": "Mariage ou PACS du salarié",
+            "jours": 5,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "mariage_enfant",
+            "libelle": "Mariage d'un enfant",
+            "jours": 2,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "deces_conjoint",
+            "libelle": "Décès du conjoint",
+            "jours": 5,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "deces_enfant",
+            "libelle": "Décès d'un enfant",
+            "jours": 7,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "deces_parent",
+            "libelle": "Décès du père ou de la mère",
+            "jours": 4,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "deces_beau_parent",
+            "libelle": "Décès du beau-père ou de la belle-mère",
+            "jours": 3,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "deces_frere_soeur",
+            "libelle": "Décès d'un frère ou d'une sœur",
+            "jours": 4,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "handicap_enfant",
+            "libelle": "Annonce du handicap, d'une pathologie chronique ou d'un cancer d'un enfant",
+            "jours": 2,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "autre",
+            "libelle": "Absence non rémunérée : 1 jour de plus pour le mariage, 1 jour pour le décès d'un beau-frère, d'une belle-sœur ou d'un petit-enfant",
+            "jours": 1,
+            "unite": "ouvres",
+            "condition": "Non rémunérée"
+          }
+        ]
+      },
+      "notes": [
+        "Décès d'un enfant : le minimum légal (12 ou 14 jours ouvrés, L3142-4) est plus favorable et s'applique ; handicap d'un enfant : 5 jours légaux (version 2026)."
+      ]
+    },
+    {
+      "id": "contrats",
+      "theme": "contrats_particuliers",
+      "effet": {
+        "debut": "2023-11-29",
+        "condition": "Convention actualisée par l'accord du 21 juin 2022, étendue par arrêté du 10 novembre 2023 (JO du 28 novembre 2023)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-19",
+      "source": [
+        {
+          "texte": "KALITEXT000047011182",
+          "titre_texte": "Convention collective nationale de la blanchisserie, laverie, location de linge, nettoyage à sec, pressing et teinturerie du 17 novembre 1997, actualisée par l'accord du 21 juin 2022",
+          "article": "KALIARTI000047043750",
+          "num": "8.1.1",
+          "extension": "2023-11-28"
+        },
+        {
+          "texte": "KALITEXT000047011182",
+          "titre_texte": "Convention collective nationale de la blanchisserie, laverie, location de linge, nettoyage à sec, pressing et teinturerie du 17 novembre 1997, actualisée par l'accord du 21 juin 2022",
+          "article": "KALIARTI000047178192",
+          "num": "5.1.2",
+          "extension": "2023-11-28"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "apprentissage",
+            "libelle": "Alternance : période d'essai légale, contrat pris en compte dans l'ancienneté dès le 1er jour",
+            "article": "5.1.2",
+            "texte": "Rémunération des apprentis et contrats de professionnalisation : barèmes légaux."
+          },
+          {
+            "type": "autre",
+            "libelle": "Jeunes salariés : rémunération des adultes de leur catégorie pour un travail équivalent en production",
+            "article": "8.1.1"
+          }
+        ]
+      }
+    },
+    {
+      "id": "indemnites.2002",
+      "theme": "indemnites",
+      "effet": {
+        "debut": "2026-11-24",
+        "debut_estime": true,
+        "condition": "Règle en vigueur à la date de l'outil de calcul d'indemnités V4.10 (novembre 2026) ; date d'effet du texte non relevée."
+      },
+      "statut": "brouillon",
+      "source": [
+        {
+          "texte": "KALITEXT000047011182",
+          "titre_texte": "Convention collective nationale de la blanchisserie, laverie, location de linge, nettoyage à sec, pressing et teinturerie, actualisée par l'accord du 21 juin 2022",
+          "article": "KALIARTI000047043185",
+          "num": "5.4.1",
+          "extension": "2023-11-28"
+        },
+        {
+          "texte": "KALITEXT000047011182",
+          "titre_texte": "Convention collective nationale de la blanchisserie, laverie, location de linge, nettoyage à sec, pressing et teinturerie, actualisée par l'accord du 21 juin 2022",
+          "article": "KALIARTI000047043201",
+          "num": "5.4.2",
+          "extension": "2023-11-28"
+        },
+        {
+          "texte": "KALITEXT000047011182",
+          "titre_texte": "Convention collective nationale de la blanchisserie, laverie, location de linge, nettoyage à sec, pressing et teinturerie, actualisée par l'accord du 21 juin 2022",
+          "article": "KALIARTI000047043222",
+          "num": "5.4.3",
+          "extension": "2023-11-28"
+        }
+      ],
+      "parametres": {
+        "salaire_reference": "max_12_3",
+        "lignes": [
+          {
+            "motifs": [
+              "licenciement",
+              "inaptitude_non_pro",
+              "rupture_conventionnelle"
+            ],
+            "salaries": "Ouvriers, employés, techniciens et agents de maîtrise",
+            "formule": "Blanchisserie licenciement (art. 5.4.1) : 1/4 de mois par année jusqu'à 10 ans = 2,5 mois",
+            "anciennete_min_mois": 8,
+            "comparaison_legal": "egal",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0.25,
+                "legal": 0.25,
+                "mois_58": 0.3125
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0.5,
+                "legal": 0.5,
+                "mois_58": 0.625
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 1.25,
+                "legal": 1.25,
+                "mois_58": 1.5625
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 2,
+                "legal": 2.0,
+                "mois_58": 2.5
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 2.5,
+                "legal": 2.5,
+                "mois_58": 3.125
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 4.1667,
+                "legal": 4.1667,
+                "mois_58": 5.2083
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 5.8333,
+                "legal": 5.8333,
+                "mois_58": 7.2917
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 7.5,
+                "legal": 7.5,
+                "mois_58": 9.375
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 9.1667,
+                "legal": 9.1667,
+                "mois_58": 11.4583
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 12.5,
+                "legal": 12.5,
+                "mois_58": 15.625
+              }
+            ]
+          },
+          {
+            "motifs": [
+              "inaptitude_pro"
+            ],
+            "salaries": "Ouvriers, employés, techniciens et agents de maîtrise",
+            "formule": "Blanchisserie licenciement (art. 5.4.1) : 1/4 de mois par année jusqu'à 10 ans = 2,5 mois",
+            "anciennete_min_mois": 8,
+            "comparaison_legal": "moins_favorable",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0.25,
+                "legal": 0.5,
+                "mois_58": 0.3125
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0.5,
+                "legal": 1.0,
+                "mois_58": 0.625
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 1.25,
+                "legal": 2.5,
+                "mois_58": 1.5625
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 2,
+                "legal": 4.0,
+                "mois_58": 2.5
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 2.5,
+                "legal": 5.0,
+                "mois_58": 3.125
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 4.1667,
+                "legal": 8.3333,
+                "mois_58": 5.2083
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 5.8333,
+                "legal": 11.6667,
+                "mois_58": 7.2917
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 7.5,
+                "legal": 15.0,
+                "mois_58": 9.375
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 9.1667,
+                "legal": 18.3333,
+                "mois_58": 11.4583
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 12.5,
+                "legal": 25.0,
+                "mois_58": 15.625
+              }
+            ]
+          },
+          {
+            "motifs": [
+              "mise_retraite"
+            ],
+            "salaries": "Ouvriers, employés, techniciens et agents de maîtrise",
+            "formule": "Mise à la retraite (art. 5.4.3) : indemnité conventionnelle de licenciement. | Blanchisserie licenciement (art. 5.4.1) : 1/4 de mois par année jusqu'à 10 ans = 2,5 mois",
+            "anciennete_min_mois": 8,
+            "comparaison_legal": "egal",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0.25,
+                "legal": 0.25,
+                "mois_58": 0.3125
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0.5,
+                "legal": 0.5,
+                "mois_58": 0.625
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 1.25,
+                "legal": 1.25,
+                "mois_58": 1.5625
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 2,
+                "legal": 2.0,
+                "mois_58": 2.5
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 2.5,
+                "legal": 2.5,
+                "mois_58": 3.125
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 4.1667,
+                "legal": 4.1667,
+                "mois_58": 5.2083
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 5.8333,
+                "legal": 5.8333,
+                "mois_58": 7.2917
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 7.5,
+                "legal": 7.5,
+                "mois_58": 9.375
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 9.1667,
+                "legal": 9.1667,
+                "mois_58": 11.4583
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 12.5,
+                "legal": 12.5,
+                "mois_58": 15.625
+              }
+            ]
+          },
+          {
+            "motifs": [
+              "depart_retraite"
+            ],
+            "salaries": "Ouvriers, employés, techniciens et agents de maîtrise",
+            "formule": "Blanchisserie départ retraite (art. 5.4.2) : 10 an(s) d'ancienneté → 1 mois de salaire",
+            "anciennete_min_mois": 60,
+            "comparaison_legal": "plus_favorable",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 0.5,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 0.5,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 1,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 2,
+                "legal": 1
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 3,
+                "legal": 1.5
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 3,
+                "legal": 1.5
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 4,
+                "legal": 2
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 4,
+                "legal": 2
+              }
+            ]
+          },
+          {
+            "motifs": [
+              "licenciement",
+              "inaptitude_non_pro",
+              "rupture_conventionnelle"
+            ],
+            "salaries": "Ingénieurs et cadres",
+            "formule": "Blanchisserie licenciement (art. 5.4.1) : 1/4 de mois par année jusqu'à 10 ans = 2,5 mois",
+            "anciennete_min_mois": 8,
+            "comparaison_legal": "egal",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0.25,
+                "legal": 0.25,
+                "mois_58": 0.3125
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0.5,
+                "legal": 0.5,
+                "mois_58": 0.625
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 1.25,
+                "legal": 1.25,
+                "mois_58": 1.5625
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 2,
+                "legal": 2.0,
+                "mois_58": 2.5
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 2.5,
+                "legal": 2.5,
+                "mois_58": 3.125
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 4.1667,
+                "legal": 4.1667,
+                "mois_58": 5.2083
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 5.8333,
+                "legal": 5.8333,
+                "mois_58": 7.2917
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 7.5,
+                "legal": 7.5,
+                "mois_58": 9.375
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 9.1667,
+                "legal": 9.1667,
+                "mois_58": 11.4583
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 12.5,
+                "legal": 12.5,
+                "mois_58": 15.625
+              }
+            ]
+          },
+          {
+            "motifs": [
+              "inaptitude_pro"
+            ],
+            "salaries": "Ingénieurs et cadres",
+            "formule": "Blanchisserie licenciement (art. 5.4.1) : 1/4 de mois par année jusqu'à 10 ans = 2,5 mois",
+            "anciennete_min_mois": 8,
+            "comparaison_legal": "moins_favorable",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0.25,
+                "legal": 0.5,
+                "mois_58": 0.3125
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0.5,
+                "legal": 1.0,
+                "mois_58": 0.625
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 1.25,
+                "legal": 2.5,
+                "mois_58": 1.5625
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 2,
+                "legal": 4.0,
+                "mois_58": 2.5
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 2.5,
+                "legal": 5.0,
+                "mois_58": 3.125
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 4.1667,
+                "legal": 8.3333,
+                "mois_58": 5.2083
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 5.8333,
+                "legal": 11.6667,
+                "mois_58": 7.2917
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 7.5,
+                "legal": 15.0,
+                "mois_58": 9.375
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 9.1667,
+                "legal": 18.3333,
+                "mois_58": 11.4583
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 12.5,
+                "legal": 25.0,
+                "mois_58": 15.625
+              }
+            ]
+          },
+          {
+            "motifs": [
+              "mise_retraite"
+            ],
+            "salaries": "Ingénieurs et cadres",
+            "formule": "Mise à la retraite (art. 5.4.3) : indemnité conventionnelle de licenciement. | Blanchisserie licenciement (art. 5.4.1) : 1/4 de mois par année jusqu'à 10 ans = 2,5 mois",
+            "anciennete_min_mois": 8,
+            "comparaison_legal": "egal",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0.25,
+                "legal": 0.25,
+                "mois_58": 0.3125
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0.5,
+                "legal": 0.5,
+                "mois_58": 0.625
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 1.25,
+                "legal": 1.25,
+                "mois_58": 1.5625
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 2,
+                "legal": 2.0,
+                "mois_58": 2.5
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 2.5,
+                "legal": 2.5,
+                "mois_58": 3.125
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 4.1667,
+                "legal": 4.1667,
+                "mois_58": 5.2083
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 5.8333,
+                "legal": 5.8333,
+                "mois_58": 7.2917
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 7.5,
+                "legal": 7.5,
+                "mois_58": 9.375
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 9.1667,
+                "legal": 9.1667,
+                "mois_58": 11.4583
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 12.5,
+                "legal": 12.5,
+                "mois_58": 15.625
+              }
+            ]
+          },
+          {
+            "motifs": [
+              "depart_retraite"
+            ],
+            "salaries": "Ingénieurs et cadres",
+            "formule": "Blanchisserie cadres (moins de 60 ans) : renvoi au barème légal (D1237-1) = 0,5 mois.",
+            "renvoi_legal": true,
+            "anciennete_min_mois": 120,
+            "comparaison_legal": "egal",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 0,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 0,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 0.5,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 1,
+                "legal": 1
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 1.5,
+                "legal": 1.5
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 1.5,
+                "legal": 1.5
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 2,
+                "legal": 2
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 2,
+                "legal": 2
+              }
+            ]
+          }
+        ],
+        "majoration_age": true,
+        "notes": [
+          "Relu sur Légifrance (art. 5.4.1 à 5.4.3 ; annexe III cadres, art. 5 bis). Licenciement (art. 5.4.1) : 8 mois ; 1/4 de mois par année jusqu'à 10 ans, « à partir de 10 ans : 1/3 de mois pour chaque année d'ancienneté » (lecture standard retenue par l'auteur : 1/3 sur les seules années au-delà de 10 ans) ; majoration de 25 % à 50 ans et plus à la date du licenciement ; salaire le plus favorable des 12 ou 3 derniers mois.",
+          "Mise à la retraite (art. 5.4.3) : indemnité conventionnelle de licenciement (majoration comprise). Départ volontaire, ouvriers à agents de maîtrise (art. 5.4.2) : 1/2 mois après 5 ans, 1 après 10, 2 après 15, 3 après 20, 4 après 30 (« après N ans » = N ans révolus, lecture arbitrée par l'auteur). Cadres (annexe III, art. 5 bis, à 60 ans ou plus) : 1/5 de mois par année, plafond 6 mois, salaire moyen des 12 derniers mois ; s'applique aussi à la mise à la retraite si plus favorable.",
+          "Inaptitude d'origine professionnelle : l'indemnité conventionnelle est doublée (lecture de l'outil de calcul d'indemnités)."
+        ]
+      },
+      "notes": [
+        "Reprise automatique de l'outil de calcul d'indemnités V4.10 (moteur contrôlé contre le simulateur du Code du travail numérique). Barème en mois de salaire de référence, calculé pour un salarié de 45 ans (et 58 ans si l'âge change le montant)."
+      ]
+    }
+  ],
+  "sans_disposition": {
+    "anciennete": "Pas de prime d'ancienneté conventionnelle (texte relu).",
+    "primes": "Pas de 13e mois ni de prime conventionnelle.",
+    "nuit": "Pas de majoration de nuit ni du dimanche dans la convention.",
+    "avantages": "Vestiaires et sanitaires seulement (art. 7.4)."
+  }
+}

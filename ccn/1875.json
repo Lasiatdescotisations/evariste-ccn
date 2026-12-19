@@ -1,0 +1,1369 @@
+{
+  "idcc": "1875",
+  "titre": "Convention collective nationale des cabinets et cliniques vétérinaires du 5 juillet 1995",
+  "titre_court": "Cabinets et cliniques vétérinaires",
+  "mots_cles": [
+    "vétérinaire",
+    "clinique vétérinaire",
+    "ASV",
+    "auxiliaire vétérinaire",
+    "cabinet vétérinaire"
+  ],
+  "kali": {
+    "cont": "KALICONT000005635994",
+    "piste": "2026-12-19"
+  },
+  "classifications": [
+    {
+      "id": "classif",
+      "libelle": "Échelons 1 à 5 (annexe I, coefficients de l'avenant n° 82)",
+      "niveaux": [
+        {
+          "id": "1",
+          "libelle": "Échelon 1 : personnel de nettoyage et d'entretien des locaux",
+          "categorie": "employe",
+          "coefficient": 105,
+          "alias_dsn": [
+            "^\\s*105\\s*$",
+            "^\\s*(ech|échelon)?\\s*1\\s*$"
+          ]
+        },
+        {
+          "id": "2",
+          "libelle": "Échelon 2 : personnel d'accueil et de secrétariat",
+          "categorie": "employe",
+          "coefficient": 108,
+          "alias_dsn": [
+            "^\\s*108\\s*$",
+            "^\\s*(ech|échelon)?\\s*2\\s*$"
+          ]
+        },
+        {
+          "id": "3",
+          "libelle": "Échelon 3 : auxiliaire vétérinaire",
+          "categorie": "employe",
+          "coefficient": 110,
+          "alias_dsn": [
+            "^\\s*110\\s*$",
+            "^\\s*(ech|échelon)?\\s*3\\s*$"
+          ]
+        },
+        {
+          "id": "4",
+          "libelle": "Échelon 4 : auxiliaire vétérinaire",
+          "categorie": "employe",
+          "coefficient": 113,
+          "alias_dsn": [
+            "^\\s*113\\s*$",
+            "^\\s*(ech|échelon)?\\s*4\\s*$"
+          ]
+        },
+        {
+          "id": "5",
+          "libelle": "Échelon 5 : auxiliaire spécialisé vétérinaire (ASV)",
+          "categorie": "employe",
+          "coefficient": 120,
+          "alias_dsn": [
+            "^\\s*120\\s*$",
+            "^\\s*(ech|échelon)?\\s*5\\s*$"
+          ]
+        }
+      ]
+    }
+  ],
+  "regles": [
+    {
+      "id": "minima.2026",
+      "theme": "minima",
+      "effet": {
+        "debut": "2026-01-01",
+        "condition": "Avenant n° 91, étendu (JO du 17 avril 2026), « impérativement à compter du 1er janvier 2026 »."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-19",
+      "source": [
+        {
+          "texte": "KALITEXT000054066637",
+          "titre_texte": "Avenant n° 91 du 6 janvier 2026 relatif à la valeur du point conventionnel pour l'année 2026",
+          "article": "KALIARTI000054066642",
+          "num": "Article unique",
+          "extension": "2026-04-17"
+        },
+        {
+          "texte": "KALITEXT000005667118",
+          "titre_texte": "Annexe II : Salaires minima conventionnels (valeur minimale du point)",
+          "article": "KALIARTI000046296037",
+          "num": "Annexe II",
+          "extension": "2022-12-22"
+        }
+      ],
+      "parametres": {
+        "unite": "mensuel",
+        "base_horaire_mensuelle": 151.67,
+        "valeur_point": 17.96,
+        "valeurs": [
+          {
+            "niveau": "1",
+            "montant": 1885.8
+          },
+          {
+            "niveau": "2",
+            "montant": 1939.68
+          },
+          {
+            "niveau": "3",
+            "montant": 1975.6
+          },
+          {
+            "niveau": "4",
+            "montant": 2029.48
+          },
+          {
+            "niveau": "5",
+            "montant": 2155.2
+          }
+        ]
+      },
+      "notes": [
+        "Salaire minimum = coefficient × valeur du point (17,96 € pour 151,67 heures).",
+        "Chaque CQP obtenu (CCV, TSV, ADE, ACC) ajoute 3 points au coefficient (annexe II).",
+        "Échelon 1 (105 × 17,96 = 1 885,80 €) sous le SMIC mensuel (1 897,35 € au 1er décembre 2026) : le SMIC s'applique.",
+        "Vétérinaires praticiens salariés (annexe VII, grille propre) non modélisés."
+      ]
+    },
+    {
+      "id": "rag",
+      "theme": "assiette_minima",
+      "effet": {
+        "debut": "1996-01-24",
+        "condition": "Convention du 5 juillet 1995 étendue par arrêté du 16 janvier 1996 ; article dans sa version étendue en vigueur."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-19",
+      "source": [
+        {
+          "texte": "KALITEXT000005667118",
+          "titre_texte": "Annexe II : Salaires minima conventionnels (valeur minimale du point)",
+          "article": "KALIARTI000046296037",
+          "num": "Annexe II",
+          "extension": "2022-12-22"
+        }
+      ],
+      "parametres": {
+        "periode": "mensuelle",
+        "inclus": [
+          "Salaire de base"
+        ],
+        "exclus": [
+          "Prime d'ancienneté (calculée sur le minimum, art. 25)"
+        ],
+        "formule": "Salaire de base ≥ coefficient × valeur du point ; la prime d'ancienneté s'ajoute au minimum."
+      }
+    },
+    {
+      "id": "essai",
+      "theme": "periode_essai",
+      "effet": {
+        "debut": "2012-12-09",
+        "condition": "Article modifié par l'avenant n° 50, étendu par arrêté du 29 novembre 2012 (JO du 8 décembre 2012)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-19",
+      "source": [
+        {
+          "texte": "KALITEXT000005667112",
+          "titre_texte": "Convention collective nationale des cabinets et cliniques vétérinaires du 5 juillet 1995",
+          "article": "KALIARTI000023579577",
+          "num": "16",
+          "extension": "2012-12-08"
+        }
+      ],
+      "parametres": {
+        "conclu_le": "2012-01-01",
+        "lignes": [
+          {
+            "categories": [
+              "employe",
+              "ouvrier",
+              "technicien",
+              "agent_maitrise"
+            ],
+            "duree": 2,
+            "unite": "mois"
+          }
+        ]
+      },
+      "notes": [
+        "Durée unique de 2 mois en CDI, sans renouvellement prévu ; CDD : règles légales.",
+        "Délai de prévenance de l'employeur : 2 semaines après 1 mois de présence (sous réserve de L1221-25)."
+      ]
+    },
+    {
+      "id": "preavis",
+      "theme": "preavis",
+      "effet": {
+        "debut": "2012-12-09",
+        "condition": "Article modifié par l'avenant n° 50, étendu par arrêté du 29 novembre 2012 (JO du 8 décembre 2012)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-19",
+      "source": [
+        {
+          "texte": "KALITEXT000005667112",
+          "titre_texte": "Convention collective nationale des cabinets et cliniques vétérinaires du 5 juillet 1995",
+          "article": "KALIARTI000023579407",
+          "num": "48",
+          "extension": "2012-12-08"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "motif": "licenciement",
+            "duree": 8,
+            "unite": "jours",
+            "condition": "Échelons 1 à 4"
+          },
+          {
+            "motif": "licenciement",
+            "duree": 15,
+            "unite": "jours",
+            "condition": "Échelon 5"
+          },
+          {
+            "motif": "licenciement",
+            "anciennete_min_annees": 0.5,
+            "duree": 1,
+            "unite": "mois"
+          },
+          {
+            "motif": "licenciement",
+            "anciennete_min_annees": 2,
+            "duree": 2,
+            "unite": "mois"
+          },
+          {
+            "motif": "demission",
+            "duree": 8,
+            "unite": "jours",
+            "condition": "Échelons 1 à 4"
+          },
+          {
+            "motif": "demission",
+            "duree": 15,
+            "unite": "jours",
+            "condition": "Échelon 5"
+          },
+          {
+            "motif": "demission",
+            "anciennete_min_annees": 0.5,
+            "duree": 1,
+            "unite": "mois"
+          },
+          {
+            "motif": "demission",
+            "anciennete_min_annees": 2,
+            "duree": 2,
+            "unite": "mois",
+            "condition": "Échelons 2 à 5 (échelon 1 : 1 mois)"
+          }
+        ]
+      },
+      "notes": [
+        "Départ volontaire à la retraite : 1 mois avant 2 ans, 2 mois à partir de 2 ans (art. 53)."
+      ]
+    },
+    {
+      "id": "maladie",
+      "theme": "maladie",
+      "effet": {
+        "debut": "2024-06-01",
+        "condition": "Annexe IV (avenant n° 85), étendue par arrêté du 17 mai 2024."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-19",
+      "source": [
+        {
+          "texte": "KALITEXT000048953979",
+          "titre_texte": "Annexe IV, avenant n° 85 du 19 octobre 2023 relatif à la convergence des régimes de prévoyance",
+          "article": "KALIARTI000049117159",
+          "num": "3",
+          "extension": "2024-06-01"
+        },
+        {
+          "texte": "KALITEXT000048953979",
+          "titre_texte": "Annexe IV, avenant n° 85 du 19 octobre 2023 relatif à la convergence des régimes de prévoyance",
+          "article": "KALIARTI000049117185",
+          "num": "4",
+          "extension": "2024-06-01"
+        }
+      ],
+      "parametres": {
+        "origine": "non_professionnelle",
+        "carence_jours": 3,
+        "anciennete_min_mois": 12,
+        "deduction_ij": "brutes",
+        "assiette": "brut",
+        "base": "salaire de référence (art. 11 de l'annexe IV)",
+        "periode_reference_mois": 12,
+        "paliers": [
+          {
+            "anciennete_min_annees": 1,
+            "periodes": [
+              {
+                "jours": 30,
+                "taux": 90
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 6,
+            "periodes": [
+              {
+                "jours": 40,
+                "taux": 90
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 11,
+            "periodes": [
+              {
+                "jours": 50,
+                "taux": 90
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 16,
+            "periodes": [
+              {
+                "jours": 60,
+                "taux": 90
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 21,
+            "periodes": [
+              {
+                "jours": 70,
+                "taux": 90
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 26,
+            "periodes": [
+              {
+                "jours": 80,
+                "taux": 90
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 31,
+            "periodes": [
+              {
+                "jours": 90,
+                "taux": 90
+              }
+            ]
+          }
+        ]
+      },
+      "notes": [
+        "Au-delà, incapacité temporaire : 82 % du salaire de référence (sous déduction des IJSS brutes), versés par l'employeur et financés par la prévoyance, avec 3 jours de franchise pour les moins d'un an d'ancienneté.",
+        "Plafond : rémunération nette qu'aurait perçue le salarié.",
+        "Extension sous réserve de L1226-1 : la loi (90 % puis 2/3) reste due si elle est plus favorable sur une période donnée."
+      ]
+    },
+    {
+      "id": "maladie.at",
+      "theme": "maladie",
+      "effet": {
+        "debut": "2024-06-01",
+        "condition": "Annexe IV (avenant n° 85), étendue."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-19",
+      "source": [
+        {
+          "texte": "KALITEXT000048953979",
+          "titre_texte": "Annexe IV, avenant n° 85 du 19 octobre 2023 relatif à la convergence des régimes de prévoyance",
+          "article": "KALIARTI000049117159",
+          "num": "3",
+          "extension": "2024-06-01"
+        }
+      ],
+      "parametres": {
+        "origine": "professionnelle",
+        "carence_jours": 0,
+        "anciennete_min_mois": 12,
+        "deduction_ij": "brutes",
+        "assiette": "brut",
+        "base": "salaire de référence",
+        "periode_reference_mois": 12,
+        "paliers": [
+          {
+            "anciennete_min_annees": 1,
+            "periodes": [
+              {
+                "jours": 30,
+                "taux": 90
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 6,
+            "periodes": [
+              {
+                "jours": 40,
+                "taux": 90
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 11,
+            "periodes": [
+              {
+                "jours": 50,
+                "taux": 90
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 16,
+            "periodes": [
+              {
+                "jours": 60,
+                "taux": 90
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 21,
+            "periodes": [
+              {
+                "jours": 70,
+                "taux": 90
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 26,
+            "periodes": [
+              {
+                "jours": 80,
+                "taux": 90
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 31,
+            "periodes": [
+              {
+                "jours": 90,
+                "taux": 90
+              }
+            ]
+          }
+        ]
+      },
+      "notes": [
+        "Accident du travail ou maladie professionnelle : dès le 1er jour d'absence."
+      ]
+    },
+    {
+      "id": "majorations",
+      "theme": "majorations",
+      "effet": {
+        "debut": "2012-12-09",
+        "condition": "Article modifié par l'avenant n° 50, étendu par arrêté du 29 novembre 2012 (JO du 8 décembre 2012)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-19",
+      "source": [
+        {
+          "texte": "KALITEXT000005667112",
+          "titre_texte": "Convention collective nationale des cabinets et cliniques vétérinaires du 5 juillet 1995",
+          "article": "KALIARTI000025140974",
+          "num": "19",
+          "extension": "2012-12-08"
+        },
+        {
+          "texte": "KALITEXT000005667112",
+          "titre_texte": "Convention collective nationale des cabinets et cliniques vétérinaires du 5 juillet 1995",
+          "article": "KALIARTI000026142632",
+          "num": "18 ter",
+          "extension": "2012-12-09"
+        },
+        {
+          "texte": "KALITEXT000005667112",
+          "titre_texte": "Convention collective nationale des cabinets et cliniques vétérinaires du 5 juillet 1995",
+          "article": "KALIARTI000005818390",
+          "num": "21 bis"
+        },
+        {
+          "texte": "KALITEXT000005667112",
+          "titre_texte": "Convention collective nationale des cabinets et cliniques vétérinaires du 5 juillet 1995",
+          "article": "KALIARTI000005818393",
+          "num": "23"
+        },
+        {
+          "texte": "KALITEXT000005667112",
+          "titre_texte": "Convention collective nationale des cabinets et cliniques vétérinaires du 5 juillet 1995",
+          "article": "KALIARTI000005818394",
+          "num": "24"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "heures_supplementaires",
+            "libelle": "36e à 43e heure",
+            "taux": 25,
+            "unite": "pourcent"
+          },
+          {
+            "type": "heures_supplementaires",
+            "libelle": "Au-delà de la 43e heure",
+            "taux": 50,
+            "unite": "pourcent"
+          },
+          {
+            "type": "heures_complementaires",
+            "libelle": "Dans la limite de 1/10 de la durée contractuelle",
+            "taux": 10,
+            "unite": "pourcent"
+          },
+          {
+            "type": "heures_complementaires",
+            "libelle": "Au-delà de 1/10",
+            "taux": 25,
+            "unite": "pourcent"
+          },
+          {
+            "type": "nuit",
+            "libelle": "Poste de nuit en service continu",
+            "taux": 15,
+            "unite": "pourcent"
+          },
+          {
+            "type": "dimanche",
+            "libelle": "Dimanche en service continu",
+            "taux": 15,
+            "unite": "pourcent"
+          },
+          {
+            "type": "jour_ferie",
+            "libelle": "Jour férié en service continu",
+            "taux": 15,
+            "unite": "pourcent"
+          },
+          {
+            "type": "autre",
+            "libelle": "Garde de nuit, de dimanche ou de jour férié (non cumulable avec les heures supplémentaires)",
+            "taux": 15,
+            "unite": "pourcent"
+          },
+          {
+            "type": "astreinte",
+            "libelle": "Heure d'astreinte à domicile, de jour ou de nuit",
+            "taux": 25,
+            "unite": "pourcent"
+          },
+          {
+            "type": "astreinte",
+            "libelle": "Heure d'intervention pendant l'astreinte (trajet compris) : 1,5 fois le salaire horaire",
+            "taux": 50,
+            "unite": "pourcent"
+          }
+        ]
+      },
+      "notes": [
+        "Les indemnités de nuit, de dimanche et de jour férié (15 %) ne se cumulent pas entre elles.",
+        "Heures complémentaires : la loi impose au moins 10 % puis 25 % (L3123-8 et L3123-29) : même niveau."
+      ]
+    },
+    {
+      "id": "temps",
+      "theme": "temps_travail",
+      "effet": {
+        "debut": "2012-12-09",
+        "condition": "Article modifié par l'avenant n° 50, étendu par arrêté du 29 novembre 2012 (JO du 8 décembre 2012)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-19",
+      "source": [
+        {
+          "texte": "KALITEXT000005667112",
+          "titre_texte": "Convention collective nationale des cabinets et cliniques vétérinaires du 5 juillet 1995",
+          "article": "KALIARTI000025140974",
+          "num": "19",
+          "extension": "2012-12-08"
+        },
+        {
+          "texte": "KALITEXT000005667112",
+          "titre_texte": "Convention collective nationale des cabinets et cliniques vétérinaires du 5 juillet 1995",
+          "article": "KALIARTI000026142632",
+          "num": "18 ter",
+          "extension": "2012-12-09"
+        },
+        {
+          "texte": "KALITEXT000005667112",
+          "titre_texte": "Convention collective nationale des cabinets et cliniques vétérinaires du 5 juillet 1995",
+          "article": "KALIARTI000005818391",
+          "num": "22"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "contingent_hs",
+            "libelle": "Contingent annuel d'heures supplémentaires",
+            "heures": 180,
+            "valeur": "180 heures (heures compensées en repos non imputées)"
+          },
+          {
+            "type": "complementaires_limite",
+            "libelle": "Heures complémentaires",
+            "valeur": "Jusqu'au tiers de la durée contractuelle"
+          },
+          {
+            "type": "astreinte",
+            "libelle": "Gardes et astreintes",
+            "valeur": "Auxiliaires et ASV ; garde sur place = travail effectif ; planning communiqué 15 jours à l'avance"
+          }
+        ]
+      }
+    },
+    {
+      "id": "nuit",
+      "theme": "nuit",
+      "effet": {
+        "debut": "2012-04-12",
+        "condition": "Article 21 ter, étendu (JO du 11 avril 2012)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-19",
+      "source": [
+        {
+          "texte": "KALITEXT000005667112",
+          "titre_texte": "Convention collective nationale des cabinets et cliniques vétérinaires du 5 juillet 1995",
+          "article": "KALIARTI000025140313",
+          "num": "21 ter",
+          "extension": "2012-04-11"
+        },
+        {
+          "texte": "KALITEXT000005667112",
+          "titre_texte": "Convention collective nationale des cabinets et cliniques vétérinaires du 5 juillet 1995",
+          "article": "KALIARTI000005818390",
+          "num": "21 bis"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "plage",
+            "libelle": "Plage de nuit",
+            "valeur": "22 h - 7 h"
+          },
+          {
+            "type": "travailleur_nuit",
+            "libelle": "Travailleur de nuit",
+            "valeur": "3 h au moins 2 fois par semaine, ou 22 h par mois"
+          },
+          {
+            "type": "duree_max",
+            "libelle": "Amplitude quotidienne",
+            "valeur": "12 heures au plus (gardes, surveillance)"
+          },
+          {
+            "type": "contrepartie_financiere",
+            "libelle": "Indemnité de poste de nuit",
+            "taux": 15,
+            "valeur": "15 % du salaire horaire du coefficient (service continu)"
+          }
+        ]
+      }
+    },
+    {
+      "id": "feries",
+      "theme": "feries",
+      "effet": {
+        "debut": "1996-01-24",
+        "condition": "Convention du 5 juillet 1995 étendue par arrêté du 16 janvier 1996 ; article dans sa version étendue en vigueur."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-19",
+      "source": [
+        {
+          "texte": "KALITEXT000005667112",
+          "titre_texte": "Convention collective nationale des cabinets et cliniques vétérinaires du 5 juillet 1995",
+          "article": "KALIARTI000005818404",
+          "num": "33"
+        },
+        {
+          "texte": "KALITEXT000005667112",
+          "titre_texte": "Convention collective nationale des cabinets et cliniques vétérinaires du 5 juillet 1995",
+          "article": "KALIARTI000023579562",
+          "num": "33 bis",
+          "extension": "2012-12-08"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "chomes",
+            "libelle": "10 jours fériés légaux chômés",
+            "valeur": "Sans réduction de salaire, dès l'embauche"
+          },
+          {
+            "type": "travaille",
+            "libelle": "Jour férié travaillé en service continu",
+            "valeur": "Un jour de repos compensateur ou le paiement de la journée en plus du salaire"
+          },
+          {
+            "type": "autre",
+            "libelle": "Jour férié tombant un jour de repos (service continu)",
+            "jours": 5,
+            "valeur": "Repos compensateur ou paiement, dans la limite de 5 jours par an"
+          },
+          {
+            "type": "autre",
+            "libelle": "1er mai tombant un jour de repos",
+            "valeur": "Une journée de repos supplémentaire"
+          },
+          {
+            "type": "solidarite",
+            "libelle": "Journée de solidarité",
+            "valeur": "Lundi de Pentecôte, 7 heures"
+          }
+        ]
+      },
+      "notes": [
+        "Pas de condition d'ancienneté pour le maintien du salaire (la loi exige 3 mois)."
+      ]
+    },
+    {
+      "id": "conges",
+      "theme": "conges",
+      "effet": {
+        "debut": "1996-01-24",
+        "condition": "Convention du 5 juillet 1995 étendue par arrêté du 16 janvier 1996 ; article dans sa version étendue en vigueur."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-19",
+      "source": [
+        {
+          "texte": "KALITEXT000005667112",
+          "titre_texte": "Convention collective nationale des cabinets et cliniques vétérinaires du 5 juillet 1995",
+          "article": "KALIARTI000005818397",
+          "num": "27"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "fractionnement",
+            "libelle": "Congés imposés hors période légale",
+            "jours": 2,
+            "unite": "ouvrables",
+            "condition": "2 jours pour la 1re semaine imposée hors du 1er mai - 31 octobre, puis 1 jour par semaine suivante"
+          }
+        ]
+      },
+      "notes": [
+        "Plus favorable que la loi (2 jours au plus) dès la 3e semaine imposée hors période."
+      ]
+    },
+    {
+      "id": "absences",
+      "theme": "absences",
+      "effet": {
+        "debut": "2012-12-09",
+        "condition": "Article modifié par l'avenant n° 50, étendu par arrêté du 29 novembre 2012 (JO du 8 décembre 2012)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-19",
+      "source": [
+        {
+          "texte": "KALITEXT000005667112",
+          "titre_texte": "Convention collective nationale des cabinets et cliniques vétérinaires du 5 juillet 1995",
+          "article": "KALIARTI000023579545",
+          "num": "34",
+          "extension": "2012-12-08"
+        },
+        {
+          "texte": "KALITEXT000005667112",
+          "titre_texte": "Convention collective nationale des cabinets et cliniques vétérinaires du 5 juillet 1995",
+          "article": "KALIARTI000023579477",
+          "num": "37",
+          "extension": "2012-12-08"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "evenement": "demenagement",
+            "libelle": "Déménagement",
+            "jours": 1,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "naissance",
+            "libelle": "Naissance ou adoption",
+            "jours": 3,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "mariage_pacs",
+            "libelle": "Mariage du salarié",
+            "jours": 5,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "mariage_pacs",
+            "libelle": "PACS du salarié",
+            "jours": 1,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "mariage_enfant",
+            "libelle": "Mariage d'un enfant",
+            "jours": 2,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_parent",
+            "libelle": "Décès du père ou de la mère",
+            "jours": 2,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_frere_soeur",
+            "libelle": "Décès d'un frère ou d'une sœur",
+            "jours": 2,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_conjoint",
+            "libelle": "Décès du conjoint, concubin ou partenaire de PACS",
+            "jours": 7,
+            "unite": "calendaires",
+            "condition": "1 semaine"
+          },
+          {
+            "evenement": "deces_enfant",
+            "libelle": "Décès d'un enfant",
+            "jours": 7,
+            "unite": "calendaires",
+            "condition": "1 semaine"
+          },
+          {
+            "evenement": "deces_beau_parent",
+            "libelle": "Décès d'un beau-parent",
+            "jours": 1,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_grand_parent",
+            "libelle": "Décès d'un grand-parent",
+            "jours": 1,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "enfant_malade",
+            "libelle": "Enfant malade de moins de 16 ans",
+            "jours": 12,
+            "unite": "ouvrables",
+            "condition": "Par année civile (20 jours pour plusieurs enfants) ; plein salaire pendant 3 jours"
+          }
+        ]
+      },
+      "notes": [
+        "Un jour de plus si la cérémonie a lieu à plus de 300 km.",
+        "Le minimum légal (L3142-4) est plus favorable pour le PACS (4 j), le décès d'un parent, d'un frère ou d'une sœur (3 j), d'un enfant (12 ou 14 j ouvrés), et le handicap d'un enfant (5 j) : il s'applique."
+      ]
+    },
+    {
+      "id": "anciennete",
+      "theme": "anciennete",
+      "effet": {
+        "debut": "2011-05-24",
+        "condition": "Article 25 modifié, étendu (JO du 24 mai 2011)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-19",
+      "source": [
+        {
+          "texte": "KALITEXT000005667112",
+          "titre_texte": "Convention collective nationale des cabinets et cliniques vétérinaires du 5 juillet 1995",
+          "article": "KALIARTI000023572977",
+          "num": "25",
+          "extension": "2011-05-24"
+        }
+      ],
+      "parametres": {
+        "base": "minimum_conventionnel",
+        "paliers": [
+          {
+            "annees": 3,
+            "taux": 5
+          },
+          {
+            "annees": 6,
+            "taux": 7
+          },
+          {
+            "annees": 10,
+            "taux": 10
+          },
+          {
+            "annees": 15,
+            "taux": 15
+          },
+          {
+            "annees": 20,
+            "taux": 20
+          }
+        ]
+      },
+      "notes": [
+        "Reprise partielle de l'ancienneté acquise dans la branche : 25 % (échelons 1 à 3), 50 % (échelons 4 et 5)."
+      ]
+    },
+    {
+      "id": "avantages",
+      "theme": "avantages",
+      "effet": {
+        "debut": "2012-12-09",
+        "condition": "Article modifié par l'avenant n° 50, étendu par arrêté du 29 novembre 2012 (JO du 8 décembre 2012)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-19",
+      "source": [
+        {
+          "texte": "KALITEXT000005667112",
+          "titre_texte": "Convention collective nationale des cabinets et cliniques vétérinaires du 5 juillet 1995",
+          "article": "KALIARTI000023579410",
+          "num": "47",
+          "extension": "2012-12-08"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "logement",
+            "libelle": "Chambre ou logement mis à disposition",
+            "valeur": "Charges locatives à la charge de l'employeur ; avantage en nature évalué au forfait URSSAF"
+          }
+        ]
+      }
+    },
+    {
+      "id": "contrats",
+      "theme": "contrats_particuliers",
+      "effet": {
+        "debut": "2020-01-01",
+        "condition": "Titre VII, article 4 (formation professionnelle), version étendue."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-19",
+      "source": [
+        {
+          "texte": "KALITEXT000005667112",
+          "titre_texte": "Convention collective nationale des cabinets et cliniques vétérinaires du 5 juillet 1995",
+          "article": "KALIARTI000050150788",
+          "num": "4 (titre VII)"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "professionnalisation",
+            "libelle": "Contrats de professionnalisation : rémunération selon les barèmes légaux",
+            "article": "Titre VII, art. 4"
+          }
+        ]
+      }
+    },
+    {
+      "id": "indemnites.1875",
+      "theme": "indemnites",
+      "effet": {
+        "debut": "2026-11-24",
+        "debut_estime": true,
+        "condition": "Règle en vigueur à la date de l'outil de calcul d'indemnités V4.10 (novembre 2026) ; date d'effet du texte non relevée."
+      },
+      "statut": "brouillon",
+      "source": [
+        {
+          "texte": "KALITEXT000005667112",
+          "titre_texte": "Convention collective nationale des cabinets et cliniques vétérinaires du 5 juillet 1995",
+          "article": "KALIARTI000020103059",
+          "num": "51",
+          "extension": "2009-02-21"
+        },
+        {
+          "texte": "KALITEXT000005667112",
+          "titre_texte": "Convention collective nationale des cabinets et cliniques vétérinaires du 5 juillet 1995",
+          "article": "KALIARTI000024579553",
+          "num": "52",
+          "extension": "2011-10-14"
+        },
+        {
+          "texte": "KALITEXT000005667112",
+          "titre_texte": "Convention collective nationale des cabinets et cliniques vétérinaires du 5 juillet 1995",
+          "article": "KALIARTI000024579600",
+          "num": "53",
+          "extension": "2011-10-14"
+        }
+      ],
+      "parametres": {
+        "salaire_reference": "max_12_3",
+        "lignes": [
+          {
+            "motifs": [
+              "licenciement",
+              "inaptitude_non_pro",
+              "rupture_conventionnelle"
+            ],
+            "formule": "Vétérinaires (art. 51) : 1/5 de mois par année = 2 mois",
+            "anciennete_min_mois": 12,
+            "comparaison_legal": "moins_favorable",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0.2,
+                "legal": 0.25
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0.4,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 1,
+                "legal": 1.25
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 1.6,
+                "legal": 2.0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 2,
+                "legal": 2.5
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 3.6667,
+                "legal": 4.1667
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 5.3333,
+                "legal": 5.8333
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 7,
+                "legal": 7.5
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 8.6667,
+                "legal": 9.1667
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 12,
+                "legal": 12.5
+              }
+            ]
+          },
+          {
+            "motifs": [
+              "inaptitude_pro"
+            ],
+            "formule": "Vétérinaires (art. 51) : 1/5 de mois par année = 2 mois",
+            "anciennete_min_mois": 12,
+            "comparaison_legal": "moins_favorable",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0.2,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0.4,
+                "legal": 1.0
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 1,
+                "legal": 2.5
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 1.6,
+                "legal": 4.0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 2,
+                "legal": 5.0
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 3.6667,
+                "legal": 8.3333
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 5.3333,
+                "legal": 11.6667
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 7,
+                "legal": 15.0
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 8.6667,
+                "legal": 18.3333
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 12,
+                "legal": 25.0
+              }
+            ]
+          },
+          {
+            "motifs": [
+              "mise_retraite"
+            ],
+            "formule": "Vétérinaires (art. 52) : 1/5 de mois par année = 2 mois",
+            "anciennete_min_mois": 12,
+            "comparaison_legal": "moins_favorable",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0.2,
+                "legal": 0.25
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0.4,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 1,
+                "legal": 1.25
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 1.6,
+                "legal": 2.0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 2,
+                "legal": 2.5
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 3.6667,
+                "legal": 4.1667
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 5.3333,
+                "legal": 5.8333
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 7,
+                "legal": 7.5
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 8.6667,
+                "legal": 9.1667
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 12,
+                "legal": 12.5
+              }
+            ]
+          },
+          {
+            "motifs": [
+              "depart_retraite"
+            ],
+            "formule": "Vétérinaires (art. 53 : barème légal) : renvoi au barème légal (D1237-1) = 0,5 mois.",
+            "renvoi_legal": true,
+            "anciennete_min_mois": 120,
+            "comparaison_legal": "egal",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 0,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 0,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 0.5,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 1,
+                "legal": 1
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 1.5,
+                "legal": 1.5
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 1.5,
+                "legal": 1.5
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 2,
+                "legal": 2
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 2,
+                "legal": 2
+              }
+            ]
+          }
+        ],
+        "notes": [
+          "Relu sur Légifrance (art. 51 à 53). Licenciement (art. 51) et mise à la retraite (art. 52, à partir de 70 ans sans accord du salarié) : dès 1 an, 1/5 de mois par année + 2/15 par année au-delà de 10 ans : inférieur au légal, qui l'emporte. Salaire le plus favorable des 12 ou 3 derniers mois.",
+          "Départ volontaire (art. 53) : dès 10 ans, 1/2 mois (10 à 15 ans), 1 (15 à 20), 1,5 (20 à 30), 2 (30 ans et plus) = barème légal.",
+          "Inaptitude d'origine professionnelle : l'indemnité conventionnelle est doublée (lecture de l'outil de calcul d'indemnités)."
+        ]
+      },
+      "notes": [
+        "Reprise automatique de l'outil de calcul d'indemnités V4.10 (moteur contrôlé contre le simulateur du Code du travail numérique). Barème en mois de salaire de référence, calculé pour un salarié de 45 ans (et 58 ans si l'âge change le montant)."
+      ]
+    },
+    {
+      "id": "taux.prevoyance.2026",
+      "theme": "taux",
+      "effet": {
+        "debut": "2026-04-02",
+        "fin": null,
+        "condition": "Annexe IV, art. 13 (avenant n° 90 du 15 octobre 2025), étendu en avril 2026"
+      },
+      "statut": "brouillon",
+      "source": [
+        {
+          "texte": "KALITEXT000048953979",
+          "article": "KALIARTI000053583674",
+          "num": "13",
+          "titre_texte": "Annexe IV, avenant n° 85 du 19 octobre 2023 relatif à la convergence des régimes de prévoyance",
+          "extension": "2026-04-02"
+        }
+      ],
+      "parametres": {
+        "type": "prevoyance",
+        "lignes": [
+          {
+            "libelle": "Prévoyance (décès, rentes, mensualisation, incapacité, invalidité)",
+            "assiette": "Tranche A",
+            "taux": 2.17,
+            "taux_employeur": 1.65,
+            "taux_salarie": 0.52,
+            "unite": "pourcent"
+          },
+          {
+            "libelle": "Prévoyance (décès, rentes, mensualisation, incapacité, invalidité)",
+            "assiette": "Tranche B",
+            "taux": 3.67,
+            "taux_employeur": 1.97,
+            "taux_salarie": 1.7,
+            "unite": "pourcent"
+          }
+        ]
+      },
+      "notes": [
+        "Dont mensualisation (maintien de salaire) 0,83 % TA et 1,97 % TB, à la charge de l'employeur."
+      ]
+    },
+    {
+      "id": "taux.sante.2025",
+      "theme": "taux",
+      "effet": {
+        "debut": "2025-12-26",
+        "fin": null,
+        "condition": "Avenant n° 5 du 26 novembre 2024, étendu en décembre 2025",
+        "debut_estime": true
+      },
+      "statut": "brouillon",
+      "source": [
+        {
+          "texte": "KALITEXT000052437509",
+          "article": "KALIARTI000052437513",
+          "num": "1er",
+          "titre_texte": "Avenant n° 5 du 26 novembre 2024 aux accords du 14 octobre 2015 relatifs à l'instauration d'une couverture santé complémentaire",
+          "extension": "2025-12-26"
+        }
+      ],
+      "parametres": {
+        "type": "sante",
+        "lignes": [
+          {
+            "libelle": "Frais de santé",
+            "salaries": "Régime général",
+            "assiette": "PMSS",
+            "taux": 1.31,
+            "unite": "pourcent_pmss",
+            "repartition": "50 % employeur, 50 % salarié"
+          },
+          {
+            "libelle": "Frais de santé",
+            "salaries": "Alsace-Moselle",
+            "assiette": "PMSS",
+            "taux": 0.71,
+            "unite": "pourcent_pmss",
+            "repartition": "50 % employeur, 50 % salarié"
+          }
+        ]
+      }
+    }
+  ],
+  "sans_disposition": {
+    "primes": "Pas de 13e mois ni de prime conventionnelle."
+  }
+}
