@@ -1211,6 +1211,83 @@
       ]
     },
     {
+      "id": "taux.prevoyance.2015",
+      "theme": "taux",
+      "effet": {
+        "debut": "2015-07-04",
+        "fin": null,
+        "condition": "Accord du 22 mars 2004, annexe II, art. 2 et 3, modifiés par l'avenant n° 49 du 24 septembre 2014 (étendu en juillet 2015)"
+      },
+      "statut": "brouillon",
+      "source": [
+        {
+          "texte": "KALITEXT000030236596",
+          "article": "KALIARTI000030236609",
+          "num": "7",
+          "titre_texte": "Avenant n° 49 du 24 septembre 2014 à l'accord du 22 mars 2004 relatif au régime de prévoyance",
+          "extension": "2015-07-03"
+        },
+        {
+          "texte": "KALITEXT000030236596",
+          "article": "KALIARTI000030236610",
+          "num": "8",
+          "titre_texte": "Avenant n° 49 du 24 septembre 2014 à l'accord du 22 mars 2004 relatif au régime de prévoyance",
+          "extension": "2015-07-03"
+        }
+      ],
+      "parametres": {
+        "type": "prevoyance",
+        "lignes": [
+          {
+            "libelle": "Prévoyance (Humanis + OCIRP)",
+            "salaries": "Non-cadres",
+            "assiette": "Tranche A",
+            "taux": 1.68,
+            "taux_employeur": 1.176,
+            "taux_salarie": 0.504,
+            "unite": "pourcent"
+          },
+          {
+            "libelle": "Prévoyance (Humanis + OCIRP)",
+            "salaries": "Non-cadres",
+            "assiette": "Tranches B et C",
+            "taux": 2.49,
+            "taux_employeur": 1.743,
+            "taux_salarie": 0.747,
+            "unite": "pourcent"
+          },
+          {
+            "libelle": "Prévoyance (Humanis + OCIRP)",
+            "salaries": "Cadres",
+            "assiette": "Tranche A",
+            "taux": 1.68,
+            "taux_employeur": 1.68,
+            "unite": "pourcent"
+          },
+          {
+            "libelle": "Prévoyance (Humanis + OCIRP)",
+            "salaries": "Cadres",
+            "assiette": "Tranches B et C",
+            "taux": 2.49,
+            "taux_salarie": 2.49,
+            "unite": "pourcent"
+          },
+          {
+            "libelle": "Garantie dépendance (OCIRP)",
+            "assiette": "PMSS",
+            "taux": 0.3,
+            "taux_employeur": 0.15,
+            "taux_salarie": 0.15,
+            "unite": "pourcent_pmss"
+          }
+        ]
+      },
+      "notes": [
+        "Non-cadres : la cotisation incapacité temporaire (0,32 % TA, 0,74 % TB/C) est à la charge du salarié.",
+        "Avenant n° 90 du 5 juin 2024 : revalorisation des prestations seulement, sans nouveau taux."
+      ]
+    },
+    {
       "id": "taux.formation.2020",
       "theme": "taux",
       "effet": {

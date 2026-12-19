@@ -578,7 +578,7 @@
         "debut": "2014-01-01",
         "condition": "Convention du 28 août 1998 étendue par arrêté du 20 décembre 1999 (JO du 29 décembre 1999)."
       },
-      "statut": "brouillon",
+      "statut": "relu",
       "verifie_le": "2026-12-19",
       "source": [
         {
@@ -632,7 +632,7 @@
         ]
       },
       "notes": [
-        "Tableau de 3 à 5 ans peu lisible dans KALI (« du 1er au 30e jour, du 31e au 183e jour : 90, 85 ») : lu comme 90 % puis 85 %, à confirmer."
+        "De 3 à 5 ans : 90 % du 1er au 30e jour, 85 % du 31e au 183e jour (tableau vérifié sur Légifrance le 19/12/2026 ; la cellule « 90 » de la 2e ligne est une coquille du texte)."
       ]
     },
     {
@@ -1481,6 +1481,47 @@
       },
       "notes": [
         "Reprise automatique de l'outil de calcul d'indemnités V4.10 (moteur contrôlé contre le simulateur du Code du travail numérique). Barème en mois de salaire de référence, calculé pour un salarié de 45 ans (et 58 ans si l'âge change le montant)."
+      ]
+    },
+    {
+      "id": "taux.prevoyance.2011",
+      "theme": "taux",
+      "effet": {
+        "debut": "2011-04-01",
+        "fin": null,
+        "condition": "Accords du 24 juillet 2009 (décès, invalidité) et du 14 mai 2010 (incapacité), art. 5",
+        "debut_estime": true
+      },
+      "statut": "brouillon",
+      "source": [
+        {
+          "texte": "KALITEXT000021372476",
+          "article": "KALIARTI000021372489",
+          "num": "4",
+          "titre_texte": "Accord du 24 juillet 2009 relatif à la prévoyance complémentaire",
+          "extension": "2010-03-18"
+        },
+        {
+          "texte": "KALITEXT000023157875",
+          "article": "KALIARTI000023157893",
+          "num": "5",
+          "titre_texte": "Accord du 14 mai 2010 relatif à la prévoyance",
+          "extension": "2011-03-30"
+        }
+      ],
+      "parametres": {
+        "type": "prevoyance",
+        "lignes": [
+          {
+            "libelle": "Prévoyance : répartition de la cotisation",
+            "taux_employeur": 50,
+            "taux_salarie": 50,
+            "repartition": "50 % employeur, 50 % salarié"
+          }
+        ]
+      },
+      "notes": [
+        "Taux fixés par le contrat d'assurance, pas par les accords (vérifié le 19/12/2026)."
       ]
     }
   ],
