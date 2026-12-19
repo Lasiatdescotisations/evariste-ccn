@@ -105,6 +105,10 @@ ul.syn li.m-warn{list-style:none;margin-left:-1.1rem;padding:4px 10px;border-lef
 .calc{margin:12px 0 0;font-size:15px}.calc td:first-child{width:12em;color:var(--mut)}
 .cit{font-size:14px;color:var(--mut)}.cit q{font-style:italic}
 .favb{min-height:40px;padding:4px 14px;font-size:15px;margin:0}
+.kpr{display:none;margin-left:auto;text-align:right;font:600 15px/1.25 var(--fh);color:var(--hd-ink);max-width:40ch}.kpr small{display:block;font:500 12px var(--fn);color:var(--hd-mut);letter-spacing:.04em}
+#kpiw.fixe{position:fixed;top:0;left:0;right:0;z-index:50;margin:0;padding:8px max(5vw,16px);background:var(--hd);color:var(--hd-ink);box-shadow:0 2px 10px rgba(0,0,0,.18);border-bottom:1px solid var(--hd-line,var(--line));gap:8px 28px}
+#kpiw.fixe .kpr{display:block}#kpiw.fixe .kpi{gap:4px 22px}#kpiw.fixe .kpi b{font-size:20px}#kpiw.fixe .favb{min-height:36px;padding-block:4px}
+@media(max-width:600px){#kpiw.fixe{padding:6px 12px;gap:4px 14px}#kpiw.fixe .kpi{gap:2px 14px}#kpiw.fixe .kpi b{font-size:16px}#kpiw.fixe .kpi span{font-size:11px}#kpiw.fixe .favb{display:none}#kpiw.fixe .kpr{flex:1 0 100%;text-align:left;margin:0;font-size:13px}}
 .kpiw{display:flex;flex-wrap:wrap;align-items:center;gap:12px 40px;margin-top:20px}.kpiw .kpi{margin-top:0}
 .c3f.dz,.c3h.dz{outline:3px dashed var(--acc);outline-offset:4px}.c3f.dz{background:var(--bg)}.c3r[draggable=true]{cursor:grab}.c3r.dg,.cb.g.dg{opacity:.45}
 .c3dn{margin:2px 8px 0;font-size:13px;color:var(--mut)}
@@ -182,7 +186,9 @@ ul.syn li.m-warn{list-style:none;margin-left:-1.1rem;padding:4px 10px;border-lef
 .c3r>span:last-child{display:flex;flex-direction:column;gap:1px}.c3r small{font:500 13px var(--fn);color:var(--mut)}.c3r b{font:700 17px/1.15 var(--fh)}.c3r i{font-style:normal;font-size:13px;color:var(--mut)}
 .c3h{flex:1 1 460px;display:flex;flex-direction:column;gap:8px}
 .c3hd{display:flex;justify-content:space-between;align-items:center;gap:12px}.c3hd div{display:flex;gap:8px}.c3hd button{min-width:44px;padding:0 12px;border-color:var(--hd-line)}
-.c3d.rp{flex-direction:column;flex-wrap:nowrap}.c3d.rp .c3h{flex:none}.c3d.rp .c3k{max-width:520px}
+.c3d.rp{flex-direction:row;flex-wrap:nowrap;align-items:stretch}.c3d.rp .c3fw{order:0;flex:1 1 auto!important;min-width:0}.c3d.rp .c3h{order:1;flex:0 0 250px;justify-content:flex-start;border:1px solid var(--hd-line,var(--line));border-radius:min(var(--rad),14px);padding:14px 16px}.c3d.rp .c3hd{flex-direction:column;align-items:stretch;gap:2px;height:100%}.c3pv{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;border:0;background:none;color:var(--hd-mut);font:500 14px var(--f);cursor:pointer;min-height:120px;padding:8px}.c3pv:hover{color:var(--hd-ink)}.c3pk{position:relative;width:150px;height:80px;perspective:600px}.c3pk>span{position:absolute;left:calc(var(--k)*24px);top:0;transform:rotateY(-28deg);transition:transform .3s}.c3pv:hover .c3pk>span{transform:rotateY(-12deg) translateY(-4px)}.c3pk .cb.p{display:block;position:relative;margin:0;width:50px;height:68px}
+.c3d:not(.rp) .c3pv{display:none}.c3d.rp .c3hd h2{font-size:18px}.c3d.rp .c3k .c3r{padding-left:10px;gap:12px}
+@media(max-width:760px){.c3d.rp{flex-direction:column}.c3d.rp .c3h{order:-1;flex:none}}
 .c3fw{flex:none!important;max-height:none!important;overflow:visible!important;padding:14px 16px}.c3fh{display:flex;justify-content:space-between;align-items:center;gap:12px}.c3fh div{display:flex;gap:8px}.c3fh button{min-width:44px;padding:0 12px}
 .c3fs{position:relative;height:340px;perspective:1400px;overflow:hidden;touch-action:pan-y}.c3fr{position:absolute;left:50%;top:36%;width:0;height:0;transform-style:preserve-3d;transition:transform .6s cubic-bezier(.2,.7,.2,1)}
 .c3fr .cb.g{animation:none;--w:112px;--h:150px;--d:28px;--fz:21px}@media(max-width:600px){.c3fr .cb.g{--w:80px;--h:108px;--d:22px;--fz:16px}}.c3d .c3fs .sxv{position:absolute;left:0;right:0;bottom:10px;margin:0 auto;width:max-content;transform:none;z-index:5}
@@ -256,7 +262,7 @@ ul.syn li.m-warn{list-style:none;margin-left:-1.1rem;padding:4px 10px;border-lef
 <div class="ccns" id="ccns" role="group" aria-label="Convention"></div>
 <div class="c3d" id="c3d" hidden></div>
 <label id="adhl" class="adh" hidden><input type="checkbox" id="adh"> Entreprise adhérente à une organisation signataire des textes non étendus</label>
-<div class="kpiw"><div class="kpi" id="kpi"></div><button id="favb" class="favb" type="button" aria-pressed="false" hidden>☆ Ajouter à mes favoris</button></div>
+<div id="kpis" aria-hidden="true"></div><div class="kpiw" id="kpiw"><div class="kpi" id="kpi"></div><button id="favb" class="favb" type="button" aria-pressed="false" hidden>☆ Ajouter à mes favoris</button><span class="kpr" id="kpr"></span></div>
 </header>
 <main id="contenu" tabindex="-1">
 <h2 id="rtit" class="sr">Règles</h2>
@@ -446,6 +452,7 @@ const n2=v=>v.toLocaleString("fr-FR",{minimumFractionDigits:2,maximumFractionDig
 function drawCT(){
  const sp=smicAu(today),S=CT.sections,sec=S.find(x=>x.id===cts)||S[0];
  document.getElementById("sous").textContent="Règles légales et barèmes en vigueur, sourcés (Code du travail, Sécurité sociale, URSSAF).";
+ document.getElementById("kpr").innerHTML="<small>Règles légales</small>Code du travail";
  document.getElementById("kpi").innerHTML=(sp?[[n2(sp.horaire)+" €","SMIC horaire depuis le "+fd(sp.debut)],[n2(smicM(sp.horaire))+" €","SMIC mensuel (35 h)"]]:[]).concat([[S.reduce((a,x)=>a+x.items.length,0),"règles"],[fd(CT.verifie_le),"vérifiées le"]]).map(([n,l])=>`<div><b>${e(n)}</b><span>${e(l)}</span></div>`).join("");
  if(rubct==="fichier")fichier(S.map(x=>[x.id,x.titre,x.items.length,"règle"]),"s",sec.id,"ct");else{rubA=null;
  document.getElementById("themes").innerHTML=S.map(x=>`<button aria-pressed="${x.id===sec.id}" data-s="${e(x.id)}">${e(x.titre)}</button>`).join("")}
@@ -491,7 +498,7 @@ function draw3d(L){
  const neuf=key!==k3;k3=key;
  if(neuf){const secs=FAM.filter(f=>ol.some(c=>secOf(c)===f[0]));
   box.innerHTML=(o3?`<div class="c3f"><h2${TACT?"":` title="Glissez un carnet ici pour l'ajouter, ou un favori vers l'hélice pour le retirer"`}>Mes favoris<span>${fa==="d"?fl.length:fl.reduce((n,c)=>n+favS(c.idcc)+favA(c.idcc),0)}</span></h2>${fl.length?favRows(fl):`<div class="c3e">${q.trim()?"Aucun favori ne correspond à la recherche.":TACT?"Aucun favori pour l'instant : choisissez une convention puis touchez « ☆ Favori ».":"Aucun favori pour l'instant : glissez ici un carnet de l'hélice, ou choisissez une convention puis « Ajouter à mes favoris »."}</div>`}</div>`:"")+`
-<div class="c3h"><div class="c3hd"><h2><button type="button" class="c3tg" data-tg3="1" aria-expanded="${o3}" title="${o3?"Replier":"Déplier"} les autres conventions">${o3?"▾":"▸"} Autres conventions<span>${n}</span></button></h2>${o3?`<div><label class="lstri">Trier par <select id="tri3">${[["secteur","secteur"],["nom","nom"],["idcc","n° IDCC"]].map(([k,t])=>`<option value="${k}"${k===tri3?" selected":""}>${t}</option>`).join("")}</select></label><button type="button" data-m="-1" aria-label="Convention précédente">↑</button><button type="button" data-m="1" aria-label="Convention suivante">↓</button></div>`:`<span class="c3rp">Repliée</span>`}</div>${o3?"":(cc?`<div class="c3k"><button class="c3r" data-c="${e(cc.idcc)}">${cbP(cc)}<span><small>IDCC ${e(cc.idcc)}</small><b>${e(cc.titre_court||cc.titre)}</b><i>${e(famOf(cc))}</i></span></button></div>`:"")+"</div>"+fring(fl)}${!o3?"":`<div class="c3s nt">${n?`<div class="c3x">${ol.map(c=>`<button class="cb g s-${secOf(c)}" draggable="${DG}" data-c="${e(c.idcc)}" aria-label="IDCC ${e(c.idcc)} · ${e(c.titre_court||c.titre)}" title="${e(c.titre)}">${carnet(c)}</button>`).join("")}</div>`:`<div class="c3e">Aucune autre convention ne correspond à la recherche.</div>`}</div>
+<div class="c3h"><div class="c3hd"><h2><button type="button" class="c3tg" data-tg3="1" aria-expanded="${o3}" title="${o3?"Replier":"Déplier"} les autres conventions">${o3?"▾":"▸"} Autres conventions<span>${n}</span></button></h2>${o3?`<div><label class="lstri">Trier par <select id="tri3">${[["secteur","secteur"],["nom","nom"],["idcc","n° IDCC"]].map(([k,t])=>`<option value="${k}"${k===tri3?" selected":""}>${t}</option>`).join("")}</select></label><button type="button" data-m="-1" aria-label="Convention précédente">↑</button><button type="button" data-m="1" aria-label="Convention suivante">↓</button></div>`:`<button type="button" class="c3pv" data-tg3="1" aria-label="Afficher l'hélice des autres conventions"><span class="c3pk" aria-hidden="true">${ol.filter((c,i,A)=>A.findIndex(x=>secOf(x)===secOf(c))===i).slice(0,5).map((c,i)=>`<span style="--k:${i}">${cbP(c)}</span>`).join("")}</span><span>Afficher l'hélice ›</span></button>`}</div>${o3?"":(cc?`<div class="c3k"><button class="c3r" data-c="${e(cc.idcc)}">${cbP(cc)}<span><small>IDCC ${e(cc.idcc)}</small><b>${e(cc.titre_court||cc.titre)}</b><i>${e(famOf(cc))}</i></span></button></div>`:"")+"</div>"+fring(fl)}${!o3?"":`<div class="c3s nt">${n?`<div class="c3x">${ol.map(c=>`<button class="cb g s-${secOf(c)}" draggable="${DG}" data-c="${e(c.idcc)}" aria-label="IDCC ${e(c.idcc)} · ${e(c.titre_court||c.titre)}" title="${e(c.titre)}">${carnet(c)}</button>`).join("")}</div>`:`<div class="c3e">Aucune autre convention ne correspond à la recherche.</div>`}</div>
 ${n>1?`<input type="range" id="c3t" min="0" max="${n-1}" step="1" aria-label="Faire tourner l'hélice des conventions">`:""}
 <div class="c3go"><button type="button" class="c3v" data-voir="1">Voir les règles ↓</button><button type="button" class="c3fv" data-fav3="1" aria-pressed="false">☆ Favori</button></div>
 <label class="c3sel"${tri3==="secteur"?"":" hidden"}>Aller au secteur <select id="sec3"><option value="">Choisir…</option>${secs.map(f=>`<option value="${f[0]}">${e(f[1])}</option>`).join("")}</select></label>
@@ -535,6 +542,7 @@ function draw(){
  if(menu!=="3d"&&hasA){const pb=[...document.querySelectorAll(`#ccns button[data-c="${CSS.escape(cur)}"]`)].filter(x=>!x.closest("[hidden]")).pop();if(pb)(pb.closest(".tal")||pb).insertAdjacentHTML("afterend",adhCtl())}document.getElementById("adh").checked=adh;
  const st=s=>c.regles.filter(r=>r.statut===s).length;
  document.getElementById("sous").textContent=c.titre;
+ document.getElementById("kpr").innerHTML=`<small>IDCC ${e(c.idcc)}${hasAdh(c)?(adh?" · version adhérente":" · version standard"):""}</small>${e(c.titre_court||c.titre)}`;
  document.getElementById("kpi").innerHTML=[[c.regles.length,"règles"],[c.regles.filter(enCours).length,"en vigueur aujourd'hui"],[st("relu"),"relues"],[st("valide"),"validées"]].map(([n,l])=>`<div><b>${n}</b><span>${l}</span></div>`).join("");
  const NT=nonTraites(c),THc=TH.filter(([k])=>k==="synthese"||c.regles.some(r=>r.theme===k));if(NT.length)THc.push(["non_traite",`Non prévu par la convention<small>${NT.length}</small>`]);if(!THc.some(([k])=>k===th))th="synthese";
  if(rub==="fichier")fichier(THc.map(([k,l])=>k==="non_traite"?[k,"Non prévu par la convention",NT.length,"sujet"]:[k,l,k==="synthese"?0:c.regles.filter(r=>r.theme===k).length,"règle"]));else{rubA=null;
@@ -633,6 +641,9 @@ T.addEventListener("keydown",ev=>{if(T.classList.contains("fich")||ev.target.par
  if(ev.key==="ArrowRight"||ev.key==="ArrowDown")i=(i+1)%bs.length;else if(ev.key==="ArrowLeft"||ev.key==="ArrowUp")i=(i-1+bs.length)%bs.length;else if(ev.key==="Home")i=0;else if(ev.key==="End")i=bs.length-1;else return;
  ev.preventDefault();for(const b of bs)b.tabIndex=-1;bs[i].tabIndex=0;bs[i].focus()});
 document.querySelector(".evit").addEventListener("click",ev=>{ev.preventDefault();const m=document.getElementById("contenu");m.focus({preventScroll:true});m.scrollIntoView({block:"start"})})}
+{const K=document.getElementById("kpiw"),S=document.getElementById("kpis");let on=false;
+ const upd=()=>{const vis=!K.hidden&&K.querySelector("#kpi").childElementCount>0;const st=vis&&S.getBoundingClientRect().top<0;if(st===on)return;on=st;if(st){S.style.height=K.offsetHeight+"px";K.classList.add("fixe")}else{K.classList.remove("fixe");S.style.height=""}};
+ addEventListener("scroll",upd,{passive:true});addEventListener("resize",()=>{on=!on;upd()})}
 draw();
 }
 </script>
