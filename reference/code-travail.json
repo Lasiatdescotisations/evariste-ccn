@@ -336,14 +336,36 @@
       "titre": "Congés payés",
       "items": [
         {
-          "groupe": "Acquisition et report",
+          "groupe": "Acquisition",
           "libelle": "Acquisition",
           "valeur": "2,5 jours ouvrables par mois de travail effectif, 30 jours maximum",
           "source": "C. trav., art. L. 3141-3",
           "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000033020826"
         },
         {
-          "groupe": "Acquisition et report",
+          "groupe": "Acquisition",
+          "libelle": "Équivalence d’un mois de travail",
+          "valeur": "4 semaines ou 24 jours de travail valent un mois de travail effectif",
+          "source": "C. trav., art. L. 3141-4",
+          "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000033020822"
+        },
+        {
+          "groupe": "Acquisition",
+          "libelle": "Arrondi",
+          "valeur": "Un nombre de jours non entier est arrondi au nombre entier immédiatement supérieur",
+          "source": "C. trav., art. L. 3141-7",
+          "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000033020801"
+        },
+        {
+          "groupe": "Acquisition",
+          "libelle": "Périodes assimilées à du travail effectif",
+          "valeur": "Congés payés ; congés de maternité, de paternité et d’accueil de l’enfant, d’adoption ; contreparties obligatoires en repos ; jours de repos d’un accord d’aménagement du temps de travail ; accident du travail et maladie professionnelle ; arrêt maladie ou accident non professionnel (2 jours par mois, voir ci-dessous) ; rappel sous les drapeaux ; mandat électif local dans certaines limites",
+          "source": "C. trav., art. L. 3141-5",
+          "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000053153300",
+          "depuis": "2025-12-24"
+        },
+        {
+          "groupe": "Acquisition",
           "libelle": "Maladie non professionnelle",
           "valeur": "2 jours ouvrables par mois d’arrêt, 24 jours maximum par période de référence",
           "source": "C. trav., art. L. 3141-5-1",
@@ -351,11 +373,70 @@
           "depuis": "2024-04-24"
         },
         {
-          "groupe": "Acquisition et report",
+          "groupe": "Parentalité",
+          "libelle": "Congés supplémentaires pour enfant à charge",
+          "valeur": "2 jours ouvrables par enfant à charge (moins de 15 ans au 30 avril, ou en situation de handicap sans condition d’âge, vivant au foyer) ; salariés de moins de 21 ans au 30 avril de l’année précédente : sans plafond (1 jour si le congé légal ne dépasse pas 6 jours) ; à partir de 21 ans : dans la limite de 30 jours au total avec le congé annuel",
+          "source": "C. trav., art. L. 3141-8",
+          "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000033020798"
+        },
+        {
+          "groupe": "Parentalité",
+          "libelle": "Maternité, paternité, adoption",
+          "valeur": "Périodes assimilées à du travail effectif : elles ouvrent droit aux congés payés comme une période travaillée",
+          "source": "C. trav., art. L. 3141-5, 2°",
+          "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000053153300"
+        },
+        {
+          "groupe": "Parentalité",
+          "libelle": "Retour de congé de maternité ou d’adoption",
+          "valeur": "La salariée ou le salarié a droit à son congé payé annuel même si la période de prise fixée pour le personnel est passée",
+          "source": "C. trav., art. L. 3141-2",
+          "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000033020833"
+        },
+        {
+          "groupe": "Parentalité",
+          "libelle": "Congé parental d’éducation",
+          "valeur": "N’ouvre pas droit à congés payés (absent de la liste des périodes assimilées) ; les avantages acquis avant le congé, dont les congés payés, sont conservés ; ancienneté prise en compte pour moitié à temps plein, en totalité à temps partiel",
+          "source": "C. trav., art. L. 3141-5, L. 1225-54",
+          "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000047293349"
+        },
+        {
+          "groupe": "Parentalité",
+          "libelle": "Situation de famille et dates de départ",
+          "valeur": "À défaut d’accord, l’ordre des départs tient compte de la situation de famille (congés du conjoint ou partenaire, enfant ou adulte handicapé, personne âgée en perte d’autonomie au foyer) ; les conjoints et partenaires de PACS de la même entreprise ont droit à un congé simultané",
+          "source": "C. trav., art. L. 3141-16, L. 3141-14",
+          "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000033020769"
+        },
+        {
+          "groupe": "Report",
           "libelle": "Report",
           "valeur": "15 mois si la maladie empêche la prise des congés acquis",
           "source": "C. trav., art. L. 3141-19-1",
           "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000049459071",
+          "depuis": "2024-04-24"
+        },
+        {
+          "groupe": "Report",
+          "libelle": "Information après un arrêt",
+          "valeur": "Dans le mois qui suit la reprise après maladie ou accident, l’employeur informe le salarié du nombre de jours de congé dont il dispose et de la date limite pour les prendre (par exemple sur le bulletin de paie) ; le report de 15 mois court à partir de cette information",
+          "source": "C. trav., art. L. 3141-19-3, L. 3141-19-1",
+          "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000049459075",
+          "depuis": "2024-04-24"
+        },
+        {
+          "groupe": "Report",
+          "libelle": "Arrêt d’au moins un an",
+          "valeur": "Les congés acquis pendant l’arrêt : report de 15 mois à compter de la fin de la période de référence si le contrat est suspendu depuis au moins un an à cette date ; le report est suspendu jusqu’à l’information du salarié à la reprise",
+          "source": "C. trav., art. L. 3141-19-2",
+          "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000049459073",
+          "depuis": "2024-04-24"
+        },
+        {
+          "groupe": "Report",
+          "libelle": "Report plus long par accord",
+          "valeur": "Un accord d’entreprise ou, à défaut, de branche peut prévoir une période de report supérieure à 15 mois",
+          "source": "C. trav., art. L. 3141-21-1",
+          "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000049459091",
           "depuis": "2024-04-24"
         },
         {
@@ -367,15 +448,43 @@
         },
         {
           "groupe": "Prise des congés",
+          "libelle": "Prise dès l’embauche",
+          "valeur": "Les congés peuvent être pris dès l’embauche, dans le respect de la période de prise, de l’ordre des départs et des règles de fractionnement",
+          "source": "C. trav., art. L. 3141-12",
+          "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000033020775"
+        },
+        {
+          "groupe": "Fractionnement",
           "libelle": "Congé principal",
           "valeur": "24 jours ouvrables au plus en une seule fois ; continu s’il ne dépasse pas 12 jours ; s’il est fractionné, une fraction d’au moins 12 jours continus",
           "source": "C. trav., art. L. 3141-17 à L. 3141-19",
           "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000033020751"
         },
         {
-          "groupe": "Prise des congés",
+          "groupe": "Fractionnement",
+          "libelle": "Accord du salarié",
+          "valeur": "Le fractionnement du congé principal au-delà de 12 jours requiert l’accord du salarié, sauf pendant la fermeture de l’établissement",
+          "source": "C. trav., art. L. 3141-19",
+          "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000033020751"
+        },
+        {
+          "groupe": "Fractionnement",
+          "libelle": "Règles fixées par accord",
+          "valeur": "Un accord d’entreprise ou, à défaut, de branche fixe la période d’attribution de la fraction continue d’au moins 12 jours et les règles de fractionnement au-delà ; il peut déroger aux jours supplémentaires",
+          "source": "C. trav., art. L. 3141-20, L. 3141-21",
+          "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000033020724"
+        },
+        {
+          "groupe": "Fractionnement",
           "libelle": "Jours de fractionnement à défaut d’accord",
           "valeur": "2 jours ouvrables de plus si au moins 6 jours du congé principal sont pris hors de la période du 1er mai au 31 octobre ; 1 jour pour 3 à 5 jours (la 5e semaine ne compte pas) ; le salarié peut y renoncer individuellement",
+          "source": "C. trav., art. L. 3141-23",
+          "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000033020705"
+        },
+        {
+          "groupe": "Fractionnement",
+          "libelle": "Exemple de calcul",
+          "valeur": "Congé principal de 24 jours dont 18 pris l’été et 6 en hiver : 2 jours supplémentaires ; 4 jours pris hors période : 1 jour ; la 5e semaine prise en hiver n’ouvre pas de jour supplémentaire",
           "source": "C. trav., art. L. 3141-23",
           "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000033020705"
         },

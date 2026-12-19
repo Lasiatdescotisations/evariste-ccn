@@ -362,14 +362,17 @@ const RCT=new Set(["code","travail","legal","legale","legaux","loi"]);
 const kwOk=(t,k)=>t===k||(t.length>=4&&k.startsWith(t))||(k.length>=5&&t.startsWith(k))||(t.length>=5&&k.length>=5&&lev(t,k)<=1);
 const CTK={transport:["navigo","velo","trottinette","covoiturage","carburant","essence","fmd","pass","abonnement"],epargne:["epargne","salariale","abondement","perco","pereco","percol","pee","pei","per","ppv","prime","partage","valeur","interessement","participation"],avantages:["ancv","ticket","tickets","tr","cheque","cheques","vacances","restaurant","titre","titres","logement","nature"],cdd:["cdd","determinee","precarite","carence","renouvellement","usage","saisonnier"],interim:["interim","interimaire","temporaire","ett","mission","ifm"],paie:["saisie","saisies","acompte","bulletin","prescription","mensualisation","pension","alimentaire"],naissance:["naissance","maternite","paternite","adoption"],jeunes:["apprenti","apprentis","apprentissage","alternance","alternant","stage","stagiaire","stagiaires","professionnalisation","gratification"],rgdu:["rgdu","fillon","reduction","generale","allegement","allegements"],seuils:["seuil","seuils","effectif","effectifs"],frais:["frais","repas","deplacement","deplacements","kilometrique","kilometriques","grand","urssaf","bareme"],rupture:["licenciement","rupture","conventionnelle","retraite","demission","solde","certificat"],smic:["smic","pmss","pass","plafond"]};
 const CTX=(CT?.sections||[]).flatMap(s=>s.items.map(it=>({s,it,k:[...new Set(nrm([s.titre,it.groupe,it.libelle,...(CTK[s.id]||[])].join(" ")).split(" ").filter(Boolean))],v:[...new Set(nrm(it.valeur).split(" ").filter(w=>w.length>=4))]})));
-function rechCT(toks,wantCT){const T=toks.filter(t=>!RSTOP.has(t)&&!RCT.has(t));if(!T.length)return [];const best={};
- for(const x of CTX){let sc=0,ok=true;for(const t of T){if(x.k.some(k=>kwOk(t,k)))sc+=2;else if(t.length>=4&&x.v.some(k=>kwOk(t,k)))sc+=1;else{ok=false;break}}
-  const sp=nrm(x.it.libelle+" "+(x.it.groupe||"")).split(" ");if(ok)sc+=T.filter(t=>sp.some(k=>kwOk(t,k))).length;
+const kwX=(t,k)=>t===k||(t.length>=4&&k.startsWith(t))||(k.length>=5&&t.startsWith(k)),CPM=new Map();
+const convPre=t=>{if(!CPM.has(t))CPM.set(t,t.length>=3&&IX.some(ix=>ix.mots.some(m=>m.length>t.length&&m.startsWith(t))));return CPM.get(t)};
+const kwF=(t,k)=>kwX(t,k)||(!convPre(t)&&kwOk(t,k));
+function rechCT(toks,wantCT){const T=toks.filter(t=>t.length>=2&&!RSTOP.has(t)&&!RCT.has(t));if(!T.length||T.join("").length<3)return [];const best={};
+ for(const x of CTX){let sc=0,ok=true;for(const t of T){if(x.k.some(k=>kwF(t,k)))sc+=2;else if(t.length>=4&&x.v.some(k=>kwF(t,k)))sc+=1;else{ok=false;break}}
+  const sp=nrm(x.it.libelle+" "+(x.it.groupe||"")).split(" ");if(ok)sc+=T.filter(t=>sp.some(k=>kwF(t,k))).length;
   if(ok&&(!best[x.s.id]||sc>best[x.s.id].sc))best[x.s.id]={x,sc}}
  return Object.values(best).sort((a,b)=>b.sc-a.sc).slice(0,4).map(({x,sc})=>({ct:x.s.id,f:nrm(x.it.valeur).slice(0,40),lab:(x.it.groupe?x.it.groupe+" › ":"")+x.it.libelle,w:sc*3+(wantCT?30:0),n:sc,ctx:1}))}
 function rech(v){const toks=nrm(v).split(" ").filter(Boolean),out=[];if(!toks.length)return {conv:"",S:out};
  const wantCT=toks.some(t=>RCT.has(t));let best=0;const ctS=rechCT(toks,wantCT);
- const hits=RI.map((ri,i)=>{const u=toks.filter(t=>ri[1].some(k=>kwOk(t,k)));return {ri,i,u}}).filter(h=>h.u.length);
+ const hits=RI.map((ri,i)=>{const u=toks.filter(t=>ri[1].some(k=>kwF(t,k)));return {ri,i,u}}).filter(h=>h.u.length);
  if(!hits.length)return ctS.length?{conv:"",S:ctS}:{conv:v,S:out};
  const seen=new Set();
  for(const h of hits){const rest0=toks.filter(t=>!h.u.includes(t)&&!RSTOP.has(t)&&!RCT.has(t)&&!hits.some(o=>o!==h&&o.u.includes(t)&&o.ri[0]===h.ri[0]));const rest=rest0.filter(t=>!RCAT.has(t)&&IX.some(ix=>score(ix,t)>0));
@@ -385,7 +388,7 @@ function qsEtat(x){if(x.ct)return "Règles légales à jour, sourcées";const n=
  return n?`${n} règle${n>1?"s":""} de la convention`:sd?"Non prévu par la convention : règle légale":x.th==="contrats_particuliers"||x.th==="absences"||x.th==="anciennete_absences"?"Pas de règle de branche relevée : minimums légaux":"Pas encore relevé pour cette convention"}
 let QS=[],qsI=0,qFoc=null;
 function qsDraw(){const u=document.getElementById("qs"),inp=document.getElementById("q"),on=QS.length&&document.activeElement===inp;u.hidden=!on;inp.setAttribute("aria-expanded",!!on);
- if(!on){inp.removeAttribute("aria-activedescendant");return}
+ if(!on){inp.removeAttribute("aria-activedescendant");if(!QS.length)u.innerHTML="";return}
  u.innerHTML=QS.map((x,i)=>`<li role="option" id="qs${i}" data-i="${i}" aria-selected="${i===qsI}"><span class="qsk">${x.ct?"Code du travail":"IDCC "+e(x.c.idcc)}</span><b>${x.ct?e(CT.sections.find(s=>s.id===x.ct)?.titre||""):e(x.c.titre_court||x.c.titre)} <i>›</i> ${e(x.ct?x.lab:thLab(x.th))}${!x.ct&&x.f?` <i>›</i> ${e(x.lab)}`:""}${x.cour?" <small>(convention affichée)</small>":""}</b><small>${e(qsEtat(x))}</small></li>`).join("")+`<li class="qsh" role="presentation" aria-hidden="true"><kbd>↑</kbd> <kbd>↓</kbd> choisir · <kbd>Entrée</kbd> ouvrir · <kbd>Échap</kbd> fermer</li>`;
  inp.setAttribute("aria-activedescendant","qs"+qsI);document.getElementById("qs"+qsI)?.scrollIntoView({block:"nearest"})}
 function qsGo(x){if(!x)return;if(x.ct){vue="ct";cts=x.ct}else{vue="ccn";cur=x.c.idcc;th=x.c.regles.some(r=>r.theme===x.th)?x.th:"non_traite";if(!x.c.regles.some(r=>r.champ?.adherents))adh=false}
