@@ -98,6 +98,8 @@ ul.syn li.m-warn{list-style:none;margin-left:-1.1rem;padding:4px 10px;border-lef
 .kpiw{display:flex;flex-wrap:wrap;align-items:center;gap:12px 40px;margin-top:20px}.kpiw .kpi{margin-top:0}
 .c3f.dz,.c3h.dz{outline:3px dashed var(--acc);outline-offset:4px}.c3f.dz{background:var(--bg)}.c3r[draggable=true]{cursor:grab}.c3r.dg,.cb.g.dg{opacity:.45}
 .c3dn{margin:2px 8px 0;font-size:13px;color:var(--mut)}
+.cfd{max-width:min(460px,92vw);padding:22px 24px;border:2px solid var(--ink);border-radius:min(var(--rad),14px);background:var(--bg);color:var(--ink);font:16px/1.45 var(--f)}.cfd::backdrop{background:rgba(0,0,0,.45)}
+.cfd p{margin:0 0 18px}.cfd div{display:flex;justify-content:flex-end;gap:10px}.cfd button{min-height:44px;min-width:88px;padding:4px 18px;border:1px solid var(--ink);border-radius:var(--rad);background:var(--bg);color:var(--ink);font:600 15px var(--f);cursor:pointer}.cfd button.oui{background:var(--ink);color:var(--bg)}
 .rech button{min-height:40px;padding:4px 14px;white-space:nowrap}
 /* Paramètres */
 .par{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:14px;margin:14px 0 6px}
@@ -224,6 +226,7 @@ ul.syn li.m-warn{list-style:none;margin-left:-1.1rem;padding:4px 10px;border-lef
 <div class="themes" id="themes" role="group" aria-label="Thème"></div>
 <div id="regles"></div>
 </main>
+<dialog id="cfd" class="cfd" aria-labelledby="cfm"><form method="dialog"><p id="cfm"></p><div><button value="non" type="submit">Non</button><button value="oui" type="submit" class="oui">Oui</button></div></form></dialog>
 <footer class="pied" id="pied" hidden></footer>
 <footer class="pied" id="ver" hidden></footer>
 <script>
@@ -506,6 +509,7 @@ document.getElementById("regles").addEventListener("click",ev=>{const k=ev.targe
 document.getElementById("vues").addEventListener("click",ev=>{const b=ev.target.closest("button");if(b){vue=b.dataset.v;draw()}});
 {const B=document.getElementById("c3d");
 const adhSet=t=>{adh=t.dataset.adhset==="1";draw();(document.querySelector(`#c3d .sxv [aria-pressed=true]`)||document.querySelector("#c3d [data-adhset][role=button]"))?.focus()};
+function confirme(msg,ok){const d=document.getElementById("cfd");if(!d?.showModal){if(window.confirm(msg))ok();return}document.getElementById("cfm").textContent=msg;d.returnValue="";d.onclose=()=>{if(d.returnValue==="oui")ok()};d.showModal();d.querySelector(".oui").focus()}
 {let dg=null;const clr=()=>{B.querySelectorAll(".dz,.dg").forEach(x=>x.classList.remove("dz","dg"))};
 B.addEventListener("dragstart",ev=>{const h=ev.target.closest?.(".c3x .cb.g"),f=ev.target.closest?.(".c3f .c3r");if(!h&&!f)return;const el=h||f;
  dg={id:el.dataset.c,from:h?"h":"f",a:el.dataset.a};el.classList.add("dg");ev.dataTransfer.effectAllowed="move";try{ev.dataTransfer.setData("text/plain","IDCC "+dg.id)}catch(_){}});
@@ -513,8 +517,10 @@ B.addEventListener("dragend",()=>{dg=null;clr()});
 B.addEventListener("dragover",ev=>{if(!dg)return;const z=ev.target.closest(dg.from==="h"?".c3f":".c3h");if(!z)return;ev.preventDefault();ev.dataTransfer.dropEffect="move";if(!z.classList.contains("dz")){clr();z.classList.add("dz");B.querySelector(`[data-c="${CSS.escape(dg.id)}"].c3r,.c3x [data-c="${CSS.escape(dg.id)}"]`)?.classList.add("dg")}});
 B.addEventListener("dragleave",ev=>{const z=ev.target.closest?.(".dz");if(z&&!z.contains(ev.relatedTarget))z.classList.remove("dz")});
 B.addEventListener("drop",ev=>{if(!dg)return;const z=ev.target.closest(dg.from==="h"?".c3f":".c3h");if(!z)return;ev.preventDefault();const id=dg.id,c=D.find(x=>x.idcc===id);
- if(dg.from==="h"){fav.add(id===cur&&adh&&hasAdh(c)?id+":a":id)}else{if(dg.a==null){fav.delete(id);fav.delete(id+":a")}else fav.delete(dg.a==="1"?id+":a":id)}
- dg=null;clr();saveFav();draw()})}
+ const t=`« ${c?.titre_court||c?.titre||id} » (IDCC ${id})`;let msg,act;
+ if(dg.from==="h"){const k=id===cur&&adh&&hasAdh(c)?id+":a":id;msg=`Voulez-vous ajouter ${t}${k!==id?", version adhérente,":""} à vos favoris ?`;act=()=>fav.add(k)}
+ else{const ks=dg.a==null?[id,id+":a"].filter(k=>fav.has(k)):[dg.a==="1"?id+":a":id];msg=`Voulez-vous retirer ${t}${ks.length>1?" (versions standard et adhérente)":ks[0].endsWith(":a")?", version adhérente,":""} de vos favoris ?`;act=()=>ks.forEach(k=>fav.delete(k))}
+ dg=null;clr();confirme(msg,()=>{act();saveFav();draw()})})}
 B.addEventListener("keydown",ev=>{const t=ev.target.closest?.("span[data-adhset]");if(t&&(ev.key==="Enter"||ev.key===" ")){ev.preventDefault();ev.stopPropagation();adhSet(t)}});
 B.addEventListener("click",ev=>{const t=ev.target.closest("[data-adhset]");if(t){ev.preventDefault();adhSet(t);return}const b=ev.target.closest("button");if(!b)return;if(b.dataset.c){cur=b.dataset.c;if(b.dataset.a)adh=b.dataset.a==="1";draw()}else if(b.dataset.m)go3(t3+ +b.dataset.m);else if(b.dataset.f)go3(ol3.findIndex(c=>secOf(c)===b.dataset.f))});
 B.addEventListener("input",ev=>{if(ev.target.id==="c3t")go3(+ev.target.value)});
