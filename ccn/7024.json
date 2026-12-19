@@ -909,6 +909,77 @@
       "notes": [
         "Reprise automatique de l'outil de calcul d'indemnités V4.10 (moteur contrôlé contre le simulateur du Code du travail numérique). Barème en mois de salaire de référence, calculé pour un salarié de 45 ans (et 58 ans si l'âge change le montant)."
       ]
+    },
+    {
+      "id": "taux.sante.2015",
+      "theme": "taux",
+      "effet": {
+        "debut": "2015-12-22",
+        "fin": null,
+        "condition": "Accord national du 10 juin 2008 modifié (art. 6.1.1), version étendue le 22 décembre 2015 ; Date d'effet non relevée : date de l'arrêté d'extension",
+        "debut_estime": true
+      },
+      "statut": "brouillon",
+      "source": [
+        {
+          "texte": "KALITEXT000019819300",
+          "article": "KALIARTI000052071372",
+          "num": "6.1",
+          "titre_texte": "Accord national du 10 juin 2008 relatif à la protection sociale complémentaire en agriculture et à la création d'un régime de prévoyance",
+          "extension": "2015-12-22"
+        }
+      ],
+      "parametres": {
+        "type": "sante",
+        "lignes": [
+          {
+            "libelle": "Frais de santé : socle national minimum",
+            "salaries": "Salariés non-cadres",
+            "taux_employeur": 50,
+            "taux_salarie": 50,
+            "repartition": "Au moins 50 % employeur pour la part du salarié ; ayants droit et options facultatives à la charge du salarié, sauf extension obligatoire par l'employeur (50 % minimum)"
+          }
+        ],
+        "notes": [
+          "Les taux sont fixés par les accords territoriaux (départementaux ou régionaux) rattachés à la convention, non modélisés."
+        ]
+      }
+    },
+    {
+      "id": "taux.prevoyance.2015",
+      "theme": "taux",
+      "effet": {
+        "debut": "2015-12-22",
+        "fin": null,
+        "condition": "Accord national du 10 juin 2008 modifié (art. 6.1.2) ; Date d'effet non relevée : date de l'arrêté d'extension",
+        "debut_estime": true
+      },
+      "statut": "brouillon",
+      "source": [
+        {
+          "texte": "KALITEXT000019819300",
+          "article": "KALIARTI000052071372",
+          "num": "6.1",
+          "titre_texte": "Accord national du 10 juin 2008 relatif à la protection sociale complémentaire en agriculture et à la création d'un régime de prévoyance",
+          "extension": "2015-12-22"
+        }
+      ],
+      "parametres": {
+        "type": "prevoyance",
+        "lignes": [
+          {
+            "libelle": "Prévoyance : socle national minimum",
+            "salaries": "Salariés non-cadres",
+            "taux_employeur": 50,
+            "taux_salarie": 50,
+            "repartition": "Au moins 50 % employeur ; invalidité 2e et 3e catégorie à la charge du salarié ; part salariale affectée à l'incapacité temporaire"
+          }
+        ],
+        "notes": [
+          "Fonds de solidarité : au moins 1 % des cotisations (art. 1er, avenant n° 8 du 28 octobre 2024).",
+          "Les taux sont fixés par les accords territoriaux, non modélisés."
+        ]
+      }
     }
   ],
   "sans_disposition": {

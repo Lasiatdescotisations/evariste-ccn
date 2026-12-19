@@ -1121,13 +1121,47 @@
             "taux": 0.15,
             "taux_employeur": 0.15,
             "unite": "pourcent",
-            "condition": "Même taux pour toutes les tailles d'entreprise"
+            "condition": "Même taux pour toutes les tailles d'entreprise ; le tableau CAPEB 2026 indique 0,30 %, écart à vérifier"
           }
         ]
       },
       "notes": [
         "Cotisation spécifique des employeurs du BTP prévue par le Code du travail ; son taux est fixé par cet accord.",
         "Prévoyance et frais de santé du BTP (PRO BTP) : taux fixés hors convention collective, non relevés."
+      ]
+    },
+    {
+      "id": "taux.prevoyance.2026",
+      "theme": "taux",
+      "effet": {
+        "debut": "2026-01-01",
+        "fin": null,
+        "condition": "Taux 2026 de BTP Prévoyance (PRO BTP), relevés sur une source secondaire"
+      },
+      "statut": "brouillon",
+      "source": [
+        {
+          "num": "Tableau des assiettes et taux 2026 (CAPEB Hérault)",
+          "url": "https://www.capeb.fr/www/capeb/media//herault/document/260119-tableau-assiettes-et-taux-de-cotisations-2026-.pdf"
+        }
+      ],
+      "parametres": {
+        "type": "prevoyance",
+        "organisme": "BTP Prévoyance (PRO BTP)",
+        "lignes": [
+          {
+            "libelle": "Prévoyance conventionnelle BTP",
+            "salaries": "ETAM",
+            "assiette": "Totalité du salaire",
+            "taux": 1.85,
+            "taux_employeur": 1.25,
+            "taux_salarie": 0.6,
+            "unite": "pourcent"
+          }
+        ]
+      },
+      "notes": [
+        "Taux fixés par le régime BTP Prévoyance, hors texte de la convention ; lus dans un tableau CAPEB, à confirmer auprès de PRO BTP."
       ]
     }
   ],

@@ -1950,6 +1950,13 @@
           "num": "1er",
           "titre_texte": "Accord du 23 octobre 2025 relatif au tarif des cotisations de prévoyance obligatoire",
           "extension": "2026-03-18"
+        },
+        {
+          "texte": "KALITEXT000051834550",
+          "article": "KALIARTI000051834617",
+          "num": "Article",
+          "titre_texte": "Accord du 13 mars 2025 relatif au règlement général de prévoyance (RGP) et au régime professionnel obligatoire (RPO)",
+          "extension": null
         }
       ],
       "parametres": {
@@ -1957,14 +1964,48 @@
         "organisme": "IRP AUTO",
         "lignes": [
           {
-            "libelle": "Régime professionnel obligatoire (RPO) : cotisations de l'annexe tarifaire",
+            "libelle": "RPO (taux contractuels avant décote)",
+            "salaries": "Ouvriers, employés, apprentis, alternants",
             "assiette": "Salaire brut limité à 4 PMSS",
-            "condition": "Décote de 12 % en 2026 sur les taux de l'annexe tarifaire (arrondis au centième)"
+            "taux": 2.05,
+            "taux_salarie": 0.51,
+            "taux_employeur": 1.54,
+            "unite": "pourcent",
+            "condition": "Décote de 12 % en 2026 sur chaque taux (arrondi au centième)"
+          },
+          {
+            "libelle": "RPO (taux contractuels avant décote)",
+            "salaries": "Maîtrise",
+            "assiette": "Salaire brut limité à 4 PMSS",
+            "taux": 2.45,
+            "taux_salarie": 0.66,
+            "taux_employeur": 1.79,
+            "unite": "pourcent",
+            "condition": "Décote de 12 % en 2026 sur chaque taux (arrondi au centième)"
+          },
+          {
+            "libelle": "RPO (taux contractuels avant décote)",
+            "salaries": "Cadres",
+            "assiette": "Salaire brut limité à 4 PMSS",
+            "taux": 1.55,
+            "taux_salarie": 0.46,
+            "taux_employeur": 1.09,
+            "unite": "pourcent",
+            "condition": "Décote de 12 % en 2026 sur chaque taux (arrondi au centième)"
+          },
+          {
+            "libelle": "Indemnités de fin de carrière",
+            "salaries": "Ensemble du personnel hors apprentis et alternants",
+            "assiette": "Plafond de la sécurité sociale",
+            "taux": 1.25,
+            "taux_employeur": 1.25,
+            "unite": "pourcent_pmss"
           }
         ]
       },
       "notes": [
-        "Les taux de base de l'annexe tarifaire du RPO ne sont pas reproduits dans KALI."
+        "Taux contractuels de l'annexe tarifaire (accord RGP du 13 mars 2025) ; la colonne unique de l'incapacité temporaire est comptée en part salariale, à confirmer.",
+        "Détail ouvriers : ITT 0,23 % ; invalidité 0,12 / 0,65 % ; longue maladie 0,06 / 0,32 % ; décès 0,08 / 0,43 % ; rente de conjoint 0,02 / 0,14 % (salarié / employeur)."
       ]
     },
     {
