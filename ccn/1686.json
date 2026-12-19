@@ -1695,6 +1695,116 @@
       "notes": [
         "Reprise automatique de l'outil de calcul d'indemnités V4.10 (moteur contrôlé contre le simulateur du Code du travail numérique). Barème en mois de salaire de référence, calculé pour un salarié de 45 ans (et 58 ans si l'âge change le montant)."
       ]
+    },
+    {
+      "id": "taux.prevoyance.2026",
+      "theme": "taux",
+      "effet": {
+        "debut": "2026-01-01",
+        "fin": null,
+        "condition": "1er janvier 2026 (avenant n° 62 du 12 novembre 2025, étendu le 2 avril 2026)"
+      },
+      "statut": "brouillon",
+      "source": [
+        {
+          "texte": "KALITEXT000053504259",
+          "article": "KALIARTI000053504263",
+          "num": "1er",
+          "titre_texte": "Avenant n° 62 du 12 novembre 2025 à l'avenant n° 55 du 15 novembre 2022 relatif à l'aménagement du titre V « Prévoyance »",
+          "extension": "2026-04-02"
+        }
+      ],
+      "parametres": {
+        "type": "prevoyance",
+        "lignes": [
+          {
+            "libelle": "Prévoyance (taux global)",
+            "assiette": "Salaire annuel brut",
+            "taux": 1.3,
+            "unite": "pourcent"
+          }
+        ],
+        "notes": [
+          "1,24 % du 1er janvier 2023 au 31 décembre 2025 (avenant n° 55)."
+        ]
+      }
+    },
+    {
+      "id": "taux.sante.2018",
+      "theme": "taux",
+      "effet": {
+        "debut": "2018-02-21",
+        "fin": null,
+        "condition": "Accord du 13 avril 2017, étendu en février 2018 ; Date d'effet non relevée : date de l'arrêté d'extension",
+        "debut_estime": true
+      },
+      "statut": "brouillon",
+      "source": [
+        {
+          "texte": "KALITEXT000036026086",
+          "article": "KALIARTI000036026098",
+          "num": "5",
+          "titre_texte": "Accord du 13 avril 2017 relatif à la mise en place du régime frais de santé",
+          "extension": "2018-02-21"
+        }
+      ],
+      "parametres": {
+        "type": "sante",
+        "lignes": [
+          {
+            "libelle": "Frais de santé : répartition",
+            "taux_employeur": 50,
+            "taux_salarie": 50,
+            "repartition": "50 % employeur, 50 % salarié"
+          }
+        ]
+      }
+    },
+    {
+      "id": "taux.paritarisme.2026",
+      "theme": "taux",
+      "effet": {
+        "debut": "2026-01-01",
+        "fin": null,
+        "condition": "Collecte du 1er semestre 2026 (avenant n° 5 du 21 octobre 2025, étendu le 12 février 2026)"
+      },
+      "statut": "brouillon",
+      "source": [
+        {
+          "texte": "KALITEXT000038201342",
+          "article": "KALIARTI000053366723",
+          "num": "2",
+          "titre_texte": "Accord du 12 juillet 2018 relatif au financement du paritarisme",
+          "extension": "2026-02-12"
+        },
+        {
+          "texte": "KALITEXT000053365979",
+          "article": "KALIARTI000053365983",
+          "num": "1er",
+          "titre_texte": "Avenant n° 5 du 21 octobre 2025 à l'accord du 12 juillet 2018 relatif au financement du paritarisme",
+          "extension": "2026-02-12"
+        }
+      ],
+      "parametres": {
+        "type": "paritarisme",
+        "lignes": [
+          {
+            "libelle": "Contribution au paritarisme",
+            "assiette": "Masse salariale brute (assiette formation)",
+            "taux": 0.02,
+            "taux_employeur": 0.02,
+            "unite": "pourcent",
+            "montant": 50,
+            "condition": "Minimum 50 € par entreprise"
+          },
+          {
+            "libelle": "Contribution forfaitaire",
+            "salaries": "Par établissement",
+            "montant": 45,
+            "unite": "euros_an"
+          }
+        ]
+      }
     }
   ],
   "sans_disposition": {

@@ -2995,6 +2995,82 @@
           "organisation signataire"
         ]
       }
+    },
+    {
+      "id": "taux.prevoyance.2021",
+      "theme": "taux",
+      "effet": {
+        "debut": "2021-07-14",
+        "fin": null,
+        "condition": "Accord du 9 octobre 2020, étendu en juillet 2021 ; Date d'effet non relevée : date de l'arrêté d'extension",
+        "debut_estime": true
+      },
+      "statut": "brouillon",
+      "source": [
+        {
+          "texte": "KALITEXT000043257835",
+          "article": "KALIARTI000043257858",
+          "num": "4",
+          "titre_texte": "Accord du 9 octobre 2020 relatif au régime de prévoyance",
+          "extension": "2021-07-14"
+        }
+      ],
+      "parametres": {
+        "type": "prevoyance",
+        "lignes": [
+          {
+            "libelle": "Prévoyance : répartition de la cotisation",
+            "taux_employeur": 50,
+            "taux_salarie": 50,
+            "repartition": "50 % employeur, 50 % salarié, sauf acte d'entreprise différent"
+          },
+          {
+            "libelle": "Prévoyance cadres : cotisation patronale",
+            "salaries": "Cadres (ANI du 17 novembre 2017)",
+            "assiette": "Tranche 1",
+            "taux": 1.5,
+            "taux_employeur": 1.5,
+            "unite": "pourcent"
+          }
+        ],
+        "notes": [
+          "Taux du régime fixés par le contrat d'assurance de l'entreprise, pas par l'accord."
+        ]
+      }
+    },
+    {
+      "id": "taux.sante.2021",
+      "theme": "taux",
+      "effet": {
+        "debut": "2021-07-14",
+        "fin": null,
+        "condition": "Accord du 9 octobre 2020, étendu en juillet 2021 ; Date d'effet non relevée : date de l'arrêté d'extension",
+        "debut_estime": true
+      },
+      "statut": "brouillon",
+      "source": [
+        {
+          "texte": "KALITEXT000043257777",
+          "article": "KALIARTI000043257810",
+          "num": "4",
+          "titre_texte": "Accord du 9 octobre 2020 relatif au régime complémentaire frais de santé",
+          "extension": "2021-07-14"
+        }
+      ],
+      "parametres": {
+        "type": "sante",
+        "lignes": [
+          {
+            "libelle": "Frais de santé : répartition de la cotisation",
+            "taux_employeur": 50,
+            "taux_salarie": 50,
+            "repartition": "50 % employeur, 50 % salarié"
+          }
+        ],
+        "notes": [
+          "Montant de la cotisation fixé par le contrat d'assurance de l'entreprise."
+        ]
+      }
     }
   ],
   "sans_disposition": {

@@ -2800,6 +2800,38 @@
       "notes": [
         "Reprise automatique de l'outil de calcul d'indemnités V4.10 (moteur contrôlé contre le simulateur du Code du travail numérique). Barème en mois de salaire de référence, calculé pour un salarié de 45 ans (et 58 ans si l'âge change le montant)."
       ]
+    },
+    {
+      "id": "taux.prevoyance.2023",
+      "theme": "taux",
+      "effet": {
+        "debut": "2023-07-26",
+        "fin": null,
+        "condition": "Accord du 23 février 2023, étendu en juillet 2023 ; Date d'effet non relevée : date de l'arrêté d'extension",
+        "debut_estime": true
+      },
+      "statut": "brouillon",
+      "source": [
+        {
+          "texte": "KALITEXT000047747689",
+          "article": "KALIARTI000047747694",
+          "num": "2",
+          "titre_texte": "Accord du 23 février 2023 relatif à la prévoyance",
+          "extension": "2023-07-26"
+        }
+      ],
+      "parametres": {
+        "type": "prevoyance",
+        "lignes": [
+          {
+            "libelle": "Prévoyance : cotisation minimale",
+            "assiette": "Salaire limité à 4 PSS",
+            "taux": 0.8,
+            "unite": "pourcent",
+            "condition": "Dont au moins 0,48 % à la charge de l'employeur"
+          }
+        ]
+      }
     }
   ],
   "notes": [

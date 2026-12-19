@@ -1110,6 +1110,135 @@
       "notes": [
         "Reprise automatique de l'outil de calcul d'indemnités V4.10 (moteur contrôlé contre le simulateur du Code du travail numérique). Barème en mois de salaire de référence, calculé pour un salarié de 45 ans (et 58 ans si l'âge change le montant)."
       ]
+    },
+    {
+      "id": "taux.prevoyance.2026",
+      "theme": "taux",
+      "effet": {
+        "debut": "2026-04-02",
+        "fin": null,
+        "condition": "Avenant n° 02-25 du 10 octobre 2025, étendu le 2 avril 2026 ; Date d'effet non relevée : date de l'arrêté d'extension",
+        "debut_estime": true
+      },
+      "statut": "brouillon",
+      "source": [
+        {
+          "texte": "KALITEXT000053320463",
+          "article": "KALIARTI000053320469",
+          "num": "3",
+          "titre_texte": "Avenant n° 02-25 du 10 octobre 2025 relatif au régime de prévoyance",
+          "extension": "2026-04-02"
+        }
+      ],
+      "parametres": {
+        "type": "prevoyance",
+        "lignes": [
+          {
+            "libelle": "Prévoyance",
+            "salaries": "Non-cadres",
+            "assiette": "Tranche 1",
+            "taux": 1.58,
+            "taux_employeur": 0.974,
+            "taux_salarie": 0.606,
+            "unite": "pourcent"
+          },
+          {
+            "libelle": "Prévoyance",
+            "salaries": "Non-cadres",
+            "assiette": "Tranche 2 (limite 4 PASS)",
+            "taux": 1.58,
+            "taux_employeur": 0.974,
+            "taux_salarie": 0.606,
+            "unite": "pourcent"
+          },
+          {
+            "libelle": "Prévoyance",
+            "salaries": "Cadres",
+            "assiette": "Tranche 1",
+            "taux": 2.34,
+            "taux_employeur": 2.34,
+            "unite": "pourcent"
+          },
+          {
+            "libelle": "Prévoyance",
+            "salaries": "Cadres",
+            "assiette": "Tranche 2 (limite 4 PASS)",
+            "taux": 3.53,
+            "taux_employeur": 2.52,
+            "taux_salarie": 1.01,
+            "unite": "pourcent"
+          }
+        ],
+        "notes": [
+          "Clé de répartition non-cadres : 61,67 % employeur, 38,33 % salarié ; elle reste fixe si les taux d'appel changent."
+        ]
+      }
+    },
+    {
+      "id": "taux.formation.2022",
+      "theme": "taux",
+      "effet": {
+        "debut": "2022-10-11",
+        "fin": null,
+        "condition": "Avenant n° 05-20 du 10 juillet 2020 (chapitre VIII), version étendue en octobre 2022 ; Date d'effet non relevée : date de l'arrêté d'extension",
+        "debut_estime": true
+      },
+      "statut": "brouillon",
+      "source": [
+        {
+          "texte": "KALITEXT000042463667",
+          "article": "KALIARTI000046445132",
+          "num": "2",
+          "titre_texte": "Avenant n° 05-20 du 10 juillet 2020 relatif à la formation professionnelle (chapitre VIII)",
+          "extension": "2022-10-11"
+        }
+      ],
+      "parametres": {
+        "type": "formation",
+        "lignes": [
+          {
+            "libelle": "Contribution générale formation (légale + conventionnelle)",
+            "assiette": "Masse salariale brute annuelle",
+            "taux": 2.1,
+            "unite": "pourcent",
+            "condition": "Part conventionnelle = 2,1 % moins la contribution légale (0,55 % ou 1 %)"
+          }
+        ]
+      }
+    },
+    {
+      "id": "taux.paritarisme.2022",
+      "theme": "taux",
+      "effet": {
+        "debut": "2022-06-09",
+        "fin": null,
+        "condition": "Art. 2 du chapitre II, version étendue le 9 juin 2022 ; Date d'effet non relevée : date de l'arrêté d'extension",
+        "debut_estime": true
+      },
+      "statut": "brouillon",
+      "source": [
+        {
+          "texte": "KALITEXT000005677408",
+          "article": "KALIARTI000046038152",
+          "num": "2",
+          "titre_texte": "Texte de base : Convention collective nationale des acteurs du lien social et familial : centres sociaux et socioculturels, associations d'accueil de jeunes enfants, associations de développement social local  du 4 juin 1983.  Etendue par arrêté du 22 janvier 1987 JORF 12 février 1987. (1)",
+          "extension": "2022-06-09"
+        }
+      ],
+      "parametres": {
+        "type": "paritarisme",
+        "lignes": [
+          {
+            "libelle": "Contribution au fonds d'aide au paritarisme",
+            "assiette": "Masse salariale brute N-1",
+            "taux": 0.08,
+            "taux_employeur": 0.08,
+            "unite": "pourcent",
+            "montant": 20,
+            "condition": "Minimum 20 € par an"
+          }
+        ]
+      }
     }
   ],
   "sans_disposition": {

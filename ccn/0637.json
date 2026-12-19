@@ -1695,6 +1695,108 @@
       "notes": [
         "Reprise automatique de l'outil de calcul d'indemnités V4.10 (moteur contrôlé contre le simulateur du Code du travail numérique). Barème en mois de salaire de référence, calculé pour un salarié de 45 ans (et 58 ans si l'âge change le montant)."
       ]
+    },
+    {
+      "id": "taux.sante.2026",
+      "theme": "taux",
+      "effet": {
+        "debut": "2026-12-04",
+        "fin": null,
+        "condition": "Accord du 10 octobre 2019 modifié (art. 9.2), version étendue publiée le 4 décembre 2026 ; Date d'effet non relevée : date de l'arrêté d'extension",
+        "debut_estime": true
+      },
+      "statut": "brouillon",
+      "source": [
+        {
+          "texte": "KALITEXT000041752236",
+          "article": "KALIARTI000053926775",
+          "num": "9.2",
+          "titre_texte": "Accord du 10 octobre 2019 à l'avenant du 9 décembre 2014 et avenants ultérieurs relatif à la prévoyance complémentaire",
+          "extension": "2026-12-04"
+        }
+      ],
+      "parametres": {
+        "type": "sante",
+        "lignes": [
+          {
+            "libelle": "Frais de santé : base obligatoire",
+            "salaries": "Régime général, salarié seul",
+            "montant": 61.06,
+            "unite": "euros_mois",
+            "condition": "Employeur 32,82 €, salarié 28,24 €"
+          },
+          {
+            "libelle": "Frais de santé : base obligatoire",
+            "salaries": "Régime général, salarié + 1 ayant droit",
+            "montant": 101.76,
+            "unite": "euros_mois",
+            "condition": "Employeur 32,82 €, salarié 68,94 €"
+          },
+          {
+            "libelle": "Frais de santé : base obligatoire",
+            "salaries": "Régime général, salarié + 2 ayants droit ou plus",
+            "montant": 143.74,
+            "unite": "euros_mois",
+            "condition": "Employeur 32,82 €, salarié 110,92 €"
+          },
+          {
+            "libelle": "Frais de santé : base obligatoire",
+            "salaries": "Alsace-Moselle, salarié seul",
+            "montant": 42.74,
+            "unite": "euros_mois",
+            "condition": "Employeur 22,97 €, salarié 19,77 €"
+          },
+          {
+            "libelle": "Frais de santé : base obligatoire",
+            "salaries": "Alsace-Moselle, salarié + 1 ayant droit",
+            "montant": 71.23,
+            "unite": "euros_mois",
+            "condition": "Employeur 22,97 €, salarié 48,26 €"
+          },
+          {
+            "libelle": "Frais de santé : base obligatoire",
+            "salaries": "Alsace-Moselle, salarié + 2 ayants droit ou plus",
+            "montant": 100.62,
+            "unite": "euros_mois",
+            "condition": "Employeur 22,97 €, salarié 77,65 €"
+          }
+        ],
+        "notes": [
+          "Options (salarié seul / 1 ayant droit / 2 et plus) : obligatoire 4,94 / 9,34 / 14,40 € ; facultative 5,84 / 11,28 / 17,26 €."
+        ]
+      }
+    },
+    {
+      "id": "taux.paritarisme.2025",
+      "theme": "taux",
+      "effet": {
+        "debut": "2025-02-21",
+        "fin": null,
+        "condition": "Accord du 6 décembre 2017 modifié, version étendue le 21 février 2025 ; Date d'effet non relevée : date de l'arrêté d'extension",
+        "debut_estime": true
+      },
+      "statut": "brouillon",
+      "source": [
+        {
+          "texte": "KALITEXT000037041407",
+          "article": "KALIARTI000051227398",
+          "num": "1er",
+          "titre_texte": "Accord du 6 décembre 2017 relatif au financement du dialogue social",
+          "extension": "2025-02-21"
+        }
+      ],
+      "parametres": {
+        "type": "paritarisme",
+        "lignes": [
+          {
+            "libelle": "Contribution au financement du dialogue social",
+            "assiette": "Masse salariale brute N-1",
+            "taux": 0.06,
+            "taux_employeur": 0.06,
+            "unite": "pourcent"
+          }
+        ]
+      }
     }
   ],
   "sans_disposition": {

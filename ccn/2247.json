@@ -1166,6 +1166,47 @@
           "organisation signataire"
         ]
       }
+    },
+    {
+      "id": "taux.formation.2024",
+      "theme": "taux",
+      "effet": {
+        "debut": "2024-01-01",
+        "fin": null,
+        "condition": "1er janvier 2024 (accord du 21 décembre 2023)"
+      },
+      "statut": "brouillon",
+      "source": [
+        {
+          "texte": "KALITEXT000049300720",
+          "article": "KALIARTI000049300727",
+          "num": "3",
+          "titre_texte": "Accord du 21 décembre 2023 relatif aux taux de contribution à la formation professionnelle",
+          "extension": "2024-06-01"
+        }
+      ],
+      "parametres": {
+        "type": "formation",
+        "lignes": [
+          {
+            "libelle": "Contribution conventionnelle formation",
+            "salaries": "Moins de 11 salariés",
+            "taux": 0.45,
+            "unite": "pourcent",
+            "assiette": "Masse salariale brute annuelle"
+          },
+          {
+            "libelle": "Contribution conventionnelle formation",
+            "salaries": "11 à 299 salariés",
+            "taux": 0.3,
+            "unite": "pourcent",
+            "assiette": "Masse salariale brute annuelle"
+          }
+        ]
+      },
+      "notes": [
+        "Taux des entreprises de 300 salariés et plus non relevés."
+      ]
     }
   ],
   "sans_disposition": {

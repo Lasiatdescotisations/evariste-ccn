@@ -1620,6 +1620,76 @@
       "notes": [
         "Reprise automatique de l'outil de calcul d'indemnités V4.10 (moteur contrôlé contre le simulateur du Code du travail numérique). Barème en mois de salaire de référence, calculé pour un salarié de 45 ans (et 58 ans si l'âge change le montant)."
       ]
+    },
+    {
+      "id": "taux.prevoyance.2021",
+      "theme": "taux",
+      "effet": {
+        "debut": "2021-04-14",
+        "fin": null,
+        "condition": "Accord du 25 septembre 2020 (art. 7) ; Date d'effet non relevée : date de l'arrêté d'extension",
+        "debut_estime": true
+      },
+      "statut": "brouillon",
+      "source": [
+        {
+          "texte": "KALITEXT000043074981",
+          "article": "KALIARTI000052352248",
+          "num": "7",
+          "titre_texte": "Accord du 25 septembre 2020 relatif au régime complémentaire de prévoyance",
+          "extension": null
+        }
+      ],
+      "parametres": {
+        "type": "prevoyance",
+        "lignes": [
+          {
+            "libelle": "Prévoyance : répartition de la cotisation",
+            "taux_employeur": 60,
+            "taux_salarie": 40,
+            "repartition": "60 % employeur, 40 % salarié"
+          },
+          {
+            "libelle": "Prévoyance cadres : cotisation patronale",
+            "salaries": "Cadres (ANI du 17 novembre 2017)",
+            "assiette": "Tranche 1",
+            "taux": 1.5,
+            "taux_employeur": 1.5,
+            "unite": "pourcent"
+          }
+        ]
+      }
+    },
+    {
+      "id": "taux.sante.2021",
+      "theme": "taux",
+      "effet": {
+        "debut": "2021-04-14",
+        "fin": null,
+        "condition": "Accord du 25 septembre 2020, étendu en avril 2021 ; Date d'effet non relevée : date de l'arrêté d'extension",
+        "debut_estime": true
+      },
+      "statut": "brouillon",
+      "source": [
+        {
+          "texte": "KALITEXT000043074943",
+          "article": "KALIARTI000043074967",
+          "num": "7",
+          "titre_texte": "Accord du 25 septembre 2020 relatif à la couverture frais de santé",
+          "extension": "2021-04-14"
+        }
+      ],
+      "parametres": {
+        "type": "sante",
+        "lignes": [
+          {
+            "libelle": "Frais de santé socle : répartition",
+            "taux_employeur": 60,
+            "taux_salarie": 40,
+            "repartition": "60 % employeur, 40 % salarié"
+          }
+        ]
+      }
     }
   ],
   "sans_disposition": {

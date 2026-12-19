@@ -2860,6 +2860,282 @@
       "notes": [
         "Reprise automatique de l'outil de calcul d'indemnités V4.10 (moteur contrôlé contre le simulateur du Code du travail numérique). Barème en mois de salaire de référence, calculé pour un salarié de 45 ans (et 58 ans si l'âge change le montant)."
       ]
+    },
+    {
+      "id": "taux.prevoyance.2025",
+      "theme": "taux",
+      "effet": {
+        "debut": "2025-11-01",
+        "fin": null,
+        "condition": "Art. 89 (boucherie), en vigueur avec la convention fusionnée (1er novembre 2025)"
+      },
+      "statut": "brouillon",
+      "source": [
+        {
+          "texte": "KALITEXT000050700202",
+          "article": "KALIARTI000050700465",
+          "num": "89",
+          "titre_texte": "Texte de base : Convention collective nationale de la boucherie, boucherie-charcuterie-traiteur, poissonnerie (détail et gros), écailler, traiteur de la mer du 24 septembre 2024 - Étendue par arrêté du 29 septembre 2025 JORF 4 octobre 2025",
+          "extension": "2025-10-04"
+        }
+      ],
+      "parametres": {
+        "type": "prevoyance",
+        "lignes": [
+          {
+            "libelle": "Garantie de rémunération",
+            "assiette": "Salaire de référence",
+            "taux": 0.63,
+            "taux_employeur": 0.63,
+            "unite": "pourcent"
+          },
+          {
+            "libelle": "Incapacité-invalidité",
+            "assiette": "Salaire de référence",
+            "taux": 0.83,
+            "taux_employeur": 0.54,
+            "taux_salarie": 0.29,
+            "unite": "pourcent"
+          },
+          {
+            "libelle": "Décès-IAD",
+            "assiette": "Salaire de référence",
+            "taux": 0.4,
+            "taux_employeur": 0.2,
+            "taux_salarie": 0.2,
+            "unite": "pourcent"
+          },
+          {
+            "libelle": "Rente éducation et rente de conjoint",
+            "assiette": "Salaire de référence",
+            "taux": 0.25,
+            "taux_employeur": 0.15,
+            "taux_salarie": 0.1,
+            "unite": "pourcent"
+          },
+          {
+            "libelle": "Indemnités de départ à la retraite et de licenciement pour inaptitude",
+            "assiette": "Salaire de référence",
+            "taux": 0.35,
+            "taux_employeur": 0.35,
+            "unite": "pourcent"
+          }
+        ]
+      },
+      "champ": {
+        "activite": "Boucherie"
+      },
+      "notes": [
+        "Avenant n° 11-B du 26 mars 2026 (non étendu) : nouvelle rédaction, mêmes taux."
+      ]
+    },
+    {
+      "id": "taux.prevoyance.2025.2",
+      "theme": "taux",
+      "effet": {
+        "debut": "2025-11-01",
+        "fin": null,
+        "condition": "Art. 110 (poissonnerie)"
+      },
+      "statut": "brouillon",
+      "source": [
+        {
+          "texte": "KALITEXT000050700202",
+          "article": "KALIARTI000052370758",
+          "num": "110",
+          "titre_texte": "Texte de base : Convention collective nationale de la boucherie, boucherie-charcuterie-traiteur, poissonnerie (détail et gros), écailler, traiteur de la mer du 24 septembre 2024 - Étendue par arrêté du 29 septembre 2025 JORF 4 octobre 2025",
+          "extension": "2025-10-04"
+        }
+      ],
+      "parametres": {
+        "type": "prevoyance",
+        "lignes": [
+          {
+            "libelle": "Prévoyance (total des garanties)",
+            "salaries": "Non-cadres",
+            "assiette": "Salaire de référence",
+            "taux": 2.127,
+            "taux_employeur": 1.48,
+            "taux_salarie": 0.647,
+            "unite": "pourcent",
+            "condition": "Dont garantie de rémunération 0,458 % et option charges sociales 0,15 % (employeur)"
+          }
+        ],
+        "notes": [
+          "Taux des cadres (T1 / T2) non détaillés ici."
+        ]
+      },
+      "champ": {
+        "activite": "Poissonnerie"
+      }
+    },
+    {
+      "id": "taux.sante.2026",
+      "theme": "taux",
+      "effet": {
+        "debut": "2026-11-19",
+        "fin": null,
+        "condition": "Avenant n° 7-B du 27 novembre 2025, étendu en novembre 2026 ; Date d'effet non relevée : date de l'arrêté d'extension",
+        "debut_estime": true
+      },
+      "statut": "brouillon",
+      "source": [
+        {
+          "texte": "KALITEXT000053721860",
+          "article": "KALIARTI000053721865",
+          "num": "2",
+          "titre_texte": "Avenant n° 7-B du 27 novembre 2025 relatif aux frais de santé",
+          "extension": "2026-11-19"
+        }
+      ],
+      "parametres": {
+        "type": "sante",
+        "lignes": [
+          {
+            "libelle": "Frais de santé",
+            "salaries": "Régime général",
+            "montant": 56.26,
+            "unite": "euros_mois"
+          },
+          {
+            "libelle": "Frais de santé",
+            "salaries": "Alsace-Moselle",
+            "montant": 33.75,
+            "unite": "euros_mois"
+          }
+        ]
+      },
+      "champ": {
+        "activite": "Boucherie"
+      }
+    },
+    {
+      "id": "taux.sante.2026.2",
+      "theme": "taux",
+      "effet": {
+        "debut": "2026-06-05",
+        "fin": null,
+        "condition": "Avenant n° 5-P du 15 octobre 2025, étendu en juin 2026 ; Date d'effet non relevée : date de l'arrêté d'extension",
+        "debut_estime": true
+      },
+      "statut": "brouillon",
+      "source": [
+        {
+          "texte": "KALITEXT000053320952",
+          "article": "KALIARTI000053320956",
+          "num": "1er",
+          "titre_texte": "Avenant n° 5-P du 15 octobre 2025 relatif aux frais de santé",
+          "extension": "2026-06-05"
+        }
+      ],
+      "parametres": {
+        "type": "sante",
+        "lignes": [
+          {
+            "libelle": "Frais de santé",
+            "salaries": "Cadres, régime général",
+            "assiette": "PMSS",
+            "taux": 1.73,
+            "unite": "pourcent_pmss"
+          },
+          {
+            "libelle": "Frais de santé",
+            "salaries": "Cadres, Alsace-Moselle",
+            "assiette": "PMSS",
+            "taux": 1.38,
+            "unite": "pourcent_pmss"
+          },
+          {
+            "libelle": "Frais de santé",
+            "salaries": "Non-cadres, régime général",
+            "assiette": "PMSS",
+            "taux": 1.29,
+            "unite": "pourcent_pmss"
+          },
+          {
+            "libelle": "Frais de santé",
+            "salaries": "Non-cadres, Alsace-Moselle",
+            "assiette": "PMSS",
+            "taux": 1.02,
+            "unite": "pourcent_pmss"
+          }
+        ]
+      },
+      "champ": {
+        "activite": "Poissonnerie"
+      }
+    },
+    {
+      "id": "taux.formation.2025",
+      "theme": "taux",
+      "effet": {
+        "debut": "2025-11-01",
+        "fin": null,
+        "condition": "Art. 66.1 (boucherie)"
+      },
+      "statut": "brouillon",
+      "source": [
+        {
+          "texte": "KALITEXT000050700202",
+          "article": "KALIARTI000050700428",
+          "num": "66",
+          "titre_texte": "Texte de base : Convention collective nationale de la boucherie, boucherie-charcuterie-traiteur, poissonnerie (détail et gros), écailler, traiteur de la mer du 24 septembre 2024 - Étendue par arrêté du 29 septembre 2025 JORF 4 octobre 2025",
+          "extension": "2025-10-04"
+        }
+      ],
+      "parametres": {
+        "type": "formation",
+        "lignes": [
+          {
+            "libelle": "Contribution conventionnelle supplémentaire",
+            "salaries": "11 à 49 salariés",
+            "taux": 0.3,
+            "unite": "pourcent",
+            "assiette": "Masse salariale brute"
+          },
+          {
+            "libelle": "Contribution conventionnelle supplémentaire",
+            "salaries": "50 salariés et plus",
+            "taux": 0.7,
+            "unite": "pourcent",
+            "assiette": "Masse salariale brute"
+          }
+        ]
+      },
+      "champ": {
+        "activite": "Boucherie"
+      }
+    },
+    {
+      "id": "taux.paritarisme.2025",
+      "theme": "taux",
+      "effet": {
+        "debut": "2025-11-01",
+        "fin": null,
+        "condition": "Art. 8 (dispositions communes)"
+      },
+      "statut": "brouillon",
+      "source": [
+        {
+          "texte": "KALITEXT000050700202",
+          "article": "KALIARTI000050700265",
+          "num": "8",
+          "titre_texte": "Texte de base : Convention collective nationale de la boucherie, boucherie-charcuterie-traiteur, poissonnerie (détail et gros), écailler, traiteur de la mer du 24 septembre 2024 - Étendue par arrêté du 29 septembre 2025 JORF 4 octobre 2025",
+          "extension": "2025-10-04"
+        }
+      ],
+      "parametres": {
+        "type": "paritarisme",
+        "lignes": [
+          {
+            "libelle": "Contribution au dialogue social",
+            "assiette": "Masse salariale",
+            "taux": 0.15,
+            "taux_employeur": 0.15,
+            "unite": "pourcent"
+          }
+        ]
+      }
     }
   ],
   "sans_disposition": {

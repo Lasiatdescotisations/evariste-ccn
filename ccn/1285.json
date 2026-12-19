@@ -2686,6 +2686,132 @@
       "notes": [
         "Reprise automatique de l'outil de calcul d'indemnités V4.10 (moteur contrôlé contre le simulateur du Code du travail numérique). Barème en mois de salaire de référence, calculé pour un salarié de 45 ans (et 58 ans si l'âge change le montant)."
       ]
+    },
+    {
+      "id": "taux.prevoyance.2016",
+      "theme": "taux",
+      "effet": {
+        "debut": "2016-01-01",
+        "fin": null,
+        "condition": "1er janvier 2016 (art. XII.2 de la convention)"
+      },
+      "statut": "brouillon",
+      "source": [
+        {
+          "texte": "KALITEXT000005662413",
+          "article": "KALIARTI000054375135",
+          "num": "XII.2",
+          "titre_texte": "Texte de base : Convention collective nationale pour les entreprises artistiques et culturelles du 1er janvier 1984.  Etendue par arrêté du 4 janvier 1994 JORF 26 janvier 1994.",
+          "extension": "2026-12-04"
+        }
+      ],
+      "parametres": {
+        "type": "prevoyance",
+        "lignes": [
+          {
+            "libelle": "Prévoyance permanents",
+            "salaries": "Cadres",
+            "assiette": "Tranche 1",
+            "taux": 1.5,
+            "taux_employeur": 1.5,
+            "unite": "pourcent",
+            "condition": "Décès 0,82 %, incapacité-invalidité 0,68 %"
+          },
+          {
+            "libelle": "Prévoyance permanents",
+            "salaries": "Cadres",
+            "assiette": "Tranche 2",
+            "taux": 0.81,
+            "taux_employeur": 0.81,
+            "unite": "pourcent"
+          },
+          {
+            "libelle": "Prévoyance permanents",
+            "salaries": "Non-cadres",
+            "assiette": "Tranche 1",
+            "taux": 0.95,
+            "taux_employeur": 0.95,
+            "unite": "pourcent",
+            "condition": "Décès 0,44 %, incapacité-invalidité 0,51 %"
+          }
+        ],
+        "notes": [
+          "Entièrement à la charge de l'employeur, dès le premier jour d'embauche. Intermittents : régime propre (Audiens), non modélisé."
+        ]
+      }
+    },
+    {
+      "id": "taux.sante.2026",
+      "theme": "taux",
+      "effet": {
+        "debut": "2026-01-01",
+        "fin": null,
+        "condition": "1er janvier 2026 (accord du 30 janvier 2026, art. XII.2.1.10)"
+      },
+      "statut": "brouillon",
+      "source": [
+        {
+          "texte": "KALITEXT000054370607",
+          "article": "KALIARTI000054370642",
+          "num": "6",
+          "titre_texte": "Accord du 30 janvier 2026 relatif au remboursement de frais de santé",
+          "extension": "2026-12-04"
+        }
+      ],
+      "parametres": {
+        "type": "sante",
+        "lignes": [
+          {
+            "libelle": "Frais de santé : salarié permanent seul",
+            "salaries": "Régime général",
+            "assiette": "PMSS",
+            "taux": 0.81,
+            "unite": "pourcent_pmss"
+          },
+          {
+            "libelle": "Frais de santé : salarié permanent seul",
+            "salaries": "Alsace-Moselle",
+            "assiette": "PMSS",
+            "taux": 0.58,
+            "unite": "pourcent_pmss"
+          }
+        ],
+        "notes": [
+          "Au 1er juillet 2025 : 0,74 % (régime général) et 0,53 % (Alsace-Moselle)."
+        ]
+      }
+    },
+    {
+      "id": "taux.paritarisme.2025",
+      "theme": "taux",
+      "effet": {
+        "debut": "2025-02-20",
+        "fin": null,
+        "condition": "Art. II.2 de la convention, version étendue le 20 février 2025 ; Date d'effet non relevée : date de l'arrêté d'extension",
+        "debut_estime": true
+      },
+      "statut": "brouillon",
+      "source": [
+        {
+          "texte": "KALITEXT000005662413",
+          "article": "KALIARTI000049151888",
+          "num": "II.2",
+          "titre_texte": "Texte de base : Convention collective nationale pour les entreprises artistiques et culturelles du 1er janvier 1984.  Etendue par arrêté du 4 janvier 1994 JORF 26 janvier 1994.",
+          "extension": "2025-02-20"
+        }
+      ],
+      "parametres": {
+        "type": "paritarisme",
+        "lignes": [
+          {
+            "libelle": "Fonds commun d'aide au paritarisme",
+            "assiette": "Salaires bruts",
+            "taux": 0.25,
+            "taux_employeur": 0.25,
+            "unite": "pourcent"
+          }
+        ]
+      }
     }
   ],
   "sans_disposition": {

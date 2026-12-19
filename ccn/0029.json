@@ -1508,6 +1508,92 @@
       "notes": [
         "Reprise automatique de l'outil de calcul d'indemnités V4.10 (moteur contrôlé contre le simulateur du Code du travail numérique). Barème en mois de salaire de référence, calculé pour un salarié de 45 ans (et 58 ans si l'âge change le montant)."
       ]
+    },
+    {
+      "id": "taux.sante.2024",
+      "theme": "taux",
+      "effet": {
+        "debut": "2024-07-01",
+        "fin": null,
+        "condition": "1er juillet 2024 (additif n° 6 du 12 mars 2024)"
+      },
+      "statut": "brouillon",
+      "source": [
+        {
+          "texte": "KALITEXT000050329315",
+          "article": "KALIARTI000050329323",
+          "num": "2",
+          "titre_texte": "Additif n° 6 du 12 mars 2024 à l'avenant n° 2015-01 du 27 janvier 2015 relatif à la généralisation de la couverture frais de santé",
+          "extension": null
+        }
+      ],
+      "parametres": {
+        "type": "sante",
+        "lignes": [
+          {
+            "libelle": "Frais de santé : base 1 obligatoire",
+            "salaries": "Régime général",
+            "assiette": "PMSS",
+            "taux": 1.1,
+            "unite": "pourcent_pmss",
+            "repartition": "50 % employeur, 50 % salarié"
+          },
+          {
+            "libelle": "Frais de santé : base 1 obligatoire",
+            "salaries": "Alsace-Moselle",
+            "assiette": "PMSS",
+            "taux": 0.64,
+            "unite": "pourcent_pmss",
+            "repartition": "50 % employeur, 50 % salarié"
+          }
+        ],
+        "notes": [
+          "Bases supérieures mises en place à titre obligatoire : base 2 1,66 %, base 3 2,39 % du PMSS (salarié, régime général)."
+        ]
+      },
+      "champ": {
+        "adherents": [
+          "FEHAP"
+        ]
+      }
+    },
+    {
+      "id": "taux.prevoyance.2019",
+      "theme": "taux",
+      "effet": {
+        "debut": "2019-01-01",
+        "fin": null,
+        "condition": "Art. 14.05 (avenant n° 2022-03 du 21 juin 2022)"
+      },
+      "statut": "brouillon",
+      "source": [
+        {
+          "texte": "KALITEXT000029787837",
+          "article": "KALIARTI000049239980",
+          "num": "14.05",
+          "titre_texte": "Texte de base : Convention collective nationale des établissements privés d'hospitalisation, de soins, de cure et de garde à but non lucratif du 31 octobre 1951.",
+          "extension": null
+        }
+      ],
+      "parametres": {
+        "type": "prevoyance",
+        "lignes": [
+          {
+            "libelle": "Prévoyance cadres : cotisation patronale",
+            "salaries": "Cadres (ANI du 17 novembre 2017, art. 2)",
+            "assiette": "Tranche 1",
+            "taux": 1.5,
+            "taux_employeur": 1.5,
+            "unite": "pourcent",
+            "condition": "Affectée en priorité à la garantie décès"
+          }
+        ]
+      },
+      "champ": {
+        "adherents": [
+          "FEHAP"
+        ]
+      }
     }
   ],
   "notes": [

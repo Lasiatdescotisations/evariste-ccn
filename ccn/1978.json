@@ -1994,6 +1994,214 @@
       "notes": [
         "Reprise automatique de l'outil de calcul d'indemnités V4.10 (moteur contrôlé contre le simulateur du Code du travail numérique). Barème en mois de salaire de référence, calculé pour un salarié de 45 ans (et 58 ans si l'âge change le montant)."
       ]
+    },
+    {
+      "id": "taux.prevoyance.2022",
+      "theme": "taux",
+      "effet": {
+        "debut": "2022-07-01",
+        "fin": null,
+        "condition": "1er juillet 2022 (avenant n° 2 du 13 juin 2022)"
+      },
+      "statut": "brouillon",
+      "source": [
+        {
+          "texte": "KALITEXT000046314147",
+          "article": "KALIARTI000046314181",
+          "num": "9",
+          "titre_texte": "Avenant n° 2 du 13 juin 2022 à l'accord du 13 mai 2016 relatif au régime de prévoyance",
+          "extension": "2023-03-01"
+        }
+      ],
+      "parametres": {
+        "type": "prevoyance",
+        "lignes": [
+          {
+            "libelle": "Prévoyance",
+            "salaries": "Non-cadres",
+            "assiette": "Tranche 1",
+            "taux": 0.99,
+            "taux_employeur": 0.693,
+            "taux_salarie": 0.297,
+            "unite": "pourcent"
+          },
+          {
+            "libelle": "Prévoyance",
+            "salaries": "Non-cadres",
+            "assiette": "Tranche 2 (limite 4 PASS)",
+            "taux": 0.99,
+            "taux_employeur": 0.495,
+            "taux_salarie": 0.495,
+            "unite": "pourcent"
+          },
+          {
+            "libelle": "Prévoyance",
+            "salaries": "Cadres",
+            "assiette": "Tranche 1",
+            "taux": 2.07,
+            "taux_employeur": 1.655,
+            "taux_salarie": 0.415,
+            "unite": "pourcent"
+          },
+          {
+            "libelle": "Prévoyance",
+            "salaries": "Cadres",
+            "assiette": "Tranche 2 (limite 4 PASS)",
+            "taux": 2.07,
+            "taux_employeur": 1.035,
+            "taux_salarie": 1.035,
+            "unite": "pourcent"
+          }
+        ],
+        "notes": [
+          "Parts employeur minimales et parts salariales maximales. Avenant n° 4 du 23 février 2026 non relu pour les taux."
+        ]
+      }
+    },
+    {
+      "id": "taux.sante.2026",
+      "theme": "taux",
+      "effet": {
+        "debut": "2026-12-04",
+        "fin": null,
+        "condition": "Avenant n° 2 du 24 octobre 2025, version étendue publiée le 4 décembre 2026 ; Date d'effet non relevée : date de l'arrêté d'extension",
+        "debut_estime": true
+      },
+      "statut": "brouillon",
+      "source": [
+        {
+          "texte": "KALITEXT000053497395",
+          "article": "KALIARTI000053497400",
+          "num": "2",
+          "titre_texte": "Avenant n° 2 du 24 octobre 2025 à l'accord du 13 juin 2022 relatif aux frais de santé",
+          "extension": "2026-12-04"
+        }
+      ],
+      "parametres": {
+        "type": "sante",
+        "lignes": [
+          {
+            "libelle": "Frais de santé : part employeur minimale",
+            "salaries": "Régime général",
+            "assiette": "PMSS",
+            "taux": 0.755,
+            "unite": "pourcent_pmss"
+          },
+          {
+            "libelle": "Frais de santé : part employeur minimale",
+            "salaries": "Alsace-Moselle",
+            "assiette": "PMSS",
+            "taux": 0.465,
+            "unite": "pourcent_pmss"
+          },
+          {
+            "libelle": "Frais de santé : part salariale maximale",
+            "salaries": "Régime général",
+            "assiette": "PMSS",
+            "taux": 0.755,
+            "unite": "pourcent_pmss"
+          },
+          {
+            "libelle": "Frais de santé : part salariale maximale",
+            "salaries": "Alsace-Moselle",
+            "assiette": "PMSS",
+            "taux": 0.465,
+            "unite": "pourcent_pmss"
+          }
+        ]
+      }
+    },
+    {
+      "id": "taux.formation.2026",
+      "theme": "taux",
+      "effet": {
+        "debut": "2026-04-04",
+        "fin": null,
+        "condition": "Avenant n° 4 du 21 mars 2025, étendu en avril 2026 ; Date d'effet non relevée : date de l'arrêté d'extension",
+        "debut_estime": true
+      },
+      "statut": "brouillon",
+      "source": [
+        {
+          "texte": "KALITEXT000051843347",
+          "article": "KALIARTI000051843354",
+          "num": "4",
+          "titre_texte": "Avenant n° 4 du 21 mars 2025 à l'accord du 14 juin 2017 relatif à la formation professionnelle",
+          "extension": "2026-04-04"
+        }
+      ],
+      "parametres": {
+        "type": "formation",
+        "organisme": "OPCO EP",
+        "lignes": [
+          {
+            "libelle": "Contribution conventionnelle formation",
+            "salaries": "Moins de 11 salariés",
+            "taux": 0.05,
+            "unite": "pourcent",
+            "assiette": "Rémunérations de l'année de référence"
+          },
+          {
+            "libelle": "Contribution conventionnelle formation",
+            "salaries": "11 à 49 salariés",
+            "taux": 0.1,
+            "unite": "pourcent",
+            "assiette": "Rémunérations de l'année de référence"
+          },
+          {
+            "libelle": "Contribution conventionnelle formation",
+            "salaries": "50 à 299 salariés",
+            "taux": 0.15,
+            "unite": "pourcent",
+            "assiette": "Rémunérations de l'année de référence"
+          },
+          {
+            "libelle": "Contribution conventionnelle formation",
+            "salaries": "300 salariés et plus",
+            "taux": 0.25,
+            "unite": "pourcent",
+            "assiette": "Rémunérations de l'année de référence"
+          }
+        ]
+      }
+    },
+    {
+      "id": "taux.paritarisme.2026",
+      "theme": "taux",
+      "effet": {
+        "debut": "2026-07-11",
+        "fin": null,
+        "condition": "Avenant n° 5 du 13 avril 2026, étendu en juillet 2026 ; Date d'effet non relevée : date de l'arrêté d'extension",
+        "debut_estime": true
+      },
+      "statut": "brouillon",
+      "source": [
+        {
+          "texte": "KALITEXT000054426672",
+          "article": "KALIARTI000054426681",
+          "num": "3",
+          "titre_texte": "Avenant n° 5 du 13 avril 2026 à l'accord du 13 juin 2000 relatif à la création d'un fonds de financement du paritarisme",
+          "extension": "2026-07-11"
+        }
+      ],
+      "parametres": {
+        "type": "paritarisme",
+        "lignes": [
+          {
+            "libelle": "Contribution au paritarisme : part forfaitaire",
+            "salaries": "Par entreprise (SIREN) et par établissement (SIRET)",
+            "montant": 48,
+            "unite": "euros_an"
+          },
+          {
+            "libelle": "Contribution au paritarisme : part proportionnelle",
+            "assiette": "Masse salariale brute N-1",
+            "taux": 0.1,
+            "taux_employeur": 0.1,
+            "unite": "pourcent"
+          }
+        ]
+      }
     }
   ],
   "sans_disposition": {

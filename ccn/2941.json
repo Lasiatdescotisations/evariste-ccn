@@ -1259,6 +1259,155 @@
       "notes": [
         "Reprise automatique de l'outil de calcul d'indemnités V4.10 (moteur contrôlé contre le simulateur du Code du travail numérique). Barème en mois de salaire de référence, calculé pour un salarié de 45 ans (et 58 ans si l'âge change le montant)."
       ]
+    },
+    {
+      "id": "taux.prevoyance.2021",
+      "theme": "taux",
+      "effet": {
+        "debut": "2021-11-26",
+        "fin": null,
+        "condition": "Avenant n° 46-2021 du 21 janvier 2021, étendu en novembre 2021 ; Date d'effet non relevée : date de l'arrêté d'extension",
+        "debut_estime": true
+      },
+      "statut": "brouillon",
+      "source": [
+        {
+          "texte": "KALITEXT000043941329",
+          "article": "KALIARTI000043941337",
+          "num": "3",
+          "titre_texte": "Avenant n° 46-2021 du 21 janvier 2021 relatif au régime de prévoyance",
+          "extension": "2021-11-26"
+        }
+      ],
+      "parametres": {
+        "type": "prevoyance",
+        "lignes": [
+          {
+            "libelle": "Prévoyance et maintien de revenu",
+            "assiette": "Tranches A et B (salaire brut)",
+            "taux": 4.6,
+            "taux_employeur": 3.21,
+            "taux_salarie": 1.39,
+            "unite": "pourcent"
+          },
+          {
+            "libelle": "Portabilité (cotisation additionnelle)",
+            "assiette": "Tranches A et B",
+            "taux": 0.29,
+            "taux_employeur": 0.2,
+            "taux_salarie": 0.09,
+            "unite": "pourcent"
+          }
+        ]
+      }
+    },
+    {
+      "id": "taux.sante.2025",
+      "theme": "taux",
+      "effet": {
+        "debut": "2025-03-05",
+        "fin": null,
+        "condition": "Avenant n° 64/2024 du 27 septembre 2024, étendu en mars 2025 ; Date d'effet non relevée : date de l'arrêté d'extension",
+        "debut_estime": true
+      },
+      "statut": "brouillon",
+      "source": [
+        {
+          "texte": "KALITEXT000051315026",
+          "article": "KALIARTI000051315033",
+          "num": "3",
+          "titre_texte": "Avenant n° 64/2024 du 27 septembre 2024 relatif au régime complémentaire de santé",
+          "extension": "2025-03-05"
+        }
+      ],
+      "parametres": {
+        "type": "sante",
+        "lignes": [
+          {
+            "libelle": "Frais de santé : base, salarié seul",
+            "salaries": "Régime général",
+            "assiette": "PMSS",
+            "taux": 1.314,
+            "unite": "pourcent_pmss",
+            "repartition": "58 % employeur, 42 % salarié"
+          },
+          {
+            "libelle": "Frais de santé : base, salarié seul",
+            "salaries": "Alsace-Moselle",
+            "assiette": "PMSS",
+            "taux": 0.852,
+            "unite": "pourcent_pmss",
+            "repartition": "58 % employeur, 42 % salarié"
+          }
+        ]
+      },
+      "notes": [
+        "Répartition 58 / 42 lue dans l'avenant n° 60/2023."
+      ]
+    },
+    {
+      "id": "taux.formation.2018",
+      "theme": "taux",
+      "effet": {
+        "debut": "2018-01-19",
+        "fin": null,
+        "condition": "Art. 25 de la convention, version étendue en janvier 2018 ; Date d'effet non relevée : date de l'arrêté d'extension",
+        "debut_estime": true
+      },
+      "statut": "brouillon",
+      "source": [
+        {
+          "texte": "KALITEXT000025805457",
+          "article": "KALIARTI000036514663",
+          "num": "25",
+          "titre_texte": "Texte de base : Convention collective nationale de la branche de l'aide, de l'accompagnement, des soins et des services à domicile du 21 mai 2010",
+          "extension": "2018-01-19"
+        }
+      ],
+      "parametres": {
+        "type": "formation",
+        "lignes": [
+          {
+            "libelle": "Contribution formation (légale + conventionnelle)",
+            "assiette": "Masse salariale brute",
+            "taux": 2.04,
+            "unite": "pourcent",
+            "condition": "Part conventionnelle de 1,49 % à 1,04 % selon la taille"
+          }
+        ]
+      }
+    },
+    {
+      "id": "taux.paritarisme.2016",
+      "theme": "taux",
+      "effet": {
+        "debut": "2016-10-04",
+        "fin": null,
+        "condition": "Avenant n° 26-2016 du 27 janvier 2016, étendu en octobre 2016 ; Date d'effet non relevée : date de l'arrêté d'extension",
+        "debut_estime": true
+      },
+      "statut": "brouillon",
+      "source": [
+        {
+          "texte": "KALITEXT000033106206",
+          "article": "KALIARTI000033106210",
+          "num": "1er",
+          "titre_texte": "Avenant n° 26-2016 du 27 janvier 2016 relatif au paritarisme",
+          "extension": "2016-10-04"
+        }
+      ],
+      "parametres": {
+        "type": "paritarisme",
+        "lignes": [
+          {
+            "libelle": "Cotisation paritarisme",
+            "assiette": "Masse salariale (dès le premier euro)",
+            "taux": 0.04,
+            "taux_employeur": 0.04,
+            "unite": "pourcent"
+          }
+        ]
+      }
     }
   ],
   "sans_disposition": {

@@ -1068,6 +1068,76 @@
       "notes": [
         "Reprise automatique de l'outil de calcul d'indemnités V4.10 (moteur contrôlé contre le simulateur du Code du travail numérique). Barème en mois de salaire de référence, calculé pour un salarié de 45 ans (et 58 ans si l'âge change le montant)."
       ]
+    },
+    {
+      "id": "taux.prevoyance.2019",
+      "theme": "taux",
+      "effet": {
+        "debut": "2019-10-09",
+        "fin": null,
+        "condition": "Accord du 13 novembre 2018, étendu en octobre 2019 ; Date d'effet non relevée : date de l'arrêté d'extension",
+        "debut_estime": true
+      },
+      "statut": "brouillon",
+      "source": [
+        {
+          "texte": "KALITEXT000038544916",
+          "article": "KALIARTI000038544928",
+          "num": "7",
+          "titre_texte": "Accord du 13 novembre 2018 relatif à la création d'un régime de prévoyance obligatoire",
+          "extension": "2019-10-09"
+        }
+      ],
+      "parametres": {
+        "type": "prevoyance",
+        "lignes": [
+          {
+            "libelle": "Prévoyance : répartition de la cotisation",
+            "taux_employeur": 70,
+            "taux_salarie": 30,
+            "repartition": "70 % employeur au minimum, 30 % salarié"
+          }
+        ]
+      }
+    },
+    {
+      "id": "taux.formation.2027",
+      "theme": "taux",
+      "effet": {
+        "debut": "2027-01-01",
+        "fin": null,
+        "condition": "Collecte 2027 (avenant n° 4 du 13 mars 2026, étendu en novembre 2026)"
+      },
+      "statut": "brouillon",
+      "source": [
+        {
+          "texte": "KALITEXT000055028286",
+          "article": "KALIARTI000055028290",
+          "num": "1er",
+          "titre_texte": "Avenant n° 4 du 13 mars 2026 à l'accord du 26 mai 2021 relatif à la formation professionnelle tout au long de la vie",
+          "extension": "2026-11-19"
+        }
+      ],
+      "parametres": {
+        "type": "formation",
+        "organisme": "OPCO Atlas",
+        "lignes": [
+          {
+            "libelle": "Contribution conventionnelle supplémentaire",
+            "salaries": "Moins de 11 salariés",
+            "taux": 0.65,
+            "unite": "pourcent",
+            "assiette": "Masse salariale brute N-1"
+          },
+          {
+            "libelle": "Contribution conventionnelle supplémentaire",
+            "salaries": "11 salariés et plus",
+            "taux": 0.2,
+            "unite": "pourcent",
+            "assiette": "Masse salariale brute N-1"
+          }
+        ]
+      }
     }
   ],
   "sans_disposition": {

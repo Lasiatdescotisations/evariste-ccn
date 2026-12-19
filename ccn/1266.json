@@ -1585,6 +1585,72 @@
       "notes": [
         "Reprise automatique de l'outil de calcul d'indemnités V4.10 (moteur contrôlé contre le simulateur du Code du travail numérique). Barème en mois de salaire de référence, calculé pour un salarié de 45 ans (et 58 ans si l'âge change le montant)."
       ]
+    },
+    {
+      "id": "taux.prevoyance.2025",
+      "theme": "taux",
+      "effet": {
+        "debut": "2025-12-16",
+        "fin": null,
+        "condition": "Avenant n° 69 du 25 juin 2025, étendu en décembre 2025 ; Date d'effet non relevée : date de l'arrêté d'extension",
+        "debut_estime": true
+      },
+      "statut": "brouillon",
+      "source": [
+        {
+          "texte": "KALITEXT000052288869",
+          "article": "KALIARTI000052288887",
+          "num": "7",
+          "titre_texte": "Avenant n° 69 du 25 juin 2025 relatif à la mise en place d'un régime de prévoyance complémentaire par recommandation",
+          "extension": "2025-12-16"
+        }
+      ],
+      "parametres": {
+        "type": "prevoyance",
+        "lignes": [
+          {
+            "libelle": "Prévoyance (régime recommandé)",
+            "assiette": "Salaire de référence",
+            "taux": 1.03,
+            "taux_employeur": 0.515,
+            "taux_salarie": 0.515,
+            "unite": "pourcent",
+            "repartition": "Parts égales ; incapacité 0,30 % à la charge du salarié ; dont reprise de passifs 0,10 %"
+          }
+        ]
+      }
+    },
+    {
+      "id": "taux.paritarisme.2024",
+      "theme": "taux",
+      "effet": {
+        "debut": "2024-11-08",
+        "fin": null,
+        "condition": "Avenant n° 66 du 15 avril 2024, étendu en novembre 2024 ; Date d'effet non relevée : date de l'arrêté d'extension",
+        "debut_estime": true
+      },
+      "statut": "brouillon",
+      "source": [
+        {
+          "texte": "KALITEXT000050135916",
+          "article": "KALIARTI000050135924",
+          "num": "5",
+          "titre_texte": "Avenant n° 66 du 15 avril 2024 relatif à la création d'une contribution conventionnelle au paritarisme",
+          "extension": "2024-11-08"
+        }
+      ],
+      "parametres": {
+        "type": "paritarisme",
+        "lignes": [
+          {
+            "libelle": "Contribution conventionnelle au paritarisme",
+            "assiette": "Masse salariale N-1",
+            "taux": 0.016,
+            "taux_employeur": 0.016,
+            "unite": "pourcent"
+          }
+        ]
+      }
     }
   ],
   "sans_disposition": {

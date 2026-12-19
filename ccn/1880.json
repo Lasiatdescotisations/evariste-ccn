@@ -2075,6 +2075,114 @@
       "notes": [
         "Reprise automatique de l'outil de calcul d'indemnités V4.10 (moteur contrôlé contre le simulateur du Code du travail numérique). Barème en mois de salaire de référence, calculé pour un salarié de 45 ans (et 58 ans si l'âge change le montant)."
       ]
+    },
+    {
+      "id": "taux.prevoyance.2021",
+      "theme": "taux",
+      "effet": {
+        "debut": "2021-01-01",
+        "fin": null,
+        "condition": "1er janvier 2021 (avenant n° 10 du 1er septembre 2020)"
+      },
+      "statut": "brouillon",
+      "source": [
+        {
+          "texte": "KALITEXT000043145526",
+          "article": "KALIARTI000043145537",
+          "num": "3",
+          "titre_texte": "Avenant n° 10 du 1er septembre 2020 relatif au régime de prévoyance",
+          "extension": "2021-06-04"
+        }
+      ],
+      "parametres": {
+        "type": "prevoyance",
+        "lignes": [
+          {
+            "libelle": "Prévoyance",
+            "assiette": "Salaire brut",
+            "taux": 1.69,
+            "taux_employeur": 0.89,
+            "taux_salarie": 0.8,
+            "unite": "pourcent",
+            "condition": "Dont rentes OCIRP 0,15 %"
+          }
+        ]
+      }
+    },
+    {
+      "id": "taux.sante.2015",
+      "theme": "taux",
+      "effet": {
+        "debut": "2015-12-26",
+        "fin": null,
+        "condition": "Accord du 30 juin 2015, étendu en décembre 2015 ; Date d'effet non relevée : date de l'arrêté d'extension",
+        "debut_estime": true
+      },
+      "statut": "brouillon",
+      "source": [
+        {
+          "texte": "KALITEXT000031567588",
+          "article": "KALIARTI000031567601",
+          "num": "5",
+          "titre_texte": "Accord du 30 juin 2015 relatif aux frais de santé",
+          "extension": "2015-12-26"
+        }
+      ],
+      "parametres": {
+        "type": "sante",
+        "lignes": [
+          {
+            "libelle": "Frais de santé : répartition",
+            "taux_employeur": 60,
+            "taux_salarie": 40,
+            "repartition": "60 % employeur, 40 % salarié"
+          }
+        ]
+      }
+    },
+    {
+      "id": "taux.paritarisme.2026",
+      "theme": "taux",
+      "effet": {
+        "debut": "2026-01-01",
+        "fin": null,
+        "condition": "Collecte du 1er semestre 2026 (avenant n° 6 du 23 octobre 2025, étendu le 12 février 2026)"
+      },
+      "statut": "brouillon",
+      "source": [
+        {
+          "texte": "KALITEXT000023556576",
+          "article": "KALIARTI000053366896",
+          "num": "1er",
+          "titre_texte": "Accord du 21 septembre 2010 relatif au dialogue social",
+          "extension": "2026-02-12"
+        },
+        {
+          "texte": "KALITEXT000053366051",
+          "article": "KALIARTI000053366055",
+          "num": "1er",
+          "titre_texte": "Avenant n° 6 du 23 octobre 2025 à l'accord du 21 septembre 2010 relatif au dialogue social",
+          "extension": "2026-02-12"
+        }
+      ],
+      "parametres": {
+        "type": "paritarisme",
+        "lignes": [
+          {
+            "libelle": "Contribution au dialogue social",
+            "assiette": "Masse salariale brute (assiette formation)",
+            "taux": 0.02,
+            "taux_employeur": 0.02,
+            "unite": "pourcent"
+          },
+          {
+            "libelle": "Contribution forfaitaire",
+            "salaries": "Par établissement",
+            "montant": 45,
+            "unite": "euros_an"
+          }
+        ]
+      }
     }
   ],
   "sans_disposition": {

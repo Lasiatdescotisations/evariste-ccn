@@ -1862,6 +1862,71 @@
       "notes": [
         "Reprise automatique de l'outil de calcul d'indemnités V4.10 (moteur contrôlé contre le simulateur du Code du travail numérique). Barème en mois de salaire de référence, calculé pour un salarié de 45 ans (et 58 ans si l'âge change le montant)."
       ]
+    },
+    {
+      "id": "taux.formation.2026",
+      "theme": "taux",
+      "effet": {
+        "debut": "2026-04-04",
+        "fin": null,
+        "condition": "Accord du 2 juillet 2025, étendu en avril 2026 ; Date d'effet non relevée : date de l'arrêté d'extension",
+        "debut_estime": true
+      },
+      "statut": "brouillon",
+      "source": [
+        {
+          "texte": "KALITEXT000052344249",
+          "article": "KALIARTI000052344318",
+          "num": "20",
+          "titre_texte": "Accord du 2 juillet 2025 relatif à la formation professionnelle",
+          "extension": "2026-04-04"
+        }
+      ],
+      "parametres": {
+        "type": "formation",
+        "organisme": "OPCO EP",
+        "lignes": [
+          {
+            "libelle": "Contribution conventionnelle supplémentaire",
+            "salaries": "Entités de 1 à 299 salariés",
+            "assiette": "Masse salariale brute",
+            "taux": 0.35,
+            "unite": "pourcent"
+          }
+        ]
+      }
+    },
+    {
+      "id": "taux.paritarisme.2025",
+      "theme": "taux",
+      "effet": {
+        "debut": "2025-05-31",
+        "fin": null,
+        "condition": "Accord du 14 avril 2023 modifié (avenant n° 2), étendu en mai 2025 ; Date d'effet non relevée : date de l'arrêté d'extension",
+        "debut_estime": true
+      },
+      "statut": "brouillon",
+      "source": [
+        {
+          "texte": "KALITEXT000051149797",
+          "article": "KALIARTI000051691532",
+          "num": "1er",
+          "titre_texte": "Avenant n° 2 du 24 octobre 2024 à l'accord du 14 avril 2023 relatif au financement du paritarisme",
+          "extension": "2025-05-31"
+        }
+      ],
+      "parametres": {
+        "type": "paritarisme",
+        "lignes": [
+          {
+            "libelle": "Contribution au fonds du paritarisme",
+            "assiette": "Masse salariale (non-avocats et avocats salariés)",
+            "taux": 0.06,
+            "taux_employeur": 0.06,
+            "unite": "pourcent"
+          }
+        ]
+      }
     }
   ],
   "sans_disposition": {

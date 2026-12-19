@@ -1049,6 +1049,97 @@
       "notes": [
         "Reprise automatique de l'outil de calcul d'indemnités V4.10 (moteur contrôlé contre le simulateur du Code du travail numérique). Barème en mois de salaire de référence, calculé pour un salarié de 45 ans (et 58 ans si l'âge change le montant)."
       ]
+    },
+    {
+      "id": "taux.prevoyance.2026",
+      "theme": "taux",
+      "effet": {
+        "debut": "2026-01-01",
+        "fin": null,
+        "condition": "Exercice 2026 (accord du 22 janvier 2026, non étendu)"
+      },
+      "statut": "brouillon",
+      "source": [
+        {
+          "texte": "KALITEXT000054092256",
+          "article": "KALIARTI000054092260",
+          "num": "1er",
+          "titre_texte": "Accord du 22 janvier 2026 relatif aux cotisations annuelles obligatoires de prévoyance complémentaire de l'année 2026",
+          "extension": null
+        }
+      ],
+      "parametres": {
+        "type": "prevoyance",
+        "lignes": [
+          {
+            "libelle": "Prévoyance décès, incapacité, invalidité : part employeur",
+            "assiette": "Salaires bruts",
+            "taux": 0.75,
+            "taux_employeur": 0.75,
+            "unite": "pourcent"
+          },
+          {
+            "libelle": "Prévoyance décès, incapacité, invalidité : part salariale",
+            "assiette": "Salaire brut",
+            "taux": 0.15,
+            "taux_salarie": 0.15,
+            "unite": "pourcent"
+          },
+          {
+            "libelle": "Dépendance totale : part employeur",
+            "assiette": "Salaires bruts",
+            "taux": 0.1,
+            "taux_employeur": 0.1,
+            "unite": "pourcent"
+          }
+        ]
+      },
+      "notes": [
+        "Accord non étendu : appliqué ici à toute la branche, à confirmer."
+      ]
+    },
+    {
+      "id": "taux.formation.2025",
+      "theme": "taux",
+      "effet": {
+        "debut": "2025-01-01",
+        "fin": null,
+        "condition": "Accord du 12 décembre 2024 (non étendu)"
+      },
+      "statut": "brouillon",
+      "source": [
+        {
+          "texte": "KALITEXT000051472501",
+          "article": "KALIARTI000052029964",
+          "num": "3",
+          "titre_texte": "Accord du 12 décembre 2024 relatif à la participation financière des employeurs du notariat à la formation professionnelle",
+          "extension": null
+        }
+      ],
+      "parametres": {
+        "type": "formation",
+        "lignes": [
+          {
+            "libelle": "Contribution supplémentaire formation",
+            "salaries": "Offices de moins de 11 salariés",
+            "taux": 0.15,
+            "unite": "pourcent",
+            "assiette": "Masse salariale annuelle brute",
+            "condition": "Taux global : 0,70 % ou 1,30 % avec la contribution légale"
+          },
+          {
+            "libelle": "Contribution supplémentaire formation",
+            "salaries": "Offices de 11 salariés et plus",
+            "taux": 0.3,
+            "unite": "pourcent",
+            "assiette": "Masse salariale annuelle brute",
+            "condition": "Taux global : 0,70 % ou 1,30 % avec la contribution légale"
+          }
+        ]
+      },
+      "notes": [
+        "Accord non étendu : appliqué ici à toute la branche, à confirmer."
+      ]
     }
   ],
   "sans_disposition": {

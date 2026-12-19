@@ -1709,6 +1709,72 @@
       "notes": [
         "Reprise automatique de l'outil de calcul d'indemnités V4.10 (moteur contrôlé contre le simulateur du Code du travail numérique). Barème en mois de salaire de référence, calculé pour un salarié de 45 ans (et 58 ans si l'âge change le montant)."
       ]
+    },
+    {
+      "id": "taux.sante.2017",
+      "theme": "taux",
+      "effet": {
+        "debut": "2017-04-30",
+        "fin": null,
+        "condition": "Accord du 17 mai 2016, étendu en avril 2017 ; Date d'effet non relevée : date de l'arrêté d'extension",
+        "debut_estime": true
+      },
+      "statut": "brouillon",
+      "source": [
+        {
+          "texte": "KALITEXT000033136463",
+          "article": "KALIARTI000033136481",
+          "num": "8",
+          "titre_texte": "Accord du 17 mai 2016 relatif au régime professionnel de frais de santé",
+          "extension": "2017-04-30"
+        }
+      ],
+      "parametres": {
+        "type": "sante",
+        "lignes": [
+          {
+            "libelle": "Frais de santé : salarié (adhésion obligatoire)",
+            "salaries": "Régime général",
+            "assiette": "PMSS",
+            "taux": 1.14,
+            "unite": "pourcent_pmss",
+            "repartition": "50 % employeur, 50 % salarié"
+          }
+        ]
+      }
+    },
+    {
+      "id": "taux.paritarisme.2021",
+      "theme": "taux",
+      "effet": {
+        "debut": "2021-01-01",
+        "fin": null,
+        "condition": "Accord du 1er décembre 2020 (art. 7.1), montant fixé pour 2021"
+      },
+      "statut": "brouillon",
+      "source": [
+        {
+          "texte": "KALITEXT000043710363",
+          "article": "KALIARTI000049624391",
+          "num": "7.1",
+          "titre_texte": "Accord du 1er décembre 2020 relatif à la mise en place de la CPPNI, à l'organisation et aux moyens accordés au dialogue social",
+          "extension": "2024-12-24"
+        }
+      ],
+      "parametres": {
+        "type": "paritarisme",
+        "lignes": [
+          {
+            "libelle": "Contribution conventionnelle au dialogue social",
+            "salaries": "Par entité juridique (SIREN)",
+            "montant": 70,
+            "unite": "euros_an"
+          }
+        ]
+      },
+      "notes": [
+        "Montant de 2021 ; il est ensuite fixé chaque année par la CPPNI, à vérifier pour l'année en cours."
+      ]
     }
   ],
   "sans_disposition": {

@@ -1386,6 +1386,82 @@
       "notes": [
         "Reprise automatique de l'outil de calcul d'indemnités V4.10 (moteur contrôlé contre le simulateur du Code du travail numérique). Barème en mois de salaire de référence, calculé pour un salarié de 45 ans (et 58 ans si l'âge change le montant)."
       ]
+    },
+    {
+      "id": "taux.prevoyance.2026",
+      "theme": "taux",
+      "effet": {
+        "debut": "2026-06-05",
+        "fin": null,
+        "condition": "Accord du 12 mai 2025, étendu en juin 2026 ; Date d'effet non relevée : date de l'arrêté d'extension",
+        "debut_estime": true
+      },
+      "statut": "brouillon",
+      "source": [
+        {
+          "texte": "KALITEXT000053721717",
+          "article": "KALIARTI000053721725",
+          "num": "3.1",
+          "titre_texte": "Accord du 12 mai 2025 relatif au degré élevé de solidarité en prévoyance",
+          "extension": "2026-06-05"
+        }
+      ],
+      "parametres": {
+        "type": "prevoyance",
+        "lignes": [
+          {
+            "libelle": "Degré élevé de solidarité (DES)",
+            "salaries": "Salariés permanents des entreprises visées (art. 3.1)",
+            "assiette": "Tranche 1",
+            "taux": 0.28,
+            "unite": "pourcent",
+            "condition": "Contribution minimale, en plus du régime de prévoyance"
+          }
+        ]
+      }
+    },
+    {
+      "id": "taux.sante.2026",
+      "theme": "taux",
+      "effet": {
+        "debut": "2026-01-01",
+        "fin": null,
+        "condition": "1er janvier 2026 (accord du 19 juillet 2024, art. 13)"
+      },
+      "statut": "brouillon",
+      "source": [
+        {
+          "texte": "KALITEXT000050394834",
+          "article": "KALIARTI000050394905",
+          "num": "13",
+          "titre_texte": "Accord du 19 juillet 2024 relatif au régime obligatoire de frais de santé des salariés hors salariés intermittents du spectacle",
+          "extension": "2025-03-22"
+        }
+      ],
+      "parametres": {
+        "type": "sante",
+        "lignes": [
+          {
+            "libelle": "Frais de santé : cotisation globale",
+            "salaries": "Socle",
+            "assiette": "PMSS",
+            "taux": 1.44,
+            "unite": "pourcent_pmss",
+            "condition": "Employeur : au moins 50 %"
+          },
+          {
+            "libelle": "Frais de santé : cotisation globale",
+            "salaries": "Annexe II",
+            "assiette": "PMSS",
+            "taux": 1.84,
+            "unite": "pourcent_pmss",
+            "condition": "Employeur : au moins 50 %"
+          }
+        ],
+        "notes": [
+          "Au 1er janvier 2027 : socle 1,60 %, annexe II 1,94 % ; socle 1,75 % en 2028. Salariés hors intermittents du spectacle."
+        ]
+      }
     }
   ],
   "sans_disposition": {

@@ -1297,6 +1297,41 @@
       "notes": [
         "Reprise automatique de l'outil de calcul d'indemnités V4.10 (moteur contrôlé contre le simulateur du Code du travail numérique). Barème en mois de salaire de référence, calculé pour un salarié de 45 ans (et 58 ans si l'âge change le montant)."
       ]
+    },
+    {
+      "id": "taux.formation.2015",
+      "theme": "taux",
+      "effet": {
+        "debut": "2015-11-26",
+        "fin": null,
+        "condition": "Accord du 9 février 2015, étendu en novembre 2015 ; Date d'effet non relevée : date de l'arrêté d'extension",
+        "debut_estime": true
+      },
+      "statut": "brouillon",
+      "source": [
+        {
+          "texte": "KALITEXT000030733214",
+          "article": "KALIARTI000030733256",
+          "num": "15",
+          "titre_texte": "Accord du 9 février 2015 relatif à la formation professionnelle",
+          "extension": "2015-11-26"
+        }
+      ],
+      "parametres": {
+        "type": "formation",
+        "lignes": [
+          {
+            "libelle": "Contribution CPF conventionnelle",
+            "salaries": "Entreprises de plus de 10 salariés",
+            "assiette": "Masse salariale",
+            "taux": 0.2,
+            "unite": "pourcent"
+          }
+        ]
+      },
+      "notes": [
+        "Contribution antérieure à la réforme de 2018 : maintien à vérifier."
+      ]
     }
   ],
   "sans_disposition": {

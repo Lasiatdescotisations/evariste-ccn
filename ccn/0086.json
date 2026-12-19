@@ -1701,6 +1701,92 @@
       "notes": [
         "Reprise automatique de l'outil de calcul d'indemnités V4.10 (moteur contrôlé contre le simulateur du Code du travail numérique). Barème en mois de salaire de référence, calculé pour un salarié de 45 ans (et 58 ans si l'âge change le montant)."
       ]
+    },
+    {
+      "id": "taux.formation.2020",
+      "theme": "taux",
+      "effet": {
+        "debut": "2020-02-17",
+        "fin": null,
+        "condition": "Accord du 25 avril 2019, étendu le 17 février 2020 ; Date d'effet non relevée : date de l'arrêté d'extension",
+        "debut_estime": true
+      },
+      "statut": "brouillon",
+      "source": [
+        {
+          "texte": "KALITEXT000039117174",
+          "article": "KALIARTI000039117279",
+          "num": "28.1.2",
+          "titre_texte": "Accord du 25 avril 2019 relatif à l'emploi et à la formation professionnelle",
+          "extension": "2020-02-17"
+        },
+        {
+          "texte": "KALITEXT000039117174",
+          "article": "KALIARTI000039117282",
+          "num": "28.2.2",
+          "titre_texte": "Accord du 25 avril 2019 relatif à l'emploi et à la formation professionnelle",
+          "extension": "2020-02-17"
+        }
+      ],
+      "parametres": {
+        "type": "formation",
+        "organisme": "Afdas",
+        "lignes": [
+          {
+            "libelle": "Contribution conventionnelle complémentaire",
+            "salaries": "Moins de 11 salariés",
+            "taux": 0.3,
+            "unite": "pourcent",
+            "assiette": "Masse salariale brute"
+          },
+          {
+            "libelle": "Contribution conventionnelle complémentaire",
+            "salaries": "11 salariés et plus",
+            "taux": 0.3,
+            "unite": "pourcent",
+            "assiette": "Masse salariale brute"
+          }
+        ]
+      }
+    },
+    {
+      "id": "taux.paritarisme.2020",
+      "theme": "taux",
+      "effet": {
+        "debut": "2020-04-03",
+        "fin": null,
+        "condition": "Avenant n° 1 du 16 novembre 2018, étendu le 3 avril 2020 ; Date d'effet non relevée : date de l'arrêté d'extension",
+        "debut_estime": true
+      },
+      "statut": "brouillon",
+      "source": [
+        {
+          "texte": "KALITEXT000038418066",
+          "article": "KALIARTI000038418079",
+          "num": "3.1",
+          "titre_texte": "Avenant n° 1 du 16 novembre 2018 à l'accord du 18 avril 2013 relatif à l'organisation et au financement du paritarisme",
+          "extension": "2020-04-03"
+        }
+      ],
+      "parametres": {
+        "type": "paritarisme",
+        "lignes": [
+          {
+            "libelle": "Contribution au paritarisme : part forfaitaire",
+            "salaries": "Par entreprise",
+            "montant": 25,
+            "unite": "euros_an"
+          },
+          {
+            "libelle": "Contribution au paritarisme : part proportionnelle",
+            "assiette": "Masse salariale brute N-1 (retraite complémentaire)",
+            "taux": 0.03,
+            "taux_employeur": 0.03,
+            "unite": "pourcent",
+            "condition": "Total annuel entre 50 € et 5 000 € par entreprise"
+          }
+        ]
+      }
     }
   ],
   "sans_disposition": {
