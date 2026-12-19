@@ -105,10 +105,10 @@ ul.syn li.m-warn{list-style:none;margin-left:-1.1rem;padding:4px 10px;border-lef
 .calc{margin:12px 0 0;font-size:15px}.calc td:first-child{width:12em;color:var(--mut)}
 .cit{font-size:14px;color:var(--mut)}.cit q{font-style:italic}
 .favb{min-height:40px;padding:4px 14px;font-size:15px;margin:0}
-.kpr{display:none;margin-left:auto;text-align:right;font:600 15px/1.25 var(--fh);color:var(--hd-ink);max-width:40ch}.kpr small{display:block;font:500 12px var(--fn);color:var(--hd-mut);letter-spacing:.04em}
+.kpr{display:none;text-align:left;padding-left:16px;border-left:2px solid var(--hd-line,var(--line));font:600 15px/1.25 var(--fh);color:var(--hd-ink);max-width:40ch}.kpr small{display:block;font:500 12px var(--fn);color:var(--hd-mut);letter-spacing:.04em}
 #kpiw.fixe{position:fixed;top:0;left:0;right:0;z-index:50;margin:0;padding:8px max(5vw,16px);background:var(--hd);color:var(--hd-ink);box-shadow:0 2px 10px rgba(0,0,0,.18);border-bottom:1px solid var(--hd-line,var(--line));gap:8px 28px}
 #kpiw.fixe .kpr{display:block}#kpiw.fixe .kpi{gap:4px 22px}#kpiw.fixe .kpi b{font-size:20px}#kpiw.fixe .favb{min-height:36px;padding-block:4px}
-@media(max-width:600px){#kpiw.fixe{padding:6px 12px;gap:4px 14px}#kpiw.fixe .kpi{gap:2px 14px}#kpiw.fixe .kpi b{font-size:16px}#kpiw.fixe .kpi span{font-size:11px}#kpiw.fixe .favb{display:none}#kpiw.fixe .kpr{flex:1 0 100%;text-align:left;margin:0;font-size:13px}}
+@media(max-width:600px){#kpiw.fixe{padding:6px 12px;gap:4px 14px}#kpiw.fixe .kpi{gap:2px 14px}#kpiw.fixe .kpi b{font-size:16px}#kpiw.fixe .kpi span{font-size:11px}#kpiw.fixe .favb{display:none}#kpiw.fixe .kpr{flex:1 0 100%;text-align:left;margin:0;padding:0;border:0;font-size:13px}}
 .kpiw{display:flex;flex-wrap:wrap;align-items:center;gap:12px 40px;margin-top:20px}.kpiw .kpi{margin-top:0}
 .c3f.dz,.c3h.dz{outline:3px dashed var(--acc);outline-offset:4px}.c3f.dz{background:var(--bg)}.c3r[draggable=true]{cursor:grab}.c3r.dg,.cb.g.dg{opacity:.45}
 .c3dn{margin:2px 8px 0;font-size:13px;color:var(--mut)}
@@ -180,7 +180,7 @@ ul.syn li.m-warn{list-style:none;margin-left:-1.1rem;padding:4px 10px;border-lef
 :root[data-da=a] .c3d{--fc:"Source Serif 4",Georgia,serif;--brad:2px 4px 4px 2px}:root[data-da=b] .c3d{--brad:2px 5px 5px 2px}:root[data-da=o] .c3d{--fc:"Space Grotesk",Inter,sans-serif;--brad:4px 12px 12px 4px;--ci:#0b0b0b}
 .c3d h2{font-size:20px;margin:0 0 6px}.c3d h2 span{font-family:var(--fn);opacity:.7;margin-left:6px}
 .c3f{flex:0 1 360px;background:var(--soft);color:var(--ink);border-radius:min(var(--rad),14px);padding:14px 10px;display:flex;flex-direction:column;gap:4px;max-height:600px;overflow-y:auto}
-.c3f h2{margin:0 8px 6px}.c3tg{border:0;background:none;color:inherit;font:inherit;padding:0;margin:0;min-height:40px;cursor:pointer;text-align:left}.c3tg:hover{text-decoration:underline}.c3tg span{font-family:var(--fn);font-weight:400;opacity:.7;margin-left:6px}.c3rp{font-size:14px;color:var(--hd-mut)}.c3k .c3r{width:100%;background:var(--bg);color:var(--ink)}.c3k .c3r small,.c3k .c3r i{color:var(--mut)}.c3e{margin:4px 8px;font-size:14px;color:var(--mut)}
+.c3f h2{margin:0 8px 6px}#c3d .c3tg{font:inherit;letter-spacing:inherit}.c3tg{border:0;background:none;color:inherit;font:inherit;padding:0;margin:0;min-height:40px;cursor:pointer;text-align:left}.c3tg:hover{text-decoration:underline}.c3tg span{font-family:var(--fn);font-weight:400;opacity:.7;margin-left:6px}.c3rp{font-size:14px;color:var(--hd-mut)}.c3k .c3r{width:100%;background:var(--bg);color:var(--ink)}.c3k .c3r small,.c3k .c3r i{color:var(--mut)}.c3e{margin:4px 8px;font-size:14px;color:var(--mut)}
 .c3r{display:flex;align-items:center;gap:18px;width:100%;min-height:82px;border:0;background:none;color:inherit;text-align:left;padding:6px 10px 6px 20px;perspective:600px;border-radius:min(var(--rad),10px)}
 .c3r:hover,.c3r[aria-pressed=true]{background:var(--bg)}.c3r[aria-pressed=true]{box-shadow:inset 4px 0 0 var(--acc)}
 .c3r>span:last-child{display:flex;flex-direction:column;gap:1px}.c3r small{font:500 13px var(--fn);color:var(--mut)}.c3r b{font:700 17px/1.15 var(--fh)}.c3r i{font-style:normal;font-size:13px;color:var(--mut)}
