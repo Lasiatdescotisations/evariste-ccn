@@ -35,7 +35,8 @@ h1{font-size:clamp(30px,4.6vw,44px);font-weight:700}h2{font-size:24px}h3{font-si
 .ccns .lsh{flex:1 0 100%;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 16px;margin-top:8px;padding-top:8px;border-top:1px solid var(--line)}
 #ccns .lsh .lst{border:0;background:none;color:var(--hd-ink);padding:6px 2px;margin:0;font:600 15px var(--f);min-height:40px;cursor:pointer}#ccns .lsh .lst span,.ccns .lsn span{font-family:var(--fn);font-weight:400;opacity:.7;margin-left:4px}.ccns .lsn{font:600 15px var(--f);color:var(--hd-ink)}
 .ccns .lstri{display:flex;align-items:center;gap:8px;font-size:14px;color:var(--hd-mut)}.ccns .lstri select{min-height:36px;padding:2px 8px;font:inherit;color:var(--ink);background:var(--hd-in);border:1px solid var(--hd-line);border-radius:min(var(--rad),8px)}
-:root[data-da=o] .ccns .lstri select{color:#0b0b0b}:root[data-da=b] .ccns .lstri select{color:#1a2433}
+:root[data-da=o] .ccns .lstri select,:root[data-da=o] .c3hd .lstri select{color:#0b0b0b}:root[data-da=b] .ccns .lstri select,:root[data-da=b] .c3hd .lstri select{color:#1a2433}
+.c3hd .lstri{display:flex;align-items:center;gap:8px;font-size:14px;color:var(--hd-mut);margin-right:8px}.c3hd .lstri select{min-height:40px;padding:2px 8px;font:inherit;color:var(--ink);background:var(--hd-in);border:1px solid var(--hd-line);border-radius:min(var(--rad),8px)}.c3c[hidden]{display:none}
 .ccns .lsg{flex:1 0 100%;display:flex;flex-wrap:wrap;gap:6px}.ccns .lsg[hidden]{display:none}.ccns .lsec{flex:1 0 100%;margin:8px 0 0;font:600 12px var(--f);letter-spacing:.06em;text-transform:uppercase;color:var(--hd-mut)}
 button{font:inherit;cursor:pointer;min-height:44px;border-radius:var(--rad);padding:8px 16px;border:1px solid currentColor;background:transparent;color:inherit}
 button:focus-visible,input:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
@@ -271,8 +272,8 @@ const favS=id=>fav.has(id),favA=id=>fav.has(id+":a"),favAny=id=>favS(id)||favA(i
 const orgAdh=c=>c.regles.find(r=>r.champ?.adherents)?.champ.adherents[0]||"";
 const favKey=()=>adh&&hasAdh(D.find(x=>x.idcc===cur))?cur+":a":cur;
 let fa="c";try{if(localStorage.getItem("ccnx_fa")==="d")fa="d"}catch(_){}
-let lsOpen=false,lsTri="alpha";try{const o=JSON.parse(localStorage.getItem("ccnx_liste")||"{}");lsOpen=!!o.open;if(["alpha","idcc","secteur"].includes(o.tri))lsTri=o.tri}catch(_){}
-const saveLs=()=>{try{localStorage.setItem("ccnx_liste",JSON.stringify({open:lsOpen,tri:lsTri}))}catch(_){}};
+let lsOpen=false,lsTri="alpha",tri3="secteur";try{const o=JSON.parse(localStorage.getItem("ccnx_liste")||"{}");lsOpen=!!o.open;if(["alpha","idcc","secteur"].includes(o.tri))lsTri=o.tri;if(["secteur","nom","idcc"].includes(o.tri3))tri3=o.tri3}catch(_){}
+const saveLs=()=>{try{localStorage.setItem("ccnx_liste",JSON.stringify({open:lsOpen,tri:lsTri,tri3}))}catch(_){}};
 let cur=D[0]?.idcc,th="synthese",adh=false,vue="ccn",cts=CT?.sections?.[0]?.id;
 try{const s=JSON.parse(localStorage.getItem("ccnx")||"{}");if(D.some(c=>c.idcc===s.c))cur=s.c;if(s.t)th=s.t;adh=!!s.a;if(s.v==="ct"&&CT?.sections?.length)vue="ct";if(CT?.sections?.some(x=>x.id===s.s))cts=s.s}catch(_){}
 const lib=(c,id)=>{for(const g of c.classifications)for(const n of g.niveaux)if(n.id===id)return n.libelle;return id};
@@ -411,16 +412,16 @@ function favRows(fl){const T=c=>`<small>IDCC ${e(c.idcc)}</small><b>${e(c.titre_
  return fl.flatMap(c=>[favS(c.idcc)&&[c,0],favA(c.idcc)&&[c,1]].filter(Boolean)).map(([c,a])=>`<button class="c3r" data-c="${e(c.idcc)}"${dA(c,a)}>${cbP(c,a)}<span>${T(c)}${a?`<i class="va">Version adhérente${orgAdh(c)?" · "+e(orgAdh(c)):""}</i>`:`<i>${e(famOf(c))}</i>`}</span></button>`).join("")}
 function draw3d(L){
  const box=document.getElementById("c3d"),fl=L.map(x=>x[0]).filter(c=>favAny(c.idcc));
- const ol=L.map(x=>x[0]).filter(c=>!favAny(c.idcc)).sort((a,b)=>FAM.findIndex(f=>f[0]===secOf(a))-FAM.findIndex(f=>f[0]===secOf(b))||a.idcc.localeCompare(b.idcc));
+ const k3n=c=>nrm(c.titre_court||c.titre),ol=L.map(x=>x[0]).filter(c=>!favAny(c.idcc)).sort(tri3==="nom"?(a,b)=>k3n(a).localeCompare(k3n(b)):tri3==="idcc"?(a,b)=>a.idcc.localeCompare(b.idcc):(a,b)=>FAM.findIndex(f=>f[0]===secOf(a))-FAM.findIndex(f=>f[0]===secOf(b))||a.idcc.localeCompare(b.idcc));
  const n=ol.length,key=fa+[...fav].sort().join()+"|"+fl.map(c=>c.idcc).join()+"|"+ol.map(c=>c.idcc).join();ol3=ol;
  const ic=ol.findIndex(c=>c.idcc===cur);if(ic>=0)t3=ic;else if(t3>=n)t3=0;
  const neuf=key!==k3;k3=key;
  if(neuf){const secs=FAM.filter(f=>ol.some(c=>secOf(c)===f[0]));
   box.innerHTML=`<div class="c3f"><h2>Mes favoris<span>${fa==="d"?fl.length:fl.reduce((n,c)=>n+favS(c.idcc)+favA(c.idcc),0)}</span></h2>${fl.length?favRows(fl):`<div class="c3e">${q.trim()?"Aucun favori ne correspond à la recherche.":"Aucun favori pour l'instant : choisissez une convention puis « Ajouter à mes favoris »."}</div>`}</div>
-<div class="c3h"><div class="c3hd"><h2>Autres conventions<span>${n}</span></h2><div><button type="button" data-m="-1" aria-label="Convention précédente">↑</button><button type="button" data-m="1" aria-label="Convention suivante">↓</button></div></div>
+<div class="c3h"><div class="c3hd"><h2>Autres conventions<span>${n}</span></h2><div><label class="lstri">Trier par <select id="tri3">${[["secteur","secteur"],["nom","nom"],["idcc","n° IDCC"]].map(([k,t])=>`<option value="${k}"${k===tri3?" selected":""}>${t}</option>`).join("")}</select></label><button type="button" data-m="-1" aria-label="Convention précédente">↑</button><button type="button" data-m="1" aria-label="Convention suivante">↓</button></div></div>
 <div class="c3s nt">${n?`<div class="c3x">${ol.map(c=>`<button class="cb g s-${secOf(c)}" data-c="${e(c.idcc)}" aria-label="IDCC ${e(c.idcc)} · ${e(c.titre_court||c.titre)}" title="${e(c.titre)}">${carnet(c)}</button>`).join("")}</div>`:`<div class="c3e">Aucune autre convention ne correspond à la recherche.</div>`}</div>
 ${n>1?`<input type="range" id="c3t" min="0" max="${n-1}" step="1" aria-label="Faire tourner l'hélice des conventions">`:""}
-<div class="c3c" role="group" aria-label="Aller au secteur">${secs.map(f=>`<button type="button" class="s-${f[0]}" data-f="${f[0]}">${e(f[1])}</button>`).join("")}</div></div>`}
+<div class="c3c" role="group" aria-label="Aller au secteur"${tri3==="secteur"?"":" hidden"}>${secs.map(f=>`<button type="button" class="s-${f[0]}" data-f="${f[0]}">${e(f[1])}</button>`).join("")}</div></div>`}
  pos3();
  if(neuf){const st=box.querySelector(".c3s");void st.offsetWidth;st.classList.remove("nt")}}
 function pos3(){const box=document.getElementById("c3d"),n=ol3.length;
@@ -484,6 +485,7 @@ document.getElementById("vues").addEventListener("click",ev=>{const b=ev.target.
 {const B=document.getElementById("c3d");
 B.addEventListener("click",ev=>{const b=ev.target.closest("button");if(!b)return;if(b.dataset.c){cur=b.dataset.c;if(b.dataset.a)adh=b.dataset.a==="1";draw()}else if(b.dataset.m)go3(t3+ +b.dataset.m);else if(b.dataset.f)go3(ol3.findIndex(c=>secOf(c)===b.dataset.f))});
 B.addEventListener("input",ev=>{if(ev.target.id==="c3t")go3(+ev.target.value)});
+B.addEventListener("change",ev=>{if(ev.target.id==="tri3"){tri3=ev.target.value;saveLs();draw();document.getElementById("tri3")?.focus()}});
 let lw=0;B.addEventListener("wheel",ev=>{if(!ev.target.closest(".c3s")||!ol3.length)return;ev.preventDefault();const n=Date.now();if(n-lw<90)return;lw=n;go3(t3+(ev.deltaY>0?1:-1))},{passive:false});
 new ResizeObserver(()=>{if(menu==="3d"&&vue==="ccn"&&!B.hidden)draw3d(IX.map(ix=>[ix.c,score(ix,q)]).filter(x=>x[1]>0))}).observe(B)}
 document.getElementById("adh").addEventListener("change",ev=>{adh=ev.target.checked;draw()});
