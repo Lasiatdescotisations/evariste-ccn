@@ -183,6 +183,7 @@ ul.syn li.m-warn{list-style:none;margin-left:-1.1rem;padding:4px 10px;border-lef
 .bpied{display:inline-flex;align-items:center;gap:5px;font:600 11px/1 var(--f);letter-spacing:.06em;text-transform:uppercase;background:var(--acc);color:var(--bg);padding:3px 8px 3px 6px;border-radius:999px;margin-right:8px;vertical-align:1px}.bpied i{font:italic 600 13px/1 "Source Serif 4",Georgia,serif;letter-spacing:0;text-transform:none}.logo{width:clamp(38px,5vw,54px);height:auto;flex:none}
 :root{--lg-bg:#c0281c;--lg-fg:#fff}:root[data-da=a]{--lg-bg:#7d1d2c}:root[data-da=b]{--lg-bg:#fff;--lg-fg:#123f73}:root[data-da=o]{--lg-bg:#0b0b0b;--lg-fg:#b8f5d0}
 #sous{overflow:hidden;max-width:min(100%,92ch)!important;box-sizing:content-box}:root[data-da=b] #sous.cad,:root[data-da=o] #sous.cad{border-color:var(--hd-ink)}#sous.cad{width:calc(min(100%, 1240px - 2*max(5vw,16px)) - 300px);max-width:none!important;display:flex;align-items:center;border:1px solid var(--acc);padding:8px 14px;border-radius:min(var(--rad),8px);color:var(--hd-ink)}
+@media(max-width:760px){#sous.cad{width:auto}}
 .c3d{display:flex;flex-wrap:wrap;gap:20px;max-width:calc(1240px - 2*max(5vw,16px));margin-top:4px;--fc:var(--fn);--brad:1px 3px 3px 1px;--ci:#fff}
 :root[data-da=a] .c3d{--fc:"Source Serif 4",Georgia,serif;--brad:2px 4px 4px 2px}:root[data-da=b] .c3d{--brad:2px 5px 5px 2px}:root[data-da=o] .c3d{--fc:"Space Grotesk",Inter,sans-serif;--brad:4px 12px 12px 4px;--ci:#0b0b0b}
 .c3d h2{font-size:20px;margin:0 0 6px}.c3d h2 span{font-family:var(--fn);opacity:.7;margin-left:6px}
@@ -197,7 +198,7 @@ ul.syn li.m-warn{list-style:none;margin-left:-1.1rem;padding:4px 10px;border-lef
 .c3d:not(.rp) .c3pv{display:none}.c3d.rp .c3hd h2{font-size:18px}.c3d.rp .c3k .c3r{padding-left:10px;gap:12px}
 @media(max-width:760px){.c3d.rp{flex-direction:column}.c3d.rp .c3h{order:-1;flex:none}}
 .c3fw{flex:none!important;max-height:none!important;overflow:visible!important;padding:14px 16px}.c3fh{display:flex;justify-content:space-between;align-items:center;gap:12px}.c3fh div{display:flex;gap:8px}.c3fh button{min-width:44px;padding:0 12px}
-.c3fs{position:relative;height:340px;perspective:1400px;overflow:hidden;touch-action:pan-y}.c3fr{position:absolute;left:50%;top:36%;width:0;height:0;transform-style:preserve-3d;transition:transform .6s cubic-bezier(.2,.7,.2,1)}
+.c3s{touch-action:pan-y}.c3fs{position:relative;height:340px;perspective:1400px;overflow:hidden;touch-action:pan-y}.c3fr{position:absolute;left:50%;top:36%;width:0;height:0;transform-style:preserve-3d;transition:transform .6s cubic-bezier(.2,.7,.2,1)}
 .c3fr .cb.g{animation:none;--w:112px;--h:150px;--d:28px;--fz:21px}@media(max-width:600px){.c3fr .cb.g{--w:80px;--h:108px;--d:22px;--fz:16px}}.c3d .c3fs .sxv{position:absolute;left:0;right:0;bottom:10px;margin:0 auto;width:max-content;transform:none;z-index:5}
 @media(max-width:600px){.c3fs{height:250px}.c3fr{top:34%}}@media(prefers-reduced-motion:reduce){.c3fr{transition:none}}
 .c3s{position:relative;height:440px;perspective:1400px;overflow:hidden}.c3x{position:absolute;left:50%;top:50%;width:0;height:0;transform-style:preserve-3d;transform:rotateX(-14deg)}
@@ -700,6 +701,10 @@ B.addEventListener("input",ev=>{if(ev.target.id==="c3t")go3(+ev.target.value)});
 B.addEventListener("click",ev=>{const b=ev.target.closest("button");if(b?.dataset.voir){open3=false;saveLs();draw();const m=document.getElementById("contenu");m.focus({preventScroll:true});m.scrollIntoView({block:"start"})}else if(b?.dataset.fav3)document.getElementById("favb").click()});
 B.addEventListener("change",ev=>{if(ev.target.id==="sec3"&&ev.target.value){const i=ol3.findIndex(c=>secOf(c)===ev.target.value);ev.target.value="";if(i>=0)go3(i);return}if(ev.target.id==="tri3"){tri3=ev.target.value;saveLs();draw();document.getElementById("tri3")?.focus()}});
 let lw=0;B.addEventListener("wheel",ev=>{if(!ev.target.closest(".c3s")||!ol3.length)return;ev.preventDefault();const n=Date.now();if(n-lw<90)return;lw=n;go3(t3+(ev.deltaY>0?1:-1))},{passive:false});
+{let sx=null,sy=0,k0=0,sw=false;B.addEventListener("pointerdown",ev=>{if(ev.pointerType==="mouse"||!ev.target.closest(".c3s")||!ol3.length)return;sx=ev.clientX;sy=ev.clientY;k0=t3;sw=false});
+B.addEventListener("pointermove",ev=>{if(sx==null)return;const dx=ev.clientX-sx;if(!sw&&Math.abs(ev.clientY-sy)>Math.abs(dx)&&Math.abs(ev.clientY-sy)>10){sx=null;return}if(Math.abs(dx)>12)sw=true;if(sw){const k=k0-Math.round(dx/55);if(k!==t3)go3(k)}});
+const fin=()=>{sx=null};B.addEventListener("pointerup",fin);B.addEventListener("pointercancel",fin);
+B.addEventListener("click",ev=>{if(sw){sw=false;ev.stopImmediatePropagation();ev.preventDefault()}},true)}
 new ResizeObserver(()=>{if(menu==="3d"&&vue==="ccn"&&!B.hidden)draw3d(IX.map(ix=>[ix.c,score(ix,q)]).filter(x=>x[1]>0))}).observe(B)}
 document.getElementById("adh").addEventListener("change",ev=>{adh=ev.target.checked;draw()});
 document.getElementById("favb").addEventListener("click",()=>{if(vue==="ct"){const k="s:"+cts;ctf.has(k)?ctf.delete(k):ctf.add(k);saveCtf();draw();return}const k=favKey();fav.has(k)?fav.delete(k):fav.add(k);saveFav();draw()});
