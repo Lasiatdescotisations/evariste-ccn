@@ -1,0 +1,1491 @@
+{
+  "idcc": "2060",
+  "titre": "Convention collective nationale des chaînes de cafétérias et assimilés du 28 août 1998",
+  "titre_court": "Chaînes de cafétérias",
+  "mots_cles": [
+    "cafétéria",
+    "cafétérias",
+    "restauration en libre-service",
+    "self-service",
+    "Flunch",
+    "chaîne de restauration"
+  ],
+  "kali": {
+    "cont": "KALICONT000005635326",
+    "piste": "2026-12-19"
+  },
+  "classifications": [
+    {
+      "id": "classif",
+      "libelle": "Niveaux I à V, 3 échelons (art. 37 et avenant n° 11)",
+      "niveaux": [
+        {
+          "id": "I-1",
+          "libelle": "Niveau I échelon 1",
+          "categorie": "employe",
+          "alias_dsn": [
+            "^\\s*(niv(eau)?)?\\s*I\\W*(e(ch(elon)?)?)?\\s*1\\s*$"
+          ]
+        },
+        {
+          "id": "I-2",
+          "libelle": "Niveau I échelon 2",
+          "categorie": "employe",
+          "alias_dsn": [
+            "^\\s*(niv(eau)?)?\\s*I\\W*(e(ch(elon)?)?)?\\s*2\\s*$"
+          ]
+        },
+        {
+          "id": "I-3",
+          "libelle": "Niveau I échelon 3",
+          "categorie": "employe",
+          "alias_dsn": [
+            "^\\s*(niv(eau)?)?\\s*I\\W*(e(ch(elon)?)?)?\\s*3\\s*$"
+          ]
+        },
+        {
+          "id": "II-1",
+          "libelle": "Niveau II échelon 1",
+          "categorie": "employe",
+          "alias_dsn": [
+            "^\\s*(niv(eau)?)?\\s*II\\W*(e(ch(elon)?)?)?\\s*1\\s*$"
+          ]
+        },
+        {
+          "id": "II-2",
+          "libelle": "Niveau II échelon 2",
+          "categorie": "employe",
+          "alias_dsn": [
+            "^\\s*(niv(eau)?)?\\s*II\\W*(e(ch(elon)?)?)?\\s*2\\s*$"
+          ]
+        },
+        {
+          "id": "II-3",
+          "libelle": "Niveau II échelon 3",
+          "categorie": "employe",
+          "alias_dsn": [
+            "^\\s*(niv(eau)?)?\\s*II\\W*(e(ch(elon)?)?)?\\s*3\\s*$"
+          ]
+        },
+        {
+          "id": "III-1",
+          "libelle": "Niveau III échelon 1",
+          "categorie": "employe",
+          "alias_dsn": [
+            "^\\s*(niv(eau)?)?\\s*III\\W*(e(ch(elon)?)?)?\\s*1\\s*$"
+          ]
+        },
+        {
+          "id": "III-2",
+          "libelle": "Niveau III échelon 2",
+          "categorie": "employe",
+          "alias_dsn": [
+            "^\\s*(niv(eau)?)?\\s*III\\W*(e(ch(elon)?)?)?\\s*2\\s*$"
+          ]
+        },
+        {
+          "id": "III-3",
+          "libelle": "Niveau III échelon 3",
+          "categorie": "employe",
+          "alias_dsn": [
+            "^\\s*(niv(eau)?)?\\s*III\\W*(e(ch(elon)?)?)?\\s*3\\s*$"
+          ]
+        },
+        {
+          "id": "IV-1",
+          "libelle": "Niveau IV échelon 1",
+          "categorie": "agent_maitrise",
+          "alias_dsn": [
+            "^\\s*(niv(eau)?)?\\s*IV\\W*(e(ch(elon)?)?)?\\s*1\\s*$"
+          ]
+        },
+        {
+          "id": "IV-2",
+          "libelle": "Niveau IV échelon 2",
+          "categorie": "agent_maitrise",
+          "alias_dsn": [
+            "^\\s*(niv(eau)?)?\\s*IV\\W*(e(ch(elon)?)?)?\\s*2\\s*$"
+          ]
+        },
+        {
+          "id": "IV-3",
+          "libelle": "Niveau IV échelon 3",
+          "categorie": "agent_maitrise",
+          "alias_dsn": [
+            "^\\s*(niv(eau)?)?\\s*IV\\W*(e(ch(elon)?)?)?\\s*3\\s*$"
+          ]
+        },
+        {
+          "id": "V-1",
+          "libelle": "Niveau V échelon 1",
+          "categorie": "cadre",
+          "alias_dsn": [
+            "^\\s*(niv(eau)?)?\\s*V\\W*(e(ch(elon)?)?)?\\s*1\\s*$"
+          ]
+        },
+        {
+          "id": "V-2",
+          "libelle": "Niveau V échelon 2",
+          "categorie": "cadre",
+          "alias_dsn": [
+            "^\\s*(niv(eau)?)?\\s*V\\W*(e(ch(elon)?)?)?\\s*2\\s*$"
+          ]
+        },
+        {
+          "id": "V-3",
+          "libelle": "Niveau V échelon 3",
+          "categorie": "cadre",
+          "alias_dsn": [
+            "^\\s*(niv(eau)?)?\\s*V\\W*(e(ch(elon)?)?)?\\s*3\\s*$"
+          ]
+        }
+      ]
+    }
+  ],
+  "regles": [
+    {
+      "id": "minima.2024-09",
+      "theme": "minima",
+      "effet": {
+        "debut": "2024-09-01",
+        "condition": "Avenant n° 22 du 11 avril 2024, en vigueur le 1er jour du mois suivant la publication de l'arrêté d'extension (JO du 23 août 2024)."
+      },
+      "champ": {
+        "categories": [
+          "employe",
+          "agent_maitrise"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-19",
+      "source": [
+        {
+          "texte": "KALITEXT000050140869",
+          "titre_texte": "Avenant n° 22 du 11 avril 2024 relatif aux salaires",
+          "article": "KALIARTI000050140874",
+          "num": "2",
+          "extension": "2024-08-23"
+        }
+      ],
+      "parametres": {
+        "unite": "horaire",
+        "base_horaire_mensuelle": 151.67,
+        "valeurs": [
+          {
+            "niveau": "I-1",
+            "montant": 11.7
+          },
+          {
+            "niveau": "I-2",
+            "montant": 11.75
+          },
+          {
+            "niveau": "I-3",
+            "montant": 11.8
+          },
+          {
+            "niveau": "II-1",
+            "montant": 11.9
+          },
+          {
+            "niveau": "II-2",
+            "montant": 11.95
+          },
+          {
+            "niveau": "II-3",
+            "montant": 12.0
+          },
+          {
+            "niveau": "III-1",
+            "montant": 12.2
+          },
+          {
+            "niveau": "III-2",
+            "montant": 12.4
+          },
+          {
+            "niveau": "III-3",
+            "montant": 12.8
+          },
+          {
+            "niveau": "IV-1",
+            "montant": 13.0
+          },
+          {
+            "niveau": "IV-2",
+            "montant": 13.3
+          },
+          {
+            "niveau": "IV-3",
+            "montant": 14.1
+          }
+        ]
+      },
+      "notes": [
+        "Taux horaires bruts minima (métropole et DROM).",
+        "Niveaux I-1 à III-1 (11,70 € à 12,20 €) sous le SMIC horaire (12,51 € au 1er décembre 2026) : le SMIC s'applique. Pas d'avenant salaires plus récent dans KALI."
+      ]
+    },
+    {
+      "id": "minima.cadres.2024-09",
+      "theme": "minima",
+      "effet": {
+        "debut": "2024-09-01",
+        "condition": "Avenant n° 22 du 11 avril 2024, en vigueur le 1er jour du mois suivant la publication de l'arrêté d'extension (JO du 23 août 2024)."
+      },
+      "champ": {
+        "categories": [
+          "cadre"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-19",
+      "source": [
+        {
+          "texte": "KALITEXT000050140869",
+          "titre_texte": "Avenant n° 22 du 11 avril 2024 relatif aux salaires",
+          "article": "KALIARTI000050140874",
+          "num": "2",
+          "extension": "2024-08-23"
+        }
+      ],
+      "parametres": {
+        "unite": "annuel",
+        "valeurs": [
+          {
+            "niveau": "V-1",
+            "montant": 34000
+          },
+          {
+            "niveau": "V-2",
+            "montant": 46368
+          },
+          {
+            "niveau": "V-3",
+            "montant": 47500
+          }
+        ]
+      },
+      "notes": [
+        "Rémunération annuelle brute minimale des cadres à temps plein, forfait jours compris."
+      ]
+    },
+    {
+      "id": "rag",
+      "theme": "assiette_minima",
+      "effet": {
+        "debut": "2024-09-01",
+        "condition": "Avenant n° 22 du 11 avril 2024, en vigueur le 1er jour du mois suivant la publication de l'arrêté d'extension (JO du 23 août 2024)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-19",
+      "source": [
+        {
+          "texte": "KALITEXT000050140869",
+          "titre_texte": "Avenant n° 22 du 11 avril 2024 relatif aux salaires",
+          "article": "KALIARTI000050140874",
+          "num": "2",
+          "extension": "2024-08-23"
+        }
+      ],
+      "parametres": {
+        "periode": "mixte",
+        "inclus": [
+          "Rémunération horaire brute (employés et maîtrise)",
+          "Rémunération annuelle brute (cadres)"
+        ],
+        "exclus": [
+          "Majorations d'heures supplémentaires, de nuit et de jours fériés"
+        ],
+        "formule": "Taux horaire brut ≥ minimum de l'échelon ; cadres : rémunération annuelle brute ≥ minimum du niveau V."
+      }
+    },
+    {
+      "id": "essai",
+      "theme": "periode_essai",
+      "effet": {
+        "debut": "1999-12-30",
+        "condition": "Convention du 28 août 1998 étendue par arrêté du 20 décembre 1999 (JO du 29 décembre 1999)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-19",
+      "source": [
+        {
+          "texte": "KALITEXT000005678817",
+          "titre_texte": "Convention collective nationale des chaînes de cafétérias et assimilés du 28 août 1998",
+          "article": "KALIARTI000005849153",
+          "num": "12",
+          "extension": "1999-12-29"
+        }
+      ],
+      "parametres": {
+        "conclu_le": "1998-08-28",
+        "lignes": [
+          {
+            "categories": [
+              "employe"
+            ],
+            "duree": 1,
+            "unite": "mois",
+            "renouvellement": 1
+          },
+          {
+            "categories": [
+              "agent_maitrise"
+            ],
+            "duree": 2,
+            "unite": "mois",
+            "renouvellement": 2
+          },
+          {
+            "categories": [
+              "cadre"
+            ],
+            "duree": 3,
+            "unite": "mois",
+            "renouvellement": 3
+          }
+        ]
+      },
+      "notes": [
+        "Cadres supérieurs : de gré à gré. Renouvellement notifié par écrit avant la fin de la première période."
+      ]
+    },
+    {
+      "id": "preavis",
+      "theme": "preavis",
+      "effet": {
+        "debut": "1999-12-30",
+        "condition": "Convention du 28 août 1998 étendue par arrêté du 20 décembre 1999 (JO du 29 décembre 1999)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-19",
+      "source": [
+        {
+          "texte": "KALITEXT000005678817",
+          "titre_texte": "Convention collective nationale des chaînes de cafétérias et assimilés du 28 août 1998",
+          "article": "KALIARTI000005849443",
+          "num": "33",
+          "extension": "1999-12-29"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "motif": "demission",
+            "categories": [
+              "employe"
+            ],
+            "duree": 8,
+            "unite": "jours",
+            "condition": "Moins de 6 mois"
+          },
+          {
+            "motif": "demission",
+            "categories": [
+              "employe"
+            ],
+            "anciennete_min_annees": 0.5,
+            "duree": 15,
+            "unite": "jours"
+          },
+          {
+            "motif": "demission",
+            "categories": [
+              "employe"
+            ],
+            "anciennete_min_annees": 2,
+            "duree": 1,
+            "unite": "mois"
+          },
+          {
+            "motif": "licenciement",
+            "categories": [
+              "employe"
+            ],
+            "duree": 8,
+            "unite": "jours",
+            "condition": "Moins de 6 mois"
+          },
+          {
+            "motif": "licenciement",
+            "categories": [
+              "employe"
+            ],
+            "anciennete_min_annees": 0.5,
+            "duree": 1,
+            "unite": "mois"
+          },
+          {
+            "motif": "licenciement",
+            "categories": [
+              "employe"
+            ],
+            "anciennete_min_annees": 2,
+            "duree": 2,
+            "unite": "mois"
+          },
+          {
+            "motif": "tous",
+            "categories": [
+              "agent_maitrise"
+            ],
+            "duree": 15,
+            "unite": "jours",
+            "condition": "Moins de 6 mois"
+          },
+          {
+            "motif": "tous",
+            "categories": [
+              "agent_maitrise"
+            ],
+            "anciennete_min_annees": 0.5,
+            "duree": 1,
+            "unite": "mois"
+          },
+          {
+            "motif": "tous",
+            "categories": [
+              "agent_maitrise"
+            ],
+            "anciennete_min_annees": 2,
+            "duree": 2,
+            "unite": "mois"
+          },
+          {
+            "motif": "tous",
+            "categories": [
+              "cadre"
+            ],
+            "duree": 1,
+            "unite": "mois",
+            "condition": "Moins de 6 mois"
+          },
+          {
+            "motif": "demission",
+            "categories": [
+              "cadre"
+            ],
+            "anciennete_min_annees": 0.5,
+            "duree": 2,
+            "unite": "mois"
+          },
+          {
+            "motif": "licenciement",
+            "categories": [
+              "cadre"
+            ],
+            "anciennete_min_annees": 0.5,
+            "duree": 3,
+            "unite": "mois"
+          },
+          {
+            "motif": "tous",
+            "categories": [
+              "cadre"
+            ],
+            "anciennete_min_annees": 2,
+            "duree": 3,
+            "unite": "mois"
+          }
+        ]
+      },
+      "notes": [
+        "Licenciement : 2 heures par jour de travail pour chercher un emploi, sans réduction de salaire, dans la limite mensuelle de la durée hebdomadaire."
+      ]
+    },
+    {
+      "id": "maladie",
+      "theme": "maladie",
+      "effet": {
+        "debut": "2014-01-01",
+        "condition": "Convention du 28 août 1998 étendue par arrêté du 20 décembre 1999 (JO du 29 décembre 1999)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-19",
+      "source": [
+        {
+          "texte": "KALITEXT000005678817",
+          "titre_texte": "Convention collective nationale des chaînes de cafétérias et assimilés du 28 août 1998",
+          "article": "KALIARTI000028969248",
+          "num": "32.1",
+          "extension": "1999-12-29"
+        }
+      ],
+      "parametres": {
+        "origine": "non_professionnelle",
+        "carence_jours": 7,
+        "anciennete_min_mois": 12,
+        "deduction_ij": "brutes",
+        "assiette": "net",
+        "plafond_net": true,
+        "base": "salaire net",
+        "periode_reference_mois": 12,
+        "paliers": [
+          {
+            "anciennete_min_annees": 1,
+            "periodes": [
+              {
+                "jours": 31,
+                "taux": 90
+              },
+              {
+                "jours": 145,
+                "taux": 70
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 3,
+            "periodes": [
+              {
+                "jours": 31,
+                "taux": 90
+              },
+              {
+                "jours": 52,
+                "taux": 80
+              },
+              {
+                "jours": 93,
+                "taux": 70
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 5,
+            "periodes": [
+              {
+                "jours": 83,
+                "taux": 90
+              },
+              {
+                "jours": 150,
+                "taux": 70
+              }
+            ]
+          }
+        ]
+      },
+      "notes": [
+        "Maintien du salaire net, IJ de sécurité sociale et de prévoyance déduites ; carence de 7 jours à chaque arrêt."
+      ]
+    },
+    {
+      "id": "maladie.at",
+      "theme": "maladie",
+      "effet": {
+        "debut": "2014-01-01",
+        "condition": "Convention du 28 août 1998 étendue par arrêté du 20 décembre 1999 (JO du 29 décembre 1999)."
+      },
+      "statut": "brouillon",
+      "verifie_le": "2026-12-19",
+      "source": [
+        {
+          "texte": "KALITEXT000005678817",
+          "titre_texte": "Convention collective nationale des chaînes de cafétérias et assimilés du 28 août 1998",
+          "article": "KALIARTI000028969250",
+          "num": "32.3",
+          "extension": "1999-12-29"
+        }
+      ],
+      "parametres": {
+        "origine": "professionnelle",
+        "carence_jours": 0,
+        "anciennete_min_mois": 6,
+        "deduction_ij": "brutes",
+        "assiette": "net",
+        "plafond_net": true,
+        "base": "salaire net",
+        "paliers": [
+          {
+            "anciennete_min_annees": 0.5,
+            "periodes": [
+              {
+                "jours": 183,
+                "taux": 80
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 3,
+            "periodes": [
+              {
+                "jours": 30,
+                "taux": 90
+              },
+              {
+                "jours": 153,
+                "taux": 85
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 5,
+            "periodes": [
+              {
+                "jours": 240,
+                "taux": 90
+              }
+            ]
+          }
+        ]
+      },
+      "notes": [
+        "Tableau de 3 à 5 ans peu lisible dans KALI (« du 1er au 30e jour, du 31e au 183e jour : 90, 85 ») : lu comme 90 % puis 85 %, à confirmer."
+      ]
+    },
+    {
+      "id": "majorations",
+      "theme": "majorations",
+      "effet": {
+        "debut": "2004-07-01",
+        "condition": "Convention du 28 août 1998 étendue par arrêté du 20 décembre 1999 (JO du 29 décembre 1999)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-19",
+      "source": [
+        {
+          "texte": "KALITEXT000005678817",
+          "titre_texte": "Convention collective nationale des chaînes de cafétérias et assimilés du 28 août 1998",
+          "article": "KALIARTI000005849175",
+          "num": "14",
+          "extension": "1999-12-29"
+        },
+        {
+          "texte": "KALITEXT000005678817",
+          "titre_texte": "Convention collective nationale des chaînes de cafétérias et assimilés du 28 août 1998",
+          "article": "KALIARTI000025057625",
+          "num": "31",
+          "extension": "1999-12-29"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "nuit",
+            "libelle": "Heures entre 24 h et 6 h",
+            "taux": 15,
+            "unite": "pourcent"
+          },
+          {
+            "type": "jour_ferie",
+            "libelle": "Jour férié travaillé (dans la limite de 10 jours par an et le 1er mai, après 1 an)",
+            "taux": 100,
+            "unite": "pourcent"
+          }
+        ]
+      },
+      "notes": [
+        "Heures supplémentaires : taux légaux (art. 24).",
+        "Jours fériés : payés double ou compensés au choix de l'employeur."
+      ]
+    },
+    {
+      "id": "nuit",
+      "theme": "nuit",
+      "effet": {
+        "debut": "2004-07-01",
+        "condition": "Convention du 28 août 1998 étendue par arrêté du 20 décembre 1999 (JO du 29 décembre 1999)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-19",
+      "source": [
+        {
+          "texte": "KALITEXT000005678817",
+          "titre_texte": "Convention collective nationale des chaînes de cafétérias et assimilés du 28 août 1998",
+          "article": "KALIARTI000005849175",
+          "num": "14",
+          "extension": "1999-12-29"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "plage",
+            "libelle": "Plage horaire de nuit",
+            "valeur": "22 h à 7 h"
+          },
+          {
+            "type": "travailleur_nuit",
+            "libelle": "Travailleur de nuit",
+            "valeur": "3 heures au moins 2 fois par semaine, ou 360 heures par an dans la plage de nuit"
+          },
+          {
+            "type": "contrepartie_repos",
+            "libelle": "Repos compensateur du travailleur de nuit",
+            "taux": 8,
+            "valeur": "8 % du temps travaillé dans la plage de nuit"
+          },
+          {
+            "type": "contrepartie_financiere",
+            "libelle": "Majoration entre 24 h et 6 h",
+            "taux": 15
+          }
+        ]
+      }
+    },
+    {
+      "id": "temps",
+      "theme": "temps_travail",
+      "effet": {
+        "debut": "1999-12-30",
+        "condition": "Convention du 28 août 1998 étendue par arrêté du 20 décembre 1999 (JO du 29 décembre 1999)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-19",
+      "source": [
+        {
+          "texte": "KALITEXT000005678817",
+          "titre_texte": "Convention collective nationale des chaînes de cafétérias et assimilés du 28 août 1998",
+          "article": "KALIARTI000005849161",
+          "num": "13",
+          "extension": "1999-12-29"
+        },
+        {
+          "texte": "KALITEXT000005678817",
+          "titre_texte": "Convention collective nationale des chaînes de cafétérias et assimilés du 28 août 1998",
+          "article": "KALIARTI000005849330",
+          "num": "25",
+          "extension": "1999-12-29"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "temps_partiel_min",
+            "libelle": "Durée minimale du temps partiel",
+            "heures": 20,
+            "valeur": "20 h par semaine ou 260 h par trimestre, sauf demande du salarié"
+          },
+          {
+            "type": "autre",
+            "libelle": "Repos hebdomadaire",
+            "valeur": "2 jours par semaine, dont 2 jours accolés avec le dimanche au moins toutes les 4 semaines"
+          }
+        ]
+      }
+    },
+    {
+      "id": "feries",
+      "theme": "feries",
+      "effet": {
+        "debut": "2012-01-01",
+        "condition": "Convention du 28 août 1998 étendue par arrêté du 20 décembre 1999 (JO du 29 décembre 1999)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-19",
+      "source": [
+        {
+          "texte": "KALITEXT000005678817",
+          "titre_texte": "Convention collective nationale des chaînes de cafétérias et assimilés du 28 août 1998",
+          "article": "KALIARTI000025057625",
+          "num": "31",
+          "extension": "1999-12-29"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "garantis",
+            "libelle": "Jours fériés travaillés payés double ou compensés (après 1 an)",
+            "jours": 10,
+            "valeur": "10 jours par an plus le 1er mai"
+          },
+          {
+            "type": "maintien_salaire",
+            "libelle": "Jour férié chômé dans l'établissement",
+            "valeur": "Salaire maintenu"
+          },
+          {
+            "type": "autre",
+            "libelle": "Jour férié non travaillé par le salarié",
+            "valeur": "Aucune compensation"
+          }
+        ]
+      }
+    },
+    {
+      "id": "conges",
+      "theme": "conges",
+      "effet": {
+        "debut": "1999-12-30",
+        "condition": "Convention du 28 août 1998 étendue par arrêté du 20 décembre 1999 (JO du 29 décembre 1999)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-19",
+      "source": [
+        {
+          "texte": "KALITEXT000005678817",
+          "titre_texte": "Convention collective nationale des chaînes de cafétérias et assimilés du 28 août 1998",
+          "article": "KALIARTI000005849369",
+          "num": "28",
+          "extension": "1999-12-29"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "anciennete",
+            "libelle": "Congé d'ancienneté",
+            "jours": 2,
+            "anciennete_min_annees": 10
+          }
+        ]
+      }
+    },
+    {
+      "id": "absences",
+      "theme": "absences",
+      "effet": {
+        "debut": "1999-12-30",
+        "condition": "Convention du 28 août 1998 étendue par arrêté du 20 décembre 1999 (JO du 29 décembre 1999)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-19",
+      "source": [
+        {
+          "texte": "KALITEXT000005678817",
+          "titre_texte": "Convention collective nationale des chaînes de cafétérias et assimilés du 28 août 1998",
+          "article": "KALIARTI000005849382",
+          "num": "29",
+          "extension": "1999-12-29"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "evenement": "deces_conjoint",
+            "libelle": "Décès du conjoint",
+            "jours": 3,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_enfant",
+            "libelle": "Décès d'un enfant",
+            "jours": 3,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_parent",
+            "libelle": "Décès d'un parent",
+            "jours": 2,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_frere_soeur",
+            "libelle": "Décès d'un frère, d'une sœur, d'un beau-frère ou d'une belle-sœur",
+            "jours": 1,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_beau_parent",
+            "libelle": "Décès d'un beau-parent",
+            "jours": 1,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_grand_parent",
+            "libelle": "Décès d'un grand-parent",
+            "jours": 1,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "autre",
+            "libelle": "Présélection militaire",
+            "jours": 3,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "mariage_pacs",
+            "libelle": "Mariage du salarié",
+            "jours": 4,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "naissance",
+            "libelle": "Naissance ou adoption",
+            "jours": 3,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "mariage_enfant",
+            "libelle": "Mariage d'un enfant",
+            "jours": 1,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "demenagement",
+            "libelle": "Déménagement à la demande de l'employeur",
+            "jours": 1,
+            "unite": "ouvrables"
+          }
+        ]
+      },
+      "notes": [
+        "Les minima légaux (L3142-4) sont plus favorables pour les décès (enfant 12 ou 14 jours, conjoint, parents, frère ou sœur 3 jours), le PACS et le handicap d'un enfant."
+      ]
+    },
+    {
+      "id": "avantages",
+      "theme": "avantages",
+      "effet": {
+        "debut": "1999-12-30",
+        "condition": "Convention du 28 août 1998 étendue par arrêté du 20 décembre 1999 (JO du 29 décembre 1999)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-19",
+      "source": [
+        {
+          "texte": "KALITEXT000005678817",
+          "titre_texte": "Convention collective nationale des chaînes de cafétérias et assimilés du 28 août 1998",
+          "article": "KALIARTI000005849231",
+          "num": "19",
+          "extension": "1999-12-29"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "habillage",
+            "libelle": "Tenue imposée",
+            "valeur": "Fournie par l'établissement ; blanchissage assuré ou indemnité d'au moins 1 minimum garanti par mois travaillé"
+          }
+        ]
+      }
+    },
+    {
+      "id": "indemnites.2060",
+      "theme": "indemnites",
+      "effet": {
+        "debut": "2026-11-24",
+        "debut_estime": true,
+        "condition": "Règle en vigueur à la date de l'outil de calcul d'indemnités V4.10 (novembre 2026) ; date d'effet du texte non relevée."
+      },
+      "statut": "brouillon",
+      "source": [
+        {
+          "texte": "KALITEXT000005678817",
+          "titre_texte": "Convention collective nationale des chaînes de cafétérias et assimilés du 28 août 1998",
+          "article": "KALIARTI000021412038",
+          "num": "35"
+        },
+        {
+          "texte": "KALITEXT000005678817",
+          "titre_texte": "Convention collective nationale des chaînes de cafétérias et assimilés du 28 août 1998",
+          "article": "KALIARTI000005849477",
+          "num": "36"
+        }
+      ],
+      "parametres": {
+        "salaire_reference": "max_12_3",
+        "lignes": [
+          {
+            "motifs": [
+              "licenciement",
+              "inaptitude_non_pro",
+              "rupture_conventionnelle"
+            ],
+            "salaries": "Employés et agents de maîtrise",
+            "formule": "Cafétérias (art. 35) : 1/5 de mois par année = 2 mois",
+            "anciennete_min_mois": 12,
+            "comparaison_legal": "moins_favorable",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0.2,
+                "legal": 0.25
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0.4,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 1,
+                "legal": 1.25
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 1.6,
+                "legal": 2.0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 2,
+                "legal": 2.5
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 3.6667,
+                "legal": 4.1667
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 5.3333,
+                "legal": 5.8333
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 7,
+                "legal": 7.5
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 8.6667,
+                "legal": 9.1667
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 12,
+                "legal": 12.5
+              }
+            ]
+          },
+          {
+            "motifs": [
+              "inaptitude_pro"
+            ],
+            "salaries": "Employés et agents de maîtrise",
+            "formule": "Cafétérias (art. 35) : 1/5 de mois par année = 2 mois",
+            "anciennete_min_mois": 12,
+            "comparaison_legal": "moins_favorable",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0.2,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0.4,
+                "legal": 1.0
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 1,
+                "legal": 2.5
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 1.6,
+                "legal": 4.0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 2,
+                "legal": 5.0
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 3.6667,
+                "legal": 8.3333
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 5.3333,
+                "legal": 11.6667
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 7,
+                "legal": 15.0
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 8.6667,
+                "legal": 18.3333
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 12,
+                "legal": 25.0
+              }
+            ]
+          },
+          {
+            "motifs": [
+              "mise_retraite"
+            ],
+            "salaries": "Employés et agents de maîtrise",
+            "formule": "Cafétérias mise à la retraite (art. 36.2) : 10 an(s) d'ancienneté → 1,5 mois de salaire",
+            "anciennete_min_mois": 8,
+            "comparaison_legal": "moins_favorable",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0.25,
+                "legal": 0.25
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0.5,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 1,
+                "legal": 1.25
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 1,
+                "legal": 2.0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 1.5,
+                "legal": 2.5
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 2,
+                "legal": 4.1667
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 3,
+                "legal": 5.8333
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 3.5,
+                "legal": 7.5
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 3.5,
+                "legal": 9.1667
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 4,
+                "legal": 12.5
+              }
+            ]
+          },
+          {
+            "motifs": [
+              "depart_retraite"
+            ],
+            "salaries": "Employés et agents de maîtrise",
+            "formule": "Cafétérias départ (art. 36.1) : 10 an(s) d'ancienneté → 1 mois de salaire",
+            "anciennete_min_mois": 60,
+            "comparaison_legal": "plus_favorable",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 0.5,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 0.5,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 1,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 1.5,
+                "legal": 1
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 2,
+                "legal": 1.5
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 2.5,
+                "legal": 1.5
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 2.5,
+                "legal": 2
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 3,
+                "legal": 2
+              }
+            ]
+          },
+          {
+            "motifs": [
+              "licenciement",
+              "inaptitude_non_pro",
+              "rupture_conventionnelle"
+            ],
+            "salaries": "Cadres",
+            "formule": "Cafétérias (art. 35) : 1/5 de mois par année = 2 mois",
+            "anciennete_min_mois": 12,
+            "comparaison_legal": "moins_favorable",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0.2,
+                "legal": 0.25
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0.4,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 1,
+                "legal": 1.25
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 1.6,
+                "legal": 2.0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 2,
+                "legal": 2.5
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 3.6667,
+                "legal": 4.1667
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 5.3333,
+                "legal": 5.8333
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 7,
+                "legal": 7.5
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 8.6667,
+                "legal": 9.1667
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 12,
+                "legal": 12.5
+              }
+            ]
+          },
+          {
+            "motifs": [
+              "inaptitude_pro"
+            ],
+            "salaries": "Cadres",
+            "formule": "Cafétérias (art. 35) : 1/5 de mois par année = 2 mois",
+            "anciennete_min_mois": 12,
+            "comparaison_legal": "moins_favorable",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0.2,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0.4,
+                "legal": 1.0
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 1,
+                "legal": 2.5
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 1.6,
+                "legal": 4.0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 2,
+                "legal": 5.0
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 3.6667,
+                "legal": 8.3333
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 5.3333,
+                "legal": 11.6667
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 7,
+                "legal": 15.0
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 8.6667,
+                "legal": 18.3333
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 12,
+                "legal": 25.0
+              }
+            ]
+          },
+          {
+            "motifs": [
+              "mise_retraite"
+            ],
+            "salaries": "Cadres",
+            "formule": "Cafétérias mise à la retraite (art. 36.2) — cadres : 10 an(s) d'ancienneté → 2 mois de salaire",
+            "anciennete_min_mois": 8,
+            "comparaison_legal": "moins_favorable",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0.25,
+                "legal": 0.25
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0.5,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 1,
+                "legal": 1.25
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 1,
+                "legal": 2.0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 2,
+                "legal": 2.5
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 2.5,
+                "legal": 4.1667
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 3.5,
+                "legal": 5.8333
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 4,
+                "legal": 7.5
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 4,
+                "legal": 9.1667
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 4.5,
+                "legal": 12.5
+              }
+            ]
+          },
+          {
+            "motifs": [
+              "depart_retraite"
+            ],
+            "salaries": "Cadres",
+            "formule": "Cafétérias départ (art. 36.1) — cadres : 10 an(s) d'ancienneté → 1 mois de salaire",
+            "anciennete_min_mois": 60,
+            "comparaison_legal": "plus_favorable",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 0.5,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 0.5,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 1,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 2,
+                "legal": 1
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 2.5,
+                "legal": 1.5
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 3,
+                "legal": 1.5
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 3,
+                "legal": 2
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 3.5,
+                "legal": 2
+              }
+            ]
+          }
+        ],
+        "notes": [
+          "Relu sur Légifrance (art. 35 et 36). Licenciement : dès 1 an, 1/5 de mois par année + 2/15 au-delà de 10 ans (inférieur au légal) ; salaire le plus favorable des 12 ou 3 derniers mois.",
+          "Départ (art. 36.1) : 0,5 mois de 5 à 10 ans, 1 de 10 à 15, 1,5 de 15 à 20, 2 de 20 à 25, 2,5 de 25 à 30, 3 au-delà de 30 ; cadres 0,5 / 1 / 2 / 2,5 / 3 / 3,5. Mise à la retraite (art. 36.2) : 1 / 1,5 / 2 / 3 / 3,5 / 4 mois ; cadres 1 / 2 / 2,5 / 3,5 / 4 / 4,5. À 30 ans tout juste, la tranche « 25 à moins de 30 ans » est retenue (« plus de 30 ans » non atteint).",
+          "Inaptitude d'origine professionnelle : l'indemnité conventionnelle est doublée (lecture de l'outil de calcul d'indemnités)."
+        ]
+      },
+      "notes": [
+        "Reprise automatique de l'outil de calcul d'indemnités V4.10 (moteur contrôlé contre le simulateur du Code du travail numérique). Barème en mois de salaire de référence, calculé pour un salarié de 45 ans (et 58 ans si l'âge change le montant)."
+      ]
+    }
+  ],
+  "sans_disposition": {
+    "anciennete": "Pas de prime d'ancienneté conventionnelle.",
+    "primes": "Pas de 13e mois ni de prime conventionnelle."
+  }
+}

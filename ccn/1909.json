@@ -1,0 +1,1064 @@
+{
+  "idcc": "1909",
+  "titre": "Convention collective nationale des organismes de tourisme du 5 février 1996",
+  "titre_court": "Organismes de tourisme",
+  "mots_cles": [
+    "office de tourisme",
+    "offices de tourisme",
+    "comité départemental du tourisme",
+    "organisme de tourisme",
+    "CRT",
+    "guide-conférencier"
+  ],
+  "kali": {
+    "cont": "KALICONT000005635728",
+    "piste": "2026-12-19"
+  },
+  "classifications": [
+    {
+      "id": "classif",
+      "libelle": "Niveaux 1.2 à 3.3 (accord n° 39 du 4 mai 2023, avenant n° 47)",
+      "niveaux": [
+        {
+          "id": "1.2",
+          "libelle": "Niveau 1.2 (indice plancher 1500)",
+          "categorie": "employe",
+          "alias_dsn": [
+            "^\\s*(niv(eau)?)?\\s*1[.,\\s-]?2\\s*$"
+          ]
+        },
+        {
+          "id": "1.3",
+          "libelle": "Niveau 1.3 (indice plancher 1550)",
+          "categorie": "employe",
+          "alias_dsn": [
+            "^\\s*(niv(eau)?)?\\s*1[.,\\s-]?3\\s*$"
+          ]
+        },
+        {
+          "id": "2.1",
+          "libelle": "Niveau 2.1 (indice plancher 1650)",
+          "categorie": "agent_maitrise",
+          "alias_dsn": [
+            "^\\s*(niv(eau)?)?\\s*2[.,\\s-]?1\\s*$"
+          ]
+        },
+        {
+          "id": "2.2",
+          "libelle": "Niveau 2.2 (indice plancher 1730)",
+          "categorie": "agent_maitrise",
+          "alias_dsn": [
+            "^\\s*(niv(eau)?)?\\s*2[.,\\s-]?2\\s*$"
+          ]
+        },
+        {
+          "id": "2.3",
+          "libelle": "Niveau 2.3 (indice plancher 1840)",
+          "categorie": "agent_maitrise",
+          "alias_dsn": [
+            "^\\s*(niv(eau)?)?\\s*2[.,\\s-]?3\\s*$"
+          ]
+        },
+        {
+          "id": "2.4",
+          "libelle": "Niveau 2.4 (indice plancher 2169)",
+          "categorie": "agent_maitrise",
+          "alias_dsn": [
+            "^\\s*(niv(eau)?)?\\s*2[.,\\s-]?4\\s*$"
+          ]
+        },
+        {
+          "id": "3.1",
+          "libelle": "Niveau 3.1 (indice plancher 2429)",
+          "categorie": "cadre",
+          "alias_dsn": [
+            "^\\s*(niv(eau)?)?\\s*3[.,\\s-]?1\\s*$"
+          ]
+        },
+        {
+          "id": "3.2",
+          "libelle": "Niveau 3.2 (indice plancher 2829)",
+          "categorie": "cadre",
+          "alias_dsn": [
+            "^\\s*(niv(eau)?)?\\s*3[.,\\s-]?2\\s*$"
+          ]
+        },
+        {
+          "id": "3.3",
+          "libelle": "Niveau 3.3 (indice plancher 3379)",
+          "categorie": "cadre",
+          "alias_dsn": [
+            "^\\s*(niv(eau)?)?\\s*3[.,\\s-]?3\\s*$"
+          ]
+        }
+      ]
+    }
+  ],
+  "regles": [
+    {
+      "id": "minima.2026-01",
+      "theme": "minima",
+      "effet": {
+        "debut": "2026-01-01",
+        "condition": "Avenant n° 47 du 26 novembre 2025, applicable dès le 1er janvier 2026, étendu par arrêté du 10 avril 2026 (JO du 15 avril 2026)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-19",
+      "source": [
+        {
+          "texte": "KALITEXT000054066644",
+          "titre_texte": "Avenant n° 47 du 26 novembre 2025 relatif à la classification et aux points d'indice",
+          "article": "KALIARTI000054066657",
+          "num": "6",
+          "extension": "2026-04-15"
+        },
+        {
+          "texte": "KALITEXT000054066644",
+          "titre_texte": "Avenant n° 47 du 26 novembre 2025 relatif à la classification et aux points d'indice",
+          "article": "KALIARTI000054066649",
+          "num": "2",
+          "extension": "2026-04-15"
+        }
+      ],
+      "parametres": {
+        "unite": "mensuel",
+        "base_horaire_mensuelle": 151.67,
+        "valeur_point": 1.2546,
+        "valeurs": [
+          {
+            "niveau": "1.2",
+            "montant": 1881.9
+          },
+          {
+            "niveau": "1.3",
+            "montant": 1944.63
+          },
+          {
+            "niveau": "2.1",
+            "montant": 2070.09
+          },
+          {
+            "niveau": "2.2",
+            "montant": 2170.46
+          },
+          {
+            "niveau": "2.3",
+            "montant": 2308.46
+          },
+          {
+            "niveau": "2.4",
+            "montant": 2721.23
+          },
+          {
+            "niveau": "3.1",
+            "montant": 3047.42
+          },
+          {
+            "niveau": "3.2",
+            "montant": 3549.26
+          },
+          {
+            "niveau": "3.3",
+            "montant": 4239.29
+          }
+        ]
+      },
+      "notes": [
+        "Salaire = indice × valeur du point (1,2546 €), indice plancher par niveau (art. 37.3). Le niveau 1.1 est supprimé : ses salariés passent au niveau 1.2 (indice 1 500).",
+        "Niveau 1.2 (1 881,90 €) sous le SMIC mensuel (1 897,35 €) : le SMIC s'applique."
+      ]
+    },
+    {
+      "id": "essai",
+      "theme": "periode_essai",
+      "effet": {
+        "debut": "2013-04-04",
+        "condition": "Convention du 5 février 1996 étendue par arrêté du 6 décembre 1996 (JO du 19 décembre 1996) ; article dans sa version étendue en vigueur."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-19",
+      "source": [
+        {
+          "texte": "KALITEXT000005668281",
+          "titre_texte": "Convention collective nationale des organismes de tourisme du 5 février 1996",
+          "article": "KALIARTI000026194043",
+          "num": "11",
+          "extension": "2013-04-03"
+        }
+      ],
+      "parametres": {
+        "conclu_le": "2012-03-28",
+        "lignes": [
+          {
+            "categories": [
+              "employe"
+            ],
+            "duree": 2,
+            "unite": "mois",
+            "renouvellement": 0
+          },
+          {
+            "categories": [
+              "agent_maitrise",
+              "technicien"
+            ],
+            "duree": 3,
+            "unite": "mois",
+            "renouvellement": 0
+          },
+          {
+            "categories": [
+              "cadre"
+            ],
+            "duree": 4,
+            "unite": "mois",
+            "renouvellement": 0
+          }
+        ]
+      },
+      "notes": [
+        "Non renouvelable."
+      ]
+    },
+    {
+      "id": "preavis",
+      "theme": "preavis",
+      "effet": {
+        "debut": "2013-04-04",
+        "condition": "Convention du 5 février 1996 étendue par arrêté du 6 décembre 1996 (JO du 19 décembre 1996) ; article dans sa version étendue en vigueur."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-19",
+      "source": [
+        {
+          "texte": "KALITEXT000005668281",
+          "titre_texte": "Convention collective nationale des organismes de tourisme du 5 février 1996",
+          "article": "KALIARTI000026194043",
+          "num": "11",
+          "extension": "2013-04-03"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "motif": "tous",
+            "categories": [
+              "employe"
+            ],
+            "duree": 1,
+            "unite": "mois"
+          },
+          {
+            "motif": "tous",
+            "categories": [
+              "employe"
+            ],
+            "anciennete_min_annees": 2,
+            "duree": 2,
+            "unite": "mois"
+          },
+          {
+            "motif": "tous",
+            "categories": [
+              "agent_maitrise",
+              "technicien"
+            ],
+            "duree": 2,
+            "unite": "mois"
+          },
+          {
+            "motif": "tous",
+            "categories": [
+              "cadre"
+            ],
+            "duree": 3,
+            "unite": "mois"
+          }
+        ]
+      },
+      "notes": [
+        "Licenciement : 2 demi-journées par semaine pour chercher un emploi pendant le préavis."
+      ]
+    },
+    {
+      "id": "maladie",
+      "theme": "maladie",
+      "effet": {
+        "debut": "1996-12-20",
+        "condition": "Convention du 5 février 1996 étendue par arrêté du 6 décembre 1996 (JO du 19 décembre 1996) ; article dans sa version étendue en vigueur."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-19",
+      "source": [
+        {
+          "texte": "KALITEXT000005668281",
+          "titre_texte": "Convention collective nationale des organismes de tourisme du 5 février 1996",
+          "article": "KALIARTI000005821757",
+          "num": "15"
+        }
+      ],
+      "parametres": {
+        "origine": "toutes",
+        "carence_jours": 0,
+        "anciennete_min_mois": 12,
+        "deduction_ij": "brutes",
+        "assiette": "brut",
+        "base": "salaire maintenu puis 2/3 de la rémunération brute",
+        "periode_reference_mois": 12,
+        "paliers": [
+          {
+            "anciennete_min_annees": 1,
+            "periodes": [
+              {
+                "jours": 60,
+                "taux": 100
+              },
+              {
+                "jours": 60,
+                "taux": 66.67
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 2,
+            "periodes": [
+              {
+                "jours": 90,
+                "taux": 100
+              },
+              {
+                "jours": 90,
+                "taux": 66.67
+              }
+            ]
+          }
+        ]
+      },
+      "notes": [
+        "Dès le 1er jour d'absence après 1 an d'ancienneté ; déduction des IJ supposée (loi de mensualisation)."
+      ]
+    },
+    {
+      "id": "anciennete",
+      "theme": "anciennete",
+      "effet": {
+        "debut": "1996-12-20",
+        "condition": "Convention du 5 février 1996 étendue par arrêté du 6 décembre 1996 (JO du 19 décembre 1996) ; article dans sa version étendue en vigueur."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-19",
+      "source": [
+        {
+          "texte": "KALITEXT000005668281",
+          "titre_texte": "Convention collective nationale des organismes de tourisme du 5 février 1996",
+          "article": "KALIARTI000005821771",
+          "num": "20"
+        }
+      ],
+      "parametres": {
+        "base": "salaire_reel",
+        "annees_min": 3,
+        "incluse_dans_minimum": false,
+        "paliers": [
+          {
+            "annees": 3,
+            "taux": 3
+          },
+          {
+            "annees": 4,
+            "taux": 4
+          },
+          {
+            "annees": 5,
+            "taux": 5
+          },
+          {
+            "annees": 6,
+            "taux": 6
+          },
+          {
+            "annees": 7,
+            "taux": 7
+          },
+          {
+            "annees": 8,
+            "taux": 8
+          },
+          {
+            "annees": 9,
+            "taux": 9
+          },
+          {
+            "annees": 10,
+            "taux": 10
+          },
+          {
+            "annees": 11,
+            "taux": 11
+          },
+          {
+            "annees": 12,
+            "taux": 12
+          },
+          {
+            "annees": 13,
+            "taux": 13
+          },
+          {
+            "annees": 14,
+            "taux": 14
+          },
+          {
+            "annees": 15,
+            "taux": 15
+          },
+          {
+            "annees": 16,
+            "taux": 16
+          },
+          {
+            "annees": 17,
+            "taux": 17
+          },
+          {
+            "annees": 18,
+            "taux": 18
+          },
+          {
+            "annees": 19,
+            "taux": 19
+          },
+          {
+            "annees": 20,
+            "taux": 20
+          }
+        ]
+      },
+      "notes": [
+        "3 % après 3 ans, + 1 % par année, 20 % au plus, sur le salaire de base ; versée à partir de la paie du mois suivant."
+      ]
+    },
+    {
+      "id": "primes",
+      "theme": "primes",
+      "effet": {
+        "debut": "2019-01-01",
+        "condition": "Convention du 5 février 1996 étendue par arrêté du 6 décembre 1996 (JO du 19 décembre 1996) ; article dans sa version étendue en vigueur."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-19",
+      "source": [
+        {
+          "texte": "KALITEXT000005668281",
+          "titre_texte": "Convention collective nationale des organismes de tourisme du 5 février 1996",
+          "article": "KALIARTI000038395090",
+          "num": "21",
+          "extension": "2019-08-03"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "fin_annee",
+            "libelle": "Gratification de fin d'année ou d'exercice (6 mois d'ancienneté)",
+            "taux": 17.5,
+            "assiette": "Rémunération de base brute mensuelle moyenne des 12 derniers mois",
+            "periodicite": "annuelle",
+            "anciennete_min_mois": 6
+          }
+        ]
+      },
+      "notes": [
+        "Au moins 17,5 % de la rémunération de base brute mensuelle moyenne ; au prorata entre 6 et 12 mois d'ancienneté."
+      ]
+    },
+    {
+      "id": "majorations",
+      "theme": "majorations",
+      "effet": {
+        "debut": "1996-12-20",
+        "condition": "Convention du 5 février 1996 étendue par arrêté du 6 décembre 1996 (JO du 19 décembre 1996) ; article dans sa version étendue en vigueur."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-19",
+      "source": [
+        {
+          "texte": "KALITEXT000005668281",
+          "titre_texte": "Convention collective nationale des organismes de tourisme du 5 février 1996",
+          "article": "KALIARTI000005821752",
+          "num": "14"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "dimanche",
+            "libelle": "Dimanche (habituel, plus de 8 par an)",
+            "taux": 50,
+            "unite": "pourcent"
+          },
+          {
+            "type": "jour_ferie",
+            "libelle": "Jour férié travaillé",
+            "taux": 100,
+            "unite": "pourcent"
+          },
+          {
+            "type": "nuit",
+            "libelle": "Heures de nuit (21 h - 6 h)",
+            "taux": 100,
+            "unite": "pourcent"
+          }
+        ]
+      },
+      "notes": [
+        "Dimanche habituel : + 50 % et 1 heure récupérée par heure ; dimanche exceptionnel (8 par an au plus) : + 50 % ou 3 heures récupérées pour 2.",
+        "Jours fériés et nuit : + 100 % et 1 heure de repos par heure travaillée."
+      ]
+    },
+    {
+      "id": "nuit",
+      "theme": "nuit",
+      "effet": {
+        "debut": "1996-12-20",
+        "condition": "Convention du 5 février 1996 étendue par arrêté du 6 décembre 1996 (JO du 19 décembre 1996) ; article dans sa version étendue en vigueur."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-19",
+      "source": [
+        {
+          "texte": "KALITEXT000005668281",
+          "titre_texte": "Convention collective nationale des organismes de tourisme du 5 février 1996",
+          "article": "KALIARTI000005821752",
+          "num": "14"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "plage",
+            "libelle": "Heures de nuit",
+            "valeur": "21 h à 6 h"
+          },
+          {
+            "type": "contrepartie_repos",
+            "libelle": "Repos compensateur",
+            "taux": 100,
+            "valeur": "1 heure récupérée par heure de nuit, en plus de la majoration de 100 %"
+          }
+        ]
+      }
+    },
+    {
+      "id": "conges",
+      "theme": "conges",
+      "effet": {
+        "debut": "1996-12-20",
+        "condition": "Convention du 5 février 1996 étendue par arrêté du 6 décembre 1996 (JO du 19 décembre 1996) ; article dans sa version étendue en vigueur."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-19",
+      "source": [
+        {
+          "texte": "KALITEXT000005668281",
+          "titre_texte": "Convention collective nationale des organismes de tourisme du 5 février 1996",
+          "article": "KALIARTI000005821785",
+          "num": "25"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "fractionnement",
+            "libelle": "Fractionnement de 3 à 5 jours",
+            "jours": 1
+          },
+          {
+            "type": "fractionnement",
+            "libelle": "Fractionnement de plus de 5 jours",
+            "jours": 2
+          }
+        ]
+      },
+      "notes": [
+        "Par fractionnement du congé principal, 6 jours au plus par an ; fractionnement non imposable par l'employeur."
+      ]
+    },
+    {
+      "id": "absences",
+      "theme": "absences",
+      "effet": {
+        "debut": "1996-12-20",
+        "condition": "Convention du 5 février 1996 étendue par arrêté du 6 décembre 1996 (JO du 19 décembre 1996) ; article dans sa version étendue en vigueur."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-19",
+      "source": [
+        {
+          "texte": "KALITEXT000005668281",
+          "titre_texte": "Convention collective nationale des organismes de tourisme du 5 février 1996",
+          "article": "KALIARTI000005821789",
+          "num": "27"
+        },
+        {
+          "texte": "KALITEXT000005668281",
+          "titre_texte": "Convention collective nationale des organismes de tourisme du 5 février 1996",
+          "article": "KALIARTI000005821793",
+          "num": "28.1"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "evenement": "mariage_pacs",
+            "libelle": "Mariage du salarié",
+            "jours": 4,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "mariage_enfant",
+            "libelle": "Mariage d'un enfant",
+            "jours": 2,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_frere_soeur",
+            "libelle": "Mariage ou décès d'un frère ou d'une sœur",
+            "jours": 1,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "naissance",
+            "libelle": "Naissance ou adoption",
+            "jours": 3,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_conjoint",
+            "libelle": "Décès du conjoint",
+            "jours": 5,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_enfant",
+            "libelle": "Décès d'un enfant",
+            "jours": 5,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_parent",
+            "libelle": "Décès d'un ascendant du salarié ou du conjoint",
+            "jours": 3,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "demenagement",
+            "libelle": "Déménagement",
+            "jours": 2,
+            "unite": "ouvrables",
+            "condition": "Par an"
+          },
+          {
+            "evenement": "enfant_malade",
+            "libelle": "Enfant de moins de 16 ans malade, accidenté ou handicapé (rémunéré)",
+            "jours": 3,
+            "unite": "ouvrables",
+            "condition": "Par an ; 5 jours si l'enfant a moins d'un an ou pour 3 enfants"
+          }
+        ]
+      },
+      "notes": [
+        "Le minimum légal s'applique pour le décès d'un enfant (12 ou 14 jours), d'un frère ou d'une sœur (3 jours), le PACS et le handicap d'un enfant."
+      ]
+    },
+    {
+      "id": "indemnites.1909",
+      "theme": "indemnites",
+      "effet": {
+        "debut": "2026-11-24",
+        "debut_estime": true,
+        "condition": "Règle en vigueur à la date de l'outil de calcul d'indemnités V4.10 (novembre 2026) ; date d'effet du texte non relevée."
+      },
+      "statut": "brouillon",
+      "source": [
+        {
+          "texte": "KALITEXT000005668281",
+          "titre_texte": "Convention collective nationale des organismes de tourisme du 5 février 1996",
+          "article": "KALIARTI000038366292",
+          "num": "13",
+          "extension": "2019-12-11"
+        }
+      ],
+      "parametres": {
+        "salaire_reference": "max_12_3",
+        "lignes": [
+          {
+            "motifs": [
+              "licenciement",
+              "inaptitude_non_pro"
+            ],
+            "formule": "Organismes de tourisme (art. 13.2) : 25 % par année pour les 10 premières années, 1/3 ensuite = 2,5 mois",
+            "anciennete_min_mois": 8,
+            "comparaison_legal": "egal",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0.25,
+                "legal": 0.25
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0.5,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 1.25,
+                "legal": 1.25
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 2,
+                "legal": 2.0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 2.5,
+                "legal": 2.5
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 4.1667,
+                "legal": 4.1667
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 5.8333,
+                "legal": 5.8333
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 7.5,
+                "legal": 7.5,
+                "mois_58": 15
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 9.1667,
+                "legal": 9.1667,
+                "mois_58": 18.3333
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 12.5,
+                "legal": 12.5,
+                "mois_58": 25
+              }
+            ]
+          },
+          {
+            "motifs": [
+              "inaptitude_pro"
+            ],
+            "formule": "Organismes de tourisme (art. 13.2) : 25 % par année pour les 10 premières années, 1/3 ensuite = 2,5 mois",
+            "anciennete_min_mois": 8,
+            "comparaison_legal": "moins_favorable",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0.25,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0.5,
+                "legal": 1.0
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 1.25,
+                "legal": 2.5
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 2,
+                "legal": 4.0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 2.5,
+                "legal": 5.0
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 4.1667,
+                "legal": 8.3333
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 5.8333,
+                "legal": 11.6667
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 7.5,
+                "legal": 15.0,
+                "mois_58": 15
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 9.1667,
+                "legal": 18.3333,
+                "mois_58": 18.3333
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 12.5,
+                "legal": 25.0,
+                "mois_58": 25
+              }
+            ]
+          },
+          {
+            "motifs": [
+              "rupture_conventionnelle"
+            ],
+            "formule": "Organismes de tourisme (art. 13.2) : 25 % par année pour les 10 premières années, 1/3 ensuite = 2,5 mois",
+            "anciennete_min_mois": 8,
+            "comparaison_legal": "egal",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0.25,
+                "legal": 0.25
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0.5,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 1.25,
+                "legal": 1.25
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 2,
+                "legal": 2.0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 2.5,
+                "legal": 2.5
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 4.1667,
+                "legal": 4.1667
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 5.8333,
+                "legal": 5.8333
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 7.5,
+                "legal": 7.5
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 9.1667,
+                "legal": 9.1667
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 12.5,
+                "legal": 12.5
+              }
+            ]
+          },
+          {
+            "motifs": [
+              "mise_retraite"
+            ],
+            "formule": "Organismes de tourisme fin de carrière (art. 13.3) : 25 % de mois × 10 an(s) = 2,5 mois",
+            "anciennete_min_mois": 6,
+            "comparaison_legal": "moins_favorable",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0.25,
+                "legal": 0.25
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0.5,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 1.25,
+                "legal": 1.25
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 2,
+                "legal": 2.0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 2.5,
+                "legal": 2.5
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 3.75,
+                "legal": 4.1667
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 5,
+                "legal": 5.8333
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 6.25,
+                "legal": 7.5
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 7.5,
+                "legal": 9.1667
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 10,
+                "legal": 12.5
+              }
+            ]
+          },
+          {
+            "motifs": [
+              "depart_retraite"
+            ],
+            "formule": "Organismes de tourisme fin de carrière (art. 13.3) : 25 % de mois × 10 an(s) = 2,5 mois",
+            "anciennete_min_mois": 6,
+            "comparaison_legal": "plus_favorable",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0.25,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0.5,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 1.25,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 2,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 2.5,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 3.75,
+                "legal": 1
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 5,
+                "legal": 1.5
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 6.25,
+                "legal": 1.5
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 7.5,
+                "legal": 2
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 10,
+                "legal": 2
+              }
+            ]
+          }
+        ],
+        "majoration_age": true,
+        "notes": [
+          "Relu sur Légifrance (art. 13). Licenciement et rupture conventionnelle (art. 13.2) : 8 mois ; 25 % du salaire brut mensuel par année pour les 10 premières années, 1/3 à partir de la 11e (= barème légal) ; indemnité de licenciement doublée pour les salariés de plus de 52 ans licenciés après 20 ans d'ancienneté. Salaire brut mensuel : salaire de base + prime d'ancienneté (art. 13.1.1), calcul selon R1234-4.",
+          "Fin de carrière (art. 13.3) : au moins 25 % du salaire brut mensuel par année de présence effective ; appliquée ici au départ et à la mise à la retraite (jamais moins que l'indemnité légale de licenciement en cas de mise).",
+          "Inaptitude d'origine professionnelle : l'indemnité conventionnelle est doublée (lecture de l'outil de calcul d'indemnités)."
+        ]
+      },
+      "notes": [
+        "Reprise automatique de l'outil de calcul d'indemnités V4.10 (moteur contrôlé contre le simulateur du Code du travail numérique). Barème en mois de salaire de référence, calculé pour un salarié de 45 ans (et 58 ans si l'âge change le montant)."
+      ]
+    },
+    {
+      "id": "taux.prevoyance.2024",
+      "theme": "taux",
+      "effet": {
+        "debut": "2024-01-01",
+        "fin": null,
+        "condition": "Accord n° 41 du 30 août 2023, art. 13 (tableaux de cotisations)",
+        "debut_estime": true
+      },
+      "statut": "brouillon",
+      "source": [
+        {
+          "texte": "KALITEXT000048558715",
+          "article": "KALIARTI000048558747",
+          "num": "13",
+          "titre_texte": "Accord n° 41 du 30 août 2023 relatif au régime de prévoyance",
+          "extension": null
+        }
+      ],
+      "parametres": {
+        "type": "prevoyance",
+        "lignes": [
+          {
+            "libelle": "Prévoyance (régime de base conventionnel)",
+            "salaries": "Cadres",
+            "assiette": "Tranche 1",
+            "taux": 1.74,
+            "unite": "pourcent"
+          },
+          {
+            "libelle": "Prévoyance (régime de base conventionnel)",
+            "salaries": "Cadres",
+            "assiette": "Tranche 2",
+            "taux": 2.87,
+            "unite": "pourcent"
+          },
+          {
+            "libelle": "Prévoyance (régime de base conventionnel)",
+            "salaries": "Non-cadres",
+            "assiette": "Tranches 1 et 2",
+            "taux": 0.86,
+            "unite": "pourcent"
+          }
+        ]
+      },
+      "notes": [
+        "Un second tableau donne 2,15 % / 3,28 % (cadres) et 1,30 % (non-cadres), sans doute régime avec option ; répartition non relevée. Date d'effet estimée."
+      ]
+    }
+  ]
+}
