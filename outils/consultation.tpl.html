@@ -94,7 +94,10 @@ ul.syn li.m-warn{list-style:none;margin-left:-1.1rem;padding:4px 10px;border-lef
 .leg{display:flex;flex-wrap:wrap;gap:8px 16px;font-size:13px;color:var(--mut);margin:0 0 6px}.leg i{display:inline-block;width:12px;height:12px;margin-right:6px;vertical-align:-1px}
 .calc{margin:12px 0 0;font-size:15px}.calc td:first-child{width:12em;color:var(--mut)}
 .cit{font-size:14px;color:var(--mut)}.cit q{font-style:italic}
-.favb{min-height:36px;padding:4px 14px;font-size:15px;margin:0 0 14px}
+.favb{min-height:40px;padding:4px 14px;font-size:15px;margin:0}
+.kpiw{display:flex;flex-wrap:wrap;align-items:center;gap:12px 40px;margin-top:20px}.kpiw .kpi{margin-top:0}
+.c3f.dz,.c3h.dz{outline:3px dashed var(--acc);outline-offset:4px}.c3f.dz{background:var(--bg)}.c3r[draggable=true]{cursor:grab}.c3r.dg,.cb.g.dg{opacity:.45}
+.c3dn{margin:2px 8px 0;font-size:13px;color:var(--mut)}
 .rech button{min-height:40px;padding:4px 14px;white-space:nowrap}
 /* Paramètres */
 .par{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:14px;margin:14px 0 6px}
@@ -210,13 +213,12 @@ ul.syn li.m-warn{list-style:none;margin-left:-1.1rem;padding:4px 10px;border-lef
 <div class="brand"><svg class="logo" viewBox="0 0 64 64" aria-hidden="true"><path d="M8 6h40a8 8 0 0 1 8 8v36a8 8 0 0 1-8 8H8z" fill="var(--lg-bg)"/><rect x="8" y="6" width="6" height="52" fill="#000" opacity=".25"/><rect x="45" y="6" width="3" height="52" fill="var(--lg-fg)" opacity=".45"/><path d="M38.5 21.5C34.5 17.5 21.5 17.5 21.5 25C21.5 30 26.5 31.5 30.5 31.5M30.5 31.5C25.5 31.5 19.5 33 19.5 39C19.5 46.5 33.5 47 39.5 42" fill="none" stroke="var(--lg-fg)" stroke-width="5.5" stroke-linecap="round"/></svg><h1 id="titre">Conventions collectives exécutables</h1><span class="vtit" id="vtit" hidden></span></div>
 <p id="sig" class="sig" hidden></p>
 <p id="sous">Règles conventionnelles sourcées article par article, avec leurs périodes d'effet.</p>
-<button id="favb" class="favb" type="button" aria-pressed="false" hidden>☆ Ajouter à mes favoris</button>
 <div class="vues" id="vues" role="group" aria-label="Vue"><button data-v="ccn">Conventions</button><button data-v="ct">Code du travail</button><button data-v="par">Paramètres</button></div>
 <div class="rech" id="rech"><span class="qw"><input id="q" type="search" placeholder="Rechercher une convention : IDCC, nom, abréviation, métier (ex. 1486, syntec, coiffeur, HCR)" aria-label="Rechercher une convention" autocomplete="off"><button id="qx" type="button" aria-label="Effacer la recherche" title="Effacer la recherche" hidden>×</button></span><button id="favf" type="button" aria-pressed="false">★ Mes favoris</button><span id="qn"></span></div>
 <div class="ccns" id="ccns" role="group" aria-label="Convention"></div>
 <div class="c3d" id="c3d" hidden></div>
 <label id="adhl" class="adh" hidden><input type="checkbox" id="adh"> Entreprise adhérente à une organisation signataire des textes non étendus</label>
-<div class="kpi" id="kpi"></div>
+<div class="kpiw"><div class="kpi" id="kpi"></div><button id="favb" class="favb" type="button" aria-pressed="false" hidden>☆ Ajouter à mes favoris</button></div>
 </header>
 <main>
 <div class="themes" id="themes" role="group" aria-label="Thème"></div>
@@ -426,8 +428,8 @@ const carnet=(c,a)=>`<span class="f"><small>IDCC</small><b>${e(c.idcc)}</b>${pic
 const cbP=(c,a)=>`<span class="cb p s-${secOf(c)}${a?" adh":""}" aria-hidden="true">${carnet(c,a)}</span>`;
 function favRows(fl){const T=c=>`<small>IDCC ${e(c.idcc)}</small><b>${e(c.titre_court||c.titre)}</b>`,dA=(c,a)=>hasAdh(c)?` data-a="${a}"`:"";
  if(fa==="d")return fl.map(c=>{const id=e(c.idcc),s=favS(c.idcc),a=favA(c.idcc),both=s&&a;
-  return `<button class="c3r" data-c="${id}"${both?"":dA(c,a?1:0)}>${both?`<span class="pair" aria-hidden="true">${cbP(c)}${cbP(c)}</span>`:cbP(c)}<span>${T(c)}${a&&!s?'<span class="pa">Adhérent seulement</span>':`<i>${e(famOf(c))}</i>`}</span></button>`+(both?`<div class="c3sub" role="group" aria-label="Version de ${e(c.titre_court||c.titre)}"><button type="button" data-c="${id}" data-a="0">Standard</button><button type="button" class="a" data-c="${id}" data-a="1">Adhérent</button></div>`:"")}).join("");
- return fl.flatMap(c=>[favS(c.idcc)&&[c,0],favA(c.idcc)&&[c,1]].filter(Boolean)).map(([c,a])=>`<button class="c3r" data-c="${e(c.idcc)}"${dA(c,a)}>${cbP(c,a)}<span>${T(c)}${a?`<i class="va">Version adhérente${orgAdh(c)?" · "+e(orgAdh(c)):""}</i>`:`<i>${e(famOf(c))}</i>`}</span></button>`).join("")}
+  return `<button class="c3r" draggable="true" data-c="${id}"${both?"":dA(c,a?1:0)}>${both?`<span class="pair" aria-hidden="true">${cbP(c)}${cbP(c)}</span>`:cbP(c)}<span>${T(c)}${a&&!s?'<span class="pa">Adhérent seulement</span>':`<i>${e(famOf(c))}</i>`}</span></button>`+(both?`<div class="c3sub" role="group" aria-label="Version de ${e(c.titre_court||c.titre)}"><button type="button" data-c="${id}" data-a="0">Standard</button><button type="button" class="a" data-c="${id}" data-a="1">Adhérent</button></div>`:"")}).join("");
+ return fl.flatMap(c=>[favS(c.idcc)&&[c,0],favA(c.idcc)&&[c,1]].filter(Boolean)).map(([c,a])=>`<button class="c3r" draggable="true" data-c="${e(c.idcc)}"${dA(c,a)}>${cbP(c,a)}<span>${T(c)}${a?`<i class="va">Version adhérente${orgAdh(c)?" · "+e(orgAdh(c)):""}</i>`:`<i>${e(famOf(c))}</i>`}</span></button>`).join("")}
 function draw3d(L){
  const box=document.getElementById("c3d"),fl=L.map(x=>x[0]).filter(c=>favAny(c.idcc));
  const k3n=c=>nrm(c.titre_court||c.titre),ol=L.map(x=>x[0]).filter(c=>!favAny(c.idcc)).sort(tri3==="nom"?(a,b)=>k3n(a).localeCompare(k3n(b)):tri3==="idcc"?(a,b)=>a.idcc.localeCompare(b.idcc):(a,b)=>FAM.findIndex(f=>f[0]===secOf(a))-FAM.findIndex(f=>f[0]===secOf(b))||a.idcc.localeCompare(b.idcc));
@@ -435,9 +437,9 @@ function draw3d(L){
  const ic=ol.findIndex(c=>c.idcc===cur);if(ic>=0)t3=ic;else if(t3>=n)t3=0;
  const neuf=key!==k3;k3=key;
  if(neuf){const secs=FAM.filter(f=>ol.some(c=>secOf(c)===f[0]));
-  box.innerHTML=`<div class="c3f"><h2>Mes favoris<span>${fa==="d"?fl.length:fl.reduce((n,c)=>n+favS(c.idcc)+favA(c.idcc),0)}</span></h2>${fl.length?favRows(fl):`<div class="c3e">${q.trim()?"Aucun favori ne correspond à la recherche.":"Aucun favori pour l'instant : choisissez une convention puis « Ajouter à mes favoris »."}</div>`}</div>
+  box.innerHTML=`<div class="c3f"><h2 title="Glissez un carnet ici pour l'ajouter, ou un favori vers l'hélice pour le retirer">Mes favoris<span>${fa==="d"?fl.length:fl.reduce((n,c)=>n+favS(c.idcc)+favA(c.idcc),0)}</span></h2>${fl.length?favRows(fl):`<div class="c3e">${q.trim()?"Aucun favori ne correspond à la recherche.":"Aucun favori pour l'instant : glissez ici un carnet de l'hélice, ou choisissez une convention puis « Ajouter à mes favoris »."}</div>`}</div>
 <div class="c3h"><div class="c3hd"><h2>Autres conventions<span>${n}</span></h2><div><label class="lstri">Trier par <select id="tri3">${[["secteur","secteur"],["nom","nom"],["idcc","n° IDCC"]].map(([k,t])=>`<option value="${k}"${k===tri3?" selected":""}>${t}</option>`).join("")}</select></label><button type="button" data-m="-1" aria-label="Convention précédente">↑</button><button type="button" data-m="1" aria-label="Convention suivante">↓</button></div></div>
-<div class="c3s nt">${n?`<div class="c3x">${ol.map(c=>`<button class="cb g s-${secOf(c)}" data-c="${e(c.idcc)}" aria-label="IDCC ${e(c.idcc)} · ${e(c.titre_court||c.titre)}" title="${e(c.titre)}">${carnet(c)}</button>`).join("")}</div>`:`<div class="c3e">Aucune autre convention ne correspond à la recherche.</div>`}</div>
+<div class="c3s nt">${n?`<div class="c3x">${ol.map(c=>`<button class="cb g s-${secOf(c)}" draggable="true" data-c="${e(c.idcc)}" aria-label="IDCC ${e(c.idcc)} · ${e(c.titre_court||c.titre)}" title="${e(c.titre)}">${carnet(c)}</button>`).join("")}</div>`:`<div class="c3e">Aucune autre convention ne correspond à la recherche.</div>`}</div>
 ${n>1?`<input type="range" id="c3t" min="0" max="${n-1}" step="1" aria-label="Faire tourner l'hélice des conventions">`:""}
 <div class="c3c" role="group" aria-label="Aller au secteur"${tri3==="secteur"?"":" hidden"}>${secs.map(f=>`<button type="button" class="s-${f[0]}" data-f="${f[0]}">${e(f[1])}</button>`).join("")}</div></div>`}
  pos3();
@@ -504,6 +506,15 @@ document.getElementById("regles").addEventListener("click",ev=>{const k=ev.targe
 document.getElementById("vues").addEventListener("click",ev=>{const b=ev.target.closest("button");if(b){vue=b.dataset.v;draw()}});
 {const B=document.getElementById("c3d");
 const adhSet=t=>{adh=t.dataset.adhset==="1";draw();(document.querySelector(`#c3d .sxv [aria-pressed=true]`)||document.querySelector("#c3d [data-adhset][role=button]"))?.focus()};
+{let dg=null;const clr=()=>{B.querySelectorAll(".dz,.dg").forEach(x=>x.classList.remove("dz","dg"))};
+B.addEventListener("dragstart",ev=>{const h=ev.target.closest?.(".c3x .cb.g"),f=ev.target.closest?.(".c3f .c3r");if(!h&&!f)return;const el=h||f;
+ dg={id:el.dataset.c,from:h?"h":"f",a:el.dataset.a};el.classList.add("dg");ev.dataTransfer.effectAllowed="move";try{ev.dataTransfer.setData("text/plain","IDCC "+dg.id)}catch(_){}});
+B.addEventListener("dragend",()=>{dg=null;clr()});
+B.addEventListener("dragover",ev=>{if(!dg)return;const z=ev.target.closest(dg.from==="h"?".c3f":".c3h");if(!z)return;ev.preventDefault();ev.dataTransfer.dropEffect="move";if(!z.classList.contains("dz")){clr();z.classList.add("dz");B.querySelector(`[data-c="${CSS.escape(dg.id)}"].c3r,.c3x [data-c="${CSS.escape(dg.id)}"]`)?.classList.add("dg")}});
+B.addEventListener("dragleave",ev=>{const z=ev.target.closest?.(".dz");if(z&&!z.contains(ev.relatedTarget))z.classList.remove("dz")});
+B.addEventListener("drop",ev=>{if(!dg)return;const z=ev.target.closest(dg.from==="h"?".c3f":".c3h");if(!z)return;ev.preventDefault();const id=dg.id,c=D.find(x=>x.idcc===id);
+ if(dg.from==="h"){fav.add(id===cur&&adh&&hasAdh(c)?id+":a":id)}else{if(dg.a==null){fav.delete(id);fav.delete(id+":a")}else fav.delete(dg.a==="1"?id+":a":id)}
+ dg=null;clr();saveFav();draw()})}
 B.addEventListener("keydown",ev=>{const t=ev.target.closest?.("span[data-adhset]");if(t&&(ev.key==="Enter"||ev.key===" ")){ev.preventDefault();ev.stopPropagation();adhSet(t)}});
 B.addEventListener("click",ev=>{const t=ev.target.closest("[data-adhset]");if(t){ev.preventDefault();adhSet(t);return}const b=ev.target.closest("button");if(!b)return;if(b.dataset.c){cur=b.dataset.c;if(b.dataset.a)adh=b.dataset.a==="1";draw()}else if(b.dataset.m)go3(t3+ +b.dataset.m);else if(b.dataset.f)go3(ol3.findIndex(c=>secOf(c)===b.dataset.f))});
 B.addEventListener("input",ev=>{if(ev.target.id==="c3t")go3(+ev.target.value)});
