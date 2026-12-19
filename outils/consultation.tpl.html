@@ -100,6 +100,7 @@ ul{margin:10px 0 0;padding-left:20px;color:var(--mut);font-size:15px}
 .ct td:first-child{font-weight:500;width:28%}.ct td.v{width:40%}.ct .src{margin:0;font-size:13px}.ct .note{margin:.3rem 0 0}
 .ct tr.grp th{text-align:start;font-family:var(--fh,inherit);font-weight:600;font-size:15px;color:var(--acc);padding:20px 0 6px;border-bottom:1px solid var(--acc);background:none}
 .ct tbody tr.grp:first-child th{padding-top:6px}
+.ctfg{margin-left:6px;border:0;background:none;color:var(--acc);font-size:17px;line-height:1;padding:2px 6px;cursor:pointer;vertical-align:middle;min-width:32px;min-height:32px}.ctfg:focus-visible,.ctfs:focus-visible{outline:2px solid var(--acc);outline-offset:2px}.ctfs{margin-left:10px;font:600 13px var(--f,inherit);color:var(--acc);background:none;border:1px solid var(--acc);padding:3px 10px;border-radius:3px;cursor:pointer;vertical-align:middle}
 .rsf{margin:.5rem 0 0}.rsf summary{display:inline-block;cursor:pointer;font-size:13px;font-weight:600;color:var(--acc);border:1px solid var(--acc);padding:2px 10px;border-radius:3px;list-style:none}.rsf summary::-webkit-details-marker{display:none}.rsf summary::before{content:"+ "}.rsf[open] summary::before{content:"\2212  "}.rsf summary:focus-visible{outline:2px solid var(--acc);outline-offset:2px}.rsf dl{margin:.5rem 0 0;display:grid;grid-template-columns:max-content 1fr;gap:4px 12px;font-size:14px}.rsf dt{font-weight:600;color:var(--mut)}.rsf dd{margin:0}.rsf .src{margin-top:.4rem}
 @media(max-width:600px){.rsf dl{grid-template-columns:1fr}.rsf dd{margin-bottom:4px}}
 
@@ -359,10 +360,17 @@ const RSTOP=new Set("de du des la le les d l a au aux en et pour un une sur ccn 
 const RCAT=new Set("cadre cadres etam ouvrier ouvriers employe employes agent agents maitrise ingenieur ingenieurs technicien techniciens salarie salaries".split(" "));
 const RCT=new Set(["code","travail","legal","legale","legaux","loi"]);
 const kwOk=(t,k)=>t===k||(t.length>=4&&k.startsWith(t))||(k.length>=5&&t.startsWith(k))||(t.length>=5&&k.length>=5&&lev(t,k)<=1);
+const CTK={transport:["navigo","velo","trottinette","covoiturage","carburant","essence","fmd","pass","abonnement"],epargne:["epargne","salariale","abondement","perco","pereco","percol","pee","pei","per","ppv","prime","partage","valeur","interessement","participation"],avantages:["ancv","ticket","tickets","tr","cheque","cheques","vacances","restaurant","titre","titres","logement","nature"],cdd:["cdd","determinee","precarite","carence","renouvellement","usage","saisonnier"],interim:["interim","interimaire","temporaire","ett","mission","ifm"],paie:["saisie","saisies","acompte","bulletin","prescription","mensualisation","pension","alimentaire"],naissance:["naissance","maternite","paternite","adoption"],jeunes:["apprenti","apprentis","apprentissage","alternance","alternant","stage","stagiaire","stagiaires","professionnalisation","gratification"],rgdu:["rgdu","fillon","reduction","generale","allegement","allegements"],seuils:["seuil","seuils","effectif","effectifs"],frais:["frais","repas","deplacement","deplacements","kilometrique","kilometriques","grand","urssaf","bareme"],rupture:["licenciement","rupture","conventionnelle","retraite","demission","solde","certificat"],smic:["smic","pmss","pass","plafond"]};
+const CTX=(CT?.sections||[]).flatMap(s=>s.items.map(it=>({s,it,k:[...new Set(nrm([s.titre,it.groupe,it.libelle,...(CTK[s.id]||[])].join(" ")).split(" ").filter(Boolean))],v:[...new Set(nrm(it.valeur).split(" ").filter(w=>w.length>=4))]})));
+function rechCT(toks,wantCT){const T=toks.filter(t=>!RSTOP.has(t)&&!RCT.has(t));if(!T.length)return [];const best={};
+ for(const x of CTX){let sc=0,ok=true;for(const t of T){if(x.k.some(k=>kwOk(t,k)))sc+=2;else if(t.length>=4&&x.v.some(k=>kwOk(t,k)))sc+=1;else{ok=false;break}}
+  const sp=nrm(x.it.libelle+" "+(x.it.groupe||"")).split(" ");if(ok)sc+=T.filter(t=>sp.some(k=>kwOk(t,k))).length;
+  if(ok&&(!best[x.s.id]||sc>best[x.s.id].sc))best[x.s.id]={x,sc}}
+ return Object.values(best).sort((a,b)=>b.sc-a.sc).slice(0,4).map(({x,sc})=>({ct:x.s.id,f:nrm(x.it.valeur).slice(0,40),lab:(x.it.groupe?x.it.groupe+" › ":"")+x.it.libelle,w:sc*3+(wantCT?30:0),n:sc,ctx:1}))}
 function rech(v){const toks=nrm(v).split(" ").filter(Boolean),out=[];if(!toks.length)return {conv:"",S:out};
- const wantCT=toks.some(t=>RCT.has(t));let best=0;
+ const wantCT=toks.some(t=>RCT.has(t));let best=0;const ctS=rechCT(toks,wantCT);
  const hits=RI.map((ri,i)=>{const u=toks.filter(t=>ri[1].some(k=>kwOk(t,k)));return {ri,i,u}}).filter(h=>h.u.length);
- if(!hits.length)return {conv:v,S:out};
+ if(!hits.length)return ctS.length?{conv:"",S:ctS}:{conv:v,S:out};
  const seen=new Set();
  for(const h of hits){const rest0=toks.filter(t=>!h.u.includes(t)&&!RSTOP.has(t)&&!RCT.has(t)&&!hits.some(o=>o!==h&&o.u.includes(t)&&o.ri[0]===h.ri[0]));const rest=rest0.filter(t=>!RCAT.has(t)&&IX.some(ix=>score(ix,t)>0));
   const add=x=>{const k=x.ct?"ct:"+x.ct+x.f:x.c.idcc+x.th+x.f;if(!seen.has(k)){seen.add(k);out.push(x)}};
@@ -370,6 +378,7 @@ function rech(v){const toks=nrm(v).split(" ").filter(Boolean),out=[];if(!toks.le
   if(rest.length){const L=IX.map(ix=>[ix.c,score(ix,rest.join(" "))]).filter(x=>x[1]>0).sort((a,b)=>b[1]-a[1]).slice(0,4);L.forEach(([c,sc],j)=>add({...base,c,w:h.u.length*10+sc+(j?0:5),conv:rest.join(" ")}))}
   else if(!wantCT){const c=D.find(x=>x.idcc===cur);if(c)add({...base,c,w:h.u.length*10,cour:true})}
   if(h.ri[4]&&(!rest.length||out.some(x=>x.th===h.ri[0]&&!x.ct)))add({...base,ct:h.ri[4],w:wantCT?h.u.length*10+30:-1})}
+ {const cs=new Set(ctS.map(x=>x.ct));for(let i=out.length-1;i>=0;i--)if(out[i].ct&&cs.has(out[i].ct))out.splice(i,1);out.push(...ctS)}
  out.sort((a,b)=>b.w-a.w);const conv=out.find(x=>x.conv)?.conv||"";return {conv,S:out.slice(0,7)}}
 const thLab=k=>(TH.find(x=>x[0]===k)||[k,k])[1];
 function qsEtat(x){if(x.ct)return "Règles légales à jour, sourcées";const n=x.c.regles.filter(r=>r.theme===x.th).length,sd=x.c.sans_disposition?.[x.th];
@@ -405,7 +414,7 @@ function adhUI3(){const box=document.getElementById("c3d");box.querySelectorAll(
  if(row&&!row.nextElementSibling?.classList.contains("c3sub"))row.after(mk())}
 const saveLs=()=>{try{localStorage.setItem("ccnx_liste",JSON.stringify({open:lsOpen,tri:lsTri,tri3,open3}))}catch(_){}};
 let cur=D[0]?.idcc,th="synthese",adh=false,vue="ccn",cts=CT?.sections?.[0]?.id;
-try{const s=JSON.parse(localStorage.getItem("ccnx")||"{}");if(D.some(c=>c.idcc===s.c))cur=s.c;if(s.t)th=s.t;adh=!!s.a;if(s.v==="ct"&&CT?.sections?.length)vue="ct";if(CT?.sections?.some(x=>x.id===s.s))cts=s.s}catch(_){}
+try{const s=JSON.parse(localStorage.getItem("ccnx")||"{}");if(D.some(c=>c.idcc===s.c))cur=s.c;if(s.t)th=s.t;adh=!!s.a;if(s.v==="ct"&&CT?.sections?.length)vue="ct";if(CT?.sections?.some(x=>x.id===s.s)||s.s==="_fav")cts=s.s}catch(_){}
 const lib=(c,id)=>{for(const g of c.classifications)for(const n of g.niveaux)if(n.id===id)return n.libelle;return id};
 const champ=(c,l)=>([...(l.categories||[]).map(x=>CAT[x]||x),...(l.niveaux||[]).map(n=>lib(c,n))].join(", ")||"Tous")+(l.condition?" ("+l.condition+")":"");
 const okAdh=r=>adh||!r.champ?.adherents;
@@ -513,19 +522,30 @@ const smicM=h=>Math.round(h*35*52/12*100)/100;
 const n2=v=>v.toLocaleString("fr-FR",{minimumFractionDigits:2,maximumFractionDigits:2});
 const RSF=[["cotisations","Cotisations sociales"],["csg","CSG-CRDS"],["ir","Impôt sur le revenu"],["employeur","Côté employeur"]];
 function rsf(r){return `<details class="rsf"><summary>Régime social &amp; fiscal</summary><dl>${RSF.filter(([k])=>r[k]).map(([k,l])=>`<dt>${l}</dt><dd>${e(r[k])}</dd>`).join("")}</dl>${r.source?`<p class="src">${r.url?`<a href="${e(r.url)}" target="_blank" rel="noopener">${e(r.source)}</a>`:e(r.source)}</p>`:""}</details>`}
+let ctf=new Set();try{ctf=new Set(JSON.parse(localStorage.getItem("ccnx_ctfav")||"[]"))}catch(_){}
+const saveCtf=()=>{try{localStorage.setItem("ccnx_ctfav",JSON.stringify([...ctf]))}catch(_){}};
+const ctG=(s,g)=>"g:"+s+"|"+g,ctFavSec=s=>ctf.has("s:"+s.id),ctFavAny=s=>ctFavSec(s)||[...new Set(s.items.map(i=>i.groupe).concat(s.auto_smic?["SMIC"]:[]))].some(g=>g&&ctf.has(ctG(s.id,g)));
 function drawCT(){
- const sp=smicAu(today),S=CT.sections,sec=S.find(x=>x.id===cts)||S[0];
- document.getElementById("sous").classList.remove("cad");document.getElementById("sous").textContent="Règles légales et barèmes en vigueur, sourcés (Code du travail, Sécurité sociale, URSSAF).";
+ const sp=smicAu(today),S=CT.sections,FS=S.filter(ctFavAny);if(cts==="_fav"&&!FS.length)cts=S[0].id;
+ const fv=cts==="_fav",sec=fv?null:(S.find(x=>x.id===cts)||S[0]),SO=[...S.filter(ctFavSec),...S.filter(x=>!ctFavSec(x))];
+ document.getElementById("sous").classList.remove("cad");document.getElementById("sous").textContent=fv?"Mes rubriques et sous-parties favorites du Code du travail.":"Règles légales et barèmes en vigueur, sourcés (Code du travail, Sécurité sociale, URSSAF).";
  document.getElementById("kpr").innerHTML="<small>Règles légales</small>Code du travail";
  document.getElementById("kpi").innerHTML=(sp?[[n2(sp.horaire)+" €","SMIC horaire depuis le "+fd(sp.debut)],[n2(smicM(sp.horaire))+" €","SMIC mensuel (35 h)"]]:[]).concat([[S.reduce((a,x)=>a+x.items.length,0),"règles"],[fd(CT.verifie_le),"vérifiées le"]]).map(([n,l])=>`<div><b>${e(n)}</b><span>${e(l)}</span></div>`).join("");
- if(rubct==="fichier")fichier(S.map(x=>[x.id,x.titre,x.items.length,"règle"]),"s",sec.id,"ct");else{rubA=null;
- document.getElementById("themes").innerHTML=S.map(x=>`<button aria-pressed="${x.id===sec.id}" data-s="${e(x.id)}">${e(x.titre)}</button>`).join("")}
- let items=sec.items.map(it=>it.suivant&&it.suivant.depuis<=today?{...it,...it.suivant,suivant:null,note:null}:it);
- let g0=null;
- if(sec.auto_smic&&sp)items=[{groupe:"SMIC",libelle:"SMIC horaire brut",valeur:n2(sp.horaire)+" € (Mayotte : "+n2(sp.mayotte)+" €)",depuis:sp.debut,source:sp.texte,url:sp.url},{groupe:"SMIC",libelle:"SMIC mensuel brut (35 h)",valeur:n2(smicM(sp.horaire))+" €",depuis:sp.debut,source:"SMIC horaire × 35 × 52 / 12"}].concat(items);
+ const fb=document.getElementById("favb");fb.hidden=fv;if(!fv){const on=ctFavSec(sec);fb.setAttribute("aria-pressed",on);fb.textContent=on?"★ Rubrique dans mes favoris (retirer)":"☆ Ajouter cette rubrique à mes favoris"}
+ const nf=FS.length;
+ if(rubct==="fichier")fichier((nf?[["_fav","★ Mes favoris",nf,"rubrique"]]:[]).concat(SO.map(x=>[x.id,(ctFavSec(x)?"★ ":"")+x.titre,x.items.length,"règle"])),"s",fv?"_fav":sec.id,"ct");else{rubA=null;
+ document.getElementById("themes").innerHTML=(nf?`<button aria-pressed="${fv}" data-s="_fav" class="ctfavm">★ Mes favoris (${nf})</button>`:"")+SO.map(x=>`<button aria-pressed="${!fv&&x.id===sec.id}" data-s="${e(x.id)}">${ctFavSec(x)?"★ ":""}${e(x.titre)}</button>`).join("")}
  const calc=it=>{if(!sp)return"";const m=smicM(sp.horaire);if(it.pct_smic)return "Avec le SMIC du "+fd(sp.debut)+" : "+it.pct_smic.map(p=>n2(Math.round(m*p)/100)+" €").join(" / ")+" par mois";if(it.pct_smic_mensuel)return "Avec le SMIC du "+fd(sp.debut)+" : "+n2(Math.round(m*it.pct_smic_mensuel)/100)+" € par an";return""};
- document.getElementById("regles").innerHTML=`<section class="ctsec"><h3>${e(sec.titre)}</h3><div class="scroll"><table class="stack ct"><thead><tr><th>Règle</th><th>Valeur</th><th>Depuis</th><th>Source</th></tr></thead><tbody>${items.map(it=>{const k=calc(it);const gh=it.groupe&&it.groupe!==g0?`<tr class="grp"><th colspan="4" scope="colgroup">${e(it.groupe)}</th></tr>`:"";if(it.groupe)g0=it.groupe;return gh+`<tr><td>${e(it.libelle)}</td><td class="v">${e(it.valeur)}${k?`<p class="note">${e(k)}</p>`:""}${it.note?`<p class="note">${e(it.note)}</p>`:""}${it.suivant?`<p class="note"><span class="tag relu">À partir du ${e(fd(it.suivant.depuis))}</span> ${e(it.suivant.valeur)}${it.suivant.source?` (${it.suivant.url?`<a href="${e(it.suivant.url)}" target="_blank" rel="noopener">${e(it.suivant.source)}</a>`:e(it.suivant.source)})`:""}</p>`:""}${it.regime?rsf(it.regime):""}</td><td>${e(fd(it.depuis))}</td><td><p class="src">${it.url?`<a href="${e(it.url)}" target="_blank" rel="noopener">${e(it.source)}</a>`:e(it.source)}</p></td></tr>`}).join("")}</tbody></table></div>${sec.essai?`<p class="note">${e(CT.essai.regle)}</p>`:""}</section>`;
+ const itemsOf=s=>{let items=s.items.map(it=>it.suivant&&it.suivant.depuis<=today?{...it,...it.suivant,suivant:null,note:null}:it);
+  if(s.auto_smic&&sp)items=[{groupe:"SMIC",libelle:"SMIC horaire brut",valeur:n2(sp.horaire)+" € (Mayotte : "+n2(sp.mayotte)+" €)",depuis:sp.debut,source:sp.texte,url:sp.url},{groupe:"SMIC",libelle:"SMIC mensuel brut (35 h)",valeur:n2(smicM(sp.horaire))+" €",depuis:sp.debut,source:"SMIC horaire × 35 × 52 / 12"}].concat(items);return items};
+ const secH=(s,only)=>{let items=itemsOf(s),g0=null;if(only)items=items.filter(it=>it.groupe&&ctf.has(ctG(s.id,it.groupe)));
+  const hb=fv&&ctFavSec(s)?` <button type="button" class="ctfs" data-fs="${e(s.id)}" aria-pressed="true">★ Rubrique favorite (retirer)</button>`:fv?` <button type="button" class="ctfs ctgo" data-go-ct="${e(s.id)}">Voir toute la rubrique</button>`:"";
+  return `<section class="ctsec"><h3>${e(s.titre)}${hb}</h3><div class="scroll"><table class="stack ct"><thead><tr><th>Règle</th><th>Valeur</th><th>Depuis</th><th>Source</th></tr></thead><tbody>${items.map(it=>{const k=calc(it);let gh="";if(it.groupe&&it.groupe!==g0){const gk=ctG(s.id,it.groupe),on=ctf.has(gk);gh=`<tr class="grp"><th colspan="4" scope="colgroup">${e(it.groupe)} <button type="button" class="ctfg" data-fg="${e(s.id+"|"+it.groupe)}" aria-pressed="${on}" aria-label="${on?"Retirer de mes favoris":"Ajouter à mes favoris"} : ${e(it.groupe)}" title="${on?"Retirer de mes favoris":"Ajouter cette sous-partie à mes favoris"}">${on?"★":"☆"}</button></th></tr>`}if(it.groupe)g0=it.groupe;return gh+`<tr><td>${e(it.libelle)}</td><td class="v">${e(it.valeur)}${k?`<p class="note">${e(k)}</p>`:""}${it.note?`<p class="note">${e(it.note)}</p>`:""}${it.suivant?`<p class="note"><span class="tag relu">À partir du ${e(fd(it.suivant.depuis))}</span> ${e(it.suivant.valeur)}${it.suivant.source?` (${it.suivant.url?`<a href="${e(it.suivant.url)}" target="_blank" rel="noopener">${e(it.suivant.source)}</a>`:e(it.suivant.source)})`:""}</p>`:""}${it.regime?rsf(it.regime):""}</td><td>${e(fd(it.depuis))}</td><td><p class="src">${it.url?`<a href="${e(it.url)}" target="_blank" rel="noopener">${e(it.source)}</a>`:e(it.source)}</p></td></tr>`}).join("")}</tbody></table></div>${s.essai&&!only?`<p class="note">${e(CT.essai.regle)}</p>`:""}</section>`};
+ document.getElementById("regles").innerHTML=fv?FS.map(s=>secH(s,!ctFavSec(s))).join(""):secH(sec,false);
 }
+document.getElementById("regles").addEventListener("click",ev=>{const b=ev.target.closest("[data-fs],[data-fg],[data-go-ct]");if(!b||vue!=="ct")return;ev.stopPropagation();
+ if(b.dataset.goCt){cts=b.dataset.goCt;draw();window.scrollTo({top:0,behavior:"smooth"});return}
+ const k=b.dataset.fs?"s:"+b.dataset.fs:"g:"+b.dataset.fg,sel=b.dataset.fs?`[data-fs="${CSS.escape(b.dataset.fs)}"]`:`[data-fg="${CSS.escape(b.dataset.fg)}"]`;ctf.has(k)?ctf.delete(k):ctf.add(k);saveCtf();draw();document.querySelector("#regles "+sel)?.focus({preventScroll:true})},true);
 const DA=[["a","Recueil juridique","Serif de lecture, double filet, accent bordeaux. Par défaut.",["#ffffff","#1c1d21","#e5e2dd","#7d1d2c"]],["c","Registre de paie","Chiffres en chasse fixe, lignes réglées, onglets de classeur.",["#fbfbf8","#1e1e1e","#dde5ee","#c0281c"]],["b","Administratif sobre","Bandeau bleu, onglets soulignés, tableaux zébrés.",["#123f73","#ffffff","#f4f6f9","#a1271b"]],["o","Thème d'origine","Bandeau vert menthe, boutons arrondis, Space Grotesk.",["#b8f5d0","#0b0b0b","#ffffff","#ffd7d2"]]];
 const daCur=()=>document.documentElement.dataset.da||"c";
 function drawPar(){
@@ -679,7 +699,7 @@ B.addEventListener("change",ev=>{if(ev.target.id==="sec3"&&ev.target.value){cons
 let lw=0;B.addEventListener("wheel",ev=>{if(!ev.target.closest(".c3s")||!ol3.length)return;ev.preventDefault();const n=Date.now();if(n-lw<90)return;lw=n;go3(t3+(ev.deltaY>0?1:-1))},{passive:false});
 new ResizeObserver(()=>{if(menu==="3d"&&vue==="ccn"&&!B.hidden)draw3d(IX.map(ix=>[ix.c,score(ix,q)]).filter(x=>x[1]>0))}).observe(B)}
 document.getElementById("adh").addEventListener("change",ev=>{adh=ev.target.checked;draw()});
-document.getElementById("favb").addEventListener("click",()=>{const k=favKey();fav.has(k)?fav.delete(k):fav.add(k);saveFav();draw()});
+document.getElementById("favb").addEventListener("click",()=>{if(vue==="ct"){const k="s:"+cts;ctf.has(k)?ctf.delete(k):ctf.add(k);saveCtf();draw();return}const k=favKey();fav.has(k)?fav.delete(k):fav.add(k);saveFav();draw()});
 document.getElementById("favf").addEventListener("click",()=>{favOnly=!favOnly;if(favOnly&&fav.size&&!favAny(cur))cur=[...fav].map(i=>i.split(":")[0]).find(i=>D.some(c=>c.idcc===i))||cur;draw()});
 {const IC={a:["#7d1d2c","#fff"],c:["#c0281c","#fff"],b:["#123f73","#fff"],o:["#0b0b0b","#b8f5d0"]},T="<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\"><path d=\"M8 6h40a8 8 0 0 1 8 8v36a8 8 0 0 1-8 8H8z\" fill=\"BG\"/><rect x=\"8\" y=\"6\" width=\"6\" height=\"52\" fill=\"#000\" opacity=\".25\"/><rect x=\"45\" y=\"6\" width=\"3\" height=\"52\" fill=\"FG\" opacity=\".45\"/><path d=\"M38.5 21.5C34.5 17.5 21.5 17.5 21.5 25C21.5 30 26.5 31.5 30.5 31.5M30.5 31.5C25.5 31.5 19.5 33 19.5 39C19.5 46.5 33.5 47 39.5 42\" fill=\"none\" stroke=\"FG\" stroke-width=\"5.5\" stroke-linecap=\"round\"/></svg>",L=document.getElementById("ico");
 const ico=()=>{const [bg,fg]=IC[document.documentElement.dataset.da||"c"]||IC.a;L.href="data:image/svg+xml,"+encodeURIComponent(T.replace("BG",bg).replaceAll("FG",fg))};new MutationObserver(ico).observe(document.documentElement,{attributes:true,attributeFilter:["data-da"]});ico()}
