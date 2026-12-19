@@ -32,6 +32,11 @@ h1{font-size:clamp(30px,4.6vw,44px);font-weight:700}h2{font-size:24px}h3{font-si
 .top{background:var(--hd);color:var(--hd-ink);padding:26px max(5vw,16px) 22px;border-bottom:2px solid var(--rule)}
 .top p{margin:6px 0 16px;max-width:70ch;color:var(--hd-mut)}
 .ccns{display:flex;flex-wrap:wrap;gap:6px}
+.ccns .lsh{flex:1 0 100%;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 16px;margin-top:8px;padding-top:8px;border-top:1px solid var(--line)}
+#ccns .lsh .lst{border:0;background:none;color:var(--hd-ink);padding:6px 2px;margin:0;font:600 15px var(--f);min-height:40px;cursor:pointer}#ccns .lsh .lst span,.ccns .lsn span{font-family:var(--fn);font-weight:400;opacity:.7;margin-left:4px}.ccns .lsn{font:600 15px var(--f);color:var(--hd-ink)}
+.ccns .lstri{display:flex;align-items:center;gap:8px;font-size:14px;color:var(--hd-mut)}.ccns .lstri select{min-height:36px;padding:2px 8px;font:inherit;color:var(--ink);background:var(--hd-in);border:1px solid var(--hd-line);border-radius:min(var(--rad),8px)}
+:root[data-da=o] .ccns .lstri select{color:#0b0b0b}:root[data-da=b] .ccns .lstri select{color:#1a2433}
+.ccns .lsg{flex:1 0 100%;display:flex;flex-wrap:wrap;gap:6px}.ccns .lsg[hidden]{display:none}.ccns .lsec{flex:1 0 100%;margin:8px 0 0;font:600 12px var(--f);letter-spacing:.06em;text-transform:uppercase;color:var(--hd-mut)}
 button{font:inherit;cursor:pointer;min-height:44px;border-radius:var(--rad);padding:8px 16px;border:1px solid currentColor;background:transparent;color:inherit}
 button:focus-visible,input:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
 .ccns button{font-family:var(--fn);font-size:14px;border-color:var(--hd-line)}
@@ -266,6 +271,8 @@ const favS=id=>fav.has(id),favA=id=>fav.has(id+":a"),favAny=id=>favS(id)||favA(i
 const orgAdh=c=>c.regles.find(r=>r.champ?.adherents)?.champ.adherents[0]||"";
 const favKey=()=>adh&&hasAdh(D.find(x=>x.idcc===cur))?cur+":a":cur;
 let fa="c";try{if(localStorage.getItem("ccnx_fa")==="d")fa="d"}catch(_){}
+let lsOpen=false,lsTri="alpha";try{const o=JSON.parse(localStorage.getItem("ccnx_liste")||"{}");lsOpen=!!o.open;if(["alpha","idcc","secteur"].includes(o.tri))lsTri=o.tri}catch(_){}
+const saveLs=()=>{try{localStorage.setItem("ccnx_liste",JSON.stringify({open:lsOpen,tri:lsTri}))}catch(_){}};
 let cur=D[0]?.idcc,th="synthese",adh=false,vue="ccn",cts=CT?.sections?.[0]?.id;
 try{const s=JSON.parse(localStorage.getItem("ccnx")||"{}");if(D.some(c=>c.idcc===s.c))cur=s.c;if(s.t)th=s.t;adh=!!s.a;if(s.v==="ct"&&CT?.sections?.length)vue="ct";if(CT?.sections?.some(x=>x.id===s.s))cts=s.s}catch(_){}
 const lib=(c,id)=>{for(const g of c.classifications)for(const n of g.niveaux)if(n.id===id)return n.libelle;return id};
@@ -438,10 +445,15 @@ function draw(){
  document.getElementById("qn").textContent=q.trim()?(L.length?`${L.length} convention${L.length>1?"s":""}`:"Aucune convention trouvée"):`${D.length} conventions`+(fav.size?` dont ${fav.size} en favoris`:"");
  const fb=document.getElementById("favb"),ff=document.getElementById("favf");fb.hidden=false;{const k=favKey(),vA=k!==cur,h=hasAdh(c);fb.setAttribute("aria-pressed",fav.has(k));fb.textContent=fav.has(k)?(vA?"★ Version adhérente dans mes favoris (retirer)":h?"★ Version standard dans mes favoris (retirer)":"★ Dans mes favoris (retirer)"):(vA?"☆ Ajouter la version adhérente à mes favoris":h?"☆ Ajouter la version standard à mes favoris":"☆ Ajouter à mes favoris")}ff.setAttribute("aria-pressed",favOnly);ff.textContent=`★ Mes favoris${fav.size?" ("+fav.size+")":""}`;
  if(favOnly&&!L.length)document.getElementById("qn").textContent="Aucune convention en favoris : choisissez-en une puis « Ajouter à mes favoris »";
- if(menu==="3d"){document.getElementById("ccns").innerHTML="";draw3d(L)}else document.getElementById("ccns").innerHTML=L.map(([x])=>{const id=e(x.idcc),t=`${e(x.titre_court||x.idcc)} · ${id}`,s=favS(x.idcc),a=favA(x.idcc)&&hasAdh(x),on=x.idcc===cur;
+ if(menu==="3d"){document.getElementById("ccns").innerHTML="";draw3d(L)}else{const cbt=([x])=>{const id=e(x.idcc),t=`${e(x.titre_court||x.idcc)} · ${id}`,s=favS(x.idcc),a=favA(x.idcc)&&hasAdh(x),on=x.idcc===cur;
   if(!a)return `<button aria-pressed="${on}" data-c="${id}">${s?"★ ":""}${t}</button>`;
   if(fa==="d")return `<span class="tal"><button aria-pressed="${on&&(s?!adh:adh)}" data-c="${id}" data-a="${s?0:1}">★ ${t}</button>${s?`<button aria-pressed="${on&&adh}" data-c="${id}" data-a="1" aria-label="${t}, version adhérente">adh.</button>`:""}</span>`;
-  return (s?`<button aria-pressed="${on&&!adh}" data-c="${id}" data-a="0">★ ${t}</button>`:`<button aria-pressed="${on&&!adh}" data-c="${id}" data-a="0">${t}</button>`)+`<button aria-pressed="${on&&adh}" data-c="${id}" data-a="1" aria-label="${t}, version adhérente">★ ${t}<span class="sl1" aria-hidden="true">A</span></button>`}).join("");
+  return (s?`<button aria-pressed="${on&&!adh}" data-c="${id}" data-a="0">★ ${t}</button>`:`<button aria-pressed="${on&&!adh}" data-c="${id}" data-a="0">${t}</button>`)+`<button aria-pressed="${on&&adh}" data-c="${id}" data-a="1" aria-label="${t}, version adhérente">★ ${t}<span class="sl1" aria-hidden="true">A</span></button>`};
+  const fv=L.filter(([x])=>favAny(x.idcc)),ot=L.filter(([x])=>!favAny(x.idcc)),qq=!!q.trim(),open=qq||lsOpen||!fv.length;
+  if(!qq){const k=x=>nrm(x.titre_court||x.titre);ot.sort(lsTri==="idcc"?(a,b)=>a[0].idcc.localeCompare(b[0].idcc):lsTri==="secteur"?(a,b)=>FAM.findIndex(f=>f[0]===secOf(a[0]))-FAM.findIndex(f=>f[0]===secOf(b[0]))||k(a[0]).localeCompare(k(b[0])):(a,b)=>k(a[0]).localeCompare(k(b[0])))}
+  let og="",sp="";for(const it of ot){if(!qq&&lsTri==="secteur"&&secOf(it[0])!==sp){sp=secOf(it[0]);og+=`<span class="lsec">${e(famOf(it[0]))}</span>`}og+=cbt(it)}
+  const ci=open?null:ot.find(([x])=>x.idcc===cur);
+  document.getElementById("ccns").innerHTML=fv.map(cbt).join("")+(ci?cbt(ci):"")+(ot.length?`<div class="lsh">${fv.length&&!qq?`<button type="button" class="lst" aria-expanded="${open}" aria-controls="lsg">${open?"▾":"▸"} Autres conventions <span>${ot.length}</span></button>`:`<b class="lsn">${qq?"Résultats":"Conventions"} <span>${ot.length}</span></b>`}${qq?"":`<label class="lstri">Trier par <select id="tri">${[["alpha","nom"],["idcc","n° IDCC"],["secteur","secteur"]].map(([k,n])=>`<option value="${k}"${k===lsTri?" selected":""}>${n}</option>`).join("")}</select></label>`}</div><div class="lsg" id="lsg"${open?"":" hidden"}>${og}</div>`:"")}
  const hasA=c.regles.some(r=>r.champ?.adherents);document.getElementById("adhl").hidden=!hasA;document.getElementById("adh").checked=adh;
  const st=s=>c.regles.filter(r=>r.statut===s).length;
  document.getElementById("sous").textContent=c.titre;
@@ -463,8 +475,9 @@ function draw(){
 }
 document.getElementById("q").addEventListener("input",ev=>{q=ev.target.value;document.getElementById("qx").hidden=!q;const L=IX.map(ix=>[ix.c,score(ix,q)]).filter(x=>x[1]>0).sort((a,b)=>b[1]-a[1]);if(q.trim()&&L.length&&!L.some(([c])=>c.idcc===cur))cur=L[0][0].idcc;draw()});
 document.getElementById("qx").addEventListener("click",()=>{const i=document.getElementById("q");i.value="";i.dispatchEvent(new Event("input"));i.focus()});
-document.getElementById("q").addEventListener("keydown",ev=>{if(ev.key==="Escape"&&ev.target.value){ev.preventDefault();document.getElementById("qx").click();return}if(ev.key==="Enter"){const b=document.querySelector("#ccns button");if(b){cur=b.dataset.c;draw()}}});
-document.getElementById("ccns").addEventListener("click",ev=>{const b=ev.target.closest("button");if(b){cur=b.dataset.c;if(b.dataset.a)adh=b.dataset.a==="1";draw()}});
+document.getElementById("q").addEventListener("keydown",ev=>{if(ev.key==="Escape"&&ev.target.value){ev.preventDefault();document.getElementById("qx").click();return}if(ev.key==="Enter"){const b=document.querySelector("#ccns button[data-c]");if(b){cur=b.dataset.c;draw()}}});
+document.getElementById("ccns").addEventListener("change",ev=>{if(ev.target.id==="tri"){lsTri=ev.target.value;saveLs();draw();document.getElementById("tri")?.focus()}});
+document.getElementById("ccns").addEventListener("click",ev=>{const b=ev.target.closest("button");if(b?.classList.contains("lst")){lsOpen=!lsOpen;saveLs();draw();document.querySelector("#ccns .lst")?.focus();return}if(b?.dataset.c){cur=b.dataset.c;if(b.dataset.a)adh=b.dataset.a==="1";draw()}});
 document.getElementById("themes").addEventListener("click",ev=>{const b=ev.target.closest("button");if(!b)return;if(b.dataset.s)cts=b.dataset.s;else th=b.dataset.t;draw()});
 document.getElementById("regles").addEventListener("click",ev=>{const k=ev.target.closest("[data-ct]");if(k){vue="ct";cts=k.dataset.ct;draw();window.scrollTo({top:0,behavior:"smooth"});return}const b=ev.target.closest("[data-go]");if(!b)return;th=b.dataset.go;draw();document.getElementById("themes").scrollIntoView({block:"start",behavior:"smooth"})});
 document.getElementById("vues").addEventListener("click",ev=>{const b=ev.target.closest("button");if(b){vue=b.dataset.v;draw()}});
