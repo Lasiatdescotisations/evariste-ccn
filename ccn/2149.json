@@ -1,0 +1,1851 @@
+{
+  "idcc": "2149",
+  "titre": "Convention collective nationale des activités du déchet du 16 avril 2019 (avenant n° 62)",
+  "titre_court": "Activités du déchet",
+  "mots_cles": [
+    "déchets",
+    "collecte des ordures",
+    "centre de tri",
+    "recyclage",
+    "traitement des déchets",
+    "FNADE",
+    "assainissement"
+  ],
+  "kali": {
+    "cont": "KALICONT000005635782",
+    "piste": "2026-12-21"
+  },
+  "classifications": [
+    {
+      "id": "classif",
+      "libelle": "Niveaux I à V, positions et coefficients 100 à 170",
+      "niveaux": [
+        {
+          "id": "I-1",
+          "libelle": "Niveau I, position 1 (coefficient 100)",
+          "categorie": "ouvrier",
+          "alias_dsn": [
+            "^\\s*I[\\s.-]*1\\s*$",
+            "^\\s*(coef(ficient)?)?\\s*100\\s*$"
+          ]
+        },
+        {
+          "id": "II-1",
+          "libelle": "Niveau II, position 1 (coefficient 104)",
+          "categorie": "ouvrier",
+          "alias_dsn": [
+            "^\\s*II[\\s.-]*1\\s*$",
+            "^\\s*(coef(ficient)?)?\\s*104\\s*$"
+          ]
+        },
+        {
+          "id": "II-2",
+          "libelle": "Niveau II, position 2 (coefficient 107)",
+          "categorie": "ouvrier",
+          "alias_dsn": [
+            "^\\s*II[\\s.-]*2\\s*$",
+            "^\\s*(coef(ficient)?)?\\s*107\\s*$"
+          ]
+        },
+        {
+          "id": "II-3",
+          "libelle": "Niveau II, position 3 (coefficient 110)",
+          "categorie": "ouvrier",
+          "alias_dsn": [
+            "^\\s*II[\\s.-]*3\\s*$",
+            "^\\s*(coef(ficient)?)?\\s*110\\s*$"
+          ]
+        },
+        {
+          "id": "III-1",
+          "libelle": "Niveau III, position 1 (coefficient 114)",
+          "categorie": "ouvrier",
+          "alias_dsn": [
+            "^\\s*III[\\s.-]*1\\s*$",
+            "^\\s*(coef(ficient)?)?\\s*114\\s*$"
+          ]
+        },
+        {
+          "id": "III-2",
+          "libelle": "Niveau III, position 2 (coefficient 118)",
+          "categorie": "ouvrier",
+          "alias_dsn": [
+            "^\\s*III[\\s.-]*2\\s*$",
+            "^\\s*(coef(ficient)?)?\\s*118\\s*$"
+          ]
+        },
+        {
+          "id": "III-3",
+          "libelle": "Niveau III, position 3 (coefficient 125)",
+          "categorie": "agent_maitrise",
+          "alias_dsn": [
+            "^\\s*III[\\s.-]*3\\s*$",
+            "^\\s*(coef(ficient)?)?\\s*125\\s*$"
+          ]
+        },
+        {
+          "id": "III-4",
+          "libelle": "Niveau III, position 4 (coefficient 132)",
+          "categorie": "agent_maitrise",
+          "alias_dsn": [
+            "^\\s*III[\\s.-]*4\\s*$",
+            "^\\s*(coef(ficient)?)?\\s*132\\s*$"
+          ]
+        },
+        {
+          "id": "IV-1",
+          "libelle": "Niveau IV, position 1 (coefficient 150)",
+          "categorie": "agent_maitrise",
+          "alias_dsn": [
+            "^\\s*IV[\\s.-]*1\\s*$",
+            "^\\s*(coef(ficient)?)?\\s*150\\s*$"
+          ]
+        },
+        {
+          "id": "IV-2",
+          "libelle": "Niveau IV, position 2 (coefficient 167)",
+          "categorie": "agent_maitrise",
+          "alias_dsn": [
+            "^\\s*IV[\\s.-]*2\\s*$",
+            "^\\s*(coef(ficient)?)?\\s*167\\s*$"
+          ]
+        },
+        {
+          "id": "V-1",
+          "libelle": "Niveau V, position 1 (coefficient 170)",
+          "categorie": "cadre",
+          "alias_dsn": [
+            "^\\s*V[\\s.-]*1\\s*$",
+            "^\\s*(coef(ficient)?)?\\s*170\\s*$"
+          ]
+        }
+      ]
+    }
+  ],
+  "regles": [
+    {
+      "id": "minima.2026-07",
+      "theme": "minima",
+      "effet": {
+        "debut": "2026-07-01",
+        "condition": "Avenant n° 85 : valeur du point 19,13 € au 1er juillet 2026 (étendu par arrêté du 23 novembre 2026, JO du 24 novembre 2026)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-21",
+      "source": [
+        {
+          "texte": "KALITEXT000055221720",
+          "titre_texte": "Avenant n° 85 du 11 juin 2026 relatif aux salaires minima conventionnels",
+          "article": "KALIARTI000055221724",
+          "num": "1er",
+          "extension": "2026-11-24"
+        },
+        {
+          "texte": "KALITEXT000039179294",
+          "titre_texte": "Convention collective nationale des activités du déchet du 16 avril 2019 (avenant n° 62)",
+          "article": "KALIARTI000043222376",
+          "num": "3.5",
+          "extension": "2021-02-11"
+        },
+        {
+          "texte": "KALITEXT000039179294",
+          "titre_texte": "Convention collective nationale des activités du déchet du 16 avril 2019 (avenant n° 62)",
+          "article": "KALIARTI000043222409",
+          "num": "3.5.1",
+          "extension": "2021-02-11"
+        }
+      ],
+      "parametres": {
+        "unite": "mensuel",
+        "base_horaire_mensuelle": 151.67,
+        "valeur_point": 19.13,
+        "valeurs": [
+          {
+            "niveau": "I-1",
+            "montant": 1913.0
+          },
+          {
+            "niveau": "II-1",
+            "montant": 1989.52
+          },
+          {
+            "niveau": "II-2",
+            "montant": 2046.91
+          },
+          {
+            "niveau": "II-3",
+            "montant": 2104.3
+          },
+          {
+            "niveau": "III-1",
+            "montant": 2180.82
+          },
+          {
+            "niveau": "III-2",
+            "montant": 2257.34
+          },
+          {
+            "niveau": "III-3",
+            "montant": 2391.25
+          },
+          {
+            "niveau": "III-4",
+            "montant": 2525.16
+          },
+          {
+            "niveau": "IV-1",
+            "montant": 2869.5
+          },
+          {
+            "niveau": "IV-2",
+            "montant": 3194.71
+          },
+          {
+            "niveau": "V-1",
+            "montant": 3252.1
+          }
+        ]
+      },
+      "notes": [
+        "SMC = coefficient × 19,13 € ; mensuel jusqu'au coefficient 132, annuel au-delà (coefficient × 19,13 € × 12, au prorata en cas d'année incomplète) : montants mensuels donnés pour référence.",
+        "Cadres (niveau V) : coefficient au moins égal à 170 ; seul le minimum 170 est modélisé.",
+        "Une révision (art. 3.5 : SMC mensuel jusqu'au coefficient 167) n'est pas étendue."
+      ]
+    },
+    {
+      "id": "rag",
+      "theme": "assiette_minima",
+      "effet": {
+        "debut": "2021-02-12",
+        "condition": "Convention étendue par arrêté du 5 février 2021 (JO du 11 février 2021)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-21",
+      "source": [
+        {
+          "texte": "KALITEXT000039179294",
+          "titre_texte": "Convention collective nationale des activités du déchet du 16 avril 2019 (avenant n° 62)",
+          "article": "KALIARTI000043222498",
+          "num": "3.7",
+          "extension": "2021-02-11"
+        }
+      ],
+      "parametres": {
+        "periode": "mensuelle",
+        "inclus": [
+          "Ensemble des éléments de rémunération soumis à cotisations dus au titre de l'activité, quelle que soit leur date de paiement"
+        ],
+        "exclus": [
+          "Indemnités de salissure, de panier de jour et de nuit, de transport",
+          "Majorations pour travail de nuit, du dimanche et des jours fériés",
+          "Indemnisation de l'astreinte",
+          "Prime de treizième mois",
+          "Gratifications exceptionnelles"
+        ],
+        "formule": "Rémunération effective (hors éléments exclus) ≥ SMC du coefficient."
+      }
+    },
+    {
+      "id": "anciennete",
+      "theme": "anciennete",
+      "effet": {
+        "debut": "2021-02-12",
+        "condition": "Convention étendue par arrêté du 5 février 2021 (JO du 11 février 2021)."
+      },
+      "champ": {
+        "categories": [
+          "ouvrier",
+          "agent_maitrise"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-21",
+      "source": [
+        {
+          "texte": "KALITEXT000039179294",
+          "titre_texte": "Convention collective nationale des activités du déchet du 16 avril 2019 (avenant n° 62)",
+          "article": "KALIARTI000043222872",
+          "num": "3.15",
+          "extension": "2021-02-11"
+        }
+      ],
+      "parametres": {
+        "base": "minimum_conventionnel",
+        "annees_min": 2,
+        "incluse_dans_minimum": false,
+        "paliers": [
+          {
+            "annees": 2,
+            "taux": 2
+          },
+          {
+            "annees": 4,
+            "taux": 4
+          },
+          {
+            "annees": 6,
+            "taux": 6
+          },
+          {
+            "annees": 8,
+            "taux": 8
+          },
+          {
+            "annees": 10,
+            "taux": 9
+          },
+          {
+            "annees": 12,
+            "taux": 10
+          },
+          {
+            "annees": 14,
+            "taux": 13
+          },
+          {
+            "annees": 16,
+            "taux": 15
+          },
+          {
+            "annees": 20,
+            "taux": 16
+          }
+        ],
+        "formule": "Pourcentage du salaire mensuel conventionnel (niveaux I à IV) selon les années de présence."
+      },
+      "notes": [
+        "CDD antérieurs comptés si les interruptions n'ont pas dépassé 12 mois consécutifs.",
+        "Les heures supplémentaires se calculent sur le salaire de base majoré de la prime d'ancienneté (art. 3.7)."
+      ]
+    },
+    {
+      "id": "primes",
+      "theme": "primes",
+      "effet": {
+        "debut": "2026-07-01",
+        "condition": "Avenant n° 85 : valeur du point 19,13 € au 1er juillet 2026 (étendu par arrêté du 23 novembre 2026, JO du 24 novembre 2026)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-21",
+      "source": [
+        {
+          "texte": "KALITEXT000039179294",
+          "titre_texte": "Convention collective nationale des activités du déchet du 16 avril 2019 (avenant n° 62)",
+          "article": "KALIARTI000055229213",
+          "num": "3.6",
+          "extension": "2026-11-24"
+        },
+        {
+          "texte": "KALITEXT000039179294",
+          "titre_texte": "Convention collective nationale des activités du déchet du 16 avril 2019 (avenant n° 62)",
+          "article": "KALIARTI000043222512",
+          "num": "3.8",
+          "extension": "2021-02-11"
+        },
+        {
+          "texte": "KALITEXT000039179294",
+          "titre_texte": "Convention collective nationale des activités du déchet du 16 avril 2019 (avenant n° 62)",
+          "article": "KALIARTI000043222996",
+          "num": "3.16",
+          "extension": "2021-02-11"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "autre",
+            "libelle": "Indemnité de salissure (niveaux I à IV, contact direct avec les déchets)",
+            "montant": 36.21,
+            "periodicite": "mensuelle"
+          },
+          {
+            "type": "panier",
+            "libelle": "Indemnité de casse-croûte (panier de jour) : au moins 5 heures en une seule séance, niveaux I à IV",
+            "montant": 5.06,
+            "periodicite": "par_jour"
+          },
+          {
+            "type": "panier",
+            "libelle": "Indemnité de panier de nuit : au moins 5 heures entre 20 h et 6 h, niveaux I à IV collecte et traitement",
+            "montant": 9.79,
+            "periodicite": "par_jour"
+          },
+          {
+            "type": "treizieme_mois",
+            "libelle": "Prime de treizième mois : 1 mois de salaire, 6 mois d'ancienneté et présence au 31 décembre (prorata à l'embauche, au départ en retraite ou en cas de changement de titulaire d'un marché)",
+            "periodicite": "annuelle"
+          }
+        ]
+      },
+      "notes": [
+        "Paniers de jour et de nuit non cumulables ; montants de l'article 3.6 (ils dépendent de la valeur du point)."
+      ]
+    },
+    {
+      "id": "essai",
+      "theme": "periode_essai",
+      "effet": {
+        "debut": "2021-02-12",
+        "condition": "Convention étendue par arrêté du 5 février 2021 (JO du 11 février 2021)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-21",
+      "source": [
+        {
+          "texte": "KALITEXT000039179294",
+          "titre_texte": "Convention collective nationale des activités du déchet du 16 avril 2019 (avenant n° 62)",
+          "article": "KALIARTI000039179331",
+          "num": "2.4",
+          "extension": "2021-02-11"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "categories": [
+              "ouvrier"
+            ],
+            "niveaux": [
+              "I-1",
+              "II-1",
+              "II-2",
+              "II-3"
+            ],
+            "duree": 1,
+            "unite": "mois",
+            "renouvellement": 0,
+            "condition": "Ouvriers ; employés des coefficients 100 à 110"
+          },
+          {
+            "categories": [
+              "ouvrier"
+            ],
+            "niveaux": [
+              "III-1",
+              "III-2"
+            ],
+            "duree": 1,
+            "unite": "mois",
+            "renouvellement": 0,
+            "condition": "Ouvriers (les employés au-delà du coefficient 110 : renouvelable une fois 1 mois, accord exprès)"
+          },
+          {
+            "categories": [
+              "agent_maitrise"
+            ],
+            "niveaux": [
+              "III-3",
+              "III-4",
+              "IV-1",
+              "IV-2"
+            ],
+            "duree": 2,
+            "unite": "mois",
+            "renouvellement": 2,
+            "condition": "Techniciens et agents de maîtrise, renouvellement par accord exprès"
+          },
+          {
+            "categories": [
+              "cadre"
+            ],
+            "niveaux": [
+              "V-1"
+            ],
+            "duree": 3,
+            "unite": "mois",
+            "renouvellement": 3,
+            "condition": "Cadres, renouvellement par accord exprès"
+          }
+        ]
+      },
+      "notes": [
+        "La distinction ouvrier/employé ne suit pas le coefficient : pour un employé des coefficients 114 à 118, l'essai est renouvelable une fois pour 1 mois."
+      ]
+    },
+    {
+      "id": "preavis",
+      "theme": "preavis",
+      "effet": {
+        "debut": "2021-02-12",
+        "condition": "Convention étendue par arrêté du 5 février 2021 (JO du 11 février 2021)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-21",
+      "source": [
+        {
+          "texte": "KALITEXT000039179294",
+          "titre_texte": "Convention collective nationale des activités du déchet du 16 avril 2019 (avenant n° 62)",
+          "article": "KALIARTI000039179357",
+          "num": "2.21",
+          "extension": "2021-02-11"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "motif": "demission",
+            "categories": [
+              "ouvrier"
+            ],
+            "duree": 1,
+            "unite": "mois",
+            "condition": "Ouvriers et employés (niveaux I à III-2)"
+          },
+          {
+            "motif": "licenciement",
+            "categories": [
+              "ouvrier"
+            ],
+            "duree": 1,
+            "unite": "mois",
+            "condition": "Niveaux I à III-2, moins de 2 ans d'ancienneté"
+          },
+          {
+            "motif": "licenciement",
+            "categories": [
+              "ouvrier"
+            ],
+            "duree": 2,
+            "unite": "mois",
+            "anciennete_min_annees": 2,
+            "condition": "Niveaux I à III-2, au moins 2 ans d'ancienneté"
+          },
+          {
+            "motif": "tous",
+            "categories": [
+              "agent_maitrise"
+            ],
+            "duree": 2,
+            "unite": "mois",
+            "condition": "Techniciens et agents de maîtrise (niveaux III-3 à IV-2)"
+          },
+          {
+            "motif": "tous",
+            "categories": [
+              "cadre"
+            ],
+            "duree": 3,
+            "unite": "mois",
+            "condition": "Cadres (niveau V)"
+          }
+        ]
+      },
+      "notes": [
+        "Recherche d'emploi : 2 heures par jour, dans la limite de 40 h (I à III-2), 60 h (TAM) ou 80 h (cadres), payées seulement en cas de licenciement.",
+        "Départ en retraite : préavis légal (les durées TAM et cadres sont exclues de l'extension pour ce cas)."
+      ]
+    },
+    {
+      "id": "maladie",
+      "theme": "maladie",
+      "effet": {
+        "debut": "2021-02-12",
+        "condition": "Convention étendue par arrêté du 5 février 2021 (JO du 11 février 2021)."
+      },
+      "champ": {
+        "categories": [
+          "ouvrier",
+          "agent_maitrise"
+        ]
+      },
+      "statut": "brouillon",
+      "verifie_le": "2026-12-21",
+      "source": [
+        {
+          "texte": "KALITEXT000039179294",
+          "titre_texte": "Convention collective nationale des activités du déchet du 16 avril 2019 (avenant n° 62)",
+          "article": "KALIARTI000039179349",
+          "num": "2.17",
+          "extension": "2021-02-11"
+        },
+        {
+          "texte": "KALITEXT000039179294",
+          "titre_texte": "Convention collective nationale des activités du déchet du 16 avril 2019 (avenant n° 62)",
+          "article": "KALIARTI000039179351",
+          "num": "2.17.1",
+          "extension": "2021-02-11"
+        },
+        {
+          "texte": "KALITEXT000039179294",
+          "titre_texte": "Convention collective nationale des activités du déchet du 16 avril 2019 (avenant n° 62)",
+          "article": "KALIARTI000039179352",
+          "num": "2.17.2",
+          "extension": "2021-02-11"
+        }
+      ],
+      "parametres": {
+        "origine": "non_professionnelle",
+        "carence_jours": 3,
+        "anciennete_min_mois": 12,
+        "deduction_ij": "brutes",
+        "assiette": "net",
+        "plafond_net": true,
+        "base": "Salaire de base et primes mensuelles (horaire collectif)",
+        "paliers": [
+          {
+            "anciennete_min_annees": 1,
+            "periodes": [
+              {
+                "jours": 30,
+                "taux": 90
+              },
+              {
+                "jours": 60,
+                "taux": 80
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 6,
+            "periodes": [
+              {
+                "jours": 40,
+                "taux": 90
+              },
+              {
+                "jours": 50,
+                "taux": 80
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 8,
+            "periodes": [
+              {
+                "jours": 90,
+                "taux": 90
+              },
+              {
+                "jours": 30,
+                "taux": 80
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 15,
+            "periodes": [
+              {
+                "jours": 90,
+                "taux": 90
+              },
+              {
+                "jours": 60,
+                "taux": 80
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 25,
+            "periodes": [
+              {
+                "jours": 180,
+                "taux": 90
+              }
+            ]
+          }
+        ]
+      },
+      "notes": [
+        "Indemnisation à partir du 4e jour ; dès le 1er jour en cas d'hospitalisation d'au moins 3 jours.",
+        "Durées appréciées sur 12 mois glissants.",
+        "Tableau lu à plat dans KALI (colonnes maladie et AT entrelacées) : lecture à confirmer."
+      ]
+    },
+    {
+      "id": "maladie.at",
+      "theme": "maladie",
+      "effet": {
+        "debut": "2021-02-12",
+        "condition": "Convention étendue par arrêté du 5 février 2021 (JO du 11 février 2021)."
+      },
+      "champ": {
+        "categories": [
+          "ouvrier",
+          "agent_maitrise"
+        ]
+      },
+      "statut": "brouillon",
+      "verifie_le": "2026-12-21",
+      "source": [
+        {
+          "texte": "KALITEXT000039179294",
+          "titre_texte": "Convention collective nationale des activités du déchet du 16 avril 2019 (avenant n° 62)",
+          "article": "KALIARTI000039179352",
+          "num": "2.17.2",
+          "extension": "2021-02-11"
+        }
+      ],
+      "parametres": {
+        "origine": "professionnelle",
+        "carence_jours": 0,
+        "anciennete_min_mois": 12,
+        "deduction_ij": "brutes",
+        "assiette": "net",
+        "plafond_net": true,
+        "base": "Salaire de base et primes mensuelles (horaire collectif)",
+        "paliers": [
+          {
+            "anciennete_min_annees": 1,
+            "periodes": [
+              {
+                "jours": 30,
+                "taux": 90
+              },
+              {
+                "jours": 150,
+                "taux": 80
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 3,
+            "periodes": [
+              {
+                "jours": 60,
+                "taux": 90
+              },
+              {
+                "jours": 120,
+                "taux": 80
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 8,
+            "periodes": [
+              {
+                "jours": 120,
+                "taux": 90
+              },
+              {
+                "jours": 60,
+                "taux": 80
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 15,
+            "periodes": [
+              {
+                "jours": 120,
+                "taux": 100
+              },
+              {
+                "jours": 60,
+                "taux": 80
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 25,
+            "periodes": [
+              {
+                "jours": 180,
+                "taux": 100
+              }
+            ]
+          }
+        ]
+      },
+      "notes": [
+        "Dès le 1er jour.",
+        "Tableau lu à plat dans KALI : lecture à confirmer."
+      ]
+    },
+    {
+      "id": "maladie.cadres",
+      "theme": "maladie",
+      "effet": {
+        "debut": "2021-02-12",
+        "condition": "Convention étendue par arrêté du 5 février 2021 (JO du 11 février 2021)."
+      },
+      "champ": {
+        "categories": [
+          "cadre"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-21",
+      "source": [
+        {
+          "texte": "KALITEXT000039179294",
+          "titre_texte": "Convention collective nationale des activités du déchet du 16 avril 2019 (avenant n° 62)",
+          "article": "KALIARTI000039179352",
+          "num": "2.17.2",
+          "extension": "2021-02-11"
+        }
+      ],
+      "parametres": {
+        "origine": "toutes",
+        "carence_jours": 0,
+        "anciennete_min_mois": 12,
+        "deduction_ij": "brutes",
+        "assiette": "net",
+        "plafond_net": true,
+        "base": "Salaire de base et primes mensuelles",
+        "paliers": [
+          {
+            "anciennete_min_annees": 1,
+            "periodes": [
+              {
+                "jours": 90,
+                "taux": 100
+              },
+              {
+                "jours": 90,
+                "taux": 50
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 5,
+            "periodes": [
+              {
+                "jours": 120,
+                "taux": 100
+              },
+              {
+                "jours": 120,
+                "taux": 50
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 10,
+            "periodes": [
+              {
+                "jours": 150,
+                "taux": 100
+              },
+              {
+                "jours": 150,
+                "taux": 50
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 15,
+            "periodes": [
+              {
+                "jours": 180,
+                "taux": 100
+              },
+              {
+                "jours": 180,
+                "taux": 50
+              }
+            ]
+          }
+        ]
+      },
+      "notes": [
+        "3 mois à 100 % puis 3 mois à 50 %, chaque période augmentée d'1 mois par 5 ans de présence (6 mois au plus) ; mois comptés 30 jours.",
+        "Dès le 1er jour."
+      ]
+    },
+    {
+      "id": "majorations",
+      "theme": "majorations",
+      "effet": {
+        "debut": "2021-02-12",
+        "condition": "Convention étendue par arrêté du 5 février 2021 (JO du 11 février 2021)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-21",
+      "source": [
+        {
+          "texte": "KALITEXT000039179294",
+          "titre_texte": "Convention collective nationale des activités du déchet du 16 avril 2019 (avenant n° 62)",
+          "article": "KALIARTI000043222638",
+          "num": "3.12",
+          "extension": "2021-02-11"
+        },
+        {
+          "texte": "KALITEXT000039179294",
+          "titre_texte": "Convention collective nationale des activités du déchet du 16 avril 2019 (avenant n° 62)",
+          "article": "KALIARTI000043222769",
+          "num": "3.13",
+          "extension": "2021-02-11"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "nuit",
+            "libelle": "Heures de nuit exceptionnelles 21 h-4 h (niveaux I à III), sur le SMC",
+            "de_heure": 21,
+            "a_heure": 4,
+            "taux": 50,
+            "unite": "pourcent"
+          },
+          {
+            "type": "dimanche",
+            "libelle": "Dimanche à titre exceptionnel (niveaux I à III)",
+            "taux": 100,
+            "unite": "pourcent"
+          },
+          {
+            "type": "dimanche",
+            "libelle": "Dimanche dans le service normal, par roulement ou non (niveaux I à III)",
+            "taux": 50,
+            "unite": "pourcent"
+          }
+        ]
+      }
+    },
+    {
+      "id": "feries",
+      "theme": "feries",
+      "effet": {
+        "debut": "2021-02-12",
+        "condition": "Convention étendue par arrêté du 5 février 2021 (JO du 11 février 2021)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-21",
+      "source": [
+        {
+          "texte": "KALITEXT000039179294",
+          "titre_texte": "Convention collective nationale des activités du déchet du 16 avril 2019 (avenant n° 62)",
+          "article": "KALIARTI000039179356",
+          "num": "2.20",
+          "extension": "2021-02-11"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "maintien_salaire",
+            "libelle": "Les 11 fêtes légales (1er mai sans condition) : jours de congé payés après 3 mois d'ancienneté",
+            "valeur": "Payés"
+          },
+          {
+            "type": "travaille",
+            "libelle": "Jour férié travaillé",
+            "valeur": "Repos payé ou indemnité égale au salaire"
+          }
+        ]
+      }
+    },
+    {
+      "id": "absences",
+      "theme": "absences",
+      "effet": {
+        "debut": "2021-07-16",
+        "condition": "Convention étendue par arrêté du 5 février 2021 (JO du 11 février 2021)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-21",
+      "source": [
+        {
+          "texte": "KALITEXT000039179294",
+          "titre_texte": "Convention collective nationale des activités du déchet du 16 avril 2019 (avenant n° 62)",
+          "article": "KALIARTI000043406350",
+          "num": "2.19",
+          "extension": "2021-07-16"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "evenement": "naissance",
+            "libelle": "Naissance ou adoption",
+            "jours": 3,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "mariage_pacs",
+            "libelle": "Mariage ou PACS",
+            "jours": 4,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_conjoint",
+            "libelle": "Décès du conjoint, du partenaire ou du concubin",
+            "jours": 3,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_enfant",
+            "libelle": "Décès d'un enfant (+ congé de deuil de 8 jours)",
+            "jours": 7,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "mariage_enfant",
+            "libelle": "Mariage d'un enfant",
+            "jours": 2,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_parent",
+            "libelle": "Décès du père ou de la mère",
+            "jours": 3,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_frere_soeur",
+            "libelle": "Décès d'un frère ou d'une sœur",
+            "jours": 3,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_beau_parent",
+            "libelle": "Décès d'un beau-parent",
+            "jours": 3,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "autre",
+            "libelle": "Décès d'un beau-frère ou d'une belle-sœur",
+            "jours": 2,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_grand_parent",
+            "libelle": "Décès d'un grand-parent",
+            "jours": 1,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "handicap_enfant",
+            "libelle": "Annonce d'un handicap chez un enfant",
+            "jours": 2,
+            "unite": "ouvrables"
+          }
+        ]
+      },
+      "notes": [
+        "Les minima légaux (L3142-4) sont plus favorables pour le décès d'un enfant (12 ou 14 jours) et l'annonce du handicap (5 jours)."
+      ]
+    },
+    {
+      "id": "indemnites.2149",
+      "theme": "indemnites",
+      "effet": {
+        "debut": "2026-11-24",
+        "debut_estime": true,
+        "condition": "Règle en vigueur à la date de l'outil de calcul d'indemnités V4.10 (novembre 2026) ; date d'effet du texte non relevée."
+      },
+      "statut": "brouillon",
+      "source": [
+        {
+          "texte": "KALITEXT000039179294",
+          "titre_texte": "Convention collective nationale des activités du déchet du 16 avril 2019 (avenant n° 62)",
+          "article": "KALIARTI000039179358",
+          "num": "2.22",
+          "extension": "2021-02-11"
+        },
+        {
+          "texte": "KALITEXT000039179294",
+          "titre_texte": "Convention collective nationale des activités du déchet du 16 avril 2019 (avenant n° 62)",
+          "article": "KALIARTI000039179361",
+          "num": "2.24.1",
+          "extension": "2021-02-11"
+        },
+        {
+          "texte": "KALITEXT000039179294",
+          "titre_texte": "Convention collective nationale des activités du déchet du 16 avril 2019 (avenant n° 62)",
+          "article": "KALIARTI000039179363",
+          "num": "2.24.2",
+          "extension": "2021-02-11"
+        }
+      ],
+      "parametres": {
+        "salaire_reference": "max_12_3",
+        "lignes": [
+          {
+            "motifs": [
+              "licenciement",
+              "inaptitude_non_pro",
+              "rupture_conventionnelle"
+            ],
+            "salaries": "Ouvriers et employés",
+            "formule": "Déchets ouvriers et employés (art. 2.22 : barème légal) : renvoi au calcul légal (1/4 de mois par année jusqu'à 10 ans, 1/3 au-delà) = 2,5 mois.",
+            "renvoi_legal": true,
+            "anciennete_min_mois": 8,
+            "comparaison_legal": "egal",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0.25,
+                "legal": 0.25
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0.5,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 1.25,
+                "legal": 1.25
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 2,
+                "legal": 2.0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 2.5,
+                "legal": 2.5
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 4.1667,
+                "legal": 4.1667
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 5.8333,
+                "legal": 5.8333
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 7.5,
+                "legal": 7.5
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 9.1667,
+                "legal": 9.1667
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 12.5,
+                "legal": 12.5
+              }
+            ]
+          },
+          {
+            "motifs": [
+              "inaptitude_pro"
+            ],
+            "salaries": "Ouvriers et employés",
+            "formule": "Déchets ouvriers et employés (art. 2.22 : barème légal) : renvoi au calcul légal (1/4 de mois par année jusqu'à 10 ans, 1/3 au-delà) = 2,5 mois.",
+            "renvoi_legal": true,
+            "anciennete_min_mois": 8,
+            "comparaison_legal": "moins_favorable",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0.25,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0.5,
+                "legal": 1.0
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 1.25,
+                "legal": 2.5
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 2,
+                "legal": 4.0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 2.5,
+                "legal": 5.0
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 4.1667,
+                "legal": 8.3333
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 5.8333,
+                "legal": 11.6667
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 7.5,
+                "legal": 15.0
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 9.1667,
+                "legal": 18.3333
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 12.5,
+                "legal": 25.0
+              }
+            ]
+          },
+          {
+            "motifs": [
+              "mise_retraite"
+            ],
+            "salaries": "Ouvriers et employés",
+            "formule": "Déchets mise à la retraite (art. 2.24.2) : 1/4 de mois par année jusqu'à 10 ans + 1/3 au-delà = 2,5 mois",
+            "anciennete_min_mois": 8,
+            "comparaison_legal": "egal",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0.25,
+                "legal": 0.25
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0.5,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 1.25,
+                "legal": 1.25
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 2,
+                "legal": 2.0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 2.5,
+                "legal": 2.5
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 4.1667,
+                "legal": 4.1667
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 5.8333,
+                "legal": 5.8333
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 7.5,
+                "legal": 7.5
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 9.1667,
+                "legal": 9.1667
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 12.5,
+                "legal": 12.5
+              }
+            ]
+          },
+          {
+            "motifs": [
+              "depart_retraite"
+            ],
+            "salaries": "Ouvriers et employés",
+            "formule": "Déchets départ volontaire (art. 2.24.1) : 1,5/10 de mois par année × 10 = 1,5 mois",
+            "anciennete_min_mois": 6,
+            "comparaison_legal": "plus_favorable",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0.15,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0.3,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 0.75,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 1.2,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 1.5,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 2.25,
+                "legal": 1
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 3,
+                "legal": 1.5
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 3.75,
+                "legal": 1.5
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 4.5,
+                "legal": 2
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 6,
+                "legal": 2
+              }
+            ]
+          },
+          {
+            "motifs": [
+              "licenciement",
+              "inaptitude_non_pro",
+              "rupture_conventionnelle"
+            ],
+            "salaries": "Techniciens et agents de maîtrise",
+            "formule": "Déchets TAM (art. 2.22) : 1/4 de mois par année (10 ans au plus) = 2,5 mois",
+            "anciennete_min_mois": 8,
+            "comparaison_legal": "variable",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0.25,
+                "legal": 0.25
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0.5,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 1.25,
+                "legal": 1.25
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 2,
+                "legal": 2.0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 2.5,
+                "legal": 2.5
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 4,
+                "legal": 4.1667
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 6,
+                "legal": 5.8333
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 8,
+                "legal": 7.5
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 10,
+                "legal": 9.1667
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 14,
+                "legal": 12.5
+              }
+            ]
+          },
+          {
+            "motifs": [
+              "inaptitude_pro"
+            ],
+            "salaries": "Techniciens et agents de maîtrise",
+            "formule": "Déchets TAM (art. 2.22) : 1/4 de mois par année (10 ans au plus) = 2,5 mois",
+            "anciennete_min_mois": 8,
+            "comparaison_legal": "moins_favorable",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0.25,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0.5,
+                "legal": 1.0
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 1.25,
+                "legal": 2.5
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 2,
+                "legal": 4.0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 2.5,
+                "legal": 5.0
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 4,
+                "legal": 8.3333
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 6,
+                "legal": 11.6667
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 8,
+                "legal": 15.0
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 10,
+                "legal": 18.3333
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 14,
+                "legal": 25.0
+              }
+            ]
+          },
+          {
+            "motifs": [
+              "mise_retraite"
+            ],
+            "salaries": "Techniciens et agents de maîtrise",
+            "formule": "Déchets mise à la retraite (art. 2.24.2) : 1/4 de mois par année jusqu'à 10 ans + 1/3 au-delà = 2,5 mois",
+            "anciennete_min_mois": 8,
+            "comparaison_legal": "egal",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0.25,
+                "legal": 0.25
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0.5,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 1.25,
+                "legal": 1.25
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 2,
+                "legal": 2.0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 2.5,
+                "legal": 2.5
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 4.1667,
+                "legal": 4.1667
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 5.8333,
+                "legal": 5.8333
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 7.5,
+                "legal": 7.5
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 9.1667,
+                "legal": 9.1667
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 12.5,
+                "legal": 12.5
+              }
+            ]
+          },
+          {
+            "motifs": [
+              "depart_retraite"
+            ],
+            "salaries": "Techniciens et agents de maîtrise",
+            "formule": "Déchets départ volontaire (art. 2.24.1) : 1,5/10 de mois par année × 10 = 1,5 mois",
+            "anciennete_min_mois": 6,
+            "comparaison_legal": "plus_favorable",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0.15,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0.3,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 0.75,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 1.2,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 1.5,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 2.25,
+                "legal": 1
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 3,
+                "legal": 1.5
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 3.75,
+                "legal": 1.5
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 4.5,
+                "legal": 2
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 6,
+                "legal": 2
+              }
+            ]
+          },
+          {
+            "motifs": [
+              "licenciement",
+              "inaptitude_non_pro",
+              "rupture_conventionnelle"
+            ],
+            "salaries": "Cadres",
+            "formule": "Déchets cadres (art. 2.22) : 1/5 de mois par année jusqu'à 3 ans, 2/5 de 3 à 10 ans, 1/2 au-delà = 3,4 mois",
+            "anciennete_min_mois": 8,
+            "comparaison_legal": "plus_favorable",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0.25,
+                "legal": 0.25
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0.5,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 1.4,
+                "legal": 1.25
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 2.6,
+                "legal": 2.0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 3.4,
+                "legal": 2.5
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 5.9,
+                "legal": 4.1667
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 8.4,
+                "legal": 5.8333
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 10.9,
+                "legal": 7.5
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 13.4,
+                "legal": 9.1667
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 18.4,
+                "legal": 12.5
+              }
+            ]
+          },
+          {
+            "motifs": [
+              "inaptitude_pro"
+            ],
+            "salaries": "Cadres",
+            "formule": "Déchets cadres (art. 2.22) : 1/5 de mois par année jusqu'à 3 ans, 2/5 de 3 à 10 ans, 1/2 au-delà = 3,4 mois",
+            "anciennete_min_mois": 8,
+            "comparaison_legal": "moins_favorable",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0.25,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0.5,
+                "legal": 1.0
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 1.4,
+                "legal": 2.5
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 2.6,
+                "legal": 4.0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 3.4,
+                "legal": 5.0
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 5.9,
+                "legal": 8.3333
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 8.4,
+                "legal": 11.6667
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 10.9,
+                "legal": 15.0
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 13.4,
+                "legal": 18.3333
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 18.4,
+                "legal": 25.0
+              }
+            ]
+          },
+          {
+            "motifs": [
+              "mise_retraite"
+            ],
+            "salaries": "Cadres",
+            "formule": "Déchets mise à la retraite (art. 2.24.2) : 3/10 de mois par année jusqu'à 10 ans + 1/3 au-delà = 3 mois",
+            "anciennete_min_mois": 8,
+            "comparaison_legal": "plus_favorable",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0.3,
+                "legal": 0.25
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0.6,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 1.5,
+                "legal": 1.25
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 2.4,
+                "legal": 2.0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 3,
+                "legal": 2.5
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 4.6667,
+                "legal": 4.1667
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 6.3333,
+                "legal": 5.8333
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 8,
+                "legal": 7.5
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 9.6667,
+                "legal": 9.1667
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 13,
+                "legal": 12.5
+              }
+            ]
+          },
+          {
+            "motifs": [
+              "depart_retraite"
+            ],
+            "salaries": "Cadres",
+            "formule": "Déchets départ volontaire (art. 2.24.1) : 2,5/10 de mois par année × 10 = 2,5 mois",
+            "anciennete_min_mois": 6,
+            "comparaison_legal": "plus_favorable",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0.25,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0.5,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 1.25,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 2,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 2.5,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 3.75,
+                "legal": 1
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 5,
+                "legal": 1.5
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 6.25,
+                "legal": 1.5
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 7.5,
+                "legal": 2
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 10,
+                "legal": 2
+              }
+            ]
+          }
+        ],
+        "notes": [
+          "Relu sur Légifrance (art. 2.22 et 2.24). Licenciement (art. 2.22) : ouvriers et employés, barème légal ; TAM jusqu'à 10 ans 1/4 de mois par année, au-delà de 10 ans 1/5 jusqu'à 10 ans puis 2/5 ; cadres de moins de 3 ans 1/4 de mois par année, à partir de 3 ans 1/5 (moins de 3 ans), 2/5 (3 à 10 ans) et 1/2 (au-delà), par tranches ; salaire le plus favorable des 12 ou 3 derniers mois.",
+          "Départ volontaire (art. 2.24.1) : 1,5/10 de mois par année (ouvriers, employés, TAM), 2,5/10 (cadres). Mise à la retraite (art. 2.24.2) : 1/4 puis 1/3 de mois par année (ouvriers, employés, TAM), 3/10 puis 1/3 (cadres) ; au moins l'indemnité légale.",
+          "Inaptitude d'origine professionnelle : l'indemnité conventionnelle est doublée (lecture de l'outil de calcul d'indemnités)."
+        ]
+      },
+      "notes": [
+        "Reprise automatique de l'outil de calcul d'indemnités V4.10 (moteur contrôlé contre le simulateur du Code du travail numérique). Barème en mois de salaire de référence, calculé pour un salarié de 45 ans (et 58 ans si l'âge change le montant)."
+      ]
+    },
+    {
+      "id": "taux.prevoyance.2026",
+      "theme": "taux",
+      "effet": {
+        "debut": "2026-04-03",
+        "fin": null,
+        "condition": "Convention, art. 6.15 (version étendue, JO du 2 avril 2026)"
+      },
+      "statut": "brouillon",
+      "source": [
+        {
+          "texte": "KALITEXT000039179294",
+          "article": "KALIARTI000053753721",
+          "num": "6.15",
+          "titre_texte": "Convention collective nationale des activités du déchet du 16 avril 2019 (avenant n° 62)",
+          "extension": "2026-04-02"
+        }
+      ],
+      "parametres": {
+        "type": "prevoyance",
+        "lignes": [
+          {
+            "libelle": "Prévoyance décès-invalidité, taux global minimal",
+            "assiette": "Salaire brut",
+            "taux": 1.0,
+            "taux_employeur": 0.6,
+            "taux_salarie": 0.4,
+            "unite": "pourcent",
+            "repartition": "3/5 employeur, 2/5 salarié"
+          },
+          {
+            "libelle": "Prévoyance des cadres (ANI du 17 novembre 2017)",
+            "salaries": "Cadres",
+            "assiette": "Tranche A",
+            "taux": 1.5,
+            "taux_employeur": 1.5,
+            "unite": "pourcent",
+            "repartition": "À la charge exclusive de l'employeur"
+          }
+        ]
+      }
+    }
+  ],
+  "sans_disposition": {}
+}
