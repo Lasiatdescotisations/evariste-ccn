@@ -1,0 +1,1620 @@
+{
+  "idcc": "1534",
+  "titre": "Convention collective nationale des entreprises de l'industrie et des commerces en gros des viandes du 27 juin 2018",
+  "titre_court": "Industrie et commerce en gros des viandes",
+  "mots_cles": [
+    "viande",
+    "abattoir",
+    "abattage",
+    "découpe",
+    "boucherie industrielle",
+    "grossiste en viandes",
+    "volaille",
+    "charcuterie industrielle"
+  ],
+  "kali": {
+    "cont": "KALICONT000005635451",
+    "piste": "2026-12-21"
+  },
+  "classifications": [
+    {
+      "id": "classif",
+      "libelle": "Niveaux I à X, 3 échelons",
+      "niveaux": [
+        {
+          "id": "I-1",
+          "libelle": "Niveau I échelon 1",
+          "categorie": "employe",
+          "alias_dsn": [
+            "^\\s*(niv(eau)?)?\\s*I\\W*(e(ch(elon)?)?)?\\s*1\\s*$"
+          ]
+        },
+        {
+          "id": "I-2",
+          "libelle": "Niveau I échelon 2",
+          "categorie": "employe",
+          "alias_dsn": [
+            "^\\s*(niv(eau)?)?\\s*I\\W*(e(ch(elon)?)?)?\\s*2\\s*$"
+          ]
+        },
+        {
+          "id": "I-3",
+          "libelle": "Niveau I échelon 3",
+          "categorie": "employe",
+          "alias_dsn": [
+            "^\\s*(niv(eau)?)?\\s*I\\W*(e(ch(elon)?)?)?\\s*3\\s*$"
+          ]
+        },
+        {
+          "id": "II-1",
+          "libelle": "Niveau II échelon 1",
+          "categorie": "employe",
+          "alias_dsn": [
+            "^\\s*(niv(eau)?)?\\s*II\\W*(e(ch(elon)?)?)?\\s*1\\s*$"
+          ]
+        },
+        {
+          "id": "II-2",
+          "libelle": "Niveau II échelon 2",
+          "categorie": "employe",
+          "alias_dsn": [
+            "^\\s*(niv(eau)?)?\\s*II\\W*(e(ch(elon)?)?)?\\s*2\\s*$"
+          ]
+        },
+        {
+          "id": "II-3",
+          "libelle": "Niveau II échelon 3",
+          "categorie": "employe",
+          "alias_dsn": [
+            "^\\s*(niv(eau)?)?\\s*II\\W*(e(ch(elon)?)?)?\\s*3\\s*$"
+          ]
+        },
+        {
+          "id": "III-1",
+          "libelle": "Niveau III échelon 1",
+          "categorie": "employe",
+          "alias_dsn": [
+            "^\\s*(niv(eau)?)?\\s*III\\W*(e(ch(elon)?)?)?\\s*1\\s*$"
+          ]
+        },
+        {
+          "id": "III-2",
+          "libelle": "Niveau III échelon 2",
+          "categorie": "employe",
+          "alias_dsn": [
+            "^\\s*(niv(eau)?)?\\s*III\\W*(e(ch(elon)?)?)?\\s*2\\s*$"
+          ]
+        },
+        {
+          "id": "III-3",
+          "libelle": "Niveau III échelon 3",
+          "categorie": "employe",
+          "alias_dsn": [
+            "^\\s*(niv(eau)?)?\\s*III\\W*(e(ch(elon)?)?)?\\s*3\\s*$"
+          ]
+        },
+        {
+          "id": "IV-1",
+          "libelle": "Niveau IV échelon 1",
+          "categorie": "employe",
+          "alias_dsn": [
+            "^\\s*(niv(eau)?)?\\s*IV\\W*(e(ch(elon)?)?)?\\s*1\\s*$"
+          ]
+        },
+        {
+          "id": "IV-2",
+          "libelle": "Niveau IV échelon 2",
+          "categorie": "employe",
+          "alias_dsn": [
+            "^\\s*(niv(eau)?)?\\s*IV\\W*(e(ch(elon)?)?)?\\s*2\\s*$"
+          ]
+        },
+        {
+          "id": "IV-3",
+          "libelle": "Niveau IV échelon 3",
+          "categorie": "employe",
+          "alias_dsn": [
+            "^\\s*(niv(eau)?)?\\s*IV\\W*(e(ch(elon)?)?)?\\s*3\\s*$"
+          ]
+        },
+        {
+          "id": "V-1",
+          "libelle": "Niveau V échelon 1",
+          "categorie": "agent_maitrise",
+          "alias_dsn": [
+            "^\\s*(niv(eau)?)?\\s*V\\W*(e(ch(elon)?)?)?\\s*1\\s*$"
+          ]
+        },
+        {
+          "id": "V-2",
+          "libelle": "Niveau V échelon 2",
+          "categorie": "agent_maitrise",
+          "alias_dsn": [
+            "^\\s*(niv(eau)?)?\\s*V\\W*(e(ch(elon)?)?)?\\s*2\\s*$"
+          ]
+        },
+        {
+          "id": "V-3",
+          "libelle": "Niveau V échelon 3",
+          "categorie": "agent_maitrise",
+          "alias_dsn": [
+            "^\\s*(niv(eau)?)?\\s*V\\W*(e(ch(elon)?)?)?\\s*3\\s*$"
+          ]
+        },
+        {
+          "id": "VI-1",
+          "libelle": "Niveau VI échelon 1",
+          "categorie": "agent_maitrise",
+          "alias_dsn": [
+            "^\\s*(niv(eau)?)?\\s*VI\\W*(e(ch(elon)?)?)?\\s*1\\s*$"
+          ]
+        },
+        {
+          "id": "VI-2",
+          "libelle": "Niveau VI échelon 2",
+          "categorie": "agent_maitrise",
+          "alias_dsn": [
+            "^\\s*(niv(eau)?)?\\s*VI\\W*(e(ch(elon)?)?)?\\s*2\\s*$"
+          ]
+        },
+        {
+          "id": "VI-3",
+          "libelle": "Niveau VI échelon 3",
+          "categorie": "agent_maitrise",
+          "alias_dsn": [
+            "^\\s*(niv(eau)?)?\\s*VI\\W*(e(ch(elon)?)?)?\\s*3\\s*$"
+          ]
+        },
+        {
+          "id": "VII-1",
+          "libelle": "Niveau VII échelon 1",
+          "categorie": "agent_maitrise",
+          "alias_dsn": [
+            "^\\s*(niv(eau)?)?\\s*VII\\W*(e(ch(elon)?)?)?\\s*1\\s*$"
+          ]
+        },
+        {
+          "id": "VII-2",
+          "libelle": "Niveau VII échelon 2",
+          "categorie": "agent_maitrise",
+          "alias_dsn": [
+            "^\\s*(niv(eau)?)?\\s*VII\\W*(e(ch(elon)?)?)?\\s*2\\s*$"
+          ]
+        },
+        {
+          "id": "VII-3",
+          "libelle": "Niveau VII échelon 3",
+          "categorie": "agent_maitrise",
+          "alias_dsn": [
+            "^\\s*(niv(eau)?)?\\s*VII\\W*(e(ch(elon)?)?)?\\s*3\\s*$"
+          ]
+        },
+        {
+          "id": "VIII-1",
+          "libelle": "Niveau VIII échelon 1",
+          "categorie": "cadre",
+          "alias_dsn": [
+            "^\\s*(niv(eau)?)?\\s*VIII\\W*(e(ch(elon)?)?)?\\s*1\\s*$"
+          ]
+        },
+        {
+          "id": "VIII-2",
+          "libelle": "Niveau VIII échelon 2",
+          "categorie": "cadre",
+          "alias_dsn": [
+            "^\\s*(niv(eau)?)?\\s*VIII\\W*(e(ch(elon)?)?)?\\s*2\\s*$"
+          ]
+        },
+        {
+          "id": "VIII-3",
+          "libelle": "Niveau VIII échelon 3",
+          "categorie": "cadre",
+          "alias_dsn": [
+            "^\\s*(niv(eau)?)?\\s*VIII\\W*(e(ch(elon)?)?)?\\s*3\\s*$"
+          ]
+        },
+        {
+          "id": "IX-1",
+          "libelle": "Niveau IX échelon 1",
+          "categorie": "cadre",
+          "alias_dsn": [
+            "^\\s*(niv(eau)?)?\\s*IX\\W*(e(ch(elon)?)?)?\\s*1\\s*$"
+          ]
+        },
+        {
+          "id": "IX-2",
+          "libelle": "Niveau IX échelon 2",
+          "categorie": "cadre",
+          "alias_dsn": [
+            "^\\s*(niv(eau)?)?\\s*IX\\W*(e(ch(elon)?)?)?\\s*2\\s*$"
+          ]
+        },
+        {
+          "id": "IX-3",
+          "libelle": "Niveau IX échelon 3",
+          "categorie": "cadre",
+          "alias_dsn": [
+            "^\\s*(niv(eau)?)?\\s*IX\\W*(e(ch(elon)?)?)?\\s*3\\s*$"
+          ]
+        },
+        {
+          "id": "X-1",
+          "libelle": "Niveau X échelon 1",
+          "categorie": "cadre",
+          "alias_dsn": [
+            "^\\s*(niv(eau)?)?\\s*X\\W*(e(ch(elon)?)?)?\\s*1\\s*$"
+          ]
+        },
+        {
+          "id": "X-2",
+          "libelle": "Niveau X échelon 2",
+          "categorie": "cadre",
+          "alias_dsn": [
+            "^\\s*(niv(eau)?)?\\s*X\\W*(e(ch(elon)?)?)?\\s*2\\s*$"
+          ]
+        },
+        {
+          "id": "X-3",
+          "libelle": "Niveau X échelon 3",
+          "categorie": "cadre",
+          "alias_dsn": [
+            "^\\s*(niv(eau)?)?\\s*X\\W*(e(ch(elon)?)?)?\\s*3\\s*$"
+          ]
+        }
+      ]
+    }
+  ],
+  "regles": [
+    {
+      "id": "minima.2025-01",
+      "theme": "minima",
+      "effet": {
+        "debut": "2025-01-01",
+        "condition": "Avenant n° 98 du 14 novembre 2024, grille au 1er janvier 2025 (étendu, JO du 14 février 2025)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-21",
+      "source": [
+        {
+          "texte": "KALITEXT000051191077",
+          "titre_texte": "Avenant n° 98 du 14 novembre 2024 relatif à la revalorisation des salaires minima au 1er janvier 2025",
+          "article": "KALIARTI000051191081",
+          "num": "2",
+          "extension": "2025-02-14"
+        },
+        {
+          "texte": "KALITEXT000037940461",
+          "titre_texte": "Convention collective nationale des entreprises de l'industrie et des commerces en gros des viandes du 27 juin 2018",
+          "article": "KALIARTI000037940541",
+          "num": "79",
+          "extension": "2020-11-21"
+        }
+      ],
+      "parametres": {
+        "unite": "mensuel",
+        "base_horaire_mensuelle": 151.67,
+        "valeurs": [
+          {
+            "niveau": "I-1",
+            "montant": 1812
+          },
+          {
+            "niveau": "I-2",
+            "montant": 1827
+          },
+          {
+            "niveau": "I-3",
+            "montant": 1837
+          },
+          {
+            "niveau": "II-1",
+            "montant": 1858
+          },
+          {
+            "niveau": "II-2",
+            "montant": 1873
+          },
+          {
+            "niveau": "II-3",
+            "montant": 1888
+          },
+          {
+            "niveau": "III-1",
+            "montant": 1914
+          },
+          {
+            "niveau": "III-2",
+            "montant": 1934
+          },
+          {
+            "niveau": "III-3",
+            "montant": 1955
+          },
+          {
+            "niveau": "IV-1",
+            "montant": 1995
+          },
+          {
+            "niveau": "IV-2",
+            "montant": 2026
+          },
+          {
+            "niveau": "IV-3",
+            "montant": 2056
+          },
+          {
+            "niveau": "V-1",
+            "montant": 2107
+          },
+          {
+            "niveau": "V-2",
+            "montant": 2138
+          },
+          {
+            "niveau": "V-3",
+            "montant": 2168
+          },
+          {
+            "niveau": "VI-1",
+            "montant": 2291
+          },
+          {
+            "niveau": "VI-2",
+            "montant": 2382
+          },
+          {
+            "niveau": "VI-3",
+            "montant": 2474
+          },
+          {
+            "niveau": "VII-1",
+            "montant": 2632
+          },
+          {
+            "niveau": "VII-2",
+            "montant": 2733
+          },
+          {
+            "niveau": "VII-3",
+            "montant": 2835
+          },
+          {
+            "niveau": "VIII-1",
+            "montant": 3207
+          },
+          {
+            "niveau": "VIII-2",
+            "montant": 3522
+          },
+          {
+            "niveau": "VIII-3",
+            "montant": 3695
+          },
+          {
+            "niveau": "IX-1",
+            "montant": 4301
+          },
+          {
+            "niveau": "IX-2",
+            "montant": 4622
+          },
+          {
+            "niveau": "IX-3",
+            "montant": 4988
+          },
+          {
+            "niveau": "X-1",
+            "montant": 5395
+          },
+          {
+            "niveau": "X-2",
+            "montant": 5818
+          },
+          {
+            "niveau": "X-3",
+            "montant": 6286
+          }
+        ]
+      },
+      "notes": [
+        "Salaire de base mensuel minimum pour 151,67 heures. Pas d'avenant 2026 dans KALI (l'avenant n° 98 suspendait la négociation salariale en 2025).",
+        "Sous le SMIC mensuel (1 897,35 €) : tous les échelons des niveaux I et II (1 812 € à 1 888 €) : le SMIC s'applique."
+      ]
+    },
+    {
+      "id": "rag",
+      "theme": "assiette_minima",
+      "effet": {
+        "debut": "2020-11-22",
+        "condition": "Convention révisée du 27 juin 2018 étendue par arrêté du 6 novembre 2020 (JO du 21 novembre 2020) ; article dans sa version étendue en vigueur."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-21",
+      "source": [
+        {
+          "texte": "KALITEXT000037940461",
+          "titre_texte": "Convention collective nationale des entreprises de l'industrie et des commerces en gros des viandes du 27 juin 2018",
+          "article": "KALIARTI000037940541",
+          "num": "79",
+          "extension": "2020-11-21"
+        },
+        {
+          "texte": "KALITEXT000037940461",
+          "titre_texte": "Convention collective nationale des entreprises de l'industrie et des commerces en gros des viandes du 27 juin 2018",
+          "article": "KALIARTI000044406143",
+          "num": "43",
+          "extension": "2022-06-10"
+        }
+      ],
+      "parametres": {
+        "periode": "mensuelle",
+        "inclus": [
+          "Salaire de base (taux horaire contractuel × 151,67 h)"
+        ],
+        "exclus": [
+          "Tout autre élément : pauses, habillage, douche, primes diverses",
+          "Prime d'ancienneté",
+          "Prime de fin d'année",
+          "Prime panier"
+        ],
+        "formule": "Salaire de base seul ≥ minimum du niveau et de l'échelon."
+      }
+    },
+    {
+      "id": "anciennete",
+      "theme": "anciennete",
+      "effet": {
+        "debut": "2022-06-11",
+        "condition": "Convention révisée du 27 juin 2018 étendue par arrêté du 6 novembre 2020 (JO du 21 novembre 2020) ; article dans sa version étendue en vigueur."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-21",
+      "source": [
+        {
+          "texte": "KALITEXT000037940461",
+          "titre_texte": "Convention collective nationale des entreprises de l'industrie et des commerces en gros des viandes du 27 juin 2018",
+          "article": "KALIARTI000044406141",
+          "num": "42",
+          "extension": "2022-06-10"
+        }
+      ],
+      "parametres": {
+        "base": "minimum_conventionnel",
+        "annees_min": 3,
+        "incluse_dans_minimum": false,
+        "paliers": [
+          {
+            "annees": 3,
+            "taux": 3
+          },
+          {
+            "annees": 4,
+            "taux": 4
+          },
+          {
+            "annees": 5,
+            "taux": 5
+          },
+          {
+            "annees": 6,
+            "taux": 6
+          },
+          {
+            "annees": 7,
+            "taux": 7
+          },
+          {
+            "annees": 8,
+            "taux": 8
+          },
+          {
+            "annees": 9,
+            "taux": 9
+          },
+          {
+            "annees": 10,
+            "taux": 10
+          }
+        ],
+        "formule": "3 % du salaire de base mensuel minimum du niveau et de l'échelon après 3 ans, + 1 % par an, 10 % à 10 ans ; prorata du temps partiel ; ligne distincte."
+      },
+      "notes": [
+        "Non due si l'entreprise verse une prime de même nature d'un montant au moins équivalent."
+      ]
+    },
+    {
+      "id": "primes",
+      "theme": "primes",
+      "effet": {
+        "debut": "2022-06-11",
+        "condition": "Convention révisée du 27 juin 2018 étendue par arrêté du 6 novembre 2020 (JO du 21 novembre 2020) ; article dans sa version étendue en vigueur."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-21",
+      "source": [
+        {
+          "texte": "KALITEXT000037940461",
+          "titre_texte": "Convention collective nationale des entreprises de l'industrie et des commerces en gros des viandes du 27 juin 2018",
+          "article": "KALIARTI000044406143",
+          "num": "43",
+          "extension": "2022-06-10"
+        },
+        {
+          "texte": "KALITEXT000037940461",
+          "titre_texte": "Convention collective nationale des entreprises de l'industrie et des commerces en gros des viandes du 27 juin 2018",
+          "article": "KALIARTI000049695834",
+          "num": "41 ter",
+          "extension": "2024-06-01"
+        },
+        {
+          "texte": "KALITEXT000037940461",
+          "titre_texte": "Convention collective nationale des entreprises de l'industrie et des commerces en gros des viandes du 27 juin 2018",
+          "article": "KALIARTI000037940773",
+          "num": "68",
+          "extension": "2020-11-21"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "fin_annee",
+            "libelle": "Prime de fin d'année : 1 salaire de base mensuel minimum du niveau (1 an d'ancienneté)",
+            "taux": 100,
+            "assiette": "Salaire de base mensuel minimum du niveau et de l'échelon",
+            "periodicite": "annuelle",
+            "anciennete_min_mois": 12,
+            "incluse_dans_minimum": false
+          },
+          {
+            "type": "panier",
+            "libelle": "Prime panier de jour (6 heures consécutives au moins)",
+            "montant": 2,
+            "periodicite": "par_jour",
+            "incluse_dans_minimum": false
+          },
+          {
+            "type": "autre",
+            "libelle": "Indemnité de restauration de nuit (4 heures au moins entre 21 h et 6 h) : 1,5 × le SMIC horaire",
+            "montant": 18.77,
+            "periodicite": "par_jour"
+          }
+        ]
+      },
+      "notes": [
+        "Prime de fin d'année due en totalité en cas d'activité partielle, d'AT/MP, de maternité ou d'absence de 2 mois au plus ; prorata sinon.",
+        "Indemnité de restauration : 1,5 × 12,51 € = 18,77 € au 1er décembre 2026."
+      ]
+    },
+    {
+      "id": "essai",
+      "theme": "periode_essai",
+      "effet": {
+        "debut": "2020-11-22",
+        "condition": "Convention révisée du 27 juin 2018 étendue par arrêté du 6 novembre 2020 (JO du 21 novembre 2020) ; article dans sa version étendue en vigueur."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-21",
+      "source": [
+        {
+          "texte": "KALITEXT000037940461",
+          "titre_texte": "Convention collective nationale des entreprises de l'industrie et des commerces en gros des viandes du 27 juin 2018",
+          "article": "KALIARTI000037940624",
+          "num": "27",
+          "extension": "2020-11-21"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "categories": [
+              "employe"
+            ],
+            "duree": 2,
+            "unite": "mois",
+            "renouvellement": 0
+          },
+          {
+            "categories": [
+              "agent_maitrise"
+            ],
+            "duree": 3,
+            "unite": "mois",
+            "renouvellement": 0
+          },
+          {
+            "categories": [
+              "cadre"
+            ],
+            "duree": 4,
+            "unite": "mois",
+            "renouvellement": 0
+          }
+        ]
+      },
+      "notes": [
+        "La convention ne prévoit pas de renouvellement."
+      ]
+    },
+    {
+      "id": "preavis",
+      "theme": "preavis",
+      "effet": {
+        "debut": "2020-11-22",
+        "condition": "Convention révisée du 27 juin 2018 étendue par arrêté du 6 novembre 2020 (JO du 21 novembre 2020) ; article dans sa version étendue en vigueur."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-21",
+      "source": [
+        {
+          "texte": "KALITEXT000037940461",
+          "titre_texte": "Convention collective nationale des entreprises de l'industrie et des commerces en gros des viandes du 27 juin 2018",
+          "article": "KALIARTI000037940690",
+          "num": "46",
+          "extension": "2020-11-21"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "motif": "tous",
+            "categories": [
+              "employe"
+            ],
+            "duree": 1,
+            "unite": "mois"
+          },
+          {
+            "motif": "tous",
+            "categories": [
+              "employe"
+            ],
+            "anciennete_min_annees": 2,
+            "duree": 2,
+            "unite": "mois"
+          },
+          {
+            "motif": "tous",
+            "categories": [
+              "agent_maitrise"
+            ],
+            "duree": 2,
+            "unite": "mois"
+          },
+          {
+            "motif": "tous",
+            "categories": [
+              "cadre"
+            ],
+            "duree": 3,
+            "unite": "mois"
+          }
+        ]
+      },
+      "notes": [
+        "Mise à la retraite : ouvriers et employés 1 ou 2 mois, techniciens et agents de maîtrise 3 mois, cadres 6 mois."
+      ]
+    },
+    {
+      "id": "maladie.employe",
+      "theme": "maladie",
+      "effet": {
+        "debut": "2020-11-22",
+        "condition": "Convention révisée du 27 juin 2018 étendue par arrêté du 6 novembre 2020 (JO du 21 novembre 2020) ; article dans sa version étendue en vigueur."
+      },
+      "champ": {
+        "categories": [
+          "employe"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-21",
+      "source": [
+        {
+          "texte": "KALITEXT000037940461",
+          "titre_texte": "Convention collective nationale des entreprises de l'industrie et des commerces en gros des viandes du 27 juin 2018",
+          "article": "KALIARTI000037940637",
+          "num": "31.2",
+          "extension": "2020-11-21"
+        }
+      ],
+      "parametres": {
+        "origine": "non_professionnelle",
+        "carence_jours": 5,
+        "anciennete_min_mois": 6,
+        "deduction_ij": "nettes",
+        "assiette": "net",
+        "plafond_net": true,
+        "base": "Salaire effectif net qu'il aurait gagné",
+        "paliers": [
+          {
+            "anciennete_min_annees": 0.5,
+            "periodes": [
+              {
+                "jours": 120,
+                "taux": 100
+              }
+            ]
+          }
+        ]
+      },
+      "notes": [
+        "Ouvriers et employés : 100 % du net pendant 4 mois au plus par année civile, à partir du 6e jour d'absence (carence de la sécurité sociale seulement au-delà de 45 jours ou en cas d'hospitalisation)."
+      ]
+    },
+    {
+      "id": "maladie.employe.at",
+      "theme": "maladie",
+      "effet": {
+        "debut": "2020-11-22",
+        "condition": "Convention révisée du 27 juin 2018 étendue par arrêté du 6 novembre 2020 (JO du 21 novembre 2020) ; article dans sa version étendue en vigueur."
+      },
+      "champ": {
+        "categories": [
+          "employe"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-21",
+      "source": [
+        {
+          "texte": "KALITEXT000037940461",
+          "titre_texte": "Convention collective nationale des entreprises de l'industrie et des commerces en gros des viandes du 27 juin 2018",
+          "article": "KALIARTI000037940637",
+          "num": "31.2",
+          "extension": "2020-11-21"
+        }
+      ],
+      "parametres": {
+        "origine": "professionnelle",
+        "carence_jours": 0,
+        "anciennete_min_mois": 1,
+        "deduction_ij": "nettes",
+        "assiette": "net",
+        "plafond_net": true,
+        "base": "Salaire effectif net qu'il aurait gagné",
+        "paliers": [
+          {
+            "anciennete_min_annees": 0.08333333333333333,
+            "periodes": [
+              {
+                "jours": 150,
+                "taux": 100
+              }
+            ]
+          }
+        ]
+      },
+      "notes": [
+        "Accident du travail, de trajet ou maladie professionnelle : 5 mois au plus dès le 1er jour, après 1 mois de présence."
+      ]
+    },
+    {
+      "id": "maladie.agent_maitrise",
+      "theme": "maladie",
+      "effet": {
+        "debut": "2020-11-22",
+        "condition": "Convention révisée du 27 juin 2018 étendue par arrêté du 6 novembre 2020 (JO du 21 novembre 2020) ; article dans sa version étendue en vigueur."
+      },
+      "champ": {
+        "categories": [
+          "agent_maitrise"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-21",
+      "source": [
+        {
+          "texte": "KALITEXT000037940461",
+          "titre_texte": "Convention collective nationale des entreprises de l'industrie et des commerces en gros des viandes du 27 juin 2018",
+          "article": "KALIARTI000037940638",
+          "num": "31.3",
+          "extension": "2020-11-21"
+        }
+      ],
+      "parametres": {
+        "origine": "non_professionnelle",
+        "carence_jours": 0,
+        "anciennete_min_mois": 6,
+        "deduction_ij": "nettes",
+        "assiette": "net",
+        "plafond_net": true,
+        "base": "Salaire effectif net qu'il aurait gagné",
+        "paliers": [
+          {
+            "anciennete_min_annees": 0.5,
+            "periodes": [
+              {
+                "jours": 120,
+                "taux": 100
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 10,
+            "periodes": [
+              {
+                "jours": 120,
+                "taux": 100
+              },
+              {
+                "jours": 90,
+                "taux": 70
+              }
+            ]
+          }
+        ]
+      },
+      "notes": [
+        "Techniciens et agents de maîtrise : maintien ou complément, IJSS et part employeur de la prévoyance déduites ; total sur l'arrêt et les arrêts successifs."
+      ]
+    },
+    {
+      "id": "maladie.agent_maitrise.at",
+      "theme": "maladie",
+      "effet": {
+        "debut": "2020-11-22",
+        "condition": "Convention révisée du 27 juin 2018 étendue par arrêté du 6 novembre 2020 (JO du 21 novembre 2020) ; article dans sa version étendue en vigueur."
+      },
+      "champ": {
+        "categories": [
+          "agent_maitrise"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-21",
+      "source": [
+        {
+          "texte": "KALITEXT000037940461",
+          "titre_texte": "Convention collective nationale des entreprises de l'industrie et des commerces en gros des viandes du 27 juin 2018",
+          "article": "KALIARTI000037940638",
+          "num": "31.3",
+          "extension": "2020-11-21"
+        }
+      ],
+      "parametres": {
+        "origine": "professionnelle",
+        "carence_jours": 0,
+        "anciennete_min_mois": 0,
+        "deduction_ij": "nettes",
+        "assiette": "net",
+        "plafond_net": true,
+        "base": "Salaire effectif net qu'il aurait gagné",
+        "paliers": [
+          {
+            "anciennete_min_annees": 0,
+            "periodes": [
+              {
+                "jours": 150,
+                "taux": 100
+              }
+            ]
+          }
+        ]
+      },
+      "notes": [
+        "AT/MP : condition de présence ramenée à la période d'essai ; 100 % pendant 5 mois dès le 1er jour."
+      ]
+    },
+    {
+      "id": "maladie.cadre",
+      "theme": "maladie",
+      "effet": {
+        "debut": "2020-11-22",
+        "condition": "Convention révisée du 27 juin 2018 étendue par arrêté du 6 novembre 2020 (JO du 21 novembre 2020) ; article dans sa version étendue en vigueur."
+      },
+      "champ": {
+        "categories": [
+          "cadre"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-21",
+      "source": [
+        {
+          "texte": "KALITEXT000037940461",
+          "titre_texte": "Convention collective nationale des entreprises de l'industrie et des commerces en gros des viandes du 27 juin 2018",
+          "article": "KALIARTI000037940639",
+          "num": "31.4",
+          "extension": "2020-11-21"
+        }
+      ],
+      "parametres": {
+        "origine": "non_professionnelle",
+        "carence_jours": 0,
+        "anciennete_min_mois": 6,
+        "deduction_ij": "nettes",
+        "assiette": "net",
+        "plafond_net": true,
+        "base": "Salaire effectif net qu'il aurait gagné",
+        "paliers": [
+          {
+            "anciennete_min_annees": 0.5,
+            "periodes": [
+              {
+                "jours": 120,
+                "taux": 100
+              },
+              {
+                "jours": 60,
+                "taux": 70
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 3,
+            "periodes": [
+              {
+                "jours": 120,
+                "taux": 100
+              },
+              {
+                "jours": 90,
+                "taux": 70
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 8,
+            "periodes": [
+              {
+                "jours": 120,
+                "taux": 100
+              },
+              {
+                "jours": 120,
+                "taux": 70
+              }
+            ]
+          }
+        ]
+      },
+      "notes": [
+        "Cadres : 100 % pendant 4 mois puis 70 % pendant 2, 3 ou 4 mois selon l'ancienneté, par année civile."
+      ]
+    },
+    {
+      "id": "maladie.cadre.at",
+      "theme": "maladie",
+      "effet": {
+        "debut": "2020-11-22",
+        "condition": "Convention révisée du 27 juin 2018 étendue par arrêté du 6 novembre 2020 (JO du 21 novembre 2020) ; article dans sa version étendue en vigueur."
+      },
+      "champ": {
+        "categories": [
+          "cadre"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-21",
+      "source": [
+        {
+          "texte": "KALITEXT000037940461",
+          "titre_texte": "Convention collective nationale des entreprises de l'industrie et des commerces en gros des viandes du 27 juin 2018",
+          "article": "KALIARTI000037940639",
+          "num": "31.4",
+          "extension": "2020-11-21"
+        }
+      ],
+      "parametres": {
+        "origine": "professionnelle",
+        "carence_jours": 0,
+        "anciennete_min_mois": 0,
+        "deduction_ij": "nettes",
+        "assiette": "net",
+        "plafond_net": true,
+        "base": "Salaire effectif net qu'il aurait gagné",
+        "paliers": [
+          {
+            "anciennete_min_annees": 0,
+            "periodes": [
+              {
+                "jours": 150,
+                "taux": 100
+              },
+              {
+                "jours": 90,
+                "taux": 75
+              }
+            ]
+          }
+        ]
+      },
+      "notes": [
+        "AT/MP : 100 % pendant 5 mois puis 75 % pendant 3 mois, dès le 1er jour."
+      ]
+    },
+    {
+      "id": "majorations",
+      "theme": "majorations",
+      "effet": {
+        "debut": "2022-06-11",
+        "condition": "Convention révisée du 27 juin 2018 étendue par arrêté du 6 novembre 2020 (JO du 21 novembre 2020) ; article dans sa version étendue en vigueur."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-21",
+      "source": [
+        {
+          "texte": "KALITEXT000037940461",
+          "titre_texte": "Convention collective nationale des entreprises de l'industrie et des commerces en gros des viandes du 27 juin 2018",
+          "article": "KALIARTI000044406152",
+          "num": "52.3",
+          "extension": "2022-06-10"
+        },
+        {
+          "texte": "KALITEXT000037940461",
+          "titre_texte": "Convention collective nationale des entreprises de l'industrie et des commerces en gros des viandes du 27 juin 2018",
+          "article": "KALIARTI000037940773",
+          "num": "68",
+          "extension": "2020-11-21"
+        },
+        {
+          "texte": "KALITEXT000037940461",
+          "titre_texte": "Convention collective nationale des entreprises de l'industrie et des commerces en gros des viandes du 27 juin 2018",
+          "article": "KALIARTI000044406201",
+          "num": "72",
+          "extension": "2022-06-10"
+        },
+        {
+          "texte": "KALITEXT000037940461",
+          "titre_texte": "Convention collective nationale des entreprises de l'industrie et des commerces en gros des viandes du 27 juin 2018",
+          "article": "KALIARTI000044406206",
+          "num": "74",
+          "extension": "2022-06-10"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "heures_supplementaires",
+            "libelle": "8 premières heures supplémentaires",
+            "taux": 25,
+            "unite": "pourcent"
+          },
+          {
+            "type": "heures_supplementaires",
+            "libelle": "Heures supplémentaires suivantes",
+            "taux": 50,
+            "unite": "pourcent"
+          },
+          {
+            "type": "nuit",
+            "libelle": "Travail habituel de nuit (21 h-6 h) : prime par heure",
+            "de_heure": 21,
+            "a_heure": 6,
+            "taux": 10,
+            "unite": "pourcent"
+          },
+          {
+            "type": "nuit",
+            "libelle": "Travail exceptionnel de nuit, personnel sédentaire (21 h-6 h)",
+            "de_heure": 21,
+            "a_heure": 6,
+            "taux": 25,
+            "unite": "pourcent"
+          },
+          {
+            "type": "dimanche",
+            "libelle": "Heures du dimanche",
+            "taux": 100,
+            "unite": "pourcent"
+          },
+          {
+            "type": "jour_ferie",
+            "libelle": "Heures d'un jour férié travaillé (en plus du salaire)",
+            "taux": 100,
+            "unite": "pourcent"
+          }
+        ]
+      },
+      "notes": [
+        "Majorations de nuit, du dimanche et des fériés (sauf 1er mai) remplaçables par un repos équivalent (accord d'entreprise ou consultation du CSE)."
+      ]
+    },
+    {
+      "id": "nuit",
+      "theme": "nuit",
+      "effet": {
+        "debut": "2020-11-22",
+        "condition": "Convention révisée du 27 juin 2018 étendue par arrêté du 6 novembre 2020 (JO du 21 novembre 2020) ; article dans sa version étendue en vigueur."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-21",
+      "source": [
+        {
+          "texte": "KALITEXT000037940461",
+          "titre_texte": "Convention collective nationale des entreprises de l'industrie et des commerces en gros des viandes du 27 juin 2018",
+          "article": "KALIARTI000037940771",
+          "num": "67.1",
+          "extension": "2020-11-21"
+        },
+        {
+          "texte": "KALITEXT000037940461",
+          "titre_texte": "Convention collective nationale des entreprises de l'industrie et des commerces en gros des viandes du 27 juin 2018",
+          "article": "KALIARTI000037940773",
+          "num": "68",
+          "extension": "2020-11-21"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "plage",
+            "libelle": "Plage de nuit",
+            "valeur": "21 h à 6 h (ou 9 heures consécutives entre 21 h et 7 h incluant 24 h-5 h)"
+          },
+          {
+            "type": "contrepartie_financiere",
+            "libelle": "Prime du travailleur de nuit habituel",
+            "taux": 10
+          },
+          {
+            "type": "autre",
+            "libelle": "Indemnité de restauration (4 heures de nuit au moins)",
+            "valeur": "1,5 × le SMIC horaire"
+          }
+        ]
+      }
+    },
+    {
+      "id": "feries",
+      "theme": "feries",
+      "effet": {
+        "debut": "2022-06-11",
+        "condition": "Convention révisée du 27 juin 2018 étendue par arrêté du 6 novembre 2020 (JO du 21 novembre 2020) ; article dans sa version étendue en vigueur."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-21",
+      "source": [
+        {
+          "texte": "KALITEXT000037940461",
+          "titre_texte": "Convention collective nationale des entreprises de l'industrie et des commerces en gros des viandes du 27 juin 2018",
+          "article": "KALIARTI000044406206",
+          "num": "74",
+          "extension": "2022-06-10"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "maintien_salaire",
+            "libelle": "Jours fériés chômés payés",
+            "valeur": "Après 3 mois d'ancienneté"
+          },
+          {
+            "type": "travaille",
+            "libelle": "Jour férié travaillé",
+            "valeur": "Salaire + 100 % par heure, ou repos équivalent (sauf 1er mai)"
+          }
+        ]
+      }
+    },
+    {
+      "id": "absences",
+      "theme": "absences",
+      "effet": {
+        "debut": "2022-06-11",
+        "condition": "Convention révisée du 27 juin 2018 étendue par arrêté du 6 novembre 2020 (JO du 21 novembre 2020) ; article dans sa version étendue en vigueur."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-21",
+      "source": [
+        {
+          "texte": "KALITEXT000037940461",
+          "titre_texte": "Convention collective nationale des entreprises de l'industrie et des commerces en gros des viandes du 27 juin 2018",
+          "article": "KALIARTI000044406135",
+          "num": "39",
+          "extension": "2022-06-10"
+        },
+        {
+          "texte": "KALITEXT000037940461",
+          "titre_texte": "Convention collective nationale des entreprises de l'industrie et des commerces en gros des viandes du 27 juin 2018",
+          "article": "KALIARTI000044406137",
+          "num": "40",
+          "extension": "2022-06-10"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "evenement": "mariage_pacs",
+            "libelle": "Mariage ou PACS (dès l'embauche)",
+            "jours": 4,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "mariage_pacs",
+            "libelle": "Mariage ou PACS après 1 an (1 semaine civile)",
+            "jours": 6,
+            "unite": "ouvrables",
+            "anciennete_min_mois": 12
+          },
+          {
+            "evenement": "naissance",
+            "libelle": "Naissance ou adoption",
+            "jours": 3,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "mariage_enfant",
+            "libelle": "Mariage d'un enfant",
+            "jours": 1,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "mariage_enfant",
+            "libelle": "Mariage d'un enfant (après 1 an)",
+            "jours": 3,
+            "unite": "ouvrables",
+            "anciennete_min_mois": 12
+          },
+          {
+            "evenement": "deces_enfant",
+            "libelle": "Décès d'un enfant mineur",
+            "jours": 15,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_enfant",
+            "libelle": "Décès d'un enfant majeur",
+            "jours": 7,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_conjoint",
+            "libelle": "Décès du conjoint, du concubin ou du partenaire",
+            "jours": 4,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_parent",
+            "libelle": "Décès du père ou de la mère",
+            "jours": 3,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_frere_soeur",
+            "libelle": "Décès d'un frère ou d'une sœur",
+            "jours": 3,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_beau_parent",
+            "libelle": "Décès du beau-père ou de la belle-mère",
+            "jours": 3,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "handicap_enfant",
+            "libelle": "Annonce du handicap d'un enfant",
+            "jours": 5,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_autre",
+            "libelle": "Décès d'un beau-frère, d'une belle-sœur ou d'un grand-parent (après 1 an)",
+            "jours": 1,
+            "unite": "ouvrables",
+            "anciennete_min_mois": 12
+          },
+          {
+            "evenement": "autre",
+            "libelle": "Convenance personnelle (après 1 an, par an)",
+            "jours": 1,
+            "unite": "ouvrables",
+            "anciennete_min_mois": 12
+          }
+        ]
+      },
+      "notes": [
+        "Le minimum légal (L3142-4) est plus favorable pour le décès d'un enfant majeur (12 jours) et l'annonce du handicap (5 jours ouvrables)."
+      ]
+    },
+    {
+      "id": "indemnites.1534",
+      "theme": "indemnites",
+      "effet": {
+        "debut": "2026-11-24",
+        "debut_estime": true,
+        "condition": "Règle en vigueur à la date de l'outil de calcul d'indemnités V4.10 (novembre 2026) ; date d'effet du texte non relevée."
+      },
+      "statut": "brouillon",
+      "source": [
+        {
+          "texte": "KALITEXT000037940461",
+          "titre_texte": "Convention collective nationale des entreprises de l'industrie et des commerces en gros des viandes du 20 février 1969, révisée le 27 juin 2018",
+          "article": "KALIARTI000037940693",
+          "num": "47.1",
+          "extension": "2020-11-21"
+        },
+        {
+          "texte": "KALITEXT000037940461",
+          "titre_texte": "Convention collective nationale des entreprises de l'industrie et des commerces en gros des viandes du 20 février 1969, révisée le 27 juin 2018",
+          "article": "KALIARTI000037940694",
+          "num": "47.2",
+          "extension": "2020-11-21"
+        },
+        {
+          "texte": "KALITEXT000037940461",
+          "titre_texte": "Convention collective nationale des entreprises de l'industrie et des commerces en gros des viandes du 20 février 1969, révisée le 27 juin 2018",
+          "article": "KALIARTI000037940695",
+          "num": "47.3",
+          "extension": "2020-11-21"
+        }
+      ],
+      "parametres": {
+        "salaire_reference": "max_12_3",
+        "lignes": [
+          {
+            "motifs": [
+              "licenciement",
+              "inaptitude_non_pro",
+              "rupture_conventionnelle",
+              "mise_retraite"
+            ],
+            "formule": "Viandes (art. 47 : barème légal) : renvoi au calcul légal (1/4 de mois par année jusqu'à 10 ans, 1/3 au-delà) = 2,5 mois.",
+            "renvoi_legal": true,
+            "anciennete_min_mois": 8,
+            "comparaison_legal": "egal",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0.25,
+                "legal": 0.25
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0.5,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 1.25,
+                "legal": 1.25
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 2,
+                "legal": 2.0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 2.5,
+                "legal": 2.5
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 4.1667,
+                "legal": 4.1667
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 5.8333,
+                "legal": 5.8333
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 7.5,
+                "legal": 7.5
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 9.1667,
+                "legal": 9.1667
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 12.5,
+                "legal": 12.5
+              }
+            ]
+          },
+          {
+            "motifs": [
+              "inaptitude_pro"
+            ],
+            "formule": "Viandes (art. 47 : barème légal) : renvoi au calcul légal (1/4 de mois par année jusqu'à 10 ans, 1/3 au-delà) = 2,5 mois.",
+            "renvoi_legal": true,
+            "anciennete_min_mois": 8,
+            "comparaison_legal": "moins_favorable",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0.25,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0.5,
+                "legal": 1.0
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 1.25,
+                "legal": 2.5
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 2,
+                "legal": 4.0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 2.5,
+                "legal": 5.0
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 4.1667,
+                "legal": 8.3333
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 5.8333,
+                "legal": 11.6667
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 7.5,
+                "legal": 15.0
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 9.1667,
+                "legal": 18.3333
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 12.5,
+                "legal": 25.0
+              }
+            ]
+          },
+          {
+            "motifs": [
+              "depart_retraite"
+            ],
+            "formule": "Viandes départ volontaire (art. 47.3) : 1/4 de mois par année jusqu'à 10 ans, 1/3 au-delà, dans la limite de 25 ans = 2,5 mois",
+            "anciennete_min_mois": 6,
+            "comparaison_legal": "plus_favorable",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0.25,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0.5,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 1.25,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 2,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 2.5,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 4.1667,
+                "legal": 1
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 5.8333,
+                "legal": 1.5
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 7.5,
+                "legal": 1.5
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 7.5,
+                "legal": 2
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 7.5,
+                "legal": 2
+              }
+            ]
+          }
+        ],
+        "notes": [
+          "Relu sur Légifrance (texte du 27 juin 2018, art. 47). Licenciement (art. 47.1) : 8 mois ; 1/4 de mois par année jusqu'à 10 ans, 1/3 à partir de 10 ans = barème légal ; doublé en cas d'inaptitude professionnelle ; salaire le plus favorable des 12 ou 3 derniers mois.",
+          "Mise à la retraite (art. 47.2) : barème légal. Départ volontaire (art. 47.3) : 1/4 de mois par année jusqu'à 10 ans, 1/3 à partir de 10 ans, dans la limite de 25 années, plafond 7,5 mois.",
+          "Inaptitude d'origine professionnelle : l'indemnité conventionnelle est doublée (lecture de l'outil de calcul d'indemnités)."
+        ]
+      },
+      "notes": [
+        "Reprise automatique de l'outil de calcul d'indemnités V4.10 (moteur contrôlé contre le simulateur du Code du travail numérique). Barème en mois de salaire de référence, calculé pour un salarié de 45 ans (et 58 ans si l'âge change le montant)."
+      ]
+    },
+    {
+      "id": "taux.prevoyance.2026",
+      "theme": "taux",
+      "effet": {
+        "debut": "2026-01-01",
+        "fin": null,
+        "condition": "Avenant n° 99 du 15 juillet 2025 relatif au régime de prévoyance, art. 11 (étendu, JO du 26 décembre 2025)",
+        "debut_estime": true
+      },
+      "statut": "brouillon",
+      "source": [
+        {
+          "texte": "KALITEXT000052299456",
+          "article": "KALIARTI000052299496",
+          "num": "11",
+          "titre_texte": "Avenant n° 99 du 15 juillet 2025 relatif au régime de prévoyance",
+          "extension": "2025-12-26"
+        }
+      ],
+      "parametres": {
+        "type": "prevoyance",
+        "lignes": [
+          {
+            "libelle": "Prévoyance : répartition des cotisations",
+            "taux_employeur": 70,
+            "taux_salarie": 30,
+            "repartition": "70 % employeur, 30 % salarié"
+          },
+          {
+            "libelle": "Prévoyance des cadres (ANI du 17 novembre 2017)",
+            "salaries": "Cadres",
+            "assiette": "Tranche A",
+            "taux": 1.5,
+            "taux_employeur": 1.5,
+            "unite": "pourcent",
+            "repartition": "À la charge exclusive de l'employeur, dont au moins 0,76 % affecté au décès"
+          }
+        ]
+      },
+      "notes": [
+        "Taux du régime de branche non relevés dans l'article (répartition seule).",
+        "Date d'effet estimée au 1er janvier 2026."
+      ]
+    },
+    {
+      "id": "taux.formation.2023",
+      "theme": "taux",
+      "effet": {
+        "debut": "2023-12-17",
+        "fin": null,
+        "condition": "Accord du 15 mars 2023 relatif à la formation professionnelle, art. 5.5"
+      },
+      "statut": "brouillon",
+      "source": [
+        {
+          "texte": "KALITEXT000047657155",
+          "article": "KALIARTI000047657197",
+          "num": "5.5",
+          "titre_texte": "Accord du 15 mars 2023 relatif à la formation professionnelle",
+          "extension": "2023-12-16"
+        }
+      ],
+      "parametres": {
+        "type": "formation",
+        "lignes": [
+          {
+            "libelle": "Contribution spécifique de branche (ICGV)",
+            "assiette": "Masse salariale",
+            "taux": 0.02,
+            "taux_employeur": 0.02,
+            "unite": "pourcent"
+          }
+        ]
+      }
+    }
+  ],
+  "sans_disposition": {}
+}

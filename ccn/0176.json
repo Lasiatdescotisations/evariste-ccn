@@ -1,0 +1,1348 @@
+{
+  "idcc": "0176",
+  "titre": "Convention collective nationale de l'industrie pharmaceutique du 6 avril 1956, mise à jour par accord du 11 avril 2019",
+  "titre_court": "Industrie pharmaceutique",
+  "mots_cles": [
+    "pharmacie industrielle",
+    "laboratoire pharmaceutique",
+    "médicament",
+    "LEEM",
+    "visiteur médical",
+    "délégué médical"
+  ],
+  "kali": {
+    "cont": "KALICONT000005635184",
+    "piste": "2026-12-21"
+  },
+  "classifications": [
+    {
+      "id": "classif",
+      "libelle": "Groupes 1 à 11 et niveaux A à C (avenant I)",
+      "niveaux": [
+        {
+          "id": "1A",
+          "libelle": "Groupe 1, niveau A",
+          "categorie": "employe",
+          "alias_dsn": [
+            "^\\s*(gr(oupe)?)?\\s*1A\\s*$"
+          ]
+        },
+        {
+          "id": "1B",
+          "libelle": "Groupe 1, niveau B",
+          "categorie": "employe",
+          "alias_dsn": [
+            "^\\s*(gr(oupe)?)?\\s*1B\\s*$"
+          ]
+        },
+        {
+          "id": "1C",
+          "libelle": "Groupe 1, niveau C",
+          "categorie": "employe",
+          "alias_dsn": [
+            "^\\s*(gr(oupe)?)?\\s*1C\\s*$"
+          ]
+        },
+        {
+          "id": "2A",
+          "libelle": "Groupe 2, niveau A",
+          "categorie": "employe",
+          "alias_dsn": [
+            "^\\s*(gr(oupe)?)?\\s*2A\\s*$"
+          ]
+        },
+        {
+          "id": "2B",
+          "libelle": "Groupe 2, niveau B",
+          "categorie": "employe",
+          "alias_dsn": [
+            "^\\s*(gr(oupe)?)?\\s*2B\\s*$"
+          ]
+        },
+        {
+          "id": "2C",
+          "libelle": "Groupe 2, niveau C",
+          "categorie": "employe",
+          "alias_dsn": [
+            "^\\s*(gr(oupe)?)?\\s*2C\\s*$"
+          ]
+        },
+        {
+          "id": "3A",
+          "libelle": "Groupe 3, niveau A",
+          "categorie": "employe",
+          "alias_dsn": [
+            "^\\s*(gr(oupe)?)?\\s*3A\\s*$"
+          ]
+        },
+        {
+          "id": "3B",
+          "libelle": "Groupe 3, niveau B",
+          "categorie": "employe",
+          "alias_dsn": [
+            "^\\s*(gr(oupe)?)?\\s*3B\\s*$"
+          ]
+        },
+        {
+          "id": "3C",
+          "libelle": "Groupe 3, niveau C",
+          "categorie": "employe",
+          "alias_dsn": [
+            "^\\s*(gr(oupe)?)?\\s*3C\\s*$"
+          ]
+        },
+        {
+          "id": "4A",
+          "libelle": "Groupe 4, niveau A",
+          "categorie": "agent_maitrise",
+          "alias_dsn": [
+            "^\\s*(gr(oupe)?)?\\s*4A\\s*$"
+          ]
+        },
+        {
+          "id": "4B",
+          "libelle": "Groupe 4, niveau B",
+          "categorie": "agent_maitrise",
+          "alias_dsn": [
+            "^\\s*(gr(oupe)?)?\\s*4B\\s*$"
+          ]
+        },
+        {
+          "id": "4C",
+          "libelle": "Groupe 4, niveau C",
+          "categorie": "agent_maitrise",
+          "alias_dsn": [
+            "^\\s*(gr(oupe)?)?\\s*4C\\s*$"
+          ]
+        },
+        {
+          "id": "5A",
+          "libelle": "Groupe 5, niveau A",
+          "categorie": "agent_maitrise",
+          "alias_dsn": [
+            "^\\s*(gr(oupe)?)?\\s*5A\\s*$"
+          ]
+        },
+        {
+          "id": "5B",
+          "libelle": "Groupe 5, niveau B",
+          "categorie": "agent_maitrise",
+          "alias_dsn": [
+            "^\\s*(gr(oupe)?)?\\s*5B\\s*$"
+          ]
+        },
+        {
+          "id": "5C",
+          "libelle": "Groupe 5, niveau C",
+          "categorie": "agent_maitrise",
+          "alias_dsn": [
+            "^\\s*(gr(oupe)?)?\\s*5C\\s*$"
+          ]
+        },
+        {
+          "id": "6A",
+          "libelle": "Groupe 6, niveau A",
+          "categorie": "cadre",
+          "alias_dsn": [
+            "^\\s*(gr(oupe)?)?\\s*6A\\s*$"
+          ]
+        },
+        {
+          "id": "6B",
+          "libelle": "Groupe 6, niveau B",
+          "categorie": "cadre",
+          "alias_dsn": [
+            "^\\s*(gr(oupe)?)?\\s*6B\\s*$"
+          ]
+        },
+        {
+          "id": "6C",
+          "libelle": "Groupe 6, niveau C",
+          "categorie": "cadre",
+          "alias_dsn": [
+            "^\\s*(gr(oupe)?)?\\s*6C\\s*$"
+          ]
+        },
+        {
+          "id": "7A",
+          "libelle": "Groupe 7, niveau A",
+          "categorie": "cadre",
+          "alias_dsn": [
+            "^\\s*(gr(oupe)?)?\\s*7A\\s*$"
+          ]
+        },
+        {
+          "id": "7B",
+          "libelle": "Groupe 7, niveau B",
+          "categorie": "cadre",
+          "alias_dsn": [
+            "^\\s*(gr(oupe)?)?\\s*7B\\s*$"
+          ]
+        },
+        {
+          "id": "8A",
+          "libelle": "Groupe 8, niveau A",
+          "categorie": "cadre",
+          "alias_dsn": [
+            "^\\s*(gr(oupe)?)?\\s*8A\\s*$"
+          ]
+        },
+        {
+          "id": "8B",
+          "libelle": "Groupe 8, niveau B",
+          "categorie": "cadre",
+          "alias_dsn": [
+            "^\\s*(gr(oupe)?)?\\s*8B\\s*$"
+          ]
+        },
+        {
+          "id": "9A",
+          "libelle": "Groupe 9, niveau A",
+          "categorie": "cadre",
+          "alias_dsn": [
+            "^\\s*(gr(oupe)?)?\\s*9A\\s*$"
+          ]
+        },
+        {
+          "id": "9B",
+          "libelle": "Groupe 9, niveau B",
+          "categorie": "cadre",
+          "alias_dsn": [
+            "^\\s*(gr(oupe)?)?\\s*9B\\s*$"
+          ]
+        },
+        {
+          "id": "10",
+          "libelle": "Groupe 10, niveau unique",
+          "categorie": "cadre",
+          "alias_dsn": [
+            "^\\s*(gr(oupe)?)?\\s*10\\s*$"
+          ]
+        },
+        {
+          "id": "11",
+          "libelle": "Groupe 11, niveau unique",
+          "categorie": "cadre",
+          "alias_dsn": [
+            "^\\s*(gr(oupe)?)?\\s*11\\s*$"
+          ]
+        }
+      ]
+    }
+  ],
+  "regles": [
+    {
+      "id": "minima.2026-01",
+      "theme": "minima",
+      "effet": {
+        "debut": "2026-01-01",
+        "condition": "Accord du 13 novembre 2025, en vigueur le 1er janvier 2026 (étendu par arrêté du 16 février 2026, JO du 24 février 2026)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-21",
+      "source": [
+        {
+          "texte": "KALITEXT000053721378",
+          "titre_texte": "Accord du 13 novembre 2025 relatif aux salaires minima conventionnels au 1er janvier 2026",
+          "article": "KALIARTI000053721381",
+          "num": "1er",
+          "extension": "2026-02-24"
+        },
+        {
+          "texte": "KALITEXT000053721378",
+          "titre_texte": "Accord du 13 novembre 2025 relatif aux salaires minima conventionnels au 1er janvier 2026",
+          "article": "KALIARTI000053721383",
+          "num": "3",
+          "extension": "2026-02-24"
+        }
+      ],
+      "parametres": {
+        "unite": "mensuel",
+        "base_horaire_mensuelle": 151.67,
+        "fixe": 1762.45,
+        "valeur_point": 9.36,
+        "valeurs": [
+          {
+            "niveau": "1A",
+            "montant": 1837.34
+          },
+          {
+            "niveau": "1B",
+            "montant": 1837.34
+          },
+          {
+            "niveau": "1C",
+            "montant": 1856.06
+          },
+          {
+            "niveau": "2A",
+            "montant": 1856.06
+          },
+          {
+            "niveau": "2B",
+            "montant": 1893.51
+          },
+          {
+            "niveau": "2C",
+            "montant": 1977.76
+          },
+          {
+            "niveau": "3A",
+            "montant": 1977.76
+          },
+          {
+            "niveau": "3B",
+            "montant": 2024.57
+          },
+          {
+            "niveau": "3C",
+            "montant": 2193.07
+          },
+          {
+            "niveau": "4A",
+            "montant": 2193.07
+          },
+          {
+            "niveau": "4B",
+            "montant": 2267.96
+          },
+          {
+            "niveau": "4C",
+            "montant": 2483.27
+          },
+          {
+            "niveau": "5A",
+            "montant": 2483.27
+          },
+          {
+            "niveau": "5B",
+            "montant": 2586.24
+          },
+          {
+            "niveau": "5C",
+            "montant": 2867.08
+          },
+          {
+            "niveau": "6A",
+            "montant": 2867.08
+          },
+          {
+            "niveau": "6B",
+            "montant": 2998.14
+          },
+          {
+            "niveau": "6C",
+            "montant": 3344.51
+          },
+          {
+            "niveau": "7A",
+            "montant": 3475.57
+          },
+          {
+            "niveau": "7B",
+            "montant": 4065.33
+          },
+          {
+            "niveau": "8A",
+            "montant": 4196.39
+          },
+          {
+            "niveau": "8B",
+            "montant": 4898.49
+          },
+          {
+            "niveau": "9A",
+            "montant": 5029.55
+          },
+          {
+            "niveau": "9B",
+            "montant": 5862.7
+          },
+          {
+            "niveau": "10",
+            "montant": 6386.93
+          },
+          {
+            "niveau": "11",
+            "montant": 6911.17
+          }
+        ]
+      },
+      "notes": [
+        "Minimum = 1 762,45 € + points × 9,36 € pour 151,67 heures.",
+        "Après 18 mois d'ancienneté, grille différenciée : 1A/1B 1 844,57 €, 1C/2A 1 863,36 €, 2B 1 900,95 € (inchangé au-delà).",
+        "Sous le SMIC mensuel (1 897,35 €) : 1A à 2B (et 1A à 2A après 18 mois) ; l'accord prévoit alors de porter ces groupes au niveau supérieur, sinon le SMIC s'applique."
+      ]
+    },
+    {
+      "id": "rag",
+      "theme": "assiette_minima",
+      "effet": {
+        "debut": "2021-07-14",
+        "condition": "Convention mise à jour par l'accord du 11 avril 2019, étendue par arrêté du 2 avril 2021 (JO du 13 juillet 2021)."
+      },
+      "statut": "brouillon",
+      "verifie_le": "2026-12-21",
+      "source": [
+        {
+          "texte": "KALITEXT000039116990",
+          "titre_texte": "Convention collective nationale de l'industrie pharmaceutique du 6 avril 1956, mise à jour par accord du 11 avril 2019",
+          "article": "KALIARTI000039117068",
+          "num": "24",
+          "extension": "2021-07-13"
+        }
+      ],
+      "parametres": {
+        "periode": "mensuelle",
+        "inclus": [
+          "Salaire minimum conventionnel du groupe et du niveau",
+          "Prime d'ancienneté conventionnelle (salaire minimum hiérarchique, art. 24.2)"
+        ],
+        "exclus": [
+          "Majorations pour heures supplémentaires, nuit, dimanche et jours fériés",
+          "Primes de travaux pénibles"
+        ],
+        "formule": "Salaire de base ≥ salaire minimum conventionnel du groupe et du niveau ; la prime d'ancienneté s'ajoute au salaire réel (art. 24.8)."
+      },
+      "notes": [
+        "L'article 24.2 associe la prime d'ancienneté au salaire minimum hiérarchique, sous réserve d'extension : assiette de comparaison à confirmer."
+      ]
+    },
+    {
+      "id": "anciennete",
+      "theme": "anciennete",
+      "effet": {
+        "debut": "2021-07-14",
+        "condition": "Convention mise à jour par l'accord du 11 avril 2019, étendue par arrêté du 2 avril 2021 (JO du 13 juillet 2021)."
+      },
+      "champ": {
+        "categories": [
+          "employe",
+          "agent_maitrise"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-21",
+      "source": [
+        {
+          "texte": "KALITEXT000039116990",
+          "titre_texte": "Convention collective nationale de l'industrie pharmaceutique du 6 avril 1956, mise à jour par accord du 11 avril 2019",
+          "article": "KALIARTI000039117068",
+          "num": "24.8",
+          "extension": "2021-07-13"
+        }
+      ],
+      "parametres": {
+        "base": "minimum_conventionnel",
+        "annees_min": 3,
+        "incluse_dans_minimum": false,
+        "paliers": [
+          {
+            "annees": 3,
+            "taux": 3
+          },
+          {
+            "annees": 6,
+            "taux": 6
+          },
+          {
+            "annees": 9,
+            "taux": 9
+          },
+          {
+            "annees": 12,
+            "taux": 12
+          },
+          {
+            "annees": 15,
+            "taux": 15
+          },
+          {
+            "annees": 18,
+            "taux": 18
+          }
+        ],
+        "formule": "Pourcentage du salaire minimum de l'emploi, au prorata des heures effectives (majorations d'heures supplémentaires comprises), versé à chaque paie, ligne distincte."
+      },
+      "notes": [
+        "Groupes 1 à 5 ; groupe 6 seulement par clause de sauvegarde pour les bénéficiaires au 1er janvier 2019."
+      ]
+    },
+    {
+      "id": "primes",
+      "theme": "primes",
+      "effet": {
+        "debut": "2021-07-14",
+        "condition": "Convention mise à jour par l'accord du 11 avril 2019, étendue par arrêté du 2 avril 2021 (JO du 13 juillet 2021)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-21",
+      "source": [
+        {
+          "texte": "KALITEXT000039116990",
+          "titre_texte": "Convention collective nationale de l'industrie pharmaceutique du 6 avril 1956, mise à jour par accord du 11 avril 2019",
+          "article": "KALIARTI000039117068",
+          "num": "24.7",
+          "extension": "2021-07-13"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "panier",
+            "libelle": "Indemnité de panier de nuit (poste encadrant minuit) : 1,5 × le minimum garanti",
+            "montant": 6.38,
+            "periodicite": "par_jour"
+          }
+        ]
+      },
+      "notes": [
+        "1,5 × 4,25 € = 6,38 € au 1er décembre 2026."
+      ]
+    },
+    {
+      "id": "essai",
+      "theme": "periode_essai",
+      "effet": {
+        "debut": "2021-07-14",
+        "condition": "Convention mise à jour par l'accord du 11 avril 2019, étendue par arrêté du 2 avril 2021 (JO du 13 juillet 2021)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-21",
+      "source": [
+        {
+          "texte": "KALITEXT000039116990",
+          "titre_texte": "Convention collective nationale de l'industrie pharmaceutique du 6 avril 1956, mise à jour par accord du 11 avril 2019",
+          "article": "KALIARTI000039117098",
+          "num": "31",
+          "extension": "2021-07-13"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "categories": [
+              "employe"
+            ],
+            "niveaux": [
+              "1A",
+              "1B",
+              "1C",
+              "2A",
+              "2B",
+              "2C",
+              "3A",
+              "3B",
+              "3C"
+            ],
+            "duree": 2,
+            "unite": "mois",
+            "renouvellement": 0,
+            "condition": "Groupes 1 à 3"
+          },
+          {
+            "categories": [
+              "agent_maitrise"
+            ],
+            "niveaux": [
+              "4A",
+              "4B",
+              "4C",
+              "5A",
+              "5B",
+              "5C"
+            ],
+            "duree": 3,
+            "unite": "mois",
+            "renouvellement": 0,
+            "condition": "Groupes 4 et 5"
+          },
+          {
+            "categories": [
+              "cadre"
+            ],
+            "niveaux": [
+              "6A",
+              "6B",
+              "6C",
+              "7A",
+              "7B",
+              "8A",
+              "8B",
+              "9A",
+              "9B",
+              "10",
+              "11"
+            ],
+            "duree": 4,
+            "unite": "mois",
+            "renouvellement": 0,
+            "condition": "Groupes 6 et suivants"
+          }
+        ]
+      },
+      "notes": [
+        "Période d'essai non renouvelable ; durée des CDD sur le même emploi déduite en cas d'embauche en CDI dans le mois."
+      ]
+    },
+    {
+      "id": "preavis",
+      "theme": "preavis",
+      "effet": {
+        "debut": "2021-07-14",
+        "condition": "Convention mise à jour par l'accord du 11 avril 2019, étendue par arrêté du 2 avril 2021 (JO du 13 juillet 2021)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-21",
+      "source": [
+        {
+          "texte": "KALITEXT000039116990",
+          "titre_texte": "Convention collective nationale de l'industrie pharmaceutique du 6 avril 1956, mise à jour par accord du 11 avril 2019",
+          "article": "KALIARTI000039117109",
+          "num": "35.2",
+          "extension": "2021-07-13"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "motif": "tous",
+            "categories": [
+              "employe"
+            ],
+            "duree": 2,
+            "unite": "mois",
+            "condition": "Groupes 1 à 3"
+          },
+          {
+            "motif": "tous",
+            "categories": [
+              "agent_maitrise"
+            ],
+            "duree": 3,
+            "unite": "mois",
+            "condition": "Groupes 4 et 5, contrats conclus depuis le 1er juillet 2009 (groupe 4 avant cette date : 2 mois)"
+          },
+          {
+            "motif": "tous",
+            "categories": [
+              "cadre"
+            ],
+            "duree": 4,
+            "unite": "mois",
+            "condition": "Groupes 6 et suivants, contrats conclus depuis le 1er juillet 2009 (avant : 3 mois)"
+          }
+        ]
+      },
+      "notes": [
+        "Recherche d'emploi : 2 heures payées par jour (licenciement ou démission ouvrant droit au chômage), cumulables en fin de préavis."
+      ]
+    },
+    {
+      "id": "maladie",
+      "theme": "maladie",
+      "effet": {
+        "debut": "2021-07-14",
+        "condition": "Convention mise à jour par l'accord du 11 avril 2019, étendue par arrêté du 2 avril 2021 (JO du 13 juillet 2021)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-21",
+      "source": [
+        {
+          "texte": "KALITEXT000039116990",
+          "titre_texte": "Convention collective nationale de l'industrie pharmaceutique du 6 avril 1956, mise à jour par accord du 11 avril 2019",
+          "article": "KALIARTI000039117092",
+          "num": "28.3",
+          "extension": "2021-07-13"
+        }
+      ],
+      "parametres": {
+        "origine": "non_professionnelle",
+        "carence_jours": 0,
+        "anciennete_min_mois": 12,
+        "deduction_ij": "brutes",
+        "assiette": "net",
+        "plafond_net": true,
+        "base": "Salaire net mensuel",
+        "paliers": [
+          {
+            "anciennete_min_annees": 1,
+            "periodes": [
+              {
+                "jours": 90,
+                "taux": 100
+              }
+            ]
+          }
+        ]
+      },
+      "notes": [
+        "90 jours calendaires au plus par année civile (consécutifs ou non) ; réouverture au 1er janvier, ou après 2 mois de reprise si les droits sont épuisés.",
+        "Prévoyance de branche au-delà."
+      ]
+    },
+    {
+      "id": "maladie.at",
+      "theme": "maladie",
+      "effet": {
+        "debut": "2021-07-14",
+        "condition": "Convention mise à jour par l'accord du 11 avril 2019, étendue par arrêté du 2 avril 2021 (JO du 13 juillet 2021)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-21",
+      "source": [
+        {
+          "texte": "KALITEXT000039116990",
+          "titre_texte": "Convention collective nationale de l'industrie pharmaceutique du 6 avril 1956, mise à jour par accord du 11 avril 2019",
+          "article": "KALIARTI000039117092",
+          "num": "28.3",
+          "extension": "2021-07-13"
+        }
+      ],
+      "parametres": {
+        "origine": "professionnelle",
+        "carence_jours": 0,
+        "anciennete_min_mois": 12,
+        "deduction_ij": "brutes",
+        "assiette": "net",
+        "plafond_net": true,
+        "base": "Salaire net mensuel",
+        "paliers": [
+          {
+            "anciennete_min_annees": 1,
+            "periodes": [
+              {
+                "jours": 90,
+                "taux": 100
+              }
+            ]
+          }
+        ]
+      },
+      "notes": [
+        "AT/MP : 90 jours par arrêt, sans la limite annuelle."
+      ]
+    },
+    {
+      "id": "majorations",
+      "theme": "majorations",
+      "effet": {
+        "debut": "2021-07-14",
+        "condition": "Convention mise à jour par l'accord du 11 avril 2019, étendue par arrêté du 2 avril 2021 (JO du 13 juillet 2021)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-21",
+      "source": [
+        {
+          "texte": "KALITEXT000039116990",
+          "titre_texte": "Convention collective nationale de l'industrie pharmaceutique du 6 avril 1956, mise à jour par accord du 11 avril 2019",
+          "article": "KALIARTI000039117068",
+          "num": "24.7",
+          "extension": "2021-07-13"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "heures_supplementaires",
+            "libelle": "8 premières heures supplémentaires",
+            "taux": 25,
+            "unite": "pourcent"
+          },
+          {
+            "type": "heures_supplementaires",
+            "libelle": "Heures supplémentaires suivantes",
+            "taux": 50,
+            "unite": "pourcent"
+          },
+          {
+            "type": "nuit",
+            "libelle": "Heures de nuit 21 h-6 h (salarié non travailleur de nuit), au moins",
+            "de_heure": 21,
+            "a_heure": 6,
+            "taux": 25,
+            "unite": "pourcent"
+          },
+          {
+            "type": "dimanche",
+            "libelle": "Heures du dimanche hors horaire habituel, au moins",
+            "taux": 25,
+            "unite": "pourcent"
+          },
+          {
+            "type": "jour_ferie",
+            "libelle": "Heures d'un jour férié (sauf 1er mai), au moins",
+            "taux": 25,
+            "unite": "pourcent"
+          },
+          {
+            "type": "jour_ferie",
+            "libelle": "Travail le 1er mai",
+            "taux": 100,
+            "unite": "pourcent"
+          }
+        ]
+      },
+      "notes": [
+        "Nuit, dimanche et férié s'ajoutent aux heures supplémentaires ; dimanche et férié ne se cumulent pas avec la nuit.",
+        "Poste de plus de 6 heures : 30 minutes de pause payée."
+      ]
+    },
+    {
+      "id": "feries",
+      "theme": "feries",
+      "effet": {
+        "debut": "2021-07-14",
+        "condition": "Convention mise à jour par l'accord du 11 avril 2019, étendue par arrêté du 2 avril 2021 (JO du 13 juillet 2021)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-21",
+      "source": [
+        {
+          "texte": "KALITEXT000039116990",
+          "titre_texte": "Convention collective nationale de l'industrie pharmaceutique du 6 avril 1956, mise à jour par accord du 11 avril 2019",
+          "article": "KALIARTI000039117068",
+          "num": "24.7",
+          "extension": "2021-07-13"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "maintien_salaire",
+            "libelle": "Jour férié chômé tombant un jour travaillé",
+            "valeur": "Payé comme travaillé"
+          },
+          {
+            "type": "travaille",
+            "libelle": "Jour férié travaillé",
+            "valeur": "Majoration d'au moins 25 % (100 % le 1er mai)"
+          }
+        ]
+      }
+    },
+    {
+      "id": "conges",
+      "theme": "conges",
+      "effet": {
+        "debut": "2021-07-14",
+        "condition": "Convention mise à jour par l'accord du 11 avril 2019, étendue par arrêté du 2 avril 2021 (JO du 13 juillet 2021)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-21",
+      "source": [
+        {
+          "texte": "KALITEXT000039116990",
+          "titre_texte": "Convention collective nationale de l'industrie pharmaceutique du 6 avril 1956, mise à jour par accord du 11 avril 2019",
+          "article": "KALIARTI000039117087",
+          "num": "26",
+          "extension": "2021-07-13"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "autre",
+            "libelle": "Congé supplémentaire par enfant à charge (dans la limite du congé maximal légal)",
+            "jours": 2
+          }
+        ]
+      }
+    },
+    {
+      "id": "absences",
+      "theme": "absences",
+      "effet": {
+        "debut": "2021-07-14",
+        "condition": "Convention mise à jour par l'accord du 11 avril 2019, étendue par arrêté du 2 avril 2021 (JO du 13 juillet 2021)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-21",
+      "source": [
+        {
+          "texte": "KALITEXT000039116990",
+          "titre_texte": "Convention collective nationale de l'industrie pharmaceutique du 6 avril 1956, mise à jour par accord du 11 avril 2019",
+          "article": "KALIARTI000039117090",
+          "num": "27",
+          "extension": "2021-07-13"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "evenement": "mariage_pacs",
+            "libelle": "Mariage ou PACS",
+            "jours": 5,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "mariage_enfant",
+            "libelle": "Mariage d'un enfant",
+            "jours": 1,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "deces_enfant",
+            "libelle": "Décès d'un enfant",
+            "jours": 5,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "deces_conjoint",
+            "libelle": "Décès du conjoint, du partenaire ou du concubin",
+            "jours": 5,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "deces_parent",
+            "libelle": "Décès du père ou de la mère",
+            "jours": 3,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "deces_beau_parent",
+            "libelle": "Décès du beau-père ou de la belle-mère",
+            "jours": 3,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "deces_frere_soeur",
+            "libelle": "Décès d'un frère ou d'une sœur",
+            "jours": 3,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "deces_grand_parent",
+            "libelle": "Décès d'un grand-parent",
+            "jours": 1,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "naissance",
+            "libelle": "Naissance ou adoption",
+            "jours": 3,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "handicap_enfant",
+            "libelle": "Annonce du handicap d'un enfant",
+            "jours": 2,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "demenagement",
+            "libelle": "Déménagement (par an)",
+            "jours": 1,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "enfant_malade",
+            "libelle": "Enfant malade de moins de 16 ans (1 jour par enfant, 3 par an, payés)",
+            "jours": 3,
+            "unite": "ouvrables"
+          }
+        ]
+      },
+      "notes": [
+        "Les minima légaux (L3142-4) sont plus favorables pour le décès d'un enfant (12 ou 14 jours) et l'annonce du handicap (5 jours)."
+      ]
+    },
+    {
+      "id": "indemnites.0176",
+      "theme": "indemnites",
+      "effet": {
+        "debut": "2026-11-24",
+        "debut_estime": true,
+        "condition": "Règle en vigueur à la date de l'outil de calcul d'indemnités V4.10 (novembre 2026) ; date d'effet du texte non relevée."
+      },
+      "statut": "brouillon",
+      "source": [
+        {
+          "texte": "KALITEXT000039116990",
+          "article": "KALIARTI000041494327",
+          "num": "36",
+          "titre_texte": "Texte de base : Convention collective nationale de l'industrie pharmaceutique du 6 avril 1956 mise à jour par accord du 11 avril 2019 - Etendue par arrêté du 2 avril 2021 JORF 13 juillet 2021"
+        },
+        {
+          "texte": "KALITEXT000039116990",
+          "article": "KALIARTI000039117114",
+          "num": "38",
+          "titre_texte": "Texte de base : Convention collective nationale de l'industrie pharmaceutique du 6 avril 1956 mise à jour par accord du 11 avril 2019 - Etendue par arrêté du 2 avril 2021 JORF 13 juillet 2021"
+        },
+        {
+          "texte": "KALITEXT000039116990",
+          "article": "KALIARTI000039117113",
+          "num": "37",
+          "titre_texte": "Texte de base : Convention collective nationale de l'industrie pharmaceutique du 6 avril 1956 mise à jour par accord du 11 avril 2019 - Etendue par arrêté du 2 avril 2021 JORF 13 juillet 2021"
+        }
+      ],
+      "parametres": {
+        "salaire_reference": "max_12_3",
+        "lignes": [
+          {
+            "motifs": [
+              "licenciement",
+              "inaptitude_non_pro",
+              "rupture_conventionnelle"
+            ],
+            "formule": "Industrie pharmaceutique (art. 36) : 0,38 mois par année (taux de la tranche 10 ans) × 10 = 3,8 mois",
+            "anciennete_min_mois": 8,
+            "comparaison_legal": "plus_favorable",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0.3,
+                "legal": 0.25,
+                "mois_58": 2.3
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0.6,
+                "legal": 0.5,
+                "mois_58": 2.6
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 1.7,
+                "legal": 1.25,
+                "mois_58": 3.7
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 2.72,
+                "legal": 2.0,
+                "mois_58": 4.72
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 3.8,
+                "legal": 2.5,
+                "mois_58": 5.8
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 7.3,
+                "legal": 4.1667,
+                "mois_58": 8.3
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 10,
+                "legal": 5.8333,
+                "mois_58": 11
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 13,
+                "legal": 7.5,
+                "mois_58": 14
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 15.7,
+                "legal": 9.1667,
+                "mois_58": 16.7
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 21,
+                "legal": 12.5,
+                "mois_58": 22
+              }
+            ]
+          },
+          {
+            "motifs": [
+              "inaptitude_pro"
+            ],
+            "formule": "Industrie pharmaceutique (art. 36) : 0,38 mois par année (taux de la tranche 10 ans) × 10 = 3,8 mois",
+            "anciennete_min_mois": 8,
+            "comparaison_legal": "moins_favorable",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0.3,
+                "legal": 0.5,
+                "mois_58": 2.3
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0.6,
+                "legal": 1.0,
+                "mois_58": 2.6
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 1.7,
+                "legal": 2.5,
+                "mois_58": 3.7
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 2.72,
+                "legal": 4.0,
+                "mois_58": 4.72
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 3.8,
+                "legal": 5.0,
+                "mois_58": 5.8
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 7.3,
+                "legal": 8.3333,
+                "mois_58": 8.3
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 10,
+                "legal": 11.6667,
+                "mois_58": 11
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 13,
+                "legal": 15.0,
+                "mois_58": 14
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 15.7,
+                "legal": 18.3333,
+                "mois_58": 16.7
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 21,
+                "legal": 25.0,
+                "mois_58": 22
+              }
+            ]
+          },
+          {
+            "motifs": [
+              "mise_retraite"
+            ],
+            "formule": "Industrie pharmaceutique mise à la retraite (art. 38) : 3/10 de mois par année × 10 = 3 mois (plafond non étendu)",
+            "anciennete_min_mois": 8,
+            "comparaison_legal": "variable",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0.25,
+                "legal": 0.25
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0.5,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 1.5,
+                "legal": 1.25
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 2.4,
+                "legal": 2.0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 3,
+                "legal": 2.5
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 4.5,
+                "legal": 4.1667
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 6,
+                "legal": 5.8333
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 7.5,
+                "legal": 7.5
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 9,
+                "legal": 9.1667
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 12,
+                "legal": 12.5
+              }
+            ]
+          },
+          {
+            "motifs": [
+              "depart_retraite"
+            ],
+            "formule": "Industrie pharmaceutique départ (art. 37) : 3/10 de mois par année × 10 = 3 mois",
+            "anciennete_min_mois": 36,
+            "comparaison_legal": "plus_favorable",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 1.5,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 2.4,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 3,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 4.5,
+                "legal": 1
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 6,
+                "legal": 1.5
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 7.5,
+                "legal": 1.5
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 9,
+                "legal": 2
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 9,
+                "legal": 2
+              }
+            ]
+          }
+        ],
+        "majoration_age": true,
+        "notes": [
+          "Relu sur Légifrance (art. 36 à 38). Licenciement (art. 36) : 8 mois ; un taux unique, fixé selon l'ancienneté totale, s'applique à toutes les années : 0,30 mois (moins de 5 ans), 0,34 (5 à 10), 0,38 (10 à 15), 0,42 (15 à 20), 0,45 (20 à 25), 0,48 (25 à 30), 0,49 (30 à 35), 0,50 (35 ans et plus) ; plafond 20 mois hors majorations ; + 1 mois au-delà de 45 ans ou à 15 ans d'ancienneté, + 1 mois de plus au-delà de 50 ans ; salaire le plus favorable des 12 ou 3 derniers mois. Le barème transitoire b) a expiré.",
+          "Départ volontaire (art. 37) : 3 ans ; 3/10 de mois par année, plafond 9 mois. Mise à la retraite (art. 38) : 3 ans ; 3/10 de mois par année (le plafond n'est pas étendu), au moins l'indemnité légale.",
+          "Inaptitude d'origine professionnelle : l'indemnité conventionnelle est doublée (lecture de l'outil de calcul d'indemnités)."
+        ]
+      },
+      "notes": [
+        "Reprise automatique de l'outil de calcul d'indemnités V4.10 (moteur contrôlé contre le simulateur du Code du travail numérique). Barème en mois de salaire de référence, calculé pour un salarié de 45 ans (et 58 ans si l'âge change le montant)."
+      ]
+    },
+    {
+      "id": "taux.prevoyance.2026",
+      "theme": "taux",
+      "effet": {
+        "debut": "2026-01-01",
+        "fin": null,
+        "condition": "Avenant du 8 juillet 2025 à l'accord du 9 juillet 2015, art. 1er : taux d'appel 2026"
+      },
+      "statut": "brouillon",
+      "source": [
+        {
+          "texte": "KALITEXT000053401642",
+          "article": "KALIARTI000053401646",
+          "num": "1er",
+          "titre_texte": "Avenant du 8 juillet 2025 à l'accord du 9 juillet 2015 relatif au régime de prévoyance des salariés",
+          "extension": "2025-12-26"
+        }
+      ],
+      "parametres": {
+        "type": "prevoyance",
+        "lignes": [
+          {
+            "libelle": "Décès",
+            "assiette": "Tranche A",
+            "taux": 0.76,
+            "taux_employeur": 0.76,
+            "taux_salarie": 0,
+            "unite": "pourcent"
+          },
+          {
+            "libelle": "Incapacité-invalidité",
+            "assiette": "Tranche A",
+            "taux": 0.61,
+            "taux_employeur": 0.062,
+            "taux_salarie": 0.548,
+            "unite": "pourcent"
+          },
+          {
+            "libelle": "Décès-incapacité-invalidité",
+            "assiette": "Tranches B et C",
+            "taux": 1.37,
+            "taux_employeur": 0.822,
+            "taux_salarie": 0.548,
+            "unite": "pourcent"
+          }
+        ]
+      },
+      "notes": [
+        "Taux appelés à 91,33 % du taux contractuel pour 2026 ; avenant du 7 juillet 2026 (2027, mêmes taux) non étendu."
+      ]
+    },
+    {
+      "id": "taux.sante.2026",
+      "theme": "taux",
+      "effet": {
+        "debut": "2026-01-01",
+        "fin": null,
+        "condition": "Avenant du 8 juillet 2025 à l'accord du 9 juillet 2015, art. 1er : taux d'appel 2026 maladie-chirurgie-maternité"
+      },
+      "statut": "brouillon",
+      "source": [
+        {
+          "texte": "KALITEXT000053401642",
+          "article": "KALIARTI000053401646",
+          "num": "1er",
+          "titre_texte": "Avenant du 8 juillet 2025 à l'accord du 9 juillet 2015 relatif au régime de prévoyance des salariés",
+          "extension": "2025-12-26"
+        }
+      ],
+      "parametres": {
+        "type": "sante",
+        "lignes": [
+          {
+            "libelle": "Maladie-chirurgie-maternité (part fixe)",
+            "assiette": "PASS",
+            "taux": 1.21,
+            "unite": "pourcent"
+          },
+          {
+            "libelle": "Maladie-chirurgie-maternité (part proportionnelle)",
+            "assiette": "Base des cotisations",
+            "taux": 1.02,
+            "unite": "pourcent"
+          }
+        ]
+      },
+      "notes": [
+        "Répartition employeur/salarié non relevée ; régime local Alsace-Moselle et régime supplémentaire (art. 25) non repris."
+      ]
+    }
+  ],
+  "sans_disposition": {}
+}
