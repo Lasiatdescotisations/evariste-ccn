@@ -34,11 +34,16 @@ ver = None
 if git("rev-list", "--count", "HEAD"):
     h, d = (git("log", "-1", "--format=%h %cs") + " ").split(" ")[:2]
     ver = {"num": "1." + git("rev-list", "--count", "HEAD"), "commit": h, "date": d}
+notes = json.load(open(os.path.join(R, "reference", "notes.json"), encoding="utf-8"))
+for n in notes["notes"]:  # version publiée en fin de journée = nombre de commits à cette date
+    nb = git("rev-list", "--count", "--before=" + n["date"] + "T23:59:59+0100", "HEAD")
+    if nb and nb != "0": n["version"] = "1." + nb
 blob = json.dumps(data, ensure_ascii=False).replace("</", "<\\/")
 lire = lambda *p: json.dumps(json.load(open(os.path.join(R, *p), encoding="utf-8")), ensure_ascii=False)
 html = (open(os.path.join(R, "outils", "consultation.tpl.html"), encoding="utf-8").read()
         .replace("/*DATA*/[]", blob).replace("/*CT*/null", lire("reference", "code-travail.json"))
         .replace("/*SMIC*/null", lire("reference", "smic.json")).replace("/*SITE*/null", json.dumps(site, ensure_ascii=False)).replace("/*VER*/null", json.dumps(ver))
+        .replace("/*NOTES*/null", json.dumps(notes, ensure_ascii=False).replace("</", "<\\/"))
         .replace("/*PIC*/null", lire("reference", "pictogrammes.json")))
 if site:
     html = re.sub(r"<title>.*?</title>", "<title>Évariste CCN · La convention collective exécutable &amp; libre</title>", html, count=1)

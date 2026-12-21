@@ -119,6 +119,29 @@ def valider(chemin, validateur, kali):
     return erreurs, alertes
 
 
+def valider_notes():
+    """Notes de mise à jour : dates en ordre décroissant, types connus, conventions présentes dans ccn/."""
+    with open(os.path.join(RACINE, "reference", "notes.json"), encoding="utf-8") as f:
+        notes = json.load(f)["notes"]
+    erreurs = []
+    dates = [n["date"] for n in notes]
+    for d in dates:
+        try:
+            datetime.date.fromisoformat(d)
+        except ValueError:
+            erreurs.append(f"date invalide : {d}")
+    if dates != sorted(set(dates), reverse=True):
+        erreurs.append("une seule entrée par date, la plus récente en premier")
+    for n in notes:
+        for p in n["points"]:
+            if p["type"] not in ("conventions", "regles", "travail", "page", "corrections"):
+                erreurs.append(f"{n['date']} : type inconnu « {p['type']} »")
+            for i in p.get("idcc", []):
+                if not os.path.exists(os.path.join(RACINE, "ccn", i + ".json")):
+                    erreurs.append(f"{n['date']} : convention {i} absente de ccn/")
+    return erreurs
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--kali")
@@ -137,6 +160,12 @@ def main():
             print("  erreur :", e)
         for a in alertes:
             print("  alerte :", a)
+    if not args.fichiers:
+        erreurs = valider_notes()
+        total += len(erreurs)
+        print("notes.json :", "KO" if erreurs else "ok")
+        for e in erreurs:
+            print("  erreur :", e)
     sys.exit(1 if total else 0)
 
 
