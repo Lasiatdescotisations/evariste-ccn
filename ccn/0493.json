@@ -1157,7 +1157,20 @@
             "assiette": "Minimum conventionnel de la position du salarié (position 1B jusqu'à 1B) en vigueur au versement",
             "periodicite": "annuelle",
             "anciennete_min_mois": 12,
-            "incluse_dans_minimum": false
+            "incluse_dans_minimum": false,
+            "formules": [
+              {
+                "nom": "Gratification",
+                "calcul": "minimum",
+                "variables": [
+                  {
+                    "id": "minimum",
+                    "libelle": "Minimum conventionnel mensuel de la position au versement",
+                    "unite": "€"
+                  }
+                ]
+              }
+            ]
           }
         ]
       },

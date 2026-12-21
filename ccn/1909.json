@@ -537,7 +537,20 @@
             "taux": 17.5,
             "assiette": "Rémunération de base brute mensuelle moyenne des 12 derniers mois",
             "periodicite": "annuelle",
-            "anciennete_min_mois": 6
+            "anciennete_min_mois": 6,
+            "formules": [
+              {
+                "nom": "Gratification",
+                "calcul": "moyenne * 17.5%",
+                "variables": [
+                  {
+                    "id": "moyenne",
+                    "libelle": "Rémunération de base brute mensuelle moyenne des 12 derniers mois",
+                    "unite": "€"
+                  }
+                ]
+              }
+            ]
           }
         ]
       },

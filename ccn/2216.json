@@ -1145,7 +1145,33 @@
             "assiette": "salaire mensuel de base de novembre",
             "periodicite": "annuelle",
             "anciennete_min_mois": 12,
-            "incluse_dans_minimum": true
+            "incluse_dans_minimum": true,
+            "formules": [
+              {
+                "nom": "Prime annuelle",
+                "cas": "Absences dans la limite prévue",
+                "calcul": "novembre",
+                "variables": [
+                  {
+                    "id": "novembre",
+                    "libelle": "Salaire mensuel de base de novembre",
+                    "unite": "€"
+                  }
+                ]
+              },
+              {
+                "nom": "Prime annuelle",
+                "cas": "Absences au-delà de la limite",
+                "calcul": "base_12_mois / 12",
+                "variables": [
+                  {
+                    "id": "base_12_mois",
+                    "libelle": "Salaire de base des 12 derniers mois",
+                    "unite": "€"
+                  }
+                ]
+              }
+            ]
           }
         ]
       },

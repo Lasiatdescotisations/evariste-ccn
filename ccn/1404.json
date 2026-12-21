@@ -651,7 +651,20 @@
             "type": "panier",
             "libelle": "Indemnité de panier de nuit (plus de 2 h entre 21 h et 6 h)",
             "assiette": "1,5 × salaire horaire du premier coefficient (A10)",
-            "periodicite": "par_jour"
+            "periodicite": "par_jour",
+            "formules": [
+              {
+                "nom": "Panier de nuit",
+                "calcul": "1.5 * horaire_a10",
+                "variables": [
+                  {
+                    "id": "horaire_a10",
+                    "libelle": "Salaire horaire du coefficient A10",
+                    "unite": "€"
+                  }
+                ]
+              }
+            ]
           }
         ]
       },

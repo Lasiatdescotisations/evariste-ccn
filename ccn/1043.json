@@ -904,7 +904,21 @@
             "libelle": "Prime unique d'obtention par VAE du CQP de la branche ou du CAP de gardien d'immeuble (en 2026), égale au SMIC mensuel 35 h",
             "assiette": "SMIC mensuel en vigueur (35 heures)",
             "periodicite": "ponctuelle",
-            "versement": "Avec le salaire du mois suivant l'obtention"
+            "versement": "Avec le salaire du mois suivant l'obtention",
+            "formules": [
+              {
+                "nom": "Prime",
+                "calcul": "smic",
+                "variables": [
+                  {
+                    "id": "smic",
+                    "libelle": "SMIC mensuel brut (35 h)",
+                    "unite": "€",
+                    "ref": "smic_mensuel"
+                  }
+                ]
+              }
+            ]
           }
         ]
       },

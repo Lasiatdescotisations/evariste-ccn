@@ -355,19 +355,85 @@
             "libelle": "ECR diplôme (niveau 3 : 11 points ; 4 : 12 ; 5 : 14 ; 6 : 15 ; 7-8 : 17)",
             "montant": 63.47,
             "periodicite": "mensuelle",
-            "assiette": "Points × 5,77 €, au prorata du temps de travail (montant indiqué : niveau 3)"
+            "assiette": "Points × 5,77 €, au prorata du temps de travail (montant indiqué : niveau 3)",
+            "formules": [
+              {
+                "nom": "ECR mensuel",
+                "calcul": "points * point * horaire / 35",
+                "variables": [
+                  {
+                    "id": "points",
+                    "libelle": "Points (niveau 3 : 11 ; 4 : 12 ; 5 : 14 ; 6 : 15 ; 7-8 : 17)",
+                    "unite": "points",
+                    "defaut": 11
+                  },
+                  {
+                    "id": "point",
+                    "libelle": "Valeur du point",
+                    "unite": "€",
+                    "defaut": 5.77
+                  },
+                  {
+                    "id": "horaire",
+                    "libelle": "Durée hebdomadaire du contrat",
+                    "unite": "h",
+                    "defaut": 35
+                  }
+                ]
+              }
+            ]
           },
           {
             "type": "autre",
             "libelle": "ECR astreinte : 8 points par 24 h (10 points dimanche, férié, nuit ou fractionnée ; 12 points fractionnée dimanche/férié/nuit)",
             "montant": 46.16,
-            "periodicite": "par_evenement"
+            "periodicite": "par_evenement",
+            "formules": [
+              {
+                "nom": "ECR astreinte",
+                "calcul": "points * point",
+                "variables": [
+                  {
+                    "id": "points",
+                    "libelle": "Points par 24 h (8 ; 10 dimanche, férié, nuit ou fractionnée ; 12 cumulé)",
+                    "unite": "points",
+                    "defaut": 8
+                  },
+                  {
+                    "id": "point",
+                    "libelle": "Valeur du point",
+                    "unite": "€",
+                    "defaut": 5.77
+                  }
+                ]
+              }
+            ]
           },
           {
             "type": "autre",
             "libelle": "ECR tutorat : 7 points (+2 pour un 2e tutoré) ; maître d'apprentissage : 11 points (+2)",
             "montant": 40.39,
-            "periodicite": "mensuelle"
+            "periodicite": "mensuelle",
+            "formules": [
+              {
+                "nom": "ECR mensuel",
+                "calcul": "points * point",
+                "variables": [
+                  {
+                    "id": "points",
+                    "libelle": "Points (tutorat 7, maître d'apprentissage 11 ; +2 pour un 2e)",
+                    "unite": "points",
+                    "defaut": 7
+                  },
+                  {
+                    "id": "point",
+                    "libelle": "Valeur du point",
+                    "unite": "€",
+                    "defaut": 5.77
+                  }
+                ]
+              }
+            ]
           }
         ]
       },

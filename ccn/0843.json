@@ -728,7 +728,20 @@
             "assiette": "Salaire brut payé du 1er janvier au 31 décembre (ou jusqu'au départ dans les cas prévus)",
             "periodicite": "annuelle",
             "versement": "Due aux salariés présents au 31 décembre, payée au plus tard le 15 janvier",
-            "anciennete_min_mois": 12
+            "anciennete_min_mois": 12,
+            "formules": [
+              {
+                "nom": "Prime de fin d'année",
+                "calcul": "brut_annuel * 4.75%",
+                "variables": [
+                  {
+                    "id": "brut_annuel",
+                    "libelle": "Salaire brut payé du 1er janvier au 31 décembre",
+                    "unite": "€"
+                  }
+                ]
+              }
+            ]
           }
         ]
       },
@@ -772,7 +785,20 @@
             "assiette": "Salaire brut payé du 1er janvier au 31 décembre (ou jusqu'au départ dans les cas prévus)",
             "periodicite": "annuelle",
             "versement": "Due aux salariés présents au 31 décembre, payée au plus tard le 15 janvier",
-            "anciennete_min_mois": 12
+            "anciennete_min_mois": 12,
+            "formules": [
+              {
+                "nom": "Prime de fin d'année",
+                "calcul": "brut_annuel * 5%",
+                "variables": [
+                  {
+                    "id": "brut_annuel",
+                    "libelle": "Salaire brut payé du 1er janvier au 31 décembre",
+                    "unite": "€"
+                  }
+                ]
+              }
+            ]
           }
         ]
       },

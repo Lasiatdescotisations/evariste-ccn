@@ -514,7 +514,20 @@
             "taux": 30,
             "assiette": "Indemnité de congés payés des 24 jours ouvrables légaux",
             "periodicite": "annuelle",
-            "versement": "Avec l'indemnité de congés, par la caisse"
+            "versement": "Avec l'indemnité de congés, par la caisse",
+            "formules": [
+              {
+                "nom": "Prime de vacances",
+                "calcul": "icp * 30%",
+                "variables": [
+                  {
+                    "id": "icp",
+                    "libelle": "Indemnité de congés payés des 24 jours ouvrables",
+                    "unite": "€"
+                  }
+                ]
+              }
+            ]
           }
         ]
       },

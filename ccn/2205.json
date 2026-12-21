@@ -606,7 +606,39 @@
             "assiette": "Salaire habituel de décembre (hors gratifications exceptionnelles et heures supplémentaires occasionnelles) ; 1/12 de la rémunération annuelle fixe et variable si le salaire comprend une part variable",
             "periodicite": "annuelle",
             "versement": "Au plus tard le 20 décembre",
-            "incluse_dans_minimum": false
+            "incluse_dans_minimum": false,
+            "formules": [
+              {
+                "nom": "13e mois",
+                "cas": "Salaire fixe",
+                "calcul": "decembre * mois / 12",
+                "variables": [
+                  {
+                    "id": "decembre",
+                    "libelle": "Salaire habituel de décembre (hors gratifications exceptionnelles et heures supplémentaires occasionnelles)",
+                    "unite": "€"
+                  },
+                  {
+                    "id": "mois",
+                    "libelle": "Mois de présence avec salaire versé",
+                    "unite": "mois",
+                    "defaut": 12
+                  }
+                ]
+              },
+              {
+                "nom": "13e mois",
+                "cas": "Salaire avec une part variable",
+                "calcul": "annuel / 12",
+                "variables": [
+                  {
+                    "id": "annuel",
+                    "libelle": "Rémunération annuelle fixe et variable",
+                    "unite": "€"
+                  }
+                ]
+              }
+            ]
           }
         ]
       },
