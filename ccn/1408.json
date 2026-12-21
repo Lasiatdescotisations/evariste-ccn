@@ -1,0 +1,2420 @@
+{
+  "idcc": "1408",
+  "titre": "Convention collective nationale et accords de branche des entreprises de la distribution, logistique et services des énergies de proximité du 20 décembre 1985",
+  "titre_court": "Distribution des énergies de proximité",
+  "mots_cles": [
+    "fioul",
+    "fuel",
+    "gaz",
+    "GPL",
+    "combustibles",
+    "négoce de combustibles",
+    "énergies de proximité",
+    "station-service",
+    "logistique pétrolière",
+    "bois de chauffage"
+  ],
+  "kali": {
+    "cont": "KALICONT000005635427",
+    "piste": "2026-12-21"
+  },
+  "classifications": [
+    {
+      "id": "classif",
+      "libelle": "Coefficients 200 à 250 (ouvriers et employés), 300 à 320 (techniciens et agents de maîtrise), 400 à 460 (cadres)",
+      "niveaux": [
+        {
+          "id": "200",
+          "libelle": "Coefficient 200 (ouvrier(e)/employé(e))",
+          "categorie": "employe",
+          "alias_dsn": [
+            "^\\s*(coef(ficient)?)?\\s*200\\s*$"
+          ]
+        },
+        {
+          "id": "210",
+          "libelle": "Coefficient 210 (ouvrier(e)/employé(e))",
+          "categorie": "employe",
+          "alias_dsn": [
+            "^\\s*(coef(ficient)?)?\\s*210\\s*$"
+          ]
+        },
+        {
+          "id": "220",
+          "libelle": "Coefficient 220 (ouvrier(e)/employé(e))",
+          "categorie": "employe",
+          "alias_dsn": [
+            "^\\s*(coef(ficient)?)?\\s*220\\s*$"
+          ]
+        },
+        {
+          "id": "230",
+          "libelle": "Coefficient 230 (ouvrier(e)/employé(e))",
+          "categorie": "employe",
+          "alias_dsn": [
+            "^\\s*(coef(ficient)?)?\\s*230\\s*$"
+          ]
+        },
+        {
+          "id": "240",
+          "libelle": "Coefficient 240 (ouvrier(e)/employé(e))",
+          "categorie": "employe",
+          "alias_dsn": [
+            "^\\s*(coef(ficient)?)?\\s*240\\s*$"
+          ]
+        },
+        {
+          "id": "250",
+          "libelle": "Coefficient 250 (ouvrier(e)/employé(e))",
+          "categorie": "employe",
+          "alias_dsn": [
+            "^\\s*(coef(ficient)?)?\\s*250\\s*$"
+          ]
+        },
+        {
+          "id": "300",
+          "libelle": "Coefficient 300 (technicien(ne)/agent(e) de maîtrise)",
+          "categorie": "agent_maitrise",
+          "alias_dsn": [
+            "^\\s*(coef(ficient)?)?\\s*300\\s*$"
+          ]
+        },
+        {
+          "id": "310",
+          "libelle": "Coefficient 310 (technicien(ne)/agent(e) de maîtrise)",
+          "categorie": "agent_maitrise",
+          "alias_dsn": [
+            "^\\s*(coef(ficient)?)?\\s*310\\s*$"
+          ]
+        },
+        {
+          "id": "320",
+          "libelle": "Coefficient 320 (technicien(ne)/agent(e) de maîtrise)",
+          "categorie": "agent_maitrise",
+          "alias_dsn": [
+            "^\\s*(coef(ficient)?)?\\s*320\\s*$"
+          ]
+        },
+        {
+          "id": "400",
+          "libelle": "Coefficient 400 (cadre)",
+          "categorie": "cadre",
+          "alias_dsn": [
+            "^\\s*(coef(ficient)?)?\\s*400\\s*$"
+          ]
+        },
+        {
+          "id": "410",
+          "libelle": "Coefficient 410 (cadre)",
+          "categorie": "cadre",
+          "alias_dsn": [
+            "^\\s*(coef(ficient)?)?\\s*410\\s*$"
+          ]
+        },
+        {
+          "id": "420",
+          "libelle": "Coefficient 420 (cadre)",
+          "categorie": "cadre",
+          "alias_dsn": [
+            "^\\s*(coef(ficient)?)?\\s*420\\s*$"
+          ]
+        },
+        {
+          "id": "430",
+          "libelle": "Coefficient 430 (cadre)",
+          "categorie": "cadre",
+          "alias_dsn": [
+            "^\\s*(coef(ficient)?)?\\s*430\\s*$"
+          ]
+        },
+        {
+          "id": "440",
+          "libelle": "Coefficient 440 (cadre)",
+          "categorie": "cadre",
+          "alias_dsn": [
+            "^\\s*(coef(ficient)?)?\\s*440\\s*$"
+          ]
+        },
+        {
+          "id": "450",
+          "libelle": "Coefficient 450 (cadre)",
+          "categorie": "cadre",
+          "alias_dsn": [
+            "^\\s*(coef(ficient)?)?\\s*450\\s*$"
+          ]
+        },
+        {
+          "id": "460",
+          "libelle": "Coefficient 460 (cadre)",
+          "categorie": "cadre",
+          "alias_dsn": [
+            "^\\s*(coef(ficient)?)?\\s*460\\s*$"
+          ]
+        }
+      ]
+    }
+  ],
+  "regles": [
+    {
+      "id": "minima.2026-05",
+      "theme": "minima",
+      "effet": {
+        "debut": "2026-05-01",
+        "condition": "Accord du 3 avril 2026 : 1er mai 2026 pour les entreprises adhérentes aux organisations signataires, toutes les entreprises à l'extension (arrêté du 6 novembre 2026, JO du 19 novembre 2026)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-21",
+      "source": [
+        {
+          "texte": "KALITEXT000054801796",
+          "titre_texte": "Accord du 3 avril 2026 relatif à la revalorisation des salaires minima conventionnels et à la création de certains avantages conventionnels supplémentaires au 1er mai 2026",
+          "article": "KALIARTI000054801817",
+          "num": "Annexe",
+          "extension": "2026-11-19"
+        },
+        {
+          "texte": "KALITEXT000054801796",
+          "titre_texte": "Accord du 3 avril 2026 relatif à la revalorisation des salaires minima conventionnels et à la création de certains avantages conventionnels supplémentaires au 1er mai 2026",
+          "article": "KALIARTI000054801802",
+          "num": "3",
+          "extension": "2026-11-19"
+        }
+      ],
+      "parametres": {
+        "unite": "mensuel",
+        "base_horaire_mensuelle": 151.67,
+        "valeurs": [
+          {
+            "niveau": "200",
+            "montant": 1870.64
+          },
+          {
+            "niveau": "210",
+            "montant": 1876.95
+          },
+          {
+            "niveau": "220",
+            "montant": 1886.48
+          },
+          {
+            "niveau": "230",
+            "montant": 1901.24
+          },
+          {
+            "niveau": "240",
+            "montant": 1930.53
+          },
+          {
+            "niveau": "250",
+            "montant": 2009.25
+          },
+          {
+            "niveau": "300",
+            "montant": 2166.67
+          },
+          {
+            "niveau": "310",
+            "montant": 2481.53
+          },
+          {
+            "niveau": "320",
+            "montant": 2796.37
+          },
+          {
+            "niveau": "400",
+            "montant": 2875.09
+          },
+          {
+            "niveau": "410",
+            "montant": 3189.94
+          },
+          {
+            "niveau": "420",
+            "montant": 3819.64
+          },
+          {
+            "niveau": "430",
+            "montant": 4449.34
+          },
+          {
+            "niveau": "440",
+            "montant": 5236.48
+          },
+          {
+            "niveau": "450",
+            "montant": 6181.03
+          },
+          {
+            "niveau": "460",
+            "montant": 7597.85
+          }
+        ]
+      },
+      "notes": [
+        "Salaires minima mensuels bruts (+ 1 % sur toute la grille). Cumul annuel = 12 × le minimum mensuel.",
+        "Coefficients 200 et 210 (1 870,64 € et 1 876,95 €) sous le SMIC mensuel (1 897,35 €), 220 aussi (1 886,48 €) : le SMIC s'applique.",
+        "Non-adhérents : grille applicable à partir de l'extension (JO du 19 novembre 2026)."
+      ]
+    },
+    {
+      "id": "rag",
+      "theme": "assiette_minima",
+      "effet": {
+        "debut": "1990-08-09",
+        "condition": "Convention du 20 décembre 1985 étendue par arrêté du 23 juillet 1990 (JO du 8 août 1990) ; article dans sa version étendue en vigueur."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-21",
+      "source": [
+        {
+          "texte": "KALITEXT000005643589",
+          "titre_texte": "Convention collective nationale et accords de branche des entreprises de la distribution, logistique et services des énergies de proximité du 20 décembre 1985",
+          "article": "KALIARTI000044468000",
+          "num": "3 (chapitre II)",
+          "extension": "2021-12-23"
+        },
+        {
+          "texte": "KALITEXT000005643589",
+          "titre_texte": "Convention collective nationale et accords de branche des entreprises de la distribution, logistique et services des énergies de proximité du 20 décembre 1985",
+          "article": "KALIARTI000005773377",
+          "num": "28 bis"
+        },
+        {
+          "texte": "KALITEXT000005643589",
+          "titre_texte": "Convention collective nationale et accords de branche des entreprises de la distribution, logistique et services des énergies de proximité du 20 décembre 1985",
+          "article": "KALIARTI000023122392",
+          "num": "5 (chapitre II)",
+          "extension": "2010-12-08"
+        }
+      ],
+      "parametres": {
+        "periode": "mixte",
+        "inclus": [
+          "Rémunération brute fixe",
+          "Élément variable lié aux objectifs (fonctions commerciales, comparaison annuelle)"
+        ],
+        "exclus": [
+          "Prime d'ancienneté (ligne à part, s'ajoute à la rémunération)",
+          "Majorations pour heures supplémentaires"
+        ],
+        "formule": "Rémunération mensuelle brute ≥ minimum du coefficient corrigé de l'horaire effectif ; fonctions commerciales avec variable : rémunération brute annuelle (fixe + variable) ≥ minimum annuel du coefficient."
+      }
+    },
+    {
+      "id": "anciennete",
+      "theme": "anciennete",
+      "effet": {
+        "debut": "2026-05-01",
+        "condition": "Accord du 3 avril 2026 : 1er mai 2026 pour les entreprises adhérentes aux organisations signataires, toutes les entreprises à l'extension (arrêté du 6 novembre 2026, JO du 19 novembre 2026)."
+      },
+      "champ": {
+        "categories": [
+          "employe",
+          "agent_maitrise"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-21",
+      "source": [
+        {
+          "texte": "KALITEXT000054801796",
+          "titre_texte": "Accord du 3 avril 2026 relatif à la revalorisation des salaires minima conventionnels et à la création de certains avantages conventionnels supplémentaires au 1er mai 2026",
+          "article": "KALIARTI000054801817",
+          "num": "Annexe",
+          "extension": "2026-11-19"
+        },
+        {
+          "texte": "KALITEXT000005643589",
+          "titre_texte": "Convention collective nationale et accords de branche des entreprises de la distribution, logistique et services des énergies de proximité du 20 décembre 1985",
+          "article": "KALIARTI000023122392",
+          "num": "5 (chapitre II)",
+          "extension": "2010-12-08"
+        },
+        {
+          "texte": "KALITEXT000005643589",
+          "titre_texte": "Convention collective nationale et accords de branche des entreprises de la distribution, logistique et services des énergies de proximité du 20 décembre 1985",
+          "article": "KALIARTI000023122395",
+          "num": "5 (chapitre IV)",
+          "extension": "2010-12-08"
+        }
+      ],
+      "parametres": {
+        "base": "minimum_conventionnel",
+        "annees_min": 3,
+        "incluse_dans_minimum": false,
+        "paliers": [
+          {
+            "annees": 3,
+            "taux": 3
+          },
+          {
+            "annees": 6,
+            "taux": 6
+          },
+          {
+            "annees": 9,
+            "taux": 9
+          },
+          {
+            "annees": 10,
+            "taux": 10
+          },
+          {
+            "annees": 11,
+            "taux": 11
+          },
+          {
+            "annees": 12,
+            "taux": 12
+          },
+          {
+            "annees": 13,
+            "taux": 13
+          },
+          {
+            "annees": 14,
+            "taux": 14
+          },
+          {
+            "annees": 15,
+            "taux": 15
+          }
+        ],
+        "formule": "Pourcentage du minimum du coefficient, ligne distincte du bulletin : 3 % à 3 ans, 6 % à 6 ans, 9 % à 9 ans, puis + 1 % par an jusqu'à 15 % à 15 ans."
+      },
+      "notes": [
+        "L'annexe de l'accord du 3 avril 2026 crée les paliers 10 % et 11 % (10 et 11 ans) absents de l'article 5 (qui saute de 9 % à 12 %).",
+        "Cadres : pas de prime d'ancienneté conventionnelle."
+      ]
+    },
+    {
+      "id": "essai",
+      "theme": "periode_essai",
+      "effet": {
+        "debut": "2018-12-06",
+        "condition": "Convention du 20 décembre 1985 étendue par arrêté du 23 juillet 1990 (JO du 8 août 1990) ; article dans sa version étendue en vigueur."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-21",
+      "source": [
+        {
+          "texte": "KALITEXT000005643589",
+          "titre_texte": "Convention collective nationale et accords de branche des entreprises de la distribution, logistique et services des énergies de proximité du 20 décembre 1985",
+          "article": "KALIARTI000037774933",
+          "num": "2 (chapitre II)",
+          "extension": "2018-12-05"
+        },
+        {
+          "texte": "KALITEXT000005643589",
+          "titre_texte": "Convention collective nationale et accords de branche des entreprises de la distribution, logistique et services des énergies de proximité du 20 décembre 1985",
+          "article": "KALIARTI000037774955",
+          "num": "2 (chapitre IV)",
+          "extension": "2018-12-05"
+        },
+        {
+          "texte": "KALITEXT000005643589",
+          "titre_texte": "Convention collective nationale et accords de branche des entreprises de la distribution, logistique et services des énergies de proximité du 20 décembre 1985",
+          "article": "KALIARTI000021810233",
+          "num": "2 (chapitre VI)",
+          "extension": "2010-04-30"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "categories": [
+              "employe"
+            ],
+            "duree": 2,
+            "unite": "mois",
+            "renouvellement": 1
+          },
+          {
+            "categories": [
+              "agent_maitrise"
+            ],
+            "duree": 3,
+            "unite": "mois",
+            "renouvellement": 1
+          },
+          {
+            "categories": [
+              "cadre"
+            ],
+            "duree": 4,
+            "unite": "mois",
+            "renouvellement": 2
+          }
+        ]
+      },
+      "notes": [
+        "Ouvriers et employés : CDI seulement. Renouvellement une fois, s'il est prévu au contrat.",
+        "Délai de prévenance de l'employeur : 24 h (moins de 8 jours), 48 h (8 jours à 1 mois), 2 semaines (après 1 mois), 1 mois après 3 mois (cadres) ; du salarié : 48 h (24 h avant 8 jours)."
+      ]
+    },
+    {
+      "id": "preavis",
+      "theme": "preavis",
+      "effet": {
+        "debut": "1990-08-09",
+        "condition": "Convention du 20 décembre 1985 étendue par arrêté du 23 juillet 1990 (JO du 8 août 1990) ; article dans sa version étendue en vigueur."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-21",
+      "source": [
+        {
+          "texte": "KALITEXT000005643589",
+          "titre_texte": "Convention collective nationale et accords de branche des entreprises de la distribution, logistique et services des énergies de proximité du 20 décembre 1985",
+          "article": "KALIARTI000054856950",
+          "num": "7 (chapitre II)"
+        },
+        {
+          "texte": "KALITEXT000005643589",
+          "titre_texte": "Convention collective nationale et accords de branche des entreprises de la distribution, logistique et services des énergies de proximité du 20 décembre 1985",
+          "article": "KALIARTI000054857161",
+          "num": "7 (chapitre IV)"
+        },
+        {
+          "texte": "KALITEXT000005643589",
+          "titre_texte": "Convention collective nationale et accords de branche des entreprises de la distribution, logistique et services des énergies de proximité du 20 décembre 1985",
+          "article": "KALIARTI000005773445",
+          "num": "6 (chapitre VI)"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "motif": "tous",
+            "categories": [
+              "employe"
+            ],
+            "duree": 15,
+            "unite": "jours",
+            "condition": "Moins de 6 mois d'ancienneté"
+          },
+          {
+            "motif": "tous",
+            "categories": [
+              "employe"
+            ],
+            "anciennete_min_annees": 0.5,
+            "duree": 1,
+            "unite": "mois"
+          },
+          {
+            "motif": "tous",
+            "categories": [
+              "employe"
+            ],
+            "anciennete_min_annees": 2,
+            "duree": 2,
+            "unite": "mois"
+          },
+          {
+            "motif": "tous",
+            "categories": [
+              "agent_maitrise"
+            ],
+            "duree": 1,
+            "unite": "mois",
+            "condition": "Moins de 2 ans d'ancienneté"
+          },
+          {
+            "motif": "tous",
+            "categories": [
+              "agent_maitrise"
+            ],
+            "anciennete_min_annees": 2,
+            "duree": 2,
+            "unite": "mois"
+          },
+          {
+            "motif": "tous",
+            "categories": [
+              "cadre"
+            ],
+            "duree": 3,
+            "unite": "mois"
+          }
+        ]
+      },
+      "notes": [
+        "Hors faute grave ou force majeure.",
+        "Recherche d'emploi (non-cadres) : 2 heures par jour, cumulables, payées sauf démission."
+      ]
+    },
+    {
+      "id": "maladie.employe",
+      "theme": "maladie",
+      "effet": {
+        "debut": "1990-08-09",
+        "condition": "Convention du 20 décembre 1985 étendue par arrêté du 23 juillet 1990 (JO du 8 août 1990) ; article dans sa version étendue en vigueur."
+      },
+      "champ": {
+        "categories": [
+          "employe"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-21",
+      "source": [
+        {
+          "texte": "KALITEXT000005643589",
+          "titre_texte": "Convention collective nationale et accords de branche des entreprises de la distribution, logistique et services des énergies de proximité du 20 décembre 1985",
+          "article": "KALIARTI000005773399",
+          "num": "6 (chapitre II)"
+        }
+      ],
+      "parametres": {
+        "origine": "non_professionnelle",
+        "carence_jours": 3,
+        "anciennete_min_mois": 12,
+        "deduction_ij": "nettes",
+        "assiette": "net",
+        "plafond_net": true,
+        "base": "Salaire net du mois en cours",
+        "periode_reference_mois": 12,
+        "paliers": [
+          {
+            "anciennete_min_annees": 1,
+            "periodes": [
+              {
+                "jours": 30,
+                "taux": 100
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 3,
+            "periodes": [
+              {
+                "jours": 30,
+                "taux": 100
+              },
+              {
+                "jours": 30,
+                "taux": 66
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 5,
+            "periodes": [
+              {
+                "jours": 60,
+                "taux": 100
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 8,
+            "periodes": [
+              {
+                "jours": 60,
+                "taux": 100
+              },
+              {
+                "jours": 20,
+                "taux": 66
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 10,
+            "periodes": [
+              {
+                "jours": 90,
+                "taux": 100
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 13,
+            "periodes": [
+              {
+                "jours": 90,
+                "taux": 100
+              },
+              {
+                "jours": 10,
+                "taux": 66
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 15,
+            "periodes": [
+              {
+                "jours": 120,
+                "taux": 100
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 23,
+            "periodes": [
+              {
+                "jours": 120,
+                "taux": 100
+              },
+              {
+                "jours": 20,
+                "taux": 66
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 28,
+            "periodes": [
+              {
+                "jours": 120,
+                "taux": 100
+              },
+              {
+                "jours": 40,
+                "taux": 66
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 33,
+            "periodes": [
+              {
+                "jours": 120,
+                "taux": 100
+              },
+              {
+                "jours": 60,
+                "taux": 66
+              }
+            ]
+          }
+        ]
+      },
+      "notes": [
+        "Ouvriers et employés : 100 % du salaire net, puis tranche supplémentaire à 66 %, selon l'ancienneté.",
+        "Indemnisation après le délai de carence de la sécurité sociale (3 jours) ; dès le 1er jour en cas d'accident du travail et pour un arrêt de plus de 30 jours consécutifs.",
+        "Durées totales sur 12 mois glissants ; la part de prévoyance financée par l'employeur est aussi déduite."
+      ]
+    },
+    {
+      "id": "maladie.employe.at",
+      "theme": "maladie",
+      "effet": {
+        "debut": "1990-08-09",
+        "condition": "Convention du 20 décembre 1985 étendue par arrêté du 23 juillet 1990 (JO du 8 août 1990) ; article dans sa version étendue en vigueur."
+      },
+      "champ": {
+        "categories": [
+          "employe"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-21",
+      "source": [
+        {
+          "texte": "KALITEXT000005643589",
+          "titre_texte": "Convention collective nationale et accords de branche des entreprises de la distribution, logistique et services des énergies de proximité du 20 décembre 1985",
+          "article": "KALIARTI000005773399",
+          "num": "6 (chapitre II)"
+        }
+      ],
+      "parametres": {
+        "origine": "professionnelle",
+        "carence_jours": 0,
+        "anciennete_min_mois": 12,
+        "deduction_ij": "nettes",
+        "assiette": "net",
+        "plafond_net": true,
+        "base": "Salaire net du mois en cours",
+        "periode_reference_mois": 12,
+        "paliers": [
+          {
+            "anciennete_min_annees": 1,
+            "periodes": [
+              {
+                "jours": 30,
+                "taux": 100
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 3,
+            "periodes": [
+              {
+                "jours": 30,
+                "taux": 100
+              },
+              {
+                "jours": 30,
+                "taux": 66
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 5,
+            "periodes": [
+              {
+                "jours": 60,
+                "taux": 100
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 8,
+            "periodes": [
+              {
+                "jours": 60,
+                "taux": 100
+              },
+              {
+                "jours": 20,
+                "taux": 66
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 10,
+            "periodes": [
+              {
+                "jours": 90,
+                "taux": 100
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 13,
+            "periodes": [
+              {
+                "jours": 90,
+                "taux": 100
+              },
+              {
+                "jours": 10,
+                "taux": 66
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 15,
+            "periodes": [
+              {
+                "jours": 120,
+                "taux": 100
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 23,
+            "periodes": [
+              {
+                "jours": 120,
+                "taux": 100
+              },
+              {
+                "jours": 20,
+                "taux": 66
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 28,
+            "periodes": [
+              {
+                "jours": 120,
+                "taux": 100
+              },
+              {
+                "jours": 40,
+                "taux": 66
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 33,
+            "periodes": [
+              {
+                "jours": 120,
+                "taux": 100
+              },
+              {
+                "jours": 60,
+                "taux": 66
+              }
+            ]
+          }
+        ]
+      },
+      "notes": [
+        "Ouvriers et employés : 100 % du salaire net, puis tranche supplémentaire à 66 %, selon l'ancienneté.",
+        "Accident du travail : indemnisation dès le 1er jour (la convention vise l'accident du travail ; maladie professionnelle assimilée par prudence).",
+        "Durées totales sur 12 mois glissants ; la part de prévoyance financée par l'employeur est aussi déduite."
+      ]
+    },
+    {
+      "id": "maladie.agent_maitrise",
+      "theme": "maladie",
+      "effet": {
+        "debut": "1990-08-09",
+        "condition": "Convention du 20 décembre 1985 étendue par arrêté du 23 juillet 1990 (JO du 8 août 1990) ; article dans sa version étendue en vigueur."
+      },
+      "champ": {
+        "categories": [
+          "agent_maitrise"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-21",
+      "source": [
+        {
+          "texte": "KALITEXT000005643589",
+          "titre_texte": "Convention collective nationale et accords de branche des entreprises de la distribution, logistique et services des énergies de proximité du 20 décembre 1985",
+          "article": "KALIARTI000005773422",
+          "num": "6 (chapitre IV)"
+        }
+      ],
+      "parametres": {
+        "origine": "non_professionnelle",
+        "carence_jours": 3,
+        "anciennete_min_mois": 12,
+        "deduction_ij": "nettes",
+        "assiette": "net",
+        "plafond_net": true,
+        "base": "Salaire net du mois en cours",
+        "periode_reference_mois": 12,
+        "paliers": [
+          {
+            "anciennete_min_annees": 1,
+            "periodes": [
+              {
+                "jours": 60,
+                "taux": 100
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 5,
+            "periodes": [
+              {
+                "jours": 60,
+                "taux": 100
+              },
+              {
+                "jours": 30,
+                "taux": 66
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 10,
+            "periodes": [
+              {
+                "jours": 120,
+                "taux": 100
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 15,
+            "periodes": [
+              {
+                "jours": 120,
+                "taux": 100
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 23,
+            "periodes": [
+              {
+                "jours": 120,
+                "taux": 100
+              },
+              {
+                "jours": 20,
+                "taux": 66
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 28,
+            "periodes": [
+              {
+                "jours": 120,
+                "taux": 100
+              },
+              {
+                "jours": 40,
+                "taux": 66
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 33,
+            "periodes": [
+              {
+                "jours": 120,
+                "taux": 100
+              },
+              {
+                "jours": 60,
+                "taux": 66
+              }
+            ]
+          }
+        ]
+      },
+      "notes": [
+        "Techniciens et agents de maîtrise : 100 % du salaire net, puis tranche supplémentaire à 66 %.",
+        "Indemnisation après le délai de carence de la sécurité sociale (3 jours) ; dès le 1er jour en cas d'accident du travail et pour un arrêt de plus de 30 jours consécutifs.",
+        "Durées totales sur 12 mois glissants ; la part de prévoyance financée par l'employeur est aussi déduite."
+      ]
+    },
+    {
+      "id": "maladie.agent_maitrise.at",
+      "theme": "maladie",
+      "effet": {
+        "debut": "1990-08-09",
+        "condition": "Convention du 20 décembre 1985 étendue par arrêté du 23 juillet 1990 (JO du 8 août 1990) ; article dans sa version étendue en vigueur."
+      },
+      "champ": {
+        "categories": [
+          "agent_maitrise"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-21",
+      "source": [
+        {
+          "texte": "KALITEXT000005643589",
+          "titre_texte": "Convention collective nationale et accords de branche des entreprises de la distribution, logistique et services des énergies de proximité du 20 décembre 1985",
+          "article": "KALIARTI000005773422",
+          "num": "6 (chapitre IV)"
+        }
+      ],
+      "parametres": {
+        "origine": "professionnelle",
+        "carence_jours": 0,
+        "anciennete_min_mois": 12,
+        "deduction_ij": "nettes",
+        "assiette": "net",
+        "plafond_net": true,
+        "base": "Salaire net du mois en cours",
+        "periode_reference_mois": 12,
+        "paliers": [
+          {
+            "anciennete_min_annees": 1,
+            "periodes": [
+              {
+                "jours": 60,
+                "taux": 100
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 5,
+            "periodes": [
+              {
+                "jours": 60,
+                "taux": 100
+              },
+              {
+                "jours": 30,
+                "taux": 66
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 10,
+            "periodes": [
+              {
+                "jours": 120,
+                "taux": 100
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 15,
+            "periodes": [
+              {
+                "jours": 120,
+                "taux": 100
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 23,
+            "periodes": [
+              {
+                "jours": 120,
+                "taux": 100
+              },
+              {
+                "jours": 20,
+                "taux": 66
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 28,
+            "periodes": [
+              {
+                "jours": 120,
+                "taux": 100
+              },
+              {
+                "jours": 40,
+                "taux": 66
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 33,
+            "periodes": [
+              {
+                "jours": 120,
+                "taux": 100
+              },
+              {
+                "jours": 60,
+                "taux": 66
+              }
+            ]
+          }
+        ]
+      },
+      "notes": [
+        "Techniciens et agents de maîtrise : 100 % du salaire net, puis tranche supplémentaire à 66 %.",
+        "Accident du travail : indemnisation dès le 1er jour (la convention vise l'accident du travail ; maladie professionnelle assimilée par prudence).",
+        "Durées totales sur 12 mois glissants ; la part de prévoyance financée par l'employeur est aussi déduite."
+      ]
+    },
+    {
+      "id": "maladie.cadre",
+      "theme": "maladie",
+      "effet": {
+        "debut": "1990-08-09",
+        "condition": "Convention du 20 décembre 1985 étendue par arrêté du 23 juillet 1990 (JO du 8 août 1990) ; article dans sa version étendue en vigueur."
+      },
+      "champ": {
+        "categories": [
+          "cadre"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-21",
+      "source": [
+        {
+          "texte": "KALITEXT000005643589",
+          "titre_texte": "Convention collective nationale et accords de branche des entreprises de la distribution, logistique et services des énergies de proximité du 20 décembre 1985",
+          "article": "KALIARTI000005773444",
+          "num": "5 (chapitre VI)"
+        }
+      ],
+      "parametres": {
+        "origine": "non_professionnelle",
+        "carence_jours": 3,
+        "anciennete_min_mois": 12,
+        "deduction_ij": "brutes",
+        "assiette": "brut",
+        "plafond_net": false,
+        "base": "Salaire brut du mois en cours",
+        "periode_reference_mois": 12,
+        "paliers": [
+          {
+            "anciennete_min_annees": 1,
+            "periodes": [
+              {
+                "jours": 90,
+                "taux": 100
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 5,
+            "periodes": [
+              {
+                "jours": 90,
+                "taux": 100
+              },
+              {
+                "jours": 30,
+                "taux": 66
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 10,
+            "periodes": [
+              {
+                "jours": 120,
+                "taux": 100
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 15,
+            "periodes": [
+              {
+                "jours": 150,
+                "taux": 100
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 23,
+            "periodes": [
+              {
+                "jours": 150,
+                "taux": 100
+              },
+              {
+                "jours": 20,
+                "taux": 66
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 28,
+            "periodes": [
+              {
+                "jours": 150,
+                "taux": 100
+              },
+              {
+                "jours": 40,
+                "taux": 66
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 33,
+            "periodes": [
+              {
+                "jours": 150,
+                "taux": 100
+              },
+              {
+                "jours": 60,
+                "taux": 66
+              }
+            ]
+          }
+        ]
+      },
+      "notes": [
+        "Cadres : 100 % du salaire brut, puis tranche supplémentaire à 66 %.",
+        "Indemnisation après le délai de carence de la sécurité sociale (3 jours) ; dès le 1er jour en cas d'accident du travail et pour un arrêt de plus de 30 jours consécutifs.",
+        "Durées totales sur 12 mois glissants ; la part de prévoyance financée par l'employeur est aussi déduite."
+      ]
+    },
+    {
+      "id": "maladie.cadre.at",
+      "theme": "maladie",
+      "effet": {
+        "debut": "1990-08-09",
+        "condition": "Convention du 20 décembre 1985 étendue par arrêté du 23 juillet 1990 (JO du 8 août 1990) ; article dans sa version étendue en vigueur."
+      },
+      "champ": {
+        "categories": [
+          "cadre"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-21",
+      "source": [
+        {
+          "texte": "KALITEXT000005643589",
+          "titre_texte": "Convention collective nationale et accords de branche des entreprises de la distribution, logistique et services des énergies de proximité du 20 décembre 1985",
+          "article": "KALIARTI000005773444",
+          "num": "5 (chapitre VI)"
+        }
+      ],
+      "parametres": {
+        "origine": "professionnelle",
+        "carence_jours": 0,
+        "anciennete_min_mois": 12,
+        "deduction_ij": "brutes",
+        "assiette": "brut",
+        "plafond_net": false,
+        "base": "Salaire brut du mois en cours",
+        "periode_reference_mois": 12,
+        "paliers": [
+          {
+            "anciennete_min_annees": 1,
+            "periodes": [
+              {
+                "jours": 90,
+                "taux": 100
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 5,
+            "periodes": [
+              {
+                "jours": 90,
+                "taux": 100
+              },
+              {
+                "jours": 30,
+                "taux": 66
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 10,
+            "periodes": [
+              {
+                "jours": 120,
+                "taux": 100
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 15,
+            "periodes": [
+              {
+                "jours": 150,
+                "taux": 100
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 23,
+            "periodes": [
+              {
+                "jours": 150,
+                "taux": 100
+              },
+              {
+                "jours": 20,
+                "taux": 66
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 28,
+            "periodes": [
+              {
+                "jours": 150,
+                "taux": 100
+              },
+              {
+                "jours": 40,
+                "taux": 66
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 33,
+            "periodes": [
+              {
+                "jours": 150,
+                "taux": 100
+              },
+              {
+                "jours": 60,
+                "taux": 66
+              }
+            ]
+          }
+        ]
+      },
+      "notes": [
+        "Cadres : 100 % du salaire brut, puis tranche supplémentaire à 66 %.",
+        "Accident du travail : indemnisation dès le 1er jour (la convention vise l'accident du travail ; maladie professionnelle assimilée par prudence).",
+        "Durées totales sur 12 mois glissants ; la part de prévoyance financée par l'employeur est aussi déduite."
+      ]
+    },
+    {
+      "id": "majorations",
+      "theme": "majorations",
+      "effet": {
+        "debut": "1990-08-09",
+        "condition": "Convention du 20 décembre 1985 étendue par arrêté du 23 juillet 1990 (JO du 8 août 1990) ; article dans sa version étendue en vigueur."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-21",
+      "source": [
+        {
+          "texte": "KALITEXT000005643589",
+          "titre_texte": "Convention collective nationale et accords de branche des entreprises de la distribution, logistique et services des énergies de proximité du 20 décembre 1985",
+          "article": "KALIARTI000005773361",
+          "num": "15"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "jour_ferie",
+            "libelle": "Jour férié travaillé à titre exceptionnel (indemnité égale au salaire du jour) ; 1er mai travaillé",
+            "taux": 100,
+            "unite": "pourcent"
+          }
+        ]
+      },
+      "notes": [
+        "Heures supplémentaires : taux légaux ; repos compensateur à prendre dans les 2 mois (art. 13 bis), report possible en période de chauffe.",
+        "Jour férié travaillé de façon habituelle : 1 jour de repos dans les 2 mois."
+      ]
+    },
+    {
+      "id": "feries",
+      "theme": "feries",
+      "effet": {
+        "debut": "1990-08-09",
+        "condition": "Convention du 20 décembre 1985 étendue par arrêté du 23 juillet 1990 (JO du 8 août 1990) ; article dans sa version étendue en vigueur."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-21",
+      "source": [
+        {
+          "texte": "KALITEXT000005643589",
+          "titre_texte": "Convention collective nationale et accords de branche des entreprises de la distribution, logistique et services des énergies de proximité du 20 décembre 1985",
+          "article": "KALIARTI000005773361",
+          "num": "15"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "chomes",
+            "libelle": "1er mai chômé sans perte de salaire, quelle que soit l'ancienneté"
+          },
+          {
+            "type": "maintien_salaire",
+            "libelle": "Autres jours fériés légaux chômés et payés",
+            "valeur": "Après 1 mois de présence, si le salarié a travaillé la veille et le lendemain"
+          },
+          {
+            "type": "travaille",
+            "libelle": "Jour férié travaillé à titre exceptionnel",
+            "valeur": "Salaire du jour + indemnité égale"
+          },
+          {
+            "type": "autre",
+            "libelle": "Jour férié travaillé habituellement",
+            "valeur": "1 jour de repos dans les 2 mois suivants, sauf accord"
+          }
+        ]
+      }
+    },
+    {
+      "id": "conges",
+      "theme": "conges",
+      "effet": {
+        "debut": "2026-11-19",
+        "condition": "Article modifié par l'accord du 3 avril 2026, étendu par arrêté du 6 novembre 2026 (JO du 19 novembre 2026)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-21",
+      "source": [
+        {
+          "texte": "KALITEXT000005643589",
+          "titre_texte": "Convention collective nationale et accords de branche des entreprises de la distribution, logistique et services des énergies de proximité du 20 décembre 1985",
+          "article": "KALIARTI000054856873",
+          "num": "4 (chapitre II)"
+        },
+        {
+          "texte": "KALITEXT000005643589",
+          "titre_texte": "Convention collective nationale et accords de branche des entreprises de la distribution, logistique et services des énergies de proximité du 20 décembre 1985",
+          "article": "KALIARTI000054857077",
+          "num": "4 (chapitre IV)"
+        },
+        {
+          "texte": "KALITEXT000005643589",
+          "titre_texte": "Convention collective nationale et accords de branche des entreprises de la distribution, logistique et services des énergies de proximité du 20 décembre 1985",
+          "article": "KALIARTI000005773441",
+          "num": "4 (chapitre VI)"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "anciennete",
+            "libelle": "Congé d'ancienneté (ouvriers et employés)",
+            "jours": 1,
+            "anciennete_min_annees": 10,
+            "categories": [
+              "employe"
+            ]
+          },
+          {
+            "type": "anciennete",
+            "libelle": "Congé d'ancienneté (ouvriers et employés)",
+            "jours": 2,
+            "anciennete_min_annees": 20,
+            "categories": [
+              "employe"
+            ]
+          },
+          {
+            "type": "anciennete",
+            "libelle": "Congé d'ancienneté (ouvriers et employés)",
+            "jours": 3,
+            "anciennete_min_annees": 25,
+            "categories": [
+              "employe"
+            ]
+          },
+          {
+            "type": "anciennete",
+            "libelle": "Congé d'ancienneté (techniciens et agents de maîtrise)",
+            "jours": 1,
+            "anciennete_min_annees": 10,
+            "categories": [
+              "agent_maitrise"
+            ]
+          },
+          {
+            "type": "anciennete",
+            "libelle": "Congé d'ancienneté (techniciens et agents de maîtrise)",
+            "jours": 2,
+            "anciennete_min_annees": 15,
+            "categories": [
+              "agent_maitrise"
+            ]
+          },
+          {
+            "type": "anciennete",
+            "libelle": "Congé d'ancienneté (techniciens et agents de maîtrise)",
+            "jours": 3,
+            "anciennete_min_annees": 20,
+            "categories": [
+              "agent_maitrise"
+            ]
+          },
+          {
+            "type": "autre",
+            "libelle": "Congé supplémentaire des cadres (contraintes de service)",
+            "jours": 3,
+            "anciennete_min_annees": 1,
+            "categories": [
+              "cadre"
+            ]
+          }
+        ]
+      },
+      "notes": [
+        "5e semaine dissociable et fractionnable sans jours de fractionnement (art. 16)."
+      ]
+    },
+    {
+      "id": "absences",
+      "theme": "absences",
+      "effet": {
+        "debut": "2026-11-19",
+        "condition": "Article modifié par l'accord du 3 avril 2026, étendu par arrêté du 6 novembre 2026 (JO du 19 novembre 2026)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-21",
+      "source": [
+        {
+          "texte": "KALITEXT000005643589",
+          "titre_texte": "Convention collective nationale et accords de branche des entreprises de la distribution, logistique et services des énergies de proximité du 20 décembre 1985",
+          "article": "KALIARTI000054810120",
+          "num": "18",
+          "extension": "2026-11-19"
+        },
+        {
+          "texte": "KALITEXT000005643589",
+          "titre_texte": "Convention collective nationale et accords de branche des entreprises de la distribution, logistique et services des énergies de proximité du 20 décembre 1985",
+          "article": "KALIARTI000054810122",
+          "num": "19",
+          "extension": "2026-11-19"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "evenement": "mariage_pacs",
+            "libelle": "Mariage ou PACS (moins d'un an d'ancienneté)",
+            "jours": 4,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "mariage_pacs",
+            "libelle": "Mariage ou PACS (après un an d'ancienneté)",
+            "jours": 5,
+            "unite": "ouvrables",
+            "anciennete_min_mois": 12
+          },
+          {
+            "evenement": "mariage_enfant",
+            "libelle": "Mariage d'un enfant",
+            "jours": 2,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "naissance",
+            "libelle": "Naissance ou adoption",
+            "jours": 3,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_conjoint",
+            "libelle": "Décès du conjoint, du partenaire de PACS ou du concubin",
+            "jours": 3,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_enfant",
+            "libelle": "Décès d'un enfant",
+            "jours": 12,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_enfant",
+            "libelle": "Décès d'un enfant de moins de 25 ans ou d'une personne de moins de 25 ans à charge (+ 8 jours de congé de deuil)",
+            "jours": 14,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_parent",
+            "libelle": "Décès du père ou de la mère",
+            "jours": 3,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_grand_parent",
+            "libelle": "Décès d'un grand-parent",
+            "jours": 2,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_frere_soeur",
+            "libelle": "Décès d'un frère ou d'une sœur",
+            "jours": 3,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_autre",
+            "libelle": "Décès d'un beau-frère ou d'une belle-sœur",
+            "jours": 1,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_beau_parent",
+            "libelle": "Décès du beau-père ou de la belle-mère",
+            "jours": 3,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "demenagement",
+            "libelle": "Déménagement (après un an d'ancienneté)",
+            "jours": 1,
+            "unite": "ouvrables",
+            "anciennete_min_mois": 12
+          },
+          {
+            "evenement": "handicap_enfant",
+            "libelle": "Annonce du handicap, d'une pathologie chronique ou d'un cancer d'un enfant",
+            "jours": 5,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "autre",
+            "libelle": "Reconnaissance de la qualité de travailleur handicapé (par an)",
+            "jours": 1,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "enfant_malade",
+            "libelle": "Enfant malade : 3 jours rémunérés par an (+ 3 jours sans solde)",
+            "jours": 3,
+            "unite": "ouvrables"
+          }
+        ]
+      },
+      "notes": [
+        "Annonce du handicap d'un enfant : alinéa exclu de l'extension, le minimum légal de 10 jours ouvrables s'applique (L3142-4).",
+        "Conjoint gravement malade : 6 jours ouvrables par an sans solde."
+      ]
+    },
+    {
+      "id": "indemnites.1408",
+      "theme": "indemnites",
+      "effet": {
+        "debut": "2026-11-24",
+        "debut_estime": true,
+        "condition": "Règle en vigueur à la date de l'outil de calcul d'indemnités V4.10 (novembre 2026) ; date d'effet du texte non relevée."
+      },
+      "statut": "brouillon",
+      "source": [
+        {
+          "texte": "KALITEXT000005643589",
+          "titre_texte": "Convention collective nationale et accords de branche des entreprises de la distribution, logistique et services des énergies de proximité du 20 décembre 1985",
+          "article": "KALIARTI000005773401",
+          "num": "8 (chapitre II)"
+        },
+        {
+          "texte": "KALITEXT000005643589",
+          "titre_texte": "Convention collective nationale et accords de branche des entreprises de la distribution, logistique et services des énergies de proximité du 20 décembre 1985",
+          "article": "KALIARTI000005773424",
+          "num": "8 (chapitre IV)"
+        },
+        {
+          "texte": "KALITEXT000005643589",
+          "titre_texte": "Convention collective nationale et accords de branche des entreprises de la distribution, logistique et services des énergies de proximité du 20 décembre 1985",
+          "article": "KALIARTI000005773448",
+          "num": "7 (chapitre VI)"
+        }
+      ],
+      "parametres": {
+        "salaire_reference": "max_12_3",
+        "lignes": [
+          {
+            "motifs": [
+              "licenciement",
+              "inaptitude_non_pro",
+              "rupture_conventionnelle"
+            ],
+            "salaries": "Ouvriers et employés (chapitre II, coef. 200 à 250)",
+            "formule": "Énergies de proximité (art. 8) : 1/10, 3/10, 4/10, 6/10 par tranches = 2 mois",
+            "anciennete_min_mois": 24,
+            "comparaison_legal": "variable",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0,
+                "legal": 0.25
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0.4,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 0.6,
+                "legal": 1.25
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 1.5,
+                "legal": 2.0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 2,
+                "legal": 2.5
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 4,
+                "legal": 4.1667
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 7,
+                "legal": 5.8333
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 8,
+                "legal": 7.5
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 8,
+                "legal": 9.1667
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 8,
+                "legal": 12.5
+              }
+            ]
+          },
+          {
+            "motifs": [
+              "inaptitude_pro"
+            ],
+            "salaries": "Ouvriers et employés (chapitre II, coef. 200 à 250)",
+            "formule": "Énergies de proximité (art. 8) : 1/10, 3/10, 4/10, 6/10 par tranches = 2 mois",
+            "anciennete_min_mois": 24,
+            "comparaison_legal": "moins_favorable",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0.4,
+                "legal": 1.0
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 0.6,
+                "legal": 2.5
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 1.5,
+                "legal": 4.0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 2,
+                "legal": 5.0
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 4,
+                "legal": 8.3333
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 7,
+                "legal": 11.6667
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 8,
+                "legal": 15.0
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 8,
+                "legal": 18.3333
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 8,
+                "legal": 25.0
+              }
+            ]
+          },
+          {
+            "motifs": [
+              "mise_retraite"
+            ],
+            "salaries": "Ouvriers et employés (chapitre II, coef. 200 à 250)",
+            "formule": "Énergies de proximité mise à la retraite (art. 10) : 10 an(s) → 3 mois",
+            "anciennete_min_mois": 8,
+            "comparaison_legal": "variable",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0.25,
+                "legal": 0.25
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 1.5,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 2.5,
+                "legal": 1.25
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 2.5,
+                "legal": 2.0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 3,
+                "legal": 2.5
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 4,
+                "legal": 4.1667
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 5,
+                "legal": 5.8333
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 6,
+                "legal": 7.5
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 6,
+                "legal": 9.1667
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 7,
+                "legal": 12.5
+              }
+            ]
+          },
+          {
+            "motifs": [
+              "depart_retraite"
+            ],
+            "salaries": "Ouvriers et employés (chapitre II, coef. 200 à 250)",
+            "formule": "Énergies de proximité départ (art. 10, barème de l'accord du 3 avril 2026, sorties à compter du 01/05/2026) : 10 an(s) → 2 mois",
+            "anciennete_min_mois": 24,
+            "comparaison_legal": "plus_favorable",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 1,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 2,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 2,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 2,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 3,
+                "legal": 1
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 4,
+                "legal": 1.5
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 5,
+                "legal": 1.5
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 5,
+                "legal": 2
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 6,
+                "legal": 2
+              }
+            ]
+          },
+          {
+            "motifs": [
+              "licenciement",
+              "inaptitude_non_pro",
+              "rupture_conventionnelle"
+            ],
+            "salaries": "Techniciens et agents de maîtrise (chapitre IV, coef. 300 à 320)",
+            "formule": "Énergies de proximité (art. 8) : 1/10, 3/10, 4/10, 6/10 par tranches = 2 mois",
+            "anciennete_min_mois": 24,
+            "comparaison_legal": "variable",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0,
+                "legal": 0.25
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0.4,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 0.6,
+                "legal": 1.25
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 1.5,
+                "legal": 2.0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 2,
+                "legal": 2.5
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 4,
+                "legal": 4.1667
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 7,
+                "legal": 5.8333
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 10,
+                "legal": 7.5
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 10,
+                "legal": 9.1667
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 10,
+                "legal": 12.5
+              }
+            ]
+          },
+          {
+            "motifs": [
+              "inaptitude_pro"
+            ],
+            "salaries": "Techniciens et agents de maîtrise (chapitre IV, coef. 300 à 320)",
+            "formule": "Énergies de proximité (art. 8) : 1/10, 3/10, 4/10, 6/10 par tranches = 2 mois",
+            "anciennete_min_mois": 24,
+            "comparaison_legal": "moins_favorable",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0.4,
+                "legal": 1.0
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 0.6,
+                "legal": 2.5
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 1.5,
+                "legal": 4.0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 2,
+                "legal": 5.0
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 4,
+                "legal": 8.3333
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 7,
+                "legal": 11.6667
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 10,
+                "legal": 15.0
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 10,
+                "legal": 18.3333
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 10,
+                "legal": 25.0
+              }
+            ]
+          },
+          {
+            "motifs": [
+              "mise_retraite"
+            ],
+            "salaries": "Techniciens et agents de maîtrise (chapitre IV, coef. 300 à 320)",
+            "formule": "Énergies de proximité mise à la retraite (art. 10) : 10 an(s) → 3 mois",
+            "anciennete_min_mois": 8,
+            "comparaison_legal": "variable",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0.25,
+                "legal": 0.25
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 1.5,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 2.5,
+                "legal": 1.25
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 2.5,
+                "legal": 2.0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 3,
+                "legal": 2.5
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 4,
+                "legal": 4.1667
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 5,
+                "legal": 5.8333
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 6,
+                "legal": 7.5
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 6,
+                "legal": 9.1667
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 7,
+                "legal": 12.5
+              }
+            ]
+          },
+          {
+            "motifs": [
+              "depart_retraite"
+            ],
+            "salaries": "Techniciens et agents de maîtrise (chapitre IV, coef. 300 à 320)",
+            "formule": "Énergies de proximité départ (art. 10, barème de l'accord du 3 avril 2026, sorties à compter du 01/05/2026) : 10 an(s) → 2 mois",
+            "anciennete_min_mois": 24,
+            "comparaison_legal": "plus_favorable",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 1,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 2,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 2,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 2,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 3,
+                "legal": 1
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 4,
+                "legal": 1.5
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 5,
+                "legal": 1.5
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 5,
+                "legal": 2
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 6,
+                "legal": 2
+              }
+            ]
+          },
+          {
+            "motifs": [
+              "licenciement",
+              "inaptitude_non_pro",
+              "rupture_conventionnelle"
+            ],
+            "salaries": "Cadres",
+            "formule": "Énergies de proximité (art. 7) : 3/10, 4/10, 6/10, 7/10 par tranches = 3,5 mois",
+            "anciennete_min_mois": 24,
+            "comparaison_legal": "variable",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0,
+                "legal": 0.25
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0.8,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 1.6,
+                "legal": 1.25
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 2.8,
+                "legal": 2.0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 3.5,
+                "legal": 2.5
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 6.5,
+                "legal": 4.1667
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 10,
+                "legal": 5.8333
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 13.5,
+                "legal": 7.5
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 15,
+                "legal": 9.1667
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 15,
+                "legal": 12.5
+              }
+            ]
+          },
+          {
+            "motifs": [
+              "inaptitude_pro"
+            ],
+            "salaries": "Cadres",
+            "formule": "Énergies de proximité (art. 7) : 3/10, 4/10, 6/10, 7/10 par tranches = 3,5 mois",
+            "anciennete_min_mois": 24,
+            "comparaison_legal": "moins_favorable",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0.8,
+                "legal": 1.0
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 1.6,
+                "legal": 2.5
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 2.8,
+                "legal": 4.0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 3.5,
+                "legal": 5.0
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 6.5,
+                "legal": 8.3333
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 10,
+                "legal": 11.6667
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 13.5,
+                "legal": 15.0
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 15,
+                "legal": 18.3333
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 15,
+                "legal": 25.0
+              }
+            ]
+          },
+          {
+            "motifs": [
+              "mise_retraite"
+            ],
+            "salaries": "Cadres",
+            "formule": "Énergies de proximité mise à la retraite (art. 9) : 10 an(s) → 3 mois",
+            "anciennete_min_mois": 8,
+            "comparaison_legal": "variable",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0.25,
+                "legal": 0.25
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 1.5,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 2.5,
+                "legal": 1.25
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 2.5,
+                "legal": 2.0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 3,
+                "legal": 2.5
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 4,
+                "legal": 4.1667
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 5,
+                "legal": 5.8333
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 6,
+                "legal": 7.5
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 6,
+                "legal": 9.1667
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 7,
+                "legal": 12.5
+              }
+            ]
+          },
+          {
+            "motifs": [
+              "depart_retraite"
+            ],
+            "salaries": "Cadres",
+            "formule": "Énergies de proximité départ (art. 9, barème de l'accord du 3 avril 2026, sorties à compter du 01/05/2026) : 10 an(s) → 2 mois",
+            "anciennete_min_mois": 24,
+            "comparaison_legal": "plus_favorable",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 1,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 2,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 2,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 2,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 3,
+                "legal": 1
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 4,
+                "legal": 1.5
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 5,
+                "legal": 1.5
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 5,
+                "legal": 2
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 6,
+                "legal": 2
+              }
+            ]
+          }
+        ],
+        "notes": [
+          "Relu sur Légifrance (chap. II ouvriers et employés et chap. IV techniciens et agents de maîtrise, art. 8 et 10 ; chap. VI cadres, art. 7 et 9 ; correspondance des catégories vérifiée le 04/12/2026). Licenciement : dès 2 ans ; par tranches 1/10 (jusqu'à 5 ans), 3/10 (5 à 10), 4/10 (10 à 15), 6/10 au-delà ; cadres 3/10, 4/10, 6/10, 7/10 ; forfait de 2/10 de mois (2 à 5 ans) ou 1/10 (5 à 10 ans) ; plafond 8 mois (annexe I), 10 mois (annexe II), 15 mois (cadres). Licenciement économique : supplément de 2 mois (50 à 52 ans), 3 mois (53 à 55 ans), 1 mois (56 à 59 ans), dès 2 ans.",
+          "Départ (dès 60 ans ou carrière longue ; accord du 3 avril 2026, étendu, sorties à compter du 01/05/2026, relu le 04/12/2026) : 1 mois (2 à 5 ans), 2 (5 à 15), 3 (15 à 20), 4 (20 à 25), 5 (25 à 35), 6 (plus de 35) ; cadres 1, 2, 3 (15 à 20), 4 (20 à 25), 5 (25 à 30), 6 (plus de 30). Sorties antérieures : 1, 2, 3 (15 à 25), 4 (25 à 35), 5 (plus de 35) ; cadres 1, 2, 3 (15 à 25), 4 (25 à 30), 5 (plus de 30). Mise à la retraite : 1,5 (2 à 5 ans), 2,5 (5 à 10), 3 (10 à 15), 4 (15 à 20), 5 (20 à 25), 6 (25 à 30), 7 mois (plus de 30). Salaire le plus favorable des 12 ou 3 derniers mois.",
+          "Inaptitude d'origine professionnelle : l'indemnité conventionnelle est doublée (lecture de l'outil de calcul d'indemnités)."
+        ]
+      },
+      "notes": [
+        "Reprise automatique de l'outil de calcul d'indemnités V4.10 (moteur contrôlé contre le simulateur du Code du travail numérique). Barème en mois de salaire de référence, calculé pour un salarié de 45 ans (et 58 ans si l'âge change le montant)."
+      ]
+    }
+  ],
+  "sans_disposition": {
+    "primes": "Pas de 13e mois ni de prime conventionnelle générale (élément variable commercial facultatif, art. 28 bis)."
+  }
+}

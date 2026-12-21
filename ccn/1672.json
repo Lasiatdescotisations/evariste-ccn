@@ -1,0 +1,1155 @@
+{
+  "idcc": "1672",
+  "titre": "Convention collective nationale des sociétés d'assurances du 27 mai 1992",
+  "titre_court": "Sociétés d'assurances",
+  "mots_cles": [
+    "assurance",
+    "assureur",
+    "compagnie d'assurances",
+    "mutuelle d'assurance",
+    "France Assureurs",
+    "réassurance"
+  ],
+  "kali": {
+    "cont": "KALICONT000005635918",
+    "piste": "2026-12-21"
+  },
+  "classifications": [
+    {
+      "id": "classif",
+      "libelle": "Classes de fonctions 1 à 7 (annexe I)",
+      "niveaux": [
+        {
+          "id": "C1",
+          "libelle": "Classe 1",
+          "categorie": "employe",
+          "alias_dsn": [
+            "^\\s*(cl(asse)?)?\\s*1\\s*$"
+          ]
+        },
+        {
+          "id": "C2",
+          "libelle": "Classe 2",
+          "categorie": "employe",
+          "alias_dsn": [
+            "^\\s*(cl(asse)?)?\\s*2\\s*$"
+          ]
+        },
+        {
+          "id": "C3",
+          "libelle": "Classe 3",
+          "categorie": "employe",
+          "alias_dsn": [
+            "^\\s*(cl(asse)?)?\\s*3\\s*$"
+          ]
+        },
+        {
+          "id": "C4",
+          "libelle": "Classe 4",
+          "categorie": "agent_maitrise",
+          "alias_dsn": [
+            "^\\s*(cl(asse)?)?\\s*4\\s*$"
+          ]
+        },
+        {
+          "id": "C5",
+          "libelle": "Classe 5",
+          "categorie": "cadre",
+          "alias_dsn": [
+            "^\\s*(cl(asse)?)?\\s*5\\s*$"
+          ]
+        },
+        {
+          "id": "C6",
+          "libelle": "Classe 6",
+          "categorie": "cadre",
+          "alias_dsn": [
+            "^\\s*(cl(asse)?)?\\s*6\\s*$"
+          ]
+        },
+        {
+          "id": "C7",
+          "libelle": "Classe 7",
+          "categorie": "cadre",
+          "alias_dsn": [
+            "^\\s*(cl(asse)?)?\\s*7\\s*$"
+          ]
+        }
+      ]
+    }
+  ],
+  "regles": [
+    {
+      "id": "minima.2026",
+      "theme": "minima",
+      "effet": {
+        "debut": "2026-01-01",
+        "condition": "Protocole du 10 juin 2026, à effet du 1er janvier 2026, NON ÉTENDU : applicable aux seules entreprises adhérentes de France Assureurs."
+      },
+      "champ": {
+        "adherents": [
+          "France Assureurs"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-21",
+      "source": [
+        {
+          "texte": "KALITEXT000054887698",
+          "titre_texte": "Protocole d'accord du 10 juin 2026 relatif aux rémunérations minimales pour l'année 2026",
+          "article": "KALIARTI000054887713",
+          "num": "Annexe"
+        },
+        {
+          "texte": "KALITEXT000054887698",
+          "titre_texte": "Protocole d'accord du 10 juin 2026 relatif aux rémunérations minimales pour l'année 2026",
+          "article": "KALIARTI000054887704",
+          "num": "1er"
+        }
+      ],
+      "parametres": {
+        "unite": "annuel",
+        "valeurs": [
+          {
+            "niveau": "C1",
+            "montant": 22680
+          },
+          {
+            "niveau": "C2",
+            "montant": 24120
+          },
+          {
+            "niveau": "C3",
+            "montant": 25580
+          },
+          {
+            "niveau": "C4",
+            "montant": 30140
+          },
+          {
+            "niveau": "C5",
+            "montant": 35430
+          },
+          {
+            "niveau": "C6",
+            "montant": 45030
+          },
+          {
+            "niveau": "C7",
+            "montant": 60940
+          }
+        ]
+      },
+      "notes": [
+        "Rémunérations minimales annuelles (RMA) brutes pour la durée annuelle conventionnelle (art. 32), au prorata du temps de travail.",
+        "Classe 1 (22 680 €) sous le SMIC annuel (22 768,20 €) : le SMIC s'applique.",
+        "Les protocoles RMA ne sont pas étendus : sans adhésion, pas de minimum conventionnel opposable autre que le SMIC (KALI)."
+      ]
+    },
+    {
+      "id": "rag",
+      "theme": "assiette_minima",
+      "effet": {
+        "debut": "1993-08-08",
+        "condition": "Convention du 27 mai 1992 étendue par arrêté du 12 juillet 1993 (JO du 7 août 1993) ; article dans sa version étendue en vigueur."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-21",
+      "source": [
+        {
+          "texte": "KALITEXT000005654646",
+          "titre_texte": "Convention collective nationale des sociétés d'assurances du 27 mai 1992",
+          "article": "KALIARTI000005792019",
+          "num": "31"
+        },
+        {
+          "texte": "KALITEXT000005654646",
+          "titre_texte": "Convention collective nationale des sociétés d'assurances du 27 mai 1992",
+          "article": "KALIARTI000005792020",
+          "num": "32"
+        }
+      ],
+      "parametres": {
+        "periode": "annuelle",
+        "inclus": [
+          "Tous les éléments du salaire effectif, quels qu'en soient l'objet, l'appellation et la périodicité"
+        ],
+        "exclus": [
+          "Gratification pour obtention d'un diplôme (art. 65)",
+          "Éléments liés à des conditions exceptionnelles ou inhabituelles",
+          "Éléments individuels pour un fait non renouvelable",
+          "Prime d'expérience (art. 35)",
+          "Heures au-delà de la durée annuelle",
+          "Indemnité de fin de CDD",
+          "Remboursements de frais"
+        ],
+        "formule": "Salaire effectif brut annuel, hors exclusions, ≥ RMA de la classe, au prorata du temps de travail ; périodes de salaire maintenu assimilées à du travail effectif."
+      }
+    },
+    {
+      "id": "anciennete",
+      "theme": "anciennete",
+      "effet": {
+        "debut": "1993-08-08",
+        "condition": "Convention du 27 mai 1992 étendue par arrêté du 12 juillet 1993 (JO du 7 août 1993) ; article dans sa version étendue en vigueur."
+      },
+      "champ": {
+        "categories": [
+          "employe",
+          "agent_maitrise"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-21",
+      "source": [
+        {
+          "texte": "KALITEXT000005654646",
+          "titre_texte": "Convention collective nationale des sociétés d'assurances du 27 mai 1992",
+          "article": "KALIARTI000005792023",
+          "num": "35"
+        }
+      ],
+      "parametres": {
+        "base": "minimum_conventionnel",
+        "annees_min": 3,
+        "incluse_dans_minimum": false,
+        "taux_par_niveau": [
+          {
+            "niveau": "C1",
+            "taux": 1
+          },
+          {
+            "niveau": "C2",
+            "taux": 1
+          },
+          {
+            "niveau": "C3",
+            "taux": 1
+          },
+          {
+            "niveau": "C4",
+            "taux": 1
+          }
+        ],
+        "formule": "Prime d'expérience annuelle : 1 % de la RMA de la classe par année de présence effective, due à partir du mois qui suit la 3e année révolue, dans la limite de 20 années (classe 1), 15 (classe 2), 10 (classe 3) et 5 (classe 4)."
+      },
+      "notes": [
+        "Exclue de la comparaison avec la RMA.",
+        "Classes 5 à 7 : pas de prime d'expérience."
+      ]
+    },
+    {
+      "id": "essai",
+      "theme": "periode_essai",
+      "effet": {
+        "debut": "1993-08-08",
+        "condition": "Convention du 27 mai 1992 étendue par arrêté du 12 juillet 1993 (JO du 7 août 1993) ; article dans sa version étendue en vigueur."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-21",
+      "source": [
+        {
+          "texte": "KALITEXT000005654646",
+          "titre_texte": "Convention collective nationale des sociétés d'assurances du 27 mai 1992",
+          "article": "KALIARTI000048098367",
+          "num": "74"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "categories": [
+              "employe",
+              "agent_maitrise"
+            ],
+            "duree": 2,
+            "unite": "mois",
+            "renouvellement": 2,
+            "condition": "Classes 1 à 4"
+          }
+        ]
+      },
+      "notes": [
+        "Renouvellement avec l'accord du salarié.",
+        "Cadres (classes 5 à 7) : dispositions propres aux cadres, non lues ici."
+      ]
+    },
+    {
+      "id": "preavis",
+      "theme": "preavis",
+      "effet": {
+        "debut": "1993-08-08",
+        "condition": "Convention du 27 mai 1992 étendue par arrêté du 12 juillet 1993 (JO du 7 août 1993) ; article dans sa version étendue en vigueur."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-21",
+      "source": [
+        {
+          "texte": "KALITEXT000005654646",
+          "titre_texte": "Convention collective nationale des sociétés d'assurances du 27 mai 1992",
+          "article": "KALIARTI000005792102",
+          "num": "91"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "motif": "tous",
+            "categories": [
+              "employe",
+              "agent_maitrise"
+            ],
+            "duree": 1,
+            "unite": "mois",
+            "condition": "Classes 1 à 4"
+          },
+          {
+            "motif": "licenciement",
+            "categories": [
+              "employe",
+              "agent_maitrise"
+            ],
+            "anciennete_min_annees": 2,
+            "duree": 2,
+            "unite": "mois",
+            "condition": "Classes 1 à 4"
+          }
+        ]
+      },
+      "notes": [
+        "Classes 5 à 7 : préavis des dispositions propres aux cadres, non lues ici.",
+        "Recherche d'emploi après licenciement : 50 heures par mois, payées."
+      ]
+    },
+    {
+      "id": "maladie",
+      "theme": "maladie",
+      "effet": {
+        "debut": "1993-08-08",
+        "condition": "Convention du 27 mai 1992 étendue par arrêté du 12 juillet 1993 (JO du 7 août 1993) ; article dans sa version étendue en vigueur."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-21",
+      "source": [
+        {
+          "texte": "KALITEXT000005654646",
+          "titre_texte": "Convention collective nationale des sociétés d'assurances du 27 mai 1992",
+          "article": "KALIARTI000005792088",
+          "num": "82"
+        },
+        {
+          "texte": "KALITEXT000005654646",
+          "titre_texte": "Convention collective nationale des sociétés d'assurances du 27 mai 1992",
+          "article": "KALIARTI000005792078",
+          "num": "75"
+        }
+      ],
+      "parametres": {
+        "origine": "toutes",
+        "carence_jours": 0,
+        "anciennete_min_mois": 12,
+        "deduction_ij": "nettes",
+        "assiette": "net",
+        "plafond_net": true,
+        "base": "Salaire net mensuel",
+        "paliers": [
+          {
+            "anciennete_min_annees": 1,
+            "periodes": [
+              {
+                "jours": 90,
+                "taux": 100
+              }
+            ]
+          }
+        ]
+      },
+      "notes": [
+        "Complément au salaire net pendant les 3 premiers mois d'arrêt (3 mois au plus par année civile pour une même maladie), puis indemnités du régime professionnel de prévoyance.",
+        "Condition : 12 mois de présence (3 mois si 12 mois chez un autre employeur de la branche dans les 5 ans)."
+      ]
+    },
+    {
+      "id": "majorations",
+      "theme": "majorations",
+      "effet": {
+        "debut": "1993-08-08",
+        "condition": "Convention du 27 mai 1992 étendue par arrêté du 12 juillet 1993 (JO du 7 août 1993) ; article dans sa version étendue en vigueur."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-21",
+      "source": [
+        {
+          "texte": "KALITEXT000005654646",
+          "titre_texte": "Convention collective nationale des sociétés d'assurances du 27 mai 1992",
+          "article": "KALIARTI000005792047",
+          "num": "50"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "nuit",
+            "libelle": "Travail de 22 h à 6 h (à défaut d'accord d'entreprise)",
+            "de_heure": 22,
+            "a_heure": 6,
+            "taux": 50,
+            "unite": "pourcent"
+          },
+          {
+            "type": "dimanche",
+            "libelle": "Travail le dimanche (à défaut d'accord d'entreprise)",
+            "taux": 50,
+            "unite": "pourcent"
+          },
+          {
+            "type": "jour_ferie",
+            "libelle": "Travail un jour férié légal (à défaut d'accord d'entreprise)",
+            "taux": 50,
+            "unite": "pourcent"
+          }
+        ]
+      },
+      "notes": [
+        "Cumulable avec la majoration légale pour heures supplémentaires.",
+        "Contingent conventionnel : 10 heures par an et par salarié (5 au-delà de 1 000 salariés), 70 heures au plus par salarié (art. 46)."
+      ]
+    },
+    {
+      "id": "nuit",
+      "theme": "nuit",
+      "effet": {
+        "debut": "1993-08-08",
+        "condition": "Convention du 27 mai 1992 étendue par arrêté du 12 juillet 1993 (JO du 7 août 1993) ; article dans sa version étendue en vigueur."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-21",
+      "source": [
+        {
+          "texte": "KALITEXT000005654646",
+          "titre_texte": "Convention collective nationale des sociétés d'assurances du 27 mai 1992",
+          "article": "KALIARTI000005792047",
+          "num": "50"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "plage",
+            "libelle": "Plage de nuit",
+            "valeur": "22 h à 6 h"
+          },
+          {
+            "type": "contrepartie_financiere",
+            "libelle": "Majoration du travail de nuit",
+            "taux": 50
+          }
+        ]
+      }
+    },
+    {
+      "id": "conges",
+      "theme": "conges",
+      "effet": {
+        "debut": "1993-08-08",
+        "condition": "Convention du 27 mai 1992 étendue par arrêté du 12 juillet 1993 (JO du 7 août 1993) ; article dans sa version étendue en vigueur."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-21",
+      "source": [
+        {
+          "texte": "KALITEXT000005654646",
+          "titre_texte": "Convention collective nationale des sociétés d'assurances du 27 mai 1992",
+          "article": "KALIARTI000005792028",
+          "num": "39"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "anciennete",
+            "libelle": "Congé anniversaire : année du 10e anniversaire (jours ouvrés)",
+            "jours": 5,
+            "anciennete_min_annees": 10
+          },
+          {
+            "type": "anciennete",
+            "libelle": "Congé anniversaire : année du 20e anniversaire (jours ouvrés)",
+            "jours": 10,
+            "anciennete_min_annees": 20
+          },
+          {
+            "type": "anciennete",
+            "libelle": "Congé anniversaire : année du 30e anniversaire (jours ouvrés)",
+            "jours": 15,
+            "anciennete_min_annees": 30
+          }
+        ]
+      },
+      "notes": [
+        "Congé pris une seule fois, l'année de l'anniversaire d'entrée."
+      ]
+    },
+    {
+      "id": "absences",
+      "theme": "absences",
+      "effet": {
+        "debut": "1993-08-08",
+        "condition": "Convention du 27 mai 1992 étendue par arrêté du 12 juillet 1993 (JO du 7 août 1993) ; article dans sa version étendue en vigueur."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-21",
+      "source": [
+        {
+          "texte": "KALITEXT000005654646",
+          "titre_texte": "Convention collective nationale des sociétés d'assurances du 27 mai 1992",
+          "article": "KALIARTI000005792097",
+          "num": "88"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "evenement": "mariage_pacs",
+            "libelle": "Mariage du salarié (congé légal porté à 5 jours ouvrés)",
+            "jours": 5,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "autre",
+            "libelle": "Mariage d'un frère ou d'une sœur du salarié ou du conjoint",
+            "jours": 1,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_autre",
+            "libelle": "Décès d'un frère ou d'une sœur du conjoint",
+            "jours": 1,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "autre",
+            "libelle": "Rentrée scolaire d'un enfant de moins de 7 ans (par an)",
+            "jours": 1,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "enfant_malade",
+            "libelle": "Maladie d'un enfant de moins de 12 ans (par an, payés)",
+            "jours": 3,
+            "unite": "ouvrables"
+          }
+        ]
+      },
+      "notes": [
+        "Autres événements familiaux : durées légales (L3142-4).",
+        "Après 12 mois de présence pour les absences liées aux charges de famille."
+      ]
+    },
+    {
+      "id": "temps",
+      "theme": "temps_travail",
+      "effet": {
+        "debut": "1993-08-08",
+        "condition": "Convention du 27 mai 1992 étendue par arrêté du 12 juillet 1993 (JO du 7 août 1993) ; article dans sa version étendue en vigueur."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-21",
+      "source": [
+        {
+          "texte": "KALITEXT000005654646",
+          "titre_texte": "Convention collective nationale des sociétés d'assurances du 27 mai 1992",
+          "article": "KALIARTI000005792026",
+          "num": "37"
+        },
+        {
+          "texte": "KALITEXT000005654646",
+          "titre_texte": "Convention collective nationale des sociétés d'assurances du 27 mai 1992",
+          "article": "KALIARTI000005792039",
+          "num": "46"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "duree_max",
+            "libelle": "Durée collective annuelle maximale",
+            "heures": 1712
+          },
+          {
+            "type": "contingent_hs",
+            "libelle": "Contingent conventionnel d'heures supplémentaires par salarié",
+            "heures": 10
+          }
+        ]
+      }
+    },
+    {
+      "id": "indemnites.1672",
+      "theme": "indemnites",
+      "effet": {
+        "debut": "2026-11-24",
+        "debut_estime": true,
+        "condition": "Règle en vigueur à la date de l'outil de calcul d'indemnités V4.10 (novembre 2026) ; date d'effet du texte non relevée."
+      },
+      "statut": "brouillon",
+      "source": [
+        {
+          "texte": "KALITEXT000005654646",
+          "article": "KALIARTI000005792104",
+          "num": "92",
+          "titre_texte": "Texte de base : Convention collective nationale des sociétés d'assurances du 27 mai 1992"
+        },
+        {
+          "texte": "KALITEXT000005654646",
+          "article": "KALIARTI000005792106",
+          "num": "93",
+          "titre_texte": "Texte de base : Convention collective nationale des sociétés d'assurances du 27 mai 1992"
+        }
+      ],
+      "parametres": {
+        "salaire_reference": "max_12_3",
+        "lignes": [
+          {
+            "motifs": [
+              "licenciement",
+              "inaptitude_non_pro",
+              "rupture_conventionnelle"
+            ],
+            "salaries": "Non-cadres (classes 1 à 4)",
+            "formule": "Assurances (art. 92) : 3 % du traitement annuel par année = 0,36 mois × 10 = 3,6 mois",
+            "anciennete_min_mois": 60,
+            "comparaison_legal": "variable",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0,
+                "legal": 0.25
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 1.5,
+                "legal": 1.25,
+                "mois_58": 1.8
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 2.4,
+                "legal": 2.0,
+                "mois_58": 2.88
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 3.6,
+                "legal": 2.5,
+                "mois_58": 4.2
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 5.4,
+                "legal": 4.1667,
+                "mois_58": 6.3
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 8.4,
+                "legal": 5.8333,
+                "mois_58": 9.6
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 10.5,
+                "legal": 7.5,
+                "mois_58": 12
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 14.4,
+                "legal": 9.1667,
+                "mois_58": 16.2
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 19.2,
+                "legal": 12.5,
+                "mois_58": 21.6
+              }
+            ]
+          },
+          {
+            "motifs": [
+              "inaptitude_pro"
+            ],
+            "salaries": "Non-cadres (classes 1 à 4)",
+            "formule": "Assurances (art. 92) : 3 % du traitement annuel par année = 0,36 mois × 10 = 3,6 mois",
+            "anciennete_min_mois": 60,
+            "comparaison_legal": "moins_favorable",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0,
+                "legal": 1.0
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 1.5,
+                "legal": 2.5,
+                "mois_58": 1.8
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 2.4,
+                "legal": 4.0,
+                "mois_58": 2.88
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 3.6,
+                "legal": 5.0,
+                "mois_58": 4.2
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 5.4,
+                "legal": 8.3333,
+                "mois_58": 6.3
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 8.4,
+                "legal": 11.6667,
+                "mois_58": 9.6
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 10.5,
+                "legal": 15.0,
+                "mois_58": 12
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 14.4,
+                "legal": 18.3333,
+                "mois_58": 16.2
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 19.2,
+                "legal": 25.0,
+                "mois_58": 21.6
+              }
+            ]
+          },
+          {
+            "motifs": [
+              "mise_retraite"
+            ],
+            "salaries": "Non-cadres (classes 1 à 4)",
+            "formule": "Assurances mise à la retraite (art. 93) : 1/10 de mois par année + 1/15 au-delà de 10 ans = 1 mois",
+            "anciennete_min_mois": 8,
+            "comparaison_legal": "moins_favorable",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0.25,
+                "legal": 0.25
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0.2,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 0.5,
+                "legal": 1.25
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 0.8,
+                "legal": 2.0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 1,
+                "legal": 2.5
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 1.8333,
+                "legal": 4.1667
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 2.6667,
+                "legal": 5.8333
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 3.5,
+                "legal": 7.5
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 4.3333,
+                "legal": 9.1667
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 6,
+                "legal": 12.5
+              }
+            ]
+          },
+          {
+            "motifs": [
+              "depart_retraite"
+            ],
+            "salaries": "Non-cadres (classes 1 à 4)",
+            "formule": "Assurances départ volontaire (art. 93) : 1/10 de mois par année × 10 = 1 mois",
+            "anciennete_min_mois": 120,
+            "comparaison_legal": "plus_favorable",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 0,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 0,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 1,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 1.5,
+                "legal": 1
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 2,
+                "legal": 1.5
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 2.5,
+                "legal": 1.5
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 3,
+                "legal": 2
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 4,
+                "legal": 2
+              }
+            ]
+          },
+          {
+            "motifs": [
+              "licenciement",
+              "inaptitude_non_pro",
+              "rupture_conventionnelle"
+            ],
+            "salaries": "Cadres (classes 5 à 7)",
+            "formule": "Assurances cadres (dispositions « Cadres », point 8) : 4,5 % de la rémunération annuelle par année comme cadre (10 an(s) × 0,54 mois) = 5,4 mois ; taux selon les 10 année(s) de présence",
+            "anciennete_min_mois": 60,
+            "comparaison_legal": "variable",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0,
+                "legal": 0.25
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 2.4,
+                "legal": 1.25,
+                "mois_58": 2.85
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 3.84,
+                "legal": 2.0,
+                "mois_58": 4.56
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 5.4,
+                "legal": 2.5,
+                "mois_58": 6.3
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 8.1,
+                "legal": 4.1667,
+                "mois_58": 9.45
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 12,
+                "legal": 5.8333,
+                "mois_58": 13.8
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 15,
+                "legal": 7.5,
+                "mois_58": 17.25
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 19.8,
+                "legal": 9.1667,
+                "mois_58": 22.5
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 26.4,
+                "legal": 12.5,
+                "mois_58": 30
+              }
+            ]
+          },
+          {
+            "motifs": [
+              "inaptitude_pro"
+            ],
+            "salaries": "Cadres (classes 5 à 7)",
+            "formule": "Assurances cadres (dispositions « Cadres », point 8) : 4,5 % de la rémunération annuelle par année comme cadre (10 an(s) × 0,54 mois) = 5,4 mois ; taux selon les 10 année(s) de présence",
+            "anciennete_min_mois": 60,
+            "comparaison_legal": "variable",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0,
+                "legal": 1.0
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 2.4,
+                "legal": 2.5,
+                "mois_58": 2.85
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 3.84,
+                "legal": 4.0,
+                "mois_58": 4.56
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 5.4,
+                "legal": 5.0,
+                "mois_58": 6.3
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 8.1,
+                "legal": 8.3333,
+                "mois_58": 9.45
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 12,
+                "legal": 11.6667,
+                "mois_58": 13.8
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 15,
+                "legal": 15.0,
+                "mois_58": 17.25
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 19.8,
+                "legal": 18.3333,
+                "mois_58": 22.5
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 26.4,
+                "legal": 25.0,
+                "mois_58": 30
+              }
+            ]
+          },
+          {
+            "motifs": [
+              "mise_retraite"
+            ],
+            "salaries": "Cadres (classes 5 à 7)",
+            "formule": "Assurances mise à la retraite (art. 93) : 1/10 de mois par année + 1/15 au-delà de 10 ans = 1 mois",
+            "anciennete_min_mois": 8,
+            "comparaison_legal": "moins_favorable",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0.25,
+                "legal": 0.25
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0.2,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 0.5,
+                "legal": 1.25
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 0.8,
+                "legal": 2.0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 1,
+                "legal": 2.5
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 1.8333,
+                "legal": 4.1667
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 2.6667,
+                "legal": 5.8333
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 3.5,
+                "legal": 7.5
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 4.3333,
+                "legal": 9.1667
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 6,
+                "legal": 12.5
+              }
+            ]
+          },
+          {
+            "motifs": [
+              "depart_retraite"
+            ],
+            "salaries": "Cadres (classes 5 à 7)",
+            "formule": "Assurances départ volontaire (art. 93) : 1/10 de mois par année × 10 = 1 mois",
+            "anciennete_min_mois": 120,
+            "comparaison_legal": "plus_favorable",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 0,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 0,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 1,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 1.5,
+                "legal": 1
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 2,
+                "legal": 1.5
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 2.5,
+                "legal": 1.5
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 3,
+                "legal": 2
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 4,
+                "legal": 2
+              }
+            ]
+          }
+        ],
+        "majoration_age": true,
+        "notes": [
+          "Relu sur Légifrance (art. 92 et 93). Licenciement, non-cadres (art. 92) : plus de 3 ans ; par année, un pourcentage du traitement annuel fixé selon l'ancienneté totale : 2,5 % (moins de 10 ans), 3 % (10 à 19 ans), 3,5 % (20 à 29 ans), 4 % (30 ans et plus), soit 0,30, 0,36, 0,42 ou 0,48 mois par année ; + 0,5 % (0,06 mois) par année à partir de 50 ans ; prorata ; base : moyenne des 12 derniers mois.",
+          "Départ volontaire (art. 93) : 10 ans ; 1/10 de mois par année. Mise à la retraite : 2 ans ; 1/10 de mois par année + 1/15 par année au-delà de 10 ans, au moins l'indemnité légale.",
+          "Mise à la retraite anticipée (art. 93 b, relu le 28/11/2026) : indemnité réduite (100 % à 80 %… 20 % de l'indemnité de licenciement entre 60 et 64 ans) pour une mise à la retraite avant l'âge normal. Ce cas n'existe plus depuis 2010 (mise à la retraite à 70 ans, ou dès 67 ans avec l'accord du salarié) : non modélisé.",
+          "Cadres (classes 5 à 7, dispositions particulières « Cadres » du 27 mai 1992, point 8, étendu, relu sur Légifrance le 05/12/2026) : pour les années comme cadre (affiliation à l'Agirc), 4 % de la rémunération annuelle par année (moins de 10 ans de présence), 4,5 % (10 à 19 ans), 5 % (20 à 29 ans), 5,5 % (30 ans et plus), soit 0,48, 0,54, 0,60 ou 0,66 mois ; les années comme non-cadre suivent l'art. 92 (champ « dont ancienneté comme cadre ») ; à 50 ans révolus, + 0,75 % par année comme cadre et + 0,5 % par année comme non-cadre. Le taux est lu selon le nombre total d'années de présence.",
+          "Inaptitude d'origine professionnelle : l'indemnité conventionnelle est doublée (lecture de l'outil de calcul d'indemnités)."
+        ]
+      },
+      "notes": [
+        "Reprise automatique de l'outil de calcul d'indemnités V4.10 (moteur contrôlé contre le simulateur du Code du travail numérique). Barème en mois de salaire de référence, calculé pour un salarié de 45 ans (et 58 ans si l'âge change le montant)."
+      ]
+    }
+  ],
+  "sans_disposition": {
+    "primes": "Pas de 13e mois conventionnel ; structure de rémunération libre, comparée en annuel à la RMA."
+  }
+}

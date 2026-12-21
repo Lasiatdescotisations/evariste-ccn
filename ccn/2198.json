@@ -1,0 +1,2274 @@
+{
+  "idcc": "2198",
+  "titre": "Convention collective nationale du commerce à distance et du e-commerce du 6 février 2001",
+  "titre_court": "Commerce à distance et e-commerce",
+  "mots_cles": [
+    "vente à distance",
+    "VAD",
+    "vente par correspondance",
+    "VPC",
+    "e-commerce",
+    "commerce en ligne",
+    "vente en ligne",
+    "catalogue"
+  ],
+  "kali": {
+    "cont": "KALICONT000005635798",
+    "piste": "2026-12-21"
+  },
+  "classifications": [
+    {
+      "id": "classif",
+      "libelle": "Catégories A à H, niveaux débutant, maîtrisant et référent (accord du 30 juin 2021)",
+      "niveaux": [
+        {
+          "id": "A-debutant",
+          "libelle": "Catégorie A, niveau débutant",
+          "categorie": "employe",
+          "alias_dsn": [
+            "^\\s*(cat(egorie)?)?\\s*A\\W*deb"
+          ]
+        },
+        {
+          "id": "A-maitrisant",
+          "libelle": "Catégorie A, niveau maîtrisant",
+          "categorie": "employe",
+          "alias_dsn": [
+            "^\\s*(cat(egorie)?)?\\s*A\\W*mai"
+          ]
+        },
+        {
+          "id": "A-referent",
+          "libelle": "Catégorie A, niveau référent",
+          "categorie": "employe",
+          "alias_dsn": [
+            "^\\s*(cat(egorie)?)?\\s*A\\W*ref"
+          ]
+        },
+        {
+          "id": "B-debutant",
+          "libelle": "Catégorie B, niveau débutant",
+          "categorie": "employe",
+          "alias_dsn": [
+            "^\\s*(cat(egorie)?)?\\s*B\\W*deb"
+          ]
+        },
+        {
+          "id": "B-maitrisant",
+          "libelle": "Catégorie B, niveau maîtrisant",
+          "categorie": "employe",
+          "alias_dsn": [
+            "^\\s*(cat(egorie)?)?\\s*B\\W*mai"
+          ]
+        },
+        {
+          "id": "B-referent",
+          "libelle": "Catégorie B, niveau référent",
+          "categorie": "employe",
+          "alias_dsn": [
+            "^\\s*(cat(egorie)?)?\\s*B\\W*ref"
+          ]
+        },
+        {
+          "id": "C-debutant",
+          "libelle": "Catégorie C, niveau débutant",
+          "categorie": "employe",
+          "alias_dsn": [
+            "^\\s*(cat(egorie)?)?\\s*C\\W*deb"
+          ]
+        },
+        {
+          "id": "C-maitrisant",
+          "libelle": "Catégorie C, niveau maîtrisant",
+          "categorie": "employe",
+          "alias_dsn": [
+            "^\\s*(cat(egorie)?)?\\s*C\\W*mai"
+          ]
+        },
+        {
+          "id": "C-referent",
+          "libelle": "Catégorie C, niveau référent",
+          "categorie": "employe",
+          "alias_dsn": [
+            "^\\s*(cat(egorie)?)?\\s*C\\W*ref"
+          ]
+        },
+        {
+          "id": "D-debutant",
+          "libelle": "Catégorie D, niveau débutant",
+          "categorie": "agent_maitrise",
+          "alias_dsn": [
+            "^\\s*(cat(egorie)?)?\\s*D\\W*deb"
+          ]
+        },
+        {
+          "id": "D-maitrisant",
+          "libelle": "Catégorie D, niveau maîtrisant",
+          "categorie": "agent_maitrise",
+          "alias_dsn": [
+            "^\\s*(cat(egorie)?)?\\s*D\\W*mai"
+          ]
+        },
+        {
+          "id": "D-referent",
+          "libelle": "Catégorie D, niveau référent",
+          "categorie": "agent_maitrise",
+          "alias_dsn": [
+            "^\\s*(cat(egorie)?)?\\s*D\\W*ref"
+          ]
+        },
+        {
+          "id": "E-debutant",
+          "libelle": "Catégorie E, niveau débutant",
+          "categorie": "agent_maitrise",
+          "alias_dsn": [
+            "^\\s*(cat(egorie)?)?\\s*E\\W*deb"
+          ]
+        },
+        {
+          "id": "E-maitrisant",
+          "libelle": "Catégorie E, niveau maîtrisant",
+          "categorie": "agent_maitrise",
+          "alias_dsn": [
+            "^\\s*(cat(egorie)?)?\\s*E\\W*mai"
+          ]
+        },
+        {
+          "id": "E-referent",
+          "libelle": "Catégorie E, niveau référent",
+          "categorie": "agent_maitrise",
+          "alias_dsn": [
+            "^\\s*(cat(egorie)?)?\\s*E\\W*ref"
+          ]
+        },
+        {
+          "id": "F-debutant",
+          "libelle": "Catégorie F, niveau débutant",
+          "categorie": "cadre",
+          "alias_dsn": [
+            "^\\s*(cat(egorie)?)?\\s*F\\W*deb"
+          ]
+        },
+        {
+          "id": "F-maitrisant",
+          "libelle": "Catégorie F, niveau maîtrisant",
+          "categorie": "cadre",
+          "alias_dsn": [
+            "^\\s*(cat(egorie)?)?\\s*F\\W*mai"
+          ]
+        },
+        {
+          "id": "F-referent",
+          "libelle": "Catégorie F, niveau référent",
+          "categorie": "cadre",
+          "alias_dsn": [
+            "^\\s*(cat(egorie)?)?\\s*F\\W*ref"
+          ]
+        },
+        {
+          "id": "G-debutant",
+          "libelle": "Catégorie G, niveau débutant",
+          "categorie": "cadre",
+          "alias_dsn": [
+            "^\\s*(cat(egorie)?)?\\s*G\\W*deb"
+          ]
+        },
+        {
+          "id": "G-maitrisant",
+          "libelle": "Catégorie G, niveau maîtrisant",
+          "categorie": "cadre",
+          "alias_dsn": [
+            "^\\s*(cat(egorie)?)?\\s*G\\W*mai"
+          ]
+        },
+        {
+          "id": "G-referent",
+          "libelle": "Catégorie G, niveau référent",
+          "categorie": "cadre",
+          "alias_dsn": [
+            "^\\s*(cat(egorie)?)?\\s*G\\W*ref"
+          ]
+        },
+        {
+          "id": "H-maitrisant",
+          "libelle": "Catégorie H, niveau maîtrisant",
+          "categorie": "cadre",
+          "alias_dsn": [
+            "^\\s*(cat(egorie)?)?\\s*H\\W*mai"
+          ]
+        },
+        {
+          "id": "H-referent",
+          "libelle": "Catégorie H, niveau référent",
+          "categorie": "cadre",
+          "alias_dsn": [
+            "^\\s*(cat(egorie)?)?\\s*H\\W*ref"
+          ]
+        }
+      ]
+    }
+  ],
+  "regles": [
+    {
+      "id": "minima.2026-04",
+      "theme": "minima",
+      "effet": {
+        "debut": "2026-04-01",
+        "condition": "Accord du 9 février 2026, applicable au 1er avril 2026 (étendu par arrêté du 4 mai 2026, JO du 10 mai 2026)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-21",
+      "source": [
+        {
+          "texte": "KALITEXT000054303914",
+          "titre_texte": "Accord du 9 février 2026 relatif aux minima conventionnels",
+          "article": "KALIARTI000054303931",
+          "num": "Annexe 1",
+          "extension": "2026-05-10"
+        },
+        {
+          "texte": "KALITEXT000054303914",
+          "titre_texte": "Accord du 9 février 2026 relatif aux minima conventionnels",
+          "article": "KALIARTI000054303917",
+          "num": "1er",
+          "extension": "2026-05-10"
+        }
+      ],
+      "parametres": {
+        "unite": "mensuel",
+        "base_horaire_mensuelle": 151.67,
+        "valeurs": [
+          {
+            "niveau": "A-debutant",
+            "montant": 1823.03
+          },
+          {
+            "niveau": "A-maitrisant",
+            "montant": 1859
+          },
+          {
+            "niveau": "A-referent",
+            "montant": 1932
+          },
+          {
+            "niveau": "B-debutant",
+            "montant": 1861
+          },
+          {
+            "niveau": "B-maitrisant",
+            "montant": 1898
+          },
+          {
+            "niveau": "B-referent",
+            "montant": 1973
+          },
+          {
+            "niveau": "C-debutant",
+            "montant": 1899
+          },
+          {
+            "niveau": "C-maitrisant",
+            "montant": 1937
+          },
+          {
+            "niveau": "C-referent",
+            "montant": 2013
+          },
+          {
+            "niveau": "D-debutant",
+            "montant": 2042
+          },
+          {
+            "niveau": "D-maitrisant",
+            "montant": 2083
+          },
+          {
+            "niveau": "D-referent",
+            "montant": 2165
+          },
+          {
+            "niveau": "E-debutant",
+            "montant": 2473
+          },
+          {
+            "niveau": "E-maitrisant",
+            "montant": 2522
+          },
+          {
+            "niveau": "E-referent",
+            "montant": 2621
+          },
+          {
+            "niveau": "F-debutant",
+            "montant": 2731
+          },
+          {
+            "niveau": "F-maitrisant",
+            "montant": 2786
+          },
+          {
+            "niveau": "F-referent",
+            "montant": 2895
+          },
+          {
+            "niveau": "G-debutant",
+            "montant": 3422
+          },
+          {
+            "niveau": "G-maitrisant",
+            "montant": 3490
+          },
+          {
+            "niveau": "G-referent",
+            "montant": 3627
+          },
+          {
+            "niveau": "H-maitrisant",
+            "montant": 4566
+          },
+          {
+            "niveau": "H-referent",
+            "montant": 4743
+          }
+        ]
+      },
+      "notes": [
+        "Rémunérations mensuelles brutes minimales hiérarchiques, base 35 heures, au prorata du temps de présence.",
+        "Passage du niveau débutant au niveau maîtrisant : 9 mois (A à C), 12 mois (D, E), 18 mois (F, G).",
+        "Sous le SMIC mensuel (1 897,35 €) : A débutant et maîtrisant, B débutant (1 861 €) : le SMIC s'applique."
+      ]
+    },
+    {
+      "id": "rag",
+      "theme": "assiette_minima",
+      "effet": {
+        "debut": "2026-04-01",
+        "condition": "Accord du 9 février 2026, applicable au 1er avril 2026 (étendu par arrêté du 4 mai 2026, JO du 10 mai 2026)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-21",
+      "source": [
+        {
+          "texte": "KALITEXT000054303914",
+          "titre_texte": "Accord du 9 février 2026 relatif aux minima conventionnels",
+          "article": "KALIARTI000054303917",
+          "num": "1er",
+          "extension": "2026-05-10"
+        }
+      ],
+      "parametres": {
+        "periode": "mensuelle",
+        "inclus": [
+          "Tous les éléments bruts de salaire soumis à cotisations, quelles qu'en soient la nature et la périodicité"
+        ],
+        "exclus": [
+          "Heures supplémentaires",
+          "Prime ou gratification annuelle (art. 30)",
+          "Majorations de salaire conventionnelles",
+          "Primes liées aux contraintes de l'emploi",
+          "Intéressement et participation",
+          "Remboursements de frais"
+        ],
+        "formule": "Éléments bruts soumis à cotisations, hors exclusions ≥ minimum du niveau, au prorata du temps de présence."
+      }
+    },
+    {
+      "id": "primes",
+      "theme": "primes",
+      "effet": {
+        "debut": "2022-04-14",
+        "condition": "Convention du 6 février 2001 et ses avenants catégoriels étendus par arrêté du 10 avril 2002 (JO du 23 avril 2002) ; article dans sa version étendue en vigueur."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-21",
+      "source": [
+        {
+          "texte": "KALITEXT000005672054",
+          "titre_texte": "Convention collective nationale du commerce à distance et du e-commerce du 6 février 2001",
+          "article": "KALIARTI000044109591",
+          "num": "30",
+          "extension": "2022-04-13"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "fin_annee",
+            "libelle": "Prime annuelle : au moins 2/3 de 1/12 des salaires bruts des 12 derniers mois",
+            "taux": 5.56,
+            "assiette": "Salaires bruts perçus au cours des 12 derniers mois",
+            "periodicite": "annuelle"
+          }
+        ]
+      },
+      "notes": [
+        "Modalités d'attribution fixées dans l'entreprise ; absences pour accident du travail et maladie professionnelle assimilées à du travail effectif.",
+        "Réserve d'extension : un accord d'entreprise peut prévoir autrement (L2253-1 à L2253-3)."
+      ]
+    },
+    {
+      "id": "essai",
+      "theme": "periode_essai",
+      "effet": {
+        "debut": "2011-01-01",
+        "condition": "Convention du 6 février 2001 et ses avenants catégoriels étendus par arrêté du 10 avril 2002 (JO du 23 avril 2002) ; article dans sa version étendue en vigueur."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-21",
+      "source": [
+        {
+          "texte": "KALITEXT000005672062",
+          "titre_texte": "Avenant « Ouvriers et employés » du 6 février 2001",
+          "article": "KALIARTI000023321072",
+          "num": "2"
+        },
+        {
+          "texte": "KALITEXT000005672060",
+          "titre_texte": "Avenant « Agents de maîtrise et techniciens » du 6 février 2001",
+          "article": "KALIARTI000023321063",
+          "num": "4"
+        },
+        {
+          "texte": "KALITEXT000024688443",
+          "titre_texte": "Avenant « Cadres » du 6 février 2001",
+          "article": "KALIARTI000023321051",
+          "num": "4"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "categories": [
+              "employe"
+            ],
+            "duree": 1,
+            "unite": "mois",
+            "renouvellement": 1
+          },
+          {
+            "categories": [
+              "agent_maitrise"
+            ],
+            "duree": 2,
+            "unite": "mois",
+            "renouvellement": 2,
+            "condition": "3 mois renouvelables 3 mois si une formation est indispensable à la tenue du poste"
+          },
+          {
+            "categories": [
+              "cadre"
+            ],
+            "duree": 3,
+            "unite": "mois",
+            "renouvellement": 3,
+            "condition": "4 mois renouvelables 4 mois pour des fonctions spécifiques, par accord motivé"
+          }
+        ]
+      },
+      "notes": [
+        "Renouvellement après un entretien et accord écrit du salarié."
+      ]
+    },
+    {
+      "id": "preavis",
+      "theme": "preavis",
+      "effet": {
+        "debut": "2002-04-24",
+        "condition": "Convention du 6 février 2001 et ses avenants catégoriels étendus par arrêté du 10 avril 2002 (JO du 23 avril 2002) ; article dans sa version étendue en vigueur."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-21",
+      "source": [
+        {
+          "texte": "KALITEXT000005672062",
+          "titre_texte": "Avenant « Ouvriers et employés » du 6 février 2001",
+          "article": "KALIARTI000005832375",
+          "num": "15"
+        },
+        {
+          "texte": "KALITEXT000005672060",
+          "titre_texte": "Avenant « Agents de maîtrise et techniciens » du 6 février 2001",
+          "article": "KALIARTI000024688448",
+          "num": "13"
+        },
+        {
+          "texte": "KALITEXT000024688443",
+          "titre_texte": "Avenant « Cadres » du 6 février 2001",
+          "article": "KALIARTI000005832328",
+          "num": "14"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "motif": "tous",
+            "categories": [
+              "employe"
+            ],
+            "duree": 1,
+            "unite": "semaines",
+            "condition": "Ouvrier de moins de 6 mois de présence"
+          },
+          {
+            "motif": "tous",
+            "categories": [
+              "employe"
+            ],
+            "anciennete_min_annees": 0.5,
+            "duree": 1,
+            "unite": "mois",
+            "condition": "Ouvrier de 6 mois à 2 ans ; employé de moins de 2 ans : 1 mois dès l'embauche"
+          },
+          {
+            "motif": "demission",
+            "categories": [
+              "employe"
+            ],
+            "anciennete_min_annees": 2,
+            "duree": 1,
+            "unite": "mois"
+          },
+          {
+            "motif": "licenciement",
+            "categories": [
+              "employe"
+            ],
+            "anciennete_min_annees": 2,
+            "duree": 2,
+            "unite": "mois"
+          },
+          {
+            "motif": "demission",
+            "categories": [
+              "agent_maitrise"
+            ],
+            "duree": 1,
+            "unite": "mois",
+            "condition": "Catégorie D : le mois en cours et le mois suivant (catégorie E : le mois en cours et les 2 suivants)"
+          },
+          {
+            "motif": "licenciement",
+            "categories": [
+              "agent_maitrise"
+            ],
+            "duree": 2,
+            "unite": "mois",
+            "condition": "Le mois en cours et les 2 mois suivants"
+          },
+          {
+            "motif": "tous",
+            "categories": [
+              "cadre"
+            ],
+            "duree": 3,
+            "unite": "mois",
+            "condition": "À partir du 1er jour du mois suivant la notification"
+          }
+        ]
+      },
+      "notes": [
+        "Recherche d'emploi : ouvriers et employés 2 heures par jour (non payées en cas de démission) ; agents de maîtrise et cadres 50 heures par mois."
+      ]
+    },
+    {
+      "id": "maladie.employe",
+      "theme": "maladie",
+      "effet": {
+        "debut": "2002-04-24",
+        "condition": "Convention du 6 février 2001 et ses avenants catégoriels étendus par arrêté du 10 avril 2002 (JO du 23 avril 2002) ; article dans sa version étendue en vigueur."
+      },
+      "champ": {
+        "categories": [
+          "employe"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-21",
+      "source": [
+        {
+          "texte": "KALITEXT000005672062",
+          "titre_texte": "Avenant « Ouvriers et employés » du 6 février 2001",
+          "article": "KALIARTI000005832374",
+          "num": "14"
+        }
+      ],
+      "parametres": {
+        "origine": "non_professionnelle",
+        "carence_jours": 0,
+        "anciennete_min_mois": 0,
+        "deduction_ij": "brutes",
+        "assiette": "brut",
+        "plafond_net": true,
+        "base": "Salaire que le salarié aurait perçu",
+        "paliers": [
+          {
+            "anciennete_min_annees": 0.5,
+            "periodes": [
+              {
+                "jours": 30,
+                "taux": 100
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 1,
+            "periodes": [
+              {
+                "jours": 60,
+                "taux": 100
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 5,
+            "periodes": [
+              {
+                "jours": 90,
+                "taux": 100
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 10,
+            "periodes": [
+              {
+                "jours": 120,
+                "taux": 100
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 20,
+            "periodes": [
+              {
+                "jours": 180,
+                "taux": 100
+              }
+            ]
+          }
+        ]
+      },
+      "notes": [
+        "Ouvriers et employés : complément sur la base de l'horaire légal, dans la limite de 4 arrêts indemnisés par année civile et d'un total sur 12 mois.",
+        "Pas de délai de carence conventionnel mentionné ; IJ de sécurité sociale déduites (lecture à confirmer)."
+      ]
+    },
+    {
+      "id": "maladie.employe.at",
+      "theme": "maladie",
+      "effet": {
+        "debut": "2002-04-24",
+        "condition": "Convention du 6 février 2001 et ses avenants catégoriels étendus par arrêté du 10 avril 2002 (JO du 23 avril 2002) ; article dans sa version étendue en vigueur."
+      },
+      "champ": {
+        "categories": [
+          "employe"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-21",
+      "source": [
+        {
+          "texte": "KALITEXT000005672062",
+          "titre_texte": "Avenant « Ouvriers et employés » du 6 février 2001",
+          "article": "KALIARTI000005832374",
+          "num": "14"
+        }
+      ],
+      "parametres": {
+        "origine": "professionnelle",
+        "carence_jours": 0,
+        "anciennete_min_mois": 0,
+        "deduction_ij": "brutes",
+        "assiette": "brut",
+        "plafond_net": true,
+        "base": "Salaire que le salarié aurait perçu",
+        "paliers": [
+          {
+            "anciennete_min_annees": 0,
+            "periodes": [
+              {
+                "jours": 60,
+                "taux": 100
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 1,
+            "periodes": [
+              {
+                "jours": 120,
+                "taux": 100
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 5,
+            "periodes": [
+              {
+                "jours": 180,
+                "taux": 100
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 10,
+            "periodes": [
+              {
+                "jours": 240,
+                "taux": 100
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 20,
+            "periodes": [
+              {
+                "jours": 365,
+                "taux": 100
+              }
+            ]
+          }
+        ]
+      },
+      "notes": [
+        "Maladie professionnelle ou accident sur les lieux de travail : 2 mois dès l'embauche, puis 4, 6, 8 et 12 mois."
+      ]
+    },
+    {
+      "id": "maladie.agent_maitrise",
+      "theme": "maladie",
+      "effet": {
+        "debut": "2002-04-24",
+        "condition": "Convention du 6 février 2001 et ses avenants catégoriels étendus par arrêté du 10 avril 2002 (JO du 23 avril 2002) ; article dans sa version étendue en vigueur."
+      },
+      "champ": {
+        "categories": [
+          "agent_maitrise"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-21",
+      "source": [
+        {
+          "texte": "KALITEXT000005672060",
+          "titre_texte": "Avenant « Agents de maîtrise et techniciens » du 6 février 2001",
+          "article": "KALIARTI000005832344",
+          "num": "7"
+        }
+      ],
+      "parametres": {
+        "origine": "non_professionnelle",
+        "carence_jours": 0,
+        "anciennete_min_mois": 0,
+        "deduction_ij": "brutes",
+        "assiette": "brut",
+        "plafond_net": true,
+        "base": "Salaire que le salarié aurait perçu",
+        "paliers": [
+          {
+            "anciennete_min_annees": 0,
+            "periodes": [
+              {
+                "jours": 30,
+                "taux": 100
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 0.5,
+            "periodes": [
+              {
+                "jours": 90,
+                "taux": 100
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 2,
+            "periodes": [
+              {
+                "jours": 120,
+                "taux": 100
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 5,
+            "periodes": [
+              {
+                "jours": 180,
+                "taux": 100
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 10,
+            "periodes": [
+              {
+                "jours": 240,
+                "taux": 100
+              }
+            ]
+          }
+        ]
+      },
+      "notes": [
+        "Agents de maîtrise et techniciens : salaire maintenu (hors primes aléatoires), IJSS et part employeur de la prévoyance déduites, après la période d'essai."
+      ]
+    },
+    {
+      "id": "maladie.agent_maitrise.at",
+      "theme": "maladie",
+      "effet": {
+        "debut": "2002-04-24",
+        "condition": "Convention du 6 février 2001 et ses avenants catégoriels étendus par arrêté du 10 avril 2002 (JO du 23 avril 2002) ; article dans sa version étendue en vigueur."
+      },
+      "champ": {
+        "categories": [
+          "agent_maitrise"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-21",
+      "source": [
+        {
+          "texte": "KALITEXT000005672060",
+          "titre_texte": "Avenant « Agents de maîtrise et techniciens » du 6 février 2001",
+          "article": "KALIARTI000005832344",
+          "num": "7"
+        }
+      ],
+      "parametres": {
+        "origine": "professionnelle",
+        "carence_jours": 0,
+        "anciennete_min_mois": 0,
+        "deduction_ij": "brutes",
+        "assiette": "brut",
+        "plafond_net": true,
+        "base": "Salaire que le salarié aurait perçu",
+        "paliers": [
+          {
+            "anciennete_min_annees": 0,
+            "periodes": [
+              {
+                "jours": 60,
+                "taux": 100
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 0.5,
+            "periodes": [
+              {
+                "jours": 180,
+                "taux": 100
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 2,
+            "periodes": [
+              {
+                "jours": 240,
+                "taux": 100
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 5,
+            "periodes": [
+              {
+                "jours": 360,
+                "taux": 100
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 10,
+            "periodes": [
+              {
+                "jours": 480,
+                "taux": 100
+              }
+            ]
+          }
+        ]
+      },
+      "notes": [
+        "Durées doublées en cas de maladie professionnelle ou d'accident du travail."
+      ]
+    },
+    {
+      "id": "maladie.cadre",
+      "theme": "maladie",
+      "effet": {
+        "debut": "2002-04-24",
+        "condition": "Convention du 6 février 2001 et ses avenants catégoriels étendus par arrêté du 10 avril 2002 (JO du 23 avril 2002) ; article dans sa version étendue en vigueur."
+      },
+      "champ": {
+        "categories": [
+          "cadre"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-21",
+      "source": [
+        {
+          "texte": "KALITEXT000024688443",
+          "titre_texte": "Avenant « Cadres » du 6 février 2001",
+          "article": "KALIARTI000005832318",
+          "num": "6"
+        }
+      ],
+      "parametres": {
+        "origine": "non_professionnelle",
+        "carence_jours": 0,
+        "anciennete_min_mois": 0,
+        "deduction_ij": "brutes",
+        "assiette": "brut",
+        "plafond_net": true,
+        "base": "Salaire que le salarié aurait perçu",
+        "paliers": [
+          {
+            "anciennete_min_annees": 0,
+            "periodes": [
+              {
+                "jours": 30,
+                "taux": 100
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 0.5,
+            "periodes": [
+              {
+                "jours": 90,
+                "taux": 100
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 2,
+            "periodes": [
+              {
+                "jours": 180,
+                "taux": 100
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 5,
+            "periodes": [
+              {
+                "jours": 210,
+                "taux": 100
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 8,
+            "periodes": [
+              {
+                "jours": 240,
+                "taux": 100
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 11,
+            "periodes": [
+              {
+                "jours": 270,
+                "taux": 100
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 14,
+            "periodes": [
+              {
+                "jours": 300,
+                "taux": 100
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 17,
+            "periodes": [
+              {
+                "jours": 330,
+                "taux": 100
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 20,
+            "periodes": [
+              {
+                "jours": 360,
+                "taux": 100
+              }
+            ]
+          }
+        ]
+      },
+      "notes": [
+        "Cadres : 6 mois à partir de 2 ans, + 1 mois par tranche de 3 ans, 12 mois au plus ; IJ de sécurité sociale et de prévoyance paritaire déduites."
+      ]
+    },
+    {
+      "id": "maladie.cadre.at",
+      "theme": "maladie",
+      "effet": {
+        "debut": "2002-04-24",
+        "condition": "Convention du 6 février 2001 et ses avenants catégoriels étendus par arrêté du 10 avril 2002 (JO du 23 avril 2002) ; article dans sa version étendue en vigueur."
+      },
+      "champ": {
+        "categories": [
+          "cadre"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-21",
+      "source": [
+        {
+          "texte": "KALITEXT000024688443",
+          "titre_texte": "Avenant « Cadres » du 6 février 2001",
+          "article": "KALIARTI000005832318",
+          "num": "6"
+        }
+      ],
+      "parametres": {
+        "origine": "professionnelle",
+        "carence_jours": 0,
+        "anciennete_min_mois": 0,
+        "deduction_ij": "brutes",
+        "assiette": "brut",
+        "plafond_net": true,
+        "base": "Salaire que le salarié aurait perçu",
+        "paliers": [
+          {
+            "anciennete_min_annees": 0,
+            "periodes": [
+              {
+                "jours": 60,
+                "taux": 100
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 0.5,
+            "periodes": [
+              {
+                "jours": 180,
+                "taux": 100
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 2,
+            "periodes": [
+              {
+                "jours": 360,
+                "taux": 100
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 5,
+            "periodes": [
+              {
+                "jours": 420,
+                "taux": 100
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 8,
+            "periodes": [
+              {
+                "jours": 480,
+                "taux": 100
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 11,
+            "periodes": [
+              {
+                "jours": 540,
+                "taux": 100
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 14,
+            "periodes": [
+              {
+                "jours": 600,
+                "taux": 100
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 17,
+            "periodes": [
+              {
+                "jours": 660,
+                "taux": 100
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 20,
+            "periodes": [
+              {
+                "jours": 720,
+                "taux": 100
+              }
+            ]
+          }
+        ]
+      },
+      "notes": [
+        "Durées doublées en cas de maladie professionnelle ou d'accident du travail."
+      ]
+    },
+    {
+      "id": "majorations",
+      "theme": "majorations",
+      "effet": {
+        "debut": "2002-04-24",
+        "condition": "Convention du 6 février 2001 et ses avenants catégoriels étendus par arrêté du 10 avril 2002 (JO du 23 avril 2002) ; article dans sa version étendue en vigueur."
+      },
+      "champ": {
+        "categories": [
+          "employe"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-21",
+      "source": [
+        {
+          "texte": "KALITEXT000005672062",
+          "titre_texte": "Avenant « Ouvriers et employés » du 6 février 2001",
+          "article": "KALIARTI000005832369",
+          "num": "10"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "nuit",
+            "libelle": "Heures supplémentaires exceptionnelles de nuit (ouvriers et employés)",
+            "taux": 50,
+            "unite": "pourcent"
+          },
+          {
+            "type": "dimanche",
+            "libelle": "Heures supplémentaires exceptionnelles le dimanche (ouvriers et employés)",
+            "taux": 100,
+            "unite": "pourcent"
+          },
+          {
+            "type": "jour_ferie",
+            "libelle": "Heures supplémentaires exceptionnelles un jour férié, en plus de l'indemnité du jour férié (ouvriers et employés)",
+            "taux": 100,
+            "unite": "pourcent"
+          }
+        ]
+      },
+      "notes": [
+        "Cumul avec les majorations légales d'heures supplémentaires.",
+        "Indemnité de rappel en dehors des heures de service : 1 heure au taux individuel."
+      ]
+    },
+    {
+      "id": "conges",
+      "theme": "conges",
+      "effet": {
+        "debut": "2002-04-24",
+        "condition": "Convention du 6 février 2001 et ses avenants catégoriels étendus par arrêté du 10 avril 2002 (JO du 23 avril 2002) ; article dans sa version étendue en vigueur."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-21",
+      "source": [
+        {
+          "texte": "KALITEXT000005672062",
+          "titre_texte": "Avenant « Ouvriers et employés » du 6 février 2001",
+          "article": "KALIARTI000005832372",
+          "num": "12"
+        },
+        {
+          "texte": "KALITEXT000005672060",
+          "titre_texte": "Avenant « Agents de maîtrise et techniciens » du 6 février 2001",
+          "article": "KALIARTI000005832346",
+          "num": "9"
+        },
+        {
+          "texte": "KALITEXT000024688443",
+          "titre_texte": "Avenant « Cadres » du 6 février 2001",
+          "article": "KALIARTI000005832321",
+          "num": "8"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "anciennete",
+            "libelle": "Congé d'ancienneté (ouvriers et employés)",
+            "jours": 1,
+            "anciennete_min_annees": 5,
+            "categories": [
+              "employe"
+            ]
+          },
+          {
+            "type": "anciennete",
+            "libelle": "Congé d'ancienneté (ouvriers et employés)",
+            "jours": 2,
+            "anciennete_min_annees": 10,
+            "categories": [
+              "employe"
+            ]
+          },
+          {
+            "type": "anciennete",
+            "libelle": "Congé d'ancienneté (ouvriers et employés)",
+            "jours": 3,
+            "anciennete_min_annees": 15,
+            "categories": [
+              "employe"
+            ]
+          },
+          {
+            "type": "anciennete",
+            "libelle": "Congé d'ancienneté (ouvriers et employés)",
+            "jours": 4,
+            "anciennete_min_annees": 20,
+            "categories": [
+              "employe"
+            ]
+          },
+          {
+            "type": "anciennete",
+            "libelle": "Congé d'ancienneté (agents de maîtrise et techniciens)",
+            "jours": 1,
+            "anciennete_min_annees": 5,
+            "categories": [
+              "agent_maitrise"
+            ]
+          },
+          {
+            "type": "anciennete",
+            "libelle": "Congé d'ancienneté (agents de maîtrise et techniciens)",
+            "jours": 2,
+            "anciennete_min_annees": 9,
+            "categories": [
+              "agent_maitrise"
+            ]
+          },
+          {
+            "type": "anciennete",
+            "libelle": "Congé d'ancienneté (agents de maîtrise et techniciens)",
+            "jours": 3,
+            "anciennete_min_annees": 13,
+            "categories": [
+              "agent_maitrise"
+            ]
+          },
+          {
+            "type": "anciennete",
+            "libelle": "Congé d'ancienneté (agents de maîtrise et techniciens)",
+            "jours": 4,
+            "anciennete_min_annees": 17,
+            "categories": [
+              "agent_maitrise"
+            ]
+          },
+          {
+            "type": "anciennete",
+            "libelle": "Congé d'ancienneté (agents de maîtrise et techniciens)",
+            "jours": 5,
+            "anciennete_min_annees": 20,
+            "categories": [
+              "agent_maitrise"
+            ]
+          },
+          {
+            "type": "anciennete",
+            "libelle": "Congé d'ancienneté (cadres)",
+            "jours": 2,
+            "anciennete_min_annees": 5,
+            "categories": [
+              "cadre"
+            ]
+          },
+          {
+            "type": "anciennete",
+            "libelle": "Congé d'ancienneté (cadres)",
+            "jours": 3,
+            "anciennete_min_annees": 8,
+            "categories": [
+              "cadre"
+            ]
+          },
+          {
+            "type": "anciennete",
+            "libelle": "Congé d'ancienneté (cadres)",
+            "jours": 4,
+            "anciennete_min_annees": 10,
+            "categories": [
+              "cadre"
+            ]
+          },
+          {
+            "type": "anciennete",
+            "libelle": "Congé d'ancienneté (cadres)",
+            "jours": 5,
+            "anciennete_min_annees": 15,
+            "categories": [
+              "cadre"
+            ]
+          },
+          {
+            "type": "anciennete",
+            "libelle": "Congé d'ancienneté (cadres)",
+            "jours": 6,
+            "anciennete_min_annees": 20,
+            "categories": [
+              "cadre"
+            ]
+          }
+        ]
+      },
+      "notes": [
+        "Ancienneté appréciée à la date anniversaire d'entrée ; congé à prendre dans les 12 mois (ouvriers et employés)."
+      ]
+    },
+    {
+      "id": "absences",
+      "theme": "absences",
+      "effet": {
+        "debut": "2019-06-05",
+        "condition": "Convention du 6 février 2001 et ses avenants catégoriels étendus par arrêté du 10 avril 2002 (JO du 23 avril 2002) ; article dans sa version étendue en vigueur."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-21",
+      "source": [
+        {
+          "texte": "KALITEXT000005672054",
+          "titre_texte": "Convention collective nationale du commerce à distance et du e-commerce du 6 février 2001",
+          "article": "KALIARTI000038553205",
+          "num": "25",
+          "extension": "2019-06-04"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "evenement": "mariage_pacs",
+            "libelle": "Mariage du salarié (1 semaine de date à date)",
+            "jours": 6,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "mariage_enfant",
+            "libelle": "Mariage d'un enfant",
+            "jours": 2,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "deces_conjoint",
+            "libelle": "Décès du conjoint (jusqu'aux funérailles, 4 jours si plus de 300 km)",
+            "jours": 3,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "deces_parent",
+            "libelle": "Décès du père ou de la mère",
+            "jours": 3,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "deces_enfant",
+            "libelle": "Décès d'un enfant",
+            "jours": 3,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "deces_beau_parent",
+            "libelle": "Décès d'un beau-parent vivant sous le toit du salarié (2 jours sinon)",
+            "jours": 3,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_grand_parent",
+            "libelle": "Décès d'un grand-parent (jour des funérailles)",
+            "jours": 1,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_frere_soeur",
+            "libelle": "Décès d'un frère ou d'une sœur (jour des funérailles)",
+            "jours": 1,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "autre",
+            "libelle": "Enfant à charge hospitalisé 4 jours (payés)",
+            "jours": 2,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "enfant_malade",
+            "libelle": "Enfant malade de moins de 16 ans, non payés (5 jours si moins d'un an ou 3 enfants)",
+            "jours": 3,
+            "unite": "ouvrables"
+          }
+        ]
+      },
+      "notes": [
+        "Naissance ou adoption : durée légale.",
+        "Les minima légaux (L3142-4) sont plus favorables pour le PACS, le décès d'un enfant (12 ou 14 jours), du conjoint, du partenaire, des parents, des beaux-parents, d'un frère ou d'une sœur (3 jours) et l'annonce du handicap d'un enfant (5 jours)."
+      ]
+    },
+    {
+      "id": "indemnites.2198",
+      "theme": "indemnites",
+      "effet": {
+        "debut": "2026-11-24",
+        "debut_estime": true,
+        "condition": "Règle en vigueur à la date de l'outil de calcul d'indemnités V4.10 (novembre 2026) ; date d'effet du texte non relevée."
+      },
+      "statut": "brouillon",
+      "source": [
+        {
+          "texte": "KALITEXT000005672062",
+          "titre_texte": "Avenant « Ouvriers et employés » du 6 février 2001 (commerce à distance et e-commerce)",
+          "article": "KALIARTI000050829281",
+          "num": "16"
+        },
+        {
+          "texte": "KALITEXT000005672060",
+          "titre_texte": "Avenant « Agents de maîtrise et techniciens » du 6 février 2001 (commerce à distance et e-commerce)",
+          "article": "KALIARTI000005832352",
+          "num": "14"
+        },
+        {
+          "texte": "KALITEXT000024688443",
+          "titre_texte": "Avenant « Cadres » du 6 février 2001 (commerce à distance et e-commerce)",
+          "article": "KALIARTI000005832329",
+          "num": "15"
+        }
+      ],
+      "parametres": {
+        "salaire_reference": "max_12_3",
+        "lignes": [
+          {
+            "motifs": [
+              "licenciement",
+              "inaptitude_non_pro",
+              "rupture_conventionnelle"
+            ],
+            "salaries": "Ouvriers et employés",
+            "formule": "Vente à distance ouvriers et employés : indemnité légale 2,5 mois (pas de majoration) = 2,5 mois",
+            "anciennete_min_mois": 8,
+            "comparaison_legal": "egal",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0.25,
+                "legal": 0.25
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0.5,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 1.25,
+                "legal": 1.25
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 2,
+                "legal": 2.0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 2.5,
+                "legal": 2.5,
+                "mois_58": 3
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 4.1667,
+                "legal": 4.1667,
+                "mois_58": 5.4167
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 5.8333,
+                "legal": 5.8333,
+                "mois_58": 7.5833
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 7.5,
+                "legal": 7.5,
+                "mois_58": 9.75
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 9.1667,
+                "legal": 9.1667,
+                "mois_58": 11.9167
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 12.5,
+                "legal": 12.5,
+                "mois_58": 16.25
+              }
+            ]
+          },
+          {
+            "motifs": [
+              "inaptitude_pro"
+            ],
+            "salaries": "Ouvriers et employés",
+            "formule": "Vente à distance ouvriers et employés : indemnité légale 2,5 mois (pas de majoration) = 2,5 mois",
+            "anciennete_min_mois": 8,
+            "comparaison_legal": "moins_favorable",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0.25,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0.5,
+                "legal": 1.0
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 1.25,
+                "legal": 2.5
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 2,
+                "legal": 4.0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 2.5,
+                "legal": 5.0,
+                "mois_58": 3
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 4.1667,
+                "legal": 8.3333,
+                "mois_58": 5.4167
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 5.8333,
+                "legal": 11.6667,
+                "mois_58": 7.5833
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 7.5,
+                "legal": 15.0,
+                "mois_58": 9.75
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 9.1667,
+                "legal": 18.3333,
+                "mois_58": 11.9167
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 12.5,
+                "legal": 25.0,
+                "mois_58": 16.25
+              }
+            ]
+          },
+          {
+            "motifs": [
+              "mise_retraite"
+            ],
+            "salaries": "Ouvriers et employés",
+            "formule": "Vente à distance ouvriers et employés (mise à la retraite : légal) : renvoi au calcul légal (1/4 de mois par année jusqu'à 10 ans, 1/3 au-delà) = 2,5 mois.",
+            "renvoi_legal": true,
+            "anciennete_min_mois": 8,
+            "comparaison_legal": "egal",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0.25,
+                "legal": 0.25
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0.5,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 1.25,
+                "legal": 1.25
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 2,
+                "legal": 2.0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 2.5,
+                "legal": 2.5
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 4.1667,
+                "legal": 4.1667
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 5.8333,
+                "legal": 5.8333
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 7.5,
+                "legal": 7.5
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 9.1667,
+                "legal": 9.1667
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 12.5,
+                "legal": 12.5
+              }
+            ]
+          },
+          {
+            "motifs": [
+              "depart_retraite"
+            ],
+            "salaries": "Ouvriers et employés",
+            "formule": "Vente à distance ouvriers et employés départ (art. 17) : 25 heures par année de présence × 10 = 250 h, soit 1,6483 mois sur 151,67 h",
+            "anciennete_min_mois": 6,
+            "comparaison_legal": "plus_favorable",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0.1648,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0.3297,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 0.8242,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 1.3187,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 1.6483,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 2.4725,
+                "legal": 1
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 3.2966,
+                "legal": 1.5
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 4.1208,
+                "legal": 1.5
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 4.9449,
+                "legal": 2
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 6.5933,
+                "legal": 2
+              }
+            ]
+          },
+          {
+            "motifs": [
+              "licenciement",
+              "inaptitude_non_pro",
+              "rupture_conventionnelle"
+            ],
+            "salaries": "Agents de maîtrise",
+            "formule": "Vente à distance agents de maîtrise (art. 14) : 3/10 de mois par année jusqu'à 5 ans, 4/10 de 6 à 10, 5/10 au-delà = 3,5 mois",
+            "anciennete_min_mois": 24,
+            "comparaison_legal": "variable",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0,
+                "legal": 0.25
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0.6,
+                "legal": 0.5,
+                "mois_58": 0.78
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 1.5,
+                "legal": 1.25,
+                "mois_58": 1.95
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 2.7,
+                "legal": 2.0,
+                "mois_58": 3.51
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 3.5,
+                "legal": 2.5,
+                "mois_58": 4.55
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 6,
+                "legal": 4.1667,
+                "mois_58": 7.8
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 8.5,
+                "legal": 5.8333,
+                "mois_58": 11.05
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 11,
+                "legal": 7.5,
+                "mois_58": 14.3
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 12,
+                "legal": 9.1667,
+                "mois_58": 15.6
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 12,
+                "legal": 12.5,
+                "mois_58": 15.6
+              }
+            ]
+          },
+          {
+            "motifs": [
+              "inaptitude_pro"
+            ],
+            "salaries": "Agents de maîtrise",
+            "formule": "Vente à distance agents de maîtrise (art. 14) : 3/10 de mois par année jusqu'à 5 ans, 4/10 de 6 à 10, 5/10 au-delà = 3,5 mois",
+            "anciennete_min_mois": 24,
+            "comparaison_legal": "moins_favorable",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0.6,
+                "legal": 1.0,
+                "mois_58": 0.78
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 1.5,
+                "legal": 2.5,
+                "mois_58": 1.95
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 2.7,
+                "legal": 4.0,
+                "mois_58": 3.51
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 3.5,
+                "legal": 5.0,
+                "mois_58": 4.55
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 6,
+                "legal": 8.3333,
+                "mois_58": 7.8
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 8.5,
+                "legal": 11.6667,
+                "mois_58": 11.05
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 11,
+                "legal": 15.0,
+                "mois_58": 14.3
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 12,
+                "legal": 18.3333,
+                "mois_58": 15.6
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 12,
+                "legal": 25.0,
+                "mois_58": 15.6
+              }
+            ]
+          },
+          {
+            "motifs": [
+              "mise_retraite"
+            ],
+            "salaries": "Agents de maîtrise",
+            "formule": "Vente à distance agents de maîtrise (art. 15) retraite : 10 an(s) d'ancienneté → 2 mois de salaire",
+            "anciennete_min_mois": 8,
+            "comparaison_legal": "moins_favorable",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0.25,
+                "legal": 0.25
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0.5,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 1,
+                "legal": 1.25
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 1,
+                "legal": 2.0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 2,
+                "legal": 2.5
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 3,
+                "legal": 4.1667
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 4,
+                "legal": 5.8333
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 5,
+                "legal": 7.5
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 5,
+                "legal": 9.1667
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 5,
+                "legal": 12.5
+              }
+            ]
+          },
+          {
+            "motifs": [
+              "depart_retraite"
+            ],
+            "salaries": "Agents de maîtrise",
+            "formule": "Vente à distance agents de maîtrise (art. 15) retraite : 10 an(s) d'ancienneté → 2 mois de salaire",
+            "anciennete_min_mois": 60,
+            "comparaison_legal": "plus_favorable",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 1,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 1,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 2,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 3,
+                "legal": 1
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 4,
+                "legal": 1.5
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 5,
+                "legal": 1.5
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 5,
+                "legal": 2
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 5,
+                "legal": 2
+              }
+            ]
+          },
+          {
+            "motifs": [
+              "licenciement",
+              "inaptitude_non_pro",
+              "rupture_conventionnelle"
+            ],
+            "salaries": "Cadres",
+            "formule": "Vente à distance cadres (art. 15) : 4/10 de mois par année jusqu'à 5 ans, 5/10 de 6 à 10, 6/10 de 11 à 15, 8/10 au-delà = 4,5 mois",
+            "anciennete_min_mois": 24,
+            "comparaison_legal": "variable",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0,
+                "legal": 0.25
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0.8,
+                "legal": 0.5,
+                "mois_58": 1.04
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 2,
+                "legal": 1.25,
+                "mois_58": 2.6
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 3.5,
+                "legal": 2.0,
+                "mois_58": 4.55
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 4.5,
+                "legal": 2.5,
+                "mois_58": 5.85
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 7.5,
+                "legal": 4.1667,
+                "mois_58": 9.75
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 11.5,
+                "legal": 5.8333,
+                "mois_58": 14.95
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 15,
+                "legal": 7.5,
+                "mois_58": 19.5
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 15,
+                "legal": 9.1667,
+                "mois_58": 19.5
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 15,
+                "legal": 12.5,
+                "mois_58": 19.5
+              }
+            ]
+          },
+          {
+            "motifs": [
+              "inaptitude_pro"
+            ],
+            "salaries": "Cadres",
+            "formule": "Vente à distance cadres (art. 15) : 4/10 de mois par année jusqu'à 5 ans, 5/10 de 6 à 10, 6/10 de 11 à 15, 8/10 au-delà = 4,5 mois",
+            "anciennete_min_mois": 24,
+            "comparaison_legal": "moins_favorable",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0.8,
+                "legal": 1.0,
+                "mois_58": 1.04
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 2,
+                "legal": 2.5,
+                "mois_58": 2.6
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 3.5,
+                "legal": 4.0,
+                "mois_58": 4.55
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 4.5,
+                "legal": 5.0,
+                "mois_58": 5.85
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 7.5,
+                "legal": 8.3333,
+                "mois_58": 9.75
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 11.5,
+                "legal": 11.6667,
+                "mois_58": 14.95
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 15,
+                "legal": 15.0,
+                "mois_58": 19.5
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 15,
+                "legal": 18.3333,
+                "mois_58": 19.5
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 15,
+                "legal": 25.0,
+                "mois_58": 19.5
+              }
+            ]
+          },
+          {
+            "motifs": [
+              "mise_retraite"
+            ],
+            "salaries": "Cadres",
+            "formule": "Vente à distance cadres (art. 16) retraite : 10 an(s) d'ancienneté → 2 mois de salaire",
+            "anciennete_min_mois": 8,
+            "comparaison_legal": "moins_favorable",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0.25,
+                "legal": 0.25
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0.5,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 1,
+                "legal": 1.25
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 1,
+                "legal": 2.0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 2,
+                "legal": 2.5
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 3,
+                "legal": 4.1667
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 4,
+                "legal": 5.8333
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 5,
+                "legal": 7.5
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 6,
+                "legal": 9.1667
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 6,
+                "legal": 12.5
+              }
+            ]
+          },
+          {
+            "motifs": [
+              "depart_retraite"
+            ],
+            "salaries": "Cadres",
+            "formule": "Vente à distance cadres (art. 16) retraite : 10 an(s) d'ancienneté → 2 mois de salaire",
+            "anciennete_min_mois": 60,
+            "comparaison_legal": "plus_favorable",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 1,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 1,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 2,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 3,
+                "legal": 1
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 4,
+                "legal": 1.5
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 5,
+                "legal": 1.5
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 6,
+                "legal": 2
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 6,
+                "legal": 2
+              }
+            ]
+          }
+        ],
+        "majoration_age": true,
+        "notes": [
+          "Relu sur Légifrance. Ouvriers et employés (avenant du 24 juin 2024) : indemnité légale majorée de 20 % (50 ans et 10 ans d'ancienneté), 30 % (55 ans et 15 ans), 55 % (60 ans et 20 ans) ; départ volontaire (art. 17) : 25 heures par année de présence (converties sur 151,67 heures) ; mise à la retraite : légal.",
+          "Agents de maîtrise (art. 14) : 2 ans ; 3/10 de mois par année jusqu'à 5 ans, 4/10 de 6 à 10 ans, 5/10 à partir de 11 ans ; prorata ; plafond 12 mois ; à partir de 50 ans + 30 %, plafond 15,6 mois ; salaire le plus favorable de la moyenne des 12 derniers mois et du dernier mois. Retraite (art. 15) : 1, 2, 3, 4, 5 mois après 5, 10, 15, 20, 25 ans.",
+          "Cadres (art. 15) : 2 ans ; 4/10 de mois par année jusqu'à 5 ans, 5/10 de 6 à 10, 6/10 de 11 à 15, 8/10 au-delà ; plafond 15 mois ; à partir de 50 ans + 30 %, plafond 19,5 mois. Retraite (art. 16) : 1 à 6 mois après 5, 10, 15, 20, 25, 30 ans.",
+          "Cadres (art. 15, relu le 28/11/2026) : en cas de licenciement directement lié à une cession, une fusion, une absorption ou une prise de participation, dans les 18 mois qui suivent, l'indemnité est majorée de 50 % (au lieu de 30 %), plafond 22,5 mois. Case de la fiche (tous âges ; à 50 ans et plus, elle remplace la majoration de 30 %).",
+          "Inaptitude d'origine professionnelle : l'indemnité conventionnelle est doublée (lecture de l'outil de calcul d'indemnités)."
+        ]
+      },
+      "notes": [
+        "Reprise automatique de l'outil de calcul d'indemnités V4.10 (moteur contrôlé contre le simulateur du Code du travail numérique). Barème en mois de salaire de référence, calculé pour un salarié de 45 ans (et 58 ans si l'âge change le montant)."
+      ]
+    }
+  ],
+  "sans_disposition": {
+    "anciennete": "Pas de prime d'ancienneté conventionnelle."
+  }
+}

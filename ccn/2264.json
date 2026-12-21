@@ -1,0 +1,1459 @@
+{
+  "idcc": "2264",
+  "titre": "Convention collective nationale de l'hospitalisation privée du 18 avril 2002",
+  "titre_court": "Hospitalisation privée",
+  "mots_cles": [
+    "clinique",
+    "hôpital privé",
+    "hospitalisation privée",
+    "EHPAD privé",
+    "maison de retraite privée",
+    "FHP",
+    "SYNERPA",
+    "thermalisme",
+    "établissement thermal",
+    "soins de suite"
+  ],
+  "kali": {
+    "cont": "KALICONT000005635813",
+    "piste": "2026-12-21"
+  },
+  "classifications": [
+    {
+      "id": "classif",
+      "libelle": "17 niveaux de l'avenant n° 33 (adhérents des organisations signataires)",
+      "niveaux": [
+        {
+          "id": "N1",
+          "libelle": "Niveau 1 : Agent thermal",
+          "categorie": "employe",
+          "alias_dsn": [
+            "^\\s*(niv(eau)?)?\\s*1\\s*$"
+          ]
+        },
+        {
+          "id": "N2",
+          "libelle": "Niveau 2 : Employé des services hospitaliers",
+          "categorie": "employe",
+          "alias_dsn": [
+            "^\\s*(niv(eau)?)?\\s*2\\s*$"
+          ]
+        },
+        {
+          "id": "N3",
+          "libelle": "Niveau 3 : Agent de stérilisation, employé des services administratifs et généraux, brancardier",
+          "categorie": "employe",
+          "alias_dsn": [
+            "^\\s*(niv(eau)?)?\\s*3\\s*$"
+          ]
+        },
+        {
+          "id": "N4",
+          "libelle": "Niveau 4 : Cuisinier",
+          "categorie": "employe",
+          "alias_dsn": [
+            "^\\s*(niv(eau)?)?\\s*4\\s*$"
+          ]
+        },
+        {
+          "id": "N5",
+          "libelle": "Niveau 5 : AES",
+          "categorie": "employe",
+          "alias_dsn": [
+            "^\\s*(niv(eau)?)?\\s*5\\s*$"
+          ]
+        },
+        {
+          "id": "N6",
+          "libelle": "Niveau 6 : Secrétaire médicale",
+          "categorie": "employe",
+          "alias_dsn": [
+            "^\\s*(niv(eau)?)?\\s*6\\s*$"
+          ]
+        },
+        {
+          "id": "N7",
+          "libelle": "Niveau 7 : Aide-soignant",
+          "categorie": "employe",
+          "alias_dsn": [
+            "^\\s*(niv(eau)?)?\\s*7\\s*$"
+          ]
+        },
+        {
+          "id": "N8",
+          "libelle": "Niveau 8 : Assistant des services administratifs ou généraux, technicien spécialisé, préparateur en pharmacie",
+          "categorie": "technicien",
+          "alias_dsn": [
+            "^\\s*(niv(eau)?)?\\s*8\\s*$"
+          ]
+        },
+        {
+          "id": "N9",
+          "libelle": "Niveau 9 : Assistant de service social",
+          "categorie": "technicien",
+          "alias_dsn": [
+            "^\\s*(niv(eau)?)?\\s*9\\s*$"
+          ]
+        },
+        {
+          "id": "N10",
+          "libelle": "Niveau 10 : IDE",
+          "categorie": "technicien",
+          "alias_dsn": [
+            "^\\s*(niv(eau)?)?\\s*10\\s*$"
+          ]
+        },
+        {
+          "id": "N11",
+          "libelle": "Niveau 11 : Kinésithérapeute, responsable d'unité / IDEC, IBODE, IPDE",
+          "categorie": "technicien",
+          "alias_dsn": [
+            "^\\s*(niv(eau)?)?\\s*11\\s*$"
+          ]
+        },
+        {
+          "id": "N12",
+          "libelle": "Niveau 12 : Psychologue, IADE, IPA",
+          "categorie": "cadre",
+          "alias_dsn": [
+            "^\\s*(niv(eau)?)?\\s*12\\s*$"
+          ]
+        },
+        {
+          "id": "N13",
+          "libelle": "Niveau 13 : Sage-femme",
+          "categorie": "cadre",
+          "alias_dsn": [
+            "^\\s*(niv(eau)?)?\\s*13\\s*$"
+          ]
+        },
+        {
+          "id": "N14",
+          "libelle": "Niveau 14 : Responsable de service de soins",
+          "categorie": "cadre",
+          "alias_dsn": [
+            "^\\s*(niv(eau)?)?\\s*14\\s*$"
+          ]
+        },
+        {
+          "id": "N15",
+          "libelle": "Niveau 15 : Pharmacien, médecin, directeur des soins ou opérationnel",
+          "categorie": "cadre",
+          "alias_dsn": [
+            "^\\s*(niv(eau)?)?\\s*15\\s*$"
+          ]
+        },
+        {
+          "id": "N16",
+          "libelle": "Niveau 16 : Médecin coordonnateur",
+          "categorie": "cadre",
+          "alias_dsn": [
+            "^\\s*(niv(eau)?)?\\s*16\\s*$"
+          ]
+        },
+        {
+          "id": "N17",
+          "libelle": "Niveau 17 : Directeur",
+          "categorie": "cadre",
+          "alias_dsn": [
+            "^\\s*(niv(eau)?)?\\s*17\\s*$"
+          ]
+        }
+      ]
+    }
+  ],
+  "regles": [
+    {
+      "id": "minima.2024-01",
+      "theme": "minima",
+      "effet": {
+        "debut": "2024-01-01",
+        "condition": "Avenant n° 33 et accord de transposition du 5 juillet 2023, NON ÉTENDUS : applicables depuis le 1er janvier 2024 aux seuls adhérents des organisations patronales signataires."
+      },
+      "champ": {
+        "adherents": [
+          "FHP",
+          "SYNERPA",
+          "CNETh"
+        ]
+      },
+      "statut": "brouillon",
+      "verifie_le": "2026-12-21",
+      "source": [
+        {
+          "texte": "KALITEXT000048151007",
+          "titre_texte": "Accord de transposition du 5 juillet 2023 de l'avenant n° 33 du 22 février 2023 relatif à la classification et à la rémunération des emplois",
+          "article": "KALIARTI000048151076",
+          "num": "Annexe C"
+        },
+        {
+          "texte": "KALITEXT000047632332",
+          "titre_texte": "Avenant n° 33 du 22 février 2023 relatif à la classification et à la rémunération des emplois",
+          "article": "KALIARTI000047632362",
+          "num": "14"
+        }
+      ],
+      "parametres": {
+        "unite": "annuel",
+        "valeurs": [
+          {
+            "niveau": "N1",
+            "montant": 20512
+          },
+          {
+            "niveau": "N2",
+            "montant": 23500
+          },
+          {
+            "niveau": "N3",
+            "montant": 23600
+          },
+          {
+            "niveau": "N4",
+            "montant": 23700
+          },
+          {
+            "niveau": "N5",
+            "montant": 23800
+          },
+          {
+            "niveau": "N6",
+            "montant": 23900
+          },
+          {
+            "niveau": "N7",
+            "montant": 24700
+          },
+          {
+            "niveau": "N8",
+            "montant": 27143
+          },
+          {
+            "niveau": "N9",
+            "montant": 27540
+          },
+          {
+            "niveau": "N10",
+            "montant": 30000
+          },
+          {
+            "niveau": "N11",
+            "montant": 33000
+          },
+          {
+            "niveau": "N12",
+            "montant": 33400
+          },
+          {
+            "niveau": "N13",
+            "montant": 33600
+          },
+          {
+            "niveau": "N14",
+            "montant": 33700
+          },
+          {
+            "niveau": "N15",
+            "montant": 43558
+          },
+          {
+            "niveau": "N16",
+            "montant": 45000
+          },
+          {
+            "niveau": "N17",
+            "montant": 47000
+          }
+        ]
+      },
+      "notes": [
+        "Rémunération minimale annuelle de niveau (RMAN), secteurs sanitaire et médico-social, pour 35 heures hebdomadaires en moyenne. Établissements thermaux : barème propre (annexe C ter), non repris.",
+        "Niveau 1 (20 512 €) sous le SMIC annuel (22 768,20 €) : le SMIC s'applique. Aucune revalorisation de la RMAN postérieure à 2023 trouvée dans KALI (revalorisations éventuelles par recommandations patronales hors KALI).",
+        "Entreprises non adhérentes : anciennes grilles par coefficient et valeur du point (titres VII et XI de la convention et annexe du 10 décembre 2002), non modélisées ici.",
+        "Statuts par niveau (tableau de l'article 6 de l'avenant n° 33 non reproduit dans KALI) : niveaux 1 à 7 classés employés, 8 à 11 techniciens et agents de maîtrise, 12 à 17 cadres, rattachement estimé à vérifier."
+      ]
+    },
+    {
+      "id": "rag",
+      "theme": "assiette_minima",
+      "effet": {
+        "debut": "2003-11-16",
+        "condition": "Convention du 18 avril 2002 étendue par arrêté du 29 octobre 2003 (JO du 15 novembre 2003) ; article dans sa version étendue en vigueur."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-21",
+      "source": [
+        {
+          "texte": "KALITEXT000005658770",
+          "titre_texte": "Convention collective nationale de l'hospitalisation privée du 18 avril 2002",
+          "article": "KALIARTI000044297947",
+          "num": "75",
+          "extension": "2022-04-12"
+        }
+      ],
+      "parametres": {
+        "periode": "mixte",
+        "inclus": [
+          "Toutes les rémunérations brutes, primes non mensuelles comprises"
+        ],
+        "exclus": [
+          "Remboursements de frais professionnels",
+          "Heures supplémentaires, bonifications et majorations",
+          "Contreparties au temps d'habillage",
+          "Indemnités de sujétions spéciales (art. 82)",
+          "Intéressement, participation, PEE, produits du CET",
+          "Mesure salariale de l'accord du 20 juillet 2021"
+        ],
+        "formule": "Chaque mois, salaire réel ≥ salaire mensuel conventionnel ; en fin d'année, salaire réel annuel ≥ rémunération annuelle garantie, au prorata du temps de travail et de la période d'emploi."
+      },
+      "notes": [
+        "Pour les adhérents, l'accord de transposition abroge les articles 73 à 75 : la comparaison se fait sur la rémunération annuelle conventionnelle (RAC) de l'avenant n° 33 (art. 9)."
+      ]
+    },
+    {
+      "id": "anciennete",
+      "theme": "anciennete",
+      "effet": {
+        "debut": "2024-01-01",
+        "condition": "Avenant n° 33 et accord de transposition du 5 juillet 2023, NON ÉTENDUS : applicables depuis le 1er janvier 2024 aux seuls adhérents des organisations patronales signataires."
+      },
+      "champ": {
+        "adherents": [
+          "FHP",
+          "SYNERPA",
+          "CNETh"
+        ]
+      },
+      "statut": "brouillon",
+      "verifie_le": "2026-12-21",
+      "source": [
+        {
+          "texte": "KALITEXT000047632332",
+          "titre_texte": "Avenant n° 33 du 22 février 2023 relatif à la classification et à la rémunération des emplois",
+          "article": "KALIARTI000047632369",
+          "num": "Annexe E"
+        }
+      ],
+      "parametres": {
+        "base": "minimum_conventionnel",
+        "annees_min": 2,
+        "incluse_dans_minimum": false,
+        "paliers": [
+          {
+            "annees": 2,
+            "taux": 1.5
+          },
+          {
+            "annees": 5,
+            "taux": 2
+          },
+          {
+            "annees": 8,
+            "taux": 2.75
+          },
+          {
+            "annees": 10,
+            "taux": 3.5
+          },
+          {
+            "annees": 12,
+            "taux": 4.25
+          },
+          {
+            "annees": 15,
+            "taux": 5
+          },
+          {
+            "annees": 20,
+            "taux": 5.75
+          },
+          {
+            "annees": 25,
+            "taux": 6.5
+          },
+          {
+            "annees": 30,
+            "taux": 7.5
+          },
+          {
+            "annees": 35,
+            "taux": 8.5
+          },
+          {
+            "annees": 40,
+            "taux": 10
+          }
+        ],
+        "formule": "ECR ancienneté dans l'entreprise ou le groupe : pourcentage de la RMAN du niveau."
+      },
+      "notes": [
+        "S'ajoute à l'ECR expérience professionnelle (barèmes par famille d'emplois, annexe E) et aux ECR compétences (annexe D), non modélisés.",
+        "Non-adhérents : pas de prime d'ancienneté modélisée (ancien régime par coefficient)."
+      ]
+    },
+    {
+      "id": "essai",
+      "theme": "periode_essai",
+      "effet": {
+        "debut": "2009-10-17",
+        "condition": "Convention du 18 avril 2002 étendue par arrêté du 29 octobre 2003 (JO du 15 novembre 2003) ; article dans sa version étendue en vigueur."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-21",
+      "source": [
+        {
+          "texte": "KALITEXT000005658770",
+          "titre_texte": "Convention collective nationale de l'hospitalisation privée du 18 avril 2002",
+          "article": "KALIARTI000020981959",
+          "num": "43",
+          "extension": "2009-10-17"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "categories": [
+              "employe"
+            ],
+            "duree": 1,
+            "unite": "mois",
+            "renouvellement": 1
+          },
+          {
+            "categories": [
+              "technicien",
+              "agent_maitrise"
+            ],
+            "duree": 2,
+            "unite": "mois",
+            "renouvellement": 2
+          },
+          {
+            "categories": [
+              "cadre"
+            ],
+            "duree": 3,
+            "unite": "mois",
+            "renouvellement": 3
+          }
+        ]
+      },
+      "notes": [
+        "CDI ; renouvellement une fois, par accord écrit avant le terme. Toute absence prolonge l'essai.",
+        "Rupture par l'employeur après exécution du délai de prévenance : 2 jours payés pour recherche d'emploi.",
+        "Statuts par niveau (tableau de l'article 6 de l'avenant n° 33 non reproduit dans KALI) : niveaux 1 à 7 classés employés, 8 à 11 techniciens et agents de maîtrise, 12 à 17 cadres, rattachement estimé à vérifier."
+      ]
+    },
+    {
+      "id": "preavis",
+      "theme": "preavis",
+      "effet": {
+        "debut": "2003-11-16",
+        "condition": "Convention du 18 avril 2002 étendue par arrêté du 29 octobre 2003 (JO du 15 novembre 2003) ; article dans sa version étendue en vigueur."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-21",
+      "source": [
+        {
+          "texte": "KALITEXT000005658770",
+          "titre_texte": "Convention collective nationale de l'hospitalisation privée du 18 avril 2002",
+          "article": "KALIARTI000005801971",
+          "num": "45"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "motif": "demission",
+            "categories": [
+              "employe"
+            ],
+            "duree": 15,
+            "unite": "jours",
+            "condition": "Jusqu'à 6 mois d'ancienneté"
+          },
+          {
+            "motif": "demission",
+            "categories": [
+              "employe"
+            ],
+            "anciennete_min_annees": 0.5,
+            "duree": 1,
+            "unite": "mois"
+          },
+          {
+            "motif": "licenciement",
+            "categories": [
+              "employe"
+            ],
+            "duree": 1,
+            "unite": "mois"
+          },
+          {
+            "motif": "licenciement",
+            "categories": [
+              "employe"
+            ],
+            "anciennete_min_annees": 2,
+            "duree": 2,
+            "unite": "mois"
+          },
+          {
+            "motif": "tous",
+            "categories": [
+              "technicien",
+              "agent_maitrise"
+            ],
+            "duree": 1,
+            "unite": "mois"
+          },
+          {
+            "motif": "tous",
+            "categories": [
+              "technicien",
+              "agent_maitrise"
+            ],
+            "anciennete_min_annees": 2,
+            "duree": 2,
+            "unite": "mois"
+          },
+          {
+            "motif": "tous",
+            "categories": [
+              "cadre"
+            ],
+            "duree": 3,
+            "unite": "mois",
+            "condition": "Cadres (cadres supérieurs et dirigeants : 6 mois)"
+          }
+        ]
+      },
+      "notes": [
+        "Recherche d'emploi (rupture du fait de l'employeur) : par mois de préavis, autant d'heures que la durée hebdomadaire de travail, sans perte de salaire.",
+        "Salarié licencié ayant retrouvé un emploi : départ possible avec 48 heures de prévenance."
+      ]
+    },
+    {
+      "id": "maladie",
+      "theme": "maladie",
+      "effet": {
+        "debut": "2010-03-17",
+        "condition": "Article 84 étendu (JO du 17 mars 2010)."
+      },
+      "statut": "brouillon",
+      "verifie_le": "2026-12-21",
+      "source": [
+        {
+          "texte": "KALITEXT000005658770",
+          "titre_texte": "Convention collective nationale de l'hospitalisation privée du 18 avril 2002",
+          "article": "KALIARTI000020977284",
+          "num": "84.1",
+          "extension": "2010-03-17"
+        }
+      ],
+      "parametres": {
+        "origine": "non_professionnelle",
+        "carence_jours": 3,
+        "anciennete_min_mois": 0,
+        "deduction_ij": "nettes",
+        "assiette": "net",
+        "plafond_net": true,
+        "base": "Rémunération nette que le salarié aurait perçue",
+        "paliers": [
+          {
+            "anciennete_min_annees": 0,
+            "periodes": [
+              {
+                "jours": 90,
+                "taux": 100
+              },
+              {
+                "jours": 1005,
+                "taux": 80
+              }
+            ]
+          }
+        ]
+      },
+      "notes": [
+        "Garantie du régime de prévoyance de branche, sans condition d'ancienneté : 100 % du net pendant 90 jours par année civile, puis 80 % du brut (moyenne des 6 derniers mois) maintenu en net tant que la sécurité sociale indemnise.",
+        "Carence de 3 jours pour les non-cadres, aucune pour les cadres en cas de maladie.",
+        "Le texte comporte une seconde phrase prévoyant 100 % du net pendant toute l'incapacité : rédaction ambiguë, à vérifier."
+      ]
+    },
+    {
+      "id": "maladie.at",
+      "theme": "maladie",
+      "effet": {
+        "debut": "2010-03-17",
+        "condition": "Article 84 étendu (JO du 17 mars 2010)."
+      },
+      "statut": "brouillon",
+      "verifie_le": "2026-12-21",
+      "source": [
+        {
+          "texte": "KALITEXT000005658770",
+          "titre_texte": "Convention collective nationale de l'hospitalisation privée du 18 avril 2002",
+          "article": "KALIARTI000020977284",
+          "num": "84.1",
+          "extension": "2010-03-17"
+        }
+      ],
+      "parametres": {
+        "origine": "professionnelle",
+        "carence_jours": 0,
+        "anciennete_min_mois": 0,
+        "deduction_ij": "nettes",
+        "assiette": "net",
+        "plafond_net": true,
+        "base": "Rémunération nette que le salarié aurait perçue",
+        "paliers": [
+          {
+            "anciennete_min_annees": 0,
+            "periodes": [
+              {
+                "jours": 90,
+                "taux": 100
+              },
+              {
+                "jours": 1005,
+                "taux": 80
+              }
+            ]
+          }
+        ]
+      },
+      "notes": [
+        "Maladie professionnelle, accident du travail ou de trajet : indemnisation immédiate, mêmes montants."
+      ]
+    },
+    {
+      "id": "majorations",
+      "theme": "majorations",
+      "effet": {
+        "debut": "2023-02-12",
+        "condition": "Convention du 18 avril 2002 étendue par arrêté du 29 octobre 2003 (JO du 15 novembre 2003) ; article dans sa version étendue en vigueur."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-21",
+      "source": [
+        {
+          "texte": "KALITEXT000005658770",
+          "titre_texte": "Convention collective nationale de l'hospitalisation privée du 18 avril 2002",
+          "article": "KALIARTI000046296782",
+          "num": "82",
+          "extension": "2023-02-11"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "nuit",
+            "libelle": "Heure de travail de nuit entre 19 h et 8 h (poste de nuit, remplaçant, ou 4 h au moins après 19 h)",
+            "de_heure": 19,
+            "a_heure": 8,
+            "taux": 15,
+            "unite": "pourcent"
+          },
+          {
+            "type": "astreinte",
+            "libelle": "Heure d'astreinte : 1/3 du salaire horaire",
+            "taux": 33.33,
+            "unite": "pourcent"
+          },
+          {
+            "type": "astreinte",
+            "libelle": "Intervention pendant l'astreinte : salaire horaire doublé (1 heure au moins), sans autre majoration",
+            "taux": 100,
+            "unite": "pourcent"
+          },
+          {
+            "type": "dimanche",
+            "libelle": "Dimanche ou jour férié travaillé : 0,60 point par heure (adhérents avenant n° 33 : 33,74 % de la RMAN du niveau 2 / 1 820, soit 4,356 € par heure)",
+            "taux": 4.356,
+            "unite": "euros"
+          }
+        ]
+      },
+      "notes": [
+        "Indemnités non cumulables entre elles (le barème le plus avantageux), sauf dimanche et jour férié.",
+        "Base horaire pour les adhérents de l'avenant n° 33 : rémunération annuelle conventionnelle / 1 820 heures."
+      ]
+    },
+    {
+      "id": "nuit",
+      "theme": "nuit",
+      "effet": {
+        "debut": "2023-02-12",
+        "condition": "Convention du 18 avril 2002 étendue par arrêté du 29 octobre 2003 (JO du 15 novembre 2003) ; article dans sa version étendue en vigueur."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-21",
+      "source": [
+        {
+          "texte": "KALITEXT000005658770",
+          "titre_texte": "Convention collective nationale de l'hospitalisation privée du 18 avril 2002",
+          "article": "KALIARTI000046296782",
+          "num": "82.1",
+          "extension": "2023-02-11"
+        },
+        {
+          "texte": "KALITEXT000005658770",
+          "titre_texte": "Convention collective nationale de l'hospitalisation privée du 18 avril 2002",
+          "article": "KALIARTI000020533144",
+          "num": "53"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "plage",
+            "libelle": "Plage de l'indemnité de nuit",
+            "valeur": "19 h à 8 h"
+          },
+          {
+            "type": "contrepartie_financiere",
+            "libelle": "Indemnité de nuit",
+            "taux": 15
+          }
+        ]
+      }
+    },
+    {
+      "id": "feries",
+      "theme": "feries",
+      "effet": {
+        "debut": "2009-04-29",
+        "condition": "Convention du 18 avril 2002 étendue par arrêté du 29 octobre 2003 (JO du 15 novembre 2003) ; article dans sa version étendue en vigueur."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-21",
+      "source": [
+        {
+          "texte": "KALITEXT000005658770",
+          "titre_texte": "Convention collective nationale de l'hospitalisation privée du 18 avril 2002",
+          "article": "KALIARTI000020533166",
+          "num": "59",
+          "extension": "2009-04-29"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "chomes",
+            "libelle": "Jours fériés chômés sans réduction de salaire, quand le service le permet"
+          },
+          {
+            "type": "travaille",
+            "libelle": "Jour férié travaillé",
+            "valeur": "Repos égal aux heures travaillées ou indemnité équivalente, en plus de l'indemnité de sujétion (art. 82)"
+          },
+          {
+            "type": "autre",
+            "libelle": "Jour férié tombant un jour de repos",
+            "valeur": "7 heures de repos (temps complet) ou 1/24 du salaire mensuel brut"
+          },
+          {
+            "type": "autre",
+            "libelle": "1er mai tombant un jour non travaillé",
+            "valeur": "1 jour de repos supplémentaire"
+          }
+        ]
+      }
+    },
+    {
+      "id": "temps",
+      "theme": "temps_travail",
+      "effet": {
+        "debut": "2003-11-16",
+        "condition": "Convention du 18 avril 2002 étendue par arrêté du 29 octobre 2003 (JO du 15 novembre 2003) ; article dans sa version étendue en vigueur."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-21",
+      "source": [
+        {
+          "texte": "KALITEXT000005658770",
+          "titre_texte": "Convention collective nationale de l'hospitalisation privée du 18 avril 2002",
+          "article": "KALIARTI000005802040",
+          "num": "52"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "autre",
+            "libelle": "Repos hebdomadaire",
+            "valeur": "4 jours pour 2 semaines dont 2 consécutifs ; un dimanche toutes les 2 semaines au moins pour les services continus"
+          }
+        ]
+      }
+    },
+    {
+      "id": "absences",
+      "theme": "absences",
+      "effet": {
+        "debut": "2009-04-29",
+        "condition": "Convention du 18 avril 2002 étendue par arrêté du 29 octobre 2003 (JO du 15 novembre 2003) ; article dans sa version étendue en vigueur."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-21",
+      "source": [
+        {
+          "texte": "KALITEXT000005658770",
+          "titre_texte": "Convention collective nationale de l'hospitalisation privée du 18 avril 2002",
+          "article": "KALIARTI000005802139",
+          "num": "60"
+        },
+        {
+          "texte": "KALITEXT000005658770",
+          "titre_texte": "Convention collective nationale de l'hospitalisation privée du 18 avril 2002",
+          "article": "KALIARTI000020533163",
+          "num": "61",
+          "extension": "2009-04-29"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "evenement": "mariage_pacs",
+            "libelle": "Mariage ou PACS du salarié",
+            "jours": 5,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_conjoint",
+            "libelle": "Décès du conjoint, du partenaire ou du concubin",
+            "jours": 5,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_enfant",
+            "libelle": "Décès d'un enfant",
+            "jours": 5,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_parent",
+            "libelle": "Décès d'un ascendant ou d'un descendant",
+            "jours": 2,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_frere_soeur",
+            "libelle": "Décès d'un frère ou d'une sœur",
+            "jours": 2,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_beau_parent",
+            "libelle": "Décès du beau-père ou de la belle-mère",
+            "jours": 2,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_autre",
+            "libelle": "Décès d'un gendre, d'une bru, d'un frère ou d'une sœur du conjoint",
+            "jours": 2,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "mariage_enfant",
+            "libelle": "Mariage d'un enfant",
+            "jours": 2,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "autre",
+            "libelle": "Mariage d'un frère, d'une sœur, du père ou de la mère",
+            "jours": 1,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "naissance",
+            "libelle": "Naissance (père)",
+            "jours": 3,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "adoption",
+            "libelle": "Adoption (hors congé d'adoption)",
+            "jours": 3,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "enfant_malade",
+            "libelle": "Enfant malade de moins de 16 ans : 12 jours par an, dont les 3 premiers payés",
+            "jours": 3,
+            "unite": "ouvrables"
+          }
+        ]
+      },
+      "notes": [
+        "1 ou 2 jours de plus si la cérémonie a lieu à plus de 300 ou 500 km.",
+        "Les minima légaux (L3142-4) sont plus favorables pour le décès d'un enfant (12 ou 14 jours), du père, de la mère, du beau-père, de la belle-mère, d'un frère ou d'une sœur (3 jours) et l'annonce du handicap d'un enfant (5 jours)."
+      ]
+    },
+    {
+      "id": "indemnites.2264",
+      "theme": "indemnites",
+      "effet": {
+        "debut": "2026-11-24",
+        "debut_estime": true,
+        "condition": "Règle en vigueur à la date de l'outil de calcul d'indemnités V4.10 (novembre 2026) ; date d'effet du texte non relevée."
+      },
+      "statut": "brouillon",
+      "source": [
+        {
+          "texte": "KALITEXT000005658770",
+          "article": "KALIARTI000020981961",
+          "num": "47",
+          "titre_texte": "Texte de base : Convention collective nationale de l'hospitalisation privée du 18 avril 2002\n"
+        }
+      ],
+      "parametres": {
+        "salaire_reference": "max_12_3",
+        "lignes": [
+          {
+            "motifs": [
+              "licenciement",
+              "inaptitude_non_pro",
+              "rupture_conventionnelle"
+            ],
+            "salaries": "Non-cadres",
+            "formule": "Hospitalisation privée non-cadres (art. 47) : 1/5 de mois par année + 1/5 pour les années au-delà de 10 ans = 2 mois",
+            "anciennete_min_mois": 12,
+            "comparaison_legal": "variable",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0.2,
+                "legal": 0.25
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0.4,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 1,
+                "legal": 1.25
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 1.6,
+                "legal": 2.0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 2,
+                "legal": 2.5
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 4,
+                "legal": 4.1667
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 6,
+                "legal": 5.8333
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 8,
+                "legal": 7.5
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 10,
+                "legal": 9.1667
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 14,
+                "legal": 12.5
+              }
+            ]
+          },
+          {
+            "motifs": [
+              "inaptitude_pro"
+            ],
+            "salaries": "Non-cadres",
+            "formule": "Hospitalisation privée non-cadres (art. 47) : 1/5 de mois par année + 1/5 pour les années au-delà de 10 ans = 2 mois",
+            "anciennete_min_mois": 12,
+            "comparaison_legal": "moins_favorable",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0.2,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0.4,
+                "legal": 1.0
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 1,
+                "legal": 2.5
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 1.6,
+                "legal": 4.0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 2,
+                "legal": 5.0
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 4,
+                "legal": 8.3333
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 6,
+                "legal": 11.6667
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 8,
+                "legal": 15.0
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 10,
+                "legal": 18.3333
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 14,
+                "legal": 25.0
+              }
+            ]
+          },
+          {
+            "motifs": [
+              "mise_retraite"
+            ],
+            "salaries": "Non-cadres",
+            "formule": "Hospitalisation privée retraite (art. 50.4) : 1/8 de mois par année jusqu'à 10 ans + 1/6 au-delà (10 années complètes) = 1,25 mois",
+            "anciennete_min_mois": 8,
+            "comparaison_legal": "moins_favorable",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0.25,
+                "legal": 0.25
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0.25,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 0.625,
+                "legal": 1.25
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 1,
+                "legal": 2.0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 1.25,
+                "legal": 2.5
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 2.0833,
+                "legal": 4.1667
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 2.9167,
+                "legal": 5.8333
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 3.75,
+                "legal": 7.5
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 4.5833,
+                "legal": 9.1667
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 6.25,
+                "legal": 12.5
+              }
+            ]
+          },
+          {
+            "motifs": [
+              "depart_retraite"
+            ],
+            "salaries": "Non-cadres",
+            "formule": "Hospitalisation privée retraite (art. 50.4) : 1/8 de mois par année jusqu'à 10 ans + 1/6 au-delà (10 années complètes) = 1,25 mois",
+            "anciennete_min_mois": 24,
+            "comparaison_legal": "plus_favorable",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0.25,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 0.625,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 1,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 1.25,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 2.0833,
+                "legal": 1
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 2.9167,
+                "legal": 1.5
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 3.75,
+                "legal": 1.5
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 4.5833,
+                "legal": 2
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 6.25,
+                "legal": 2
+              }
+            ]
+          },
+          {
+            "motifs": [
+              "licenciement",
+              "inaptitude_non_pro",
+              "rupture_conventionnelle"
+            ],
+            "salaries": "Cadres",
+            "formule": "Hospitalisation privée cadres (art. 47) : 1/2 mois par année jusqu'à 5 ans + 1 mois par année au-delà = 7,5 mois",
+            "anciennete_min_mois": 12,
+            "comparaison_legal": "variable",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0.2,
+                "legal": 0.25
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0.4,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 2.5,
+                "legal": 1.25
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 5.5,
+                "legal": 2.0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 7.5,
+                "legal": 2.5
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 12,
+                "legal": 4.1667
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 15,
+                "legal": 5.8333
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 15,
+                "legal": 7.5
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 15,
+                "legal": 9.1667
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 15,
+                "legal": 12.5
+              }
+            ]
+          },
+          {
+            "motifs": [
+              "inaptitude_pro"
+            ],
+            "salaries": "Cadres",
+            "formule": "Hospitalisation privée cadres (art. 47) : 1/2 mois par année jusqu'à 5 ans + 1 mois par année au-delà = 7,5 mois",
+            "anciennete_min_mois": 12,
+            "comparaison_legal": "variable",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0.2,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0.4,
+                "legal": 1.0
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 2.5,
+                "legal": 2.5
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 5.5,
+                "legal": 4.0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 7.5,
+                "legal": 5.0
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 12,
+                "legal": 8.3333
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 15,
+                "legal": 11.6667
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 15,
+                "legal": 15.0
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 15,
+                "legal": 18.3333
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 15,
+                "legal": 25.0
+              }
+            ]
+          },
+          {
+            "motifs": [
+              "mise_retraite"
+            ],
+            "salaries": "Cadres",
+            "formule": "Hospitalisation privée retraite (art. 50.4) : 1/8 de mois par année jusqu'à 10 ans + 1/6 au-delà (10 années complètes) = 1,25 mois",
+            "anciennete_min_mois": 8,
+            "comparaison_legal": "moins_favorable",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0.25,
+                "legal": 0.25
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0.25,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 0.625,
+                "legal": 1.25
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 1,
+                "legal": 2.0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 1.25,
+                "legal": 2.5
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 2.0833,
+                "legal": 4.1667
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 2.9167,
+                "legal": 5.8333
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 3.75,
+                "legal": 7.5
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 4.5833,
+                "legal": 9.1667
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 6.25,
+                "legal": 12.5
+              }
+            ]
+          },
+          {
+            "motifs": [
+              "depart_retraite"
+            ],
+            "salaries": "Cadres",
+            "formule": "Hospitalisation privée retraite (art. 50.4) : 1/8 de mois par année jusqu'à 10 ans + 1/6 au-delà (10 années complètes) = 1,25 mois",
+            "anciennete_min_mois": 24,
+            "comparaison_legal": "plus_favorable",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0.25,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 0.625,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 1,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 1.25,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 2.0833,
+                "legal": 1
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 2.9167,
+                "legal": 1.5
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 3.75,
+                "legal": 1.5
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 4.5833,
+                "legal": 2
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 6.25,
+                "legal": 2
+              }
+            ]
+          }
+        ],
+        "notes": [
+          "Relu sur Légifrance (texte de base, art. 47 et 50.4). Licenciement (art. 47) : un an d'ancienneté ; non-cadres 1/5 de mois par année, plus 1/5 pour les années au-delà de 10 ans ; cadres de moins de 5 ans 1/5 de mois par année ; cadres de 5 ans et plus 1/2 mois par année jusqu'à 5 ans puis 1 mois par année au-delà, plafond 12 mois (15 mois au-delà de 15 ans) ; champ « dont ancienneté comme cadre » de la fiche : le temps passé comme non-cadre suit le barème des non-cadres (vide : toute l'ancienneté est comptée comme cadre) ; calcul au prorata ; salaire le plus favorable des 12 ou 3 derniers mois.",
+          "Départ et mise à la retraite (art. 50.4) : 2 ans ; 1/8 de mois par année complète jusqu'à 10 ans, 1/6 au-delà. La mise à la retraite reste au moins égale à l'indemnité légale de licenciement.",
+          "Inaptitude d'origine professionnelle : l'indemnité conventionnelle est doublée (lecture de l'outil de calcul d'indemnités)."
+        ]
+      },
+      "notes": [
+        "Reprise automatique de l'outil de calcul d'indemnités V4.10 (moteur contrôlé contre le simulateur du Code du travail numérique). Barème en mois de salaire de référence, calculé pour un salarié de 45 ans (et 58 ans si l'âge change le montant)."
+      ]
+    },
+    {
+      "id": "taux.prevoyance.2022",
+      "theme": "taux",
+      "effet": {
+        "debut": "2022-01-01",
+        "fin": null,
+        "condition": "Avenant n° 32 du 7 décembre 2021 relatif au régime de prévoyance"
+      },
+      "statut": "brouillon",
+      "source": [
+        {
+          "texte": "KALITEXT000045808131",
+          "article": "KALIARTI000046058672",
+          "num": "Article unique",
+          "titre_texte": "Avenant n° 32 du 7 décembre 2021 relatif au régime de prévoyance",
+          "extension": null
+        }
+      ],
+      "parametres": {
+        "type": "prevoyance",
+        "lignes": [
+          {
+            "libelle": "Prévoyance (incapacité, invalidité, décès)",
+            "assiette": "Masse salariale brute tranches A et B",
+            "taux": 2.0,
+            "taux_employeur": 1.2,
+            "taux_salarie": 0.8,
+            "unite": "pourcent",
+            "repartition": "60 % employeur, 40 % salarié"
+          }
+        ]
+      },
+      "notes": [
+        "Taux global porté de 1,69 % à 2 % au 1er janvier 2022 ; établissements thermaux : avenant du 25 février 2022, non repris."
+      ]
+    }
+  ],
+  "sans_disposition": {
+    "primes": "Pas de 13e mois conventionnel ; ECR activités (primes sectorielles) dans l'avenant n° 33, non modélisées."
+  }
+}
