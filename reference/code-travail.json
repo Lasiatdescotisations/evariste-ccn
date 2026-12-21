@@ -1,6 +1,6 @@
 {
   "description": "Règles légales de référence (Code du travail, Sécurité sociale, URSSAF). Données versionnées : mettre à jour à chaque changement et noter la date de vérification.",
-  "verifie_le": "2026-12-19",
+  "verifie_le": "2026-12-21",
   "essai": {
     "source": "C. trav., art. L. 1221-19, L. 1221-21 et L. 1221-22 (versions en vigueur au 13/12/2026, lues sur Légifrance via PISTE)",
     "duree_max_mois": {
@@ -834,6 +834,92 @@
       ]
     },
     {
+      "id": "inaptitude",
+      "titre": "Inaptitude",
+      "items": [
+        {
+          "groupe": "Constat par le médecin du travail",
+          "libelle": "Visite de reprise",
+          "valeur": "Obligatoire après un congé de maternité, une maladie professionnelle, un arrêt d’au moins 30 jours pour accident du travail ou d’au moins 60 jours pour maladie ou accident non professionnel ; le jour de la reprise et au plus tard dans les 8 jours",
+          "source": "C. trav., art. R. 4624-31",
+          "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054250639",
+          "depuis": "2026-06-15",
+          "note": "Pas de visite de reprise si une visite de préreprise dans les 30 jours a conclu qu’aucun aménagement n’était nécessaire (sauf demande du médecin, de l’employeur ou du salarié)."
+        },
+        {
+          "groupe": "Constat par le médecin du travail",
+          "libelle": "Avis d’inaptitude",
+          "valeur": "Après au moins un examen, une étude du poste et des conditions de travail, et un échange avec l’employeur ; second examen éventuel dans les 15 jours. L’avis est accompagné de conclusions écrites et d’indications sur le reclassement",
+          "source": "C. trav., art. L. 4624-4, R. 4624-42",
+          "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000033768966"
+        },
+        {
+          "groupe": "Reclassement",
+          "libelle": "Obligation de reclassement",
+          "valeur": "L’employeur propose un emploi approprié aux capacités du salarié, aussi comparable que possible au précédent, dans l’entreprise ou le groupe en France, après avis du CSE et en tenant compte des indications du médecin du travail ; l’obligation est réputée satisfaite par une proposition conforme à ces conditions",
+          "source": "C. trav., art. L. 1226-2 (origine non professionnelle), L. 1226-10 (AT/MP)",
+          "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000035653236"
+        },
+        {
+          "groupe": "Reclassement",
+          "libelle": "Dispense de reclassement",
+          "valeur": "Licenciement possible sans recherche si l’avis mentionne expressément que tout maintien dans un emploi serait gravement préjudiciable à la santé, ou que l’état de santé fait obstacle à tout reclassement ; sinon, il faut justifier de l’impossibilité de reclasser ou du refus du salarié, notifiés par écrit",
+          "source": "C. trav., art. L. 1226-2-1, L. 1226-12",
+          "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000033013454"
+        },
+        {
+          "groupe": "Reclassement",
+          "libelle": "Reprise du salaire après un mois",
+          "valeur": "Si le salarié n’est ni reclassé ni licencié un mois après l’examen de reprise, l’employeur reprend le versement du salaire de l’emploi occupé avant l’arrêt, dès l’expiration de ce délai",
+          "source": "C. trav., art. L. 1226-4, L. 1226-11",
+          "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000025560071"
+        },
+        {
+          "groupe": "Licenciement : origine non professionnelle",
+          "libelle": "Préavis et indemnité",
+          "valeur": "Préavis non exécuté et non payé (pas d’indemnité compensatrice), mais compté dans l’ancienneté pour l’indemnité de licenciement ; contrat rompu à la notification ; indemnité légale ou conventionnelle de licenciement",
+          "source": "C. trav., art. L. 1226-4",
+          "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000025560071"
+        },
+        {
+          "groupe": "Licenciement : origine professionnelle (AT/MP)",
+          "libelle": "Indemnité spéciale de licenciement",
+          "valeur": "Double de l’indemnité légale de licenciement (sauf indemnité conventionnelle plus favorable), plus une indemnité compensatrice égale à l’indemnité de préavis ; non dues si le refus du reclassement est abusif",
+          "source": "C. trav., art. L. 1226-14",
+          "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006900981",
+          "regime": {
+            "cotisations": "Indemnité spéciale : même régime que l’indemnité de licenciement (exclue dans la limite de 2 PASS pour sa part non imposable). Indemnité compensatrice : soumise comme un salaire selon l’administration (BOSS), point discuté",
+            "csg": "Indemnité spéciale : exonérée dans la limite de l’indemnité légale ou conventionnelle et de la part exclue des cotisations",
+            "ir": "Indemnité spéciale : non imposable dans les limites de l’indemnité de licenciement (CGI, art. 80 duodecies)",
+            "employeur": "Déductible du résultat",
+            "source": "CSS, art. L. 242-1, II, 7° ; CGI, art. 80 duodecies",
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000053282401"
+          }
+        },
+        {
+          "groupe": "Licenciement : origine professionnelle (AT/MP)",
+          "libelle": "Salaire de référence",
+          "valeur": "Salaire moyen des 3 derniers mois qu’aurait perçu le salarié s’il avait continué à travailler à son poste : taux personnel, primes, avantages de toute nature, indemnités et gratifications",
+          "source": "C. trav., art. L. 1226-16",
+          "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006900983"
+        },
+        {
+          "groupe": "Licenciement : origine professionnelle (AT/MP)",
+          "libelle": "Reclassement non respecté",
+          "valeur": "Le juge peut proposer la réintégration ; à défaut, indemnité d’au moins 6 mois de salaire (art. L. 1235-3-1), cumulable avec l’indemnité compensatrice et l’indemnité spéciale",
+          "source": "C. trav., art. L. 1226-15",
+          "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000035643503"
+        },
+        {
+          "groupe": "Salarié en CDD",
+          "libelle": "Rupture pour inaptitude",
+          "valeur": "Rupture anticipée possible dans les mêmes conditions de reclassement ; indemnité au moins égale à l’indemnité légale de licenciement (origine non professionnelle) ou à son double (origine professionnelle), versée comme l’indemnité de précarité",
+          "source": "C. trav., art. L. 1226-20, L. 1226-4-3",
+          "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000033024877"
+        }
+      ]
+    },
+    {
       "id": "anciennete_absences",
       "titre": "Absences et ancienneté",
       "items": [
@@ -1459,6 +1545,305 @@
       ]
     },
     {
+      "id": "activite_partielle",
+      "titre": "Activité partielle",
+      "items": [
+        {
+          "groupe": "Recours",
+          "libelle": "Principe",
+          "valeur": "Fermeture temporaire de tout ou partie de l’établissement, ou réduction de l’horaire sous la durée légale, après autorisation (expresse ou implicite) de l’administration ; le contrat est suspendu pendant les heures chômées",
+          "source": "C. trav., art. L. 5122-1",
+          "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000046873593"
+        },
+        {
+          "groupe": "Recours",
+          "libelle": "Heures indemnisables",
+          "valeur": "Différence entre la durée légale (ou la durée collective ou contractuelle si elle est inférieure) et les heures travaillées sur la période ; les heures chômées au-delà de cette durée ne sont ni indemnisées ni remboursées",
+          "source": "C. trav., art. R. 5122-11, R. 5122-19",
+          "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000045248370"
+        },
+        {
+          "groupe": "Recours",
+          "libelle": "Demande de remboursement",
+          "valeur": "L’allocation est versée mensuellement par l’ASP ; la demande doit être déposée dans les 6 mois suivant la fin de la période autorisée, sinon la créance est prescrite. L’indemnité est payée au salarié à la date normale de paie",
+          "source": "C. trav., art. L. 5122-1, IV ; R. 5122-14",
+          "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000027629072"
+        },
+        {
+          "groupe": "Indemnité du salarié",
+          "libelle": "Montant",
+          "valeur": "60 % de la rémunération brute servant d’assiette à l’indemnité de congés payés, ramenée à un taux horaire (durée légale, ou durée collective ou contractuelle si elle est inférieure) ; rémunération retenue limitée à 4,5 SMIC horaire, soit une indemnité maximale de 33,78 € de l’heure (SMIC de 12,51 €)",
+          "source": "C. trav., art. R. 5122-18",
+          "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000046824694",
+          "note": "Variables et primes non mensuelles : moyenne des 12 mois civils précédant le premier jour d’activité partielle de l’entreprise. L’indemnité nette ne peut dépasser le salaire net horaire habituel.",
+          "regime": {
+            "cotisations": "Revenu de remplacement : pas de cotisations de sécurité sociale sur l’indemnité légale",
+            "csg": "CSG de 6,2 % et CRDS de 0,5 % (après abattement de 1,75 %) ; l’indemnité complémentaire versée par l’employeur au-delà de l’indemnité légale est soumise à la CSG-CRDS des revenus d’activité (9,7 %) depuis le 01/01/2023",
+            "ir": "Imposable (régime fiscal des allocations d’assurance chômage)",
+            "employeur": "Charge de personnel déductible ; remboursée en partie par l’allocation",
+            "source": "C. trav., art. L. 5122-4 ; CSS, art. L. 136-8, II, 1°",
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000042683513"
+          }
+        },
+        {
+          "groupe": "Indemnité du salarié",
+          "libelle": "Formation pendant les heures chômées",
+          "valeur": "Indemnité portée à 100 % de la rémunération nette antérieure",
+          "source": "C. trav., art. L. 5122-2, R. 5122-18",
+          "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000046824694"
+        },
+        {
+          "groupe": "Indemnité du salarié",
+          "libelle": "Plancher : intérimaires et temps partiel",
+          "valeur": "Pour les intérimaires et les salariés à temps partiel, le taux horaire de l’indemnité ne peut être inférieur au SMIC horaire, sauf si leur taux de salaire est lui-même inférieur au SMIC (l’indemnité est alors égale à ce taux)",
+          "source": "C. trav., art. R. 5122-18",
+          "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000046824694"
+        },
+        {
+          "groupe": "Indemnité du salarié",
+          "libelle": "Rémunération mensuelle minimale (temps plein)",
+          "valeur": "Un salarié à temps plein doit percevoir au moins le SMIC net mensuel : si salaire + indemnité d’activité partielle restent en dessous, l’employeur verse une allocation complémentaire égale à la différence",
+          "source": "C. trav., art. L. 3232-1, L. 3232-5",
+          "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000027565915",
+          "note": "Ne s’applique pas aux apprentis ni aux salariés temporaires (art. L. 3232-1)."
+        },
+        {
+          "groupe": "Indemnité du salarié",
+          "libelle": "Congés payés, intéressement et participation",
+          "valeur": "Toutes les heures chômées comptent pour l’acquisition des congés payés et pour la répartition de l’intéressement et de la participation proportionnelle à la présence ; si la répartition suit le salaire, on retient le salaire qu’aurait perçu le salarié",
+          "source": "C. trav., art. R. 5122-11",
+          "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000042487808"
+        },
+        {
+          "groupe": "Allocation de l’employeur",
+          "libelle": "Taux et plafond",
+          "valeur": "36 % de la rémunération horaire brute, limitée à 4,5 SMIC horaire : allocation maximale de 20,27 € de l’heure (SMIC de 12,51 €)",
+          "source": "C. trav., art. D. 5122-13",
+          "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000053419237",
+          "depuis": "2026-01-31"
+        },
+        {
+          "groupe": "Allocation de l’employeur",
+          "libelle": "Plancher",
+          "valeur": "8,57 € de l’heure ; plancher non applicable aux salariés payés sous le SMIC, aux apprentis et contrats de professionnalisation, aux journalistes pigistes et aux assistants maternels et salariés du particulier employeur",
+          "source": "C. trav., art. D. 5122-13",
+          "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000053419237",
+          "depuis": "2026-01-31",
+          "note": "Apprentis et contrats de professionnalisation : l’allocation ne peut dépasser l’indemnité due par l’employeur (art. R. 5122-18)."
+        }
+      ]
+    },
+    {
+      "id": "cotisations",
+      "titre": "Taux de cotisations",
+      "items": [
+        {
+          "groupe": "Sécurité sociale",
+          "libelle": "Maladie, maternité, invalidité, décès",
+          "valeur": "Employeur 13 % sur la totalité ; salarié 0 % (1,30 % en Alsace-Moselle, régime local)",
+          "source": "CSS, art. D. 242-3",
+          "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000036679615",
+          "depuis": "2026-01-01",
+          "note": "Depuis le 01/01/2026, les taux réduits de 7 % (maladie) et 3,45 % (allocations familiales) sont intégrés à la réduction générale dégressive unique ; ils ne subsistent que pour certains régimes et exonérations spécifiques (LODEOM, ZFU, ZFRR…)."
+        },
+        {
+          "groupe": "Sécurité sociale",
+          "libelle": "Vieillesse plafonnée",
+          "valeur": "Employeur 8,55 % ; salarié 6,90 % (dans la limite du PASS)",
+          "source": "CSS, art. D. 242-4",
+          "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000053302465",
+          "depuis": "2026-01-01"
+        },
+        {
+          "groupe": "Sécurité sociale",
+          "libelle": "Vieillesse déplafonnée",
+          "valeur": "Employeur 2,11 % ; salarié 0,40 % (sur la totalité)",
+          "source": "CSS, art. D. 242-4",
+          "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000053302465",
+          "depuis": "2026-01-01"
+        },
+        {
+          "groupe": "Sécurité sociale",
+          "libelle": "Allocations familiales",
+          "valeur": "Employeur 5,25 % sur la totalité",
+          "source": "CSS, art. D. 241-3-1",
+          "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000052196883",
+          "depuis": "2026-01-01"
+        },
+        {
+          "groupe": "Sécurité sociale",
+          "libelle": "Accidents du travail et maladies professionnelles",
+          "valeur": "Taux variable notifié chaque année par la Carsat (collectif, mixte ou individuel selon l’effectif)",
+          "source": "CSS, art. D. 242-6-1 et s.",
+          "url": "https://www.cleiss.fr/docs/cotisations/france.html"
+        },
+        {
+          "groupe": "Contributions patronales",
+          "libelle": "CSA, FNAL, dialogue social",
+          "valeur": "Contribution solidarité autonomie 0,30 % ; FNAL 0,10 % dans la limite du PASS (moins de 50 salariés) ou 0,50 % sur la totalité (50 salariés et plus) ; contribution au dialogue social 0,016 %",
+          "source": "Cleiss, taux au 1er janvier 2026",
+          "url": "https://www.cleiss.fr/docs/cotisations/france.html",
+          "depuis": "2026-01-01"
+        },
+        {
+          "groupe": "Contributions patronales",
+          "libelle": "Versement mobilité",
+          "valeur": "À partir de 11 salariés, taux fixé par l’autorité organisatrice de la mobilité du lieu de travail",
+          "source": "CGCT, art. L. 2333-64 et s.",
+          "url": "https://www.cleiss.fr/docs/cotisations/france.html"
+        },
+        {
+          "groupe": "Contributions patronales",
+          "libelle": "Formation et apprentissage",
+          "valeur": "Formation professionnelle 0,55 % (moins de 11 salariés) ou 1 % (11 et plus) ; 1 % CPF-CDD sur les salaires des CDD ; taxe d’apprentissage 0,68 % (0,44 % en Alsace-Moselle)",
+          "source": "C. trav., art. L. 6131-2, L. 6331-1 et L. 6331-3 ; CGI, art. 1599 ter A",
+          "url": "https://www.legisocial.fr/reperes-sociaux/taux-cotisations-sociales-urssaf-2026.html",
+          "depuis": "2026-01-01"
+        },
+        {
+          "groupe": "Assurance chômage et AGS",
+          "libelle": "Assurance chômage",
+          "valeur": "Employeur 4,00 % dans la limite de 4 PASS (16 020 € par mois en 2026) ; pas de part salariale",
+          "source": "Unédic, taux de contribution",
+          "url": "https://www.unedic.org/la-reglementation/fiches-thematiques/taux-de-contribution",
+          "depuis": "2025-05-01",
+          "note": "Bonus-malus de 3 % à 5,05 % pour les entreprises de 11 salariés et plus de sept secteurs ; +0,5 point pour les CDD d’usage de 3 mois ou moins des dockers occasionnels et intermittents."
+        },
+        {
+          "groupe": "Assurance chômage et AGS",
+          "libelle": "AGS (garantie des salaires)",
+          "valeur": "Employeur 0,25 % dans la limite de 4 PASS",
+          "source": "Unédic, taux de contribution",
+          "url": "https://www.unedic.org/la-reglementation/fiches-thematiques/taux-de-contribution",
+          "depuis": "2024-07-01"
+        },
+        {
+          "groupe": "Retraite complémentaire Agirc-Arrco",
+          "libelle": "Tranche 1 (jusqu’au PASS)",
+          "valeur": "7,87 % (employeur 4,72 %, salarié 3,15 %) ; CEG 2,15 % (1,29 % / 0,86 %)",
+          "source": "Cleiss, taux au 1er janvier 2026 ; ANI Agirc-Arrco du 17 novembre 2017",
+          "url": "https://www.cleiss.fr/docs/cotisations/france.html",
+          "depuis": "2026-01-01"
+        },
+        {
+          "groupe": "Retraite complémentaire Agirc-Arrco",
+          "libelle": "Tranche 2 (de 1 à 8 PASS)",
+          "valeur": "21,59 % (employeur 12,95 %, salarié 8,64 %) ; CEG 2,70 % (1,62 % / 1,08 %)",
+          "source": "Cleiss, taux au 1er janvier 2026",
+          "url": "https://www.cleiss.fr/docs/cotisations/france.html",
+          "depuis": "2026-01-01"
+        },
+        {
+          "groupe": "Retraite complémentaire Agirc-Arrco",
+          "libelle": "CET et APEC",
+          "valeur": "CET 0,35 % (0,21 % / 0,14 %) pour les salaires au-dessus du PASS, sur la totalité jusqu’à 8 PASS ; APEC 0,06 % (0,036 % / 0,024 %) pour les cadres, jusqu’à 4 PASS",
+          "source": "Cleiss, taux au 1er janvier 2026",
+          "url": "https://www.cleiss.fr/docs/cotisations/france.html",
+          "depuis": "2026-01-01"
+        },
+        {
+          "groupe": "CSG et CRDS",
+          "libelle": "Salaires",
+          "valeur": "CSG 9,2 % (dont 6,8 % déductible) et CRDS 0,5 %, sur 98,25 % du salaire brut (abattement de 1,75 % pour frais professionnels, dans la limite de 4 PASS), plus la part patronale de prévoyance et de mutuelle",
+          "source": "CSS, art. L. 136-1-1, L. 136-8",
+          "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054336623"
+        },
+        {
+          "groupe": "CSG et CRDS",
+          "libelle": "Revenus de remplacement",
+          "valeur": "IJSS et allocations chômage ou d’activité partielle : CSG 6,2 % et CRDS 0,5 %",
+          "source": "CSS, art. L. 136-8, II",
+          "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054336623"
+        },
+        {
+          "groupe": "Forfait social",
+          "libelle": "Taux",
+          "valeur": "20 % (taux normal) ; 8 % sur la prévoyance et la mutuelle à partir de 11 salariés ; taux propres à l’épargne salariale (voir la rubrique Épargne salariale)",
+          "source": "CSS, art. L. 137-15, L. 137-16",
+          "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000044626637"
+        }
+      ]
+    },
+    {
+      "id": "protection_sociale",
+      "titre": "Mutuelle et prévoyance",
+      "items": [
+        {
+          "groupe": "Mutuelle d’entreprise (frais de santé)",
+          "libelle": "Obligation",
+          "valeur": "Couverture collective et obligatoire de frais de santé pour tous les salariés, au moins égale au panier minimal, mise en place par accord ou à défaut par décision unilatérale de l’employeur",
+          "source": "CSS, art. L. 911-7, I",
+          "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000031686110"
+        },
+        {
+          "groupe": "Mutuelle d’entreprise (frais de santé)",
+          "libelle": "Part de l’employeur",
+          "valeur": "Au moins 50 % de la cotisation de la couverture collective obligatoire",
+          "source": "CSS, art. L. 911-7, III",
+          "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000031686110",
+          "regime": {
+            "cotisations": "Exclue de l’assiette des cotisations (caractère collectif et obligatoire, contrat responsable) dans la limite de 6 % du PASS + 1,5 % de la rémunération, total plafonné à 12 % du PASS (5 767,20 € en 2026), limite commune avec la prévoyance",
+            "csg": "Soumise à la CSG-CRDS ; forfait social de 8 % à partir de 11 salariés",
+            "ir": "Part patronale santé ajoutée au revenu imposable ; cotisations salariales déductibles dans la limite de 5 % du PASS + 2 % de la rémunération, total plafonné à 2 % de 8 PASS",
+            "employeur": "Déductible du résultat",
+            "source": "CSS, art. D. 242-1, L. 137-15, L. 137-16 ; CGI, art. 83, 1° quater",
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000046317928"
+          }
+        },
+        {
+          "groupe": "Mutuelle d’entreprise (frais de santé)",
+          "libelle": "Panier minimal",
+          "valeur": "Ticket modérateur, forfait journalier hospitalier, 125 % de la base de remboursement en prothèses dentaires et orthodontie, forfait optique de 100 € (verres simples) à 200 € (verres complexes) par équipement",
+          "source": "CSS, art. L. 911-7, II ; D. 911-1",
+          "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000038093115"
+        },
+        {
+          "groupe": "Mutuelle d’entreprise (frais de santé)",
+          "libelle": "Dispenses de droit",
+          "valeur": "À la demande du salarié, par écrit : bénéficiaires de la complémentaire santé solidaire, salariés déjà couverts par un contrat individuel (jusqu’à son échéance), salariés couverts par ailleurs à titre obligatoire (y compris comme ayant droit du conjoint), CDD ou mission de moins de 3 mois couverts par ailleurs",
+          "source": "CSS, art. L. 911-7, III ; D. 911-2",
+          "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000038682723"
+        },
+        {
+          "groupe": "Mutuelle d’entreprise (frais de santé)",
+          "libelle": "Dispenses prévues par l’acte",
+          "valeur": "Si l’acte de mise en place les prévoit : CDD de moins de 12 mois, CDD de 12 mois et plus couverts par ailleurs, temps partiels et apprentis dont la cotisation atteindrait 10 % du salaire brut, salariés présents lors d’une mise en place par décision unilatérale",
+          "source": "CSS, art. R. 242-1-6",
+          "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000038701542"
+        },
+        {
+          "groupe": "Mutuelle d’entreprise (frais de santé)",
+          "libelle": "Versement santé",
+          "valeur": "Pour certains CDD, contrats de mission courts et temps partiels très réduits, l’employeur peut verser une somme représentative de sa participation, si le salarié justifie d’un contrat individuel responsable",
+          "source": "CSS, art. L. 911-7-1",
+          "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000037950320"
+        },
+        {
+          "groupe": "Portabilité",
+          "libelle": "Maintien gratuit après le départ",
+          "valeur": "Santé et prévoyance maintenues gratuitement pendant le chômage indemnisé, dans la limite de la durée du dernier contrat, arrondie au mois supérieur, et de 12 mois ; sauf faute lourde",
+          "source": "CSS, art. L. 911-8",
+          "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000027549338"
+        },
+        {
+          "groupe": "Prévoyance",
+          "libelle": "Prévoyance des cadres",
+          "valeur": "Cotisation patronale d’au moins 1,50 % de la tranche 1 (jusqu’au PASS) pour les cadres et assimilés, affectée en priorité à la garantie décès ; à défaut, l’employeur doit verser aux ayants droit un capital égal à 3 PASS",
+          "source": "ANI du 17 novembre 2017 relatif à la prévoyance des cadres",
+          "url": "https://uimm.lafabriquedelavenir.fr/wp-content/uploads/2017/11/2017-11-17_ANI-relatif-a-la-prevoyance-des-cadres.pdf",
+          "note": "Accord interprofessionnel, pas un article de code : la branche peut prévoir mieux ou étendre la garantie à d’autres salariés.",
+          "regime": {
+            "cotisations": "Exclue de l’assiette dans la limite de 6 % du PASS + 1,5 % de la rémunération, total plafonné à 12 % du PASS (limite commune avec la santé)",
+            "csg": "Soumise à la CSG-CRDS ; forfait social de 8 % à partir de 11 salariés",
+            "ir": "Part patronale prévoyance (hors santé) non imposable ; cotisations salariales et patronales déductibles dans la limite de 5 % du PASS + 2 % de la rémunération, total plafonné à 2 % de 8 PASS",
+            "employeur": "Déductible du résultat",
+            "source": "CSS, art. D. 242-1, L. 137-16 ; CGI, art. 83, 1° quater",
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000046317928"
+          }
+        }
+      ]
+    },
+    {
       "id": "epargne",
       "titre": "Prime de partage de la valeur et épargne salariale",
       "items": [
@@ -1893,6 +2278,64 @@
       ]
     },
     {
+      "id": "teletravail",
+      "titre": "Télétravail",
+      "items": [
+        {
+          "groupe": "Mise en place",
+          "libelle": "Cadre",
+          "valeur": "Accord collectif, ou charte de l’employeur après avis du CSE ; à défaut, accord entre l’employeur et le salarié formalisé par tout moyen. Refus motivé pour un travailleur handicapé ou un salarié aidant",
+          "source": "C. trav., art. L. 1222-9, I",
+          "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000047864720"
+        },
+        {
+          "groupe": "Mise en place",
+          "libelle": "Contenu de l’accord ou de la charte",
+          "valeur": "Conditions de passage et de retour, acceptation par le salarié, contrôle du temps et de la charge de travail, plages de joignabilité, accès des travailleurs handicapés, des salariées enceintes et des aidants",
+          "source": "C. trav., art. L. 1222-9, II",
+          "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000047864720"
+        },
+        {
+          "groupe": "Droits du télétravailleur",
+          "libelle": "Égalité et obligations de l’employeur",
+          "valeur": "Mêmes droits que les salariés sur site ; l’accident sur le lieu de télétravail pendant les heures de travail est présumé accident du travail. L’employeur informe des restrictions d’usage des outils, donne priorité pour un poste sans télétravail et organise un entretien annuel sur les conditions d’activité et la charge de travail",
+          "source": "C. trav., art. L. 1222-9, III ; L. 1222-10",
+          "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000035643958"
+        },
+        {
+          "groupe": "Frais de télétravail",
+          "libelle": "Allocation forfaitaire sans accord",
+          "valeur": "2,70 € par jour de télétravail dans la limite de 59,40 € par mois, ou 11 € par mois pour un jour de télétravail par semaine (22 € pour deux jours…)",
+          "source": "BOSS ; service-public.gouv.fr",
+          "url": "https://entreprendre.service-public.gouv.fr/actualites/A18043",
+          "depuis": "2026-01-01",
+          "regime": {
+            "cotisations": "Présumée utilisée conformément à son objet : exclue de l’assiette dans ces limites ; au-delà, exonérée seulement sur justificatifs",
+            "csg": "Exclue de l’assiette de la CSG-CRDS dans les mêmes limites",
+            "ir": "Non imposable (allocation pour frais d’emploi)",
+            "employeur": "Frais professionnels déductibles",
+            "source": "BOSS, Frais professionnels ; CGI, art. 81, 1°",
+            "url": "https://entreprendre.service-public.gouv.fr/actualites/A18043"
+          }
+        },
+        {
+          "groupe": "Frais de télétravail",
+          "libelle": "Allocation forfaitaire prévue par accord",
+          "valeur": "Si un accord de branche, de groupe ou interprofessionnel la prévoit : 3,30 € par jour dans la limite de 72,60 € par mois, ou 13,20 € par mois pour un jour par semaine",
+          "source": "BOSS ; service-public.gouv.fr",
+          "url": "https://entreprendre.service-public.gouv.fr/actualites/A18043",
+          "depuis": "2026-01-01"
+        },
+        {
+          "groupe": "Frais de télétravail",
+          "libelle": "Frais réels",
+          "valeur": "L’employeur peut rembourser les frais réels (quote-part de loyer, énergie, abonnement internet, matériel) sur justificatifs ; le remboursement est alors exonéré pour son montant justifié",
+          "source": "BOSS, Frais professionnels",
+          "url": "https://entreprendre.service-public.gouv.fr/actualites/A18043"
+        }
+      ]
+    },
+    {
       "id": "avantages",
       "titre": "Avantages en nature, titres-restaurant et chèques-vacances",
       "items": [
@@ -2276,5 +2719,67 @@
       "texte": "Suspension du contrat : non comptée",
       "source": "Jurisprudence (suspension du contrat)"
     }
-  }
+  },
+  "categories": [
+    {
+      "titre": "Salaire et paie",
+      "sections": [
+        "smic",
+        "paie",
+        "cotisations",
+        "rgdu",
+        "activite_partielle",
+        "seuils"
+      ]
+    },
+    {
+      "titre": "Temps de travail",
+      "sections": [
+        "duree",
+        "hs",
+        "forfait",
+        "temps_partiel",
+        "nuit",
+        "feries",
+        "teletravail"
+      ]
+    },
+    {
+      "titre": "Congés et absences",
+      "sections": [
+        "cp",
+        "absences",
+        "naissance",
+        "anciennete_absences"
+      ]
+    },
+    {
+      "titre": "Maladie et santé",
+      "sections": [
+        "maladie",
+        "ijss",
+        "inaptitude",
+        "protection_sociale"
+      ]
+    },
+    {
+      "titre": "Contrats et rupture",
+      "sections": [
+        "essai",
+        "cdd",
+        "interim",
+        "jeunes",
+        "rupture"
+      ]
+    },
+    {
+      "titre": "Frais, avantages et épargne",
+      "sections": [
+        "transport",
+        "frais",
+        "avantages",
+        "epargne"
+      ]
+    }
+  ]
 }
