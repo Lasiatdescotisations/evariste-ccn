@@ -100,17 +100,18 @@
       "theme": "minima",
       "effet": {
         "debut": "2026-01-01",
-        "condition": "Avenant n° 47 du 26 novembre 2025, applicable dès le 1er janvier 2026, étendu par arrêté du 10 avril 2026 (JO du 15 avril 2026)."
+        "condition": "Accord n° 48 du 26 janvier 2026 (point 1,264 €), applicable au 1er janvier 2026, étendu par arrêté du 8 avril 2026 (JO du 17 avril 2026). Il remplace la valeur du point de l'avenant n° 47 (1,2546 €), qui reste la source de la grille d'indices.",
+        "fin": "2026-06-30"
       },
       "statut": "relu",
-      "verifie_le": "2026-12-19",
+      "verifie_le": "2026-12-21",
       "source": [
         {
-          "texte": "KALITEXT000054066644",
-          "titre_texte": "Avenant n° 47 du 26 novembre 2025 relatif à la classification et aux points d'indice",
-          "article": "KALIARTI000054066657",
+          "texte": "KALITEXT000054066663",
+          "titre_texte": "Accord n° 48 du 26 janvier 2026 relatif à la valeur du point au 1er janvier 2026",
+          "article": "KALIARTI000054066676",
           "num": "6",
-          "extension": "2026-04-15"
+          "extension": "2026-04-17"
         },
         {
           "texte": "KALITEXT000054066644",
@@ -123,49 +124,121 @@
       "parametres": {
         "unite": "mensuel",
         "base_horaire_mensuelle": 151.67,
-        "valeur_point": 1.2546,
+        "valeur_point": 1.264,
         "valeurs": [
           {
             "niveau": "1.2",
-            "montant": 1881.9
+            "montant": 1896.0
           },
           {
             "niveau": "1.3",
-            "montant": 1944.63
+            "montant": 1959.2
           },
           {
             "niveau": "2.1",
-            "montant": 2070.09
+            "montant": 2085.6
           },
           {
             "niveau": "2.2",
-            "montant": 2170.46
+            "montant": 2186.72
           },
           {
             "niveau": "2.3",
-            "montant": 2308.46
+            "montant": 2325.76
           },
           {
             "niveau": "2.4",
-            "montant": 2721.23
+            "montant": 2741.62
           },
           {
             "niveau": "3.1",
-            "montant": 3047.42
+            "montant": 3070.26
           },
           {
             "niveau": "3.2",
-            "montant": 3549.26
+            "montant": 3575.86
           },
           {
             "niveau": "3.3",
-            "montant": 4239.29
+            "montant": 4271.06
           }
         ]
       },
       "notes": [
-        "Salaire = indice × valeur du point (1,2546 €), indice plancher par niveau (art. 37.3). Le niveau 1.1 est supprimé : ses salariés passent au niveau 1.2 (indice 1 500).",
-        "Niveau 1.2 (1 881,90 €) sous le SMIC mensuel (1 897,35 €) : le SMIC s'applique."
+        "Salaire = indice × valeur du point (1,264 €), indice plancher par niveau (art. 37.3). Le niveau 1.1 est supprimé : ses salariés passent au niveau 1.2 (indice 1 500)."
+      ]
+    },
+    {
+      "id": "minima.2026-07",
+      "theme": "minima",
+      "effet": {
+        "debut": "2026-07-01",
+        "condition": "Accord n° 48, 2e étape : point porté à 1,2671 € au 1er juillet 2026 (étendu, JO du 17 avril 2026)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-21",
+      "source": [
+        {
+          "texte": "KALITEXT000054066663",
+          "titre_texte": "Accord n° 48 du 26 janvier 2026 relatif à la valeur du point au 1er janvier 2026",
+          "article": "KALIARTI000054066676",
+          "num": "6",
+          "extension": "2026-04-17"
+        },
+        {
+          "texte": "KALITEXT000054066644",
+          "titre_texte": "Avenant n° 47 du 26 novembre 2025 relatif à la classification et aux points d'indice",
+          "article": "KALIARTI000054066649",
+          "num": "2",
+          "extension": "2026-04-15"
+        }
+      ],
+      "parametres": {
+        "unite": "mensuel",
+        "base_horaire_mensuelle": 151.67,
+        "valeur_point": 1.2671,
+        "valeurs": [
+          {
+            "niveau": "1.2",
+            "montant": 1900.65
+          },
+          {
+            "niveau": "1.3",
+            "montant": 1964.01
+          },
+          {
+            "niveau": "2.1",
+            "montant": 2090.72
+          },
+          {
+            "niveau": "2.2",
+            "montant": 2192.08
+          },
+          {
+            "niveau": "2.3",
+            "montant": 2331.46
+          },
+          {
+            "niveau": "2.4",
+            "montant": 2748.34
+          },
+          {
+            "niveau": "3.1",
+            "montant": 3077.79
+          },
+          {
+            "niveau": "3.2",
+            "montant": 3584.63
+          },
+          {
+            "niveau": "3.3",
+            "montant": 4281.53
+          }
+        ]
+      },
+      "notes": [
+        "Salaire = indice × valeur du point (1,2671 €), indice plancher par niveau (art. 37.3).",
+        "Niveau 1.2 (1 900,65 €) au-dessus du SMIC mensuel (1 897,35 €)."
       ]
     },
     {
