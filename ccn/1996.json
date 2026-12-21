@@ -1043,14 +1043,40 @@
             "libelle": "Prime de personnel polyglotte (usage régulier d'une langue étrangère)",
             "taux": 8,
             "assiette": "salaire minimum du coefficient",
-            "periodicite": "mensuelle"
+            "periodicite": "mensuelle",
+            "formules": [
+              {
+                "nom": "Prime mensuelle",
+                "calcul": "minimum * 8%",
+                "variables": [
+                  {
+                    "id": "minimum",
+                    "libelle": "Salaire minimum du coefficient",
+                    "unite": "€"
+                  }
+                ]
+              }
+            ]
           },
           {
             "type": "autre",
             "libelle": "Prime de travail en sous-sol (plus de la moitié du temps)",
             "taux": 10,
             "assiette": "salaire minimum du coefficient",
-            "periodicite": "mensuelle"
+            "periodicite": "mensuelle",
+            "formules": [
+              {
+                "nom": "Prime mensuelle",
+                "calcul": "minimum * 10%",
+                "variables": [
+                  {
+                    "id": "minimum",
+                    "libelle": "Salaire minimum du coefficient",
+                    "unite": "€"
+                  }
+                ]
+              }
+            ]
           }
         ]
       },

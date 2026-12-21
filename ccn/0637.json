@@ -1100,7 +1100,25 @@
             "libelle": "Prime annuelle de vacances",
             "assiette": "Heures de travail effectif du 1er juin au 31 mai × (minimum conventionnel du niveau II A au 31 mai ÷ 1 820)",
             "periodicite": "annuelle",
-            "incluse_dans_minimum": false
+            "incluse_dans_minimum": false,
+            "formules": [
+              {
+                "nom": "Prime de vacances",
+                "calcul": "heures * minimum_2a / 1820",
+                "variables": [
+                  {
+                    "id": "heures",
+                    "libelle": "Heures de travail effectif du 1er juin au 31 mai",
+                    "unite": "h"
+                  },
+                  {
+                    "id": "minimum_2a",
+                    "libelle": "Minimum conventionnel du niveau II A au 31 mai",
+                    "unite": "€"
+                  }
+                ]
+              }
+            ]
           }
         ]
       },

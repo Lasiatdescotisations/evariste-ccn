@@ -723,7 +723,20 @@
             "categories": [
               "tous"
             ],
-            "incluse_dans_minimum": true
+            "incluse_dans_minimum": true,
+            "formules": [
+              {
+                "nom": "13e mois",
+                "calcul": "base_annuel / 12",
+                "variables": [
+                  {
+                    "id": "base_annuel",
+                    "libelle": "Salaire de base perçu sur l'année civile (hors ancienneté, PAC, service minimum)",
+                    "unite": "€"
+                  }
+                ]
+              }
+            ]
           },
           {
             "type": "autre",
@@ -746,7 +759,25 @@
             "assiette": "Salaire annuel de base du contrat intermittent",
             "periodicite": "annuelle",
             "versement": "Au plus tard avec la paie de septembre",
-            "anciennete_min_mois": 6
+            "anciennete_min_mois": 6,
+            "formules": [
+              {
+                "nom": "Prime d'intermittence",
+                "calcul": "base_annuel * si(heures < 1000, 3.5%, 2%)",
+                "variables": [
+                  {
+                    "id": "base_annuel",
+                    "libelle": "Salaire annuel de base du contrat intermittent",
+                    "unite": "€"
+                  },
+                  {
+                    "id": "heures",
+                    "libelle": "Heures de travail par an",
+                    "unite": "h"
+                  }
+                ]
+              }
+            ]
           }
         ]
       },

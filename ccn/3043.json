@@ -1711,7 +1711,22 @@
             "montant": 8.78,
             "assiette": "2 × minimum garanti",
             "periodicite": "par_jour",
-            "versement": "Par vacation de nuit d'au moins 6 h 30"
+            "versement": "Par vacation de nuit d'au moins 6 h 30",
+            "formules": [
+              {
+                "nom": "Panier de nuit",
+                "calcul": "2 * mg",
+                "variables": [
+                  {
+                    "id": "mg",
+                    "libelle": "Minimum garanti",
+                    "unite": "€",
+                    "defaut": 4.39,
+                    "ref": "mg"
+                  }
+                ]
+              }
+            ]
           }
         ]
       },

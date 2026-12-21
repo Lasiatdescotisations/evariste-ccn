@@ -1184,6 +1184,77 @@
               "incluse_dans_minimum": {
                 "type": "boolean",
                 "description": "true si la prime entre dans l'assiette de comparaison des minima."
+              },
+              "formules": {
+                "type": "array",
+                "description": "Formules de calcul explicites, affichées sous la prime avec un bouton Copier et un petit calculateur.",
+                "items": {
+                  "type": "object",
+                  "required": [
+                    "nom",
+                    "calcul",
+                    "variables"
+                  ],
+                  "additionalProperties": false,
+                  "properties": {
+                    "nom": {
+                      "type": "string",
+                      "description": "Ce que la formule calcule (ex. « 13e mois »)."
+                    },
+                    "cas": {
+                      "type": "string",
+                      "description": "Cas d'application quand il y a plusieurs formules (ex. « Salaire avec une part variable »)."
+                    },
+                    "calcul": {
+                      "type": "string",
+                      "description": "Expression : nombres (point décimal), pourcentages (4.75%), identifiants de variables, + - * / ( ), comparaisons < > <= >=, fonctions min, max, arrondi_sup (euro supérieur), si(condition, alors, sinon)."
+                    },
+                    "variables": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "required": [
+                          "id",
+                          "libelle"
+                        ],
+                        "additionalProperties": false,
+                        "properties": {
+                          "id": {
+                            "type": "string",
+                            "pattern": "^[a-z][a-z0-9_]*$"
+                          },
+                          "libelle": {
+                            "type": "string"
+                          },
+                          "unite": {
+                            "enum": [
+                              "€",
+                              "h",
+                              "mois",
+                              "jours",
+                              "points",
+                              "nombre"
+                            ]
+                          },
+                          "defaut": {
+                            "type": "number"
+                          },
+                          "ref": {
+                            "enum": [
+                              "smic_mensuel",
+                              "smic_horaire",
+                              "mg"
+                            ],
+                            "description": "Valeur légale préremplie à la date du jour."
+                          }
+                        }
+                      }
+                    },
+                    "note": {
+                      "type": "string"
+                    }
+                  }
+                }
               }
             }
           }

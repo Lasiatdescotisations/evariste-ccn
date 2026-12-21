@@ -1849,7 +1849,20 @@
             "assiette": "Salaire du mois de mai (ou salaire qui aurait été perçu en cas de maladie ou maternité)",
             "periodicite": "annuelle",
             "versement": "Au premier départ en congés",
-            "anciennete_min_mois": 12
+            "anciennete_min_mois": 12,
+            "formules": [
+              {
+                "nom": "Prime de vacances",
+                "calcul": "mai * 20%",
+                "variables": [
+                  {
+                    "id": "mai",
+                    "libelle": "Salaire du mois de mai",
+                    "unite": "€"
+                  }
+                ]
+              }
+            ]
           },
           {
             "type": "panier",
@@ -1857,7 +1870,22 @@
             "montant": 10.98,
             "assiette": "2,5 × minimum garanti",
             "periodicite": "par_evenement",
-            "versement": "Travailleur de nuit ; travail régulier ou exceptionnel de nuit au-delà de minuit"
+            "versement": "Travailleur de nuit ; travail régulier ou exceptionnel de nuit au-delà de minuit",
+            "formules": [
+              {
+                "nom": "Panier de nuit",
+                "calcul": "2.5 * mg",
+                "variables": [
+                  {
+                    "id": "mg",
+                    "libelle": "Minimum garanti",
+                    "unite": "€",
+                    "defaut": 4.39,
+                    "ref": "mg"
+                  }
+                ]
+              }
+            ]
           },
           {
             "type": "panier",
@@ -1865,7 +1893,22 @@
             "montant": 10.98,
             "assiette": "2,5 × minimum garanti, dans la limite du barème URSSAF",
             "periodicite": "par_evenement",
-            "versement": "Repas pris à l'extérieur du fait d'un déplacement"
+            "versement": "Repas pris à l'extérieur du fait d'un déplacement",
+            "formules": [
+              {
+                "nom": "Indemnité minimale par repas",
+                "calcul": "2.5 * mg",
+                "variables": [
+                  {
+                    "id": "mg",
+                    "libelle": "Minimum garanti",
+                    "unite": "€",
+                    "defaut": 4.39,
+                    "ref": "mg"
+                  }
+                ]
+              }
+            ]
           }
         ]
       },

@@ -1024,7 +1024,33 @@
             "assiette": "Au moins le salaire mensuel le plus favorable de l'année (hors rémunérations exceptionnelles) ; rémunération variable : moyenne des 12 derniers mois",
             "periodicite": "annuelle",
             "versement": "Avec le salaire de décembre",
-            "incluse_dans_minimum": false
+            "incluse_dans_minimum": false,
+            "formules": [
+              {
+                "nom": "13e mois minimal",
+                "cas": "Salaire fixe",
+                "calcul": "meilleur_mois",
+                "variables": [
+                  {
+                    "id": "meilleur_mois",
+                    "libelle": "Salaire mensuel le plus favorable de l'année (hors rémunérations exceptionnelles)",
+                    "unite": "€"
+                  }
+                ]
+              },
+              {
+                "nom": "13e mois minimal",
+                "cas": "Rémunération variable",
+                "calcul": "remuneration_12 / 12",
+                "variables": [
+                  {
+                    "id": "remuneration_12",
+                    "libelle": "Rémunération des 12 derniers mois",
+                    "unite": "€"
+                  }
+                ]
+              }
+            ]
           }
         ]
       },

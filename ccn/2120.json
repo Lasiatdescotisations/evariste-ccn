@@ -353,6 +353,25 @@
             "incluse_dans_minimum": true,
             "categories": [
               "tous"
+            ],
+            "formules": [
+              {
+                "nom": "13e mensualité",
+                "calcul": "annuel / 13 * mois / 12",
+                "variables": [
+                  {
+                    "id": "annuel",
+                    "libelle": "Salaire de base annuel",
+                    "unite": "€"
+                  },
+                  {
+                    "id": "mois",
+                    "libelle": "Mois de présence dans l'année",
+                    "unite": "mois",
+                    "defaut": 12
+                  }
+                ]
+              }
             ]
           },
           {

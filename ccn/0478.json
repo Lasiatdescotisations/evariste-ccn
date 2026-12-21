@@ -851,7 +851,25 @@
             "type": "autre",
             "libelle": "Prime de diplôme : unités × 1/13 de la valeur du point (CAP 50, BP/bac 70, certificat CNAM 30, enseignement supérieur 100)",
             "periodicite": "ponctuelle",
-            "versement": "En une fois, à l'obtention du diplôme"
+            "versement": "En une fois, à l'obtention du diplôme",
+            "formules": [
+              {
+                "nom": "Prime de diplôme",
+                "calcul": "unites * point / 13",
+                "variables": [
+                  {
+                    "id": "unites",
+                    "libelle": "Unités du diplôme (CAP 50, BP ou bac 70, CNAM 30, supérieur 100)",
+                    "unite": "nombre"
+                  },
+                  {
+                    "id": "point",
+                    "libelle": "Valeur du point",
+                    "unite": "€"
+                  }
+                ]
+              }
+            ]
           }
         ]
       }

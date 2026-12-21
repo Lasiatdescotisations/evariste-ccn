@@ -760,6 +760,19 @@
             "anciennete_min_mois": 6,
             "categories": [
               "cadre"
+            ],
+            "formules": [
+              {
+                "nom": "Prime de vacances",
+                "calcul": "icp * 30%",
+                "variables": [
+                  {
+                    "id": "icp",
+                    "libelle": "Indemnité de congés payés des 24 jours ouvrables",
+                    "unite": "€"
+                  }
+                ]
+              }
             ]
           }
         ]

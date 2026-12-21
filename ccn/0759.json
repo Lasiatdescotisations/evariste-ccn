@@ -1004,28 +1004,84 @@
             "libelle": "Astreinte de nuit (1/150 du SMIC mensuel, arrondi à l'euro supérieur)",
             "taux": 0.6667,
             "assiette": "SMIC mensuel brut (151,67 h)",
-            "periodicite": "par_evenement"
+            "periodicite": "par_evenement",
+            "formules": [
+              {
+                "nom": "Astreinte",
+                "calcul": "arrondi_sup(smic / 150)",
+                "variables": [
+                  {
+                    "id": "smic",
+                    "libelle": "SMIC mensuel brut (35 h)",
+                    "unite": "€",
+                    "ref": "smic_mensuel"
+                  }
+                ]
+              }
+            ]
           },
           {
             "type": "autre",
             "libelle": "Astreinte de jour (pause déjeuner) (1/750 du SMIC mensuel, arrondi à l'euro supérieur)",
             "taux": 0.1333,
             "assiette": "SMIC mensuel brut (151,67 h)",
-            "periodicite": "par_evenement"
+            "periodicite": "par_evenement",
+            "formules": [
+              {
+                "nom": "Astreinte",
+                "calcul": "arrondi_sup(smic / 750)",
+                "variables": [
+                  {
+                    "id": "smic",
+                    "libelle": "SMIC mensuel brut (35 h)",
+                    "unite": "€",
+                    "ref": "smic_mensuel"
+                  }
+                ]
+              }
+            ]
           },
           {
             "type": "autre",
             "libelle": "Astreinte de week-end ou de jour férié en semaine (1/50 du SMIC mensuel, arrondi à l'euro supérieur)",
             "taux": 2.0,
             "assiette": "SMIC mensuel brut (151,67 h)",
-            "periodicite": "par_evenement"
+            "periodicite": "par_evenement",
+            "formules": [
+              {
+                "nom": "Astreinte",
+                "calcul": "arrondi_sup(smic / 50)",
+                "variables": [
+                  {
+                    "id": "smic",
+                    "libelle": "SMIC mensuel brut (35 h)",
+                    "unite": "€",
+                    "ref": "smic_mensuel"
+                  }
+                ]
+              }
+            ]
           },
           {
             "type": "autre",
             "libelle": "Astreinte de nuit veille ou lendemain de férié (en plus) (1/300 du SMIC mensuel, arrondi à l'euro supérieur)",
             "taux": 0.3333,
             "assiette": "SMIC mensuel brut (151,67 h)",
-            "periodicite": "par_evenement"
+            "periodicite": "par_evenement",
+            "formules": [
+              {
+                "nom": "Astreinte",
+                "calcul": "arrondi_sup(smic / 300)",
+                "variables": [
+                  {
+                    "id": "smic",
+                    "libelle": "SMIC mensuel brut (35 h)",
+                    "unite": "€",
+                    "ref": "smic_mensuel"
+                  }
+                ]
+              }
+            ]
           }
         ]
       },

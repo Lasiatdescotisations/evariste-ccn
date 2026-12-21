@@ -402,7 +402,20 @@
             "taux": 30,
             "assiette": "Indemnité de congé correspondant à 24 jours ouvrables",
             "periodicite": "annuelle",
-            "versement": "Avec l'indemnité de congé (caisse de congés payés BTP)"
+            "versement": "Avec l'indemnité de congé (caisse de congés payés BTP)",
+            "formules": [
+              {
+                "nom": "Prime de vacances",
+                "calcul": "icp * 30%",
+                "variables": [
+                  {
+                    "id": "icp",
+                    "libelle": "Indemnité de congés payés des 24 jours ouvrables",
+                    "unite": "€"
+                  }
+                ]
+              }
+            ]
           }
         ]
       },

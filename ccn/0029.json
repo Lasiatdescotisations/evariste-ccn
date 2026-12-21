@@ -672,22 +672,103 @@
             "libelle": "Prime décentralisée : 5 % de la masse salariale brute (3 % dans les établissements pour handicapés avec congés trimestriels)",
             "taux": 5,
             "assiette": "Masse des salaires bruts, répartie selon le protocole de l'établissement",
-            "periodicite": "annuelle"
+            "periodicite": "annuelle",
+            "formules": [
+              {
+                "nom": "Enveloppe annuelle",
+                "calcul": "masse * 5%",
+                "variables": [
+                  {
+                    "id": "masse",
+                    "libelle": "Masse des salaires bruts de l'établissement",
+                    "unite": "€"
+                  }
+                ]
+              },
+              {
+                "nom": "Enveloppe annuelle",
+                "cas": "Établissement pour handicapés avec congés trimestriels",
+                "calcul": "masse * 3%",
+                "variables": [
+                  {
+                    "id": "masse",
+                    "libelle": "Masse des salaires bruts de l'établissement",
+                    "unite": "€"
+                  }
+                ]
+              }
+            ]
           },
           {
             "type": "autre",
             "libelle": "Indemnité de nuit : 1,03 point par nuit (service entre 21 h et 6 h, 5 h au moins)",
-            "periodicite": "par_evenement"
+            "periodicite": "par_evenement",
+            "formules": [
+              {
+                "nom": "Indemnité",
+                "calcul": "1.03 * point * nuits",
+                "variables": [
+                  {
+                    "id": "point",
+                    "libelle": "Valeur du point CCN 51",
+                    "unite": "€"
+                  },
+                  {
+                    "id": "nuits",
+                    "libelle": "Nombre de nuits",
+                    "unite": "nombre",
+                    "defaut": 1
+                  }
+                ]
+              }
+            ]
           },
           {
             "type": "autre",
             "libelle": "Nuit entière travaillée : 1,68 point par nuit en plus",
-            "periodicite": "par_evenement"
+            "periodicite": "par_evenement",
+            "formules": [
+              {
+                "nom": "Indemnité",
+                "calcul": "1.68 * point * nuits",
+                "variables": [
+                  {
+                    "id": "point",
+                    "libelle": "Valeur du point CCN 51",
+                    "unite": "€"
+                  },
+                  {
+                    "id": "nuits",
+                    "libelle": "Nombre de nuits entières",
+                    "unite": "nombre",
+                    "defaut": 1
+                  }
+                ]
+              }
+            ]
           },
           {
             "type": "autre",
             "libelle": "Dimanche et fériés travaillés : 1,54 point par heure (indemnité de sujétion spéciale)",
-            "periodicite": "par_evenement"
+            "periodicite": "par_evenement",
+            "formules": [
+              {
+                "nom": "Indemnité",
+                "calcul": "1.54 * point * heures",
+                "variables": [
+                  {
+                    "id": "point",
+                    "libelle": "Valeur du point CCN 51",
+                    "unite": "€"
+                  },
+                  {
+                    "id": "heures",
+                    "libelle": "Heures travaillées dimanche ou férié",
+                    "unite": "h"
+                  }
+                ]
+              }
+            ]
           },
           {
             "type": "autre",
@@ -695,7 +776,57 @@
             "taux": 5,
             "assiette": "Salaire de base + ancienneté + primes fonctionnelles",
             "periodicite": "mensuelle",
-            "versement": "3 contraintes dans le mois (nuit, dimanche/férié, travail après 20 h)"
+            "versement": "3 contraintes dans le mois (nuit, dimanche/férié, travail après 20 h)",
+            "formules": [
+              {
+                "nom": "Prime mensuelle",
+                "cas": "Établissement pour handicapés",
+                "calcul": "(base + anciennete + fonctionnelles) * 5%",
+                "variables": [
+                  {
+                    "id": "base",
+                    "libelle": "Salaire de base",
+                    "unite": "€"
+                  },
+                  {
+                    "id": "anciennete",
+                    "libelle": "Prime d'ancienneté",
+                    "unite": "€",
+                    "defaut": 0
+                  },
+                  {
+                    "id": "fonctionnelles",
+                    "libelle": "Primes fonctionnelles",
+                    "unite": "€",
+                    "defaut": 0
+                  }
+                ]
+              },
+              {
+                "nom": "Prime mensuelle",
+                "cas": "Autres établissements",
+                "calcul": "(base + anciennete + fonctionnelles) * 3%",
+                "variables": [
+                  {
+                    "id": "base",
+                    "libelle": "Salaire de base",
+                    "unite": "€"
+                  },
+                  {
+                    "id": "anciennete",
+                    "libelle": "Prime d'ancienneté",
+                    "unite": "€",
+                    "defaut": 0
+                  },
+                  {
+                    "id": "fonctionnelles",
+                    "libelle": "Primes fonctionnelles",
+                    "unite": "€",
+                    "defaut": 0
+                  }
+                ]
+              }
+            ]
           },
           {
             "type": "autre",
@@ -703,7 +834,32 @@
             "taux": 5,
             "assiette": "Salaire de base + ancienneté + primes fonctionnelles",
             "periodicite": "mensuelle",
-            "versement": "4 contraintes dans le mois (coupures, séquences < 3 h, amplitude > 11 h, repos < 12 h)"
+            "versement": "4 contraintes dans le mois (coupures, séquences < 3 h, amplitude > 11 h, repos < 12 h)",
+            "formules": [
+              {
+                "nom": "Prime mensuelle",
+                "calcul": "(base + anciennete + fonctionnelles) * 5%",
+                "variables": [
+                  {
+                    "id": "base",
+                    "libelle": "Salaire de base",
+                    "unite": "€"
+                  },
+                  {
+                    "id": "anciennete",
+                    "libelle": "Prime d'ancienneté",
+                    "unite": "€",
+                    "defaut": 0
+                  },
+                  {
+                    "id": "fonctionnelles",
+                    "libelle": "Primes fonctionnelles",
+                    "unite": "€",
+                    "defaut": 0
+                  }
+                ]
+              }
+            ]
           }
         ]
       },

@@ -1776,7 +1776,20 @@
             "taux": 2,
             "assiette": "Rémunération brute annuelle du 1er décembre N-1 au 30 novembre N",
             "periodicite": "annuelle",
-            "versement": "Possible en deux fois : 50 % en juin, solde en décembre"
+            "versement": "Possible en deux fois : 50 % en juin, solde en décembre",
+            "formules": [
+              {
+                "nom": "Prime de fin d'année",
+                "calcul": "brut_annuel * 2%",
+                "variables": [
+                  {
+                    "id": "brut_annuel",
+                    "libelle": "Rémunération brute du 1er décembre N-1 au 30 novembre N",
+                    "unite": "€"
+                  }
+                ]
+              }
+            ]
           }
         ]
       },

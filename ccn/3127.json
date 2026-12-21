@@ -318,7 +318,25 @@
             "libelle": "Garde de plus de 3 enfants : prime par heure d'intervention",
             "taux": 10,
             "assiette": "taux horaire du salarié",
-            "periodicite": "par_evenement"
+            "periodicite": "par_evenement",
+            "formules": [
+              {
+                "nom": "Prime",
+                "calcul": "taux_horaire * 10% * heures",
+                "variables": [
+                  {
+                    "id": "taux_horaire",
+                    "libelle": "Taux horaire du salarié",
+                    "unite": "€"
+                  },
+                  {
+                    "id": "heures",
+                    "libelle": "Heures d'intervention",
+                    "unite": "h"
+                  }
+                ]
+              }
+            ]
           }
         ]
       }

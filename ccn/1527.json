@@ -731,7 +731,26 @@
             "assiette": "Salaire global brut mensuel contractuel (art. 37.3.1)",
             "periodicite": "annuelle",
             "versement": "Avec le salaire de décembre, ou en deux fois par semestre",
-            "incluse_dans_minimum": true
+            "incluse_dans_minimum": true,
+            "formules": [
+              {
+                "nom": "13e mois",
+                "calcul": "salaire_global * mois / 12",
+                "variables": [
+                  {
+                    "id": "salaire_global",
+                    "libelle": "Salaire global brut mensuel contractuel",
+                    "unite": "€"
+                  },
+                  {
+                    "id": "mois",
+                    "libelle": "Mois de présence dans l'année",
+                    "unite": "mois",
+                    "defaut": 12
+                  }
+                ]
+              }
+            ]
           }
         ]
       },

@@ -1103,7 +1103,20 @@
             "assiette": "Indemnité de congés payés",
             "periodicite": "annuelle",
             "versement": "Au départ en vacances",
-            "incluse_dans_minimum": false
+            "incluse_dans_minimum": false,
+            "formules": [
+              {
+                "nom": "Prime de vacances",
+                "calcul": "icp * 20%",
+                "variables": [
+                  {
+                    "id": "icp",
+                    "libelle": "Indemnité de congés payés",
+                    "unite": "€"
+                  }
+                ]
+              }
+            ]
           }
         ]
       },

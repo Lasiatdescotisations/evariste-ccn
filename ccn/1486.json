@@ -740,7 +740,20 @@
             "taux": 10,
             "assiette": "Masse globale des indemnités de congés payés conventionnels de l'entreprise",
             "periodicite": "annuelle",
-            "versement": "Au moins en partie entre le 1er mai et le 31 octobre (si d'autres primes en tiennent lieu)"
+            "versement": "Au moins en partie entre le 1er mai et le 31 octobre (si d'autres primes en tiennent lieu)",
+            "formules": [
+              {
+                "nom": "Enveloppe minimale",
+                "calcul": "masse_cp * 10%",
+                "variables": [
+                  {
+                    "id": "masse_cp",
+                    "libelle": "Masse des indemnités de congés payés de l'entreprise",
+                    "unite": "€"
+                  }
+                ]
+              }
+            ]
           }
         ]
       },

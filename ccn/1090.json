@@ -1229,6 +1229,25 @@
             "periodicite": "mensuelle",
             "categories": [
               "employe"
+            ],
+            "formules": [
+              {
+                "nom": "Prime mensuelle",
+                "calcul": "points * point",
+                "variables": [
+                  {
+                    "id": "points",
+                    "libelle": "Points de la qualification",
+                    "unite": "points"
+                  },
+                  {
+                    "id": "point",
+                    "libelle": "Valeur du point",
+                    "unite": "€",
+                    "defaut": 3.47
+                  }
+                ]
+              }
             ]
           },
           {
