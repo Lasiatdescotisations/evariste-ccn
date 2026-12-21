@@ -1,0 +1,882 @@
+{
+  "idcc": "2128",
+  "titre": "Convention collective nationale de la mutualité du 31 janvier 2000",
+  "titre_court": "Mutualité",
+  "mots_cles": [
+    "mutualité",
+    "mutuelle",
+    "organisme mutualiste",
+    "ANEM",
+    "SSAM",
+    "complémentaire santé"
+  ],
+  "kali": {
+    "cont": "KALICONT000005635784",
+    "piste": "2026-12-21"
+  },
+  "classifications": [
+    {
+      "id": "classif",
+      "libelle": "Classes E1 à E4, T1-T2, C1 à C4 et D (annexe I)",
+      "niveaux": [
+        {
+          "id": "E1",
+          "libelle": "Classe E1 (Employés)",
+          "categorie": "employe",
+          "alias_dsn": [
+            "^\\s*E\\s*1\\s*$"
+          ]
+        },
+        {
+          "id": "E2",
+          "libelle": "Classe E2 (Employés)",
+          "categorie": "employe",
+          "alias_dsn": [
+            "^\\s*E\\s*2\\s*$"
+          ]
+        },
+        {
+          "id": "E3",
+          "libelle": "Classe E3 (Employés)",
+          "categorie": "employe",
+          "alias_dsn": [
+            "^\\s*E\\s*3\\s*$"
+          ]
+        },
+        {
+          "id": "E4",
+          "libelle": "Classe E4 (Employés)",
+          "categorie": "employe",
+          "alias_dsn": [
+            "^\\s*E\\s*4\\s*$"
+          ]
+        },
+        {
+          "id": "T1",
+          "libelle": "Classe T1 (Techniciens et agents d'encadrement)",
+          "categorie": "technicien",
+          "alias_dsn": [
+            "^\\s*T\\s*1\\s*$"
+          ]
+        },
+        {
+          "id": "T2",
+          "libelle": "Classe T2 (Techniciens et agents d'encadrement)",
+          "categorie": "technicien",
+          "alias_dsn": [
+            "^\\s*T\\s*2\\s*$"
+          ]
+        },
+        {
+          "id": "C1",
+          "libelle": "Classe C1 (Cadres)",
+          "categorie": "cadre",
+          "alias_dsn": [
+            "^\\s*C\\s*1\\s*$"
+          ]
+        },
+        {
+          "id": "C2",
+          "libelle": "Classe C2 (Cadres)",
+          "categorie": "cadre",
+          "alias_dsn": [
+            "^\\s*C\\s*2\\s*$"
+          ]
+        },
+        {
+          "id": "C3",
+          "libelle": "Classe C3 (Cadres)",
+          "categorie": "cadre",
+          "alias_dsn": [
+            "^\\s*C\\s*3\\s*$"
+          ]
+        },
+        {
+          "id": "C4",
+          "libelle": "Classe C4 (Cadres)",
+          "categorie": "cadre",
+          "alias_dsn": [
+            "^\\s*C\\s*4\\s*$"
+          ]
+        },
+        {
+          "id": "D",
+          "libelle": "Classe D (Directeurs)",
+          "categorie": "cadre",
+          "alias_dsn": [
+            "^\\s*D\\s*\\s*$"
+          ]
+        }
+      ]
+    }
+  ],
+  "regles": [
+    {
+      "id": "minima.2026-01",
+      "theme": "minima",
+      "effet": {
+        "debut": "2026-01-01",
+        "condition": "Recommandation unilatérale de l'ANEM, applicable au 1er janvier 2026 aux organismes adhérents (pas d'accord de branche en 2026)."
+      },
+      "champ": {
+        "adherents": [
+          "ANEM"
+        ]
+      },
+      "statut": "brouillon",
+      "verifie_le": "2026-12-21",
+      "source": [
+        {
+          "num": "Recommandation patronale unilatérale de l'ANEM du 10 décembre 2025 (politique salariale 2026)",
+          "url": "https://www.anem-mutualite.fr/article/politique-salariale-2026-recommandation-unilaterale-de-l-anem/"
+        },
+        {
+          "texte": "KALITEXT000005639853",
+          "titre_texte": "Convention collective nationale de la mutualité du 31 janvier 2000",
+          "article": "KALIARTI000036218065",
+          "num": "7.1",
+          "extension": "2017-12-13"
+        }
+      ],
+      "parametres": {
+        "unite": "annuel",
+        "valeur_point": 8.63,
+        "valeurs": [
+          {
+            "niveau": "E1",
+            "montant": 20909.06
+          },
+          {
+            "niveau": "E2",
+            "montant": 20996.69
+          },
+          {
+            "niveau": "E3",
+            "montant": 21099.26
+          },
+          {
+            "niveau": "E4",
+            "montant": 21140.23
+          },
+          {
+            "niveau": "T1",
+            "montant": 22594.57
+          },
+          {
+            "niveau": "T2",
+            "montant": 25798.72
+          },
+          {
+            "niveau": "C1",
+            "montant": 27972.36
+          },
+          {
+            "niveau": "C2",
+            "montant": 37513.26
+          },
+          {
+            "niveau": "C3",
+            "montant": 44283.17
+          },
+          {
+            "niveau": "C4",
+            "montant": 64299.15
+          },
+          {
+            "niveau": "D",
+            "montant": 27972.36
+          }
+        ]
+      },
+      "notes": [
+        "Rémunération minimale annuelle garantie (RMAG) d'un temps plein présent toute l'année, hors primes d'expérience, de progression garantie et toute autre prime, hors heures supplémentaires.",
+        "Socle annuel de 22 100 € brut pour 35 heures fixé par la même recommandation.",
+        "Sous le SMIC annuel (22 768,20 €) : E1 à E4, T1 et le socle ; le SMIC s'applique.",
+        "Valeur du point 2026 : 8,63 € ; C3 et C4 inchangés."
+      ]
+    },
+    {
+      "id": "anciennete",
+      "theme": "anciennete",
+      "effet": {
+        "debut": "2001-08-29",
+        "condition": "Convention étendue par arrêté du 17 août 2001 (JO du 28 août 2001), hors organismes relevant des conventions de la MSA."
+      },
+      "champ": {
+        "categories": [
+          "employe",
+          "technicien",
+          "cadre"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-21",
+      "source": [
+        {
+          "texte": "KALITEXT000005639853",
+          "titre_texte": "Convention collective nationale de la mutualité du 31 janvier 2000",
+          "article": "KALIARTI000005766260",
+          "num": "8.3",
+          "extension": "2001-08-28"
+        }
+      ],
+      "parametres": {
+        "base": "valeur_point",
+        "annees_min": 5,
+        "incluse_dans_minimum": false,
+        "taux_par_niveau": [
+          {
+            "niveau": "E1",
+            "taux": 23
+          },
+          {
+            "niveau": "E2",
+            "taux": 23
+          },
+          {
+            "niveau": "E3",
+            "taux": 23
+          },
+          {
+            "niveau": "E4",
+            "taux": 23
+          },
+          {
+            "niveau": "T1",
+            "taux": 23
+          },
+          {
+            "niveau": "T2",
+            "taux": 23
+          },
+          {
+            "niveau": "C1",
+            "taux": 23
+          },
+          {
+            "niveau": "C2",
+            "taux": 23
+          }
+        ],
+        "formule": "Expérience professionnelle acquise : après 5 ans de présence effective, 23 points par année de présence pendant 15 ans (E1, E2), 10 ans (E3, E4), 5 ans (T1, T2) ou 3 ans (C1, C2) ; montant annuel = points × valeur du point (8,63 € en 2026)."
+      },
+      "notes": [
+        "Employés : en plus, progression garantie de 23 points tous les 5 ans (4 attributions au plus) s'ils n'ont pas eu d'évolution de carrière.",
+        "Cadres C3, C4 et directeurs : pas d'attribution."
+      ]
+    },
+    {
+      "id": "essai",
+      "theme": "periode_essai",
+      "effet": {
+        "debut": "2001-08-29",
+        "condition": "Convention étendue par arrêté du 17 août 2001 (JO du 28 août 2001), hors organismes relevant des conventions de la MSA."
+      },
+      "statut": "brouillon",
+      "verifie_le": "2026-12-21",
+      "source": [
+        {
+          "texte": "KALITEXT000005639853",
+          "titre_texte": "Convention collective nationale de la mutualité du 31 janvier 2000",
+          "article": "KALIARTI000005766062",
+          "num": "4.3",
+          "extension": "2001-08-28"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "categories": [
+              "employe"
+            ],
+            "niveaux": [
+              "E1",
+              "E2",
+              "E3",
+              "E4"
+            ],
+            "duree": 1,
+            "unite": "mois",
+            "renouvellement": 1,
+            "condition": "Employés"
+          },
+          {
+            "categories": [
+              "technicien",
+              "cadre"
+            ],
+            "niveaux": [
+              "T1",
+              "T2",
+              "C1",
+              "C2"
+            ],
+            "duree": 3,
+            "unite": "mois",
+            "renouvellement": 3,
+            "condition": "Techniciens, agents d'encadrement, cadres C1 et C2"
+          },
+          {
+            "categories": [
+              "cadre"
+            ],
+            "niveaux": [
+              "C3",
+              "C4",
+              "D"
+            ],
+            "duree": 6,
+            "unite": "mois",
+            "renouvellement": 6,
+            "condition": "Cadres C3, C4 et directeurs"
+          }
+        ]
+      },
+      "notes": [
+        "Renouvellement une fois, pour une durée au plus égale, s'il est prévu au contrat.",
+        "Durées de 6 mois (12 avec renouvellement) supérieures au maximum légal de 4 mois (8 renouvellement compris) : antérieures à la loi du 25 juin 2008, à confirmer."
+      ]
+    },
+    {
+      "id": "preavis",
+      "theme": "preavis",
+      "effet": {
+        "debut": "2001-08-29",
+        "condition": "Convention étendue par arrêté du 17 août 2001 (JO du 28 août 2001), hors organismes relevant des conventions de la MSA."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-21",
+      "source": [
+        {
+          "texte": "KALITEXT000005639853",
+          "titre_texte": "Convention collective nationale de la mutualité du 31 janvier 2000",
+          "article": "KALIARTI000005766752",
+          "num": "16.1",
+          "extension": "2001-08-28"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "motif": "licenciement",
+            "categories": [
+              "employe"
+            ],
+            "duree": 1,
+            "unite": "mois",
+            "condition": "Employés, moins de 2 ans de présence"
+          },
+          {
+            "motif": "licenciement",
+            "categories": [
+              "employe"
+            ],
+            "duree": 2,
+            "unite": "mois",
+            "anciennete_min_annees": 2,
+            "condition": "Employés, 2 ans ou plus"
+          },
+          {
+            "motif": "demission",
+            "categories": [
+              "employe"
+            ],
+            "duree": 1,
+            "unite": "mois",
+            "condition": "Employés"
+          },
+          {
+            "motif": "tous",
+            "categories": [
+              "technicien",
+              "cadre"
+            ],
+            "duree": 3,
+            "unite": "mois",
+            "condition": "Techniciens, agents d'encadrement, cadres et directeurs"
+          }
+        ]
+      },
+      "notes": [
+        "Licenciement : 2 heures payées par jour pour chercher un emploi, cumulables en fin de préavis avec l'accord de l'employeur."
+      ]
+    },
+    {
+      "id": "maladie",
+      "theme": "maladie",
+      "effet": {
+        "debut": "2001-08-29",
+        "condition": "Convention étendue par arrêté du 17 août 2001 (JO du 28 août 2001), hors organismes relevant des conventions de la MSA."
+      },
+      "statut": "brouillon",
+      "verifie_le": "2026-12-21",
+      "source": [
+        {
+          "texte": "KALITEXT000005639853",
+          "titre_texte": "Convention collective nationale de la mutualité du 31 janvier 2000",
+          "article": "KALIARTI000005766576",
+          "num": "12.1",
+          "extension": "2001-08-28"
+        },
+        {
+          "texte": "KALITEXT000005639853",
+          "titre_texte": "Convention collective nationale de la mutualité du 31 janvier 2000",
+          "article": "KALIARTI000005766597",
+          "num": "12.2",
+          "extension": "2001-08-28"
+        }
+      ],
+      "parametres": {
+        "origine": "non_professionnelle",
+        "carence_jours": 0,
+        "anciennete_min_mois": 6,
+        "deduction_ij": "brutes",
+        "assiette": "net",
+        "plafond_net": true,
+        "base": "Salaire mensuel net",
+        "paliers": [
+          {
+            "anciennete_min_annees": 0.5,
+            "periodes": [
+              {
+                "jours": 90,
+                "taux": 100
+              }
+            ]
+          }
+        ]
+      },
+      "notes": [
+        "Maintien intégral du salaire net dès le premier jour jusqu'à la prise en charge par le régime de prévoyance (franchise non relue : 90 jours retenus pour le calcul).",
+        "Nouveau droit après 6 mois de reprise."
+      ]
+    },
+    {
+      "id": "maladie.at",
+      "theme": "maladie",
+      "effet": {
+        "debut": "2001-08-29",
+        "condition": "Convention étendue par arrêté du 17 août 2001 (JO du 28 août 2001), hors organismes relevant des conventions de la MSA."
+      },
+      "statut": "brouillon",
+      "verifie_le": "2026-12-21",
+      "source": [
+        {
+          "texte": "KALITEXT000005639853",
+          "titre_texte": "Convention collective nationale de la mutualité du 31 janvier 2000",
+          "article": "KALIARTI000005766576",
+          "num": "12.1",
+          "extension": "2001-08-28"
+        }
+      ],
+      "parametres": {
+        "origine": "professionnelle",
+        "carence_jours": 0,
+        "anciennete_min_mois": 0,
+        "deduction_ij": "brutes",
+        "assiette": "net",
+        "plafond_net": true,
+        "base": "Salaire mensuel net",
+        "paliers": [
+          {
+            "anciennete_min_annees": 0,
+            "periodes": [
+              {
+                "jours": 90,
+                "taux": 100
+              }
+            ]
+          }
+        ]
+      },
+      "notes": [
+        "Accident du travail : même indemnisation, sans condition d'ancienneté (durée jusqu'au relais de la prévoyance, 90 jours retenus)."
+      ]
+    },
+    {
+      "id": "conges",
+      "theme": "conges",
+      "effet": {
+        "debut": "2001-08-29",
+        "condition": "Convention étendue par arrêté du 17 août 2001 (JO du 28 août 2001), hors organismes relevant des conventions de la MSA."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-21",
+      "source": [
+        {
+          "texte": "KALITEXT000005639853",
+          "titre_texte": "Convention collective nationale de la mutualité du 31 janvier 2000",
+          "article": "KALIARTI000005766506",
+          "num": "10.1",
+          "extension": "2001-08-28"
+        },
+        {
+          "texte": "KALITEXT000005639853",
+          "titre_texte": "Convention collective nationale de la mutualité du 31 janvier 2000",
+          "article": "KALIARTI000005766524",
+          "num": "10.2",
+          "extension": "2001-08-28"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "autre",
+            "libelle": "Enfant malade de moins de 14 ans (6 mois de présence), par année civile, payés",
+            "jours": 6
+          },
+          {
+            "type": "autre",
+            "libelle": "Par enfant handicapé reconnu, en plus",
+            "jours": 2
+          },
+          {
+            "type": "autre",
+            "libelle": "Mandat d'élu mutualiste, par année civile",
+            "jours": 2
+          }
+        ]
+      },
+      "notes": [
+        "Les absences pour maladie jusqu'à 90 jours ne réduisent pas les congés payés.",
+        "Hospitalisation d'un enfant, du conjoint ou d'un parent à charge : crédit de 7 heures par an."
+      ]
+    },
+    {
+      "id": "absences",
+      "theme": "absences",
+      "effet": {
+        "debut": "2001-08-29",
+        "condition": "Convention étendue par arrêté du 17 août 2001 (JO du 28 août 2001), hors organismes relevant des conventions de la MSA."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-21",
+      "source": [
+        {
+          "texte": "KALITEXT000005639853",
+          "titre_texte": "Convention collective nationale de la mutualité du 31 janvier 2000",
+          "article": "KALIARTI000005766524",
+          "num": "10.2",
+          "extension": "2001-08-28"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "evenement": "naissance",
+            "libelle": "Naissance ou adoption",
+            "jours": 3,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "mariage_pacs",
+            "libelle": "Mariage ou PACS (1 semaine calendaire)",
+            "jours": 7,
+            "unite": "calendaires"
+          },
+          {
+            "evenement": "mariage_enfant",
+            "libelle": "Mariage d'un enfant",
+            "jours": 1,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "deces_conjoint",
+            "libelle": "Décès du conjoint, du concubin ou du partenaire de PACS",
+            "jours": 3,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "deces_enfant",
+            "libelle": "Décès d'un enfant",
+            "jours": 3,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "deces_parent",
+            "libelle": "Décès d'un ascendant",
+            "jours": 2,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "deces_beau_parent",
+            "libelle": "Décès du beau-père ou de la belle-mère",
+            "jours": 2,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "deces_frere_soeur",
+            "libelle": "Décès d'un frère, d'une sœur, d'un beau-frère ou d'une belle-sœur",
+            "jours": 1,
+            "unite": "ouvres"
+          }
+        ]
+      },
+      "notes": [
+        "Les minima légaux (L3142-4) sont plus favorables pour le décès d'un enfant (12 ou 14 jours), du père ou de la mère, d'un beau-parent, d'un frère ou d'une sœur (3 jours) et l'annonce du handicap (5 jours)."
+      ]
+    },
+    {
+      "id": "indemnites",
+      "theme": "indemnites",
+      "effet": {
+        "debut": "2010-12-08",
+        "condition": "Convention étendue par arrêté du 17 août 2001 (JO du 28 août 2001), hors organismes relevant des conventions de la MSA."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-21",
+      "source": [
+        {
+          "texte": "KALITEXT000005639853",
+          "titre_texte": "Convention collective nationale de la mutualité du 31 janvier 2000",
+          "article": "KALIARTI000023163833",
+          "num": "16.2",
+          "extension": "2010-12-07"
+        },
+        {
+          "texte": "KALITEXT000005639853",
+          "titre_texte": "Convention collective nationale de la mutualité du 31 janvier 2000",
+          "article": "KALIARTI000023163830",
+          "num": "14.2",
+          "extension": "2010-12-07"
+        }
+      ],
+      "parametres": {
+        "salaire_reference": "moyenne_12",
+        "lignes": [
+          {
+            "motifs": [
+              "licenciement",
+              "inaptitude_non_pro",
+              "rupture_conventionnelle",
+              "inaptitude_pro"
+            ],
+            "formule": "1/2 mois du salaire brut moyen des 12 derniers mois par année de présence, plafond 15 demi-mois (7,5 mois), sans être inférieure à l'indemnité légale",
+            "anciennete_min_mois": 8,
+            "comparaison_legal": "plus_favorable",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0.5,
+                "legal": 0.25
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 1.0,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 2.5,
+                "legal": 1.25
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 4.0,
+                "legal": 2.0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 5.0,
+                "legal": 2.5
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 7.5,
+                "legal": 4.1667
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 7.5,
+                "legal": 5.8333
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 7.5,
+                "legal": 7.5
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 9.1667,
+                "legal": 9.1667
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 12.5,
+                "legal": 12.5
+              }
+            ]
+          },
+          {
+            "motifs": [
+              "mise_retraite"
+            ],
+            "formule": "2/10 de mois par année de présence, plafond 4 mois, sans être inférieure à l'indemnité légale de licenciement",
+            "anciennete_min_mois": 8,
+            "comparaison_legal": "egal",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0.25,
+                "legal": 0.25
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0.5,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 1.25,
+                "legal": 1.25
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 2.0,
+                "legal": 2.0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 2.5,
+                "legal": 2.5
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 4.1667,
+                "legal": 4.1667
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 5.8333,
+                "legal": 5.8333
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 7.5,
+                "legal": 7.5
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 9.1667,
+                "legal": 9.1667
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 12.5,
+                "legal": 12.5
+              }
+            ]
+          },
+          {
+            "motifs": [
+              "depart_retraite"
+            ],
+            "formule": "2/10 de mois par année de présence, plafond 4 mois",
+            "anciennete_min_mois": 12,
+            "comparaison_legal": "plus_favorable",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0.2,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0.4,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 1.0,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 1.6,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 2.0,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 3.0,
+                "legal": 1
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 4.0,
+                "legal": 1.5
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 4,
+                "legal": 1.5
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 4,
+                "legal": 2
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 4,
+                "legal": 2
+              }
+            ]
+          }
+        ],
+        "notes": [
+          "Lu dans les textes.",
+          "Ancienneté acquise dans un autre organisme non comptée, sauf mutation (art. 4.5)."
+        ]
+      }
+    },
+    {
+      "id": "taux.prevoyance.2026",
+      "theme": "taux",
+      "effet": {
+        "debut": "2026-04-09",
+        "fin": "2026-12-31",
+        "condition": "Avenant n° 35 du 21 octobre 2025, annexe V : taux d'appel 2026 (étendu, JO du 8 avril 2026)"
+      },
+      "statut": "brouillon",
+      "source": [
+        {
+          "texte": "KALITEXT000053748334",
+          "article": "KALIARTI000053748338",
+          "num": "1er",
+          "titre_texte": "Avenant n° 35 du 21 octobre 2025 relatif à la modification de l'annexe V « Cotisations du régime de prévoyance (non-cadres et cadres) »",
+          "extension": "2026-04-08"
+        }
+      ],
+      "parametres": {
+        "type": "prevoyance",
+        "lignes": [
+          {
+            "libelle": "Prévoyance (taux d'appel 2026)",
+            "assiette": "Tranche 1",
+            "taux": 2.59,
+            "taux_employeur": 1.88,
+            "taux_salarie": 0.71,
+            "unite": "pourcent"
+          },
+          {
+            "libelle": "Prévoyance (taux d'appel 2026)",
+            "assiette": "Tranche 2 (max 4 PASS)",
+            "taux": 4.36,
+            "taux_employeur": 2.9,
+            "taux_salarie": 1.46,
+            "unite": "pourcent"
+          }
+        ]
+      },
+      "notes": [
+        "Taux contractuels : 2,80 % T1 et 4,71 % T2 ; taux d'appel valables jusqu'au 31 décembre 2026."
+      ]
+    }
+  ],
+  "sans_disposition": {}
+}

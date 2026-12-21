@@ -1,0 +1,1695 @@
+{
+  "idcc": "1424",
+  "titre": "Convention collective nationale des réseaux de transports publics urbains de voyageurs du 11 avril 1986",
+  "titre_court": "Transports publics urbains",
+  "mots_cles": [
+    "transports urbains",
+    "bus",
+    "tramway",
+    "métro",
+    "réseau de transport",
+    "conducteur receveur",
+    "UTP"
+  ],
+  "kali": {
+    "cont": "KALICONT000005635740",
+    "piste": "2026-12-21"
+  },
+  "classifications": [
+    {
+      "id": "classif",
+      "libelle": "Paliers et coefficients 145 à 690 (annexe III)",
+      "niveaux": [
+        {
+          "id": "145",
+          "libelle": "Palier 2, coefficient 145",
+          "categorie": "ouvrier",
+          "alias_dsn": [
+            "^\\s*(coef(ficient)?)?\\s*145\\s*$"
+          ]
+        },
+        {
+          "id": "155",
+          "libelle": "Palier 3, coefficient 155",
+          "categorie": "ouvrier",
+          "alias_dsn": [
+            "^\\s*(coef(ficient)?)?\\s*155\\s*$"
+          ]
+        },
+        {
+          "id": "170",
+          "libelle": "Palier 4, coefficient 170",
+          "categorie": "ouvrier",
+          "alias_dsn": [
+            "^\\s*(coef(ficient)?)?\\s*170\\s*$"
+          ]
+        },
+        {
+          "id": "175",
+          "libelle": "Palier 5, coefficient 175",
+          "categorie": "ouvrier",
+          "alias_dsn": [
+            "^\\s*(coef(ficient)?)?\\s*175\\s*$"
+          ]
+        },
+        {
+          "id": "185",
+          "libelle": "Palier 6, coefficient 185",
+          "categorie": "ouvrier",
+          "alias_dsn": [
+            "^\\s*(coef(ficient)?)?\\s*185\\s*$"
+          ]
+        },
+        {
+          "id": "190",
+          "libelle": "Palier 7, coefficient 190",
+          "categorie": "ouvrier",
+          "alias_dsn": [
+            "^\\s*(coef(ficient)?)?\\s*190\\s*$"
+          ]
+        },
+        {
+          "id": "200",
+          "libelle": "Palier 8, coefficient 200",
+          "categorie": "ouvrier",
+          "alias_dsn": [
+            "^\\s*(coef(ficient)?)?\\s*200\\s*$"
+          ]
+        },
+        {
+          "id": "205",
+          "libelle": "Palier 9, coefficient 205",
+          "categorie": "ouvrier",
+          "alias_dsn": [
+            "^\\s*(coef(ficient)?)?\\s*205\\s*$"
+          ]
+        },
+        {
+          "id": "210",
+          "libelle": "Palier 10, coefficient 210",
+          "categorie": "ouvrier",
+          "alias_dsn": [
+            "^\\s*(coef(ficient)?)?\\s*210\\s*$"
+          ]
+        },
+        {
+          "id": "220",
+          "libelle": "Palier 11, coefficient 220",
+          "categorie": "ouvrier",
+          "alias_dsn": [
+            "^\\s*(coef(ficient)?)?\\s*220\\s*$"
+          ]
+        },
+        {
+          "id": "230",
+          "libelle": "Palier 12, coefficient 230",
+          "categorie": "ouvrier",
+          "alias_dsn": [
+            "^\\s*(coef(ficient)?)?\\s*230\\s*$"
+          ]
+        },
+        {
+          "id": "240",
+          "libelle": "Palier 13, coefficient 240",
+          "categorie": "agent_maitrise",
+          "alias_dsn": [
+            "^\\s*(coef(ficient)?)?\\s*240\\s*$"
+          ]
+        },
+        {
+          "id": "250",
+          "libelle": "Palier 14, coefficient 250",
+          "categorie": "agent_maitrise",
+          "alias_dsn": [
+            "^\\s*(coef(ficient)?)?\\s*250\\s*$"
+          ]
+        },
+        {
+          "id": "270",
+          "libelle": "Palier 15, coefficient 270",
+          "categorie": "agent_maitrise",
+          "alias_dsn": [
+            "^\\s*(coef(ficient)?)?\\s*270\\s*$"
+          ]
+        },
+        {
+          "id": "280",
+          "libelle": "Palier 16, coefficient 280",
+          "categorie": "agent_maitrise",
+          "alias_dsn": [
+            "^\\s*(coef(ficient)?)?\\s*280\\s*$"
+          ]
+        },
+        {
+          "id": "300",
+          "libelle": "Palier 17, coefficient 300",
+          "categorie": "cadre",
+          "alias_dsn": [
+            "^\\s*(coef(ficient)?)?\\s*300\\s*$"
+          ]
+        },
+        {
+          "id": "310",
+          "libelle": "Palier 18, coefficient 310",
+          "categorie": "agent_maitrise",
+          "alias_dsn": [
+            "^\\s*(coef(ficient)?)?\\s*310\\s*$"
+          ]
+        },
+        {
+          "id": "320",
+          "libelle": "Palier 19, coefficient 320",
+          "categorie": "agent_maitrise",
+          "alias_dsn": [
+            "^\\s*(coef(ficient)?)?\\s*320\\s*$"
+          ]
+        },
+        {
+          "id": "340",
+          "libelle": "Palier 20, coefficient 340",
+          "categorie": "agent_maitrise",
+          "alias_dsn": [
+            "^\\s*(coef(ficient)?)?\\s*340\\s*$"
+          ]
+        },
+        {
+          "id": "360",
+          "libelle": "Palier 21, coefficient 360",
+          "categorie": "agent_maitrise",
+          "alias_dsn": [
+            "^\\s*(coef(ficient)?)?\\s*360\\s*$"
+          ]
+        },
+        {
+          "id": "390",
+          "libelle": "Palier 22, coefficient 390",
+          "categorie": "cadre",
+          "alias_dsn": [
+            "^\\s*(coef(ficient)?)?\\s*390\\s*$"
+          ]
+        },
+        {
+          "id": "430",
+          "libelle": "Palier 23, coefficient 430",
+          "categorie": "cadre",
+          "alias_dsn": [
+            "^\\s*(coef(ficient)?)?\\s*430\\s*$"
+          ]
+        },
+        {
+          "id": "530",
+          "libelle": "Palier 24, coefficient 530",
+          "categorie": "cadre",
+          "alias_dsn": [
+            "^\\s*(coef(ficient)?)?\\s*530\\s*$"
+          ]
+        },
+        {
+          "id": "630",
+          "libelle": "Palier 25, coefficient 630",
+          "categorie": "cadre",
+          "alias_dsn": [
+            "^\\s*(coef(ficient)?)?\\s*630\\s*$"
+          ]
+        },
+        {
+          "id": "690",
+          "libelle": "Palier 26, coefficient 690",
+          "categorie": "cadre",
+          "alias_dsn": [
+            "^\\s*(coef(ficient)?)?\\s*690\\s*$"
+          ]
+        }
+      ]
+    }
+  ],
+  "regles": [
+    {
+      "id": "minima.2026-01",
+      "theme": "minima",
+      "effet": {
+        "debut": "2026-01-01",
+        "condition": "Accord du 18 février 2026, au 1er janvier 2026 (étendu par arrêté du 27 mai 2026, JO du 31 mai 2026)."
+      },
+      "statut": "brouillon",
+      "verifie_le": "2026-12-21",
+      "source": [
+        {
+          "texte": "KALITEXT000054177295",
+          "titre_texte": "Accord du 18 février 2026 relatif à l'évolution du salaire national minimum et des salaires minima mensuels forfaitisés",
+          "article": "KALIARTI000054177299",
+          "num": "1er",
+          "extension": "2026-05-31"
+        },
+        {
+          "texte": "KALITEXT000054177295",
+          "titre_texte": "Accord du 18 février 2026 relatif à l'évolution du salaire national minimum et des salaires minima mensuels forfaitisés",
+          "article": "KALIARTI000054177300",
+          "num": "2",
+          "extension": "2026-05-31"
+        }
+      ],
+      "parametres": {
+        "unite": "mensuel",
+        "base_horaire_mensuelle": 151.67,
+        "valeur_point": 9.97,
+        "valeurs": [
+          {
+            "niveau": "145",
+            "montant": 1868.84
+          },
+          {
+            "niveau": "155",
+            "montant": 1880.09
+          },
+          {
+            "niveau": "170",
+            "montant": 1886.9
+          },
+          {
+            "niveau": "175",
+            "montant": 1893.73
+          },
+          {
+            "niveau": "185",
+            "montant": 1897.14
+          },
+          {
+            "niveau": "190",
+            "montant": 1902.58
+          },
+          {
+            "niveau": "200",
+            "montant": 1994.0
+          },
+          {
+            "niveau": "205",
+            "montant": 2043.85
+          },
+          {
+            "niveau": "210",
+            "montant": 2093.7
+          },
+          {
+            "niveau": "220",
+            "montant": 2193.4
+          },
+          {
+            "niveau": "230",
+            "montant": 2293.1
+          },
+          {
+            "niveau": "240",
+            "montant": 2392.8
+          },
+          {
+            "niveau": "250",
+            "montant": 2492.5
+          },
+          {
+            "niveau": "270",
+            "montant": 2691.9
+          },
+          {
+            "niveau": "280",
+            "montant": 2791.6
+          },
+          {
+            "niveau": "300",
+            "montant": 2991.0
+          },
+          {
+            "niveau": "310",
+            "montant": 3090.7
+          },
+          {
+            "niveau": "320",
+            "montant": 3190.4
+          },
+          {
+            "niveau": "340",
+            "montant": 3389.8
+          },
+          {
+            "niveau": "360",
+            "montant": 3589.2
+          },
+          {
+            "niveau": "390",
+            "montant": 3888.3
+          },
+          {
+            "niveau": "430",
+            "montant": 4287.1
+          },
+          {
+            "niveau": "530",
+            "montant": 5284.1
+          },
+          {
+            "niveau": "630",
+            "montant": 6281.1
+          },
+          {
+            "niveau": "690",
+            "montant": 6879.3
+          }
+        ]
+      },
+      "notes": [
+        "Salaire national minimum = coefficient × 9,97 € (ancienneté zéro), majoré selon l'ancienneté ; coefficients 145 à 190 fixés forfaitairement.",
+        "Le barème par coefficient et ancienneté est annexé à l'accord mais absent de KALI : montants à ancienneté zéro recalculés.",
+        "La convention fixe la durée à 169 heures (39 h) ; minima comparés ici à 151,67 heures, à confirmer.",
+        "Classement des coefficients entre agents, maîtrise et cadres estimé (cadres : 300, 390, 430, 530, 630, 690)."
+      ]
+    },
+    {
+      "id": "anciennete",
+      "theme": "anciennete",
+      "effet": {
+        "debut": "1993-01-31",
+        "condition": "Convention étendue par arrêté du 25 janvier 1993 (JO du 30 janvier 1993)."
+      },
+      "champ": {
+        "categories": [
+          "ouvrier",
+          "employe",
+          "technicien",
+          "agent_maitrise"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-21",
+      "source": [
+        {
+          "texte": "KALITEXT000005669211",
+          "titre_texte": "Convention collective nationale des réseaux de transports publics urbains de voyageurs du 11 avril 1986",
+          "article": "KALIARTI000005824306",
+          "num": "21",
+          "extension": "1993-01-30"
+        },
+        {
+          "texte": "KALITEXT000005669221",
+          "titre_texte": "Annexe II - Dispositions particulières aux agents de maîtrise, techniciens et dessinateurs",
+          "article": "KALIARTI000005824371",
+          "num": "2",
+          "extension": "1993-01-30"
+        }
+      ],
+      "parametres": {
+        "base": "minimum_conventionnel",
+        "annees_min": 0.5,
+        "incluse_dans_minimum": true,
+        "paliers": [
+          {
+            "annees": 0.5,
+            "taux": 3
+          },
+          {
+            "annees": 1,
+            "taux": 7
+          },
+          {
+            "annees": 3,
+            "taux": 10
+          },
+          {
+            "annees": 5,
+            "taux": 12
+          },
+          {
+            "annees": 10,
+            "taux": 14
+          },
+          {
+            "annees": 15,
+            "taux": 17
+          },
+          {
+            "annees": 20,
+            "taux": 20
+          },
+          {
+            "annees": 25,
+            "taux": 23
+          }
+        ],
+        "formule": "Majoration du salaire de base à l'embauche de l'emploi : 3 % après 6 mois de stage, puis 7 % (1 an) à 23 % (25 ans) ; agents de maîtrise, techniciens et dessinateurs : 25 % après 25 ans, 30 % après 30 ans."
+      },
+      "notes": [
+        "Majoration intégrée au salaire minimum national (annexe VI)."
+      ]
+    },
+    {
+      "id": "anciennete.cadres",
+      "theme": "anciennete",
+      "effet": {
+        "debut": "1993-01-31",
+        "condition": "Convention étendue par arrêté du 25 janvier 1993 (JO du 30 janvier 1993)."
+      },
+      "champ": {
+        "categories": [
+          "cadre"
+        ]
+      },
+      "statut": "brouillon",
+      "verifie_le": "2026-12-21",
+      "source": [
+        {
+          "texte": "KALITEXT000005669217",
+          "titre_texte": "Annexe I - Dispositions particulières aux cadres",
+          "article": "KALIARTI000005824357",
+          "num": "2",
+          "extension": "1993-01-30"
+        }
+      ],
+      "parametres": {
+        "base": "minimum_conventionnel",
+        "annees_min": 2.5,
+        "incluse_dans_minimum": true,
+        "paliers": [
+          {
+            "annees": 2.5,
+            "taux": 5
+          },
+          {
+            "annees": 5,
+            "taux": 10
+          },
+          {
+            "annees": 7.5,
+            "taux": 15
+          },
+          {
+            "annees": 10,
+            "taux": 20
+          },
+          {
+            "annees": 15,
+            "taux": 30
+          },
+          {
+            "annees": 20,
+            "taux": 40
+          },
+          {
+            "annees": 25,
+            "taux": 50
+          },
+          {
+            "annees": 30,
+            "taux": 60
+          }
+        ],
+        "formule": "5 % tous les 2 ans et demi pendant les 10 premières années, puis 10 % tous les 5 ans dans un même grade."
+      },
+      "notes": [
+        "Paliers au-delà de 10 ans déduits de la règle « 10 % tous les cinq ans dans un même grade »."
+      ]
+    },
+    {
+      "id": "essai",
+      "theme": "periode_essai",
+      "effet": {
+        "debut": "1993-01-31",
+        "condition": "Convention étendue par arrêté du 25 janvier 1993 (JO du 30 janvier 1993)."
+      },
+      "statut": "brouillon",
+      "verifie_le": "2026-12-21",
+      "source": [
+        {
+          "texte": "KALITEXT000005669211",
+          "titre_texte": "Convention collective nationale des réseaux de transports publics urbains de voyageurs du 11 avril 1986",
+          "article": "KALIARTI000005824299",
+          "num": "16",
+          "extension": "1993-01-30"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "categories": [
+              "tous"
+            ],
+            "duree": 12,
+            "unite": "mois",
+            "renouvellement": 0,
+            "condition": "Stage de 12 mois de présence effective, prolongé des absences pour maladie ou accident du travail"
+          }
+        ]
+      },
+      "notes": [
+        "Durée conventionnelle antérieure à la loi du 25 juin 2008 ; la jurisprudence juge déraisonnable une période d'essai d'un an : à confirmer.",
+        "Rupture pendant le stage : préavis de 8 jours avant 6 mois de présence, d'1 mois au-delà."
+      ]
+    },
+    {
+      "id": "preavis",
+      "theme": "preavis",
+      "effet": {
+        "debut": "1993-01-31",
+        "condition": "Convention étendue par arrêté du 25 janvier 1993 (JO du 30 janvier 1993)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-21",
+      "source": [
+        {
+          "texte": "KALITEXT000005669211",
+          "titre_texte": "Convention collective nationale des réseaux de transports publics urbains de voyageurs du 11 avril 1986",
+          "article": "KALIARTI000005824350",
+          "num": "59",
+          "extension": "1993-01-30"
+        },
+        {
+          "texte": "KALITEXT000005669217",
+          "titre_texte": "Annexe I - Dispositions particulières aux cadres",
+          "article": "KALIARTI000005824359",
+          "num": "4",
+          "extension": "1993-01-30"
+        },
+        {
+          "texte": "KALITEXT000005669221",
+          "titre_texte": "Annexe II - Dispositions particulières aux agents de maîtrise, techniciens et dessinateurs",
+          "article": "KALIARTI000005824374",
+          "num": "5",
+          "extension": "1993-01-30"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "motif": "tous",
+            "categories": [
+              "ouvrier",
+              "employe"
+            ],
+            "duree": 1,
+            "unite": "mois",
+            "condition": "Agents titulaires (ou durée légale si plus longue)"
+          },
+          {
+            "motif": "tous",
+            "categories": [
+              "agent_maitrise"
+            ],
+            "duree": 3,
+            "unite": "mois",
+            "condition": "Agents de maîtrise, techniciens et dessinateurs titulaires"
+          },
+          {
+            "motif": "tous",
+            "categories": [
+              "cadre"
+            ],
+            "duree": 3,
+            "unite": "mois",
+            "condition": "Cadres (cadres supérieurs : 6 mois)"
+          }
+        ]
+      },
+      "notes": [
+        "Recherche d'emploi : 2 heures payées par jour (agents) ; 50 heures par mois (maîtrise et cadres)."
+      ]
+    },
+    {
+      "id": "maladie",
+      "theme": "maladie",
+      "effet": {
+        "debut": "1993-01-31",
+        "condition": "Convention étendue par arrêté du 25 janvier 1993 (JO du 30 janvier 1993)."
+      },
+      "champ": {
+        "categories": [
+          "ouvrier",
+          "employe"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-21",
+      "source": [
+        {
+          "texte": "KALITEXT000005669211",
+          "titre_texte": "Convention collective nationale des réseaux de transports publics urbains de voyageurs du 11 avril 1986",
+          "article": "KALIARTI000005824324",
+          "num": "37",
+          "extension": "1993-01-30"
+        },
+        {
+          "texte": "KALITEXT000005669211",
+          "titre_texte": "Convention collective nationale des réseaux de transports publics urbains de voyageurs du 11 avril 1986",
+          "article": "KALIARTI000005824326",
+          "num": "38",
+          "extension": "1993-01-30"
+        }
+      ],
+      "parametres": {
+        "origine": "non_professionnelle",
+        "carence_jours": 3,
+        "anciennete_min_mois": 12,
+        "deduction_ij": "brutes",
+        "assiette": "brut",
+        "base": "Rémunération totale de l'horaire normal (hors primes de non-accident et majorations particulières)",
+        "paliers": [
+          {
+            "anciennete_min_annees": 1,
+            "periodes": [
+              {
+                "jours": 90,
+                "taux": 100
+              }
+            ]
+          }
+        ]
+      },
+      "notes": [
+        "90 jours par période de 12 mois ; en cas d'arrêt continu de plus de 90 jours, 100 % du 91e au 180e jour.",
+        "Nouveau crédit après 30 jours consécutifs de reprise."
+      ]
+    },
+    {
+      "id": "maladie.at",
+      "theme": "maladie",
+      "effet": {
+        "debut": "1993-01-31",
+        "condition": "Convention étendue par arrêté du 25 janvier 1993 (JO du 30 janvier 1993)."
+      },
+      "statut": "brouillon",
+      "verifie_le": "2026-12-21",
+      "source": [
+        {
+          "texte": "KALITEXT000005669211",
+          "titre_texte": "Convention collective nationale des réseaux de transports publics urbains de voyageurs du 11 avril 1986",
+          "article": "KALIARTI000005824333",
+          "num": "44",
+          "extension": "1993-01-30"
+        }
+      ],
+      "parametres": {
+        "origine": "professionnelle",
+        "carence_jours": 0,
+        "anciennete_min_mois": 0,
+        "deduction_ij": "brutes",
+        "assiette": "brut",
+        "base": "Solde (salaire)",
+        "paliers": [
+          {
+            "anciennete_min_annees": 0,
+            "periodes": [
+              {
+                "jours": 365,
+                "taux": 100
+              }
+            ]
+          }
+        ]
+      },
+      "notes": [
+        "Accident du travail : complément de solde jusqu'à la consolidation, sans durée fixée (365 jours retenus pour le calcul)."
+      ]
+    },
+    {
+      "id": "maladie.tam",
+      "theme": "maladie",
+      "effet": {
+        "debut": "1993-01-31",
+        "condition": "Convention étendue par arrêté du 25 janvier 1993 (JO du 30 janvier 1993)."
+      },
+      "champ": {
+        "categories": [
+          "agent_maitrise"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-21",
+      "source": [
+        {
+          "texte": "KALITEXT000005669221",
+          "titre_texte": "Annexe II - Dispositions particulières aux agents de maîtrise, techniciens et dessinateurs",
+          "article": "KALIARTI000005824379",
+          "num": "9",
+          "extension": "1993-01-30"
+        }
+      ],
+      "parametres": {
+        "origine": "non_professionnelle",
+        "carence_jours": 0,
+        "anciennete_min_mois": 12,
+        "deduction_ij": "brutes",
+        "assiette": "brut",
+        "base": "Rémunération totale",
+        "paliers": [
+          {
+            "anciennete_min_annees": 1,
+            "periodes": [
+              {
+                "jours": 90,
+                "taux": 100
+              },
+              {
+                "jours": 90,
+                "taux": 50
+              }
+            ]
+          }
+        ]
+      },
+      "notes": [
+        "Titulaires : 3 mois à 100 % puis 3 mois à 50 %, sous réserve de l'article 38 s'il est plus favorable."
+      ]
+    },
+    {
+      "id": "maladie.cadres",
+      "theme": "maladie",
+      "effet": {
+        "debut": "1993-01-31",
+        "condition": "Convention étendue par arrêté du 25 janvier 1993 (JO du 30 janvier 1993)."
+      },
+      "champ": {
+        "categories": [
+          "cadre"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-21",
+      "source": [
+        {
+          "texte": "KALITEXT000005669217",
+          "titre_texte": "Annexe I - Dispositions particulières aux cadres",
+          "article": "KALIARTI000005824365",
+          "num": "9",
+          "extension": "1993-01-30"
+        }
+      ],
+      "parametres": {
+        "origine": "non_professionnelle",
+        "carence_jours": 0,
+        "anciennete_min_mois": 12,
+        "deduction_ij": "brutes",
+        "assiette": "brut",
+        "base": "Traitement mensuel, avantages annuels compris",
+        "paliers": [
+          {
+            "anciennete_min_annees": 1,
+            "periodes": [
+              {
+                "jours": 90,
+                "taux": 100
+              },
+              {
+                "jours": 90,
+                "taux": 50
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 15,
+            "periodes": [
+              {
+                "jours": 180,
+                "taux": 100
+              },
+              {
+                "jours": 180,
+                "taux": 50
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "feries",
+      "theme": "feries",
+      "effet": {
+        "debut": "1993-01-31",
+        "condition": "Convention étendue par arrêté du 25 janvier 1993 (JO du 30 janvier 1993)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-21",
+      "source": [
+        {
+          "texte": "KALITEXT000005669211",
+          "titre_texte": "Convention collective nationale des réseaux de transports publics urbains de voyageurs du 11 avril 1986",
+          "article": "KALIARTI000005824318",
+          "num": "32",
+          "extension": "1993-01-30"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "maintien_salaire",
+            "libelle": "10 fêtes légales payées en plus du congé annuel",
+            "valeur": "Payées"
+          },
+          {
+            "type": "travaille",
+            "libelle": "Fête légale travaillée ou tombant sur le repos hebdomadaire du roulement",
+            "valeur": "1 jour de congé supplémentaire ou le salaire d'une journée en plus"
+          }
+        ]
+      }
+    },
+    {
+      "id": "absences",
+      "theme": "absences",
+      "effet": {
+        "debut": "1993-01-31",
+        "condition": "Convention étendue par arrêté du 25 janvier 1993 (JO du 30 janvier 1993)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-21",
+      "source": [
+        {
+          "texte": "KALITEXT000005669211",
+          "titre_texte": "Convention collective nationale des réseaux de transports publics urbains de voyageurs du 11 avril 1986",
+          "article": "KALIARTI000005824317",
+          "num": "31",
+          "extension": "1993-01-30"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "evenement": "naissance",
+            "libelle": "Naissance ou adoption",
+            "jours": 3,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_parent",
+            "libelle": "Décès du père ou de la mère",
+            "jours": 3,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_enfant",
+            "libelle": "Décès d'un enfant",
+            "jours": 3,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_conjoint",
+            "libelle": "Décès du conjoint (4 jours avec enfant à charge)",
+            "jours": 3,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_grand_parent",
+            "libelle": "Décès d'un grand-parent",
+            "jours": 1,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_frere_soeur",
+            "libelle": "Décès d'un frère ou d'une sœur",
+            "jours": 1,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_beau_parent",
+            "libelle": "Décès d'un beau-parent",
+            "jours": 1,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "autre",
+            "libelle": "Décès d'un gendre, d'une bru, d'un petit-enfant, d'un beau-frère ou d'une belle-sœur",
+            "jours": 1,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "mariage_pacs",
+            "libelle": "Mariage (6 mois de stage)",
+            "jours": 5,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "mariage_enfant",
+            "libelle": "Mariage d'un enfant (6 mois de stage)",
+            "jours": 2,
+            "unite": "ouvrables"
+          }
+        ]
+      },
+      "notes": [
+        "Les minima légaux (L3142-4) sont plus favorables pour le PACS (4 jours), le décès d'un enfant (12 ou 14 jours), d'un frère ou d'une sœur (3 jours), d'un beau-parent (3 jours) et l'annonce du handicap (5 jours)."
+      ]
+    },
+    {
+      "id": "indemnites",
+      "theme": "indemnites",
+      "effet": {
+        "debut": "1993-01-31",
+        "condition": "Convention étendue par arrêté du 25 janvier 1993 (JO du 30 janvier 1993)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-21",
+      "source": [
+        {
+          "texte": "KALITEXT000005669211",
+          "titre_texte": "Convention collective nationale des réseaux de transports publics urbains de voyageurs du 11 avril 1986",
+          "article": "KALIARTI000005824353",
+          "num": "61",
+          "extension": "1993-01-30"
+        },
+        {
+          "texte": "KALITEXT000005669211",
+          "titre_texte": "Convention collective nationale des réseaux de transports publics urbains de voyageurs du 11 avril 1986",
+          "article": "KALIARTI000005824354",
+          "num": "62",
+          "extension": "1993-01-30"
+        },
+        {
+          "texte": "KALITEXT000005669221",
+          "titre_texte": "Annexe II - Dispositions particulières aux agents de maîtrise, techniciens et dessinateurs",
+          "article": "KALIARTI000005824375",
+          "num": "6",
+          "extension": "1993-01-30"
+        },
+        {
+          "texte": "KALITEXT000005669221",
+          "titre_texte": "Annexe II - Dispositions particulières aux agents de maîtrise, techniciens et dessinateurs",
+          "article": "KALIARTI000005824380",
+          "num": "10",
+          "extension": "1993-01-30"
+        },
+        {
+          "texte": "KALITEXT000005669217",
+          "titre_texte": "Annexe I - Dispositions particulières aux cadres",
+          "article": "KALIARTI000005824360",
+          "num": "5",
+          "extension": "1993-01-30"
+        },
+        {
+          "texte": "KALITEXT000005669217",
+          "titre_texte": "Annexe I - Dispositions particulières aux cadres",
+          "article": "KALIARTI000005824367",
+          "num": "11",
+          "extension": "1993-01-30"
+        }
+      ],
+      "parametres": {
+        "salaire_reference": "max_12_3",
+        "lignes": [
+          {
+            "motifs": [
+              "licenciement",
+              "inaptitude_non_pro",
+              "rupture_conventionnelle",
+              "inaptitude_pro"
+            ],
+            "salaries": "Agents d'exécution",
+            "formule": "Agents : après 2 ans, 1/10 de mois par année ; à partir de 10 ans, + 1/15 de mois par année au-delà de 10 ans (moins favorable que la loi)",
+            "anciennete_min_mois": 24,
+            "comparaison_legal": "moins_favorable",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0,
+                "legal": 0.25
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0.2,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 0.5,
+                "legal": 1.25
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 0.8,
+                "legal": 2.0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 1.0,
+                "legal": 2.5
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 1.8333,
+                "legal": 4.1667
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 2.6667,
+                "legal": 5.8333
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 3.5,
+                "legal": 7.5
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 4.3333,
+                "legal": 9.1667
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 6.0,
+                "legal": 12.5
+              }
+            ]
+          },
+          {
+            "motifs": [
+              "mise_retraite"
+            ],
+            "salaries": "Agents d'exécution",
+            "formule": "Renvoi au calcul légal",
+            "anciennete_min_mois": 8,
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": null,
+                "legal": 0.25
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": null,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": null,
+                "legal": 1.25
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": null,
+                "legal": 2.0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": null,
+                "legal": 2.5
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": null,
+                "legal": 4.1667
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": null,
+                "legal": 5.8333
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": null,
+                "legal": 7.5
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": null,
+                "legal": 9.1667
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": null,
+                "legal": 12.5
+              }
+            ],
+            "renvoi_legal": true
+          },
+          {
+            "motifs": [
+              "depart_retraite"
+            ],
+            "salaries": "Agents d'exécution",
+            "formule": "Départ à la retraite : 1 journée par année avant 10 ans, puis 3/4 de mois (10 ans), 1 1/4 (15 ans), 1 3/4 (20 ans), 2 1/4 (25 ans), 2 3/4 (30 ans)",
+            "anciennete_min_mois": 1,
+            "comparaison_legal": "plus_favorable",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0.0333,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0.0667,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 0.1667,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 0.2667,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 0.75,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 1.25,
+                "legal": 1
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 1.75,
+                "legal": 1.5
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 2.25,
+                "legal": 1.5
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 2.75,
+                "legal": 2
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 2.75,
+                "legal": 2
+              }
+            ]
+          },
+          {
+            "motifs": [
+              "licenciement",
+              "inaptitude_non_pro",
+              "rupture_conventionnelle",
+              "inaptitude_pro"
+            ],
+            "salaries": "Agents de maîtrise, techniciens et dessinateurs (coefficient < 250)",
+            "formule": "Agents de maîtrise, techniciens, dessinateurs : 3/10 de mois par année de présence (+ 50 % au coefficient 250 et au-delà)",
+            "anciennete_min_mois": 1,
+            "comparaison_legal": "variable",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0.3,
+                "legal": 0.25
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0.6,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 1.5,
+                "legal": 1.25
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 2.4,
+                "legal": 2.0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 3.0,
+                "legal": 2.5
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 4.5,
+                "legal": 4.1667
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 6.0,
+                "legal": 5.8333
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 7.5,
+                "legal": 7.5
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 9.0,
+                "legal": 9.1667
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 12.0,
+                "legal": 12.5
+              }
+            ]
+          },
+          {
+            "motifs": [
+              "licenciement",
+              "inaptitude_non_pro",
+              "rupture_conventionnelle",
+              "inaptitude_pro"
+            ],
+            "salaries": "Agents de maîtrise, techniciens et dessinateurs (coefficient ≥ 250)",
+            "formule": "Coefficient 250 et au-delà : 3/10 de mois majorés de 50 %, soit 0,45 mois par année",
+            "anciennete_min_mois": 1,
+            "comparaison_legal": "plus_favorable",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0.45,
+                "legal": 0.25
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0.9,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 2.25,
+                "legal": 1.25
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 3.6,
+                "legal": 2.0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 4.5,
+                "legal": 2.5
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 6.75,
+                "legal": 4.1667
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 9.0,
+                "legal": 5.8333
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 11.25,
+                "legal": 7.5
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 13.5,
+                "legal": 9.1667
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 18.0,
+                "legal": 12.5
+              }
+            ]
+          },
+          {
+            "motifs": [
+              "mise_retraite"
+            ],
+            "salaries": "Agents de maîtrise, techniciens et dessinateurs",
+            "formule": "Renvoi au calcul légal",
+            "anciennete_min_mois": 8,
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": null,
+                "legal": 0.25
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": null,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": null,
+                "legal": 1.25
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": null,
+                "legal": 2.0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": null,
+                "legal": 2.5
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": null,
+                "legal": 4.1667
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": null,
+                "legal": 5.8333
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": null,
+                "legal": 7.5
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": null,
+                "legal": 9.1667
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": null,
+                "legal": 12.5
+              }
+            ],
+            "renvoi_legal": true
+          },
+          {
+            "motifs": [
+              "depart_retraite"
+            ],
+            "salaries": "Agents de maîtrise, techniciens et dessinateurs",
+            "formule": "1/15 de mois par année de présence, ou le barème de l'article 62 s'il est plus favorable",
+            "anciennete_min_mois": 1,
+            "comparaison_legal": "plus_favorable",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0.0667,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0.1333,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 0.3333,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 0.5333,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 0.75,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 1.25,
+                "legal": 1
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 1.75,
+                "legal": 1.5
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 2.25,
+                "legal": 1.5
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 2.75,
+                "legal": 2
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 2.75,
+                "legal": 2
+              }
+            ]
+          },
+          {
+            "motifs": [
+              "licenciement",
+              "inaptitude_non_pro",
+              "rupture_conventionnelle",
+              "inaptitude_pro"
+            ],
+            "salaries": "Cadres",
+            "formule": "Cadres : 1 mois de traitement par année de présence (moyenne des 6 derniers mois)",
+            "anciennete_min_mois": 1,
+            "comparaison_legal": "plus_favorable",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 1.0,
+                "legal": 0.25
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 2.0,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 5.0,
+                "legal": 1.25
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 8.0,
+                "legal": 2.0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 10.0,
+                "legal": 2.5
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 15.0,
+                "legal": 4.1667
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 20.0,
+                "legal": 5.8333
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 25.0,
+                "legal": 7.5
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 30.0,
+                "legal": 9.1667
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 40.0,
+                "legal": 12.5
+              }
+            ]
+          },
+          {
+            "motifs": [
+              "mise_retraite"
+            ],
+            "salaries": "Cadres",
+            "formule": "Renvoi au calcul légal",
+            "anciennete_min_mois": 8,
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": null,
+                "legal": 0.25
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": null,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": null,
+                "legal": 1.25
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": null,
+                "legal": 2.0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": null,
+                "legal": 2.5
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": null,
+                "legal": 4.1667
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": null,
+                "legal": 5.8333
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": null,
+                "legal": 7.5
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": null,
+                "legal": 9.1667
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": null,
+                "legal": 12.5
+              }
+            ],
+            "renvoi_legal": true
+          },
+          {
+            "motifs": [
+              "depart_retraite"
+            ],
+            "salaries": "Cadres",
+            "formule": "Cadres : 1 mois à 15 ans, 2 à 20 ans, 3 à 25 ans, 4 à 30 ans, ou le barème de l'article 62 s'il est plus favorable",
+            "anciennete_min_mois": 1,
+            "comparaison_legal": "plus_favorable",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0.0333,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0.0667,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 0.1667,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 0.2667,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 0.75,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 1.25,
+                "legal": 1
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 2,
+                "legal": 1.5
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 3,
+                "legal": 1.5
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 4,
+                "legal": 2
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 4,
+                "legal": 2
+              }
+            ]
+          }
+        ],
+        "notes": [
+          "Lu dans les textes (CCN absente de l'outil de calcul V4.10).",
+          "Indemnité de licenciement conventionnelle non due lorsque le salarié peut bénéficier d'une retraite immédiate (réserve d'extension : article L. 122-14-13 ancien).",
+          "Article 62 : indemnité versée aussi en cas de réforme, d'invalidité ou d'inaptitude à la conduite."
+        ]
+      }
+    },
+    {
+      "id": "taux.formation.2024",
+      "theme": "taux",
+      "effet": {
+        "debut": "2024-07-09",
+        "fin": null,
+        "condition": "Accord du 6 février 2024 relatif au financement de la formation professionnelle, art. 2 (étendu, JO du 8 juillet 2024)"
+      },
+      "statut": "brouillon",
+      "source": [
+        {
+          "texte": "KALITEXT000049620584",
+          "article": "KALIARTI000049620589",
+          "num": "2",
+          "titre_texte": "Accord du 6 février 2024 relatif au financement de la formation professionnelle",
+          "extension": "2024-07-08"
+        }
+      ],
+      "parametres": {
+        "type": "formation",
+        "lignes": [
+          {
+            "libelle": "Contribution conventionnelle supra-légale de formation",
+            "assiette": "Masse salariale brute",
+            "taux": 0.284,
+            "taux_employeur": 0.284,
+            "unite": "pourcent"
+          }
+        ]
+      },
+      "notes": [
+        "Avenant du 1er juillet 2026 à l'accord du 20 mai 2025 non étendu."
+      ]
+    },
+    {
+      "id": "taux.paritarisme.2024",
+      "theme": "taux",
+      "effet": {
+        "debut": "2024-11-27",
+        "fin": null,
+        "condition": "Avenant n° 8 du 6 février 2024 à l'accord du 3 décembre 2007, art. 4 : formations au dialogue social (étendu, JO du 26 novembre 2024)"
+      },
+      "statut": "brouillon",
+      "source": [
+        {
+          "texte": "KALITEXT000049620608",
+          "article": "KALIARTI000049620615",
+          "num": "4",
+          "titre_texte": "Avenant n° 8 du 6 février 2024 à l'accord de branche du 3 décembre 2007 relatif au financement des formations et au dialogue social de branche",
+          "extension": "2024-11-26"
+        }
+      ],
+      "parametres": {
+        "type": "paritarisme",
+        "lignes": [
+          {
+            "libelle": "Fonds de financement des formations au dialogue social (AGEFODIA)",
+            "assiette": "Masse salariale brute N-1",
+            "taux": 0.016,
+            "taux_employeur": 0.016,
+            "unite": "pourcent"
+          }
+        ]
+      },
+      "notes": [
+        "Contribution distincte de celle du financement du dialogue social (annexe, taux non relu)."
+      ]
+    }
+  ],
+  "sans_disposition": {}
+}

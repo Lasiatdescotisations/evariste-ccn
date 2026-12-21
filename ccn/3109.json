@@ -1,0 +1,2217 @@
+{
+  "idcc": "3109",
+  "titre": "Convention collective nationale des 5 branches industries alimentaires diverses du 21 mars 2012",
+  "titre_court": "Industries alimentaires diverses",
+  "mots_cles": [
+    "industries alimentaires diverses",
+    "5 branches",
+    "biscuiterie",
+    "chocolaterie",
+    "confiserie",
+    "aliments de l'enfance",
+    "produits exotiques",
+    "desserts",
+    "céréales",
+    "entremets"
+  ],
+  "kali": {
+    "cont": "KALICONT000027040696",
+    "piste": "2026-12-21"
+  },
+  "classifications": [
+    {
+      "id": "classif",
+      "libelle": "Niveaux 1 à 9 et échelons (points de classification)",
+      "niveaux": [
+        {
+          "id": "N1E1",
+          "libelle": "Niveau 1, échelon 1 (12 à 15 points)",
+          "categorie": "ouvrier",
+          "alias_dsn": [
+            "^\\s*N?\\s*1\\s*[\\s./-]*E?\\s*1\\s*$"
+          ]
+        },
+        {
+          "id": "N1E2",
+          "libelle": "Niveau 1, échelon 2 (16 à 19 points)",
+          "categorie": "ouvrier",
+          "alias_dsn": [
+            "^\\s*N?\\s*1\\s*[\\s./-]*E?\\s*2\\s*$"
+          ]
+        },
+        {
+          "id": "N1E3",
+          "libelle": "Niveau 1, échelon 3 (20 à 23 points)",
+          "categorie": "ouvrier",
+          "alias_dsn": [
+            "^\\s*N?\\s*1\\s*[\\s./-]*E?\\s*3\\s*$"
+          ]
+        },
+        {
+          "id": "N2E1",
+          "libelle": "Niveau 2, échelon 1 (24 à 27 points)",
+          "categorie": "ouvrier",
+          "alias_dsn": [
+            "^\\s*N?\\s*2\\s*[\\s./-]*E?\\s*1\\s*$"
+          ]
+        },
+        {
+          "id": "N2E2",
+          "libelle": "Niveau 2, échelon 2 (28 à 31 points)",
+          "categorie": "ouvrier",
+          "alias_dsn": [
+            "^\\s*N?\\s*2\\s*[\\s./-]*E?\\s*2\\s*$"
+          ]
+        },
+        {
+          "id": "N2E3",
+          "libelle": "Niveau 2, échelon 3 (32 à 35 points)",
+          "categorie": "ouvrier",
+          "alias_dsn": [
+            "^\\s*N?\\s*2\\s*[\\s./-]*E?\\s*3\\s*$"
+          ]
+        },
+        {
+          "id": "N3E1",
+          "libelle": "Niveau 3, échelon 1 (36 à 39 points)",
+          "categorie": "ouvrier",
+          "alias_dsn": [
+            "^\\s*N?\\s*3\\s*[\\s./-]*E?\\s*1\\s*$"
+          ]
+        },
+        {
+          "id": "N3E2",
+          "libelle": "Niveau 3, échelon 2 (40 à 43 points)",
+          "categorie": "ouvrier",
+          "alias_dsn": [
+            "^\\s*N?\\s*3\\s*[\\s./-]*E?\\s*2\\s*$"
+          ]
+        },
+        {
+          "id": "N3E3",
+          "libelle": "Niveau 3, échelon 3 (44 à 47 points)",
+          "categorie": "ouvrier",
+          "alias_dsn": [
+            "^\\s*N?\\s*3\\s*[\\s./-]*E?\\s*3\\s*$"
+          ]
+        },
+        {
+          "id": "N4E1",
+          "libelle": "Niveau 4, échelon 1 (48 à 51 points)",
+          "categorie": "agent_maitrise",
+          "alias_dsn": [
+            "^\\s*N?\\s*4\\s*[\\s./-]*E?\\s*1\\s*$"
+          ]
+        },
+        {
+          "id": "N4E2",
+          "libelle": "Niveau 4, échelon 2 (52 à 55 points)",
+          "categorie": "agent_maitrise",
+          "alias_dsn": [
+            "^\\s*N?\\s*4\\s*[\\s./-]*E?\\s*2\\s*$"
+          ]
+        },
+        {
+          "id": "N5E1",
+          "libelle": "Niveau 5, échelon 1 (56 à 59 points)",
+          "categorie": "agent_maitrise",
+          "alias_dsn": [
+            "^\\s*N?\\s*5\\s*[\\s./-]*E?\\s*1\\s*$"
+          ]
+        },
+        {
+          "id": "N5E2",
+          "libelle": "Niveau 5, échelon 2 (60 à 63 points)",
+          "categorie": "agent_maitrise",
+          "alias_dsn": [
+            "^\\s*N?\\s*5\\s*[\\s./-]*E?\\s*2\\s*$"
+          ]
+        },
+        {
+          "id": "N6E1",
+          "libelle": "Niveau 6, échelon 1 (64 à 67 points)",
+          "categorie": "agent_maitrise",
+          "alias_dsn": [
+            "^\\s*N?\\s*6\\s*[\\s./-]*E?\\s*1\\s*$"
+          ]
+        },
+        {
+          "id": "N6E2",
+          "libelle": "Niveau 6, échelon 2 (68 à 71 points)",
+          "categorie": "agent_maitrise",
+          "alias_dsn": [
+            "^\\s*N?\\s*6\\s*[\\s./-]*E?\\s*2\\s*$"
+          ]
+        },
+        {
+          "id": "N7E1",
+          "libelle": "Niveau 7, échelon 1 (72 à 75 points)",
+          "categorie": "cadre",
+          "alias_dsn": [
+            "^\\s*N?\\s*7\\s*[\\s./-]*E?\\s*1\\s*$"
+          ]
+        },
+        {
+          "id": "N7E2",
+          "libelle": "Niveau 7, échelon 2 (76 à 79 points)",
+          "categorie": "cadre",
+          "alias_dsn": [
+            "^\\s*N?\\s*7\\s*[\\s./-]*E?\\s*2\\s*$"
+          ]
+        },
+        {
+          "id": "N8E1",
+          "libelle": "Niveau 8, échelon 1 (80 à 83 points)",
+          "categorie": "cadre",
+          "alias_dsn": [
+            "^\\s*N?\\s*8\\s*[\\s./-]*E?\\s*1\\s*$"
+          ]
+        },
+        {
+          "id": "N8E2",
+          "libelle": "Niveau 8, échelon 2 (84 à 87 points)",
+          "categorie": "cadre",
+          "alias_dsn": [
+            "^\\s*N?\\s*8\\s*[\\s./-]*E?\\s*2\\s*$"
+          ]
+        },
+        {
+          "id": "N9E1",
+          "libelle": "Niveau 9, échelon 1 (88 à 90 points)",
+          "categorie": "cadre",
+          "alias_dsn": [
+            "^\\s*N?\\s*9\\s*[\\s./-]*E?\\s*1\\s*$"
+          ]
+        }
+      ]
+    }
+  ],
+  "regles": [
+    {
+      "id": "minima.2026-01",
+      "theme": "minima",
+      "effet": {
+        "debut": "2026-01-01",
+        "condition": "Avenant n° 31, en vigueur le 1er janvier 2026 (étendu par arrêté du 2 avril 2026, JO du 17 avril 2026)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-21",
+      "source": [
+        {
+          "texte": "KALITEXT000054162157",
+          "titre_texte": "Avenant n° 31 du 16 janvier 2026 relatif aux salaires minima conventionnels au 1er janvier 2026",
+          "article": "KALIARTI000054162168",
+          "num": "Annexe",
+          "extension": "2026-04-17"
+        }
+      ],
+      "parametres": {
+        "unite": "mensuel",
+        "base_horaire_mensuelle": 151.67,
+        "valeurs": [
+          {
+            "niveau": "N1E1",
+            "montant": 1841.03
+          },
+          {
+            "niveau": "N1E2",
+            "montant": 1859.03
+          },
+          {
+            "niveau": "N1E3",
+            "montant": 1877.03
+          },
+          {
+            "niveau": "N2E1",
+            "montant": 1899.03
+          },
+          {
+            "niveau": "N2E2",
+            "montant": 1928.03
+          },
+          {
+            "niveau": "N2E3",
+            "montant": 1967.03
+          },
+          {
+            "niveau": "N3E1",
+            "montant": 2013.03
+          },
+          {
+            "niveau": "N3E2",
+            "montant": 2054.03
+          },
+          {
+            "niveau": "N3E3",
+            "montant": 2100.03
+          },
+          {
+            "niveau": "N4E1",
+            "montant": 2165.03
+          },
+          {
+            "niveau": "N4E2",
+            "montant": 2233.03
+          },
+          {
+            "niveau": "N5E1",
+            "montant": 2324.03
+          },
+          {
+            "niveau": "N5E2",
+            "montant": 2464.03
+          },
+          {
+            "niveau": "N6E1",
+            "montant": 2610.03
+          },
+          {
+            "niveau": "N6E2",
+            "montant": 2870.03
+          },
+          {
+            "niveau": "N7E1",
+            "montant": 2974.03
+          },
+          {
+            "niveau": "N7E2",
+            "montant": 3078.03
+          },
+          {
+            "niveau": "N8E1",
+            "montant": 3202.03
+          },
+          {
+            "niveau": "N8E2",
+            "montant": 4248.03
+          },
+          {
+            "niveau": "N9E1",
+            "montant": 5294.03
+          }
+        ]
+      },
+      "notes": [
+        "Montants mensuels (151,67 h). L'avenant fixe aussi des ressources annuelles garanties selon l'ancienneté (1 à 2 ans, 2 à 3 ans, 3 ans et plus) : de 23 381,08 € à 23 933,39 € au niveau 1 échelon 1, 38 662,39 € à 68 822,39 € pour les cadres.",
+        "Sous le SMIC mensuel (1 897,35 €) : niveau 1 (E1 à E3) ; le SMIC s'applique.",
+        "Branche des pâtes alimentaires sèches et du couscous (ex-IDCC 1987, « petit champ ») : barème horaire propre par coefficient (accord du 5 mars 2026), non modélisé."
+      ]
+    },
+    {
+      "id": "anciennete",
+      "theme": "anciennete",
+      "effet": {
+        "debut": "2013-06-01",
+        "condition": "Convention étendue par arrêté du 24 mai 2013 (JO du 31 mai 2013)."
+      },
+      "champ": {
+        "categories": [
+          "ouvrier",
+          "employe",
+          "technicien",
+          "agent_maitrise"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-21",
+      "source": [
+        {
+          "texte": "KALITEXT000027035745",
+          "titre_texte": "Convention collective nationale des 5 branches industries alimentaires diverses du 21 mars 2012",
+          "article": "KALIARTI000046529997",
+          "num": "6.2.2",
+          "extension": "2013-05-31"
+        },
+        {
+          "texte": "KALITEXT000054162157",
+          "titre_texte": "Avenant n° 31 du 16 janvier 2026 relatif aux salaires minima conventionnels au 1er janvier 2026",
+          "article": "KALIARTI000054162168",
+          "num": "Annexe",
+          "extension": "2026-04-17"
+        }
+      ],
+      "parametres": {
+        "base": "minimum_conventionnel",
+        "annees_min": 3,
+        "incluse_dans_minimum": false,
+        "paliers": [
+          {
+            "annees": 3,
+            "taux": 3
+          },
+          {
+            "annees": 6,
+            "taux": 6
+          },
+          {
+            "annees": 9,
+            "taux": 9
+          },
+          {
+            "annees": 12,
+            "taux": 12
+          },
+          {
+            "annees": 15,
+            "taux": 15
+          }
+        ],
+        "parametre_externe": "Barème d'assiette de primes (BAP) de l'annexe Salaires",
+        "formule": "Taux × montant du barème d'assiette de primes (BAP) de la catégorie, adapté à l'horaire de travail (majorations d'heures supplémentaires comprises)."
+      },
+      "notes": [
+        "BAP 2026 (151,67 h) : N1E1 970,63 € ; N1E2 1 028,97 € ; N1E3 1 082,02 € ; N2E1 1 140,36 € ; N2E2 1 150,97 € ; N2E3 1 156,27 € ; N3E1 1 177,49 € ; N3E2 1 182,79 € ; N3E3 1 198,70 € ; N4E1 1 214,62 € ; N4E2 1 326,00 € ; N5E1 1 432,08 € ; N5E2 1 543,46 € ; N6E1 1 649,54 € ; N6E2 1 766,23 €",
+        "Cadres exclus."
+      ]
+    },
+    {
+      "id": "primes",
+      "theme": "primes",
+      "effet": {
+        "debut": "2026-01-01",
+        "condition": "Avenant n° 31, en vigueur le 1er janvier 2026 (étendu par arrêté du 2 avril 2026, JO du 17 avril 2026)."
+      },
+      "champ": {
+        "categories": [
+          "ouvrier",
+          "employe",
+          "technicien",
+          "agent_maitrise"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-21",
+      "source": [
+        {
+          "texte": "KALITEXT000027035745",
+          "titre_texte": "Convention collective nationale des 5 branches industries alimentaires diverses du 21 mars 2012",
+          "article": "KALIARTI000046529991",
+          "num": "6.2.1",
+          "extension": "2013-05-31"
+        },
+        {
+          "texte": "KALITEXT000027035745",
+          "titre_texte": "Convention collective nationale des 5 branches industries alimentaires diverses du 21 mars 2012",
+          "article": "KALIARTI000049401404",
+          "num": "6.2.3",
+          "extension": "2024-12-18"
+        },
+        {
+          "texte": "KALITEXT000054162157",
+          "titre_texte": "Avenant n° 31 du 16 janvier 2026 relatif aux salaires minima conventionnels au 1er janvier 2026",
+          "article": "KALIARTI000054162168",
+          "num": "Annexe",
+          "extension": "2026-04-17"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "habillage",
+            "libelle": "Contrepartie aux opérations d'habillage et de déshabillage (forfait)",
+            "montant": 8.4,
+            "periodicite": "mensuelle"
+          },
+          {
+            "type": "autre",
+            "libelle": "Prime de froid et de chaleur : 6 % de l'équivalent horaire du BAP niveau 1 échelon 2, par demi-journée (2 h) ou journée (4 h) de travail sous - 5 °C ou au-dessus de 35 °C",
+            "periodicite": "par_jour"
+          },
+          {
+            "type": "annuelle",
+            "libelle": "Prime annuelle (non-cadres, 1 an d'ancienneté) : 70 % de la RMGH de 1 à 2 ans, 90 % de 2 à 3 ans, 100 % à partir de 3 ans, au prorata du temps de travail effectif",
+            "periodicite": "annuelle"
+          }
+        ]
+      },
+      "notes": [
+        "La prime annuelle ne se cumule pas avec un 13e mois ou une prime de fin d'année de même objet.",
+        "Froid et chaleur : 1 028,97 / 151,67 × 6 % = 0,41 € de l'heure en 2026."
+      ]
+    },
+    {
+      "id": "essai",
+      "theme": "periode_essai",
+      "effet": {
+        "debut": "2013-06-01",
+        "condition": "Convention étendue par arrêté du 24 mai 2013 (JO du 31 mai 2013)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-21",
+      "source": [
+        {
+          "texte": "KALITEXT000027035745",
+          "titre_texte": "Convention collective nationale des 5 branches industries alimentaires diverses du 21 mars 2012",
+          "article": "KALIARTI000046524173",
+          "num": "4.3.3",
+          "extension": "2013-05-31"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "categories": [
+              "ouvrier"
+            ],
+            "niveaux": [
+              "N1E1",
+              "N1E2",
+              "N1E3",
+              "N2E1",
+              "N2E2",
+              "N2E3",
+              "N3E1",
+              "N3E2",
+              "N3E3"
+            ],
+            "duree": 1,
+            "unite": "mois",
+            "renouvellement": 0,
+            "condition": "Ouvriers et employés"
+          },
+          {
+            "categories": [
+              "agent_maitrise"
+            ],
+            "niveaux": [
+              "N4E1"
+            ],
+            "duree": 1,
+            "unite": "mois",
+            "renouvellement": 0,
+            "condition": "TAM niveau 4 échelon 1"
+          },
+          {
+            "categories": [
+              "agent_maitrise"
+            ],
+            "niveaux": [
+              "N4E2",
+              "N5E1",
+              "N5E2"
+            ],
+            "duree": 2,
+            "unite": "mois",
+            "renouvellement": 0,
+            "condition": "TAM niveau 4 échelon 2 et niveau 5"
+          },
+          {
+            "categories": [
+              "agent_maitrise"
+            ],
+            "niveaux": [
+              "N6E1",
+              "N6E2"
+            ],
+            "duree": 3,
+            "unite": "mois",
+            "renouvellement": 0,
+            "condition": "TAM niveau 6"
+          },
+          {
+            "categories": [
+              "cadre"
+            ],
+            "niveaux": [
+              "N7E1",
+              "N7E2",
+              "N8E1",
+              "N8E2"
+            ],
+            "duree": 3,
+            "unite": "mois",
+            "renouvellement": 3,
+            "condition": "Cadres : renouvelable une fois, 6 mois au total"
+          },
+          {
+            "categories": [
+              "cadre"
+            ],
+            "niveaux": [
+              "N9E1"
+            ],
+            "duree": 4,
+            "unite": "mois",
+            "renouvellement": 4,
+            "condition": "Cadres supérieurs ou dirigeants (niveau 9 et au-delà) : renouvelable une fois, 8 mois au total"
+          }
+        ]
+      }
+    },
+    {
+      "id": "preavis",
+      "theme": "preavis",
+      "effet": {
+        "debut": "2013-06-01",
+        "condition": "Convention étendue par arrêté du 24 mai 2013 (JO du 31 mai 2013)."
+      },
+      "statut": "brouillon",
+      "verifie_le": "2026-12-21",
+      "source": [
+        {
+          "texte": "KALITEXT000027035745",
+          "titre_texte": "Convention collective nationale des 5 branches industries alimentaires diverses du 21 mars 2012",
+          "article": "KALIARTI000046524263",
+          "num": "4.9.4",
+          "extension": "2013-05-31"
+        },
+        {
+          "texte": "KALITEXT000027035745",
+          "titre_texte": "Convention collective nationale des 5 branches industries alimentaires diverses du 21 mars 2012",
+          "article": "KALIARTI000046524251",
+          "num": "4.9.2",
+          "extension": "2013-05-31"
+        },
+        {
+          "texte": "KALITEXT000027035745",
+          "titre_texte": "Convention collective nationale des 5 branches industries alimentaires diverses du 21 mars 2012",
+          "article": "KALIARTI000046525612",
+          "num": "4.9.3",
+          "extension": "2015-06-13"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "motif": "licenciement",
+            "categories": [
+              "ouvrier"
+            ],
+            "niveaux": [
+              "N1E1",
+              "N1E2",
+              "N1E3"
+            ],
+            "duree": 1,
+            "unite": "mois",
+            "condition": "Niveau I, 6 mois à 2 ans d'ancienneté"
+          },
+          {
+            "motif": "licenciement",
+            "categories": [
+              "ouvrier"
+            ],
+            "niveaux": [
+              "N1E1",
+              "N1E2",
+              "N1E3"
+            ],
+            "duree": 2,
+            "unite": "mois",
+            "anciennete_min_annees": 2,
+            "condition": "Niveau I, plus de 2 ans"
+          },
+          {
+            "motif": "demission",
+            "categories": [
+              "ouvrier"
+            ],
+            "niveaux": [
+              "N1E1",
+              "N1E2",
+              "N1E3"
+            ],
+            "duree": 8,
+            "unite": "jours",
+            "condition": "Niveau I, 6 mois à 2 ans"
+          },
+          {
+            "motif": "demission",
+            "categories": [
+              "ouvrier"
+            ],
+            "niveaux": [
+              "N1E1",
+              "N1E2",
+              "N1E3"
+            ],
+            "duree": 15,
+            "unite": "jours",
+            "anciennete_min_annees": 2,
+            "condition": "Niveau I, plus de 2 ans"
+          },
+          {
+            "motif": "licenciement",
+            "categories": [
+              "ouvrier"
+            ],
+            "niveaux": [
+              "N2E1",
+              "N2E2",
+              "N2E3",
+              "N3E1",
+              "N3E2",
+              "N3E3"
+            ],
+            "duree": 1,
+            "unite": "mois",
+            "condition": "Niveaux II et III, moins de 2 ans"
+          },
+          {
+            "motif": "licenciement",
+            "categories": [
+              "ouvrier"
+            ],
+            "niveaux": [
+              "N2E1",
+              "N2E2",
+              "N2E3",
+              "N3E1",
+              "N3E2",
+              "N3E3"
+            ],
+            "duree": 2,
+            "unite": "mois",
+            "anciennete_min_annees": 2,
+            "condition": "Niveaux II et III, plus de 2 ans"
+          },
+          {
+            "motif": "demission",
+            "categories": [
+              "ouvrier"
+            ],
+            "niveaux": [
+              "N2E1",
+              "N2E2",
+              "N2E3",
+              "N3E1",
+              "N3E2",
+              "N3E3"
+            ],
+            "duree": 1,
+            "unite": "mois",
+            "condition": "Niveaux II et III"
+          },
+          {
+            "motif": "tous",
+            "categories": [
+              "agent_maitrise"
+            ],
+            "niveaux": [
+              "N4E1",
+              "N4E2",
+              "N5E1",
+              "N5E2"
+            ],
+            "duree": 2,
+            "unite": "mois",
+            "condition": "TAM niveaux IV et V"
+          },
+          {
+            "motif": "tous",
+            "categories": [
+              "agent_maitrise"
+            ],
+            "niveaux": [
+              "N6E1",
+              "N6E2"
+            ],
+            "duree": 3,
+            "unite": "mois",
+            "condition": "TAM niveau VI"
+          },
+          {
+            "motif": "tous",
+            "categories": [
+              "cadre"
+            ],
+            "duree": 3,
+            "unite": "mois",
+            "condition": "Cadres (ou accord particulier, sans descendre sous le préavis légal en cas de licenciement)"
+          }
+        ]
+      },
+      "notes": [
+        "Tableau de l'article 4.9.4 lu à plat dans KALI : répartition des durées ouvriers et employés à confirmer."
+      ]
+    },
+    {
+      "id": "maladie",
+      "theme": "maladie",
+      "effet": {
+        "debut": "2015-06-13",
+        "condition": "Convention étendue par arrêté du 24 mai 2013 (JO du 31 mai 2013)."
+      },
+      "champ": {
+        "categories": [
+          "ouvrier"
+        ]
+      },
+      "statut": "brouillon",
+      "verifie_le": "2026-12-21",
+      "source": [
+        {
+          "texte": "KALITEXT000027035745",
+          "titre_texte": "Convention collective nationale des 5 branches industries alimentaires diverses du 21 mars 2012",
+          "article": "KALIARTI000046546482",
+          "num": "9.2",
+          "extension": "2015-06-13"
+        }
+      ],
+      "parametres": {
+        "origine": "non_professionnelle",
+        "carence_jours": 7,
+        "anciennete_min_mois": 12,
+        "deduction_ij": "brutes",
+        "assiette": "brut",
+        "base": "Salaire brut de l'horaire habituel",
+        "paliers": [
+          {
+            "anciennete_min_annees": 1,
+            "periodes": [
+              {
+                "jours": 45,
+                "taux": 90
+              },
+              {
+                "jours": 105,
+                "taux": 75
+              }
+            ]
+          }
+        ]
+      },
+      "notes": [
+        "Ouvriers et employés (article 9.2, intitulé de section supposé). Hospitalisation : dès 6 mois d'ancienneté, sans carence, 45 jours à 90 % puis 135 jours à 75 %.",
+        "Le tableau de l'article 9.1 (dispositions communes) prolonge les durées avec l'ancienneté (50 + 130 jours à 13 ans… 90 + 90 jours à 33 ans) : non modélisé.",
+        "Total des jours indemnisés limité par année civile."
+      ]
+    },
+    {
+      "id": "maladie.at",
+      "theme": "maladie",
+      "effet": {
+        "debut": "2015-06-13",
+        "condition": "Convention étendue par arrêté du 24 mai 2013 (JO du 31 mai 2013)."
+      },
+      "champ": {
+        "categories": [
+          "ouvrier"
+        ]
+      },
+      "statut": "brouillon",
+      "verifie_le": "2026-12-21",
+      "source": [
+        {
+          "texte": "KALITEXT000027035745",
+          "titre_texte": "Convention collective nationale des 5 branches industries alimentaires diverses du 21 mars 2012",
+          "article": "KALIARTI000046546482",
+          "num": "9.2",
+          "extension": "2015-06-13"
+        }
+      ],
+      "parametres": {
+        "origine": "professionnelle",
+        "carence_jours": 0,
+        "anciennete_min_mois": 2,
+        "deduction_ij": "brutes",
+        "assiette": "brut",
+        "base": "Salaire brut de l'horaire habituel",
+        "paliers": [
+          {
+            "anciennete_min_annees": 0,
+            "periodes": [
+              {
+                "jours": 180,
+                "taux": 90
+              }
+            ]
+          }
+        ]
+      },
+      "notes": [
+        "Accident du travail : 2 mois d'ancienneté (aucune avec hospitalisation). Accident de trajet : 6 mois, 150 jours à 90 % (180 avec hospitalisation)."
+      ]
+    },
+    {
+      "id": "maladie.tam",
+      "theme": "maladie",
+      "effet": {
+        "debut": "2013-06-01",
+        "condition": "Convention étendue par arrêté du 24 mai 2013 (JO du 31 mai 2013)."
+      },
+      "champ": {
+        "categories": [
+          "agent_maitrise"
+        ]
+      },
+      "statut": "brouillon",
+      "verifie_le": "2026-12-21",
+      "source": [
+        {
+          "texte": "KALITEXT000027035745",
+          "titre_texte": "Convention collective nationale des 5 branches industries alimentaires diverses du 21 mars 2012",
+          "article": "KALIARTI000046546095",
+          "num": "9.3",
+          "extension": "2013-05-31"
+        }
+      ],
+      "parametres": {
+        "origine": "toutes",
+        "carence_jours": 0,
+        "anciennete_min_mois": 12,
+        "deduction_ij": "brutes",
+        "assiette": "brut",
+        "base": "Appointements de l'horaire habituel",
+        "paliers": [
+          {
+            "anciennete_min_annees": 1,
+            "periodes": [
+              {
+                "jours": 45,
+                "taux": 100
+              },
+              {
+                "jours": 105,
+                "taux": 75
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 5,
+            "periodes": [
+              {
+                "jours": 60,
+                "taux": 100
+              },
+              {
+                "jours": 90,
+                "taux": 75
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 10,
+            "periodes": [
+              {
+                "jours": 90,
+                "taux": 100
+              },
+              {
+                "jours": 90,
+                "taux": 75
+              }
+            ]
+          }
+        ]
+      },
+      "notes": [
+        "Article 9.3 attribué aux techniciens et agents de maîtrise (intitulé de section non lu).",
+        "Hospitalisation : 135 jours à 75 % après 1 an, 120 jours après 5 ans."
+      ]
+    },
+    {
+      "id": "maladie.cadres",
+      "theme": "maladie",
+      "effet": {
+        "debut": "2013-06-01",
+        "condition": "Convention étendue par arrêté du 24 mai 2013 (JO du 31 mai 2013)."
+      },
+      "champ": {
+        "categories": [
+          "cadre"
+        ]
+      },
+      "statut": "brouillon",
+      "verifie_le": "2026-12-21",
+      "source": [
+        {
+          "texte": "KALITEXT000027035745",
+          "titre_texte": "Convention collective nationale des 5 branches industries alimentaires diverses du 21 mars 2012",
+          "article": "KALIARTI000046546101",
+          "num": "9.4",
+          "extension": "2013-05-31"
+        }
+      ],
+      "parametres": {
+        "origine": "toutes",
+        "carence_jours": 0,
+        "anciennete_min_mois": 6,
+        "deduction_ij": "brutes",
+        "assiette": "brut",
+        "base": "Appointements de l'horaire habituel",
+        "paliers": [
+          {
+            "anciennete_min_annees": 0.5,
+            "periodes": [
+              {
+                "jours": 30,
+                "taux": 100
+              },
+              {
+                "jours": 30,
+                "taux": 75
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 1,
+            "periodes": [
+              {
+                "jours": 45,
+                "taux": 100
+              },
+              {
+                "jours": 45,
+                "taux": 75
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 2,
+            "periodes": [
+              {
+                "jours": 60,
+                "taux": 100
+              },
+              {
+                "jours": 60,
+                "taux": 75
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 3,
+            "periodes": [
+              {
+                "jours": 90,
+                "taux": 100
+              },
+              {
+                "jours": 90,
+                "taux": 75
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 5,
+            "periodes": [
+              {
+                "jours": 120,
+                "taux": 100
+              },
+              {
+                "jours": 120,
+                "taux": 75
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 10,
+            "periodes": [
+              {
+                "jours": 150,
+                "taux": 100
+              },
+              {
+                "jours": 150,
+                "taux": 75
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 15,
+            "periodes": [
+              {
+                "jours": 180,
+                "taux": 100
+              },
+              {
+                "jours": 180,
+                "taux": 75
+              }
+            ]
+          }
+        ]
+      },
+      "notes": [
+        "Article 9.4 attribué aux cadres (intitulé de section non lu).",
+        "Total limité par année civile."
+      ]
+    },
+    {
+      "id": "majorations",
+      "theme": "majorations",
+      "effet": {
+        "debut": "2020-01-22",
+        "condition": "Convention étendue par arrêté du 24 mai 2013 (JO du 31 mai 2013)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-21",
+      "source": [
+        {
+          "texte": "KALITEXT000027035745",
+          "titre_texte": "Convention collective nationale des 5 branches industries alimentaires diverses du 21 mars 2012",
+          "article": "KALIARTI000046532891",
+          "num": "7.1.6",
+          "extension": "2020-01-22"
+        },
+        {
+          "texte": "KALITEXT000027035745",
+          "titre_texte": "Convention collective nationale des 5 branches industries alimentaires diverses du 21 mars 2012",
+          "article": "KALIARTI000046530954",
+          "num": "7.3.3",
+          "extension": "2013-05-31"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "dimanche",
+            "libelle": "Heures effectuées exceptionnellement le dimanche (s'ajoute aux heures supplémentaires)",
+            "taux": 75,
+            "unite": "pourcent"
+          },
+          {
+            "type": "dimanche",
+            "libelle": "Heures effectuées habituellement le dimanche (sauf si prévu dans la rémunération à l'embauche)",
+            "taux": 30,
+            "unite": "pourcent"
+          },
+          {
+            "type": "nuit",
+            "libelle": "Travail de nuit ou en 3 × 8 : repos payé de 1/50 d'heure par heure de travail effectif",
+            "taux": 2,
+            "unite": "repos_pourcent"
+          },
+          {
+            "type": "autre",
+            "libelle": "Équipes alternantes en 2 × 8 : repos payé de 1/100 d'heure par heure de travail effectif",
+            "taux": 1,
+            "unite": "repos_pourcent"
+          }
+        ]
+      }
+    },
+    {
+      "id": "feries",
+      "theme": "feries",
+      "effet": {
+        "debut": "2020-01-22",
+        "condition": "Convention étendue par arrêté du 24 mai 2013 (JO du 31 mai 2013)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-21",
+      "source": [
+        {
+          "texte": "KALITEXT000027035745",
+          "titre_texte": "Convention collective nationale des 5 branches industries alimentaires diverses du 21 mars 2012",
+          "article": "KALIARTI000046532891",
+          "num": "7.1.6",
+          "extension": "2020-01-22"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "maintien_salaire",
+            "libelle": "Jours fériés chômés",
+            "valeur": "Compris dans la rémunération mensuelle, sans condition de présence la veille et le lendemain"
+          },
+          {
+            "type": "travaille",
+            "libelle": "Jour férié travaillé",
+            "valeur": "Jour de repos compensateur payé, à défaut indemnisation comme le 1er mai"
+          }
+        ]
+      }
+    },
+    {
+      "id": "conges",
+      "theme": "conges",
+      "effet": {
+        "debut": "2013-06-01",
+        "condition": "Convention étendue par arrêté du 24 mai 2013 (JO du 31 mai 2013)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-21",
+      "source": [
+        {
+          "texte": "KALITEXT000027035745",
+          "titre_texte": "Convention collective nationale des 5 branches industries alimentaires diverses du 21 mars 2012",
+          "article": "KALIARTI000044128144",
+          "num": "8.2",
+          "extension": "2013-05-31"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "anciennete",
+            "libelle": "Ouvriers et employés : 20 ans d'ancienneté",
+            "jours": 2
+          },
+          {
+            "type": "anciennete",
+            "libelle": "Ouvriers et employés : 25 ans",
+            "jours": 4
+          },
+          {
+            "type": "anciennete",
+            "libelle": "Ouvriers et employés : 30 ans",
+            "jours": 6
+          },
+          {
+            "type": "anciennete",
+            "libelle": "Ouvriers et employés de plus de 55 ans : 10 ans",
+            "jours": 1
+          },
+          {
+            "type": "anciennete",
+            "libelle": "Ouvriers et employés de plus de 55 ans : 15 ans",
+            "jours": 2
+          },
+          {
+            "type": "anciennete",
+            "libelle": "Ouvriers et employés de plus de 55 ans : 20 ans",
+            "jours": 3
+          },
+          {
+            "type": "anciennete",
+            "libelle": "Ouvriers et employés de plus de 55 ans : 25 ans",
+            "jours": 4
+          },
+          {
+            "type": "anciennete",
+            "libelle": "Ouvriers et employés de plus de 55 ans : 30 ans",
+            "jours": 6
+          },
+          {
+            "type": "anciennete",
+            "libelle": "TAM et cadres : 10 ans",
+            "jours": 1
+          },
+          {
+            "type": "anciennete",
+            "libelle": "TAM et cadres : 15 ans",
+            "jours": 2
+          },
+          {
+            "type": "anciennete",
+            "libelle": "TAM et cadres : 20 ans",
+            "jours": 3
+          },
+          {
+            "type": "anciennete",
+            "libelle": "TAM et cadres : 25 ans",
+            "jours": 5
+          },
+          {
+            "type": "anciennete",
+            "libelle": "TAM et cadres : 30 ans",
+            "jours": 6
+          }
+        ]
+      },
+      "notes": [
+        "Ouvriers et employés : jours ou indemnité compensatrice au choix de l'employeur."
+      ]
+    },
+    {
+      "id": "absences",
+      "theme": "absences",
+      "effet": {
+        "debut": "2024-07-12",
+        "condition": "Convention étendue par arrêté du 24 mai 2013 (JO du 31 mai 2013)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-21",
+      "source": [
+        {
+          "texte": "KALITEXT000027035745",
+          "titre_texte": "Convention collective nationale des 5 branches industries alimentaires diverses du 21 mars 2012",
+          "article": "KALIARTI000049401402",
+          "num": "8.5.1",
+          "extension": "2024-07-12"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "evenement": "mariage_pacs",
+            "libelle": "Mariage, remariage, PACS (1 semaine calendaire)",
+            "jours": 7,
+            "unite": "calendaires"
+          },
+          {
+            "evenement": "mariage_enfant",
+            "libelle": "Mariage d'un enfant (3 jours au-delà de 200 km)",
+            "jours": 2,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_conjoint",
+            "libelle": "Décès du conjoint ou du partenaire de PACS",
+            "jours": 3,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_enfant",
+            "libelle": "Décès d'un enfant (+ congé de deuil de 8 jours s'il a moins de 25 ans)",
+            "jours": 15,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_parent",
+            "libelle": "Décès du père ou de la mère",
+            "jours": 3,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_beau_parent",
+            "libelle": "Décès d'un beau-parent",
+            "jours": 3,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_grand_parent",
+            "libelle": "Décès d'un grand-parent (2 jours au-delà de 200 km)",
+            "jours": 1,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_frere_soeur",
+            "libelle": "Décès d'un frère ou d'une sœur",
+            "jours": 3,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "autre",
+            "libelle": "Décès d'un beau-frère ou d'une belle-sœur",
+            "jours": 1,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "autre",
+            "libelle": "Décès d'un petit-enfant",
+            "jours": 1,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "naissance",
+            "libelle": "Naissance ou adoption",
+            "jours": 3,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "handicap_enfant",
+            "libelle": "Annonce du handicap d'un enfant",
+            "jours": 2,
+            "unite": "ouvrables"
+          }
+        ]
+      },
+      "notes": [
+        "Sans condition d'ancienneté ni retenue de salaire.",
+        "Minima légaux plus favorables pour l'annonce du handicap d'un enfant (5 jours)."
+      ]
+    },
+    {
+      "id": "indemnites.3109",
+      "theme": "indemnites",
+      "effet": {
+        "debut": "2026-11-24",
+        "debut_estime": true,
+        "condition": "Règle en vigueur à la date de l'outil de calcul d'indemnités V4.10 (novembre 2026) ; date d'effet du texte non relevée."
+      },
+      "statut": "brouillon",
+      "source": [
+        {
+          "texte": "KALITEXT000027035745",
+          "titre_texte": "Convention collective nationale des 5 branches industries alimentaires diverses du 21 mars 2012",
+          "article": "KALIARTI000046524761",
+          "num": "4.12.1"
+        },
+        {
+          "texte": "KALITEXT000027035745",
+          "titre_texte": "Convention collective nationale des 5 branches industries alimentaires diverses du 21 mars 2012",
+          "article": "KALIARTI000046524767",
+          "num": "4.12.2"
+        },
+        {
+          "texte": "KALITEXT000027035745",
+          "titre_texte": "Convention collective nationale des 5 branches industries alimentaires diverses du 21 mars 2012",
+          "article": "KALIARTI000046524777",
+          "num": "4.12.3"
+        },
+        {
+          "texte": "KALITEXT000027035745",
+          "titre_texte": "Convention collective nationale des 5 branches industries alimentaires diverses du 21 mars 2012",
+          "article": "KALIARTI000046524783",
+          "num": "4.12.4"
+        }
+      ],
+      "parametres": {
+        "salaire_reference": "max_12_3",
+        "lignes": [
+          {
+            "motifs": [
+              "licenciement",
+              "inaptitude_non_pro",
+              "rupture_conventionnelle"
+            ],
+            "salaries": "Ouvriers et employés",
+            "formule": "5 branches industries alimentaires ouvriers et employés (art. 4.12.1) : 2/10 de mois par année = 2 mois",
+            "anciennete_min_mois": 18,
+            "comparaison_legal": "moins_favorable",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0,
+                "legal": 0.25
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0.4,
+                "legal": 0.5,
+                "mois_58": 0.48
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 1,
+                "legal": 1.25,
+                "mois_58": 1.2
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 1.6,
+                "legal": 2.0,
+                "mois_58": 1.92
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 2,
+                "legal": 2.5,
+                "mois_58": 2.4
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 3,
+                "legal": 4.1667,
+                "mois_58": 3.6
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 4,
+                "legal": 5.8333,
+                "mois_58": 4.8
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 5,
+                "legal": 7.5,
+                "mois_58": 6
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 6,
+                "legal": 9.1667,
+                "mois_58": 7.2
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 8,
+                "legal": 12.5,
+                "mois_58": 9.6
+              }
+            ]
+          },
+          {
+            "motifs": [
+              "inaptitude_pro"
+            ],
+            "salaries": "Ouvriers et employés",
+            "formule": "5 branches industries alimentaires ouvriers et employés (art. 4.12.1) : 2/10 de mois par année = 2 mois",
+            "anciennete_min_mois": 18,
+            "comparaison_legal": "moins_favorable",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0.4,
+                "legal": 1.0,
+                "mois_58": 0.48
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 1,
+                "legal": 2.5,
+                "mois_58": 1.2
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 1.6,
+                "legal": 4.0,
+                "mois_58": 1.92
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 2,
+                "legal": 5.0,
+                "mois_58": 2.4
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 3,
+                "legal": 8.3333,
+                "mois_58": 3.6
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 4,
+                "legal": 11.6667,
+                "mois_58": 4.8
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 5,
+                "legal": 15.0,
+                "mois_58": 6
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 6,
+                "legal": 18.3333,
+                "mois_58": 7.2
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 8,
+                "legal": 25.0,
+                "mois_58": 9.6
+              }
+            ]
+          },
+          {
+            "motifs": [
+              "mise_retraite"
+            ],
+            "salaries": "Ouvriers et employés",
+            "formule": "5 branches industries alimentaires ouvriers et employés (art. 4.12.1) : 2/10 de mois par année = 2 mois | Mise à la retraite (art. 4.13.2.1) : moitié = 1 mois, au moins l'indemnité légale",
+            "anciennete_min_mois": 8,
+            "comparaison_legal": "moins_favorable",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0.25,
+                "legal": 0.25
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0.2,
+                "legal": 0.5,
+                "mois_58": 0.24
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 0.5,
+                "legal": 1.25,
+                "mois_58": 0.6
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 0.8,
+                "legal": 2.0,
+                "mois_58": 0.96
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 1,
+                "legal": 2.5,
+                "mois_58": 1.2
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 1.5,
+                "legal": 4.1667,
+                "mois_58": 1.8
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 2,
+                "legal": 5.8333,
+                "mois_58": 2.4
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 2.5,
+                "legal": 7.5,
+                "mois_58": 3
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 3,
+                "legal": 9.1667,
+                "mois_58": 3.6
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 4,
+                "legal": 12.5,
+                "mois_58": 4.8
+              }
+            ]
+          },
+          {
+            "motifs": [
+              "depart_retraite"
+            ],
+            "salaries": "Ouvriers et employés",
+            "formule": "Industries alimentaires diverses, départ (art. 4.13.1.1 exclu de l'extension, entreprise non adhérente) : renvoi au barème légal (D1237-1) = 0,5 mois.",
+            "renvoi_legal": true,
+            "anciennete_min_mois": 120,
+            "comparaison_legal": "egal",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 0,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 0,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 0.5,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 1,
+                "legal": 1
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 1.5,
+                "legal": 1.5
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 1.5,
+                "legal": 1.5
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 2,
+                "legal": 2
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 2,
+                "legal": 2
+              }
+            ]
+          },
+          {
+            "motifs": [
+              "licenciement",
+              "inaptitude_non_pro",
+              "rupture_conventionnelle"
+            ],
+            "salaries": "Techniciens et agents de maîtrise",
+            "formule": "5 branches industries alimentaires TAM (art. 4.12.2) : 2/10 de mois par année jusqu'à 15 ans, 3/10 au-delà = 2 mois",
+            "anciennete_min_mois": 18,
+            "comparaison_legal": "moins_favorable",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0,
+                "legal": 0.25
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0.4,
+                "legal": 0.5,
+                "mois_58": 0.48
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 1,
+                "legal": 1.25,
+                "mois_58": 1.2
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 1.6,
+                "legal": 2.0,
+                "mois_58": 1.92
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 2,
+                "legal": 2.5,
+                "mois_58": 2.4
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 3,
+                "legal": 4.1667,
+                "mois_58": 3.6
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 4.5,
+                "legal": 5.8333,
+                "mois_58": 5.4
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 6,
+                "legal": 7.5,
+                "mois_58": 7.2
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 7.5,
+                "legal": 9.1667,
+                "mois_58": 9
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 10.5,
+                "legal": 12.5,
+                "mois_58": 12.6
+              }
+            ]
+          },
+          {
+            "motifs": [
+              "inaptitude_pro"
+            ],
+            "salaries": "Techniciens et agents de maîtrise",
+            "formule": "5 branches industries alimentaires TAM (art. 4.12.2) : 2/10 de mois par année jusqu'à 15 ans, 3/10 au-delà = 2 mois",
+            "anciennete_min_mois": 18,
+            "comparaison_legal": "moins_favorable",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0.4,
+                "legal": 1.0,
+                "mois_58": 0.48
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 1,
+                "legal": 2.5,
+                "mois_58": 1.2
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 1.6,
+                "legal": 4.0,
+                "mois_58": 1.92
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 2,
+                "legal": 5.0,
+                "mois_58": 2.4
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 3,
+                "legal": 8.3333,
+                "mois_58": 3.6
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 4.5,
+                "legal": 11.6667,
+                "mois_58": 5.4
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 6,
+                "legal": 15.0,
+                "mois_58": 7.2
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 7.5,
+                "legal": 18.3333,
+                "mois_58": 9
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 10.5,
+                "legal": 25.0,
+                "mois_58": 12.6
+              }
+            ]
+          },
+          {
+            "motifs": [
+              "mise_retraite"
+            ],
+            "salaries": "Techniciens et agents de maîtrise",
+            "formule": "5 branches industries alimentaires TAM (art. 4.12.2) : 2/10 de mois par année jusqu'à 15 ans, 3/10 au-delà = 2 mois | Mise à la retraite (art. 4.13.2.1) : moitié = 1 mois, au moins l'indemnité légale",
+            "anciennete_min_mois": 8,
+            "comparaison_legal": "moins_favorable",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0.25,
+                "legal": 0.25
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0.2,
+                "legal": 0.5,
+                "mois_58": 0.24
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 0.5,
+                "legal": 1.25,
+                "mois_58": 0.6
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 0.8,
+                "legal": 2.0,
+                "mois_58": 0.96
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 1,
+                "legal": 2.5,
+                "mois_58": 1.2
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 1.5,
+                "legal": 4.1667,
+                "mois_58": 1.8
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 2.25,
+                "legal": 5.8333,
+                "mois_58": 2.7
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 3,
+                "legal": 7.5,
+                "mois_58": 3.6
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 3.75,
+                "legal": 9.1667,
+                "mois_58": 4.5
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 5.25,
+                "legal": 12.5,
+                "mois_58": 6.3
+              }
+            ]
+          },
+          {
+            "motifs": [
+              "depart_retraite"
+            ],
+            "salaries": "Techniciens et agents de maîtrise",
+            "formule": "Industries alimentaires diverses, départ (art. 4.13.1.1 exclu de l'extension, entreprise non adhérente) : renvoi au barème légal (D1237-1) = 0,5 mois.",
+            "renvoi_legal": true,
+            "anciennete_min_mois": 120,
+            "comparaison_legal": "egal",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 0,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 0,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 0.5,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 1,
+                "legal": 1
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 1.5,
+                "legal": 1.5
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 1.5,
+                "legal": 1.5
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 2,
+                "legal": 2
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 2,
+                "legal": 2
+              }
+            ]
+          },
+          {
+            "motifs": [
+              "licenciement",
+              "inaptitude_non_pro",
+              "rupture_conventionnelle"
+            ],
+            "salaries": "Cadres",
+            "formule": "5 branches industries alimentaires cadres (art. 4.12.3) : 4/10 de mois par année jusqu'à 15 ans, 6/10 à partir de la 16e = 4 mois",
+            "anciennete_min_mois": 18,
+            "comparaison_legal": "variable",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0,
+                "legal": 0.25
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0.8,
+                "legal": 0.5,
+                "mois_58": 0.96
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 2,
+                "legal": 1.25,
+                "mois_58": 2.4
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 3.2,
+                "legal": 2.0,
+                "mois_58": 3.84
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 4,
+                "legal": 2.5,
+                "mois_58": 4.8
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 6,
+                "legal": 4.1667,
+                "mois_58": 7.2
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 9,
+                "legal": 5.8333,
+                "mois_58": 10.8
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 12,
+                "legal": 7.5,
+                "mois_58": 14.4
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 15,
+                "legal": 9.1667
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 15,
+                "legal": 12.5
+              }
+            ]
+          },
+          {
+            "motifs": [
+              "inaptitude_pro"
+            ],
+            "salaries": "Cadres",
+            "formule": "5 branches industries alimentaires cadres (art. 4.12.3) : 4/10 de mois par année jusqu'à 15 ans, 6/10 à partir de la 16e = 4 mois",
+            "anciennete_min_mois": 18,
+            "comparaison_legal": "moins_favorable",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0.8,
+                "legal": 1.0,
+                "mois_58": 0.96
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 2,
+                "legal": 2.5,
+                "mois_58": 2.4
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 3.2,
+                "legal": 4.0,
+                "mois_58": 3.84
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 4,
+                "legal": 5.0,
+                "mois_58": 4.8
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 6,
+                "legal": 8.3333,
+                "mois_58": 7.2
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 9,
+                "legal": 11.6667,
+                "mois_58": 10.8
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 12,
+                "legal": 15.0,
+                "mois_58": 14.4
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 15,
+                "legal": 18.3333
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 15,
+                "legal": 25.0
+              }
+            ]
+          },
+          {
+            "motifs": [
+              "mise_retraite"
+            ],
+            "salaries": "Cadres",
+            "formule": "5 branches industries alimentaires cadres (art. 4.12.3) : 4/10 de mois par année jusqu'à 15 ans, 6/10 à partir de la 16e = 4 mois | Mise à la retraite (art. 4.13.2.1) : moitié = 2 mois, au moins l'indemnité légale",
+            "anciennete_min_mois": 8,
+            "comparaison_legal": "moins_favorable",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0.25,
+                "legal": 0.25
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0.4,
+                "legal": 0.5,
+                "mois_58": 0.48
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 1,
+                "legal": 1.25,
+                "mois_58": 1.2
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 1.6,
+                "legal": 2.0,
+                "mois_58": 1.92
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 2,
+                "legal": 2.5,
+                "mois_58": 2.4
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 3,
+                "legal": 4.1667,
+                "mois_58": 3.6
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 4.5,
+                "legal": 5.8333,
+                "mois_58": 5.4
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 6,
+                "legal": 7.5,
+                "mois_58": 7.2
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 7.5,
+                "legal": 9.1667
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 7.5,
+                "legal": 12.5
+              }
+            ]
+          },
+          {
+            "motifs": [
+              "depart_retraite"
+            ],
+            "salaries": "Cadres",
+            "formule": "Industries alimentaires diverses, départ (art. 4.13.1.1 exclu de l'extension, entreprise non adhérente) : renvoi au barème légal (D1237-1) = 0,5 mois.",
+            "renvoi_legal": true,
+            "anciennete_min_mois": 120,
+            "comparaison_legal": "egal",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 0,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 0,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 0.5,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 1,
+                "legal": 1
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 1.5,
+                "legal": 1.5
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 1.5,
+                "legal": 1.5
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 2,
+                "legal": 2
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 2,
+                "legal": 2
+              }
+            ]
+          }
+        ],
+        "majoration_age": true,
+        "notes": [
+          "Relu sur Légifrance (texte de base, art. 4.12 et 4.13). Licenciement (art. 4.12) : plus d'un an ; ouvriers et employés 2/10 de mois par année ; TAM 2/10 jusqu'à 15 ans puis 3/10 ; cadres 4/10 jusqu'à 15 ans puis 6/10 à partir de la 16e année ; + 25 % de 50 à 57,5 ans, + 20 % au-delà ; prorata ; plafond de 15 mois pour les seuls cadres (art. 4.12.3), majoration comprise par défaut (lecture au choix de l'utilisateur) ; salaire le plus favorable des 12 ou 3 derniers mois.",
+          "Départ volontaire (art. 4.13.1.1) : moitié de l'indemnité conventionnelle de licenciement sans majoration d'âge, disposition exclue de l'extension : appliquée aux seuls adhérents d'une organisation signataire, sinon barème légal.",
+          "Mise à la retraite (art. 4.13.2.1) : moitié de l'indemnité conventionnelle de licenciement, au moins l'indemnité légale de licenciement.",
+          "Seuil de 57 ans et demi : apprécié au mois près quand la date de naissance est renseignée, sinon en années entières.",
+          "Art. 4.12 (relu le 05/12/2026) : indemnité due au salarié licencié avant l'âge de la retraite à taux plein, majoration d'âge sauf allocation de préretraite : cases de la fiche.",
+          "Inaptitude d'origine professionnelle : l'indemnité conventionnelle est doublée (lecture de l'outil de calcul d'indemnités)."
+        ]
+      },
+      "notes": [
+        "Reprise automatique de l'outil de calcul d'indemnités V4.10 (moteur contrôlé contre le simulateur du Code du travail numérique). Barème en mois de salaire de référence, calculé pour un salarié de 45 ans (et 58 ans si l'âge change le montant)."
+      ]
+    },
+    {
+      "id": "taux.prevoyance.2024",
+      "theme": "taux",
+      "effet": {
+        "debut": "2024-10-09",
+        "fin": null,
+        "condition": "Convention, art. 10.8 bis : cotisation minimale du régime de prévoyance (étendu, JO du 8 octobre 2024)"
+      },
+      "statut": "brouillon",
+      "source": [
+        {
+          "texte": "KALITEXT000027035745",
+          "article": "KALIARTI000050232424",
+          "num": "10.8 bis",
+          "titre_texte": "Convention collective nationale des 5 branches industries alimentaires diverses du 21 mars 2012",
+          "extension": "2024-10-08"
+        }
+      ],
+      "parametres": {
+        "type": "prevoyance",
+        "lignes": [
+          {
+            "libelle": "Prévoyance, cotisation minimale",
+            "salaries": "Salariés bénéficiaires du régime (art. 1er de l'avenant)",
+            "assiette": "Tranche 1",
+            "taux": 1.6,
+            "taux_employeur": 1.5,
+            "taux_salarie": 0.1,
+            "unite": "pourcent",
+            "repartition": "1,5 % T1 au minimum employeur, 0,10 % T1 au minimum salarié ; au-delà et sur T2 : 50/50"
+          }
+        ]
+      },
+      "notes": [
+        "Avenant n° 30 du 5 novembre 2025 non relu (taux du régime recommandé)."
+      ]
+    }
+  ],
+  "sans_disposition": {}
+}
