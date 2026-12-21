@@ -20,6 +20,10 @@ Vous ne voulez pas modifier vous-même ? Utilisez **« Signaler une erreur »** 
 
 Thème `anciennete_absences` : pour chaque absence, `prise_en_compte` vaut `totale`, `moitie`, `limitee` ou `aucune`. Une limite se décrit avec `mode` (`excedent` : seul l'excédent au-delà de `limite_jours` est déduit ; `plafond_cumule` ; `seuil` : comptée si l'absence continue ne dépasse pas la limite). Les absences non citées suivent le Code du travail (`reference/code-travail.json`, clé `anciennete_absences`).
 
+## Notes de mise à jour
+
+L'onglet « Nouveautés » affiche `reference/notes.json` : une entrée par jour de publication, la plus récente en premier. À chaque changement visible (convention ajoutée, règle actualisée, nouvelle fonction, correction), ajoutez un point à l'entrée du jour, ou créez-la. `type` vaut `conventions`, `regles`, `travail`, `page` ou `corrections` ; `idcc` (facultatif) liste les conventions concernées, affichées en boutons. Le numéro de version est calculé à la génération.
+
 ## Vérifier avant d'envoyer
 
 ```sh
