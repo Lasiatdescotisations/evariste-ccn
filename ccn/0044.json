@@ -1915,6 +1915,59 @@
       "notes": [
         "Le barème légal s'applique s'il est plus favorable (art. D6222-26 pour l'apprentissage, D6325-15 et D6325-18 pour le contrat de professionnalisation)."
       ]
+    },
+    {
+      "id": "nuit.controle",
+      "theme": "nuit",
+      "effet": {
+        "debut": "2003-09-16",
+        "debut_estime": true,
+        "condition": "Accord du 16 septembre 2003 sur le travail de nuit (date de signature ; arrêté d'extension non relevé)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-22",
+      "source": [
+        {
+          "texte": "KALITEXT000005677851",
+          "titre_texte": "Accord du 16 septembre 2003 relatif au travail de nuit dans les industries chimiques ",
+          "article": "KALIARTI000005846706",
+          "num": "4"
+        },
+        {
+          "texte": "KALITEXT000005677851",
+          "titre_texte": "Accord du 16 septembre 2003 relatif au travail de nuit dans les industries chimiques ",
+          "article": "KALIARTI000005846707",
+          "num": "5"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "plage",
+            "libelle": "Période nocturne",
+            "valeur": "De 21 h à 6 h"
+          },
+          {
+            "type": "contrepartie_financiere",
+            "libelle": "Prime de nuit : équipes en continu ou semi-continu",
+            "valeur": "Par heure : valeur du point mensuel × 20 % de 1/174 × coefficient",
+            "taux": 20,
+            "condition": "Équipe au travail à minuit ; avenants 1 et 2 (ouvriers, employés, techniciens, agents de maîtrise)"
+          },
+          {
+            "type": "contrepartie_financiere",
+            "libelle": "Prime de nuit : travail habituel de nuit hors continu",
+            "valeur": "Même calcul, pour chaque heure entre 21 h et 6 h",
+            "taux": 20,
+            "condition": "Avenants 1 et 2"
+          },
+          {
+            "type": "contrepartie_repos",
+            "libelle": "Repos des travailleurs de nuit hors continu",
+            "valeur": "½ jour si moins de 270 h de nuit dans l'année civile ; 1 jour dès 270 h ; 2 jours dès 800 h ; 3 jours dès 1 350 h"
+          }
+        ]
+      }
     }
   ],
   "sans_disposition": {}

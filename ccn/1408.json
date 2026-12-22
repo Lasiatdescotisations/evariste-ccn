@@ -2412,6 +2412,51 @@
       "notes": [
         "Reprise automatique de l'outil de calcul d'indemnités V4.10 (moteur contrôlé contre le simulateur du Code du travail numérique). Barème en mois de salaire de référence, calculé pour un salarié de 45 ans (et 58 ans si l'âge change le montant)."
       ]
+    },
+    {
+      "id": "nuit.controle",
+      "theme": "nuit",
+      "effet": {
+        "debut": "2003-10-22",
+        "condition": "Article 13 de la convention dans sa version en vigueur depuis le 22/10/2003."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-22",
+      "source": [
+        {
+          "texte": "KALITEXT000005643589",
+          "titre_texte": "Convention collective nationale et accords de branche des entreprises de la distribution, logistique et services des énergies de proximité du 20 décembre 1985",
+          "article": "KALIARTI000005773356",
+          "num": "13"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "plage",
+            "libelle": "Période nocturne",
+            "valeur": "De 21 h à 6 h"
+          },
+          {
+            "type": "contrepartie_financiere",
+            "libelle": "Majoration des heures de nuit",
+            "valeur": "25 % du salaire horaire de base",
+            "taux": 25,
+            "condition": "Contrat de travail ne prévoyant aucune activité de nuit"
+          },
+          {
+            "type": "contrepartie_repos",
+            "libelle": "Repos des travailleurs de nuit",
+            "valeur": "2 % des heures de nuit sur 12 mois, au moins 1 jour par an",
+            "taux": 2
+          },
+          {
+            "type": "pause",
+            "libelle": "Pause",
+            "valeur": "30 minutes au moins dès 6 heures de travail (légal : 20 min)"
+          }
+        ]
+      }
     }
   ],
   "sans_disposition": {

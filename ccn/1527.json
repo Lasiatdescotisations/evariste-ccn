@@ -1355,6 +1355,55 @@
         "Avenant QVCT du 25 février 2026 (non étendu, en vigueur le 1er juillet 2026 pour ses adhérents) : 6 jours pour le conjoint ou un parent, 3 jours pour frère, sœur, beaux-parents et grands-parents, 14 ou 12 jours pour un enfant, 6 jours pour l'annonce d'un handicap, 5 ou 3 jours ouvrés non rémunérés pour enfant malade selon l'âge, 2 demi-journées pour préparer sa retraite.",
         "Les minimums légaux plus favorables s'appliquent (art. L3142-4)."
       ]
+    },
+    {
+      "id": "nuit.controle",
+      "theme": "nuit",
+      "effet": {
+        "debut": "2012-11-08",
+        "condition": "Avenant du 27 décembre 2010 (résidences de tourisme), étendu (JO du 07/11/2012) : applicable à toute la branche depuis le 08/11/2012."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-22",
+      "source": [
+        {
+          "texte": "KALITEXT000024358981",
+          "titre_texte": "Avenant du 27 décembre 2010 relatif aux résidences de tourisme (anciennement Annexe III)",
+          "article": "KALIARTI000024358985",
+          "num": "1er"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "plage",
+            "libelle": "Période nocturne",
+            "valeur": "De 22 h à 7 h"
+          },
+          {
+            "type": "contrepartie_financiere",
+            "libelle": "Majoration des travailleurs de nuit",
+            "valeur": "8 % du taux horaire pour toute la durée du travail de nuit",
+            "taux": 8
+          },
+          {
+            "type": "contrepartie_repos",
+            "libelle": "Repos des travailleurs de nuit",
+            "valeur": "2 jours par année civile ; 3 jours après 3 ans comme travailleur de nuit (proratisés à temps partiel)",
+            "jours": 2
+          },
+          {
+            "type": "contrepartie_repos",
+            "libelle": "Postes de 9 heures",
+            "valeur": "1 heure de repos payée par période de 9 heures"
+          },
+          {
+            "type": "pause",
+            "libelle": "Pause",
+            "valeur": "20 minutes rémunérées dès 6 heures de travail"
+          }
+        ]
+      }
     }
   ],
   "sans_disposition": {

@@ -1958,6 +1958,58 @@
       "notes": [
         "Le barème légal s'applique s'il est plus favorable (art. D6325-15 et D6325-18)."
       ]
+    },
+    {
+      "id": "nuit.controle",
+      "theme": "nuit",
+      "effet": {
+        "debut": "2004-10-26",
+        "debut_estime": true,
+        "condition": "Accord du 4 février 2003, étendu par arrêté du 26 octobre 2004 (date de publication au JO non relevée)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-22",
+      "source": [
+        {
+          "texte": "KALITEXT000005680405",
+          "titre_texte": "Accord du 4 février 2003 (1) relatif au travail de nuit",
+          "article": "KALIARTI000005852749",
+          "num": "4"
+        },
+        {
+          "texte": "KALITEXT000005680405",
+          "titre_texte": "Accord du 4 février 2003 (1) relatif au travail de nuit",
+          "article": "KALIARTI000005852776",
+          "num": "6"
+        },
+        {
+          "texte": "KALITEXT000005680405",
+          "titre_texte": "Accord du 4 février 2003 (1) relatif au travail de nuit",
+          "article": "KALIARTI000005852809",
+          "num": "8"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "plage",
+            "libelle": "Période nocturne",
+            "valeur": "De 22 h à 7 h, sauf période fixée par accord d'entreprise"
+          },
+          {
+            "type": "contrepartie_repos",
+            "libelle": "Repos des travailleurs de nuit",
+            "valeur": "4 % des heures de nuit",
+            "taux": 4
+          },
+          {
+            "type": "autre",
+            "libelle": "Absence pour raisons familiales",
+            "valeur": "3 jours par an sur justificatif, lorsque des responsabilités familiales ou sociales s'opposent à un travail de nuit exceptionnel",
+            "jours": 3
+          }
+        ]
+      }
     }
   ],
   "sans_disposition": {

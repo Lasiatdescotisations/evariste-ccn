@@ -1202,6 +1202,39 @@
       "notes": [
         "Les minimums légaux plus favorables s'appliquent (art. L3142-4 : 12 ou 14 jours pour un enfant, 5 jours pour l'annonce d'un handicap)."
       ]
+    },
+    {
+      "id": "nuit.controle",
+      "theme": "nuit",
+      "effet": {
+        "debut": "2023-03-08",
+        "condition": "Article 30.5 de la convention dans sa version en vigueur depuis le 08/03/2023."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-22",
+      "source": [
+        {
+          "texte": "KALITEXT000043562679",
+          "titre_texte": "Convention collective nationale du commerce de détail alimentaire non spécialisé du 12 janvier 2021  (Avenant n° 138 du 12 janvier 2021) - Étendue par arrêté du 17 décembre 2021 JORF 23 décembre 2021",
+          "article": "KALIARTI000047540704",
+          "num": "30.5"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "plage",
+            "libelle": "Période nocturne",
+            "valeur": "De 21 h à 6 h (les majorations sont au thème majorations)"
+          },
+          {
+            "type": "contrepartie_repos",
+            "libelle": "Repos des travailleurs de nuit",
+            "valeur": "1 jour ouvré de 300 à 900 h de nuit ; 2 jours de 900 à 1 300 h ; 3 jours au-delà",
+            "condition": "Avenant du 2 juillet 2026 non étendu : 1 jour proratisé sous 300 h et prise en charge du transport de nuit, pour les adhérents"
+          }
+        ]
+      }
     }
   ],
   "sans_disposition": {

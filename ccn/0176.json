@@ -1413,6 +1413,54 @@
       "notes": [
         "Le barème légal s'applique s'il est plus favorable (art. D6222-26 pour l'apprentissage, D6325-15 et D6325-18 pour le contrat de professionnalisation)."
       ]
+    },
+    {
+      "id": "nuit.controle",
+      "theme": "nuit",
+      "effet": {
+        "debut": "2019-07-01",
+        "condition": "Article 24 de la convention dans sa version en vigueur depuis le 01/07/2019 ; accord du 15 mai 2002 sur le travail de nuit, étendu par arrêté du 5 mai 2003."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-22",
+      "source": [
+        {
+          "texte": "KALITEXT000005682619",
+          "titre_texte": "Accord du 15 mai 2002 relatif au travail de nuit",
+          "article": "KALIARTI000005858698",
+          "num": "5"
+        },
+        {
+          "texte": "KALITEXT000039116990",
+          "titre_texte": "Convention collective nationale de l'industrie pharmaceutique du 6 avril 1956 mise à jour par accord du 11 avril 2019 - Etendue par arrêté du 2 avril 2021 JORF 13 juillet 2021",
+          "article": "KALIARTI000039117068",
+          "num": "24"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "plage",
+            "libelle": "Période nocturne",
+            "valeur": "De 21 h à 6 h, ou 9 heures consécutives comprenant minuit-5 h"
+          },
+          {
+            "type": "contrepartie_repos",
+            "libelle": "Repos des travailleurs de nuit",
+            "valeur": "15 minutes par période de 8 heures de travail effectif de nuit"
+          },
+          {
+            "type": "contrepartie_financiere",
+            "libelle": "Contrepartie financière des travailleurs de nuit",
+            "valeur": "Prévue par l'employeur, montant non fixé par la branche"
+          },
+          {
+            "type": "autre",
+            "libelle": "Indemnité de panier de nuit",
+            "valeur": "1,5 fois le minimum garanti, pour tout poste encadrant minuit"
+          }
+        ]
+      }
     }
   ],
   "sans_disposition": {}

@@ -1530,6 +1530,64 @@
       "notes": [
         "Le barème légal s'applique s'il est plus favorable (art. D6222-26 pour l'apprentissage, D6325-15 et D6325-18 pour le contrat de professionnalisation)."
       ]
+    },
+    {
+      "id": "nuit.controle",
+      "theme": "nuit",
+      "effet": {
+        "debut": "2024-10-01",
+        "condition": "Article 68.1 (G) de la convention dans sa version en vigueur depuis le 01/10/2024."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-22",
+      "source": [
+        {
+          "texte": "KALITEXT000005655548",
+          "titre_texte": "Convention collective nationale de l'industrie textile du 1er  février 1951.  Etendue par arrêté du 17 décembre 1951, rectificatif du 13 janvier 1952, mise à jour le 29 mai 1979, en vigueur le 1er octobre 1979. Etendue par arrêté du 23 octobre 1979. JONC 12 janvier 1980.\n",
+          "article": "KALIARTI000050146810",
+          "num": "68.1 (G)"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "plage",
+            "libelle": "Période nocturne",
+            "valeur": "De 21 h à 6 h"
+          },
+          {
+            "type": "contrepartie_financiere",
+            "libelle": "Travail exclusivement de nuit (horaire comprenant minuit)",
+            "valeur": "12 % au moins des salaires minima",
+            "taux": 12,
+            "condition": "Ateliers de production, maintenance et logistique"
+          },
+          {
+            "type": "contrepartie_financiere",
+            "libelle": "Travail exceptionnel de nuit des salariés non postés",
+            "valeur": "12 % au moins du salaire horaire minimum, par heure entre 21 h et 6 h",
+            "taux": 12
+          },
+          {
+            "type": "contrepartie_repos",
+            "libelle": "Équipe de nuit non alternante",
+            "valeur": "1 nuit de repos supplémentaire par an, accolée à un jour férié",
+            "jours": 1
+          },
+          {
+            "type": "contrepartie_repos",
+            "libelle": "Équipe de nuit alternante",
+            "valeur": "1 repos supplémentaire par an, de jour ou de nuit",
+            "jours": 1,
+            "condition": "Après 3 mois continus de travail de nuit en équipe alternante"
+          },
+          {
+            "type": "autre",
+            "libelle": "Indemnité de panier de nuit",
+            "valeur": "Indemnité journalière de panier pour les postes comprenant minuit (remboursement de frais)"
+          }
+        ]
+      }
     }
   ],
   "sans_disposition": {}

@@ -2501,6 +2501,39 @@
         "Sans condition d'ancienneté ; jours supplémentaires non payés possibles dans les cas sérieux.",
         "Les minimums légaux plus favorables s'appliquent (art. L3142-4), notamment 3 jours pour un parent et 12 jours pour un enfant."
       ]
+    },
+    {
+      "id": "nuit.controle",
+      "theme": "nuit",
+      "effet": {
+        "debut": "2003-06-11",
+        "debut_estime": true,
+        "condition": "Accord du 30 septembre 2002, étendu par arrêté du 11 juin 2003 (date de publication au JO non relevée)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-22",
+      "source": [
+        {
+          "texte": "KALITEXT000005673659",
+          "titre_texte": "Accord du 30 septembre 2002 relatif au travail de nuit ",
+          "article": "KALIARTI000005836646",
+          "num": "3"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "plage",
+            "libelle": "Période nocturne",
+            "valeur": "De 21 h à 6 h (les majorations sont au thème majorations)"
+          },
+          {
+            "type": "contrepartie_repos",
+            "libelle": "Repos des travailleurs de nuit",
+            "valeur": "1 jour dès 270 h de nuit ; 2 jours dès 540 h ; 3 jours dès 940 h ; 4 jours dès 1 180 h"
+          }
+        ]
+      }
     }
   ],
   "sans_disposition": {

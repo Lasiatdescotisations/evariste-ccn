@@ -1650,6 +1650,61 @@
       "notes": [
         "Taux fixés par le régime BTP Prévoyance, hors texte de la convention ; lus sur le site de la FNTP, à confirmer auprès de PRO BTP."
       ]
+    },
+    {
+      "id": "nuit.controle",
+      "theme": "nuit",
+      "effet": {
+        "debut": "2012-01-01",
+        "debut_estime": true,
+        "condition": "Avenant du 22 décembre 2011 (ouvriers des travaux de voies ferrées), non étendu : date d'effet estimée."
+      },
+      "champ": {
+        "activite": "Travaux de voies ferrées (ouvriers), entreprises adhérentes"
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-22",
+      "source": [
+        {
+          "texte": "KALITEXT000025634128",
+          "titre_texte": "Avenant du 22 décembre 2011 relatif aux salaires et aux primes des ouvriers des travaux de voies ferrées",
+          "article": "KALIARTI000025634133",
+          "num": "3"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "plage",
+            "libelle": "Travail de nuit programmé",
+            "valeur": "De 21 h à 6 h"
+          },
+          {
+            "type": "contrepartie_financiere",
+            "libelle": "Heures de 21 h à 23 h et de 5 h à 6 h",
+            "valeur": "30 %",
+            "taux": 30
+          },
+          {
+            "type": "contrepartie_financiere",
+            "libelle": "Heures de 23 h à 5 h",
+            "valeur": "50 %",
+            "taux": 50
+          },
+          {
+            "type": "contrepartie_financiere",
+            "libelle": "Nuit du dimanche au lundi",
+            "valeur": "100 %",
+            "taux": 100
+          },
+          {
+            "type": "contrepartie_financiere",
+            "libelle": "Travail de nuit exceptionnel (prolongation ou décalage de l'horaire)",
+            "valeur": "100 % entre 21 h et 6 h",
+            "taux": 100
+          }
+        ]
+      }
     }
   ],
   "sans_disposition": {

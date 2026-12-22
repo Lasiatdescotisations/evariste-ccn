@@ -772,6 +772,46 @@
         "À prendre dans la semaine qui entoure l'événement ; 1 jour non rémunéré de plus pour un déplacement de plus de 600 km.",
         "Les minimums légaux plus favorables s'appliquent (art. L3142-4 : 3 jours pour un parent, un frère ou une sœur, 12 jours pour un enfant)."
       ]
+    },
+    {
+      "id": "nuit.controle",
+      "theme": "nuit",
+      "effet": {
+        "debut": "2021-10-11",
+        "debut_estime": true,
+        "condition": "Avenant du 11 octobre 2021 sur le travail de nuit (date de signature ; extension non relevée)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-22",
+      "source": [
+        {
+          "texte": "KALITEXT000045430084",
+          "titre_texte": "Avenant du 11 octobre 2021 relatif au travail de nuit et présences de nuit équivalence",
+          "article": "KALIARTI000045430088",
+          "num": "non numéroté"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "plage",
+            "libelle": "Période nocturne",
+            "valeur": "De 22 h à 7 h (21 h-6 h par accord d'entreprise)"
+          },
+          {
+            "type": "contrepartie_repos",
+            "libelle": "Repos des travailleurs de nuit",
+            "valeur": "5 % de chaque heure de nuit",
+            "taux": 5
+          },
+          {
+            "type": "contrepartie_financiere",
+            "libelle": "Majoration des heures de nuit",
+            "valeur": "5 % du taux horaire, travailleurs de nuit ou non",
+            "taux": 5
+          }
+        ]
+      }
     }
   ],
   "sans_disposition": {

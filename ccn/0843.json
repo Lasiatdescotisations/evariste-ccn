@@ -1412,6 +1412,44 @@
       "notes": [
         "+1 jour si l'événement a lieu à 300 km au moins du domicile (sauf mariage, PACS et deuil)."
       ]
+    },
+    {
+      "id": "nuit.controle",
+      "theme": "nuit",
+      "effet": {
+        "debut": "2005-12-21",
+        "condition": "Article 23 (1) de la convention dans sa version en vigueur depuis le 21/12/2005."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-22",
+      "source": [
+        {
+          "texte": "KALITEXT000005688564",
+          "titre_texte": "Convention collective nationale de la boulangerie-pâtisserie du 19 mars 1976. Etendue par arrêté du 21 juin 1978 JONC 28 juillet 1978.",
+          "article": "KALIARTI000005873137",
+          "num": "23 (1)"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "plage",
+            "libelle": "Période nocturne",
+            "valeur": "De 21 h à 6 h"
+          },
+          {
+            "type": "pause",
+            "libelle": "Pause",
+            "valeur": "20 minutes au moins dès 6 heures de travail"
+          },
+          {
+            "type": "duree_max",
+            "libelle": "Durées maximales",
+            "valeur": "8 h par jour (10 h exceptionnellement) ; 40 h sur 12 semaines, 44 h en cas de modulation",
+            "heures": 40
+          }
+        ]
+      }
     }
   ],
   "sans_disposition": {

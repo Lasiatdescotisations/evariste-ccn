@@ -2223,6 +2223,51 @@
       "notes": [
         "Avenant n° 30 du 5 novembre 2025 non relu (taux du régime recommandé)."
       ]
+    },
+    {
+      "id": "nuit.controle",
+      "theme": "nuit",
+      "effet": {
+        "debut": "2014-04-16",
+        "condition": "Article 7.1.8. de la convention dans sa version en vigueur depuis le 16/04/2014."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-22",
+      "source": [
+        {
+          "texte": "KALITEXT000027035745",
+          "titre_texte": "Convention collective nationale des 5 branches industries alimentaires diverses du 21 mars 2012 ",
+          "article": "KALIARTI000046532014",
+          "num": "7.1.8."
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "plage",
+            "libelle": "Période nocturne",
+            "valeur": "De 21 h à 6 h"
+          },
+          {
+            "type": "contrepartie_financiere",
+            "libelle": "Prime de nuit",
+            "valeur": "20 % du taux horaire, pour les heures de la plage de 8 h fixée entre 21 h et 6 h",
+            "taux": 20
+          },
+          {
+            "type": "contrepartie_financiere",
+            "libelle": "Prévenance non respectée",
+            "valeur": "75 % pendant 1 semaine au plus, si le passage en équipe de nuit est annoncé moins de 3 jours ouvrés à l'avance",
+            "taux": 75
+          },
+          {
+            "type": "contrepartie_repos",
+            "libelle": "Repos des travailleurs de nuit",
+            "valeur": "2 jours payés par an pour 1 582 h de nuit (au prorata)",
+            "jours": 2
+          }
+        ]
+      }
     }
   ],
   "sans_disposition": {}

@@ -1316,6 +1316,45 @@
         "Jours consécutifs ou non, dans un délai raisonnable.",
         "Étendu sous réserve des articles L3142-4 et L3142-1-1 : 12 ou 14 jours pour le décès d'un enfant, plus le congé de deuil."
       ]
+    },
+    {
+      "id": "nuit.controle",
+      "theme": "nuit",
+      "effet": {
+        "debut": "2017-10-18",
+        "condition": "Article 5.3 de la convention dans sa version en vigueur depuis le 18/10/2017."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-22",
+      "source": [
+        {
+          "texte": "KALITEXT000017577657",
+          "titre_texte": "Convention collective nationale du sport du 7 juillet 2005 étendue par arrêté du 21 novembre 2006",
+          "article": "KALIARTI000036738823",
+          "num": "5.3"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "plage",
+            "libelle": "Période nocturne",
+            "valeur": "De 22 h à 7 h"
+          },
+          {
+            "type": "contrepartie_repos",
+            "libelle": "Repos des travailleurs de nuit",
+            "valeur": "12,5 % de chaque heure de nuit",
+            "taux": 12.5
+          },
+          {
+            "type": "contrepartie_repos",
+            "libelle": "Travail exceptionnel après 22 h",
+            "valeur": "Repos égal à 25 % du temps travaillé après 22 h",
+            "taux": 25
+          }
+        ]
+      }
     }
   ],
   "sans_disposition": {

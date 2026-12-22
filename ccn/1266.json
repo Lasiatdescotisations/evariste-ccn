@@ -1682,10 +1682,54 @@
           }
         ]
       }
+    },
+    {
+      "id": "nuit.controle",
+      "theme": "nuit",
+      "effet": {
+        "debut": "2002-12-04",
+        "debut_estime": true,
+        "condition": "Avenant n° 29 du 3 juillet 2002, étendu par arrêté du 4 décembre 2002 (date de publication au JO non relevée)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-22",
+      "source": [
+        {
+          "texte": "KALITEXT000005640489",
+          "titre_texte": "Avenant n° 29 du 3 juillet 2002 relatif au travail de nuit ",
+          "article": "KALIARTI000005767505",
+          "num": "1er"
+        },
+        {
+          "texte": "KALITEXT000005640489",
+          "titre_texte": "Avenant n° 29 du 3 juillet 2002 relatif au travail de nuit ",
+          "article": "KALIARTI000005767508",
+          "num": "4"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "plage",
+            "libelle": "Période nocturne",
+            "valeur": "De 21 h à 6 h"
+          },
+          {
+            "type": "contrepartie_financiere",
+            "libelle": "Majoration des heures de nuit",
+            "valeur": "10 % du taux horaire de base, pour tout salarié",
+            "taux": 10
+          },
+          {
+            "type": "contrepartie_repos",
+            "libelle": "Repos des travailleurs de nuit",
+            "valeur": "1 jour par an de 270 à 810 h de nuit ; 2 jours au-delà de 810 h"
+          }
+        ]
+      }
     }
   ],
   "sans_disposition": {
-    "nuit": "Pas de disposition conventionnelle sur le travail de nuit relevée : régime légal (L3122-1 et suivants).",
     "anciennete_absences": "Code du travail : Aucune règle propre. (Relu sur Légifrance le 27/11/2026.)"
   }
 }

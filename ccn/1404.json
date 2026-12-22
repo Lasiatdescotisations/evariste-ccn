@@ -1036,6 +1036,46 @@
       "notes": [
         "Les autres événements familiaux (mariage, naissance, adoption, décès) suivent les durées légales (art. L3142-4)."
       ]
+    },
+    {
+      "id": "nuit.controle",
+      "theme": "nuit",
+      "effet": {
+        "debut": "1999-04-14",
+        "debut_estime": true,
+        "condition": "Accord du 22 janvier 1999, étendu par arrêté du 14 avril 1999 (date de publication au JO non relevée)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-22",
+      "source": [
+        {
+          "texte": "KALITEXT000005650605",
+          "titre_texte": "Accord du 22 janvier 1999 relatif à la durée, à l'aménagement et à la réduction du temps de travail",
+          "article": "KALIARTI000005783011",
+          "num": "4"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "plage",
+            "libelle": "Période nocturne",
+            "valeur": "De 22 h à 6 h"
+          },
+          {
+            "type": "contrepartie_financiere",
+            "libelle": "Travail exceptionnel de nuit",
+            "valeur": "50 % en salaire ou en repos, au choix du salarié",
+            "taux": 50
+          },
+          {
+            "type": "contrepartie_financiere",
+            "libelle": "Travail habituel de nuit",
+            "valeur": "35 % en salaire ou en repos, au choix du salarié",
+            "taux": 35
+          }
+        ]
+      }
     }
   ],
   "sans_disposition": {

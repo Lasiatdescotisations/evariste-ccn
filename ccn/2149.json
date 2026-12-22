@@ -1916,6 +1916,35 @@
       "notes": [
         "Le barème légal s'applique s'il est plus favorable (art. D6222-26 pour l'apprentissage, D6325-15 et D6325-18 pour le contrat de professionnalisation)."
       ]
+    },
+    {
+      "id": "nuit.controle",
+      "theme": "nuit",
+      "effet": {
+        "debut": "2021-02-12",
+        "condition": "Article 3.10 de la convention dans sa version en vigueur depuis le 12/02/2021."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-22",
+      "source": [
+        {
+          "texte": "KALITEXT000039179294",
+          "titre_texte": "Convention collective nationale des activités du déchet du 16 avril 2019 (Avenant n° 62 du 16 avril 2019) - Étendue par arrêté du 5 février 2021 JORF 11 février 2021",
+          "article": "KALIARTI000043222557",
+          "num": "3.10"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "autre",
+            "libelle": "Indemnité de panier de nuit",
+            "valeur": "60 % de la valeur mensuelle du point par jour",
+            "taux": 60,
+            "condition": "Niveaux I à IV, collecte et traitement (exploitation et maintenance), au moins 5 h de travail entre 20 h et 6 h"
+          }
+        ]
+      }
     }
   ],
   "sans_disposition": {}

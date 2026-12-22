@@ -2268,6 +2268,39 @@
         "1 ou 2 jours supplémentaires non rémunérés sur demande.",
         "Les minimums légaux plus favorables s'appliquent (art. L3142-4 : 3 jours pour un frère, une sœur ou un beau-parent, 12 jours pour un enfant)."
       ]
+    },
+    {
+      "id": "nuit.controle",
+      "theme": "nuit",
+      "effet": {
+        "debut": "2020-02-26",
+        "condition": "Article 6.3 de la convention dans sa version en vigueur depuis le 26/02/2020."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-22",
+      "source": [
+        {
+          "texte": "KALITEXT000027172340",
+          "titre_texte": "Convention collective nationale des entreprises de propreté et services associés du 26 juillet 2011",
+          "article": "KALIARTI000041641808",
+          "num": "6.3"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "plage",
+            "libelle": "Période nocturne",
+            "valeur": "De 21 h à 6 h (les majorations sont au thème majorations)"
+          },
+          {
+            "type": "contrepartie_repos",
+            "libelle": "Repos des travailleurs de nuit",
+            "valeur": "2 % du travail effectif de nuit du mois",
+            "taux": 2
+          }
+        ]
+      }
     }
   ],
   "sans_disposition": {
