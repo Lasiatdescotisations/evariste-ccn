@@ -2866,12 +2866,12 @@
         },
         {
           "groupe": "Déplacements",
-          "libelle": "Grand déplacement : logement et petit-déjeuner",
-          "valeur": "Paris et 92, 93, 94 : 76,60 € ; autres départements : 56,80 € ; repas 21,40 €",
-          "source": "Barème URSSAF 2026 (relevé sur travail-industrie.com)",
-          "url": "https://travail-industrie.com/blog/article-titre/baremes-urssaf-grand-deplacements-2026",
+          "libelle": "Grand déplacement",
+          "valeur": "Salarié qui ne peut pas rentrer chaque jour chez lui : par jour, repas 21,40 € ; logement et petit-déjeuner 76,60 € à Paris et dans les 92, 93, 94, 56,80 € ailleurs ; montants réduits de 15 % après 3 mois et de 30 % après 2 ans sur un même lieu",
+          "source": "Barème Urssaf 2026 (fiche du 10 mars 2026) ; weblex.fr",
+          "url": "https://www.weblex.fr/chiffres-cles/bareme-indemnites-forfaitaires-grands-deplacements-pour-la-metropole-annee-2026",
           "depuis": "2026-01-01",
-          "note": "Abattement de 15 % après 3 mois sur le même lieu, 30 % après 24 mois ; exonération exclue au-delà de 6 ans. Source secondaire : à confirmer sur urssaf.fr.",
+          "note": "Au-delà de 6 ans sur un même lieu, il ne s’agit plus d’un déplacement. Grand déplacement présumé si le trajet dépasse 50 km (aller) et 1 h 30 en transports en commun.",
           "regime": {
             "cotisations": "Allocation forfaitaire exonérée dans la limite du barème, si les conditions du déplacement sont remplies ; soumise au-delà",
             "csg": "Exonérée dans la même limite",
@@ -2879,15 +2879,46 @@
             "employeur": "Déductible",
             "source": "Arrêté du 20 décembre 2002 relatif aux frais professionnels ; CGI, art. 81, 1°",
             "url": "https://travail-industrie.com/blog/article-titre/baremes-urssaf-grand-deplacements-2026"
-          }
+          },
+          "tableaux": [
+            {
+              "titre": "Montants par jour selon la durée",
+              "colonnes": [
+                "Indemnité",
+                "3 premiers mois",
+                "Du 4e au 24e mois",
+                "Du 25e au 72e mois"
+              ],
+              "lignes": [
+                [
+                  "Repas",
+                  "21,40 €",
+                  "18,20 €",
+                  "15,00 €"
+                ],
+                [
+                  "Logement et petit-déjeuner (75, 92, 93, 94)",
+                  "76,60 €",
+                  "65,10 €",
+                  "53,60 €"
+                ],
+                [
+                  "Logement et petit-déjeuner (autres départements)",
+                  "56,80 €",
+                  "48,30 €",
+                  "39,80 €"
+                ]
+              ]
+            }
+          ]
         },
         {
           "groupe": "Déplacements",
           "libelle": "Indemnités kilométriques",
-          "valeur": "Barème fiscal non revalorisé pour 2026 : mêmes formules que 2025 (ex. 5 CV jusqu’à 5 000 km : 0,636 €/km ; 7 CV et plus : 0,697 €/km ; +20 % pour un véhicule électrique)",
-          "source": "Arrêté du 27 mars 2023 ; Éditions Tissot",
-          "url": "https://www.editions-tissot.fr/actualite/droit-du-travail/indemnite-kilometrique",
-          "note": "Pas de nouvel arrêté publié pour 2026 à la date de vérification.",
+          "valeur": "Allocation exonérée dans la limite du barème fiscal, selon la puissance fiscale et la distance professionnelle annuelle (d) : par exemple 5 CV jusqu’à 5 000 km = d × 0,636 € ; majoration de 20 % pour un véhicule électrique. Barème 2026 identique à 2025",
+          "source": "Barème Urssaf des indemnités kilométriques (arrêté du 27 mars 2023, reconduit)",
+          "url": "https://www.urssaf.fr/accueil/outils-documentation/taux-baremes/indemnites-kilometriques.html",
+          "note": "Justificatifs : puissance fiscale, distance domicile-lieu de travail ou de mission, motif et nombre de trajets. La part au-delà du barème est soumise à cotisations. Pas de plafond de distance.",
           "regime": {
             "cotisations": "Allocation forfaitaire exonérée dans la limite du barème, si les conditions du déplacement sont remplies ; soumise au-delà",
             "csg": "Exonérée dans la même limite",
@@ -2895,7 +2926,97 @@
             "employeur": "Déductible",
             "source": "Arrêté du 20 décembre 2002 relatif aux frais professionnels ; CGI, art. 81, 1°",
             "url": "https://www.editions-tissot.fr/actualite/droit-du-travail/indemnite-kilometrique"
-          }
+          },
+          "tableaux": [
+            {
+              "titre": "Voitures",
+              "colonnes": [
+                "Puissance fiscale",
+                "Jusqu’à 5 000 km",
+                "De 5 001 à 20 000 km",
+                "Au-delà de 20 000 km"
+              ],
+              "lignes": [
+                [
+                  "3 CV et moins",
+                  "d × 0,529",
+                  "d × 0,316 + 1 065",
+                  "d × 0,370"
+                ],
+                [
+                  "4 CV",
+                  "d × 0,606",
+                  "d × 0,340 + 1 330",
+                  "d × 0,407"
+                ],
+                [
+                  "5 CV",
+                  "d × 0,636",
+                  "d × 0,357 + 1 395",
+                  "d × 0,427"
+                ],
+                [
+                  "6 CV",
+                  "d × 0,665",
+                  "d × 0,374 + 1 457",
+                  "d × 0,447"
+                ],
+                [
+                  "7 CV et plus",
+                  "d × 0,697",
+                  "d × 0,394 + 1 515",
+                  "d × 0,470"
+                ]
+              ],
+              "note": "Exemple : 6 CV, 8 000 km professionnels dans l’année → 8 000 × 0,374 + 1 457 = 4 449 €. Véhicule électrique : résultat × 1,2."
+            },
+            {
+              "titre": "Motos",
+              "colonnes": [
+                "Puissance fiscale",
+                "Jusqu’à 3 000 km",
+                "De 3 001 à 6 000 km",
+                "Au-delà de 6 000 km"
+              ],
+              "lignes": [
+                [
+                  "1 ou 2 CV",
+                  "d × 0,395",
+                  "d × 0,099 + 891",
+                  "d × 0,248"
+                ],
+                [
+                  "3 à 5 CV",
+                  "d × 0,468",
+                  "d × 0,082 + 1 158",
+                  "d × 0,275"
+                ],
+                [
+                  "Plus de 5 CV",
+                  "d × 0,606",
+                  "d × 0,079 + 1 583",
+                  "d × 0,343"
+                ]
+              ]
+            },
+            {
+              "titre": "Cyclomoteurs (moins de 50 cm³)",
+              "colonnes": [
+                "Distance annuelle",
+                "Jusqu’à 3 000 km",
+                "De 3 001 à 6 000 km",
+                "Au-delà de 6 000 km"
+              ],
+              "lignes": [
+                [
+                  "Montant",
+                  "d × 0,315",
+                  "d × 0,079 + 711",
+                  "d × 0,198"
+                ]
+              ]
+            }
+          ]
         },
         {
           "groupe": "Déplacements",
@@ -2986,11 +3107,64 @@
         },
         {
           "groupe": "Avantages en nature",
-          "libelle": "Avantage en nature logement (1re tranche)",
-          "valeur": "79,70 € par mois pour une pièce, 42,60 € par pièce principale au-delà (rémunération inférieure à 1 962,50 € par mois)",
-          "source": "Barème URSSAF 2026 (relevé sur culture-rh.com, à confirmer sur urssaf.fr)",
-          "url": "https://culture-rh.com/avantages-en-nature-2026/",
-          "depuis": "2026-01-01"
+          "libelle": "Avantage en nature logement",
+          "valeur": "Évaluation forfaitaire par mois selon la rémunération brute mensuelle : de 79,70 € (1 pièce, moins de 2 002,50 €) à 225,60 € (6 007,50 € et plus) ; eau, gaz, électricité, chauffage et garage compris. L’employeur peut aussi retenir la valeur locative",
+          "source": "Arrêté du 10 décembre 2002 modifié (arrêté du 25 février 2025) ; barème Urssaf 2026 relevé sur weblex.fr",
+          "url": "https://www.weblex.fr/chiffres-cles/bareme-forfaitaire-avantage-en-nature-logement-annee-2026",
+          "depuis": "2026-01-01",
+          "tableaux": [
+            {
+              "titre": "Barème mensuel par tranche de rémunération",
+              "colonnes": [
+                "Rémunération brute mensuelle",
+                "Logement d’une pièce",
+                "Par pièce principale (plusieurs pièces)"
+              ],
+              "lignes": [
+                [
+                  "Moins de 2 002,50 €",
+                  "79,70 €",
+                  "42,60 €"
+                ],
+                [
+                  "De 2 002,50 € à 2 402,99 €",
+                  "93,00 €",
+                  "59,70 €"
+                ],
+                [
+                  "De 2 403,00 € à 2 803,49 €",
+                  "106,20 €",
+                  "79,70 €"
+                ],
+                [
+                  "De 2 803,50 € à 3 604,49 €",
+                  "119,40 €",
+                  "99,50 €"
+                ],
+                [
+                  "De 3 604,50 € à 4 405,49 €",
+                  "146,40 €",
+                  "126,10 €"
+                ],
+                [
+                  "De 4 405,50 € à 5 206,49 €",
+                  "172,60 €",
+                  "152,40 €"
+                ],
+                [
+                  "De 5 206,50 € à 6 007,49 €",
+                  "199,40 €",
+                  "185,70 €"
+                ],
+                [
+                  "6 007,50 € et plus",
+                  "225,60 €",
+                  "212,30 €"
+                ]
+              ],
+              "note": "Tranches calculées sur le PMSS 2026 (4 005 €) ; elles changent avec le PMSS 2027."
+            }
+          ]
         },
         {
           "groupe": "Titres-restaurant",
