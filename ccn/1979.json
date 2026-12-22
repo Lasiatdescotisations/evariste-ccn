@@ -1858,11 +1858,64 @@
         "Hors établissements de chaînes de restauration en libre-service (NAF 56.10B, au moins trois établissements de même enseigne). Ces chaînes appliquent le barème légal.",
         "Contrat de professionnalisation : pas de clause de branche, barème légal."
       ]
+    },
+    {
+      "id": "primes.tutorat.2010",
+      "theme": "primes",
+      "effet": {
+        "debut": "2010-04-01",
+        "debut_estime": true,
+        "condition": "Avenant n° 10 étendu par arrêté du 19 février 2010 ; en application le 1er jour du mois suivant la publication de l'arrêté."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-22",
+      "source": [
+        {
+          "texte": "KALITEXT000022070683",
+          "titre_texte": "Avenant n° 10 du 15 décembre 2009 relatif à la prime au tuteur accrédité",
+          "article": "KALIARTI000022070690",
+          "num": "2"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "autre",
+            "libelle": "Prime de tutorat (tuteur accrédité CPNE-IH, contrat de professionnalisation)",
+            "taux": 2,
+            "assiette": "Salaire de base mensuel du tuteur, hors avantage en nature nourriture",
+            "periodicite": "ponctuelle",
+            "versement": "En une fois à la fin du contrat de professionnalisation, au plus tard au terme du 12e mois",
+            "formules": [
+              {
+                "nom": "Prime de tutorat",
+                "calcul": "2% * salaire_base * min(mois, 12)",
+                "variables": [
+                  {
+                    "id": "salaire_base",
+                    "libelle": "Salaire de base mensuel du tuteur (hors nourriture)",
+                    "unite": "€"
+                  },
+                  {
+                    "id": "mois",
+                    "libelle": "Mois de tutorat",
+                    "unite": "mois",
+                    "defaut": 12
+                  }
+                ],
+                "note": "Tutorat de plus d'un mois ; non cumulable avec un accord d'entreprise ayant le même objet."
+              }
+            ]
+          }
+        ]
+      },
+      "notes": [
+        "Hors établissements de chaînes de restauration en libre-service (NAF 56.10B, au moins trois établissements de même enseigne)."
+      ]
     }
   ],
   "sans_disposition": {
     "anciennete": "Pas de prime d'ancienneté conventionnelle.",
-    "primes": "Aucune prime conventionnelle relevée dans le texte de base (les avantages en nature nourriture relèvent d'une autre logique).",
     "anciennete_absences": "Code du travail : HCR : aucune règle propre (art. 29 et avenants lus). (Relu sur Légifrance le 24/11/2026.)"
   },
   "notes": [

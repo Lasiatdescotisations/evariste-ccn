@@ -5399,6 +5399,214 @@
         "Amplitude limitée à 12 h, 14 h au plus dans les cas prévus.",
         "Durée d'application de l'accord : Silae signale une période transitoire prolongée ; à confirmer."
       ]
+    },
+    {
+      "id": "nuit.trm",
+      "theme": "nuit",
+      "effet": {
+        "debut": "2002-07-20",
+        "debut_estime": true,
+        "condition": "Protocole du 14 novembre 2001, étendu par arrêté du 2 juillet 2002 (JO du 19 juillet 2002) ; remplace l'ancien article 24 bis de l'annexe I."
+      },
+      "champ": {
+        "activite": "Transport routier de marchandises, activités auxiliaires du transport et déménagement"
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-22",
+      "source": [
+        {
+          "texte": "KALITEXT000005679047",
+          "titre_texte": "Accord du 14 novembre 2001 relatif au travail de nuit",
+          "article": "KALIARTI000005850112",
+          "num": "1"
+        },
+        {
+          "texte": "KALITEXT000005679047",
+          "titre_texte": "Accord du 14 novembre 2001 relatif au travail de nuit",
+          "article": "KALIARTI000005850113",
+          "num": "2"
+        },
+        {
+          "texte": "KALITEXT000005679047",
+          "titre_texte": "Accord du 14 novembre 2001 relatif au travail de nuit",
+          "article": "KALIARTI000032302217",
+          "num": "3"
+        },
+        {
+          "texte": "KALITEXT000031114725",
+          "titre_texte": "Accord du 29 avril 2015 relatif au travail de nuit dans le transport de déménagement",
+          "article": "KALIARTI000031114730",
+          "num": "2"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "plage",
+            "libelle": "Période nocturne",
+            "valeur": "De 21 h à 6 h"
+          },
+          {
+            "type": "contrepartie_financiere",
+            "libelle": "Prime horaire de nuit",
+            "taux": 20,
+            "categories": [
+              "ouvrier",
+              "employe",
+              "agent_maitrise"
+            ],
+            "valeur": "20 % du taux horaire conventionnel à l'embauche du coefficient 150 M, par heure de travail effectif de nuit, quel que soit l'emploi",
+            "condition": "Comprise dans l'assiette des heures supplémentaires ; peut être remplacée par un repos équivalent par accord d'entreprise (ou avec l'accord du CSE sans délégué syndical)"
+          },
+          {
+            "type": "contrepartie_financiere",
+            "libelle": "Prime horaire de nuit : déménagement",
+            "taux": 20,
+            "categories": [
+              "ouvrier",
+              "employe",
+              "agent_maitrise"
+            ],
+            "valeur": "20 % du taux horaire conventionnel à l'embauche du coefficient 150 D",
+            "condition": "Entreprises de déménagement, depuis l'extension de l'accord du 29 avril 2015 (JO du 26 mars 2016)"
+          },
+          {
+            "type": "contrepartie_repos",
+            "libelle": "Repos compensateur",
+            "taux": 5,
+            "categories": [
+              "ouvrier",
+              "employe",
+              "agent_maitrise"
+            ],
+            "valeur": "5 % du temps de travail effectué de nuit, en plus de la prime",
+            "condition": "Au moins 50 heures de travail effectif de nuit dans le mois"
+          },
+          {
+            "type": "duree_max",
+            "libelle": "Sédentaires",
+            "heures": 40,
+            "valeur": "8 h par jour ; 40 h en moyenne sur 12 semaines consécutives"
+          },
+          {
+            "type": "duree_max",
+            "libelle": "Roulants grands routiers ou longue distance",
+            "heures": 48,
+            "valeur": "48 h en moyenne sur 12 semaines consécutives"
+          }
+        ]
+      },
+      "notes": [
+        "Les dispositifs plus favorables déjà acquis (ancien article 24 bis, accord d'entreprise, contrat, usage) sont maintenus.",
+        "Le nombre d'heures de repos acquis, l'assiette et le montant de la prime figurent sur le bulletin de paie ou une annexe.",
+        "Silae cite un repos de 5 % « dès la première heure » pour les sédentaires (arrêté d'extension du 2 juillet 2002) : réserve non retrouvée dans le texte de l'article, seuil de 50 h retenu."
+      ]
+    },
+    {
+      "id": "nuit.trv",
+      "theme": "nuit",
+      "effet": {
+        "debut": "2004-01-08",
+        "debut_estime": true,
+        "condition": "Accord ARTT du 18 avril 2002, étendu par arrêté du 22 décembre 2003 (JO du 7 janvier 2004)."
+      },
+      "champ": {
+        "activite": "Transport routier de voyageurs (personnel roulant)"
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-22",
+      "source": [
+        {
+          "texte": "KALITEXT000005679055",
+          "titre_texte": "Accord du 18 avril 2002 relatif à l'ARTT",
+          "article": "KALIARTI000047011518",
+          "num": "9"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "plage",
+            "libelle": "Travail de nuit",
+            "valeur": "De 21 h à 6 h (ou 9 heures consécutives entre 21 h et 7 h par accord d'entreprise)"
+          },
+          {
+            "type": "duree_max",
+            "libelle": "Conduite continue de nuit",
+            "heures": 4,
+            "valeur": "4 h au plus de conduite continue dans la plage"
+          },
+          {
+            "type": "contrepartie_financiere",
+            "libelle": "Contrepartie du travail de nuit",
+            "taux": 20,
+            "categories": [
+              "ouvrier"
+            ],
+            "valeur": "20 % de la durée de travail effectif de nuit, en argent ou en repos",
+            "condition": "Travail de nuit continu de plus d'une heure dans la journée"
+          }
+        ]
+      },
+      "notes": [
+        "Extension limitée au personnel roulant."
+      ]
+    },
+    {
+      "id": "nuit.sanitaire",
+      "theme": "nuit",
+      "effet": {
+        "debut": "2018-07-28",
+        "condition": "Accord du 16 juin 2016, étendu par arrêté du 19 juillet 2018 (JO du 27 juillet 2018)."
+      },
+      "champ": {
+        "activite": "Transport sanitaire (personnels ambulanciers)"
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-22",
+      "source": [
+        {
+          "texte": "KALITEXT000033415253",
+          "titre_texte": "Accord du 16 juin 2016 relatif à la durée et à l'organisation du travail dans les activités du transport sanitaire",
+          "article": "KALIARTI000033415276",
+          "num": "9"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "plage",
+            "libelle": "Travail de nuit",
+            "valeur": "De 22 h à 5 h (ou 7 heures consécutives entre 21 h et 7 h, incluant 24 h - 5 h, par accord d'entreprise)"
+          },
+          {
+            "type": "travailleur_nuit",
+            "libelle": "Travailleur de nuit",
+            "valeur": "3 heures au moins 2 fois par semaine, ou 270 heures d'amplitude de nuit dans l'année"
+          },
+          {
+            "type": "contrepartie_repos",
+            "libelle": "Repos : affectation exclusive de nuit",
+            "taux": 15,
+            "valeur": "15 % des heures d'amplitude entre 22 h et 5 h",
+            "condition": "Contrat ou avenant prévoyant l'affectation exclusive à des services de nuit"
+          },
+          {
+            "type": "contrepartie_repos",
+            "libelle": "Repos : autres ambulanciers",
+            "taux": 10,
+            "valeur": "10 % des heures d'amplitude entre 22 h et 5 h"
+          },
+          {
+            "type": "autre",
+            "libelle": "Conversion en argent",
+            "valeur": "Sur demande du salarié, une partie du repos peut être payée, le repos restant ne pouvant descendre sous 5 %"
+          }
+        ]
+      },
+      "notes": [
+        "Information mensuelle des heures de nuit effectuées, pour permettre au salarié de demander ses majorations et repos."
+      ]
     }
   ],
   "notes": [
