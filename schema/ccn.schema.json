@@ -1270,10 +1270,7 @@
     },
     "p_deplacements": {
       "type": "object",
-      "description": "Indemnités de petits déplacements (frais de repas, de transport et de trajet) par zone, souvent fixées par accord régional ou départemental.",
-      "required": [
-        "zones"
-      ],
+      "description": "Frais de déplacement : indemnités de petits déplacements par zone (BTP, souvent par accord régional) ou indemnités forfaitaires de repas, casse-croûte, découcher (transport).",
       "additionalProperties": false,
       "properties": {
         "mesure": {
@@ -1316,8 +1313,68 @@
               }
             }
           }
+        },
+        "frais": {
+          "type": "array",
+          "description": "Indemnités forfaitaires de déplacement (montant fixe par événement).",
+          "items": {
+            "type": "object",
+            "required": [
+              "type",
+              "libelle",
+              "montant"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "type": {
+                "enum": [
+                  "repas",
+                  "repas_unique",
+                  "repas_nuit",
+                  "casse_croute",
+                  "indemnite_speciale",
+                  "grand_deplacement",
+                  "chambre",
+                  "petit_dejeuner",
+                  "repos_journalier",
+                  "autre"
+                ]
+              },
+              "libelle": {
+                "type": "string"
+              },
+              "montant": {
+                "type": "number",
+                "description": "En euros, par repas, nuit ou déplacement."
+              },
+              "condition": {
+                "type": "string",
+                "description": "Cas d'attribution, en clair."
+              },
+              "article": {
+                "type": "string",
+                "description": "Article du protocole qui fixe l'indemnité."
+              }
+            }
+          }
+        },
+        "majoration_etranger": {
+          "type": "number",
+          "description": "Majoration des indemnités pour un déplacement à l'étranger, en %."
         }
-      }
+      },
+      "anyOf": [
+        {
+          "required": [
+            "zones"
+          ]
+        },
+        {
+          "required": [
+            "frais"
+          ]
+        }
+      ]
     },
     "p_conges": {
       "type": "object",

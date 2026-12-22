@@ -4674,6 +4674,251 @@
         "Salaire supérieur au plafond mensuel de la sécurité sociale : salaire habituel maintenu pendant toute la durée légale du congé.",
         "Moins de 22 ans à l'accouchement (moins de 25 ans pour les cadres) : 2 jours de plus par enfant à charge, 46 jours au plus."
       ]
+    },
+    {
+      "id": "deplacements.trm.2026",
+      "theme": "deplacements",
+      "effet": {
+        "debut": "2026-01-01",
+        "condition": "Taux au 1er janvier 2026 (avenant n° 81, étendu par arrêté du 3 février 2026, JO du 7 février 2026)."
+      },
+      "champ": {
+        "categories": [
+          "ouvrier"
+        ],
+        "activite": "Transport de marchandises, activités auxiliaires, déménagement, fonds et valeurs, prestations logistiques"
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-22",
+      "source": [
+        {
+          "texte": "KALITEXT000053715762",
+          "titre_texte": "Avenant n° 81 du 2 décembre 2025 relatif aux frais de déplacement des ouvriers au 1er janvier 2026 (annexe I)",
+          "article": "KALIARTI000053715771",
+          "num": "annexe"
+        },
+        {
+          "texte": "KALITEXT000005678899",
+          "titre_texte": "Protocole du 30 avril 1974 relatif aux ouvriers frais de déplacement (annexe I)",
+          "article": "KALIARTI000005849463",
+          "num": "3"
+        },
+        {
+          "texte": "KALITEXT000005678899",
+          "titre_texte": "Protocole du 30 avril 1974 relatif aux ouvriers frais de déplacement (annexe I)",
+          "article": "KALIARTI000005849465",
+          "num": "5"
+        },
+        {
+          "texte": "KALITEXT000005678899",
+          "titre_texte": "Protocole du 30 avril 1974 relatif aux ouvriers frais de déplacement (annexe I)",
+          "article": "KALIARTI000005849468",
+          "num": "6"
+        },
+        {
+          "texte": "KALITEXT000005678899",
+          "titre_texte": "Protocole du 30 avril 1974 relatif aux ouvriers frais de déplacement (annexe I)",
+          "article": "KALIARTI000005849469",
+          "num": "7"
+        },
+        {
+          "texte": "KALITEXT000005678899",
+          "titre_texte": "Protocole du 30 avril 1974 relatif aux ouvriers frais de déplacement (annexe I)",
+          "article": "KALIARTI000005849474",
+          "num": "12"
+        },
+        {
+          "texte": "KALITEXT000005678899",
+          "titre_texte": "Protocole du 30 avril 1974 relatif aux ouvriers frais de déplacement (annexe I)",
+          "article": "KALIARTI000005849475",
+          "num": "13"
+        }
+      ],
+      "parametres": {
+        "majoration_etranger": 18,
+        "frais": [
+          {
+            "type": "repas",
+            "libelle": "Indemnité de repas",
+            "montant": 16.36,
+            "article": "3",
+            "condition": "Repas pris hors du lieu de travail : amplitude couvrant entièrement 11 h 45 - 14 h 15 ou 18 h 45 - 21 h 15"
+          },
+          {
+            "type": "repas_unique",
+            "libelle": "Indemnité de repas unique",
+            "montant": 10.07,
+            "article": "4",
+            "condition": "Déplacements dans la zone de camionnage autour de Paris"
+          },
+          {
+            "type": "repas_nuit",
+            "libelle": "Indemnité de repas unique « nuit »",
+            "montant": 9.81,
+            "article": "12",
+            "condition": "Service d'au moins 4 h de travail effectif entre 22 h et 7 h, sans autre indemnité"
+          },
+          {
+            "type": "casse_croute",
+            "libelle": "Indemnité de casse-croûte",
+            "montant": 8.87,
+            "article": "5",
+            "condition": "Prise de service avant 5 h en déplacement ; non cumulable avec le grand déplacement ni le service de nuit"
+          },
+          {
+            "type": "indemnite_speciale",
+            "libelle": "Indemnité spéciale (repas sur le lieu de travail)",
+            "montant": 4.42,
+            "article": "7",
+            "condition": "Amplitude couvrant 11 h - 14 h 30 ou 18 h 30 - 22 h, sans coupure d'au moins 1 h dans ces plages"
+          },
+          {
+            "type": "grand_deplacement",
+            "libelle": "Grand déplacement : 1 repas + 1 découcher",
+            "montant": 52.31,
+            "article": "6",
+            "condition": "Impossible de regagner le domicile pour le repos journalier"
+          },
+          {
+            "type": "grand_deplacement",
+            "libelle": "Grand déplacement : 2 repas + 1 découcher",
+            "montant": 68.67,
+            "article": "6",
+            "condition": "Impossible de regagner le domicile pour le repos journalier"
+          }
+        ]
+      },
+      "notes": [
+        "Déplacement à l'étranger : indemnités majorées de 18 %, à défaut d'accord d'entreprise ou de clause du contrat (art. 13).",
+        "Indemnités dues quand les frais ne sont pas remboursés intégralement sur justificatifs ; réduites ou supprimées si l'employeur prend en charge le logement ou la nourriture (la couchette du véhicule n'est pas un logement), art. 14.",
+        "Péages imposés : remboursés sur justificatifs (art. 14 ter).",
+        "Techniciens, agents de maîtrise et cadres : protocoles propres à leurs annexes, non repris ici."
+      ]
+    },
+    {
+      "id": "deplacements.trv.2026",
+      "theme": "deplacements",
+      "effet": {
+        "debut": "2026-03-01",
+        "condition": "Taux au 1er mars 2026 (avenant n° 82, étendu par arrêté du 6 mai 2026, JO du 16 mai 2026)."
+      },
+      "champ": {
+        "activite": "Transport routier de voyageurs et transport sanitaire"
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-22",
+      "source": [
+        {
+          "texte": "KALITEXT000054261883",
+          "titre_texte": "Avenant n° 82 du 11 février 2026 relatif aux frais de déplacement des ouvriers au 1er mars 2026 (annexe I)",
+          "article": "KALIARTI000054261892",
+          "num": "annexe"
+        },
+        {
+          "texte": "KALITEXT000048051698",
+          "titre_texte": "Accord du 19 juin 2023 relatif aux frais de déplacement des ouvriers des entreprises de transport routier de voyageurs",
+          "article": "KALIARTI000048051702",
+          "num": "1er"
+        },
+        {
+          "texte": "KALITEXT000005678899",
+          "titre_texte": "Protocole du 30 avril 1974 relatif aux ouvriers frais de déplacement (annexe I)",
+          "article": "KALIARTI000005849470",
+          "num": "8"
+        },
+        {
+          "texte": "KALITEXT000005678899",
+          "titre_texte": "Protocole du 30 avril 1974 relatif aux ouvriers frais de déplacement (annexe I)",
+          "article": "KALIARTI000005849471",
+          "num": "9"
+        },
+        {
+          "texte": "KALITEXT000005678899",
+          "titre_texte": "Protocole du 30 avril 1974 relatif aux ouvriers frais de déplacement (annexe I)",
+          "article": "KALIARTI000005849472",
+          "num": "10"
+        },
+        {
+          "texte": "KALITEXT000005678899",
+          "titre_texte": "Protocole du 30 avril 1974 relatif aux ouvriers frais de déplacement (annexe I)",
+          "article": "KALIARTI000005849473",
+          "num": "11"
+        },
+        {
+          "texte": "KALITEXT000005678899",
+          "titre_texte": "Protocole du 30 avril 1974 relatif aux ouvriers frais de déplacement (annexe I)",
+          "article": "KALIARTI000005849474",
+          "num": "12"
+        },
+        {
+          "texte": "KALITEXT000005678899",
+          "titre_texte": "Protocole du 30 avril 1974 relatif aux ouvriers frais de déplacement (annexe I)",
+          "article": "KALIARTI000005849475",
+          "num": "13"
+        }
+      ],
+      "parametres": {
+        "majoration_etranger": 18,
+        "frais": [
+          {
+            "type": "repas_unique",
+            "libelle": "Indemnité de repas unique",
+            "montant": 9.69,
+            "article": "8.1",
+            "condition": "Repas pris hors du lieu de travail en déplacement ; amplitude couvrant 11 h - 14 h 30 ou 18 h 30 - 22 h, sans coupure d'au moins 1 h au lieu de travail"
+          },
+          {
+            "type": "repas",
+            "libelle": "Indemnité de repas",
+            "montant": 15.7,
+            "article": "8.1, 9, 11",
+            "condition": "Déplacement annoncé après midi la veille, fin de service après 21 h 30, ou deux repas hors du lieu de travail (fin après 22 h : 2 indemnités)"
+          },
+          {
+            "type": "indemnite_speciale",
+            "libelle": "Indemnité spéciale",
+            "montant": 4.38,
+            "article": "8.2, 11 bis",
+            "condition": "Coupure d'au moins 1 h au lieu de travail dont 30 min dans les plages de repas ; ambulanciers d'astreinte dans les locaux"
+          },
+          {
+            "type": "casse_croute",
+            "libelle": "Indemnité de casse-croûte",
+            "montant": 7.76,
+            "article": "12",
+            "condition": "Service d'au moins 4 h de travail effectif entre 22 h et 7 h, sans autre indemnité"
+          },
+          {
+            "type": "chambre",
+            "libelle": "Chambre et petit déjeuner",
+            "montant": 33.36,
+            "article": "10",
+            "condition": "Nuit passée hors du domicile, plus une indemnité de repas par repas"
+          },
+          {
+            "type": "petit_dejeuner",
+            "libelle": "Petit déjeuner pris seul",
+            "montant": 4.38,
+            "article": "10",
+            "condition": "Petit déjeuner pris indépendamment de la chambre"
+          },
+          {
+            "type": "repos_journalier",
+            "libelle": "Repos journalier, conducteurs grand tourisme (chambre et casse-croûte)",
+            "montant": 36.74,
+            "article": "11",
+            "condition": "Nuit hors du domicile, plus une indemnité de repas par repas"
+          }
+        ]
+      },
+      "notes": [
+        "Déplacement à l'étranger : indemnités majorées de 18 %, à défaut d'accord d'entreprise ou de clause du contrat (art. 13).",
+        "Transport de voyageurs : le protocole s'applique à tout le personnel en déplacement (accord du 19 juin 2023, art. 1er), sans cumul avec une autre indemnité de même objet (titres-restaurant, frais réels, restauration collective).",
+        "Transport sanitaire : ouvriers (protocole de l'annexe I).",
+        "Indemnités dues quand les frais ne sont pas remboursés intégralement sur justificatifs ; réduites ou supprimées si l'employeur prend en charge le logement ou la nourriture (la couchette du véhicule n'est pas un logement), art. 14.",
+        "Péages imposés : remboursés sur justificatifs (art. 14 ter).",
+        "Techniciens, agents de maîtrise et cadres : protocoles propres à leurs annexes, non repris ici."
+      ]
     }
   ],
   "notes": [
@@ -4683,7 +4928,6 @@
     "Quand la convention ne prévoit rien (ancienneté insuffisante pour le maintien de salaire, heures supplémentaires TRM…), le légal s'applique : c'est indiqué dans la note de la règle concernée."
   ],
   "sans_disposition": {
-    "primes": "Pas de 13e mois ni de prime de vacances conventionnelle : rien au-delà du légal (indemnités de déplacement des ouvriers : protocole frais de déplacement, non modélisé).",
     "conges": "Pas de congé supplémentaire conventionnel : 30 jours ouvrables légaux, dont 24 jours sur demande entre le 1er juin (1er mai pour les employés et TAM) et le 31 octobre.",
     "anciennete_absences": "Code du travail : Texte de base et annexes I à IV (ouvriers, employés, TAM, cadres) : pas de règle sur les absences pour l'indemnité (relu le 28/11/2026). (Relu sur Légifrance le 24/11/2026.)"
   }
