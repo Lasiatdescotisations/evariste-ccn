@@ -2534,6 +2534,37 @@
           }
         ]
       }
+    },
+    {
+      "id": "primes.controle",
+      "theme": "primes",
+      "effet": {
+        "debut": "2003-06-11",
+        "debut_estime": true,
+        "condition": "Accord du 30 septembre 2002, étendu par arrêté du 11 juin 2003 (date de publication au JO non relevée)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-22",
+      "source": [
+        {
+          "texte": "KALITEXT000005673659",
+          "titre_texte": "Accord du 30 septembre 2002 relatif au travail de nuit",
+          "article": "KALIARTI000005836646",
+          "num": "3"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "assiette": "Minimum garanti",
+            "libelle": "Indemnité de casse-croûte : 1,5 fois le minimum garanti",
+            "periodicite": "par_jour",
+            "taux": 150,
+            "type": "panier",
+            "versement": "Au moins 4 heures de travail entre 21 h et 6 h"
+          }
+        ]
+      }
     }
   ],
   "sans_disposition": {

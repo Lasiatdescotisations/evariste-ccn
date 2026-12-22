@@ -1478,10 +1478,39 @@
       "notes": [
         "Les minimums légaux plus favorables s'appliquent (art. L3142-4), notamment 12 ou 14 jours pour le décès d'un enfant."
       ]
+    },
+    {
+      "id": "primes.controle",
+      "theme": "primes",
+      "effet": {
+        "debut": "2020-12-01",
+        "condition": "Article 11 de la convention dans sa version en vigueur depuis le 01/12/2020."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-22",
+      "source": [
+        {
+          "texte": "KALITEXT000027036235",
+          "titre_texte": "Convention collective nationale de l'esthétique-cosmétique et de l'enseignement technique et professionnel lié aux métiers de l'esthétique et de la parfumerie du 24 juin 2011",
+          "article": "KALIARTI000042588677",
+          "num": "11"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "assiette": "Salaire minimum conventionnel de la catégorie, par heure de formation",
+            "libelle": "Prime de tutorat : 5 % du minimum conventionnel de la catégorie par heure de formation",
+            "periodicite": "ponctuelle",
+            "taux": 5,
+            "type": "autre",
+            "versement": "En une fois le mois suivant la fin du tutorat ; au plus 10 % du salaire mensuel conventionnel pour les tutorats de plus de 100 h"
+          }
+        ]
+      }
     }
   ],
   "sans_disposition": {
-    "primes": "Pas de 13e mois ni de prime de vacances conventionnelle relevés.",
     "deplacements": "Pas d'indemnité de déplacement conventionnelle relevée : barèmes URSSAF (onglet « Code du travail »).",
     "anciennete_absences": "Code du travail : Ancienneté = occupation continue, sans règle sur les absences. (Relu sur Légifrance le 27/11/2026.)",
     "nuit": "Pas de disposition conventionnelle sur le travail de nuit relevée : régime légal (L3122-1 et suivants)."

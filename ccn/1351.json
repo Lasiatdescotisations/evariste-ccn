@@ -2318,9 +2318,36 @@
           }
         ]
       }
+    },
+    {
+      "id": "primes.controle",
+      "theme": "primes",
+      "effet": {
+        "debut": "2026-06-06",
+        "condition": "Avenant n° 2 du 3 septembre 2025, étendu (JO du 05/06/2026) : applicable à toute la branche depuis le 06/06/2026 ; montant fixé depuis le 1er janvier 2025."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-22",
+      "source": [
+        {
+          "texte": "KALITEXT000053576553",
+          "titre_texte": "Avenant n° 2 du 3 septembre 2025 à l'accord du 1er avril 2021 relatif à la durée minimale d'une période de travail",
+          "article": "KALIARTI000053576562",
+          "num": "3"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "libelle": "Indemnité de panier : 4,36 € au moins par vacation d'au moins 6 h de travail effectif",
+            "montant": 4.36,
+            "periodicite": "par_jour",
+            "type": "panier",
+            "versement": "Une seule indemnité pour une vacation de 12 h ; revalorisée comme la grille des salaires ; agents d'exploitation (annexe IV)"
+          }
+        ]
+      }
     }
   ],
-  "sans_disposition": {
-    "primes": "Pas de 13e mois conventionnel ; compléments salariaux de poste selon les compétences (art. 9.02), non chiffrés."
-  }
+  "sans_disposition": {}
 }

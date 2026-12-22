@@ -1147,9 +1147,45 @@
       "notes": [
         "Reprise automatique de l'outil de calcul d'indemnités V4.10 (moteur contrôlé contre le simulateur du Code du travail numérique). Barème en mois de salaire de référence, calculé pour un salarié de 45 ans (et 58 ans si l'âge change le montant)."
       ]
+    },
+    {
+      "id": "primes.controle",
+      "theme": "primes",
+      "effet": {
+        "debut": "1992-05-27",
+        "condition": "Article 34 de la convention dans sa version en vigueur depuis le 27/05/1992."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-22",
+      "source": [
+        {
+          "texte": "KALITEXT000005654646",
+          "titre_texte": "Convention collective nationale des sociétés d'assurances du 27 mai 1992",
+          "article": "KALIARTI000005792022",
+          "num": "34"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "assiette": "Mensualité",
+            "libelle": "13e mois : une mensualité, dans la structure de référence annuelle",
+            "periodicite": "annuelle",
+            "taux": 100,
+            "type": "treizieme_mois",
+            "versement": "Structure de référence modifiable par accord d'entreprise ; non obligatoire pour les entreprises dont la structure différait en 1992"
+          },
+          {
+            "assiette": "Mensualité",
+            "libelle": "Prime de vacances : 50 % d'une mensualité, dans la structure de référence annuelle",
+            "periodicite": "annuelle",
+            "taux": 50,
+            "type": "vacances",
+            "versement": "Mêmes réserves que le 13e mois"
+          }
+        ]
+      }
     }
   ],
-  "sans_disposition": {
-    "primes": "Pas de 13e mois conventionnel ; structure de rémunération libre, comparée en annuel à la RMA."
-  }
+  "sans_disposition": {}
 }

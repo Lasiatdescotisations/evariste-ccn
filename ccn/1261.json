@@ -1336,10 +1336,38 @@
           }
         ]
       }
+    },
+    {
+      "id": "primes.controle",
+      "theme": "primes",
+      "effet": {
+        "debut": "2021-08-01",
+        "condition": "Article 3.4 de la convention dans sa version en vigueur depuis le 01/08/2021."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-22",
+      "source": [
+        {
+          "texte": "KALITEXT000005677408",
+          "titre_texte": "Convention collective nationale des acteurs du lien social et familial : centres sociaux et socioculturels, associations d'accueil de jeunes enfants, associations de développement social local  du 4 juin 1983.  Etendue par arrêté du 22 janvier 1987 JORF 12 février 1987. (1)",
+          "article": "KALIARTI000043886615",
+          "num": "3.4"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "libelle": "Prime de tutorat : 50 € brut par mois",
+            "montant": 50,
+            "periodicite": "mensuelle",
+            "type": "autre",
+            "versement": "Pendant la durée du contrat en alternance (tuteur ou maître d'apprentissage)"
+          }
+        ]
+      }
     }
   ],
   "sans_disposition": {
-    "primes": "Pas de 13e mois ni de prime conventionnelle (valorisation par points).",
     "nuit": "Pas de clause sur le travail de nuit : code du travail."
   }
 }

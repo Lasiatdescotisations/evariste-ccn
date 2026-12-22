@@ -1522,9 +1522,36 @@
       "notes": [
         "Le barème légal s'applique s'il est plus favorable (art. D6222-26 pour l'apprentissage, D6325-15 et D6325-18 pour le contrat de professionnalisation)."
       ]
+    },
+    {
+      "id": "primes.controle",
+      "theme": "primes",
+      "effet": {
+        "debut": "2016-06-12",
+        "condition": "Accord du 8 décembre 2015, étendu (JO du 11/06/2016) : applicable à toute la branche depuis le 12/06/2016."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-22",
+      "source": [
+        {
+          "texte": "KALITEXT000032241740",
+          "titre_texte": "Accord du 8 décembre 2015 relatif à la mise en œuvre de la formation professionnelle tout au long de la vie dans la branche sanitaire et médico-sociale à statut commercial",
+          "article": "KALIARTI000032241817",
+          "num": "3.5"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "libelle": "Prime de tutorat : 90 € brut par mois pendant les 6 premiers mois",
+            "montant": 90,
+            "periodicite": "mensuelle",
+            "type": "autre",
+            "versement": "Forfaitaire quel que soit le nombre de tutorés ; ne s'applique pas au secteur de l'annexe médico-sociale du 10 décembre 2002"
+          }
+        ]
+      }
     }
   ],
-  "sans_disposition": {
-    "primes": "Pas de 13e mois conventionnel ; ECR activités (primes sectorielles) dans l'avenant n° 33, non modélisées."
-  }
+  "sans_disposition": {}
 }

@@ -876,6 +876,35 @@
       "notes": [
         "Taux contractuels : 2,80 % T1 et 4,71 % T2 ; taux d'appel valables jusqu'au 31 décembre 2026."
       ]
+    },
+    {
+      "id": "primes.controle",
+      "theme": "primes",
+      "effet": {
+        "debut": "2021-04-16",
+        "condition": "Article non numéroté de la convention dans sa version en vigueur depuis le 16/04/2021."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-22",
+      "source": [
+        {
+          "texte": "KALITEXT000005639853",
+          "titre_texte": "Convention collective nationale de la mutualité du 31 janvier 2000",
+          "article": "KALIARTI000044109528",
+          "num": "non numéroté"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "assiette": "Valeur du point",
+            "libelle": "Prime de tutorat : 12 points par mois et par tutoré (contrat de professionnalisation, Pro-A), 18 points par mois et par apprenti",
+            "periodicite": "mensuelle",
+            "type": "autre",
+            "versement": "Périodicité fixée avec l'entreprise (mensuelle, semestrielle ou annuelle)"
+          }
+        ]
+      }
     }
   ],
   "sans_disposition": {

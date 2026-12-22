@@ -1548,10 +1548,43 @@
       "notes": [
         "Le barème légal s'applique s'il est plus favorable (art. D6222-26 pour l'apprentissage, D6325-15 et D6325-18 pour le contrat de professionnalisation)."
       ]
+    },
+    {
+      "id": "primes.controle",
+      "theme": "primes",
+      "effet": {
+        "debut": "2006-06-01",
+        "condition": "Accord du 23 mai 2006, non étendu : en vigueur depuis le 1er juin 2006 pour les entreprises adhérentes."
+      },
+      "champ": {
+        "adherents": [
+          "organisation signataire"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-22",
+      "source": [
+        {
+          "texte": "KALITEXT000005676279",
+          "titre_texte": "Accord du 23 mai 2006 relatif à la formation professionnelle tout au long de la vie",
+          "article": "KALIARTI000005842852",
+          "num": "non numéroté"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "assiette": "10 points du coefficient 290",
+            "libelle": "Prime de tutorat : 10 points du salaire conventionnel du coefficient 290 par mois",
+            "periodicite": "mensuelle",
+            "type": "autre",
+            "versement": "Pendant la durée du tutorat"
+          }
+        ]
+      }
     }
   ],
   "sans_disposition": {
-    "primes": "Pas de 13e mois ni de prime conventionnelle (hors prime d'ancienneté).",
     "conges": "Régime légal (art. 19), pas de jours supplémentaires.",
     "avantages": "Pas de disposition sur les repas, la tenue ou le logement."
   }

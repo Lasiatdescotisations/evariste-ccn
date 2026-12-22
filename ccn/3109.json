@@ -2268,6 +2268,37 @@
           }
         ]
       }
+    },
+    {
+      "id": "primes.controle.pates",
+      "theme": "primes",
+      "effet": {
+        "debut": "2026-05-31",
+        "condition": "Accord du 5 mars 2026, étendu (JO du 29/05/2026) : montant fixé au 31 mai 2026."
+      },
+      "champ": {
+        "activite": "Pâtes alimentaires sèches et couscous non préparé (ex-IDCC 1987)"
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-22",
+      "source": [
+        {
+          "texte": "KALITEXT000054337523",
+          "titre_texte": "Accord du 5 mars 2026 relatif aux salaires minima horaires, aux primes d'ancienneté, de vacances et autres indemnités",
+          "article": "KALIARTI000054337528",
+          "num": "3"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "libelle": "Prime de vacances : 600 €",
+            "montant": 600,
+            "periodicite": "annuelle",
+            "type": "vacances"
+          }
+        ]
+      }
     }
   ],
   "sans_disposition": {}
