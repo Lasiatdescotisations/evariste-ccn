@@ -4072,6 +4072,608 @@
       "notes": [
         "Même accord, art. 2 : en cas d'hospitalisation du salarié, le délai de franchise du complément maladie est ramené à 3 jours (non encore repris dans le thème Maladie)."
       ]
+    },
+    {
+      "id": "maladie.ouv_emp.hosp.2024",
+      "theme": "maladie",
+      "effet": {
+        "debut": "2024-11-01",
+        "condition": "Version étendue par arrêté du 24 septembre 2024 (JO du 31 octobre 2024)."
+      },
+      "champ": {
+        "categories": [
+          "ouvrier",
+          "employe"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-22",
+      "source": [
+        {
+          "texte": "KALITEXT000005678895",
+          "titre_texte": "Accord du 16 juin 1961 relatif aux ouvriers (annexe I)",
+          "article": "KALIARTI000005849391",
+          "num": "10 ter",
+          "extension": "2024-10-31"
+        },
+        {
+          "texte": "KALITEXT000005678903",
+          "titre_texte": "Accord du 27 février 1951 relatif aux employés (annexe II)",
+          "article": "KALIARTI000005849518",
+          "num": "17 bis",
+          "extension": "2024-10-31"
+        }
+      ],
+      "parametres": {
+        "origine": "non_professionnelle",
+        "carence_jours": 5,
+        "anciennete_min_mois": 36,
+        "deduction_ij": "brutes",
+        "paliers": [
+          {
+            "anciennete_min_annees": 3,
+            "periodes": [
+              {
+                "jours": 35,
+                "taux": 100
+              },
+              {
+                "jours": 60,
+                "taux": 75
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 5,
+            "periodes": [
+              {
+                "jours": 65,
+                "taux": 100
+              },
+              {
+                "jours": 90,
+                "taux": 75
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 10,
+            "periodes": [
+              {
+                "jours": 95,
+                "taux": 100
+              },
+              {
+                "jours": 120,
+                "taux": 75
+              }
+            ]
+          }
+        ],
+        "assiette": "non_precise",
+        "plafond_net": true,
+        "salaire_reference": "rémunération qui aurait été perçue en continuant à travailler, part variable comprise (hors remboursements de frais)",
+        "decompte": "période quelconque de 12 mois consécutifs",
+        "periode_reference_mois": 12,
+        "citations": [
+          {
+            "sujet": "reference",
+            "extrait": "Les pourcentages d'indemnisation s'appliquent sur la base de la rémunération qui aurait été perçue si ce personnel avait continué à travailler.",
+            "num": "10 ter (2 a)",
+            "article": "KALIARTI000005849391"
+          },
+          {
+            "sujet": "plafond",
+            "extrait": "un montant supérieur à la rémunération nette qu'il aurait effectivement perçue s'il avait continué à travailler",
+            "num": "10 ter (3)",
+            "article": "KALIARTI000005849391"
+          },
+          {
+            "sujet": "decompte",
+            "extrait": "la durée totale d'indemnisation au cours d'une période quelconque de 12 mois consécutifs ne peut excéder les durées fixées",
+            "num": "10 ter (2 d)",
+            "article": "KALIARTI000005849391"
+          }
+        ],
+        "cas": "hospitalisation"
+      },
+      "notes": [
+        "Hospitalisation pendant l'arrêt, quelle qu'en soit la durée : la 2e période (75 %) est prolongée de 30 jours.",
+        "Avant 3 ans d'ancienneté (maladie) ou 1 an (accident du travail) : pas de disposition conventionnelle, application du maintien légal (L1226-1, 1 an d'ancienneté, carence 7 jours).",
+        "Le texte ne dit pas brut ou net ; il plafonne au net. CCN muette sur brut/net : le maintien légal (C. trav., D1226-1) vise la rémunération brute que le salarié aurait perçue s'il avait continué à travailler.",
+        "Franchise de 5 jours ; 3 jours dans le transport routier de marchandises (règle suivante)."
+      ]
+    },
+    {
+      "id": "maladie.ouv_emp.hosp.trm.2024",
+      "theme": "maladie",
+      "effet": {
+        "debut": "2024-11-01",
+        "condition": "Version étendue par arrêté du 24 septembre 2024 (JO du 31 octobre 2024)."
+      },
+      "champ": {
+        "categories": [
+          "ouvrier",
+          "employe"
+        ],
+        "activite": "Transport routier de marchandises et activités auxiliaires"
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-22",
+      "source": [
+        {
+          "texte": "KALITEXT000005678895",
+          "titre_texte": "Accord du 16 juin 1961 relatif aux ouvriers (annexe I)",
+          "article": "KALIARTI000005849391",
+          "num": "10 ter",
+          "extension": "2024-10-31"
+        },
+        {
+          "texte": "KALITEXT000005678903",
+          "titre_texte": "Accord du 27 février 1951 relatif aux employés (annexe II)",
+          "article": "KALIARTI000005849518",
+          "num": "17 bis",
+          "extension": "2024-10-31"
+        },
+        {
+          "texte": "KALITEXT000045953105",
+          "titre_texte": "Accord du 3 février 2022 relatif aux diverses dispositions conventionnelles pour les entreprises du transport routier de marchandises et des activités auxiliaires",
+          "article": "KALIARTI000045953113",
+          "num": "2"
+        }
+      ],
+      "parametres": {
+        "origine": "non_professionnelle",
+        "carence_jours": 3,
+        "anciennete_min_mois": 36,
+        "deduction_ij": "brutes",
+        "paliers": [
+          {
+            "anciennete_min_annees": 3,
+            "periodes": [
+              {
+                "jours": 35,
+                "taux": 100
+              },
+              {
+                "jours": 60,
+                "taux": 75
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 5,
+            "periodes": [
+              {
+                "jours": 65,
+                "taux": 100
+              },
+              {
+                "jours": 90,
+                "taux": 75
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 10,
+            "periodes": [
+              {
+                "jours": 95,
+                "taux": 100
+              },
+              {
+                "jours": 120,
+                "taux": 75
+              }
+            ]
+          }
+        ],
+        "assiette": "non_precise",
+        "plafond_net": true,
+        "salaire_reference": "rémunération qui aurait été perçue en continuant à travailler, part variable comprise (hors remboursements de frais)",
+        "decompte": "période quelconque de 12 mois consécutifs",
+        "periode_reference_mois": 12,
+        "citations": [
+          {
+            "sujet": "reference",
+            "extrait": "Les pourcentages d'indemnisation s'appliquent sur la base de la rémunération qui aurait été perçue si ce personnel avait continué à travailler.",
+            "num": "10 ter (2 a)",
+            "article": "KALIARTI000005849391"
+          },
+          {
+            "sujet": "plafond",
+            "extrait": "un montant supérieur à la rémunération nette qu'il aurait effectivement perçue s'il avait continué à travailler",
+            "num": "10 ter (3)",
+            "article": "KALIARTI000005849391"
+          },
+          {
+            "sujet": "decompte",
+            "extrait": "la durée totale d'indemnisation au cours d'une période quelconque de 12 mois consécutifs ne peut excéder les durées fixées",
+            "num": "10 ter (2 d)",
+            "article": "KALIARTI000005849391"
+          }
+        ],
+        "cas": "hospitalisation"
+      },
+      "notes": [
+        "Hospitalisation pendant l'arrêt, quelle qu'en soit la durée : la 2e période (75 %) est prolongée de 30 jours.",
+        "Avant 3 ans d'ancienneté (maladie) ou 1 an (accident du travail) : pas de disposition conventionnelle, application du maintien légal (L1226-1, 1 an d'ancienneté, carence 7 jours).",
+        "Le texte ne dit pas brut ou net ; il plafonne au net. CCN muette sur brut/net : le maintien légal (C. trav., D1226-1) vise la rémunération brute que le salarié aurait perçue s'il avait continué à travailler.",
+        "Franchise ramenée à 3 jours en cas d'hospitalisation : accord du 3 février 2022, art. 2 (étendu, JO du 1er novembre 2022)."
+      ]
+    },
+    {
+      "id": "maladie.tam15.hosp.2024",
+      "theme": "maladie",
+      "effet": {
+        "debut": "2024-11-01",
+        "condition": "Version étendue par arrêté du 24 septembre 2024 (JO du 31 octobre 2024)."
+      },
+      "champ": {
+        "niveaux": [
+          "t-150",
+          "t-157_5",
+          "t-165",
+          "t-175",
+          "t-185"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-22",
+      "source": [
+        {
+          "texte": "KALITEXT000005678889",
+          "titre_texte": "Accord du 30 mars 1951 relatif aux techniciens et agents de maîtrise (annexe III)",
+          "article": "KALIARTI000005849272",
+          "num": "21 bis",
+          "extension": "2024-10-31"
+        }
+      ],
+      "parametres": {
+        "origine": "non_professionnelle",
+        "carence_jours": 0,
+        "anciennete_min_mois": 36,
+        "periode_reference_mois": 12,
+        "deduction_ij": "brutes",
+        "paliers": [
+          {
+            "anciennete_min_annees": 3,
+            "periodes": [
+              {
+                "jours": 30,
+                "taux": 100
+              },
+              {
+                "jours": 60,
+                "taux": 75
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 5,
+            "periodes": [
+              {
+                "jours": 60,
+                "taux": 100
+              },
+              {
+                "jours": 90,
+                "taux": 75
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 10,
+            "periodes": [
+              {
+                "jours": 90,
+                "taux": 100
+              },
+              {
+                "jours": 120,
+                "taux": 75
+              }
+            ]
+          }
+        ],
+        "assiette": "non_precise",
+        "plafond_net": true,
+        "salaire_reference": "rémunération qui aurait été perçue en continuant à travailler, part variable comprise (hors remboursements de frais)",
+        "decompte": "période quelconque de 12 mois consécutifs",
+        "citations": [
+          {
+            "sujet": "reference",
+            "extrait": "Les pourcentages d'indemnisation s'appliquent sur la base de la rémunération qui aurait été perçue si ce personnel avait continué à travailler.",
+            "num": "21 bis (2 a)",
+            "article": "KALIARTI000005849272"
+          },
+          {
+            "sujet": "plafond",
+            "extrait": "un montant supérieur à la rémunération nette qu'il aurait effectivement perçue s'il avait continué à travailler",
+            "num": "21 bis (3)",
+            "article": "KALIARTI000005849272"
+          },
+          {
+            "sujet": "decompte",
+            "extrait": "la durée totale d'indemnisation au cours d'une période quelconque de 12 mois consécutifs ne peut excéder les durées fixées",
+            "num": "21 bis (2 d)",
+            "article": "KALIARTI000005849272"
+          }
+        ],
+        "cas": "hospitalisation"
+      },
+      "notes": [
+        "Hospitalisation pendant l'arrêt, quelle qu'en soit la durée : la 2e période (75 %) est prolongée de 30 jours.",
+        "Avant le seuil d'ancienneté conventionnel : pas de disposition, application du maintien légal (L1226-1).",
+        "Le texte ne dit pas brut ou net ; il plafonne au net. CCN muette sur brut/net : le maintien légal (C. trav., D1226-1) vise la rémunération brute que le salarié aurait perçue s'il avait continué à travailler."
+      ]
+    },
+    {
+      "id": "maladie.tam68.hosp.2024",
+      "theme": "maladie",
+      "effet": {
+        "debut": "2024-11-01",
+        "condition": "Version étendue par arrêté du 24 septembre 2024 (JO du 31 octobre 2024)."
+      },
+      "champ": {
+        "niveaux": [
+          "t-200",
+          "t-215",
+          "t-225"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-22",
+      "source": [
+        {
+          "texte": "KALITEXT000005678889",
+          "titre_texte": "Accord du 30 mars 1951 relatif aux techniciens et agents de maîtrise (annexe III)",
+          "article": "KALIARTI000005849272",
+          "num": "21 bis",
+          "extension": "2024-10-31"
+        }
+      ],
+      "parametres": {
+        "origine": "non_professionnelle",
+        "carence_jours": 0,
+        "anciennete_min_mois": 36,
+        "periode_reference_mois": 12,
+        "deduction_ij": "brutes",
+        "paliers": [
+          {
+            "anciennete_min_annees": 3,
+            "periodes": [
+              {
+                "jours": 60,
+                "taux": 100
+              },
+              {
+                "jours": 90,
+                "taux": 75
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 5,
+            "periodes": [
+              {
+                "jours": 90,
+                "taux": 100
+              },
+              {
+                "jours": 120,
+                "taux": 75
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 10,
+            "periodes": [
+              {
+                "jours": 120,
+                "taux": 100
+              },
+              {
+                "jours": 150,
+                "taux": 75
+              }
+            ]
+          }
+        ],
+        "assiette": "non_precise",
+        "plafond_net": true,
+        "salaire_reference": "rémunération qui aurait été perçue en continuant à travailler, part variable comprise (hors remboursements de frais)",
+        "decompte": "période quelconque de 12 mois consécutifs",
+        "citations": [
+          {
+            "sujet": "reference",
+            "extrait": "Les pourcentages d'indemnisation s'appliquent sur la base de la rémunération qui aurait été perçue si ce personnel avait continué à travailler.",
+            "num": "21 bis (2 a)",
+            "article": "KALIARTI000005849272"
+          },
+          {
+            "sujet": "plafond",
+            "extrait": "un montant supérieur à la rémunération nette qu'il aurait effectivement perçue s'il avait continué à travailler",
+            "num": "21 bis (3)",
+            "article": "KALIARTI000005849272"
+          },
+          {
+            "sujet": "decompte",
+            "extrait": "la durée totale d'indemnisation au cours d'une période quelconque de 12 mois consécutifs ne peut excéder les durées fixées",
+            "num": "21 bis (2 d)",
+            "article": "KALIARTI000005849272"
+          }
+        ],
+        "cas": "hospitalisation"
+      },
+      "notes": [
+        "Hospitalisation pendant l'arrêt, quelle qu'en soit la durée : la 2e période (75 %) est prolongée de 30 jours.",
+        "Avant le seuil d'ancienneté conventionnel : pas de disposition, application du maintien légal (L1226-1).",
+        "Le texte ne dit pas brut ou net ; il plafonne au net. CCN muette sur brut/net : le maintien légal (C. trav., D1226-1) vise la rémunération brute que le salarié aurait perçue s'il avait continué à travailler."
+      ]
+    },
+    {
+      "id": "maladie.cad.hosp.2024",
+      "theme": "maladie",
+      "effet": {
+        "debut": "2024-11-01",
+        "condition": "Version étendue par arrêté du 24 septembre 2024 (JO du 31 octobre 2024)."
+      },
+      "champ": {
+        "categories": [
+          "cadre"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-22",
+      "source": [
+        {
+          "texte": "KALITEXT000005678909",
+          "titre_texte": "Accord du 30 octobre 1951 relatif aux ingénieurs et cadres (annexe IV)",
+          "article": "KALIARTI000005849580",
+          "num": "21 bis",
+          "extension": "2024-10-31"
+        }
+      ],
+      "parametres": {
+        "origine": "non_professionnelle",
+        "carence_jours": 0,
+        "anciennete_min_mois": 36,
+        "periode_reference_mois": 12,
+        "deduction_ij": "brutes",
+        "paliers": [
+          {
+            "anciennete_min_annees": 3,
+            "periodes": [
+              {
+                "jours": 60,
+                "taux": 100
+              },
+              {
+                "jours": 90,
+                "taux": 75
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 5,
+            "periodes": [
+              {
+                "jours": 90,
+                "taux": 100
+              },
+              {
+                "jours": 120,
+                "taux": 75
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 10,
+            "periodes": [
+              {
+                "jours": 120,
+                "taux": 100
+              },
+              {
+                "jours": 150,
+                "taux": 75
+              }
+            ]
+          }
+        ],
+        "assiette": "non_precise",
+        "plafond_net": true,
+        "salaire_reference": "rémunération qui aurait été perçue en continuant à travailler, part variable comprise (hors remboursements de frais)",
+        "decompte": "période quelconque de 12 mois consécutifs",
+        "citations": [
+          {
+            "sujet": "reference",
+            "extrait": "Les pourcentages d'indemnisation s'appliquent sur la base de la rémunération qui aurait été perçue si ce personnel avait continué à travailler.",
+            "num": "21 bis (2 a)",
+            "article": "KALIARTI000005849580"
+          },
+          {
+            "sujet": "plafond",
+            "extrait": "un montant supérieur à la rémunération nette qu'il aurait effectivement perçue s'il avait continué à travailler",
+            "num": "21 bis (3)",
+            "article": "KALIARTI000005849580"
+          },
+          {
+            "sujet": "decompte",
+            "extrait": "la durée totale d'indemnisation au cours d'une période quelconque de 12 mois consécutifs ne peut excéder les durées fixées",
+            "num": "21 bis (2 d)",
+            "article": "KALIARTI000005849580"
+          }
+        ],
+        "cas": "hospitalisation"
+      },
+      "notes": [
+        "Hospitalisation pendant l'arrêt, quelle qu'en soit la durée : la 2e période (75 %) est prolongée de 30 jours.",
+        "Avant le seuil d'ancienneté conventionnel : pas de disposition, application du maintien légal (L1226-1).",
+        "Le texte ne dit pas brut ou net ; il plafonne au net. CCN muette sur brut/net : le maintien légal (C. trav., D1226-1) vise la rémunération brute que le salarié aurait perçue s'il avait continué à travailler."
+      ]
+    },
+    {
+      "id": "maladie.maternite.2024",
+      "theme": "maladie",
+      "effet": {
+        "debut": "2024-11-01",
+        "condition": "Version issue de l'accord du 2 octobre 2023, étendue par arrêté du 24 septembre 2024 (JO du 31 octobre 2024)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-22",
+      "source": [
+        {
+          "texte": "KALITEXT000005678895",
+          "titre_texte": "Accord du 16 juin 1961 relatif aux ouvriers - annexe I",
+          "article": "KALIARTI000050425314",
+          "num": "9"
+        },
+        {
+          "texte": "KALITEXT000005678903",
+          "titre_texte": "Accord du 27 février 1951 relatif aux employés Annexe II",
+          "article": "KALIARTI000050425312",
+          "num": "18"
+        },
+        {
+          "texte": "KALITEXT000005678889",
+          "titre_texte": "Accord du 30 mars 1951 relatif aux techniciens et agents de maîtrise Annexe III",
+          "article": "KALIARTI000050425310",
+          "num": "22"
+        },
+        {
+          "texte": "KALITEXT000005678909",
+          "titre_texte": "Accord du 30 octobre 1951 relatif aux ingénieurs et cadres - Annexe IV",
+          "article": "KALIARTI000050425316",
+          "num": "22"
+        }
+      ],
+      "parametres": {
+        "cas": "maternite",
+        "carence_jours": 0,
+        "anciennete_min_mois": 12,
+        "deduction_ij": "brutes",
+        "assiette": "non_precise",
+        "base": "salaire habituel, indemnités journalières déduites",
+        "paliers": [
+          {
+            "anciennete_min_annees": 1,
+            "periodes": [
+              {
+                "jours": 36,
+                "taux": 100
+              }
+            ]
+          }
+        ]
+      },
+      "notes": [
+        "1 an de présence continue à la date de l'accouchement (suspensions du contrat assimilées à de la présence).",
+        "36 jours, en principe 18 avant et 18 après l'accouchement.",
+        "Salaire supérieur au plafond mensuel de la sécurité sociale : salaire habituel maintenu pendant toute la durée légale du congé.",
+        "Moins de 22 ans à l'accouchement (moins de 25 ans pour les cadres) : 2 jours de plus par enfant à charge, 46 jours au plus."
+      ]
     }
   ],
   "notes": [

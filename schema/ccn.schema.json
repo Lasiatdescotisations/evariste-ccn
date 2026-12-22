@@ -935,6 +935,13 @@
               }
             }
           }
+        },
+        "cas": {
+          "enum": [
+            "hospitalisation",
+            "maternite"
+          ],
+          "description": "Cas particulier visé par la règle quand la convention prévoit un maintien différent : hospitalisation pendant l'arrêt, congé de maternité. Absent = cas général."
         }
       }
     },
