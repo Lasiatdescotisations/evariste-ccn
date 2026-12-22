@@ -2023,6 +2023,49 @@
       "notes": [
         "Le barème légal s'applique s'il est plus favorable (art. D6222-26 pour l'apprentissage, D6325-15 et D6325-18 pour le contrat de professionnalisation)."
       ]
+    },
+    {
+      "id": "maladie.maternite",
+      "theme": "maladie",
+      "effet": {
+        "debut": "2000-03-01",
+        "debut_estime": true,
+        "condition": "Titre V, article 4, dans sa version en vigueur depuis le 01/03/2000."
+      },
+      "statut": "brouillon",
+      "verifie_le": "2026-12-22",
+      "source": [
+        {
+          "texte": "KALITEXT000005680147",
+          "titre_texte": "Convention collective nationale des commerces et services de l'audiovisuel, de l'électronique et de l'équipement ménager du 26 novembre 1992",
+          "article": "KALIARTI000005852112",
+          "num": "4"
+        }
+      ],
+      "parametres": {
+        "anciennete_min_mois": 0,
+        "assiette": "non_precise",
+        "base": "salaire net correspondant à la tranche B (sens ambigu)",
+        "carence_jours": 0,
+        "cas": "maternite",
+        "deduction_ij": "brutes",
+        "paliers": [
+          {
+            "anciennete_min_annees": 0,
+            "periodes": [
+              {
+                "jours": 112,
+                "taux": 100
+              }
+            ]
+          }
+        ]
+      },
+      "notes": [
+        "Clause (titre V, art. 4) : « une indemnité journalière, complémentaire à celle versée par la sécurité sociale, égale à 100 % du salaire net correspondant à la tranche B », pendant toute la durée légale du congé.",
+        "Ambigu : la clause peut viser le seul salaire au-dessus du plafond de la sécurité sociale (tranche B) ou un salaire net total plafonné à la tranche B. Garantie versée par l'organisme de prévoyance, pas par l'employeur.",
+        "Durée légale du congé de maternité (16 semaines dans le cas général, codée 112 jours)."
+      ]
     }
   ],
   "sans_disposition": {

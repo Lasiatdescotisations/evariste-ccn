@@ -1796,6 +1796,61 @@
         "1 an de services effectifs au jour de la naissance ; toute la durée du congé.",
         "Durée légale du congé de maternité (16 semaines dans le cas général, codée 112 jours)."
       ]
+    },
+    {
+      "id": "deplacements.controle",
+      "theme": "deplacements",
+      "effet": {
+        "debut": "2019-07-01",
+        "condition": "Taux applicables au 1er juillet 2019, derniers publiés dans KALI. La convention prévoit une révision au 1er janvier et au 1er juillet selon l'indice INSEE « Services d'utilisation des véhicules privés » : les taux en vigueur sont donc plus élevés."
+      },
+      "champ": {
+        "adherents": [
+          "FEHAP"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-22",
+      "source": [
+        {
+          "texte": "KALITEXT000005652668",
+          "titre_texte": "Annexe III : Indemnités et primes - Avantages en nature",
+          "article": "KALIARTI000049229822",
+          "num": "A3.7.2"
+        }
+      ],
+      "parametres": {
+        "frais": [
+          {
+            "type": "autre",
+            "libelle": "Indemnité kilométrique voiture 5 CV et moins (par km, taux 2019)",
+            "montant": 0.65,
+            "article": "A3.7.2.2"
+          },
+          {
+            "type": "autre",
+            "libelle": "Indemnité kilométrique voiture 6 CV et plus (par km, taux 2019)",
+            "montant": 0.78,
+            "article": "A3.7.2.2"
+          },
+          {
+            "type": "autre",
+            "libelle": "Indemnité complémentaire mensuelle (taux 2019)",
+            "montant": 152.06,
+            "condition": "Pas de voiture de service proposée et au moins 1 500 km dans le mois avec la voiture personnelle",
+            "article": "A3.7.2.2"
+          },
+          {
+            "type": "autre",
+            "libelle": "Indemnité kilométrique bicycle à moteur (par km, taux 2019)",
+            "montant": 0.19,
+            "article": "A3.7.2.3"
+          }
+        ]
+      },
+      "notes": [
+        "Train : 2e classe SNCF. Le texte cite aussi « 64,79 € pour l'indemnité » sans en préciser l'objet."
+      ]
     }
   ],
   "notes": [

@@ -1147,7 +1147,7 @@
         "condition": "Avenant n° 6 étendu (arrêté publié le 24 février 2010)."
       },
       "statut": "relu",
-      "verifie_le": "2026-12-13",
+      "verifie_le": "2026-12-22",
       "source": [
         {
           "texte": "KALITEXT000022070654",
@@ -1167,6 +1167,12 @@
           "titre_texte": "Convention collective nationale des hôtels, cafés, restaurants du 30 avril 1997",
           "article": "KALIARTI000005826290",
           "num": "26.1"
+        },
+        {
+          "texte": "KALITEXT000005670080",
+          "titre_texte": "Avenant n° 2 du 5 février 2007 relatif à l'aménagement du temps de travail",
+          "article": "KALIARTI000005826409",
+          "num": "annexe (exemple de calcul)"
         }
       ],
       "parametres": {
@@ -1187,6 +1193,12 @@
             "type": "autre",
             "libelle": "4 autres jours fériés",
             "valeur": "Chômés sans perte de salaire ; si la présence est nécessaire, 1 jour de compensation ; rien s'ils tombent un jour de repos"
+          },
+          {
+            "type": "autre",
+            "libelle": "Saisonniers (établissements saisonniers ou contrat saisonnier)",
+            "valeur": "Jours fériés garantis au prorata de la durée du contrat, arrondis à l'entier supérieur (contrat de 4 mois : 4/12 des jours garantis) ; ceux restant dus sont payés au terme du contrat",
+            "condition": "Établissements ouverts plus de 9 mois : régime des permanents, sauf contrats saisonniers"
           }
         ]
       },
@@ -1247,7 +1259,8 @@
         ]
       },
       "notes": [
-        "Valeur du minimum garanti : onglet « Code du travail », rubrique Avantages en nature."
+        "Valeur du minimum garanti : onglet « Code du travail », rubrique Avantages en nature.",
+        "Apprentis : le Code du travail (art. D. 6222-35) limite la déduction des avantages en nature à 75 % de la déduction autorisée. La synthèse Silae indique que cet abattement de 25 % est supprimé pour les HCR : aucune clause en ce sens n'a été trouvée dans les textes de la convention (non confirmé)."
       ]
     },
     {

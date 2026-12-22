@@ -903,7 +903,7 @@
         "activite": "Transport routier de marchandises et activités auxiliaires"
       },
       "statut": "relu",
-      "verifie_le": "2026-12-13",
+      "verifie_le": "2026-12-22",
       "source": [
         {
           "texte": "KALITEXT000049067154",
@@ -911,6 +911,18 @@
           "article": "KALIARTI000049067165",
           "num": "Annexe",
           "extension": "2023-12-22"
+        },
+        {
+          "texte": "KALITEXT000005678956",
+          "titre_texte": "Accord du 23 novembre 1994 relatif au temps de service, aux repos récupérateurs et à la rémunération des personnels de conduite marchandises « grands routiers » ou « longue distance »",
+          "article": "KALIARTI000005849791",
+          "num": "4.3"
+        },
+        {
+          "texte": "KALITEXT000005679045",
+          "titre_texte": "Avenant du 30 mai 2001 relatif au CAP de conducteurs routiers et au BEP de conduite et service",
+          "article": "KALIARTI000005850110",
+          "num": "non numéroté"
         }
       ],
       "parametres": {
@@ -935,7 +947,10 @@
           }
         ],
         "formule": "Le minimum à l'embauche est majoré du taux selon l'ancienneté : c'est un minimum garanti, pas une prime séparée."
-      }
+      },
+      "notes": [
+        "Conducteurs grands routiers ou longue distance titulaires du CAP de conduite routière (ou CFP, BEP conduite et service, avenant du 30 mai 2001) : ancienneté majorée de 2 ans à l'embauche et à chaque palier (accord du 23 novembre 1994, art. 4.3)."
+      ]
     },
     {
       "id": "anciennete.emp_tam.trm.2023",
@@ -5706,7 +5721,7 @@
       "theme": "taux",
       "effet": {
         "debut": "2026-01-01",
-        "condition": "Taux 2026 relevés sur une source secondaire (CNR), non publiés dans KALI."
+        "condition": "Taux appelés en 2026 selon CARCEPT Prévoyance, gestionnaire des régimes ; ils ne sont pas publiés dans KALI (accord de 1997 : répartition 60 % employeur, 40 % salarié)."
       },
       "champ": {
         "activite": "Transport routier de marchandises et déménagement (conducteurs)"
@@ -5721,8 +5736,8 @@
           "num": "5"
         },
         {
-          "num": "Coûts de personnel de conduite TRM 2026",
-          "url": "https://www.cnr.fr/index.php/download/file/publications/CNR%20-%20Cou%CC%82ts%20de%20personnel%20de%20conduite%20TRM%20-%202026.pdf"
+          "num": "Fiche Copilote CARCEPT Prév (janvier 2026)",
+          "url": "https://www.carcept-prev.fr/sites/carcept/files/media/documents/2026/01/car-938_24-copilote.pdf"
         }
       ],
       "parametres": {
@@ -5732,21 +5747,134 @@
           {
             "libelle": "Congé de fin d'activité (FONGECFA-Transport)",
             "salaries": "Conducteurs",
-            "assiette": "Rémunération totale",
+            "assiette": "Salaire brut",
+            "taux": 2.75,
             "taux_employeur": 1.65,
+            "taux_salarie": 1.1,
             "unite": "pourcent",
-            "repartition": "Accord de 1997 : 60 % employeur, 40 % conducteur ; part salariale 2026 non relevée"
+            "repartition": "60 % employeur, 40 % salarié"
           },
           {
             "libelle": "Inaptitude à la conduite (IPRIAC)",
             "salaries": "Conducteurs",
-            "assiette": "Rémunération limitée à 3 PSS",
+            "assiette": "Salaire brut",
+            "taux": 0.35,
             "taux_employeur": 0.21,
+            "taux_salarie": 0.14,
             "unite": "pourcent",
-            "repartition": "Part salariale non relevée"
+            "repartition": "60 % employeur, 40 % salarié"
+          }
+        ]
+      },
+      "notes": [
+        "Taux confirmés par CARCEPT Prévoyance (document non contractuel) ; la règle reste en brouillon faute de texte KALI qui les fixe."
+      ]
+    },
+    {
+      "id": "taux.cfa.voyageurs",
+      "theme": "taux",
+      "effet": {
+        "debut": "2020-04-01",
+        "condition": "Accord du 13 mars 2020, en vigueur le 1er avril 2020."
+      },
+      "champ": {
+        "activite": "Transport routier de voyageurs (conducteurs)"
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-22",
+      "source": [
+        {
+          "texte": "KALITEXT000042463722",
+          "titre_texte": "Accord du 13 mars 2020 relatif aux taux de cotisation des congés de fin d'activité (AGECFA Voyageurs)",
+          "article": "KALIARTI000042463726",
+          "num": "1er"
+        },
+        {
+          "texte": "KALITEXT000005679016",
+          "titre_texte": "Accord du 2 avril 1998 relatif au congé de fin d'activité des conducteurs des entreprises de transport interurbain de voyageurs",
+          "article": "KALIARTI000005849985",
+          "num": "6-1"
+        }
+      ],
+      "parametres": {
+        "type": "autre",
+        "organisme": "AGECFA-Voyageurs",
+        "lignes": [
+          {
+            "libelle": "Congé de fin d'activité (AGECFA-Voyageurs)",
+            "salaries": "Conducteurs",
+            "assiette": "Rémunération brute (après éventuel abattement)",
+            "taux": 1.45,
+            "taux_employeur": 0.87,
+            "taux_salarie": 0.58,
+            "unite": "pourcent",
+            "repartition": "60 % employeur, 40 % salarié ; temps partiel : part employeur seule"
           }
         ]
       }
+    },
+    {
+      "id": "temps.trm.equivalences",
+      "theme": "temps_travail",
+      "effet": {
+        "debut": "2017-01-01",
+        "debut_estime": true,
+        "condition": "Règle réglementaire (Code des transports, ancien décret n° 83-40), rappelée en renvoi : ce n'est pas une clause de la convention."
+      },
+      "champ": {
+        "categories": [
+          "ouvrier"
+        ],
+        "activite": "Transport routier de marchandises (personnel roulant)"
+      },
+      "statut": "brouillon",
+      "verifie_le": "2026-12-22",
+      "source": [
+        {
+          "num": "Données sociales du TRM, annexe F (ministère de la Transition écologique)",
+          "url": "https://www.statistiques.developpement-durable.gouv.fr/edition-numerique/donnees-sociales-transport-routier-marchandises/20-annexe-f--la-duree.php"
+        },
+        {
+          "num": "Carte mémo temps de travail TRM (DREAL Normandie, juin 2026)",
+          "url": "https://www.normandie.developpement-durable.gouv.fr/IMG/pdf/20260612_cartememo-tps-travail-trm-3t5.pdf"
+        },
+        {
+          "num": "Cass. soc. 28 mars 2018, n° 17-14082 (Weblex)",
+          "url": "https://www.weblex.fr/weblex-actualite/transport-routier-des-jours-de-repos-non-cumulables"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "duree_hebdo",
+            "libelle": "Durée équivalente, grands routiers ou longue distance",
+            "heures": 43,
+            "valeur": "43 h par semaine, soit 559 h par trimestre"
+          },
+          {
+            "type": "duree_hebdo",
+            "libelle": "Durée équivalente, autres personnels roulants",
+            "heures": 39,
+            "valeur": "39 h par semaine, soit 507 h par trimestre"
+          },
+          {
+            "type": "duree_hebdo",
+            "libelle": "Conducteurs de messagerie et convoyeurs de fonds",
+            "heures": 35,
+            "valeur": "35 h par semaine, soit 455 h par trimestre"
+          },
+          {
+            "type": "autre",
+            "libelle": "Repos compensateur trimestriel obligatoire",
+            "valeur": "Dès la 41e heure supplémentaire du trimestre : 1 jour (41e à 79e heure), 1,5 jour (80e à 108e), 2,5 jours au-delà ; une seule tranche par trimestre, jours non cumulables",
+            "condition": "Code des transports, art. R. 3312-48"
+          }
+        ]
+      },
+      "notes": [
+        "Heures supplémentaires : au-delà de la durée équivalente à la durée légale.",
+        "Tranches du repos trimestriel lues sur une source secondaire (Weblex, arrêt du 28 mars 2018) : à confirmer sur Légifrance."
+      ]
     }
   ],
   "notes": [
