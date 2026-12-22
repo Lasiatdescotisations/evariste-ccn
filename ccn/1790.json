@@ -773,6 +773,12 @@
           "titre_texte": "Convention collective nationale des espaces de loisirs, d'attractions et culturels du 5 janvier 1994",
           "article": "KALIARTI000005804006",
           "num": "4"
+        },
+        {
+          "texte": "KALITEXT000032048364",
+          "titre_texte": "Avenant n° 51 du 19 octobre 2015 relatif à la formation professionnelle",
+          "article": "KALIARTI000032048377",
+          "num": "6"
         }
       ],
       "parametres": {
@@ -792,6 +798,43 @@
             "libelle": "Indemnité de fin de contrat saisonnier : 6 % des salaires bruts de la dernière saison",
             "article": "4",
             "texte": "Due après la 4e saison consécutive si l'employeur ne propose pas de contrat pour la saison suivante (sauf rupture du fait du salarié ou manquement motivé)."
+          },
+          {
+            "type": "professionnalisation",
+            "libelle": "Contrat de professionnalisation : % du minimum conventionnel",
+            "article": "Avenant n° 51 du 19 octobre 2015 relatif à la formation professionnelle, art. 6",
+            "baremes": [
+              {
+                "public": "Moins de 26 ans",
+                "taux": [
+                  70
+                ],
+                "base": "smic_ou_minimum"
+              },
+              {
+                "public": "Moins de 26 ans, bac pro ou supérieur",
+                "taux": [
+                  80
+                ],
+                "base": "smic_ou_minimum"
+              },
+              {
+                "public": "26-44 ans",
+                "taux": [
+                  85
+                ],
+                "base": "minimum_conventionnel",
+                "cle_legale": "pro_26"
+              },
+              {
+                "public": "45 ans et plus",
+                "taux": [
+                  100
+                ],
+                "base": "minimum_conventionnel"
+              }
+            ],
+            "texte": "Minimum conventionnel ou SMIC s'il est plus favorable (100 % du SMIC au moins à partir de 26 ans)."
           }
         ]
       },

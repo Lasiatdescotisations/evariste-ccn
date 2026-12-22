@@ -1901,6 +1901,64 @@
         "+1 jour ouvré non rémunéré si l'événement le nécessite.",
         "Les minimums légaux plus favorables s'appliquent (art. L3142-4), notamment 12 jours pour le décès d'un enfant."
       ]
+    },
+    {
+      "id": "contrats.controle",
+      "theme": "contrats_particuliers",
+      "effet": {
+        "debut": "2015-10-12",
+        "debut_estime": true,
+        "condition": "Accord du 12 octobre 2015 sur la formation professionnelle (date de signature)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-22",
+      "source": [
+        {
+          "texte": "KALITEXT000031915880",
+          "titre_texte": "Accord du 12 octobre 2015 relatif à la formation professionnelle",
+          "article": "KALIARTI000031915932",
+          "num": "9.5"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "professionnalisation",
+            "libelle": "Contrat de professionnalisation : % du minimum conventionnel",
+            "article": "Accord du 12 octobre 2015 relatif à la formation professionnelle, art. 9.5",
+            "baremes": [
+              {
+                "public": "Moins de 26 ans, poste du diplôme détenu",
+                "taux": [
+                  100
+                ],
+                "base": "minimum_conventionnel"
+              },
+              {
+                "public": "Moins de 26 ans, autres cas",
+                "taux": [
+                  80,
+                  90
+                ],
+                "base": "minimum_conventionnel"
+              },
+              {
+                "public": "Plus de 26 ans (demandeurs d'emploi)",
+                "taux": [
+                  85,
+                  100
+                ],
+                "base": "minimum_conventionnel",
+                "cle_legale": "pro_26"
+              }
+            ],
+            "texte": "Autres cas : 80 % du minimum du coefficient immédiatement inférieur à celui visé par la qualification préparée, 90 % la 2e année si le contrat dépasse 12 mois ; jamais moins que le SMIC."
+          }
+        ]
+      },
+      "notes": [
+        "Le barème légal s'applique s'il est plus favorable (art. D6325-15 et D6325-18)."
+      ]
     }
   ],
   "sans_disposition": {

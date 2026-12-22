@@ -568,6 +568,12 @@
           "titre_texte": "Convention collective nationale des acteurs du lien social et familial : centres sociaux et socioculturels, associations d'accueil de jeunes enfants, associations de développement social local du 4 juin 1983",
           "article": "KALIARTI000005845477",
           "num": "IV-3"
+        },
+        {
+          "texte": "KALITEXT000042463667",
+          "titre_texte": "Avenant n° 05-20 du 10 juillet 2020 relatif à la formation professionnelle (chapitre VIII)",
+          "article": "KALIARTI000046445132",
+          "num": "2"
         }
       ],
       "parametres": {
@@ -581,6 +587,97 @@
             "type": "autre",
             "libelle": "Camps et séjours : conditions particulières de temps de travail et de repos",
             "article": "IV-3"
+          },
+          {
+            "type": "apprentissage",
+            "libelle": "Apprentis : barème de branche",
+            "article": "Avenant n° 05-20 du 10 juillet 2020 relatif à la formation professionnelle (chapitre VIII), art. 2",
+            "baremes": [
+              {
+                "public": "16-17 ans",
+                "taux": [
+                  30,
+                  42,
+                  58
+                ],
+                "base": "smic",
+                "cle_legale": "app_16_17"
+              },
+              {
+                "public": "18-20 ans",
+                "taux": [
+                  46,
+                  54,
+                  70
+                ],
+                "base": "smic",
+                "cle_legale": "app_18_20"
+              },
+              {
+                "public": "21-25 ans",
+                "taux": [
+                  56,
+                  64,
+                  81
+                ],
+                "base": "smic_ou_minimum",
+                "cle_legale": "app_21_25"
+              },
+              {
+                "public": "26 ans et plus",
+                "taux": [
+                  103
+                ],
+                "base": "smic_ou_minimum",
+                "cle_legale": "app_26"
+              }
+            ]
+          },
+          {
+            "type": "professionnalisation",
+            "libelle": "Contrat de professionnalisation : barème de branche",
+            "article": "Avenant n° 05-20 du 10 juillet 2020 relatif à la formation professionnelle (chapitre VIII), art. 2",
+            "baremes": [
+              {
+                "public": "Moins de 21 ans",
+                "taux": [
+                  58
+                ],
+                "base": "smic",
+                "cle_legale": "pro_moins_21"
+              },
+              {
+                "public": "Moins de 21 ans, bac pro ou supérieur",
+                "taux": [
+                  68
+                ],
+                "base": "smic"
+              },
+              {
+                "public": "21-25 ans",
+                "taux": [
+                  73
+                ],
+                "base": "smic",
+                "cle_legale": "pro_21_25"
+              },
+              {
+                "public": "21-25 ans, bac pro ou supérieur",
+                "taux": [
+                  83
+                ],
+                "base": "smic"
+              },
+              {
+                "public": "26 ans et plus",
+                "taux": [
+                  88
+                ],
+                "base": "smic_ou_minimum",
+                "cle_legale": "pro_26"
+              }
+            ],
+            "texte": "26 ans et plus : 88 % du SMIC ou du minimum de branche."
           }
         ]
       },
