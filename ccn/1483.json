@@ -1980,6 +1980,117 @@
       "notes": [
         "Ayants droit facultatifs (régime général) : conjoint 0,94 %, enfant 0,45 % du PMSS."
       ]
+    },
+    {
+      "id": "absences.controle",
+      "theme": "absences",
+      "effet": {
+        "debut": "1987-11-25",
+        "condition": "Article 24 de la convention.",
+        "debut_estime": true
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-22",
+      "source": [
+        {
+          "texte": "KALITEXT000005675211",
+          "titre_texte": "Convention collective nationale du commerce de détail de l'habillement et des articles textiles du 25 novembre 1987, révisée par avenant du 17 juin 2004",
+          "article": "KALIARTI000005840272",
+          "num": "24"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "evenement": "mariage_pacs",
+            "libelle": "Mariage du salarié",
+            "jours": 4,
+            "unite": "ouvres",
+            "condition": "5 jours ouvrés après 1 an de présence"
+          },
+          {
+            "evenement": "mariage_enfant",
+            "libelle": "Mariage d'un enfant",
+            "jours": 1,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "naissance",
+            "libelle": "Naissance",
+            "jours": 3,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "adoption",
+            "libelle": "Adoption (arrivée d'un enfant placé en vue d'adoption)",
+            "jours": 3,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "deces_conjoint",
+            "libelle": "Décès du conjoint ou partenaire de PACS",
+            "jours": 4,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "deces_enfant",
+            "libelle": "Décès d'un enfant",
+            "jours": 4,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "deces_parent",
+            "libelle": "Décès du père ou de la mère",
+            "jours": 3,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "deces_beau_parent",
+            "libelle": "Décès d'un beau-parent",
+            "jours": 1,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "deces_frere_soeur",
+            "libelle": "Décès d'un frère ou d'une sœur",
+            "jours": 1,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "deces_grand_parent",
+            "libelle": "Décès d'un grand-parent",
+            "jours": 1,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "deces_petit_enfant",
+            "libelle": "Décès d'un petit-enfant, d'un gendre ou d'une belle-fille",
+            "jours": 1,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "autre",
+            "libelle": "Journée défense et citoyenneté",
+            "jours": 1,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "autre",
+            "libelle": "Examen professionnel après une formation continue",
+            "jours": 1,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "enfant_malade",
+            "libelle": "Maladie ou accident d'un enfant de moins de 16 ans",
+            "condition": "Congé non rémunéré pour la durée du certificat médical"
+          }
+        ]
+      },
+      "notes": [
+        "Hors période de congés payés ; +1 jour pour un décès à plus de 300 km (aller).",
+        "Les minimums légaux plus favorables s'appliquent (art. L3142-4), notamment 12 jours pour le décès d'un enfant."
+      ]
     }
   ],
   "sans_disposition": {

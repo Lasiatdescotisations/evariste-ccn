@@ -1897,6 +1897,125 @@
       "notes": [
         "Reprise automatique de l'outil de calcul d'indemnités V4.10 (moteur contrôlé contre le simulateur du Code du travail numérique). Barème en mois de salaire de référence, calculé pour un salarié de 45 ans (et 58 ans si l'âge change le montant)."
       ]
+    },
+    {
+      "id": "absences.controle",
+      "theme": "absences",
+      "effet": {
+        "debut": "1980-02-25",
+        "condition": "Articles 46 et 51 de la convention ; jours rémunérés pour enfant hospitalisé : accord du 14 octobre 2021.",
+        "debut_estime": true
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-22",
+      "source": [
+        {
+          "texte": "KALITEXT000005679762",
+          "titre_texte": "Convention collective nationale des maisons à succursales de vente au détail d'habillement du 30 juin 1972.  Etendue par arrêté du 8 décembre 1972 (JO du 7 janvier 1973).",
+          "article": "KALIARTI000005851087",
+          "num": "46"
+        },
+        {
+          "texte": "KALITEXT000005679762",
+          "titre_texte": "Convention collective nationale des maisons à succursales de vente au détail d'habillement du 30 juin 1972.  Etendue par arrêté du 8 décembre 1972 (JO du 7 janvier 1973).",
+          "article": "KALIARTI000005851092",
+          "num": "51"
+        },
+        {
+          "texte": "KALITEXT000045204177",
+          "titre_texte": "Accord du 14 octobre 2021 relatif à l'égalité professionnelle entre les femmes et les hommes",
+          "article": "KALIARTI000045204197",
+          "num": "6.3"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "evenement": "mariage_pacs",
+            "libelle": "Mariage du salarié",
+            "jours": 5,
+            "unite": "ouvres",
+            "anciennete_min_mois": 6
+          },
+          {
+            "evenement": "mariage_enfant",
+            "libelle": "Mariage d'un enfant",
+            "jours": 2,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "autre",
+            "libelle": "Mariage d'un petit-enfant, d'un frère ou d'une sœur",
+            "jours": 1,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "autre",
+            "libelle": "Mariage du père ou de la mère",
+            "jours": 1,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "autre",
+            "libelle": "Communion ou confirmation d'un enfant ou petit-enfant",
+            "jours": 1,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "deces_conjoint",
+            "libelle": "Décès du conjoint",
+            "jours": 4,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "deces_enfant",
+            "libelle": "Décès d'un enfant",
+            "jours": 3,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "deces_parent",
+            "libelle": "Décès du père ou de la mère",
+            "jours": 3,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "deces_frere_soeur",
+            "libelle": "Décès d'un frère ou d'une sœur",
+            "jours": 1,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "deces_beau_parent",
+            "libelle": "Décès d'un beau-parent",
+            "jours": 1,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "deces_grand_parent",
+            "libelle": "Décès d'un autre ascendant ou descendant",
+            "jours": 1,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "demenagement",
+            "libelle": "Déménagement",
+            "jours": 1,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "enfant_malade",
+            "libelle": "Soins à un enfant malade à charge",
+            "jours": 6,
+            "unite": "ouvrables",
+            "condition": "Par année civile, non payés, sur certificat médical ; dont 3 jours rémunérés si un enfant de moins de 14 ans est hospitalisé (accord égalité du 14 octobre 2021)"
+          }
+        ]
+      },
+      "notes": [
+        "+1 jour si le décès impose un déplacement de plus de 300 km. Jours « normalement travaillés ».",
+        "Les minimums légaux plus favorables s'appliquent (art. L3142-4)."
+      ]
     }
   ],
   "sans_disposition": {

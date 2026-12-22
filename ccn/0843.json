@@ -1331,6 +1331,87 @@
           }
         ]
       }
+    },
+    {
+      "id": "absences.controle",
+      "theme": "absences",
+      "effet": {
+        "debut": "2024-10-09",
+        "condition": "Article 31 réécrit par l'avenant du 25 juillet 2024, étendu par arrêté du 24 septembre 2024."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-22",
+      "source": [
+        {
+          "texte": "KALITEXT000005688564",
+          "titre_texte": "Convention collective nationale de la boulangerie-pâtisserie du 19 mars 1976",
+          "article": "KALIARTI000050342410",
+          "num": "31"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "evenement": "mariage_pacs",
+            "libelle": "Mariage ou PACS du salarié",
+            "jours": 6
+          },
+          {
+            "evenement": "naissance",
+            "libelle": "Naissance",
+            "jours": 3
+          },
+          {
+            "evenement": "adoption",
+            "libelle": "Adoption (arrivée d'un enfant placé en vue d'adoption)",
+            "jours": 3
+          },
+          {
+            "evenement": "handicap_enfant",
+            "libelle": "Annonce d'un handicap, d'une pathologie chronique ou d'un cancer chez un enfant",
+            "jours": 5
+          },
+          {
+            "evenement": "mariage_enfant",
+            "libelle": "Mariage d'un enfant",
+            "jours": 1
+          },
+          {
+            "evenement": "deces_enfant",
+            "libelle": "Décès d'un enfant",
+            "jours": 14,
+            "condition": "Plus le congé de deuil de 8 jours"
+          },
+          {
+            "evenement": "deces_conjoint",
+            "libelle": "Décès du conjoint, partenaire de PACS ou concubin",
+            "jours": 3
+          },
+          {
+            "evenement": "deces_parent",
+            "libelle": "Décès du père ou de la mère",
+            "jours": 3
+          },
+          {
+            "evenement": "deces_beau_parent",
+            "libelle": "Décès d'un beau-parent",
+            "jours": 3
+          },
+          {
+            "evenement": "deces_frere_soeur",
+            "libelle": "Décès d'un frère ou d'une sœur",
+            "jours": 3
+          },
+          {
+            "evenement": "deces_grand_parent",
+            "libelle": "Décès d'un grand-parent",
+            "jours": 1
+          }
+        ]
+      },
+      "notes": [
+        "+1 jour si l'événement a lieu à 300 km au moins du domicile (sauf mariage, PACS et deuil)."
+      ]
     }
   ],
   "sans_disposition": {

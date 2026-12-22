@@ -963,6 +963,127 @@
       "notes": [
         "Reprise automatique de l'outil de calcul d'indemnités V4.10 (moteur contrôlé contre le simulateur du Code du travail numérique). Barème en mois de salaire de référence, calculé pour un salarié de 45 ans (et 58 ans si l'âge change le montant)."
       ]
+    },
+    {
+      "id": "absences.controle",
+      "theme": "absences",
+      "effet": {
+        "debut": "2019-01-21",
+        "condition": "Article 6.2 réécrit par l'avenant n° 166 du 10 avril 2018."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-22",
+      "source": [
+        {
+          "texte": "KALITEXT000005681198",
+          "titre_texte": "Convention collective nationale des métiers de l'éducation, de la culture, des loisirs et de l'animation agissant pour l'utilité sociale et environnementale, au service des territoires (ÉCLAT) du 28 juin 1988",
+          "article": "KALIARTI000038132708",
+          "num": "6.2"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "evenement": "mariage_pacs",
+            "libelle": "Mariage ou PACS du salarié",
+            "jours": 5,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "mariage_enfant",
+            "libelle": "Mariage d'un enfant",
+            "jours": 2,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "autre",
+            "libelle": "Mariage d'un parent, frère, sœur, beau-frère, belle-sœur, oncle ou tante",
+            "jours": 1,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "naissance",
+            "libelle": "Naissance",
+            "jours": 3,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "adoption",
+            "libelle": "Adoption (arrivée d'un enfant placé en vue d'adoption)",
+            "jours": 3,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "deces_conjoint",
+            "libelle": "Décès du conjoint, partenaire de PACS ou concubin",
+            "jours": 5,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "deces_enfant",
+            "libelle": "Décès d'un enfant",
+            "jours": 5,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "deces_parent",
+            "libelle": "Décès du père ou de la mère",
+            "jours": 3,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "deces_frere_soeur",
+            "libelle": "Décès d'un frère ou d'une sœur",
+            "jours": 3,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "deces_beau_parent",
+            "libelle": "Décès d'un beau-parent",
+            "jours": 3,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "deces_grand_parent",
+            "libelle": "Décès d'un grand-parent",
+            "jours": 2,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "deces_petit_enfant",
+            "libelle": "Décès d'un petit-enfant",
+            "jours": 2,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "deces_autre",
+            "libelle": "Décès d'un oncle, d'une tante, d'un beau-frère, d'une belle-sœur, d'un neveu ou d'une nièce",
+            "jours": 1,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "demenagement",
+            "libelle": "Déménagement",
+            "jours": 1,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "handicap_enfant",
+            "libelle": "Annonce d'un handicap chez un enfant",
+            "jours": 3,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "enfant_malade",
+            "libelle": "Enfant malade ou accidenté (moins de 16 ans) ou handicapé (moins de 18 ans), rémunéré",
+            "jours": 12,
+            "condition": "Par an, par périodes de 3 jours au plus, sur certificat ; vaut aussi pour la maladie grave du conjoint"
+          }
+        ]
+      },
+      "notes": [
+        "Les minimums légaux plus favorables s'appliquent (art. L3142-4), notamment pour le décès d'un enfant."
+      ]
     }
   ],
   "sans_disposition": {

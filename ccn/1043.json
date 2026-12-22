@@ -1554,6 +1554,86 @@
           }
         ]
       }
+    },
+    {
+      "id": "absences.controle",
+      "theme": "absences",
+      "effet": {
+        "debut": "2017-06-01",
+        "condition": "Article 27 modifié par l'avenant n° 88 du 11 janvier 2016."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-22",
+      "source": [
+        {
+          "texte": "KALITEXT000021180979",
+          "titre_texte": "Convention collective nationale des gardiens, concierges et employés d'immeubles (réécrite par l'avenant n° 74 du 27 avril 2009 portant modification de la convention)",
+          "article": "KALIARTI000034979178",
+          "num": "27"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "evenement": "mariage_pacs",
+            "libelle": "Mariage ou PACS du salarié",
+            "jours": 6,
+            "unite": "calendaires",
+            "condition": "Jours consécutifs"
+          },
+          {
+            "evenement": "mariage_enfant",
+            "libelle": "Mariage ou PACS d'un enfant",
+            "jours": 1,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_conjoint",
+            "libelle": "Décès du conjoint",
+            "jours": 2,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_parent",
+            "libelle": "Décès d'un ascendant en ligne directe",
+            "jours": 2,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_enfant",
+            "libelle": "Décès d'un descendant en ligne directe",
+            "jours": 2,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_beau_parent",
+            "libelle": "Décès d'un beau-parent",
+            "jours": 1,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_frere_soeur",
+            "libelle": "Décès d'un frère ou d'une sœur",
+            "jours": 1,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "naissance",
+            "libelle": "Naissance",
+            "jours": 3,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "adoption",
+            "libelle": "Adoption (arrivée d'un enfant placé en vue d'adoption)",
+            "jours": 3,
+            "unite": "ouvrables"
+          }
+        ]
+      },
+      "notes": [
+        "Article étendu sous réserve des articles L3142-1 et suivants : les minimums légaux plus favorables s'appliquent (3 jours pour un parent, le conjoint, un frère ou une sœur, 12 jours pour un enfant)."
+      ]
     }
   ],
   "notes": [

@@ -1235,6 +1235,87 @@
           }
         ]
       }
+    },
+    {
+      "id": "absences.controle",
+      "theme": "absences",
+      "effet": {
+        "debut": "2021-09-29",
+        "condition": "Article 7.2 mis à jour par l'avenant n° 147 (version étendue par arrêté du 23 septembre 2022)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-22",
+      "source": [
+        {
+          "texte": "KALITEXT000017577657",
+          "titre_texte": "Convention collective nationale du sport du 7 juillet 2005 étendue par arrêté du 21 novembre 2006",
+          "article": "KALIARTI000045145686",
+          "num": "7.2"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "evenement": "mariage_pacs",
+            "libelle": "Mariage ou PACS du salarié",
+            "jours": 5
+          },
+          {
+            "evenement": "deces_conjoint",
+            "libelle": "Décès du conjoint (concubin, partenaire de PACS)",
+            "jours": 5
+          },
+          {
+            "evenement": "deces_enfant",
+            "libelle": "Décès d'un enfant",
+            "jours": 5
+          },
+          {
+            "evenement": "mariage_enfant",
+            "libelle": "Mariage d'un enfant",
+            "jours": 1
+          },
+          {
+            "evenement": "deces_parent",
+            "libelle": "Décès du père ou de la mère",
+            "jours": 3
+          },
+          {
+            "evenement": "deces_beau_parent",
+            "libelle": "Décès d'un beau-parent",
+            "jours": 3
+          },
+          {
+            "evenement": "deces_frere_soeur",
+            "libelle": "Décès d'un frère ou d'une sœur",
+            "jours": 3
+          },
+          {
+            "evenement": "naissance",
+            "libelle": "Naissance",
+            "jours": 3
+          },
+          {
+            "evenement": "adoption",
+            "libelle": "Adoption (arrivée d'un enfant placé en vue d'adoption)",
+            "jours": 3
+          },
+          {
+            "evenement": "handicap_enfant",
+            "libelle": "Annonce d'un handicap chez un enfant",
+            "jours": 2
+          },
+          {
+            "evenement": "demenagement",
+            "libelle": "Déménagement",
+            "jours": 1
+          }
+        ]
+      },
+      "notes": [
+        "Jours consécutifs ou non, dans un délai raisonnable.",
+        "Étendu sous réserve des articles L3142-4 et L3142-1-1 : 12 ou 14 jours pour le décès d'un enfant, plus le congé de deuil."
+      ]
     }
   ],
   "sans_disposition": {

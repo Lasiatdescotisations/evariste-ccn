@@ -924,6 +924,109 @@
       "notes": [
         "Un accord du 5 décembre 2025 reprend le même taux (non encore étendu)."
       ]
+    },
+    {
+      "id": "absences.controle",
+      "theme": "absences",
+      "effet": {
+        "debut": "2018-01-05",
+        "condition": "Article 7.1 réécrit par l'avenant du 22 novembre 2017."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-22",
+      "source": [
+        {
+          "texte": "KALITEXT000005674852",
+          "titre_texte": "Convention collective nationale des cabinets d'experts-comptables et de commissaires aux comptes du 9 décembre 1974",
+          "article": "KALIARTI000036749706",
+          "num": "7.1"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "evenement": "mariage_pacs",
+            "libelle": "Mariage ou PACS du salarié",
+            "jours": 4,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "mariage_enfant",
+            "libelle": "Mariage d'un enfant",
+            "jours": 1,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_conjoint",
+            "libelle": "Décès du conjoint, concubin ou partenaire de PACS",
+            "jours": 3,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_enfant",
+            "libelle": "Décès d'un enfant (du salarié ou du conjoint)",
+            "jours": 5,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_petit_enfant",
+            "libelle": "Décès d'un petit-enfant",
+            "jours": 3,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_grand_parent",
+            "libelle": "Décès d'un grand-parent",
+            "jours": 1,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_parent",
+            "libelle": "Décès du père ou de la mère",
+            "jours": 3,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_beau_parent",
+            "libelle": "Décès d'un beau-parent",
+            "jours": 3,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_frere_soeur",
+            "libelle": "Décès d'un frère ou d'une sœur",
+            "jours": 3,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "naissance",
+            "libelle": "Naissance",
+            "jours": 3,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "adoption",
+            "libelle": "Adoption",
+            "jours": 3,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "handicap_enfant",
+            "libelle": "Annonce d'un handicap ou d'une ALD chez un enfant ou le conjoint",
+            "jours": 3,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "enfant_malade",
+            "libelle": "Hospitalisation d'un enfant de moins de 16 ans (rémunérée)",
+            "jours": 1,
+            "condition": "Au moins une nuit d'hospitalisation ; une fois par année civile ; 3 jours si l'hospitalisation dépasse 10 jours"
+          }
+        ]
+      },
+      "notes": [
+        "Les minimums légaux plus favorables s'appliquent (art. L3142-4), notamment pour le décès d'un enfant et l'annonce d'un handicap."
+      ]
     }
   ],
   "sans_disposition": {

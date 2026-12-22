@@ -1250,6 +1250,111 @@
           }
         ]
       }
+    },
+    {
+      "id": "absences.controle",
+      "theme": "absences",
+      "effet": {
+        "debut": "2022-11-23",
+        "condition": "Article 22 dans sa rédaction de l'avenant n° 96 du 23 novembre 2022 (étendu par arrêté du 22 septembre 2023)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-22",
+      "source": [
+        {
+          "texte": "KALITEXT000023759095",
+          "titre_texte": "Convention collective nationale de l'immobilier, administrateurs de biens, sociétés immobilières, agents immobiliers, etc. (anciennement cabinets d'administrateurs de biens et des sociétés immobilières), du 9 septembre 1988",
+          "article": "KALIARTI000047171345",
+          "num": "22"
+        },
+        {
+          "texte": "KALITEXT000023759095",
+          "titre_texte": "Convention collective nationale de l'immobilier, administrateurs de biens, sociétés immobilières, agents immobiliers, etc. (anciennement cabinets d'administrateurs de biens et des sociétés immobilières), du 9 septembre 1988",
+          "article": "KALIARTI000054266935",
+          "num": "22"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "evenement": "mariage_pacs",
+            "libelle": "Mariage ou PACS du salarié",
+            "jours": 6,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "mariage_enfant",
+            "libelle": "Mariage dans la proche famille (enfant, ascendant, frère, sœur)",
+            "jours": 1,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_conjoint",
+            "libelle": "Décès du conjoint, partenaire de PACS ou concubin",
+            "jours": 3,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_parent",
+            "libelle": "Décès d'un ascendant (parents, grands-parents)",
+            "jours": 3,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_frere_soeur",
+            "libelle": "Décès d'un frère ou d'une sœur",
+            "jours": 3,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_beau_parent",
+            "libelle": "Décès d'un beau-parent",
+            "jours": 3,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_enfant",
+            "libelle": "Décès d'un enfant",
+            "jours": 5,
+            "unite": "ouvrables",
+            "condition": "7 jours ouvrés si l'enfant avait moins de 25 ans ou était parent ; plus congé de deuil de 8 jours"
+          },
+          {
+            "evenement": "deces_autre",
+            "libelle": "Décès d'un beau-frère ou d'une belle-sœur",
+            "jours": 1,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "autre",
+            "libelle": "Cérémonie religieuse d'un enfant",
+            "jours": 1,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "naissance",
+            "libelle": "Naissance",
+            "jours": 3,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "adoption",
+            "libelle": "Adoption",
+            "jours": 3,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "handicap_enfant",
+            "libelle": "Annonce d'un handicap, d'une pathologie chronique ou d'un cancer chez un enfant",
+            "jours": 2,
+            "unite": "ouvrables"
+          }
+        ]
+      },
+      "notes": [
+        "Avenant QVCT du 25 février 2026 (non étendu, en vigueur le 1er juillet 2026 pour ses adhérents) : 6 jours pour le conjoint ou un parent, 3 jours pour frère, sœur, beaux-parents et grands-parents, 14 ou 12 jours pour un enfant, 6 jours pour l'annonce d'un handicap, 5 ou 3 jours ouvrés non rémunérés pour enfant malade selon l'âge, 2 demi-journées pour préparer sa retraite.",
+        "Les minimums légaux plus favorables s'appliquent (art. L3142-4)."
+      ]
     }
   ],
   "sans_disposition": {

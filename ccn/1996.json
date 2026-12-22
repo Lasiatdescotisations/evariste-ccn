@@ -1779,6 +1779,103 @@
           }
         ]
       }
+    },
+    {
+      "id": "absences.controle",
+      "theme": "absences",
+      "effet": {
+        "debut": "2021-07-01",
+        "condition": "Article 26 révisé par l'avenant du 6 avril 2021 (étendu)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-22",
+      "source": [
+        {
+          "texte": "KALITEXT000005671152",
+          "titre_texte": "Convention collective nationale de la pharmacie d'officine du 3 décembre 1997.  Etendue par arrêté du 13 août 1998 (JO du 8 septembre 1998).",
+          "article": "KALIARTI000043992038",
+          "num": "26"
+        },
+        {
+          "texte": "KALITEXT000005671152",
+          "titre_texte": "Convention collective nationale de la pharmacie d'officine du 3 décembre 1997.  Etendue par arrêté du 13 août 1998 (JO du 8 septembre 1998).",
+          "article": "KALIARTI000055148831",
+          "num": "26"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "evenement": "mariage_pacs",
+            "libelle": "Mariage ou PACS du salarié",
+            "jours": 4,
+            "condition": "6 jours après 3 mois d'ancienneté"
+          },
+          {
+            "evenement": "mariage_enfant",
+            "libelle": "Mariage d'un enfant",
+            "jours": 1,
+            "condition": "2 jours après 3 mois"
+          },
+          {
+            "evenement": "autre",
+            "libelle": "Mariage d'un frère ou d'une sœur",
+            "jours": 1,
+            "anciennete_min_mois": 3
+          },
+          {
+            "evenement": "naissance",
+            "libelle": "Naissance",
+            "jours": 3
+          },
+          {
+            "evenement": "adoption",
+            "libelle": "Adoption",
+            "jours": 3
+          },
+          {
+            "evenement": "deces_conjoint",
+            "libelle": "Décès du conjoint, partenaire de PACS ou concubin",
+            "jours": 3,
+            "condition": "4 jours après 3 mois"
+          },
+          {
+            "evenement": "deces_parent",
+            "libelle": "Décès du père ou de la mère",
+            "jours": 3
+          },
+          {
+            "evenement": "deces_grand_parent",
+            "libelle": "Décès d'un grand-parent",
+            "jours": 1,
+            "condition": "2 jours après 3 mois"
+          },
+          {
+            "evenement": "deces_frere_soeur",
+            "libelle": "Décès d'un frère ou d'une sœur",
+            "jours": 3
+          },
+          {
+            "evenement": "deces_enfant",
+            "libelle": "Décès d'un enfant ou d'une personne de moins de 25 ans à charge",
+            "jours": 7
+          },
+          {
+            "evenement": "deces_beau_parent",
+            "libelle": "Décès d'un beau-parent",
+            "jours": 3
+          },
+          {
+            "evenement": "handicap_enfant",
+            "libelle": "Annonce d'un handicap chez un enfant",
+            "jours": 2
+          }
+        ]
+      },
+      "notes": [
+        "Avenant du 7 septembre 2026 (non étendu, applicable aux adhérents) : 14 jours pour le décès d'un enfant, 10 jours pour l'annonce d'un handicap, d'une pathologie chronique ou d'un cancer chez un enfant.",
+        "Les minimums légaux plus favorables s'appliquent (art. L3142-4)."
+      ]
     }
   ]
 }

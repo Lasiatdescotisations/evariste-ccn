@@ -1761,6 +1761,86 @@
       "notes": [
         "Reprise automatique de l'outil de calcul d'indemnités V4.10 (moteur contrôlé contre le simulateur du Code du travail numérique). Barème en mois de salaire de référence, calculé pour un salarié de 45 ans (et 58 ans si l'âge change le montant)."
       ]
+    },
+    {
+      "id": "absences.controle",
+      "theme": "absences",
+      "effet": {
+        "debut": "2020-07-17",
+        "condition": "Article 31 modifié par l'avenant n° 27 du 29 novembre 2019."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-22",
+      "source": [
+        {
+          "texte": "KALITEXT000020377916",
+          "titre_texte": "Convention collective nationale des entreprises du paysage du 10 octobre 2008",
+          "article": "KALIARTI000042201355",
+          "num": "31"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "evenement": "mariage_pacs",
+            "libelle": "Mariage ou PACS",
+            "jours": 4
+          },
+          {
+            "evenement": "mariage_enfant",
+            "libelle": "Mariage d'un enfant",
+            "jours": 2
+          },
+          {
+            "evenement": "deces_enfant",
+            "libelle": "Décès d'un enfant",
+            "jours": 5
+          },
+          {
+            "evenement": "deces_conjoint",
+            "libelle": "Décès du conjoint, concubin ou partenaire de PACS",
+            "jours": 4
+          },
+          {
+            "evenement": "deces_parent",
+            "libelle": "Décès du père ou de la mère",
+            "jours": 3
+          },
+          {
+            "evenement": "deces_beau_parent",
+            "libelle": "Décès d'un beau-parent",
+            "jours": 3
+          },
+          {
+            "evenement": "deces_frere_soeur",
+            "libelle": "Décès d'un frère ou d'une sœur",
+            "jours": 3
+          },
+          {
+            "evenement": "naissance",
+            "libelle": "Naissance",
+            "jours": 3
+          },
+          {
+            "evenement": "adoption",
+            "libelle": "Adoption (arrivée d'un enfant placé en vue d'adoption)",
+            "jours": 3
+          },
+          {
+            "evenement": "deces_grand_parent",
+            "libelle": "Décès d'un grand-parent, d'un beau-frère ou d'une belle-sœur",
+            "jours": 1
+          },
+          {
+            "evenement": "handicap_enfant",
+            "libelle": "Annonce d'un handicap chez un enfant",
+            "jours": 2
+          }
+        ]
+      },
+      "notes": [
+        "Les minimums légaux plus favorables s'appliquent (art. L3142-4), notamment 12 jours pour le décès d'un enfant."
+      ]
     }
   ],
   "sans_disposition": {

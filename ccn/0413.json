@@ -1656,6 +1656,104 @@
           "Nexem (ou établissement appliquant volontairement la CCN 66)"
         ]
       }
+    },
+    {
+      "id": "absences.controle",
+      "theme": "absences",
+      "effet": {
+        "debut": "2015-06-01",
+        "condition": "Article 24 modifié par l'avenant n° 330 du 14 janvier 2015 (non étendu)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-22",
+      "source": [
+        {
+          "texte": "KALITEXT000022192697",
+          "titre_texte": "Convention collective nationale de travail des établissements et services pour personnes inadaptées et handicapées du 15 mars 1966. Mise à jour au 15 septembre 1976.",
+          "article": "KALIARTI000031116469",
+          "num": "24"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "evenement": "mariage_pacs",
+            "libelle": "Mariage ou PACS du salarié",
+            "jours": 5,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "mariage_enfant",
+            "libelle": "Mariage d'un enfant",
+            "jours": 2,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "autre",
+            "libelle": "Mariage d'un frère ou d'une sœur",
+            "jours": 1,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_enfant",
+            "libelle": "Décès d'un enfant",
+            "jours": 5,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_conjoint",
+            "libelle": "Décès du conjoint ou du partenaire de PACS",
+            "jours": 5,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_parent",
+            "libelle": "Décès du père ou de la mère",
+            "jours": 2,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_frere_soeur",
+            "libelle": "Décès d'un frère ou d'une sœur",
+            "jours": 2,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_grand_parent",
+            "libelle": "Décès d'un grand-parent",
+            "jours": 2,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_beau_parent",
+            "libelle": "Décès d'un beau-parent",
+            "jours": 2,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_petit_enfant",
+            "libelle": "Décès d'un petit-enfant",
+            "jours": 2,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "naissance",
+            "libelle": "Naissance (père)",
+            "jours": 3,
+            "condition": "Congé légal de 3 jours, dans la quinzaine entourant la naissance"
+          },
+          {
+            "evenement": "adoption",
+            "libelle": "Enfant placé en vue d'adoption",
+            "jours": 3,
+            "condition": "Pour le père et la mère salariés"
+          }
+        ]
+      },
+      "notes": [
+        "Minimums : à prendre dans la quinzaine de l'événement ; 1 ou 2 jours de plus selon les délais de route.",
+        "Avenant n° 330 du 14 janvier 2015 non étendu : la CCN 66 s'applique aux adhérents (Nexem) et sur agrément."
+      ]
     }
   ],
   "notes": [

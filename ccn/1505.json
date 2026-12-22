@@ -1085,6 +1085,123 @@
           }
         ]
       }
+    },
+    {
+      "id": "absences.controle",
+      "theme": "absences",
+      "effet": {
+        "debut": "2022-01-01",
+        "condition": "Article 39.1 de la convention du 12 janvier 2021, étendue."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-22",
+      "source": [
+        {
+          "texte": "KALITEXT000043562679",
+          "titre_texte": "Convention collective nationale du commerce de détail alimentaire non spécialisé du 12 janvier 2021  (Avenant n° 138 du 12 janvier 2021) - Étendue par arrêté du 17 décembre 2021 JORF 23 décembre 2021",
+          "article": "KALIARTI000043562824",
+          "num": "39.1"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "evenement": "mariage_pacs",
+            "libelle": "Mariage ou PACS du salarié",
+            "jours": 4,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "autre",
+            "libelle": "Mariage d'un frère, d'une sœur ou d'un enfant du conjoint",
+            "jours": 1,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "mariage_enfant",
+            "libelle": "Mariage d'un descendant",
+            "jours": 1,
+            "unite": "ouvres",
+            "condition": "2 jours après 6 mois d'ancienneté"
+          },
+          {
+            "evenement": "naissance",
+            "libelle": "Naissance",
+            "jours": 3,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "adoption",
+            "libelle": "Adoption",
+            "jours": 3,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "deces_enfant",
+            "libelle": "Décès d'un enfant",
+            "jours": 5,
+            "unite": "ouvres",
+            "condition": "7 jours ouvrés si l'enfant avait moins de 25 ans ou était parent, ou pour une personne de moins de 25 ans à charge ; plus congé de deuil de 8 jours"
+          },
+          {
+            "evenement": "deces_conjoint",
+            "libelle": "Décès du conjoint, partenaire de PACS ou concubin",
+            "jours": 3,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "deces_parent",
+            "libelle": "Décès du père ou de la mère",
+            "jours": 3,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "deces_beau_parent",
+            "libelle": "Décès d'un beau-parent",
+            "jours": 3,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "deces_frere_soeur",
+            "libelle": "Décès d'un frère, d'une sœur, d'un demi-frère ou d'une demi-sœur",
+            "jours": 3,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "deces_autre",
+            "libelle": "Décès d'un beau-frère, d'une belle-sœur, d'un beau-fils ou d'une belle-fille",
+            "jours": 1,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "deces_petit_enfant",
+            "libelle": "Décès d'un petit-enfant",
+            "jours": 1,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "deces_grand_parent",
+            "libelle": "Décès d'un grand-parent (du salarié ou du conjoint)",
+            "jours": 1,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "handicap_enfant",
+            "libelle": "Annonce d'un handicap chez un enfant",
+            "jours": 2,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "autre",
+            "libelle": "Journée défense et citoyenneté",
+            "jours": 1,
+            "unite": "ouvres"
+          }
+        ]
+      },
+      "notes": [
+        "Les minimums légaux plus favorables s'appliquent (art. L3142-4 : 12 ou 14 jours pour un enfant, 5 jours pour l'annonce d'un handicap)."
+      ]
     }
   ],
   "sans_disposition": {

@@ -2183,6 +2183,91 @@
           }
         ]
       }
+    },
+    {
+      "id": "absences.controle",
+      "theme": "absences",
+      "effet": {
+        "debut": "2012-08-01",
+        "condition": "Article 4.10 de la convention du 26 juillet 2011."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-22",
+      "source": [
+        {
+          "texte": "KALITEXT000027172340",
+          "titre_texte": "Convention collective nationale des entreprises de propreté et services associés du 26 juillet 2011",
+          "article": "KALIARTI000027172421",
+          "num": "4.10"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "evenement": "mariage_pacs",
+            "libelle": "Mariage du salarié",
+            "jours": 4
+          },
+          {
+            "evenement": "deces_conjoint",
+            "libelle": "Décès du conjoint",
+            "jours": 3,
+            "condition": "2 jours pour le partenaire de PACS"
+          },
+          {
+            "evenement": "deces_enfant",
+            "libelle": "Décès d'un enfant",
+            "jours": 3
+          },
+          {
+            "evenement": "mariage_enfant",
+            "libelle": "Mariage d'un enfant",
+            "jours": 1,
+            "condition": "2 jours après 6 mois d'ancienneté"
+          },
+          {
+            "evenement": "deces_parent",
+            "libelle": "Décès du père ou de la mère",
+            "jours": 3
+          },
+          {
+            "evenement": "naissance",
+            "libelle": "Naissance",
+            "jours": 3
+          },
+          {
+            "evenement": "adoption",
+            "libelle": "Adoption (arrivée d'un enfant placé en vue d'adoption)",
+            "jours": 3
+          },
+          {
+            "evenement": "deces_frere_soeur",
+            "libelle": "Décès d'un frère ou d'une sœur",
+            "jours": 1
+          },
+          {
+            "evenement": "deces_beau_parent",
+            "libelle": "Décès d'un beau-parent",
+            "jours": 1
+          },
+          {
+            "evenement": "deces_grand_parent",
+            "libelle": "Décès d'un grand-parent",
+            "jours": 1,
+            "anciennete_min_mois": 6
+          },
+          {
+            "evenement": "deces_petit_enfant",
+            "libelle": "Décès d'un petit-enfant",
+            "jours": 1,
+            "anciennete_min_mois": 6
+          }
+        ]
+      },
+      "notes": [
+        "1 ou 2 jours supplémentaires non rémunérés sur demande.",
+        "Les minimums légaux plus favorables s'appliquent (art. L3142-4 : 3 jours pour un frère, une sœur ou un beau-parent, 12 jours pour un enfant)."
+      ]
     }
   ],
   "sans_disposition": {

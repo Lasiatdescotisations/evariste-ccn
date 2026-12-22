@@ -1382,6 +1382,102 @@
           }
         ]
       }
+    },
+    {
+      "id": "absences.controle",
+      "theme": "absences",
+      "effet": {
+        "debut": "2022-11-01",
+        "condition": "Article 10 réécrit par l'avenant du 27 juillet 2022, étendu par arrêté du 23 septembre 2022."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-22",
+      "source": [
+        {
+          "texte": "KALITEXT000027036235",
+          "titre_texte": "Convention collective nationale de l'esthétique-cosmétique et de l'enseignement technique et professionnel lié aux métiers de l'esthétique et de la parfumerie du 24 juin 2011",
+          "article": "KALIARTI000046440836",
+          "num": "10"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "evenement": "mariage_pacs",
+            "libelle": "Mariage ou PACS du salarié",
+            "jours": 4
+          },
+          {
+            "evenement": "mariage_enfant",
+            "libelle": "Mariage ou PACS d'un enfant",
+            "jours": 2
+          },
+          {
+            "evenement": "naissance",
+            "libelle": "Naissance",
+            "jours": 3,
+            "condition": "Dans les 6 mois suivant l'arrivée de l'enfant"
+          },
+          {
+            "evenement": "adoption",
+            "libelle": "Adoption",
+            "jours": 3,
+            "condition": "Dans les 6 mois suivant l'arrivée de l'enfant"
+          },
+          {
+            "evenement": "deces_conjoint",
+            "libelle": "Décès du conjoint, partenaire de PACS ou concubin",
+            "jours": 4
+          },
+          {
+            "evenement": "deces_frere_soeur",
+            "libelle": "Décès d'un frère ou d'une sœur",
+            "jours": 3
+          },
+          {
+            "evenement": "deces_parent",
+            "libelle": "Décès du père ou de la mère",
+            "jours": 3
+          },
+          {
+            "evenement": "deces_beau_parent",
+            "libelle": "Décès d'un beau-parent",
+            "jours": 3
+          },
+          {
+            "evenement": "deces_grand_parent",
+            "libelle": "Décès d'un grand-parent, arrière-grand-parent, beau-frère, belle-sœur, gendre, belle-fille, neveu ou nièce",
+            "jours": 1
+          },
+          {
+            "evenement": "deces_enfant",
+            "libelle": "Décès d'un enfant",
+            "jours": 7,
+            "unite": "ouvres",
+            "condition": "Fractionnable en 3 périodes ; plus congé de deuil de 8 jours ouvrés"
+          },
+          {
+            "evenement": "handicap_enfant",
+            "libelle": "Annonce d'un handicap chez un enfant",
+            "jours": 3
+          },
+          {
+            "evenement": "demenagement",
+            "libelle": "Déménagement",
+            "jours": 1,
+            "condition": "1 jour payé tous les 3 ans (et 1 jour non payé par an)"
+          },
+          {
+            "evenement": "enfant_malade",
+            "libelle": "Enfant malade (rémunéré)",
+            "jours": 1,
+            "condition": "Par an, sur justificatif, en plus des dispositions légales"
+          }
+        ]
+      },
+      "notes": [
+        "Les minimums légaux plus favorables s'appliquent (art. L3142-4), notamment 12 ou 14 jours pour le décès d'un enfant."
+      ]
     }
   ],
   "sans_disposition": {

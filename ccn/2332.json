@@ -1189,6 +1189,117 @@
           }
         ]
       }
+    },
+    {
+      "id": "absences.controle",
+      "theme": "absences",
+      "effet": {
+        "debut": "2026-03-06",
+        "condition": "Article VIII.4 mis à jour par l'avenant du 10 avril 2025, étendu par arrêté du 24 février 2026."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-22",
+      "source": [
+        {
+          "texte": "KALITEXT000005662356",
+          "titre_texte": "Convention collective nationale des entreprises d'architecture du 27 février 2003.  Etendue par arrêté du 6 janvier 2004 JORF 16 janvier 2004.",
+          "article": "KALIARTI000053628096",
+          "num": "VIII.4"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "evenement": "naissance",
+            "libelle": "Naissance",
+            "jours": 3,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "adoption",
+            "libelle": "Adoption (arrivée d'un enfant placé en vue d'adoption)",
+            "jours": 3,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "mariage_pacs",
+            "libelle": "Mariage, PACS ou concubinage notoire",
+            "jours": 5,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "mariage_enfant",
+            "libelle": "Mariage d'un enfant",
+            "jours": 2,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "autre",
+            "libelle": "Journée défense et citoyenneté",
+            "jours": 1,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "deces_conjoint",
+            "libelle": "Décès du conjoint",
+            "jours": 5,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "deces_enfant",
+            "libelle": "Décès d'un enfant",
+            "jours": 10,
+            "unite": "ouvres",
+            "condition": "12 jours si l'enfant avait moins de 25 ans ou était parent, ou pour une personne de moins de 25 ans à charge"
+          },
+          {
+            "evenement": "deces_parent",
+            "libelle": "Décès du père ou de la mère",
+            "jours": 3,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "deces_frere_soeur",
+            "libelle": "Décès d'un frère ou d'une sœur",
+            "jours": 3,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "deces_beau_parent",
+            "libelle": "Décès d'un beau-parent",
+            "jours": 3,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "deces_grand_parent",
+            "libelle": "Décès d'un grand-parent",
+            "jours": 3,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "deces_petit_enfant",
+            "libelle": "Décès d'un petit-enfant",
+            "jours": 3,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "deces_autre",
+            "libelle": "Décès d'un beau-frère ou d'une belle-sœur",
+            "jours": 3,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "handicap_enfant",
+            "libelle": "Annonce d'un handicap, d'une pathologie chronique ou d'un cancer chez un enfant",
+            "jours": 5,
+            "unite": "ouvres"
+          }
+        ]
+      },
+      "notes": [
+        "Préavis de 13 jours ouvrés pour le mariage, le mariage d'un enfant et la JDC.",
+        "Étendu sous réserve des articles L3142-1-1 et L3142-4 : 12 jours (14 avant 25 ans) pour le décès d'un enfant."
+      ]
     }
   ],
   "notes": [

@@ -861,6 +861,102 @@
       "notes": [
         "Taux globaux : la part conventionnelle est l'écart avec le taux légal (0,55 % ou 1 %)."
       ]
+    },
+    {
+      "id": "absences.controle",
+      "theme": "absences",
+      "effet": {
+        "debut": "2022-09-15",
+        "condition": "Article 6.4 de la convention."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-22",
+      "source": [
+        {
+          "texte": "KALITEXT000005649090",
+          "titre_texte": "Convention collective nationale des cabinets dentaires du 17 janvier 1992 - Étendue par arrêté du 2 avril 1992 JORF 9 avril 1992",
+          "article": "KALIARTI000047049667",
+          "num": "6.4"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "evenement": "mariage_pacs",
+            "libelle": "Mariage ou PACS",
+            "jours": 4,
+            "condition": "6 jours après 6 mois de présence"
+          },
+          {
+            "evenement": "mariage_enfant",
+            "libelle": "Mariage d'un enfant",
+            "jours": 1,
+            "condition": "2 jours après 6 mois de présence"
+          },
+          {
+            "evenement": "autre",
+            "libelle": "Mariage d'un frère ou d'une sœur",
+            "jours": 1,
+            "anciennete_min_mois": 6
+          },
+          {
+            "evenement": "deces_enfant",
+            "libelle": "Décès d'un enfant",
+            "jours": 6,
+            "condition": "7 jours si l'enfant avait moins de 25 ans ou était parent ; 7 jours pour une personne de moins de 25 ans à charge ; plus congé de deuil de 8 jours"
+          },
+          {
+            "evenement": "deces_conjoint",
+            "libelle": "Décès du conjoint, partenaire de PACS ou concubin",
+            "jours": 6
+          },
+          {
+            "evenement": "deces_parent",
+            "libelle": "Décès du père ou de la mère",
+            "jours": 3
+          },
+          {
+            "evenement": "deces_beau_parent",
+            "libelle": "Décès d'un beau-parent",
+            "jours": 3
+          },
+          {
+            "evenement": "deces_grand_parent",
+            "libelle": "Décès d'un grand-parent ou arrière-grand-parent",
+            "jours": 2
+          },
+          {
+            "evenement": "demenagement",
+            "libelle": "Déménagement",
+            "jours": 1,
+            "anciennete_min_mois": 6
+          },
+          {
+            "evenement": "naissance",
+            "libelle": "Naissance",
+            "jours": 3
+          },
+          {
+            "evenement": "adoption",
+            "libelle": "Adoption",
+            "jours": 3
+          },
+          {
+            "evenement": "autre",
+            "libelle": "Journée défense et citoyenneté",
+            "jours": 1
+          },
+          {
+            "evenement": "handicap_enfant",
+            "libelle": "Annonce d'un handicap, d'une pathologie chronique ou d'un cancer chez un enfant",
+            "jours": 2
+          }
+        ]
+      },
+      "notes": [
+        "+1 jour au-delà de 300 km du domicile, 2 jours au-delà de 600 km.",
+        "Les minimums légaux plus favorables s'appliquent (art. L3142-4)."
+      ]
     }
   ],
   "sans_disposition": {

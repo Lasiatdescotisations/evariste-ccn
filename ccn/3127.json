@@ -692,6 +692,86 @@
       "notes": [
         "Avenant de révision du 9 novembre 2018 non relu : taux à confirmer."
       ]
+    },
+    {
+      "id": "absences.controle",
+      "theme": "absences",
+      "effet": {
+        "debut": "2014-11-01",
+        "condition": "Convention du 20 septembre 2012, étendue par arrêté du 3 avril 2014."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-22",
+      "source": [
+        {
+          "texte": "KALITEXT000026943196",
+          "titre_texte": "Convention collective nationale des entreprises de services à la personne du 20 septembre 2012",
+          "article": "KALIARTI000027040676",
+          "num": "II.2.III"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "evenement": "mariage_pacs",
+            "libelle": "Mariage du salarié",
+            "jours": 5,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "mariage_enfant",
+            "libelle": "Mariage d'un enfant",
+            "jours": 1,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_enfant",
+            "libelle": "Décès d'un enfant (du salarié ou du conjoint)",
+            "jours": 2,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_conjoint",
+            "libelle": "Décès du conjoint ou partenaire de PACS",
+            "jours": 3,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_parent",
+            "libelle": "Décès du père ou de la mère",
+            "jours": 1,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_beau_parent",
+            "libelle": "Décès d'un beau-parent",
+            "jours": 1,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_frere_soeur",
+            "libelle": "Décès d'un frère ou d'une sœur",
+            "jours": 1,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "naissance",
+            "libelle": "Naissance",
+            "jours": 3,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "adoption",
+            "libelle": "Adoption (arrivée d'un enfant placé en vue d'adoption)",
+            "jours": 3,
+            "unite": "ouvrables"
+          }
+        ]
+      },
+      "notes": [
+        "À prendre dans la semaine qui entoure l'événement ; 1 jour non rémunéré de plus pour un déplacement de plus de 600 km.",
+        "Les minimums légaux plus favorables s'appliquent (art. L3142-4 : 3 jours pour un parent, un frère ou une sœur, 12 jours pour un enfant)."
+      ]
     }
   ],
   "sans_disposition": {

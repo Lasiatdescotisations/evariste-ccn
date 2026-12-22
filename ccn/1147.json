@@ -974,6 +974,89 @@
           }
         ]
       }
+    },
+    {
+      "id": "absences.controle",
+      "theme": "absences",
+      "effet": {
+        "debut": "2009-01-14",
+        "condition": "Article 40 modifié par l'avenant n° 50 du 14 janvier 2009."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-22",
+      "source": [
+        {
+          "texte": "KALITEXT000005681857",
+          "titre_texte": "Convention collective nationale du personnel des cabinets médicaux  du 14 octobre 1981",
+          "article": "KALIARTI000020714994",
+          "num": "40"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "evenement": "demenagement",
+            "libelle": "Déménagement",
+            "jours": 1
+          },
+          {
+            "evenement": "naissance",
+            "libelle": "Naissance",
+            "jours": 3,
+            "condition": "Congé légal (L3142-1)"
+          },
+          {
+            "evenement": "adoption",
+            "libelle": "Adoption (arrivée d'un enfant placé en vue d'adoption)",
+            "jours": 3,
+            "condition": "Congé légal (L3142-1)"
+          },
+          {
+            "evenement": "mariage_pacs",
+            "libelle": "Mariage ou PACS",
+            "jours": 5
+          },
+          {
+            "evenement": "mariage_enfant",
+            "libelle": "Mariage d'un enfant",
+            "jours": 2
+          },
+          {
+            "evenement": "autre",
+            "libelle": "Mariage d'un frère ou d'une sœur",
+            "jours": 1
+          },
+          {
+            "evenement": "deces_parent",
+            "libelle": "Décès d'un ascendant en ligne directe",
+            "jours": 2
+          },
+          {
+            "evenement": "deces_enfant",
+            "libelle": "Décès d'un descendant en ligne directe",
+            "jours": 2
+          },
+          {
+            "evenement": "deces_conjoint",
+            "libelle": "Décès du conjoint ou partenaire de PACS",
+            "jours": 5
+          },
+          {
+            "evenement": "deces_beau_parent",
+            "libelle": "Décès d'un beau-parent",
+            "jours": 1
+          },
+          {
+            "evenement": "deces_frere_soeur",
+            "libelle": "Décès d'un frère ou d'une sœur",
+            "jours": 1
+          }
+        ]
+      },
+      "notes": [
+        "+1 jour sur justification du déplacement ; à prendre dans les 15 jours entourant l'événement.",
+        "Les minimums légaux plus favorables s'appliquent (art. L3142-4)."
+      ]
     }
   ],
   "sans_disposition": {

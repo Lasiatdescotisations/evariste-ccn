@@ -2399,6 +2399,108 @@
           }
         ]
       }
+    },
+    {
+      "id": "absences.controle",
+      "theme": "absences",
+      "effet": {
+        "debut": "2012-02-23",
+        "condition": "Article 52 modifié par l'avenant n° 1 du 23 février 2012."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-22",
+      "source": [
+        {
+          "texte": "KALITEXT000005673619",
+          "titre_texte": "Convention collective nationale de commerces de gros du 23 juin 1970",
+          "article": "KALIARTI000026801972",
+          "num": "52"
+        },
+        {
+          "texte": "KALITEXT000005673619",
+          "titre_texte": "Convention collective nationale de commerces de gros du 23 juin 1970",
+          "article": "KALIARTI000005836428",
+          "num": "55"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "evenement": "mariage_pacs",
+            "libelle": "Mariage du salarié",
+            "jours": 4
+          },
+          {
+            "evenement": "mariage_enfant",
+            "libelle": "Mariage d'un enfant",
+            "jours": 2
+          },
+          {
+            "evenement": "deces_conjoint",
+            "libelle": "Décès du conjoint, partenaire de PACS ou concubin notoire",
+            "jours": 3
+          },
+          {
+            "evenement": "deces_enfant",
+            "libelle": "Décès d'un enfant",
+            "jours": 3
+          },
+          {
+            "evenement": "deces_parent",
+            "libelle": "Décès du père ou de la mère",
+            "jours": 2
+          },
+          {
+            "evenement": "deces_beau_parent",
+            "libelle": "Décès d'un beau-parent",
+            "jours": 2
+          },
+          {
+            "evenement": "deces_frere_soeur",
+            "libelle": "Décès d'un frère, d'une sœur, d'un beau-frère ou d'une belle-sœur",
+            "jours": 1
+          },
+          {
+            "evenement": "deces_grand_parent",
+            "libelle": "Décès d'un grand-parent",
+            "jours": 1
+          },
+          {
+            "evenement": "autre",
+            "libelle": "Communion solennelle d'un enfant",
+            "jours": 1
+          },
+          {
+            "evenement": "autre",
+            "libelle": "Journée défense et citoyenneté",
+            "jours": 1
+          },
+          {
+            "evenement": "demenagement",
+            "libelle": "Déménagement",
+            "jours": 1
+          },
+          {
+            "evenement": "naissance",
+            "libelle": "Naissance",
+            "jours": 3
+          },
+          {
+            "evenement": "adoption",
+            "libelle": "Adoption (arrivée d'un enfant placé en vue d'adoption)",
+            "jours": 3
+          },
+          {
+            "evenement": "enfant_malade",
+            "libelle": "Présence indispensable auprès d'un enfant malade",
+            "condition": "Absence justifiée (certificat médical), non rémunérée ; possibilité de prendre des congés payés acquis"
+          }
+        ]
+      },
+      "notes": [
+        "Sans condition d'ancienneté ; jours supplémentaires non payés possibles dans les cas sérieux.",
+        "Les minimums légaux plus favorables s'appliquent (art. L3142-4), notamment 3 jours pour un parent et 12 jours pour un enfant."
+      ]
     }
   ],
   "sans_disposition": {

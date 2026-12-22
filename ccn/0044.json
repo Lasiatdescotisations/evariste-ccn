@@ -1774,9 +1774,85 @@
         "Part employeur indiquée au minimum conventionnel (50 %).",
         "Date d'effet estimée au 1er janvier 2026."
       ]
+    },
+    {
+      "id": "absences.controle",
+      "theme": "absences",
+      "effet": {
+        "debut": "1989-10-11",
+        "condition": "Article 18 des clauses communes ; absence pour enfant hospitalisé depuis le 1er mars 2020 (accord du 12 février 2020).",
+        "debut_estime": true
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-22",
+      "source": [
+        {
+          "texte": "KALITEXT000005677744",
+          "titre_texte": "Convention collective nationale des industries chimiques et connexes du 30 décembre 1952",
+          "article": "KALIARTI000005846034",
+          "num": "18"
+        },
+        {
+          "texte": "KALITEXT000042598024",
+          "titre_texte": "Accord du 12 février 2020 relatif aux salaires minima au 1er mars 2020",
+          "article": "KALIARTI000042598035",
+          "num": "5"
+        },
+        {
+          "texte": "KALITEXT000005677744",
+          "titre_texte": "Convention collective nationale des industries chimiques et connexes du 30 décembre 1952",
+          "article": "KALIARTI000046046187",
+          "num": "13"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "evenement": "mariage_pacs",
+            "libelle": "Mariage du salarié",
+            "jours": 3,
+            "unite": "ouvrables",
+            "anciennete_min_mois": 12
+          },
+          {
+            "evenement": "deces_conjoint",
+            "libelle": "Décès du conjoint",
+            "jours": 1,
+            "unite": "ouvrables",
+            "anciennete_min_mois": 12
+          },
+          {
+            "evenement": "deces_enfant",
+            "libelle": "Décès d'un enfant",
+            "jours": 1,
+            "unite": "ouvrables",
+            "anciennete_min_mois": 12
+          },
+          {
+            "evenement": "deces_parent",
+            "libelle": "Décès du père ou de la mère",
+            "jours": 1,
+            "unite": "ouvrables",
+            "anciennete_min_mois": 12
+          },
+          {
+            "evenement": "enfant_malade",
+            "libelle": "Hospitalisation d'un enfant de moins de 16 ans (rémunérée)",
+            "jours": 2,
+            "condition": "1 jour pour une hospitalisation de jour, 2 jours si elle comprend une nuit ; 2 jours au plus par année civile ; bulletin d'hospitalisation sous 48 h ; pas de cumul avec un dispositif d'entreprise"
+          },
+          {
+            "evenement": "enfant_malade",
+            "libelle": "Enfant ou personne à charge gravement malade (non payée)",
+            "condition": "Autorisations d'absence non payées sur bulletin médical"
+          }
+        ]
+      },
+      "notes": [
+        "Les durées conventionnelles sont inférieures aux minimums légaux (art. L3142-4 : 4 jours pour le mariage, 3 jours pour le décès du conjoint ou d'un parent, 12 jours pour un enfant), qui s'appliquent.",
+        "Absence pour enfant hospitalisé : article de l'accord de salaires du 12 février 2020."
+      ]
     }
   ],
-  "sans_disposition": {
-    "absences": "Congés pour événements familiaux non relevés dans les clauses communes : minima légaux (L3142-4)."
-  }
+  "sans_disposition": {}
 }
