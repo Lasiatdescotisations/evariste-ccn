@@ -1659,8 +1659,8 @@
       "id": "contrats",
       "theme": "contrats_particuliers",
       "effet": {
-        "debut": "2026-12-18",
-        "condition": "Texte en vigueur relu le 18/12/2026 ; date d'effet non relevée."
+        "debut": "2019-08-07",
+        "condition": "Source la plus récente : Avenant du 1er février 2019 (emploi saisonnier), étendu (JO du 06/08/2019), applicable à toute la branche depuis le 07/08/2019. Autres sources : article VI.1 de la convention du 15 mars 2013, version étendue en vigueur depuis le 12/01/2016."
       },
       "statut": "relu",
       "verifie_le": "2026-12-18",
@@ -1668,14 +1668,8 @@
         {
           "texte": "KALITEXT000028201051",
           "titre_texte": "Texte de base : Nouvelle convention collective nationale des vins, cidres, jus de fruits, sirops, spiritueux et liqueurs de France du 15 mars 2013",
-          "article": "KALIARTI000032274516",
+          "article": "KALIARTI000032274852",
           "num": "VI. 1"
-        },
-        {
-          "texte": "KALITEXT000005651782",
-          "titre_texte": "Texte de base : Convention collective nationale des vins, cidres, jus de fruits, sirops, spiritueux et liqueurs de France du 13 février 1969.  Etendue par arrêté du 1er juin 1973 JONC 2 septembre 1973.",
-          "article": "KALIARTI000005785287",
-          "num": "32 Quater (1)"
         },
         {
           "texte": "KALITEXT000038655416",
@@ -1724,11 +1718,6 @@
             ]
           },
           {
-            "type": "intermittent",
-            "libelle": "Contrat de travail intermittent",
-            "article": "32 quater"
-          },
-          {
             "type": "saisonnier",
             "libelle": "Emploi saisonnier",
             "article": "Avenant du 1er février 2019"
@@ -1737,6 +1726,41 @@
       },
       "notes": [
         "À partir de 26 ans, le légal (100 % du SMIC) est plus favorable que le barème « 21 ans et plus »."
+      ]
+    },
+    {
+      "id": "contrats.adherents",
+      "theme": "contrats_particuliers",
+      "champ": {
+        "adherents": [
+          "organisation signataire"
+        ]
+      },
+      "effet": {
+        "debut": "2013-03-15",
+        "condition": "Article IV.14 de la convention du 15 mars 2013, non étendu : en vigueur depuis le 15/03/2013 pour les entreprises adhérentes à une organisation signataire."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-22",
+      "source": [
+        {
+          "texte": "KALITEXT000028201051",
+          "titre_texte": "Nouvelle convention collective nationale des vins, cidres, jus de fruits, sirops, spiritueux et liqueurs de France du 15 mars 2013",
+          "article": "KALIARTI000028201300",
+          "num": "IV.14"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "intermittent",
+            "libelle": "Temps partiel annualisé (travail intermittent)",
+            "article": "IV.14.3"
+          }
+        ]
+      },
+      "notes": [
+        "L'article 32 quater de la convention de 1969 (contrat de travail intermittent) n'est plus en vigueur depuis 1994 : pas de clause étendue pour les autres entreprises."
       ]
     },
     {
