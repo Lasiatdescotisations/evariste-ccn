@@ -2852,6 +2852,65 @@
       "notes": [
         "Durée du congé de maternité légal minimum."
       ]
+    },
+    {
+      "id": "deplacements.controle",
+      "theme": "deplacements",
+      "effet": {
+        "debut": "2026-09-01",
+        "condition": "Accord du 1er juillet 2026, non étendu : applicable aux entreprises adhérentes des organisations signataires (115,70 € jusqu'au 31/08/2026)."
+      },
+      "champ": {
+        "adherents": [
+          "organisation signataire"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-22",
+      "source": [
+        {
+          "texte": "KALITEXT000054981887",
+          "titre_texte": "Accord du 1er juillet 2026 relatif aux salaires pour l'année 2026",
+          "article": "KALIARTI000054981901",
+          "num": "2"
+        },
+        {
+          "texte": "KALITEXT000005662413",
+          "titre_texte": "Convention collective nationale pour les entreprises artistiques et culturelles",
+          "article": "KALIARTI000020810253",
+          "num": "VIII.2"
+        }
+      ],
+      "parametres": {
+        "frais": [
+          {
+            "type": "grand_deplacement",
+            "libelle": "Indemnité de déplacement (journée complète)",
+            "montant": 119.4,
+            "condition": "Ventilée en 2 repas, chambre et petit déjeuner",
+            "article": "VIII.2"
+          },
+          {
+            "type": "repas",
+            "libelle": "Chaque repas principal",
+            "montant": 21.4,
+            "article": "VIII.2"
+          },
+          {
+            "type": "chambre",
+            "libelle": "Chambre et petit déjeuner",
+            "montant": 76.6,
+            "article": "VIII.2"
+          },
+          {
+            "type": "petit_dejeuner",
+            "libelle": "Petit déjeuner seul",
+            "montant": 7.5,
+            "condition": "Indemnité de petit déjeuner déconnectée de la nuitée",
+            "article": "VIII.2"
+          }
+        ]
+      }
     }
   ],
   "sans_disposition": {

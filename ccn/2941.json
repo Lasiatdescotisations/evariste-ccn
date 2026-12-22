@@ -1481,6 +1481,58 @@
           }
         ]
       }
+    },
+    {
+      "id": "deplacements.controle",
+      "theme": "deplacements",
+      "effet": {
+        "debut": "2026-06-01",
+        "condition": "Article 14 dans sa version du 1er juin 2026 (avenant n° 76/2026 agréé, non étendu : adhérents de l'USB-domicile)."
+      },
+      "champ": {
+        "adherents": [
+          "USB-domicile"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-22",
+      "source": [
+        {
+          "texte": "KALITEXT000054880784",
+          "titre_texte": "Avenant n° 76/2026 du 24 mars 2026 relatif aux frais de déplacement",
+          "article": "KALIARTI000054880788",
+          "num": "1er"
+        },
+        {
+          "texte": "KALITEXT000025805457",
+          "titre_texte": "Convention collective nationale de la branche de l'aide, de l'accompagnement, des soins et des services à domicile",
+          "article": "KALIARTI000054886765",
+          "num": "14"
+        }
+      ],
+      "parametres": {
+        "frais": [
+          {
+            "type": "autre",
+            "libelle": "Indemnité kilométrique voiture personnelle (par km)",
+            "montant": 0.4,
+            "condition": "Usage pour les besoins du service",
+            "article": "14.2"
+          },
+          {
+            "type": "autre",
+            "libelle": "Indemnité kilométrique deux-roues à moteur ou quadricycle léger (par km)",
+            "montant": 0.16,
+            "article": "14.2"
+          },
+          {
+            "type": "autre",
+            "libelle": "Indemnité kilométrique vélo ou trottinette électrique (par km)",
+            "montant": 0.1,
+            "article": "14.2"
+          }
+        ]
+      }
     }
   ],
   "sans_disposition": {

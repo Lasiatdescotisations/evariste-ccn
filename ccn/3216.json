@@ -2959,6 +2959,41 @@
       "notes": [
         "Le barème légal s'applique s'il est plus favorable (art. D6222-26 pour l'apprentissage, D6325-15 et D6325-18 pour le contrat de professionnalisation)."
       ]
+    },
+    {
+      "id": "deplacements.controle",
+      "theme": "deplacements",
+      "effet": {
+        "debut": "2017-04-01",
+        "condition": "Article 1.15 de la convention, en vigueur depuis le 01/04/2017."
+      },
+      "champ": {
+        "categories": [
+          "ouvrier"
+        ],
+        "activite": "Chauffeurs"
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-22",
+      "source": [
+        {
+          "texte": "KALITEXT000032593548",
+          "titre_texte": "Convention collective nationale des salariés du négoce des matériaux de construction du 8 décembre 2015",
+          "article": "KALIARTI000032593626",
+          "num": "1.15"
+        }
+      ],
+      "parametres": {
+        "frais": [
+          {
+            "type": "repas",
+            "libelle": "Indemnité de repas des chauffeurs",
+            "montant": 10.97,
+            "condition": "2,5 MG minimum par repas, dans la limite du barème URSSAF ; repas pris à l'extérieur du fait d'un déplacement",
+            "article": "1.15"
+          }
+        ]
+      }
     }
   ],
   "notes": [

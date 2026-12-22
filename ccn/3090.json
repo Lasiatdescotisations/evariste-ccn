@@ -1462,6 +1462,52 @@
           "Au 1er janvier 2027 : socle 1,60 %, annexe II 1,94 % ; socle 1,75 % en 2028. Salariés hors intermittents du spectacle."
         ]
       }
+    },
+    {
+      "id": "deplacements.controle",
+      "theme": "deplacements",
+      "effet": {
+        "debut": "2026-09-01",
+        "condition": "Avenant du 23 juillet 2026, non étendu : applicable aux entreprises adhérentes des organisations signataires (spectacles de chanson, variétés, jazz, musiques actuelles)."
+      },
+      "champ": {
+        "adherents": [
+          "organisation signataire"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-22",
+      "source": [
+        {
+          "texte": "KALITEXT000055221771",
+          "titre_texte": "Avenant du 23 juillet 2026 relatif aux salaires minimaux applicables au 1er septembre 2026",
+          "article": "KALIARTI000055221786",
+          "num": "non numéroté"
+        }
+      ],
+      "parametres": {
+        "frais": [
+          {
+            "type": "grand_deplacement",
+            "libelle": "Indemnité journalière de déplacement en France",
+            "montant": 107.58,
+            "condition": "Tout le personnel",
+            "article": "annexe salaires"
+          },
+          {
+            "type": "chambre",
+            "libelle": "Chambre et petit déjeuner",
+            "montant": 71.33,
+            "article": "annexe salaires"
+          },
+          {
+            "type": "repas",
+            "libelle": "Chaque repas principal",
+            "montant": 18.12,
+            "article": "annexe salaires"
+          }
+        ]
+      }
     }
   ],
   "sans_disposition": {

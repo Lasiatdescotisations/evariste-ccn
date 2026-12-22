@@ -1823,6 +1823,44 @@
       "notes": [
         "Reprise automatique de l'outil de calcul d'indemnités V4.10 (moteur contrôlé contre le simulateur du Code du travail numérique). Barème en mois de salaire de référence, calculé pour un salarié de 45 ans (et 58 ans si l'âge change le montant)."
       ]
+    },
+    {
+      "id": "deplacements.controle",
+      "theme": "deplacements",
+      "effet": {
+        "debut": "2021-04-01",
+        "condition": "Articles 32 et 33 de la convention, en vigueur depuis le 01/04/2021."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-22",
+      "source": [
+        {
+          "texte": "KALITEXT000043075158",
+          "titre_texte": "Convention collective nationale des entreprises de travaux et services agricoles, ruraux et forestiers du 8 octobre 2020",
+          "article": "KALIARTI000043075395",
+          "num": "32"
+        },
+        {
+          "texte": "KALITEXT000043075158",
+          "titre_texte": "Convention collective nationale des entreprises de travaux et services agricoles, ruraux et forestiers du 8 octobre 2020",
+          "article": "KALIARTI000043075397",
+          "num": "33.1"
+        }
+      ],
+      "parametres": {
+        "frais": [
+          {
+            "type": "repas",
+            "libelle": "Indemnité de repas",
+            "montant": 8.78,
+            "condition": "2 MG ; impossibilité de rentrer déjeuner au domicile pour le travail, sauf titres-restaurants",
+            "article": "32"
+          }
+        ]
+      },
+      "notes": [
+        "Indemnité kilométrique sur le barème fiscal (art. 33.1 et 33.2)."
+      ]
     }
   ],
   "sans_disposition": {

@@ -1814,6 +1814,49 @@
       "notes": [
         "16 semaines à 100 % du traitement net, sans condition d'ancienneté."
       ]
+    },
+    {
+      "id": "deplacements.controle",
+      "theme": "deplacements",
+      "effet": {
+        "debut": "1967-07-01",
+        "debut_estime": true,
+        "condition": "Avenant du 1er juillet 1967 (ouvriers de la construction et de l'installation de matériels industriels en plastiques)."
+      },
+      "champ": {
+        "categories": [
+          "ouvrier"
+        ],
+        "activite": "Construction et installation de matériels industriels en plastiques"
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-22",
+      "source": [
+        {
+          "texte": "KALITEXT000005682038",
+          "titre_texte": "Avenant du 1er juillet 1967 relatif au personnel relevant de la construction et de l'installation de matériels industriels en plastiques",
+          "article": "KALIARTI000005856438",
+          "num": "3"
+        }
+      ],
+      "parametres": {
+        "frais": [
+          {
+            "type": "repas",
+            "libelle": "Indemnité de repas (petit déplacement)",
+            "montant": 17.56,
+            "condition": "4 MG ; déjeuner hors du lieu habituel, sauf embauche sur le lieu de travail ou repas fourni",
+            "article": "3 B 3°"
+          },
+          {
+            "type": "grand_deplacement",
+            "libelle": "Indemnité journalière de petits frais supplémentaires (grand déplacement)",
+            "montant": 13.17,
+            "condition": "3 MG par jour, en plus des frais de séjour remboursés sur état ou au forfait",
+            "article": "3 C 4°"
+          }
+        ]
+      }
     }
   ],
   "sans_disposition": {}

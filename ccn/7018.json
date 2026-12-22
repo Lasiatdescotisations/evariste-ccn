@@ -1841,6 +1841,70 @@
       "notes": [
         "Les minimums légaux plus favorables s'appliquent (art. L3142-4), notamment 12 jours pour le décès d'un enfant."
       ]
+    },
+    {
+      "id": "deplacements.controle",
+      "theme": "deplacements",
+      "effet": {
+        "debut": "2023-01-01",
+        "condition": "Article 6 de la convention dans sa version en vigueur depuis le 01/01/2023."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-22",
+      "source": [
+        {
+          "texte": "KALITEXT000020377916",
+          "titre_texte": "Convention collective nationale des entreprises du paysage du 10 octobre 2008",
+          "article": "KALIARTI000046604771",
+          "num": "6"
+        }
+      ],
+      "parametres": {
+        "frais": [
+          {
+            "type": "repas",
+            "libelle": "Indemnité de panier",
+            "montant": 10.97,
+            "condition": "2,5 MG ; trajet en temps de travail effectif ou salarié se rendant au chantier par ses propres moyens, hors déjeuner à l'entreprise ou au domicile",
+            "article": "6.1 et 6.2 a"
+          },
+          {
+            "type": "autre",
+            "libelle": "Petit déplacement 0 à 5 km (panier et trajet)",
+            "montant": 13.17,
+            "condition": "3 MG minimum ; transport fourni par l'entreprise depuis le siège ou le dépôt",
+            "article": "6.2 b"
+          },
+          {
+            "type": "autre",
+            "libelle": "Petit déplacement plus de 5 à 20 km",
+            "montant": 19.75,
+            "condition": "4,5 MG minimum",
+            "article": "6.2 b"
+          },
+          {
+            "type": "autre",
+            "libelle": "Petit déplacement plus de 20 à 30 km",
+            "montant": 24.14,
+            "condition": "5,5 MG minimum",
+            "article": "6.2 b"
+          },
+          {
+            "type": "autre",
+            "libelle": "Petit déplacement plus de 30 à 50 km",
+            "montant": 28.53,
+            "condition": "6,5 MG minimum",
+            "article": "6.2 b"
+          },
+          {
+            "type": "autre",
+            "libelle": "Petit déplacement plus de 50 à 70 km",
+            "montant": 30.73,
+            "condition": "7 MG minimum ; zones à faible densité où le trajet normal est fixé à 70 km",
+            "article": "6.2 b"
+          }
+        ]
+      }
     }
   ],
   "sans_disposition": {
