@@ -2875,6 +2875,78 @@
           }
         ]
       }
+    },
+    {
+      "id": "contrats.controle",
+      "theme": "contrats_particuliers",
+      "effet": {
+        "debut": "2021-09-01",
+        "debut_estime": true,
+        "condition": "Accord du 6 mai 2021, barème applicable au 1er septembre 2021."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-22",
+      "source": [
+        {
+          "texte": "KALITEXT000044159887",
+          "titre_texte": "Accord du 6 mai 2021 relatif à la formation professionnelle et à l'alternance",
+          "article": "KALIARTI000044159909",
+          "num": "4"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "apprentissage",
+            "libelle": "Apprentis : barème de branche",
+            "article": "Accord du 6 mai 2021 relatif à la formation professionnelle et à l'alternance, art. 4",
+            "baremes": [
+              {
+                "public": "16-17 ans",
+                "taux": [
+                  40,
+                  50,
+                  60
+                ],
+                "base": "smic_ou_minimum",
+                "cle_legale": "app_16_17"
+              },
+              {
+                "public": "18-20 ans",
+                "taux": [
+                  50,
+                  60,
+                  70
+                ],
+                "base": "smic_ou_minimum",
+                "cle_legale": "app_18_20"
+              },
+              {
+                "public": "21-25 ans",
+                "taux": [
+                  55,
+                  65,
+                  80
+                ],
+                "base": "smic_ou_minimum",
+                "cle_legale": "app_21_25"
+              },
+              {
+                "public": "26 ans et plus",
+                "taux": [
+                  100
+                ],
+                "base": "smic_ou_minimum",
+                "cle_legale": "app_26"
+              }
+            ],
+            "texte": "% du SMIC ou du minimum conventionnel, au plus favorable. Contrat de professionnalisation : prime de 10 % des salaires de base en cas d'obtention d'un CQP."
+          }
+        ]
+      },
+      "notes": [
+        "Le barème légal s'applique s'il est plus favorable (art. D6222-26 pour l'apprentissage, D6325-15 et D6325-18 pour le contrat de professionnalisation)."
+      ]
     }
   ],
   "notes": [

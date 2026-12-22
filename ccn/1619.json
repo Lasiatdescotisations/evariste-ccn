@@ -957,6 +957,55 @@
         "+1 jour au-delà de 300 km du domicile, 2 jours au-delà de 600 km.",
         "Les minimums légaux plus favorables s'appliquent (art. L3142-4)."
       ]
+    },
+    {
+      "id": "contrats.controle",
+      "theme": "contrats_particuliers",
+      "effet": {
+        "debut": "2026-01-01",
+        "debut_estime": true,
+        "condition": "Accord de salaires du 12 février 2026, au 1er janvier 2026."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-22",
+      "source": [
+        {
+          "texte": "KALITEXT000054880705",
+          "titre_texte": "Accord du 12 février 2026 relatif aux salaires au 1er janvier 2026",
+          "article": "KALIARTI000054880716",
+          "num": "non numéroté"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "professionnalisation",
+            "libelle": "Contrat de professionnalisation : barème de branche",
+            "article": "Accord du 12 février 2026 relatif aux salaires au 1er janvier 2026",
+            "baremes": [
+              {
+                "public": "Moins de 26 ans",
+                "taux": [
+                  90
+                ],
+                "base": "smic"
+              },
+              {
+                "public": "26 ans et plus",
+                "taux": [
+                  100
+                ],
+                "base": "smic",
+                "cle_legale": "pro_26"
+              }
+            ],
+            "texte": "Prothésistes dentaires de 26 ans et plus : 85 % du taux horaire du niveau visé (16,34 € pour le BP, 20,21 € pour le BTM)."
+          }
+        ]
+      },
+      "notes": [
+        "Le barème légal s'applique s'il est plus favorable (art. D6222-26 pour l'apprentissage, D6325-15 et D6325-18 pour le contrat de professionnalisation)."
+      ]
     }
   ],
   "sans_disposition": {

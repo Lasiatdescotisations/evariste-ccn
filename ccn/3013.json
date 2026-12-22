@@ -1440,6 +1440,83 @@
       "notes": [
         "En plus des contributions légales (0,55 % et 1 %)."
       ]
+    },
+    {
+      "id": "contrats.controle",
+      "theme": "contrats_particuliers",
+      "effet": {
+        "debut": "2015-09-16",
+        "debut_estime": true,
+        "condition": "Accord du 16 septembre 2015 sur la formation professionnelle (date de signature)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-22",
+      "source": [
+        {
+          "texte": "KALITEXT000032003321",
+          "titre_texte": "Accord du 16 septembre 2015 relatif à la formation professionnelle",
+          "article": "KALIARTI000045535371",
+          "num": "5"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "professionnalisation",
+            "libelle": "Contrat de professionnalisation : barème de branche (1re et 2e année)",
+            "article": "Accord du 16 septembre 2015 relatif à la formation professionnelle, art. 5",
+            "baremes": [
+              {
+                "public": "Moins de 21 ans",
+                "taux": [
+                  60,
+                  70
+                ],
+                "base": "smic",
+                "cle_legale": "pro_moins_21"
+              },
+              {
+                "public": "Moins de 21 ans, bac pro ou supérieur",
+                "taux": [
+                  65,
+                  75
+                ],
+                "base": "smic"
+              },
+              {
+                "public": "21-25 ans",
+                "taux": [
+                  75,
+                  80
+                ],
+                "base": "smic",
+                "cle_legale": "pro_21_25"
+              },
+              {
+                "public": "21-25 ans, bac pro ou supérieur",
+                "taux": [
+                  80,
+                  90
+                ],
+                "base": "smic"
+              },
+              {
+                "public": "26 ans et plus",
+                "taux": [
+                  85,
+                  100
+                ],
+                "base": "minimum_conventionnel",
+                "cle_legale": "pro_26"
+              }
+            ],
+            "texte": "26 ans et plus : 85 % puis 100 % du minimum conventionnel, sans être inférieur au SMIC."
+          }
+        ]
+      },
+      "notes": [
+        "Le barème légal s'applique s'il est plus favorable (art. D6222-26 pour l'apprentissage, D6325-15 et D6325-18 pour le contrat de professionnalisation)."
+      ]
     }
   ],
   "sans_disposition": {

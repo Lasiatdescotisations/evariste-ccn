@@ -1431,6 +1431,64 @@
         "Sans condition d'ancienneté.",
         "Les minimums légaux plus favorables s'appliquent (art. L3142-4), notamment 12 jours pour le décès d'un enfant."
       ]
+    },
+    {
+      "id": "contrats.controle",
+      "theme": "contrats_particuliers",
+      "effet": {
+        "debut": "2012-07-02",
+        "debut_estime": true,
+        "condition": "Avenant n° 28 du 2 juillet 2012 (date de signature)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-22",
+      "source": [
+        {
+          "texte": "KALITEXT000026695505",
+          "titre_texte": "Avenant n° 28 du 2 juillet 2012 relatif aux rémunérations des apprentis",
+          "article": "KALIARTI000026695511",
+          "num": "2"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "apprentissage",
+            "libelle": "Apprentis préparant un niveau IV après un diplôme de coiffure de niveau V",
+            "article": "Avenant n° 28 du 2 juillet 2012 relatif aux rémunérations des apprentis, art. 2",
+            "baremes": [
+              {
+                "public": "16-17 ans",
+                "taux": [
+                  57,
+                  67
+                ],
+                "base": "smic"
+              },
+              {
+                "public": "18-20 ans",
+                "taux": [
+                  67,
+                  77
+                ],
+                "base": "smic"
+              },
+              {
+                "public": "21 ans et plus",
+                "taux": [
+                  80,
+                  80
+                ],
+                "base": "smic"
+              }
+            ],
+            "texte": "Barème du brevet professionnel après un CAP ; les autres apprentis suivent le barème légal."
+          }
+        ]
+      },
+      "notes": [
+        "Le barème légal s'applique s'il est plus favorable (art. D6222-26 pour l'apprentissage, D6325-15 et D6325-18 pour le contrat de professionnalisation)."
+      ]
     }
   ],
   "sans_disposition": {

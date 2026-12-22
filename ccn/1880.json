@@ -2183,6 +2183,78 @@
           }
         ]
       }
+    },
+    {
+      "id": "contrats.controle",
+      "theme": "contrats_particuliers",
+      "effet": {
+        "debut": "2019-10-02",
+        "debut_estime": true,
+        "condition": "Accord du 2 octobre 2019 sur la formation professionnelle (date de signature)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-22",
+      "source": [
+        {
+          "texte": "KALITEXT000041788662",
+          "titre_texte": "Accord du 2 octobre 2019 relatif à la formation professionnelle",
+          "article": "KALIARTI000041788734",
+          "num": "10"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "apprentissage",
+            "libelle": "Apprentis : barème de branche",
+            "article": "Accord du 2 octobre 2019 relatif à la formation professionnelle, art. 10",
+            "baremes": [
+              {
+                "public": "Moins de 18 ans",
+                "taux": [
+                  30,
+                  42,
+                  58
+                ],
+                "base": "smic",
+                "cle_legale": "app_16_17"
+              },
+              {
+                "public": "18-20 ans",
+                "taux": [
+                  46,
+                  54,
+                  70
+                ],
+                "base": "smic",
+                "cle_legale": "app_18_20"
+              },
+              {
+                "public": "21-25 ans",
+                "taux": [
+                  58,
+                  66,
+                  83
+                ],
+                "base": "smic_ou_minimum",
+                "cle_legale": "app_21_25"
+              },
+              {
+                "public": "26 ans et plus",
+                "taux": [
+                  100
+                ],
+                "base": "smic_ou_minimum",
+                "cle_legale": "app_26"
+              }
+            ],
+            "texte": "21-25 ans : sans être inférieur à 53 / 61 / 78 % du minimum conventionnel."
+          }
+        ]
+      },
+      "notes": [
+        "Le barème légal s'applique s'il est plus favorable (art. D6222-26 pour l'apprentissage, D6325-15 et D6325-18 pour le contrat de professionnalisation)."
+      ]
     }
   ],
   "sans_disposition": {

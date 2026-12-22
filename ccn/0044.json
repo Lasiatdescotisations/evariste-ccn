@@ -1852,6 +1852,70 @@
         "Les durées conventionnelles sont inférieures aux minimums légaux (art. L3142-4 : 4 jours pour le mariage, 3 jours pour le décès du conjoint ou d'un parent, 12 jours pour un enfant), qui s'appliquent.",
         "Absence pour enfant hospitalisé : article de l'accord de salaires du 12 février 2020."
       ]
+    },
+    {
+      "id": "contrats.controle",
+      "theme": "contrats_particuliers",
+      "effet": {
+        "debut": "2021-06-29",
+        "debut_estime": true,
+        "condition": "Accord du 29 juin 2021 sur l'alternance (date de signature)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-22",
+      "source": [
+        {
+          "texte": "KALITEXT000044339798",
+          "titre_texte": "Accord du 29 juin 2021 relatif au développement de l'alternance",
+          "article": "KALIARTI000044339860",
+          "num": "6"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "apprentissage",
+            "libelle": "Apprentis : barème de branche",
+            "article": "Accord du 29 juin 2021 relatif au développement de l'alternance, art. 6",
+            "baremes": [
+              {
+                "public": "16-17 ans",
+                "taux": [
+                  35,
+                  45,
+                  55
+                ],
+                "base": "smic",
+                "cle_legale": "app_16_17"
+              },
+              {
+                "public": "18-20 ans",
+                "taux": [
+                  55,
+                  65,
+                  80
+                ],
+                "base": "smic",
+                "cle_legale": "app_18_20"
+              },
+              {
+                "public": "21-25 ans",
+                "taux": [
+                  55,
+                  65,
+                  80
+                ],
+                "base": "smic_ou_minimum",
+                "cle_legale": "app_21_25"
+              }
+            ],
+            "texte": "21-25 ans : % du SMIC ou, s'il est supérieur, 53 / 61 / 78 % du minimum conventionnel de l'emploi."
+          }
+        ]
+      },
+      "notes": [
+        "Le barème légal s'applique s'il est plus favorable (art. D6222-26 pour l'apprentissage, D6325-15 et D6325-18 pour le contrat de professionnalisation)."
+      ]
     }
   ],
   "sans_disposition": {}

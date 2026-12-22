@@ -1900,6 +1900,130 @@
           }
         ]
       }
+    },
+    {
+      "id": "contrats.controle",
+      "theme": "contrats_particuliers",
+      "effet": {
+        "debut": "2020-06-25",
+        "debut_estime": true,
+        "condition": "Accord GPEC et formation du 25 juin 2020 (date de signature)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-22",
+      "source": [
+        {
+          "texte": "KALITEXT000043074464",
+          "titre_texte": "Accord du 25 juin 2020 relatif à la gestion prévisionnelle des emplois et des compétences (GPEC) et à la formation professionnelle tout au long de la vie",
+          "article": "KALIARTI000043074560",
+          "num": "17.1"
+        },
+        {
+          "texte": "KALITEXT000043074464",
+          "titre_texte": "Accord du 25 juin 2020 relatif à la gestion prévisionnelle des emplois et des compétences (GPEC) et à la formation professionnelle tout au long de la vie",
+          "article": "KALIARTI000043074566",
+          "num": "17.2.3"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "apprentissage",
+            "libelle": "Apprentis : barème de branche",
+            "article": "Accord du 25 juin 2020 relatif à la gestion prévisionnelle des emplois et des compétences (GPEC) et à la formation professionnelle tout au long de la vie, art. 17.1",
+            "baremes": [
+              {
+                "public": "Moins de 18 ans",
+                "taux": [
+                  30,
+                  42,
+                  58
+                ],
+                "base": "smic",
+                "cle_legale": "app_16_17"
+              },
+              {
+                "public": "18-20 ans",
+                "taux": [
+                  46,
+                  54,
+                  70
+                ],
+                "base": "smic",
+                "cle_legale": "app_18_20"
+              },
+              {
+                "public": "21-25 ans",
+                "taux": [
+                  58,
+                  66,
+                  83
+                ],
+                "base": "smic_ou_minimum",
+                "cle_legale": "app_21_25"
+              },
+              {
+                "public": "26 ans et plus",
+                "taux": [
+                  100
+                ],
+                "base": "smic_ou_minimum",
+                "cle_legale": "app_26"
+              }
+            ],
+            "texte": "21-25 ans : sans être inférieur à 53 / 61 / 78 % du minimum conventionnel."
+          },
+          {
+            "type": "professionnalisation",
+            "libelle": "Contrat de professionnalisation : barème de branche",
+            "article": "Accord du 25 juin 2020 relatif à la gestion prévisionnelle des emplois et des compétences (GPEC) et à la formation professionnelle tout au long de la vie, art. 17.2.3",
+            "baremes": [
+              {
+                "public": "Moins de 21 ans",
+                "taux": [
+                  65
+                ],
+                "base": "smic",
+                "cle_legale": "pro_moins_21"
+              },
+              {
+                "public": "Moins de 21 ans, bac",
+                "taux": [
+                  75
+                ],
+                "base": "smic"
+              },
+              {
+                "public": "21-25 ans",
+                "taux": [
+                  75
+                ],
+                "base": "smic",
+                "cle_legale": "pro_21_25"
+              },
+              {
+                "public": "21-25 ans, bac",
+                "taux": [
+                  80
+                ],
+                "base": "smic"
+              },
+              {
+                "public": "26 ans et plus",
+                "taux": [
+                  100
+                ],
+                "base": "smic_ou_minimum",
+                "cle_legale": "pro_26"
+              }
+            ],
+            "texte": "26 ans et plus : SMIC sans être inférieur à 85 % du minimum conventionnel."
+          }
+        ]
+      },
+      "notes": [
+        "Le barème légal s'applique s'il est plus favorable (art. D6222-26 pour l'apprentissage, D6325-15 et D6325-18 pour le contrat de professionnalisation)."
+      ]
     }
   ],
   "sans_disposition": {

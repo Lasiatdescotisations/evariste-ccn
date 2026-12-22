@@ -3149,6 +3149,78 @@
           }
         ]
       }
+    },
+    {
+      "id": "contrats.controle",
+      "theme": "contrats_particuliers",
+      "effet": {
+        "debut": "2025-11-01",
+        "debut_estime": true,
+        "condition": "Convention, article 96."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-22",
+      "source": [
+        {
+          "texte": "KALITEXT000050700202",
+          "titre_texte": "Convention collective nationale de la boucherie, boucherie-charcuterie-traiteur, poissonnerie (détail et gros), écailler, traiteur de la mer du 24 septembre 2024 - Étendue par arrêté du 29 septembre 2025 JORF 4 octobre 2025",
+          "article": "KALIARTI000050700477",
+          "num": "96"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "professionnalisation",
+            "libelle": "Contrat de professionnalisation : SMIC ou minimum conventionnel",
+            "article": "Convention collective nationale de la boucherie, boucherie-charcuterie-traiteur, poissonnerie (détail et gros), écailler, traiteur de la mer du 24 septembre 2024 - Étendue par arrêté du 29 septembre 2025 JORF 4 octobre 2025, art. 96",
+            "baremes": [
+              {
+                "public": "Moins de 21 ans",
+                "taux": [
+                  55
+                ],
+                "base": "smic_ou_minimum",
+                "cle_legale": "pro_moins_21"
+              },
+              {
+                "public": "Moins de 21 ans, bac pro ou supérieur",
+                "taux": [
+                  65
+                ],
+                "base": "smic_ou_minimum"
+              },
+              {
+                "public": "21-25 ans",
+                "taux": [
+                  70
+                ],
+                "base": "smic_ou_minimum",
+                "cle_legale": "pro_21_25"
+              },
+              {
+                "public": "21-25 ans, bac pro ou supérieur",
+                "taux": [
+                  80
+                ],
+                "base": "smic_ou_minimum"
+              },
+              {
+                "public": "26 ans et plus",
+                "taux": [
+                  95
+                ],
+                "base": "minimum_conventionnel",
+                "cle_legale": "pro_26"
+              }
+            ],
+            "texte": "% du minimum conventionnel ou du SMIC, au plus favorable ; 26 ans et plus : 95 % du minimum conventionnel, sans être inférieur au SMIC."
+          }
+        ]
+      },
+      "notes": [
+        "Le barème légal s'applique s'il est plus favorable (art. D6222-26 pour l'apprentissage, D6325-15 et D6325-18 pour le contrat de professionnalisation)."
+      ]
     }
   ],
   "sans_disposition": {

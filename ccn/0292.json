@@ -1635,6 +1635,82 @@
       "notes": [
         "Champ des entreprises redevables non relu (début de l'article)."
       ]
+    },
+    {
+      "id": "contrats.controle",
+      "theme": "contrats_particuliers",
+      "effet": {
+        "debut": "2015-03-25",
+        "debut_estime": true,
+        "condition": "Accord du 25 mars 2015 sur la formation (apprentis) ; abattements des moins de 18 ans : article 23 de la convention."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-22",
+      "source": [
+        {
+          "texte": "KALITEXT000030977967",
+          "titre_texte": "Accord du 25 mars 2015 relatif à la formation professionnelle tout au long de la vie",
+          "article": "KALIARTI000030978015",
+          "num": "10.3"
+        },
+        {
+          "texte": "KALITEXT000005682020",
+          "titre_texte": "Convention collective nationale de la plasturgie du 1er  juillet 1960",
+          "article": "KALIARTI000005856345",
+          "num": "23"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "apprentissage",
+            "libelle": "Apprentis : barème de branche",
+            "article": "Accord du 25 mars 2015 relatif à la formation professionnelle tout au long de la vie, art. 10.3",
+            "baremes": [
+              {
+                "public": "16-17 ans",
+                "taux": [
+                  35,
+                  42,
+                  60
+                ],
+                "base": "smic",
+                "cle_legale": "app_16_17"
+              },
+              {
+                "public": "18-20 ans",
+                "taux": [
+                  45,
+                  54,
+                  75
+                ],
+                "base": "smic",
+                "cle_legale": "app_18_20"
+              },
+              {
+                "public": "21 ans et plus",
+                "taux": [
+                  55,
+                  66,
+                  80
+                ],
+                "base": "smic_ou_minimum",
+                "cle_legale": "app_21_25"
+              }
+            ],
+            "texte": "Barème fixé avant la réforme de 2019 : comparer chaque année au barème légal, qui s'applique s'il est plus favorable."
+          },
+          {
+            "type": "autre",
+            "libelle": "Moins de 18 ans : abattements limités",
+            "article": "Convention collective nationale de la plasturgie du 1er  juillet 1960, art. 23",
+            "texte": "Abattement de 10 % au plus avant 17 ans et de 5 % de 17 à 18 ans sur les minima des adultes (légal : 20 % et 10 %) ; salaire des adultes pour un travail égal."
+          }
+        ]
+      },
+      "notes": [
+        "Le barème légal s'applique s'il est plus favorable (art. D6222-26 pour l'apprentissage, D6325-15 et D6325-18 pour le contrat de professionnalisation)."
+      ]
     }
   ],
   "sans_disposition": {}

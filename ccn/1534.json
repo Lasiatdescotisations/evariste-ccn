@@ -1614,6 +1614,47 @@
           }
         ]
       }
+    },
+    {
+      "id": "contrats.controle",
+      "theme": "contrats_particuliers",
+      "effet": {
+        "debut": "2023-03-15",
+        "debut_estime": true,
+        "condition": "Accord du 15 mars 2023 sur la formation professionnelle (date de signature)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-22",
+      "source": [
+        {
+          "texte": "KALITEXT000047657155",
+          "titre_texte": "Accord du 15 mars 2023 relatif à la formation professionnelle",
+          "article": "KALIARTI000047657168",
+          "num": "3.2"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "professionnalisation",
+            "libelle": "Contrat de professionnalisation : 100 % du minimum de l'emploi",
+            "article": "Accord du 15 mars 2023 relatif à la formation professionnelle, art. 3.2",
+            "baremes": [
+              {
+                "public": "Tous âges",
+                "taux": [
+                  100
+                ],
+                "base": "smic_ou_minimum"
+              }
+            ],
+            "texte": "100 % de la rémunération minimale conventionnelle de l'emploi occupé, sans être inférieure au SMIC."
+          }
+        ]
+      },
+      "notes": [
+        "Le barème légal s'applique s'il est plus favorable (art. D6222-26 pour l'apprentissage, D6325-15 et D6325-18 pour le contrat de professionnalisation)."
+      ]
     }
   ],
   "sans_disposition": {}

@@ -1800,6 +1800,78 @@
           }
         ]
       }
+    },
+    {
+      "id": "contrats.controle",
+      "theme": "contrats_particuliers",
+      "effet": {
+        "debut": "2019-04-25",
+        "debut_estime": true,
+        "condition": "Accord du 25 avril 2019 sur l'emploi et la formation (date de signature)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-22",
+      "source": [
+        {
+          "texte": "KALITEXT000039117174",
+          "titre_texte": "Accord du 25 avril 2019 relatif à l'emploi et à la formation professionnelle",
+          "article": "KALIARTI000039117373",
+          "num": "20.6"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "professionnalisation",
+            "libelle": "Contrat de professionnalisation : % du minimum conventionnel",
+            "article": "Accord du 25 avril 2019 relatif à l'emploi et à la formation professionnelle, art. 20.6",
+            "baremes": [
+              {
+                "public": "Moins de 21 ans",
+                "taux": [
+                  55
+                ],
+                "base": "minimum_conventionnel",
+                "cle_legale": "pro_moins_21"
+              },
+              {
+                "public": "Moins de 21 ans, bac pro ou supérieur",
+                "taux": [
+                  65
+                ],
+                "base": "minimum_conventionnel"
+              },
+              {
+                "public": "21-25 ans",
+                "taux": [
+                  70
+                ],
+                "base": "minimum_conventionnel",
+                "cle_legale": "pro_21_25"
+              },
+              {
+                "public": "21-25 ans, bac pro ou supérieur",
+                "taux": [
+                  80
+                ],
+                "base": "minimum_conventionnel"
+              },
+              {
+                "public": "26 ans et plus",
+                "taux": [
+                  85
+                ],
+                "base": "minimum_conventionnel",
+                "cle_legale": "pro_26"
+              }
+            ],
+            "texte": "Base : minimum mensuel du niveau 1.1 (niveau 1.2 après 6 mois) pour les moins de 26 ans ; 26 ans et plus : minimum du niveau de la fonction, 100 % à partir du 12e mois."
+          }
+        ]
+      },
+      "notes": [
+        "Le barème légal s'applique s'il est plus favorable (art. D6222-26 pour l'apprentissage, D6325-15 et D6325-18 pour le contrat de professionnalisation)."
+      ]
     }
   ],
   "sans_disposition": {

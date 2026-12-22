@@ -1451,6 +1451,78 @@
       "notes": [
         "Taux global porté de 1,69 % à 2 % au 1er janvier 2022 ; établissements thermaux : avenant du 25 février 2022, non repris."
       ]
+    },
+    {
+      "id": "contrats.controle",
+      "theme": "contrats_particuliers",
+      "effet": {
+        "debut": "2025-07-03",
+        "debut_estime": true,
+        "condition": "Accord du 3 juillet 2025 sur la formation et l'apprentissage (date de signature)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-22",
+      "source": [
+        {
+          "texte": "KALITEXT000052299667",
+          "titre_texte": "Accord du 3 juillet 2025 relatif à la formation professionnelle et l'apprentissage",
+          "article": "KALIARTI000052299683",
+          "num": "1er"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "apprentissage",
+            "libelle": "Apprentis : barème de branche",
+            "article": "Accord du 3 juillet 2025 relatif à la formation professionnelle et l'apprentissage, art. 1er",
+            "baremes": [
+              {
+                "public": "16-17 ans",
+                "taux": [
+                  34,
+                  44,
+                  60
+                ],
+                "base": "smic",
+                "cle_legale": "app_16_17"
+              },
+              {
+                "public": "18-20 ans",
+                "taux": [
+                  48,
+                  56,
+                  72
+                ],
+                "base": "smic",
+                "cle_legale": "app_18_20"
+              },
+              {
+                "public": "21-25 ans",
+                "taux": [
+                  58,
+                  66,
+                  83
+                ],
+                "base": "smic_ou_minimum",
+                "cle_legale": "app_21_25"
+              },
+              {
+                "public": "26 ans et plus",
+                "taux": [
+                  100
+                ],
+                "base": "smic_ou_minimum",
+                "cle_legale": "app_26"
+              }
+            ],
+            "texte": "21-25 ans : sans être inférieur au même pourcentage du minimum conventionnel."
+          }
+        ]
+      },
+      "notes": [
+        "Le barème légal s'applique s'il est plus favorable (art. D6222-26 pour l'apprentissage, D6325-15 et D6325-18 pour le contrat de professionnalisation)."
+      ]
     }
   ],
   "sans_disposition": {
