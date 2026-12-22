@@ -2297,17 +2297,25 @@
         "categories": [
           "ouvrier",
           "employe",
-          "agent_maitrise"
+          "agent_maitrise",
+          "cadre"
         ],
         "activite": "Transport routier de voyageurs"
       },
       "statut": "relu",
-      "verifie_le": "2026-12-13",
+      "verifie_le": "2026-12-22",
       "source": [
         {
           "texte": "KALITEXT000053914012",
           "titre_texte": "Avenant n° 120 du 27 novembre 2025 (ouvriers, voyageurs)",
           "article": "KALIARTI000053914022",
+          "num": "Annexe",
+          "extension": "2026-04-10"
+        },
+        {
+          "texte": "KALITEXT000053914035",
+          "titre_texte": "Avenant n° 93 du 27 novembre 2025 (ingénieurs et cadres, voyageurs)",
+          "article": "KALIARTI000053914045",
           "num": "Annexe",
           "extension": "2026-04-10"
         }
@@ -2329,7 +2337,7 @@
         ]
       },
       "notes": [
-        "Montant identique pour les ouvriers, employés et TAM du transport de voyageurs (avenants n° 120, 102 et 100).",
+        "Montant identique pour les ouvriers, employés, TAM et cadres du transport de voyageurs (avenants n° 120, 102, 100 et 93).",
         "Heures supplémentaires : taux légaux."
       ]
     },
@@ -5607,6 +5615,138 @@
       "notes": [
         "Information mensuelle des heures de nuit effectuées, pour permettre au salarié de demander ses majorations et repos."
       ]
+    },
+    {
+      "id": "majorations.demenagement.2026",
+      "theme": "majorations",
+      "effet": {
+        "debut": "2026-06-01",
+        "condition": "Avenant n° 24 du 21 janvier 2026 : 1er jour du mois suivant la publication de l'arrêté d'extension (arrêté du 6 mai 2026, JO du 16 mai 2026)."
+      },
+      "champ": {
+        "categories": [
+          "ouvrier"
+        ],
+        "activite": "Transport de déménagement"
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-22",
+      "source": [
+        {
+          "texte": "KALITEXT000054253951",
+          "titre_texte": "Avenant n° 24 du 21 janvier 2026 relatif aux rémunérations conventionnelles dans les entreprises de transport de déménagement",
+          "article": "KALIARTI000054253962",
+          "num": "Annexe",
+          "extension": "2026-05-16"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "dimanche",
+            "libelle": "Dimanche ou jour férié travaillé, moins de 3 heures (ouvriers déménagement)",
+            "taux": 13.13,
+            "unite": "euros"
+          },
+          {
+            "type": "dimanche",
+            "libelle": "Dimanche ou jour férié travaillé, 3 heures ou plus (ouvriers déménagement)",
+            "taux": 30.54,
+            "unite": "euros"
+          }
+        ]
+      },
+      "notes": [
+        "Montants de l'article 7 ter ou 7 quater de l'annexe I, ajoutés aux taux horaires. Heure de dépassement d'amplitude et heure de temps de liaison : 7,65 € (accord du 22 septembre 2005)."
+      ]
+    },
+    {
+      "id": "majorations.sanitaire.2025",
+      "theme": "majorations",
+      "effet": {
+        "debut": "2025-07-30",
+        "condition": "Avenant n° 8 du 6 mai 2025 applicable au 1er juin 2025 ; toutes entreprises : lendemain de la publication de l'arrêté d'extension (arrêté du 22 juillet 2025, JO du 29 juillet 2025)."
+      },
+      "champ": {
+        "activite": "Transport sanitaire (personnels ambulanciers)"
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-22",
+      "source": [
+        {
+          "texte": "KALITEXT000052051824",
+          "titre_texte": "Avenant n° 8 du 6 mai 2025 à l'accord du 16 février 2004 relatif aux rémunérations conventionnelles des personnels ambulanciers",
+          "article": "KALIARTI000052051828",
+          "num": "1er",
+          "extension": "2025-07-29"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "dimanche",
+            "libelle": "Dimanche travaillé (ambulanciers)",
+            "taux": 23.9,
+            "unite": "euros"
+          },
+          {
+            "type": "jour_ferie",
+            "libelle": "Jour férié travaillé (ambulanciers)",
+            "taux": 23.9,
+            "unite": "euros"
+          }
+        ]
+      },
+      "notes": [
+        "Indemnité de l'article 12.6 de l'accord-cadre du 4 mai 2000 ; elle n'entre pas dans le salaire comparé au minimum garanti."
+      ]
+    },
+    {
+      "id": "taux.cfa",
+      "theme": "taux",
+      "effet": {
+        "debut": "2026-01-01",
+        "condition": "Taux 2026 relevés sur une source secondaire (CNR), non publiés dans KALI."
+      },
+      "champ": {
+        "activite": "Transport routier de marchandises et déménagement (conducteurs)"
+      },
+      "statut": "brouillon",
+      "verifie_le": "2026-12-22",
+      "source": [
+        {
+          "texte": "KALITEXT000005679000",
+          "titre_texte": "Accord du 28 mars 1997 relatif au congé de fin d'activité à partir de 55 ans des conducteurs routiers",
+          "article": "KALIARTI000005849900",
+          "num": "5"
+        },
+        {
+          "num": "Coûts de personnel de conduite TRM 2026",
+          "url": "https://www.cnr.fr/index.php/download/file/publications/CNR%20-%20Cou%CC%82ts%20de%20personnel%20de%20conduite%20TRM%20-%202026.pdf"
+        }
+      ],
+      "parametres": {
+        "type": "autre",
+        "organisme": "FONGECFA-Transport, IPRIAC",
+        "lignes": [
+          {
+            "libelle": "Congé de fin d'activité (FONGECFA-Transport)",
+            "salaries": "Conducteurs",
+            "assiette": "Rémunération totale",
+            "taux_employeur": 1.65,
+            "unite": "pourcent",
+            "repartition": "Accord de 1997 : 60 % employeur, 40 % conducteur ; part salariale 2026 non relevée"
+          },
+          {
+            "libelle": "Inaptitude à la conduite (IPRIAC)",
+            "salaries": "Conducteurs",
+            "assiette": "Rémunération limitée à 3 PSS",
+            "taux_employeur": 0.21,
+            "unite": "pourcent",
+            "repartition": "Part salariale non relevée"
+          }
+        ]
+      }
     }
   ],
   "notes": [
