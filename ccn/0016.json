@@ -2779,7 +2779,7 @@
         "condition": "Texte en vigueur relu le 18/12/2026 ; date d'effet non relevée."
       },
       "statut": "relu",
-      "verifie_le": "2026-12-18",
+      "verifie_le": "2026-12-22",
       "source": [
         {
           "texte": "KALITEXT000035590596",
@@ -2804,6 +2804,18 @@
           "titre_texte": "Accord du 1er février 2022 relatif aux contrats spécifiques dans le secteur du transport de déménagement",
           "article": "KALIARTI000045953097",
           "num": "2"
+        },
+        {
+          "texte": "KALITEXT000035590596",
+          "titre_texte": "Annexe VII - Formation professionnelle tout au long de la vie, professionnalisation, sécurisation des parcours professionnels et emploi (Accord du 12 avril 2017)",
+          "article": "KALIARTI000035590613",
+          "num": "8 B"
+        },
+        {
+          "texte": "KALITEXT000005678893",
+          "titre_texte": "Convention collective nationale des transports routiers et activités auxiliaires du transport du 21 décembre 1950",
+          "article": "KALIARTI000005849343",
+          "num": "17"
         }
       ],
       "parametres": {
@@ -2846,6 +2858,52 @@
             ]
           },
           {
+            "type": "professionnalisation",
+            "libelle": "Contrat de professionnalisation : % du SMIC ou du minimum conventionnel de l'emploi s'il est plus favorable",
+            "article": "Annexe VII, art. 8 B (3)",
+            "baremes": [
+              {
+                "public": "Moins de 21 ans",
+                "taux": [
+                  55
+                ],
+                "base": "smic_ou_minimum",
+                "cle_legale": "pro_moins_21"
+              },
+              {
+                "public": "Moins de 21 ans, bac pro ou plus",
+                "taux": [
+                  65
+                ],
+                "base": "smic_ou_minimum"
+              },
+              {
+                "public": "21-25 ans",
+                "taux": [
+                  70
+                ],
+                "base": "smic_ou_minimum",
+                "cle_legale": "pro_21_25"
+              },
+              {
+                "public": "21-25 ans, bac pro ou plus",
+                "taux": [
+                  80
+                ],
+                "base": "smic_ou_minimum"
+              },
+              {
+                "public": "26 ans et plus",
+                "taux": [
+                  85
+                ],
+                "base": "minimum_conventionnel",
+                "cle_legale": "pro_26"
+              }
+            ],
+            "texte": "Au-delà de 9 mois de contrat, les pourcentages sont majorés de 10 points (dans la limite de 100 %). 26 ans et plus : jamais moins que le SMIC. Une fois la qualification obtenue, salaire conventionnel de l'emploi ; l'écart pour la durée restant à courir est versé à l'issue du contrat."
+          },
+          {
             "type": "intermittent",
             "libelle": "CDI intermittent des conducteurs (transport scolaire)",
             "article": "Accord du 15 juin 1992"
@@ -2859,6 +2917,12 @@
             "type": "saisonnier",
             "libelle": "CDD saisonniers (déménagement)",
             "article": "Accord du 1er février 2022, art. 2"
+          },
+          {
+            "type": "autre",
+            "libelle": "Salariés de moins de 18 ans",
+            "article": "17",
+            "texte": "Salaires garantis : 80 % de 16 à 17 ans, 90 % de 17 à 18 ans du salaire garanti de l'emploi. Pas d'abattement après 6 mois de pratique professionnelle dans la branche du transport ou après un enseignement professionnel préparant à un métier du transport."
           }
         ]
       },
@@ -3972,6 +4036,42 @@
           }
         ]
       }
+    },
+    {
+      "id": "absences.enfant_hospitalise.trm",
+      "theme": "absences",
+      "effet": {
+        "debut": "2022-11-02",
+        "debut_estime": true,
+        "condition": "En vigueur le 1er mars 2022 pour les adhérents des organisations signataires ; pour toutes les entreprises du secteur après l'arrêté d'extension (JO du 1er novembre 2022)."
+      },
+      "champ": {
+        "activite": "Transport routier de marchandises et activités auxiliaires"
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-22",
+      "source": [
+        {
+          "texte": "KALITEXT000045953105",
+          "titre_texte": "Accord du 3 février 2022 relatif aux diverses dispositions conventionnelles pour les entreprises du transport routier de marchandises et des activités auxiliaires",
+          "article": "KALIARTI000045953109",
+          "num": "1er"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "evenement": "enfant_malade",
+            "libelle": "Hospitalisation d'un enfant de moins de 16 ans (maladie ou accident)",
+            "jours": 2,
+            "unite": "calendaires",
+            "condition": "Par hospitalisation d'au moins 2 jours ; rémunérée à 100 % sur justificatif. Deux parents dans l'entreprise : un seul à la fois, 4 jours au plus en tout."
+          }
+        ]
+      },
+      "notes": [
+        "Même accord, art. 2 : en cas d'hospitalisation du salarié, le délai de franchise du complément maladie est ramené à 3 jours (non encore repris dans le thème Maladie)."
+      ]
     }
   ],
   "notes": [

@@ -973,13 +973,31 @@
         "condition": "Convention collective étendue (arrêté du 3 décembre 1997)."
       },
       "statut": "relu",
-      "verifie_le": "2026-12-13",
+      "verifie_le": "2026-12-22",
       "source": [
         {
           "texte": "KALITEXT000005670044",
           "titre_texte": "Convention collective nationale des hôtels, cafés, restaurants du 30 avril 1997",
           "article": "KALIARTI000005826287",
           "num": "25.1"
+        },
+        {
+          "texte": "KALITEXT000050394809",
+          "titre_texte": "Avenant n° 34 du 19 juin 2024 relatif au bénéfice de jours d'absences rémunérés en cas de maladie de l'enfant",
+          "article": "KALIARTI000050394815",
+          "num": "2.1"
+        },
+        {
+          "texte": "KALITEXT000050394809",
+          "titre_texte": "Avenant n° 34 du 19 juin 2024 relatif au bénéfice de jours d'absences rémunérés en cas de maladie de l'enfant",
+          "article": "KALIARTI000050394816",
+          "num": "2.2"
+        },
+        {
+          "texte": "KALITEXT000050394809",
+          "titre_texte": "Avenant n° 34 du 19 juin 2024 relatif au bénéfice de jours d'absences rémunérés en cas de maladie de l'enfant",
+          "article": "KALIARTI000050394817",
+          "num": "2.3"
         }
       ],
       "parametres": {
@@ -1045,13 +1063,30 @@
             "jours": 1,
             "unite": "ouvrables",
             "anciennete_min_mois": 3
+          },
+          {
+            "evenement": "enfant_malade",
+            "libelle": "Maladie d'un enfant de moins de 10 ans",
+            "jours": 2,
+            "unite": "ouvres",
+            "anciennete_min_mois": 12,
+            "condition": "Depuis le 1er décembre 2024 (avenant n° 34, étendu, JO du 15 novembre 2024), après 1 an d'ancienneté, à défaut de dispositions plus favorables dans l'entreprise : jours travaillés par année civile, pris sur le congé légal pour enfant malade et payés à 100 % sur certificat médical"
+          },
+          {
+            "evenement": "enfant_malade",
+            "libelle": "Hospitalisation d'un enfant de moins de 16 ans",
+            "jours": 3,
+            "unite": "ouvres",
+            "anciennete_min_mois": 12,
+            "condition": "Depuis le 1er décembre 2024 (avenant n° 34, étendu, JO du 15 novembre 2024), après 1 an d'ancienneté, à défaut de dispositions plus favorables dans l'entreprise : jours travaillés par année civile, payés à 100 % sur justificatif d'hospitalisation ; cumulable avec la ligne précédente"
           }
         ]
       },
       "notes": [
         "Plusieurs durées conventionnelles (décès du conjoint, d'un enfant, des parents, beaux-parents, frères et sœurs) sont inférieures au minimum légal actuel : ce sont les durées légales qui s'appliquent.",
         "Déplacement de plus de 500 km aller-retour : un jour supplémentaire peut être accordé (fin de l'article 25.1).",
-        "Événement pendant les congés payés : aucun congé compensateur."
+        "Événement pendant les congés payés : aucun congé compensateur.",
+        "Enfant malade ou hospitalisé (avenant n° 34) : Hors établissements de chaînes de restauration en libre-service (NAF 56.10B, au moins trois établissements de même enseigne)."
       ]
     },
     {
@@ -1751,6 +1786,78 @@
           }
         ]
       }
+    },
+    {
+      "id": "contrats.apprentis.2025",
+      "theme": "contrats_particuliers",
+      "effet": {
+        "debut": "2025-08-01",
+        "condition": "1er jour du mois suivant la publication de l'arrêté d'extension (JO du 25 juillet 2025)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-22",
+      "source": [
+        {
+          "texte": "KALITEXT000052007124",
+          "titre_texte": "Avenant n° 35 du 27 février 2025 relatif à la revalorisation du salaire des apprentis",
+          "article": "KALIARTI000052007129",
+          "num": "2"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "apprentissage",
+            "libelle": "Apprentis : % du minimum conventionnel du niveau I (ou du SMIC s'il est plus favorable)",
+            "article": "Avenant n° 35, art. 2",
+            "baremes": [
+              {
+                "public": "16-17 ans",
+                "taux": [
+                  35,
+                  45,
+                  59
+                ],
+                "base": "smic_ou_minimum",
+                "cle_legale": "app_16_17"
+              },
+              {
+                "public": "18-20 ans",
+                "taux": [
+                  45,
+                  55,
+                  71
+                ],
+                "base": "smic_ou_minimum",
+                "cle_legale": "app_18_20"
+              },
+              {
+                "public": "21 ans et plus",
+                "taux": [
+                  55,
+                  70,
+                  82
+                ],
+                "base": "smic_ou_minimum",
+                "cle_legale": "app_21_25"
+              },
+              {
+                "public": "26 ans et plus",
+                "taux": [
+                  100
+                ],
+                "base": "smic_ou_minimum",
+                "cle_legale": "app_26"
+              }
+            ],
+            "texte": "L'apprenti est placé au niveau I : échelon 1 la 1re année, échelon 2 la 2e, échelon 3 la 3e."
+          }
+        ]
+      },
+      "notes": [
+        "Hors établissements de chaînes de restauration en libre-service (NAF 56.10B, au moins trois établissements de même enseigne). Ces chaînes appliquent le barème légal.",
+        "Contrat de professionnalisation : pas de clause de branche, barème légal."
+      ]
     }
   ],
   "sans_disposition": {
