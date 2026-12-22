@@ -1648,6 +1648,47 @@
       "notes": [
         "Article étendu sous réserve des articles L3142-1 et suivants : les minimums légaux plus favorables s'appliquent (3 jours pour un parent, le conjoint, un frère ou une sœur, 12 jours pour un enfant)."
       ]
+    },
+    {
+      "id": "maladie.maternite",
+      "theme": "maladie",
+      "effet": {
+        "debut": "2017-06-01",
+        "condition": "Article 30.1 dans sa version en vigueur depuis le 01/06/2017."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-22",
+      "source": [
+        {
+          "texte": "KALITEXT000021180979",
+          "titre_texte": "Convention collective nationale des gardiens, concierges et employés d'immeubles (réécrite par l'avenant n° 74 du 27 avril 2009 portant modification de la convention)",
+          "article": "KALIARTI000034979512",
+          "num": "30.1"
+        }
+      ],
+      "parametres": {
+        "anciennete_min_mois": 0,
+        "assiette": "non_precise",
+        "base": "rémunération, allocations de la sécurité sociale et de la prévoyance patronale déduites",
+        "carence_jours": 0,
+        "cas": "maternite",
+        "deduction_ij": "brutes",
+        "paliers": [
+          {
+            "anciennete_min_annees": 0,
+            "periodes": [
+              {
+                "jours": 112,
+                "taux": 100
+              }
+            ]
+          }
+        ]
+      },
+      "notes": [
+        "Maintien intégral pendant la durée légale du congé de maternité ou d'adoption.",
+        "Durée légale du congé de maternité (16 semaines dans le cas général, codée 112 jours)."
+      ]
     }
   ],
   "notes": [

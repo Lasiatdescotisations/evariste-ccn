@@ -1588,6 +1588,47 @@
           }
         ]
       }
+    },
+    {
+      "id": "maladie.maternite",
+      "theme": "maladie",
+      "effet": {
+        "debut": "2024-10-01",
+        "condition": "Article 31 (G) dans sa version en vigueur depuis le 01/10/2024."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-22",
+      "source": [
+        {
+          "texte": "KALITEXT000005655548",
+          "titre_texte": "Convention collective nationale de l'industrie textile du 1er  février 1951.  Etendue par arrêté du 17 décembre 1951, rectificatif du 13 janvier 1952, mise à jour le 29 mai 1979, en vigueur le 1er octobre 1979. Etendue par arrêté du 23 octobre 1979. JONC 12 janvier 1980.",
+          "article": "KALIARTI000050146902",
+          "num": "31 (G)"
+        }
+      ],
+      "parametres": {
+        "anciennete_min_mois": 12,
+        "assiette": "net",
+        "base": "appointements nets de référence, indemnités de la sécurité sociale comprises",
+        "carence_jours": 0,
+        "cas": "maternite",
+        "deduction_ij": "non",
+        "paliers": [
+          {
+            "anciennete_min_annees": 1.0,
+            "periodes": [
+              {
+                "jours": 112,
+                "taux": 95
+              }
+            ]
+          }
+        ]
+      },
+      "notes": [
+        "Seulement pour les salariés dont la rémunération dépasse le plafond de la sécurité sociale : part au-delà du salaire plafonné indemnisée à 95 % du net.",
+        "Durée légale du congé de maternité (16 semaines dans le cas général, codée 112 jours)."
+      ]
     }
   ],
   "sans_disposition": {

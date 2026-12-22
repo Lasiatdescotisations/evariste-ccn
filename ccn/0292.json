@@ -1768,6 +1768,52 @@
           }
         ]
       }
+    },
+    {
+      "id": "maladie.maternite.cadres",
+      "theme": "maladie",
+      "effet": {
+        "debut": "1992-12-17",
+        "debut_estime": true,
+        "condition": "Accord du 17 décembre 1992 relatif aux cadres (date de signature ; extension non relevée)."
+      },
+      "champ": {
+        "categories": [
+          "cadre"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-22",
+      "source": [
+        {
+          "texte": "KALITEXT000005682082",
+          "titre_texte": "Accord du 17 décembre 1992 relatif aux cadres",
+          "article": "KALIARTI000005856725",
+          "num": "6"
+        }
+      ],
+      "parametres": {
+        "anciennete_min_mois": 0,
+        "assiette": "net",
+        "base": "traitement net, indemnités journalières et prévoyance patronale déduites",
+        "carence_jours": 0,
+        "cas": "maternite",
+        "deduction_ij": "brutes",
+        "paliers": [
+          {
+            "anciennete_min_annees": 0,
+            "periodes": [
+              {
+                "jours": 112,
+                "taux": 100
+              }
+            ]
+          }
+        ]
+      },
+      "notes": [
+        "16 semaines à 100 % du traitement net, sans condition d'ancienneté."
+      ]
     }
   ],
   "sans_disposition": {}

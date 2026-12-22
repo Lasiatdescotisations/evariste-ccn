@@ -2000,6 +2000,47 @@
           }
         ]
       }
+    },
+    {
+      "id": "maladie.maternite",
+      "theme": "maladie",
+      "effet": {
+        "debut": "2019-09-03",
+        "condition": "Article 7.6 dans sa version en vigueur depuis le 03/09/2019."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-22",
+      "source": [
+        {
+          "texte": "KALITEXT000005640939",
+          "titre_texte": "Convention collective nationale du commerce de détail et de gros à prédominance alimentaire du 12 juillet 2001",
+          "article": "KALIARTI000041495552",
+          "num": "7.6"
+        }
+      ],
+      "parametres": {
+        "anciennete_min_mois": 12,
+        "assiette": "net",
+        "base": "rémunération nette mensuelle qui aurait été perçue, indemnités journalières déduites",
+        "carence_jours": 0,
+        "cas": "maternite",
+        "deduction_ij": "brutes",
+        "paliers": [
+          {
+            "anciennete_min_annees": 1.0,
+            "periodes": [
+              {
+                "jours": 112,
+                "taux": 100
+              }
+            ]
+          }
+        ]
+      },
+      "notes": [
+        "1 an de présence à la date de la déclaration de grossesse.",
+        "Durée légale du congé de maternité (16 semaines dans le cas général, codée 112 jours)."
+      ]
     }
   ],
   "sans_disposition": {

@@ -2565,6 +2565,61 @@
           }
         ]
       }
+    },
+    {
+      "id": "maladie.maternite.cadres",
+      "theme": "maladie",
+      "effet": {
+        "debut": "1985-02-04",
+        "debut_estime": true,
+        "condition": "Avenant I relatif aux cadres, alinéa étendu par arrêté du 4 février 1985 (date de publication au JO non relevée)."
+      },
+      "champ": {
+        "niveaux": [
+          "VII-1",
+          "VII-2",
+          "VII-3",
+          "VIII-1",
+          "VIII-2",
+          "VIII-3",
+          "IX-1",
+          "IX-2",
+          "X-1",
+          "X-2"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-22",
+      "source": [
+        {
+          "texte": "KALITEXT000005673629",
+          "titre_texte": "Avenant I relatif aux cadres",
+          "article": "KALIARTI000005836507",
+          "num": "6"
+        }
+      ],
+      "parametres": {
+        "anciennete_min_mois": 12,
+        "assiette": "non_precise",
+        "base": "salaire",
+        "carence_jours": 0,
+        "cas": "maternite",
+        "deduction_ij": "non",
+        "paliers": [
+          {
+            "anciennete_min_annees": 1.0,
+            "periodes": [
+              {
+                "jours": 28,
+                "taux": 75
+              }
+            ]
+          }
+        ]
+      },
+      "notes": [
+        "Cadres : 75 % du salaire pendant les 4 premières semaines du congé légal, après 1 an de travail dans l'entreprise."
+      ]
     }
   ],
   "sans_disposition": {

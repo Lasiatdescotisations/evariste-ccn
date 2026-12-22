@@ -1551,6 +1551,47 @@
           }
         ]
       }
+    },
+    {
+      "id": "maladie.maternite",
+      "theme": "maladie",
+      "effet": {
+        "debut": "2008-12-18",
+        "condition": "Article 62 dans sa version en vigueur depuis le 18/12/2008."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-22",
+      "source": [
+        {
+          "texte": "KALITEXT000005658770",
+          "titre_texte": "Convention collective nationale de l'hospitalisation privée du 18 avril 2002",
+          "article": "KALIARTI000020533160",
+          "num": "62"
+        }
+      ],
+      "parametres": {
+        "anciennete_min_mois": 6,
+        "assiette": "net",
+        "base": "salaire net qui aurait été perçu, prestations de la sécurité sociale déduites",
+        "carence_jours": 0,
+        "cas": "maternite",
+        "deduction_ij": "brutes",
+        "paliers": [
+          {
+            "anciennete_min_annees": 0.5,
+            "periodes": [
+              {
+                "jours": 112,
+                "taux": 100
+              }
+            ]
+          }
+        ]
+      },
+      "notes": [
+        "6 mois d'ancienneté ininterrompue au début du congé ; toute la durée légale.",
+        "Durée légale du congé de maternité (16 semaines dans le cas général, codée 112 jours)."
+      ]
     }
   ],
   "sans_disposition": {}

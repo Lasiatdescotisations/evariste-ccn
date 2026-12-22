@@ -1953,6 +1953,47 @@
           }
         ]
       }
+    },
+    {
+      "id": "maladie.maternite",
+      "theme": "maladie",
+      "effet": {
+        "debut": "2025-10-01",
+        "condition": "Article 37 dans sa version en vigueur depuis le 01/10/2025."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-22",
+      "source": [
+        {
+          "texte": "KALITEXT000050219991",
+          "titre_texte": "Convention collective nationale des salariés des cabinets d'avocats du 21 juin 2024 - Etendue par arrêté du 18 septembre 2025 JORF 26 septembre 2025",
+          "article": "KALIARTI000050220174",
+          "num": "37"
+        }
+      ],
+      "parametres": {
+        "anciennete_min_mois": 12,
+        "assiette": "net",
+        "base": "salaire net entier, moyenne mensuelle des 12 derniers mois hors rémunération exceptionnelle",
+        "carence_jours": 0,
+        "cas": "maternite",
+        "deduction_ij": "brutes",
+        "paliers": [
+          {
+            "anciennete_min_annees": 1.0,
+            "periodes": [
+              {
+                "jours": 112,
+                "taux": 100
+              }
+            ]
+          }
+        ]
+      },
+      "notes": [
+        "1 an d'ancienneté à la date présumée de l'accouchement ; durée de l'article L. 1225-17.",
+        "Durée légale du congé de maternité (16 semaines dans le cas général, codée 112 jours)."
+      ]
     }
   ],
   "sans_disposition": {

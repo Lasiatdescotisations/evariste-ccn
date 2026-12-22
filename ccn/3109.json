@@ -2299,6 +2299,56 @@
           }
         ]
       }
+    },
+    {
+      "id": "maladie.hospitalisation",
+      "theme": "maladie",
+      "effet": {
+        "debut": "2014-04-16",
+        "condition": "Article 9.2. dans sa version en vigueur depuis le 16/04/2014."
+      },
+      "champ": {
+        "categories": [
+          "ouvrier"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-22",
+      "source": [
+        {
+          "texte": "KALITEXT000027035745",
+          "titre_texte": "Convention collective nationale des 5 branches industries alimentaires diverses du 21 mars 2012",
+          "article": "KALIARTI000046546482",
+          "num": "9.2."
+        }
+      ],
+      "parametres": {
+        "anciennete_min_mois": 6,
+        "assiette": "brut",
+        "base": "Salaire brut de l'horaire habituel",
+        "carence_jours": 0,
+        "cas": "hospitalisation",
+        "deduction_ij": "brutes",
+        "origine": "non_professionnelle",
+        "paliers": [
+          {
+            "anciennete_min_annees": 0.5,
+            "periodes": [
+              {
+                "jours": 45,
+                "taux": 90
+              },
+              {
+                "jours": 135,
+                "taux": 75
+              }
+            ]
+          }
+        ]
+      },
+      "notes": [
+        "Maladie avec hospitalisation : dès le jour de prise en charge par la sécurité sociale, 180 jours dont 45 à 90 %."
+      ]
     }
   ],
   "sans_disposition": {}

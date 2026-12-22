@@ -1449,6 +1449,47 @@
       "notes": [
         "Le barème légal s'applique s'il est plus favorable (art. D6222-26 pour l'apprentissage, D6325-15 et D6325-18 pour le contrat de professionnalisation)."
       ]
+    },
+    {
+      "id": "maladie.maternite",
+      "theme": "maladie",
+      "effet": {
+        "debut": "2000-01-10",
+        "condition": "Article 51 dans sa version en vigueur depuis le 10/01/2000."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-22",
+      "source": [
+        {
+          "texte": "KALITEXT000005678018",
+          "titre_texte": "Convention collective nationale de la banque du 10 janvier 2000.  Etendue par arrêté du 17 novembre 2004 JORF 11 décembre 2004.",
+          "article": "KALIARTI000005816984",
+          "num": "51"
+        }
+      ],
+      "parametres": {
+        "anciennete_min_mois": 0,
+        "assiette": "non_precise",
+        "base": "salaire mensuel de base, indemnités journalières déduites",
+        "carence_jours": 0,
+        "cas": "maternite",
+        "deduction_ij": "brutes",
+        "paliers": [
+          {
+            "anciennete_min_annees": 0,
+            "periodes": [
+              {
+                "jours": 112,
+                "taux": 100
+              }
+            ]
+          }
+        ]
+      },
+      "notes": [
+        "Congé supplémentaire rémunéré au choix à l'issue du congé légal : 45 jours à plein salaire ou 90 jours à demi-salaire.",
+        "Durée légale du congé de maternité (16 semaines dans le cas général, codée 112 jours)."
+      ]
     }
   ],
   "sans_disposition": {

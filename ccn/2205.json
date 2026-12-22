@@ -1172,6 +1172,47 @@
       "notes": [
         "Accord non étendu : appliqué ici à toute la branche, à confirmer."
       ]
+    },
+    {
+      "id": "maladie.maternite",
+      "theme": "maladie",
+      "effet": {
+        "debut": "2001-10-01",
+        "condition": "Article 23 dans sa version en vigueur depuis le 01/10/2001."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-22",
+      "source": [
+        {
+          "texte": "KALITEXT000005649545",
+          "titre_texte": "Convention collective nationale du notariat du 8 juin 2001",
+          "article": "KALIARTI000005780668",
+          "num": "23"
+        }
+      ],
+      "parametres": {
+        "anciennete_min_mois": 0,
+        "assiette": "brut",
+        "base": "salaire brut, employeur subrogé dans les indemnités journalières",
+        "carence_jours": 0,
+        "cas": "maternite",
+        "deduction_ij": "brutes",
+        "paliers": [
+          {
+            "anciennete_min_annees": 0,
+            "periodes": [
+              {
+                "jours": 112,
+                "taux": 100
+              }
+            ]
+          }
+        ]
+      },
+      "notes": [
+        "Salariée remplissant les conditions pour percevoir les indemnités journalières ; congé légal.",
+        "Durée légale du congé de maternité (16 semaines dans le cas général, codée 112 jours)."
+      ]
     }
   ],
   "sans_disposition": {

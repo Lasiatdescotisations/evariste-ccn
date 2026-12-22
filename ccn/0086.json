@@ -1871,6 +1871,58 @@
       "notes": [
         "Le barème légal s'applique s'il est plus favorable (art. D6222-26 pour l'apprentissage, D6325-15 et D6325-18 pour le contrat de professionnalisation)."
       ]
+    },
+    {
+      "id": "maladie.maternite",
+      "theme": "maladie",
+      "effet": {
+        "debut": "2015-09-01",
+        "condition": "Article 27 dans sa version en vigueur depuis le 01/09/2015."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-22",
+      "source": [
+        {
+          "texte": "KALITEXT000005682357",
+          "titre_texte": "Convention collective nationale de travail des cadres, techniciens et employés de la publicité française du 22 avril 1955. Étendue par arrêté du 29 juillet 1955 JORF 19 août 1955",
+          "article": "KALIARTI000031262394",
+          "num": "27"
+        },
+        {
+          "texte": "KALITEXT000005682357",
+          "titre_texte": "Convention collective nationale de travail des cadres, techniciens et employés de la publicité française du 22 avril 1955. Étendue par arrêté du 29 juillet 1955 JORF 19 août 1955",
+          "article": "KALIARTI000031262391",
+          "num": "46"
+        },
+        {
+          "texte": "KALITEXT000005682357",
+          "titre_texte": "Convention collective nationale de travail des cadres, techniciens et employés de la publicité française du 22 avril 1955. Étendue par arrêté du 29 juillet 1955 JORF 19 août 1955",
+          "article": "KALIARTI000031262388",
+          "num": "65"
+        }
+      ],
+      "parametres": {
+        "anciennete_min_mois": 12,
+        "assiette": "non_precise",
+        "base": "salaire réel, prestations de la sécurité sociale et des régimes complémentaires comprises",
+        "carence_jours": 0,
+        "cas": "maternite",
+        "deduction_ij": "brutes",
+        "paliers": [
+          {
+            "anciennete_min_annees": 1.0,
+            "periodes": [
+              {
+                "jours": 126,
+                "taux": 100
+              }
+            ]
+          }
+        ]
+      },
+      "notes": [
+        "Congé conventionnel de 18 semaines ; 1 an de présence à la date présumée de l'accouchement."
+      ]
     }
   ],
   "sans_disposition": {

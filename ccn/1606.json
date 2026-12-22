@@ -1463,6 +1463,47 @@
       "notes": [
         "Non-cadres : répartition 50 % employeur, 50 % salarié (art. 4.4) ; taux fixés par la convention de gestion avec l'assureur, hors KALI."
       ]
+    },
+    {
+      "id": "maladie.maternite",
+      "theme": "maladie",
+      "effet": {
+        "debut": "2011-12-04",
+        "condition": "Accord du 12 mai 2011 sur l'égalité professionnelle, étendu (JO du 03/12/2011) : applicable à toute la branche depuis le 04/12/2011."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-22",
+      "source": [
+        {
+          "texte": "KALITEXT000024629443",
+          "titre_texte": "Accord du 12 mai 2011 relatif à l'égalité professionnelle entre les hommes et les femmes",
+          "article": "KALIARTI000024629451",
+          "num": "3"
+        }
+      ],
+      "parametres": {
+        "anciennete_min_mois": 12,
+        "assiette": "non_precise",
+        "base": "appointements qui auraient été perçus, indemnités journalières déduites",
+        "carence_jours": 0,
+        "cas": "maternite",
+        "deduction_ij": "brutes",
+        "paliers": [
+          {
+            "anciennete_min_annees": 1.0,
+            "periodes": [
+              {
+                "jours": 112,
+                "taux": 100
+              }
+            ]
+          }
+        ]
+      },
+      "notes": [
+        "Plus de 1 an d'ancienneté ; périodes légales du congé ; aussi pour l'adoption.",
+        "Durée légale du congé de maternité (16 semaines dans le cas général, codée 112 jours)."
+      ]
     }
   ],
   "sans_disposition": {

@@ -2266,6 +2266,99 @@
       "notes": [
         "Reprise automatique de l'outil de calcul d'indemnités V4.10 (moteur contrôlé contre le simulateur du Code du travail numérique). Barème en mois de salaire de référence, calculé pour un salarié de 45 ans (et 58 ans si l'âge change le montant)."
       ]
+    },
+    {
+      "id": "maladie.maternite.cadres",
+      "theme": "maladie",
+      "effet": {
+        "debut": "2012-08-23",
+        "condition": "Avenant « Cadres », étendu (JO du 22/08/2012) : applicable à toute la branche depuis le 23/08/2012."
+      },
+      "champ": {
+        "categories": [
+          "cadre"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-22",
+      "source": [
+        {
+          "texte": "KALITEXT000024688443",
+          "titre_texte": "Avenant  \"Cadres\" Convention collective nationale  des entreprises de vente à distance du 6 février 2001",
+          "article": "KALIARTI000005832319",
+          "num": "7"
+        }
+      ],
+      "parametres": {
+        "anciennete_min_mois": 0,
+        "assiette": "non_precise",
+        "base": "salaire qui aurait été perçu, indemnités journalières déduites",
+        "carence_jours": 0,
+        "cas": "maternite",
+        "deduction_ij": "brutes",
+        "paliers": [
+          {
+            "anciennete_min_annees": 0,
+            "periodes": [
+              {
+                "jours": 112,
+                "taux": 100
+              }
+            ]
+          }
+        ]
+      },
+      "notes": [
+        "Périodes légales du congé ; aussi pour l'adoption.",
+        "Durée légale du congé de maternité (16 semaines dans le cas général, codée 112 jours)."
+      ]
+    },
+    {
+      "id": "maladie.maternite.agent_maitrise",
+      "theme": "maladie",
+      "effet": {
+        "debut": "2001-02-06",
+        "debut_estime": true,
+        "condition": "Avenant « Agents de maîtrise et techniciens » (date de la convention ; extension non relevée)."
+      },
+      "champ": {
+        "categories": [
+          "agent_maitrise"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-22",
+      "source": [
+        {
+          "texte": "KALITEXT000005672060",
+          "titre_texte": "Avenant \"Agents de maîtrise et techniciens\" Convention collective nationale du 6 février 2001",
+          "article": "KALIARTI000005832345",
+          "num": "8"
+        }
+      ],
+      "parametres": {
+        "anciennete_min_mois": 0,
+        "assiette": "non_precise",
+        "base": "salaire qui aurait été perçu, indemnités journalières déduites",
+        "carence_jours": 0,
+        "cas": "maternite",
+        "deduction_ij": "brutes",
+        "paliers": [
+          {
+            "anciennete_min_annees": 0,
+            "periodes": [
+              {
+                "jours": 112,
+                "taux": 100
+              }
+            ]
+          }
+        ]
+      },
+      "notes": [
+        "Périodes légales du congé ; aussi pour l'adoption.",
+        "Durée légale du congé de maternité (16 semaines dans le cas général, codée 112 jours)."
+      ]
     }
   ],
   "sans_disposition": {

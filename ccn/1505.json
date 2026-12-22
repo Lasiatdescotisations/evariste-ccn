@@ -1235,6 +1235,47 @@
           }
         ]
       }
+    },
+    {
+      "id": "maladie.maternite",
+      "theme": "maladie",
+      "effet": {
+        "debut": "2022-01-01",
+        "condition": "Article 40.3 dans sa version en vigueur depuis le 01/01/2022."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-22",
+      "source": [
+        {
+          "texte": "KALITEXT000043562679",
+          "titre_texte": "Convention collective nationale du commerce de détail alimentaire non spécialisé du 12 janvier 2021  (Avenant n° 138 du 12 janvier 2021) - Étendue par arrêté du 17 décembre 2021 JORF 23 décembre 2021",
+          "article": "KALIARTI000043562829",
+          "num": "40.3"
+        }
+      ],
+      "parametres": {
+        "anciennete_min_mois": 12,
+        "assiette": "non_precise",
+        "base": "traitement intégral, indemnités de la sécurité sociale déduites",
+        "carence_jours": 0,
+        "cas": "maternite",
+        "deduction_ij": "brutes",
+        "paliers": [
+          {
+            "anciennete_min_annees": 1.0,
+            "periodes": [
+              {
+                "jours": 112,
+                "taux": 100
+              }
+            ]
+          }
+        ]
+      },
+      "notes": [
+        "Plus de 1 an d'ancienneté au jour de l'arrêt ; durée du congé.",
+        "Durée légale du congé de maternité (16 semaines dans le cas général, codée 112 jours)."
+      ]
     }
   ],
   "sans_disposition": {

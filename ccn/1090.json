@@ -2110,6 +2110,104 @@
       "notes": [
         "Le barème légal s'applique s'il est plus favorable (art. D6222-26 pour l'apprentissage, D6325-15 et D6325-18 pour le contrat de professionnalisation)."
       ]
+    },
+    {
+      "id": "maladie.maternite",
+      "theme": "maladie",
+      "effet": {
+        "debut": "2001-04-01",
+        "condition": "Article 2.11 dans sa version en vigueur depuis le 01/04/2001."
+      },
+      "champ": {
+        "categories": [
+          "ouvrier",
+          "employe",
+          "agent_maitrise"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-22",
+      "source": [
+        {
+          "texte": "KALITEXT000005685156",
+          "titre_texte": "Convention collective nationale du commerce et de la réparation de l'automobile, du cycle et du motocycle et des activités connexes, ainsi que du contrôle technique automobile du 15 janvier 1981. Etendue par arrêté du 30 octobre 1981 JONC 3 décembre 1981.",
+          "article": "KALIARTI000005865063",
+          "num": "2.11"
+        },
+        {
+          "texte": "KALITEXT000005685156",
+          "titre_texte": "Convention collective nationale du commerce et de la réparation de l'automobile, du cycle et du motocycle et des activités connexes, ainsi que du contrôle technique automobile du 15 janvier 1981. Etendue par arrêté du 30 octobre 1981 JONC 3 décembre 1981.",
+          "article": "KALIARTI000005865233",
+          "num": "4.09"
+        }
+      ],
+      "parametres": {
+        "anciennete_min_mois": 0,
+        "assiette": "net",
+        "base": "appointements nets, indemnités journalières déduites",
+        "carence_jours": 0,
+        "cas": "maternite",
+        "deduction_ij": "brutes",
+        "paliers": [
+          {
+            "anciennete_min_annees": 0,
+            "periodes": [
+              {
+                "jours": 45,
+                "taux": 100
+              }
+            ]
+          }
+        ]
+      },
+      "notes": [
+        "45 premiers jours du congé (ouvriers, employés, personnel de maîtrise)."
+      ]
+    },
+    {
+      "id": "maladie.maternite.cadres",
+      "theme": "maladie",
+      "effet": {
+        "debut": "2001-04-01",
+        "condition": "Article 4.09 dans sa version en vigueur depuis le 01/04/2001."
+      },
+      "champ": {
+        "categories": [
+          "cadre"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-22",
+      "source": [
+        {
+          "texte": "KALITEXT000005685156",
+          "titre_texte": "Convention collective nationale du commerce et de la réparation de l'automobile, du cycle et du motocycle et des activités connexes, ainsi que du contrôle technique automobile du 15 janvier 1981. Etendue par arrêté du 30 octobre 1981 JONC 3 décembre 1981.",
+          "article": "KALIARTI000005865233",
+          "num": "4.09"
+        }
+      ],
+      "parametres": {
+        "anciennete_min_mois": 0,
+        "assiette": "net",
+        "base": "appointements nets, indemnités journalières déduites",
+        "carence_jours": 0,
+        "cas": "maternite",
+        "deduction_ij": "brutes",
+        "paliers": [
+          {
+            "anciennete_min_annees": 0,
+            "periodes": [
+              {
+                "jours": 90,
+                "taux": 100
+              }
+            ]
+          }
+        ]
+      },
+      "notes": [
+        "Cadres : 90 premiers jours du congé."
+      ]
     }
   ],
   "sans_disposition": {
