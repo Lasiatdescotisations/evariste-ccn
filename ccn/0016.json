@@ -4919,6 +4919,486 @@
         "Péages imposés : remboursés sur justificatifs (art. 14 ter).",
         "Techniciens, agents de maîtrise et cadres : protocoles propres à leurs annexes, non repris ici."
       ]
+    },
+    {
+      "id": "primes.communes",
+      "theme": "primes",
+      "effet": {
+        "debut": "2018-01-25",
+        "debut_estime": true,
+        "condition": "Dispositions des annexes I à III et de l'annexe VII (étendue, JO du 24 janvier 2018) ; dates d'effet propres à chaque article."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-22",
+      "source": [
+        {
+          "texte": "KALITEXT000035590596",
+          "titre_texte": "Annexe VII - Formation professionnelle tout au long de la vie, professionnalisation, sécurisation des parcours professionnels et emploi (Accord du 12 avril 2017)",
+          "article": "KALIARTI000035590617",
+          "num": "12"
+        },
+        {
+          "texte": "KALITEXT000005678895",
+          "titre_texte": "Accord du 16 juin 1961 relatif aux ouvriers - annexe I",
+          "article": "KALIARTI000032686657",
+          "num": "13"
+        },
+        {
+          "texte": "KALITEXT000005678895",
+          "titre_texte": "Accord du 16 juin 1961 relatif aux ouvriers - annexe I",
+          "article": "KALIARTI000005849390",
+          "num": "10 bis"
+        },
+        {
+          "texte": "KALITEXT000005678903",
+          "titre_texte": "Accord du 27 février 1951 relatif aux employés Annexe II",
+          "article": "KALIARTI000005849499",
+          "num": "5"
+        },
+        {
+          "texte": "KALITEXT000005678889",
+          "titre_texte": "Accord du 30 mars 1951 relatif aux techniciens et agents de maîtrise Annexe III",
+          "article": "KALIARTI000005849246",
+          "num": "6"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "autre",
+            "libelle": "Prime de maître d'apprentissage",
+            "taux": 5,
+            "assiette": "Taux horaire conventionnel à l'embauche du coefficient du tuteur × horaire mensuel",
+            "periodicite": "mensuelle",
+            "versement": "Pendant l'exercice de la fonction",
+            "formules": [
+              {
+                "nom": "Prime mensuelle minimale",
+                "calcul": "5% * th * heures",
+                "variables": [
+                  {
+                    "id": "th",
+                    "libelle": "Taux horaire conventionnel à l'embauche du coefficient",
+                    "unite": "€"
+                  },
+                  {
+                    "id": "heures",
+                    "libelle": "Horaire contractuel mensuel",
+                    "unite": "h",
+                    "defaut": 151.67
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "autre",
+            "libelle": "Prime de tuteur (contrat de professionnalisation)",
+            "taux": 8,
+            "assiette": "Taux horaire conventionnel à l'embauche du coefficient du tuteur × horaire mensuel",
+            "periodicite": "mensuelle",
+            "versement": "Pendant toute la durée du contrat",
+            "formules": [
+              {
+                "nom": "Prime mensuelle minimale",
+                "calcul": "8% * th * heures",
+                "variables": [
+                  {
+                    "id": "th",
+                    "libelle": "Taux horaire conventionnel à l'embauche du coefficient",
+                    "unite": "€"
+                  },
+                  {
+                    "id": "heures",
+                    "libelle": "Horaire contractuel mensuel",
+                    "unite": "h",
+                    "defaut": 151.67
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "autre",
+            "libelle": "Majoration conducteur mécanicien (poids lourds, groupes 4 à 6)",
+            "taux": 3,
+            "assiette": "Salaire garanti de l'emploi",
+            "periodicite": "mensuelle",
+            "categories": [
+              "ouvrier"
+            ],
+            "incluse_dans_minimum": true
+          },
+          {
+            "type": "autre",
+            "libelle": "Majoration livreur ou conducteur encaisseur (groupes 3 à 6)",
+            "taux": 3,
+            "assiette": "Salaire garanti de l'emploi",
+            "periodicite": "mensuelle",
+            "categories": [
+              "ouvrier"
+            ],
+            "incluse_dans_minimum": true
+          },
+          {
+            "type": "autre",
+            "libelle": "Langue étrangère : traducteur",
+            "taux": 8.8,
+            "assiette": "Salaire garanti sans ancienneté du coefficient 148,5 (employés) ou 150 (TAM)",
+            "periodicite": "mensuelle",
+            "categories": [
+              "employe",
+              "agent_maitrise"
+            ]
+          },
+          {
+            "type": "autre",
+            "libelle": "Langue étrangère : traducteur et rédacteur",
+            "taux": 13.2,
+            "assiette": "Salaire garanti sans ancienneté du coefficient 148,5 (employés) ou 150 (TAM)",
+            "periodicite": "mensuelle",
+            "categories": [
+              "employe",
+              "agent_maitrise"
+            ]
+          },
+          {
+            "type": "autre",
+            "libelle": "Sténographie en langue étrangère (par langue)",
+            "taux": 2.2,
+            "assiette": "Salaire garanti sans ancienneté du coefficient 148,5",
+            "periodicite": "mensuelle",
+            "categories": [
+              "employe"
+            ]
+          },
+          {
+            "type": "autre",
+            "libelle": "Intempéries : journée d'arrêt constatée",
+            "assiette": "Rémunération de 8 heures de travail effectif (ou de la durée prévue si elle est inférieure)",
+            "periodicite": "par_jour",
+            "categories": [
+              "ouvrier"
+            ],
+            "versement": "Véhicules immobilisés par l'employeur, salarié non réaffecté et sans repos compensateur à prendre ; maintien du salaire si le salarié reste sur place en voyage"
+          }
+        ]
+      },
+      "notes": [
+        "Tutorat : les entreprises fixent la prime, avec ces minimums ; pas de cumul des contreparties ; 3 bénéficiaires au plus par tuteur salarié.",
+        "Langues : une indemnité par langue utilisée."
+      ]
+    },
+    {
+      "id": "primes.trv",
+      "theme": "primes",
+      "effet": {
+        "debut": "2023-07-01",
+        "condition": "Article 26 de l'accord ARTT dans sa version en vigueur au 1er juillet 2023."
+      },
+      "champ": {
+        "activite": "Transport routier de voyageurs"
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-22",
+      "source": [
+        {
+          "texte": "KALITEXT000005679055",
+          "titre_texte": "Accord du 18 avril 2002 relatif à l'ARTT",
+          "article": "KALIARTI000047778377",
+          "num": "26"
+        },
+        {
+          "texte": "KALITEXT000005679055",
+          "titre_texte": "Accord du 18 avril 2002 relatif à l'ARTT",
+          "article": "KALIARTI000005850168",
+          "num": "7"
+        },
+        {
+          "texte": "KALITEXT000005678895",
+          "titre_texte": "Accord du 16 juin 1961 relatif aux ouvriers - annexe I",
+          "article": "KALIARTI000005849417",
+          "num": "20"
+        },
+        {
+          "texte": "KALITEXT000005678895",
+          "titre_texte": "Accord du 16 juin 1961 relatif aux ouvriers - annexe I",
+          "article": "KALIARTI000005849419",
+          "num": "21"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "treizieme_mois",
+            "libelle": "13e mois conventionnel",
+            "assiette": "Taux horaire minimal hiérarchique de novembre × 151,67 h (temps complet)",
+            "periodicite": "annuelle",
+            "versement": "Au 31 décembre",
+            "anciennete_min_mois": 12,
+            "formules": [
+              {
+                "nom": "13e mois",
+                "calcul": "th_nov * 151.67 * taux_tp * mois / 12",
+                "variables": [
+                  {
+                    "id": "th_nov",
+                    "libelle": "Taux horaire minimal hiérarchique de novembre",
+                    "unite": "€"
+                  },
+                  {
+                    "id": "taux_tp",
+                    "libelle": "Temps de travail (1 = temps complet)",
+                    "unite": "nombre",
+                    "defaut": 1
+                  },
+                  {
+                    "id": "mois",
+                    "libelle": "Mois de travail effectif dans l'année civile",
+                    "unite": "mois",
+                    "defaut": 12
+                  }
+                ],
+                "note": "1 an d'ancienneté au 31 décembre ; pro rata temporis si l'année civile n'est pas complète."
+              }
+            ]
+          },
+          {
+            "type": "vacances",
+            "libelle": "Indemnité spéciale des 4/30",
+            "assiette": "Indemnité de congés payés",
+            "periodicite": "annuelle",
+            "versement": "Avec l'indemnité de congés payés",
+            "anciennete_min_mois": 12,
+            "formules": [
+              {
+                "nom": "Indemnité des 4/30",
+                "calcul": "icp * 4 / 30",
+                "variables": [
+                  {
+                    "id": "icp",
+                    "libelle": "Indemnité de congés payés",
+                    "unite": "€"
+                  }
+                ],
+                "note": "1 an de présence continue au 31 mai ; compense le travail des dimanches et fériés et la période de congés élargie (15 avril - 15 novembre). Les primes annuelles existantes, y compris les 4/30, s'imputent sur le 13e mois (art. 26)."
+              }
+            ]
+          },
+          {
+            "type": "autre",
+            "libelle": "Coupure dans un dépôt aménagé",
+            "taux": 25,
+            "assiette": "Temps de coupure hors du lieu d'embauche",
+            "periodicite": "par_evenement",
+            "categories": [
+              "ouvrier"
+            ]
+          },
+          {
+            "type": "autre",
+            "libelle": "Coupure dans tout autre lieu, ou journée entièrement travaillée en occasionnel et tourisme",
+            "taux": 50,
+            "assiette": "Temps de coupure",
+            "periodicite": "par_evenement",
+            "categories": [
+              "ouvrier"
+            ]
+          },
+          {
+            "type": "autre",
+            "libelle": "Dépassement d'amplitude au-delà de 12 h (dans la limite de 14 h)",
+            "taux": 65,
+            "assiette": "Durée du dépassement, au taux horaire",
+            "periodicite": "par_evenement",
+            "categories": [
+              "ouvrier"
+            ],
+            "formules": [
+              {
+                "nom": "Indemnité d'amplitude",
+                "calcul": "max(0, min(amplitude, 14) - 12) * 65% * th",
+                "variables": [
+                  {
+                    "id": "amplitude",
+                    "libelle": "Amplitude de la journée",
+                    "unite": "h"
+                  },
+                  {
+                    "id": "th",
+                    "libelle": "Taux horaire du salarié",
+                    "unite": "€"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "autre",
+            "libelle": "Conducteur de car de tourisme utilisant une langue étrangère",
+            "taux": 2.5,
+            "assiette": "Salaire minimal hebdomadaire sans ancienneté du conducteur-receveur de car",
+            "periodicite": "par_jour",
+            "categories": [
+              "ouvrier"
+            ]
+          }
+        ]
+      },
+      "notes": [
+        "Coupures et amplitude : personnel de conduite seulement (et sédentaires lors de journées entières de conduite).",
+        "Primes de découcher et d'hébergement des conducteurs de tourisme (montants des accords de salaires) : non reprises."
+      ]
+    },
+    {
+      "id": "primes.amplitude.grands_routiers",
+      "theme": "primes",
+      "effet": {
+        "debut": "1998-11-12",
+        "debut_estime": true,
+        "condition": "Accord national professionnel du 12 novembre 1998 ; date d'extension non relevée."
+      },
+      "champ": {
+        "activite": "Transport routier de marchandises : personnels roulants « grands routiers ou longue distance »"
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-22",
+      "source": [
+        {
+          "texte": "KALITEXT000005679022",
+          "titre_texte": "Accord national professionnel du 12 novembre 1998 relatif à la garantie minimale de rémunération de l'amplitude mensuelle des personnels roulants \"grands routiers ou longue distance\"",
+          "article": "KALIARTI000005850018",
+          "num": "3"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "autre",
+            "libelle": "Garantie minimale de rémunération de l'amplitude mensuelle",
+            "taux": 75,
+            "assiette": "Amplitudes journalières cumulées du mois (abattement de 63 h au plus)",
+            "periodicite": "mensuelle",
+            "categories": [
+              "ouvrier"
+            ],
+            "formules": [
+              {
+                "nom": "Complément dû",
+                "calcul": "max(0, (amplitude - min(amplitude * 25%, 63)) - heures_payees) * th",
+                "variables": [
+                  {
+                    "id": "amplitude",
+                    "libelle": "Amplitudes journalières cumulées du mois",
+                    "unite": "h"
+                  },
+                  {
+                    "id": "heures_payees",
+                    "libelle": "Heures rémunérées du mois",
+                    "unite": "h"
+                  },
+                  {
+                    "id": "th",
+                    "libelle": "Taux horaire",
+                    "unite": "€"
+                  }
+                ],
+                "note": "La rémunération du mois ne peut être inférieure à 75 % des amplitudes cumulées ; montant à faire figurer sur le bulletin."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "primes.compagnon_demenageur.2026",
+      "theme": "primes",
+      "effet": {
+        "debut": "2026-02-01",
+        "condition": "En application le 1er février 2026 ; étendu par arrêté du 14 octobre 2026 (JO du 21 octobre 2026)."
+      },
+      "champ": {
+        "activite": "Transport de déménagement"
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-22",
+      "source": [
+        {
+          "texte": "KALITEXT000054253943",
+          "titre_texte": "Accord du 21 janvier 2026 relatif à la valorisation conventionnelle de la détention de la certification « compagnon déménageur »",
+          "article": "KALIARTI000054253947",
+          "num": "1er"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "autre",
+            "libelle": "Certification « compagnon déménageur » (RNCP 41714)",
+            "taux": 2,
+            "assiette": "Taux horaire conventionnel",
+            "periodicite": "mensuelle",
+            "incluse_dans_minimum": true
+          }
+        ]
+      },
+      "notes": [
+        "Donne aussi accès au coefficient 1C DEM si le poste remplit les critères de la grille ; vaut pour les titulaires de l'ancien CQP compagnon déménageur."
+      ]
+    },
+    {
+      "id": "primes.idaj.sanitaire",
+      "theme": "primes",
+      "effet": {
+        "debut": "2018-07-28",
+        "condition": "Accord du 16 juin 2016, étendu par arrêté du 19 juillet 2018 (JO du 27 juillet 2018)."
+      },
+      "champ": {
+        "activite": "Transport sanitaire (personnels ambulanciers)"
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-22",
+      "source": [
+        {
+          "texte": "KALITEXT000033415253",
+          "titre_texte": "Accord du 16 juin 2016 relatif à la durée et à l'organisation du travail dans les activités du transport sanitaire",
+          "article": "KALIARTI000033415265",
+          "num": "3"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "autre",
+            "libelle": "Indemnité de dépassement d'amplitude journalière (IDAJ), au-delà de 12 h",
+            "taux": 100,
+            "assiette": "Durée du dépassement × taux horaire, ou repos équivalent",
+            "periodicite": "par_evenement",
+            "formules": [
+              {
+                "nom": "IDAJ",
+                "calcul": "max(0, amplitude - 12) * th",
+                "variables": [
+                  {
+                    "id": "amplitude",
+                    "libelle": "Amplitude de la journée",
+                    "unite": "h"
+                  },
+                  {
+                    "id": "th",
+                    "libelle": "Taux horaire du salarié",
+                    "unite": "€"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "notes": [
+        "Amplitude limitée à 12 h, 14 h au plus dans les cas prévus.",
+        "Durée d'application de l'accord : Silae signale une période transitoire prolongée ; à confirmer."
+      ]
     }
   ],
   "notes": [
