@@ -2010,6 +2010,57 @@
           }
         ]
       }
+    },
+    {
+      "id": "conges",
+      "theme": "conges",
+      "effet": {
+        "debut": "2020-12-25",
+        "condition": "Article étendu (JO du 24/12/2020)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-23",
+      "source": [
+        {
+          "texte": "KALITEXT000005679043",
+          "titre_texte": "Convention collective nationale du personnel des prestataires de services dans le domaine du secteur tertiaire du 13 août 1999",
+          "article": "KALIARTI000005850344",
+          "num": "17.3",
+          "extension": "2020-12-24"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "anciennete",
+            "libelle": "5 ans d'ancienneté",
+            "jours": 1,
+            "unite": "ouvres",
+            "anciennete_min_annees": 5
+          },
+          {
+            "type": "anciennete",
+            "libelle": "10 ans d'ancienneté",
+            "jours": 2,
+            "unite": "ouvres",
+            "anciennete_min_annees": 10
+          },
+          {
+            "type": "anciennete",
+            "libelle": "15 ans d'ancienneté",
+            "jours": 3,
+            "unite": "ouvres",
+            "anciennete_min_annees": 15
+          },
+          {
+            "type": "anciennete",
+            "libelle": "20 ans d'ancienneté",
+            "jours": 4,
+            "unite": "ouvres",
+            "anciennete_min_annees": 20
+          }
+        ]
+      }
     }
   ],
   "sans_disposition": {

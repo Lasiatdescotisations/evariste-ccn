@@ -701,22 +701,23 @@
       "id": "maladie.cadres",
       "theme": "maladie",
       "effet": {
-        "debut": "1993-01-01",
-        "condition": "Avenant Collaborateurs du 15 mai 1991, étendu par arrêté du 29 juillet 1991 (JO du 7 août 1991)."
+        "debut": "1993-04-02",
+        "condition": "Accord du 17 décembre 1992, étendu avec exclusions (JO du 1er avril 1993)."
       },
       "champ": {
         "categories": [
           "cadre"
         ]
       },
-      "statut": "brouillon",
-      "verifie_le": "2026-12-21",
+      "statut": "relu",
+      "verifie_le": "2026-12-23",
       "source": [
         {
           "texte": "KALITEXT000005682082",
           "titre_texte": "Accord du 17 décembre 1992 relatif aux cadres (avenant Cadres)",
           "article": "KALIARTI000005856724",
-          "num": "5"
+          "num": "5",
+          "extension": "1993-04-01"
         }
       ],
       "parametres": {
@@ -796,8 +797,8 @@
         ]
       },
       "notes": [
-        "Date d'effet de l'accord Cadres du 17 décembre 1992 non relue (1er janvier 1993 retenu).",
-        "Nombre de jours limité par arrêt et par année civile."
+        "Nombre de jours limité par arrêt et par année civile.",
+        "Accident du travail ou maladie professionnelle : au moins les droits prévus pour 2 ans d'ancienneté."
       ]
     },
     {
@@ -905,6 +906,12 @@
           "article": "KALIARTI000005856335",
           "num": "16",
           "extension": "1962-06-07"
+        },
+        {
+          "texte": "KALITEXT000005682149",
+          "titre_texte": "Accord du 28 mai 2002 relatif au travail de nuit",
+          "article": "KALIARTI000005857049",
+          "num": "5"
         }
       ],
       "parametres": {
@@ -920,11 +927,17 @@
             "libelle": "Heures supplémentaires suivantes",
             "taux": 50,
             "unite": "pourcent"
+          },
+          {
+            "type": "nuit",
+            "libelle": "Travail de nuit exceptionnel (hors poste habituel)",
+            "taux": 100,
+            "unite": "pourcent"
           }
         ]
       },
       "notes": [
-        "Travail de nuit : accord du 28 mai 2002, non relu."
+        "Travail de nuit habituel : majoration de 12 % des postes encadrant minuit (thème Nuit)."
       ]
     },
     {

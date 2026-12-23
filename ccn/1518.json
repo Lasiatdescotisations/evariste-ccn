@@ -133,6 +133,24 @@
           ]
         }
       ]
+    },
+    {
+      "id": "specifique",
+      "libelle": "Grille spécifique : animateurs techniciens et professeurs (annexe I, art. 1.4)",
+      "niveaux": [
+        {
+          "id": "sp1",
+          "libelle": "Niveau 1 : animateur technicien (indice 257, 26 h de service)",
+          "categorie": "technicien",
+          "coefficient": 257
+        },
+        {
+          "id": "sp2",
+          "libelle": "Niveau 2 : professeur (indice 265, 24 h de service)",
+          "categorie": "technicien",
+          "coefficient": 265
+        }
+      ]
     }
   ],
   "regles": [
@@ -141,7 +159,8 @@
       "theme": "minima",
       "effet": {
         "debut": "2026-01-01",
-        "condition": "1er janvier 2026 (avenant étendu, JO du 26 décembre 2025)."
+        "condition": "1er janvier 2026 (avenant étendu, JO du 26 décembre 2025).",
+        "fin": "2026-12-31"
       },
       "statut": "relu",
       "verifie_le": "2026-12-13",
@@ -149,7 +168,7 @@
         {
           "texte": "KALITEXT000005681230",
           "titre_texte": "Annexe I - Classifications et salaires (avenant n° 46 du 2 juillet 1998)",
-          "article": "KALIARTI000005854531",
+          "article": "KALIARTI000053180432",
           "num": "1.7.1",
           "extension": "2025-12-26"
         }
@@ -198,8 +217,165 @@
       },
       "notes": [
         "V1 = 7,23 € ; V2 = 6,81 € (1er janvier 2026).",
-        "Groupe C : + 10 points si le poste comporte la coordination de quelques personnes.",
-        "Grille spécifique (animateurs techniciens et professeurs, niveaux 1 et 2, art. 1.4) non relevée."
+        "Groupe C : + 10 points si le poste comporte la coordination de quelques personnes."
+      ]
+    },
+    {
+      "id": "minima.specifique.2026",
+      "theme": "minima",
+      "effet": {
+        "debut": "2026-01-01",
+        "condition": "1er janvier 2026 (avenant étendu, JO du 26 décembre 2025) ; grille spécifique étendue (JO du 15 juin 2024).",
+        "fin": "2026-12-31"
+      },
+      "champ": {
+        "grille": "specifique",
+        "activite": "Animateurs techniciens et professeurs (grille spécifique)"
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-23",
+      "source": [
+        {
+          "texte": "KALITEXT000005681230",
+          "titre_texte": "Annexe I : Classifications et salaires, avenant n° 46 du 2 juillet 1998",
+          "article": "KALIARTI000005854523",
+          "num": "1.4",
+          "extension": "2024-06-15"
+        },
+        {
+          "texte": "KALITEXT000005681230",
+          "titre_texte": "Annexe I : Classifications et salaires, avenant n° 46 du 2 juillet 1998",
+          "article": "KALIARTI000053180432",
+          "num": "1.7.1"
+        }
+      ],
+      "parametres": {
+        "unite": "mensuel",
+        "valeurs": [
+          {
+            "niveau": "sp1",
+            "montant": 1858.11
+          },
+          {
+            "niveau": "sp2",
+            "montant": 1912.59
+          }
+        ],
+        "assiette": "257 × V1 + (indice − 257) × V2, pour un horaire de service à temps plein"
+      },
+      "notes": [
+        "Temps plein : 26 h de face-à-face + 9 h de préparation (animateur technicien) ; 24 h + 11 h (professeur). Le salaire se calcule au prorata des heures de service."
+      ]
+    },
+    {
+      "id": "minima.2027",
+      "theme": "minima",
+      "effet": {
+        "debut": "2027-01-01",
+        "condition": "Avenant n° 213, étendu par arrêté du 10 décembre 2026 (JO du 19 décembre 2026) : toutes les entreprises au 1er janvier 2027."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-23",
+      "source": [
+        {
+          "texte": "KALITEXT000055249352",
+          "titre_texte": "Avenant n° 213 relatif aux valeurs du point au 1er janvier 2027",
+          "article": "KALIARTI000055249358",
+          "num": "2",
+          "extension": "2026-12-19"
+        }
+      ],
+      "parametres": {
+        "unite": "mensuel",
+        "valeurs": [
+          {
+            "niveau": "a",
+            "montant": 1904.37
+          },
+          {
+            "niveau": "b",
+            "montant": 1959.09
+          },
+          {
+            "niveau": "c",
+            "montant": 2095.89
+          },
+          {
+            "niveau": "d",
+            "montant": 2232.69
+          },
+          {
+            "niveau": "e",
+            "montant": 2369.49
+          },
+          {
+            "niveau": "f",
+            "montant": 2540.49
+          },
+          {
+            "niveau": "g",
+            "montant": 2711.49
+          },
+          {
+            "niveau": "h",
+            "montant": 2882.49
+          },
+          {
+            "niveau": "i",
+            "montant": 3224.49
+          }
+        ],
+        "assiette": "Salaire conventionnel brut temps plein = 257 × V1 + (coefficient − 257) × V2 ; hors points d'ancienneté et primes."
+      },
+      "notes": [
+        "V1 = 7,41 € ; V2 = 6,84 € (1er janvier 2027)."
+      ]
+    },
+    {
+      "id": "minima.specifique.2027",
+      "theme": "minima",
+      "effet": {
+        "debut": "2027-01-01",
+        "condition": "Avenant n° 213, étendu par arrêté du 10 décembre 2026 (JO du 19 décembre 2026) : toutes les entreprises au 1er janvier 2027."
+      },
+      "champ": {
+        "grille": "specifique",
+        "activite": "Animateurs techniciens et professeurs (grille spécifique)"
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-23",
+      "source": [
+        {
+          "texte": "KALITEXT000055249352",
+          "titre_texte": "Avenant n° 213 relatif aux valeurs du point au 1er janvier 2027",
+          "article": "KALIARTI000055249358",
+          "num": "2",
+          "extension": "2026-12-19"
+        },
+        {
+          "texte": "KALITEXT000005681230",
+          "titre_texte": "Annexe I : Classifications et salaires, avenant n° 46 du 2 juillet 1998",
+          "article": "KALIARTI000005854523",
+          "num": "1.4",
+          "extension": "2024-06-15"
+        }
+      ],
+      "parametres": {
+        "unite": "mensuel",
+        "valeurs": [
+          {
+            "niveau": "sp1",
+            "montant": 1904.37
+          },
+          {
+            "niveau": "sp2",
+            "montant": 1959.09
+          }
+        ],
+        "assiette": "257 × V1 + (indice − 257) × V2, pour un horaire de service à temps plein"
+      },
+      "notes": [
+        "Temps plein : 26 h de face-à-face + 9 h de préparation (animateur technicien) ; 24 h + 11 h (professeur). Le salaire se calcule au prorata des heures de service."
       ]
     },
     {
@@ -215,7 +391,7 @@
         {
           "texte": "KALITEXT000005681230",
           "titre_texte": "Annexe I - Classifications et salaires (avenant n° 46 du 2 juillet 1998)",
-          "article": "KALIARTI000005854531",
+          "article": "KALIARTI000053180432",
           "num": "1.7.2",
           "extension": "2025-12-26"
         }
@@ -405,7 +581,7 @@
         {
           "texte": "KALITEXT000005681198",
           "titre_texte": "Convention collective nationale des métiers de l'éducation, de la culture, des loisirs et de l'animation agissant pour l'utilité sociale et environnementale, au service des territoires (ÉCLAT) du 28 juin 1988",
-          "article": "KALIARTI000018072833",
+          "article": "KALIARTI000044530995",
           "num": "4.4",
           "extension": "2022-02-11"
         }
@@ -456,7 +632,7 @@
         {
           "texte": "KALITEXT000005681198",
           "titre_texte": "Convention collective nationale des métiers de l'éducation, de la culture, des loisirs et de l'animation agissant pour l'utilité sociale et environnementale, au service des territoires (ÉCLAT) du 28 juin 1988",
-          "article": "KALIARTI000018072833",
+          "article": "KALIARTI000044530995",
           "num": "4.4",
           "extension": "2022-02-11"
         }
@@ -518,7 +694,7 @@
         {
           "texte": "KALITEXT000005681198",
           "titre_texte": "Convention collective nationale des métiers de l'éducation, de la culture, des loisirs et de l'animation agissant pour l'utilité sociale et environnementale, au service des territoires (ÉCLAT) du 28 juin 1988",
-          "article": "KALIARTI000018072833",
+          "article": "KALIARTI000044530995",
           "num": "4.4",
           "extension": "2022-02-11"
         }
@@ -576,7 +752,7 @@
         {
           "texte": "KALITEXT000005681198",
           "titre_texte": "Convention collective nationale des métiers de l'éducation, de la culture, des loisirs et de l'animation agissant pour l'utilité sociale et environnementale, au service des territoires (ÉCLAT) du 28 juin 1988",
-          "article": "KALIARTI000018072833",
+          "article": "KALIARTI000044530995",
           "num": "4.4",
           "extension": "2022-02-11"
         }
@@ -667,7 +843,7 @@
         {
           "texte": "KALITEXT000005681198",
           "titre_texte": "Texte de base : Convention collective nationale des métiers de l'éducation, de la culture, des loisirs et de l'animation agissant pour l'utilité sociale et environnementale, au service des territoires (ÉCLAT) du 28 juin 1988. Étendue par arrêté du 10 janvier 1989 JORF 13 janvier 1989",
-          "article": "KALIARTI000005854319",
+          "article": "KALIARTI000027717763",
           "num": "4.7 (1)"
         }
       ],
@@ -1123,10 +1299,70 @@
           }
         ]
       }
+    },
+    {
+      "id": "majorations",
+      "theme": "majorations",
+      "effet": {
+        "debut": "2015-04-15",
+        "condition": "Article 5.4 dans sa version étendue (JO du 14 avril 2015)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-23",
+      "source": [
+        {
+          "texte": "KALITEXT000005681198",
+          "titre_texte": "Convention collective nationale des métiers de l'éducation, de la culture, des loisirs et de l'animation (ÉCLAT) du 28 juin 1988",
+          "article": "KALIARTI000005854347",
+          "num": "5.4",
+          "extension": "2015-04-14"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "heures_supplementaires",
+            "libelle": "Heures au-delà de 35 h, jusqu'à la 43e (récupération majorée ou paiement)",
+            "taux": 25,
+            "unite": "pourcent"
+          },
+          {
+            "type": "heures_supplementaires",
+            "libelle": "À partir de la 44e heure",
+            "taux": 50,
+            "unite": "pourcent"
+          },
+          {
+            "type": "dimanche",
+            "libelle": "Travail exceptionnel un jour de repos hebdomadaire",
+            "taux": 50,
+            "unite": "pourcent"
+          },
+          {
+            "type": "jour_ferie",
+            "libelle": "Travail exceptionnel un jour férié",
+            "taux": 50,
+            "unite": "pourcent"
+          },
+          {
+            "type": "nuit",
+            "libelle": "Travail exceptionnel après 22 h : récupération majorée",
+            "de_heure": 22,
+            "taux": 25,
+            "unite": "repos_pourcent"
+          }
+        ]
+      },
+      "notes": [
+        "Le principe est la récupération, dans le mois qui suit l'acquisition de 24 heures ; à défaut, les heures sont payées.",
+        "Jour de repos : les heures sont obligatoirement récupérées, seule la majoration peut être payée.",
+        "Les 50 % (repos, férié) remplacent la majoration pour heures supplémentaires ; les 25 % après 22 h s'y ajoutent.",
+        "Contingent annuel d'heures supplémentaires : 70 heures (art. 5.4.6)."
+      ]
     }
   ],
   "sans_disposition": {
-    "majorations": "Travail exceptionnel (dimanche, jours fériés, nuit) : voir art. 5.4, non chiffré ici.",
-    "primes": "Primes de coupure et de maîtrise professionnelle (art. 1.7.3) non chiffrées ici."
+    "primes": "Primes de coupure et de maîtrise professionnelle (art. 1.7.3) non chiffrées ici.",
+    "conges": "Pas de congé d'ancienneté ni de jours supplémentaires relevés au-delà du Code du travail."
   }
 }

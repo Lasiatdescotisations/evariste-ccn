@@ -1717,6 +1717,175 @@
       "notes": [
         "Le barème légal s'applique s'il est plus favorable (art. D6222-26 pour l'apprentissage, D6325-15 et D6325-18 pour le contrat de professionnalisation)."
       ]
+    },
+    {
+      "id": "temps",
+      "theme": "temps_travail",
+      "effet": {
+        "debut": "2025-02-01",
+        "condition": "Accord étendu par arrêté du 15 janvier 2025 (JO du 31 janvier 2025) ; en vigueur le 1er janvier 2024 pour les adhérents."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-23",
+      "source": [
+        {
+          "texte": "KALITEXT000048974621",
+          "titre_texte": "Accord du 3 octobre 2023 relatif à la durée et à l'aménagement du temps de travail",
+          "article": "KALIARTI000048974645",
+          "num": "7.7",
+          "extension": "2025-01-31"
+        },
+        {
+          "texte": "KALITEXT000048974621",
+          "titre_texte": "Accord du 3 octobre 2023 relatif à la durée et à l'aménagement du temps de travail",
+          "article": "KALIARTI000052455890",
+          "num": "12",
+          "extension": "2025-01-31"
+        },
+        {
+          "texte": "KALITEXT000048974621",
+          "titre_texte": "Accord du 3 octobre 2023 relatif à la durée et à l'aménagement du temps de travail",
+          "article": "KALIARTI000052455892",
+          "num": "13",
+          "extension": "2025-01-31"
+        },
+        {
+          "texte": "KALITEXT000048974621",
+          "titre_texte": "Accord du 3 octobre 2023 relatif à la durée et à l'aménagement du temps de travail",
+          "article": "KALIARTI000048974667",
+          "num": "18",
+          "extension": "2025-01-31"
+        },
+        {
+          "texte": "KALITEXT000048974621",
+          "titre_texte": "Accord du 3 octobre 2023 relatif à la durée et à l'aménagement du temps de travail",
+          "article": "KALIARTI000052455894",
+          "num": "19",
+          "extension": "2025-01-31"
+        },
+        {
+          "texte": "KALITEXT000048974621",
+          "titre_texte": "Accord du 3 octobre 2023 relatif à la durée et à l'aménagement du temps de travail",
+          "article": "KALIARTI000048974670",
+          "num": "21",
+          "extension": "2025-01-31"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "contingent_hs",
+            "libelle": "Contingent annuel d'heures supplémentaires",
+            "heures": 208,
+            "valeur": "208 heures ; heures 201 à 208 majorées de 75 %"
+          },
+          {
+            "type": "forfait_heures",
+            "libelle": "Forfait annuel en heures (cadres)",
+            "heures": 1900,
+            "valeur": "1 900 heures au plus par an",
+            "categories": [
+              "cadre"
+            ]
+          },
+          {
+            "type": "forfait_jours",
+            "libelle": "Forfait annuel en jours",
+            "jours": 214,
+            "valeur": "214 jours par an",
+            "condition": "Cadres à partir de V-2 et commerciaux non cadres autonomes"
+          },
+          {
+            "type": "forfait_jours",
+            "libelle": "Rachat de jours de repos",
+            "jours": 228,
+            "taux": 10,
+            "valeur": "Jusqu'à 228 jours par an, jours rachetés majorés de 10 % au moins"
+          },
+          {
+            "type": "temps_partiel_min",
+            "libelle": "Temps partiel",
+            "heures": 24,
+            "valeur": "24 heures par semaine"
+          },
+          {
+            "type": "complementaires_limite",
+            "libelle": "Heures complémentaires",
+            "valeur": "Jusqu'au tiers de la durée contractuelle"
+          },
+          {
+            "type": "complementaires_taux",
+            "libelle": "Majoration de toutes les heures complémentaires",
+            "taux": 25,
+            "valeur": "25 % dès la première heure"
+          },
+          {
+            "type": "complements_heures",
+            "libelle": "Compléments d'heures par avenant",
+            "taux": 15,
+            "valeur": "Majorés de 15 % ; 6 avenants et 12 semaines par an au plus"
+          },
+          {
+            "type": "coupure",
+            "libelle": "Coupure (temps partiel)",
+            "valeur": "Une seule par jour, 2 heures au plus"
+          },
+          {
+            "type": "autre",
+            "libelle": "Changement d'horaire notifié moins de 7 jours et au moins 3 jours ouvrés avant",
+            "valeur": "Indemnité de 10 €"
+          }
+        ]
+      },
+      "notes": [
+        "Heures supplémentaires : taux légaux ; un accord d'entreprise peut les fixer à 10 % au moins.",
+        "Forfait jours : retenue de 1/22 du salaire mensuel par jour d'absence."
+      ]
+    },
+    {
+      "id": "temps.forfait_jours.adherents.2026",
+      "theme": "temps_travail",
+      "effet": {
+        "debut": "2026-07-23",
+        "debut_estime": true,
+        "condition": "Avenant du 23 juillet 2026, non étendu au 23 décembre 2026 : seuls les adhérents des organisations signataires sont tenus."
+      },
+      "champ": {
+        "adherents": [
+          "Organisations signataires de l'avenant du 23 juillet 2026"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-23",
+      "source": [
+        {
+          "texte": "KALITEXT000055142288",
+          "titre_texte": "Avenant du 23 juillet 2026 à l'accord relatif au temps de travail (forfait jours)",
+          "article": "KALIARTI000055147565",
+          "num": "13"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "forfait_jours",
+            "libelle": "Forfait jours ouvert dès l'échelon V-1",
+            "jours": 214,
+            "valeur": "214 jours par an"
+          },
+          {
+            "type": "autre",
+            "libelle": "Rémunération minimale à l'échelon V-1",
+            "valeur": "Minimum + 0 % la 1re année, + 5 % la 2e, + 8 % la 3e, + 12 % la 4e"
+          },
+          {
+            "type": "autre",
+            "libelle": "Rémunération minimale à partir de V-2",
+            "taux": 15,
+            "valeur": "12 × le minimum + 15 %"
+          }
+        ]
+      }
     }
   ],
   "sans_disposition": {

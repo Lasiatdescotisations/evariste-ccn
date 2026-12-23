@@ -1276,12 +1276,53 @@
         "Plus de 1 an d'ancienneté au jour de l'arrêt ; durée du congé.",
         "Durée légale du congé de maternité (16 semaines dans le cas général, codée 112 jours)."
       ]
+    },
+    {
+      "id": "feries.adherents",
+      "theme": "feries",
+      "effet": {
+        "debut": "2026-07-03",
+        "debut_estime": true,
+        "condition": "Article 32 réécrit par l'avenant du 2 juillet 2026, non étendu au 23/12/2026 : adhérents des organisations signataires, le lendemain du dépôt (date estimée)."
+      },
+      "champ": {
+        "adherents": [
+          "organisation signataire"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-23",
+      "source": [
+        {
+          "texte": "KALITEXT000055142236",
+          "titre_texte": "Avenant du 2 juillet 2026 à l'accord du 17 janvier 2023 relatif à la durée et aux modalités d'aménagement du temps de travail",
+          "article": "KALIARTI000055142245",
+          "num": "2 (art. 32)"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "garantis",
+            "libelle": "5 jours fériés chômés et payés par an, en plus du 1er mai",
+            "jours": 5,
+            "valeur": "Choisis collectivement en début d'année ou individuellement",
+            "condition": "Présence la veille et le lendemain, sauf absence prévue ; prorata en cas d'embauche en cours d'année"
+          },
+          {
+            "type": "travaille",
+            "libelle": "Jour férié travaillé",
+            "valeur": "Au choix du salarié : repos équivalent dans les 15 jours avant ou après, ou paiement des heures en plus du salaire mensuel"
+          }
+        ]
+      }
     }
   ],
   "sans_disposition": {
     "anciennete": "Pas de prime d'ancienneté conventionnelle.",
     "primes": "Pas de 13e mois ni de prime de vacances conventionnelle.",
-    "anciennete_absences": "Code du travail : Art. 42.5 : maternité, adoption et congé parental « pris en compte » (rappel général ; le congé parental à temps plein reste compté pour moitié, lecture à confirmer). (Relu sur Légifrance le 24/11/2026.)"
+    "anciennete_absences": "Code du travail : Art. 42.5 : maternité, adoption et congé parental « pris en compte » (rappel général ; le congé parental à temps plein reste compté pour moitié, lecture à confirmer). (Relu sur Légifrance le 24/11/2026.)",
+    "conges": "Pas de congé d'ancienneté ni de jours supplémentaires relevés au-delà du Code du travail."
   },
   "notes": [
     "Une nouvelle classification (avenant du 2 juillet 2026, non étendu) est prévue au 1er janvier 2028."

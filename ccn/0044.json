@@ -337,14 +337,21 @@
         "debut": "2024-09-12",
         "condition": "Accord du 4 juillet 2024, annexe 2 (article 22 des clauses communes), étendu (JO du 12 septembre 2024)."
       },
-      "statut": "brouillon",
-      "verifie_le": "2026-12-21",
+      "statut": "relu",
+      "verifie_le": "2026-12-23",
       "source": [
         {
           "texte": "KALITEXT000050228597",
           "titre_texte": "Accord du 4 juillet 2024 relatif à la structuration des salaires minima",
           "article": "KALIARTI000050228617",
           "num": "Annexe 2",
+          "extension": "2024-09-12"
+        },
+        {
+          "texte": "KALITEXT000005677744",
+          "titre_texte": "Texte de base : Convention collective nationale des industries chimiques et connexes du 30 décembre 1952. Étendue par arrêté du 13 novembre 1956 JONC 12 décembre 1956",
+          "article": "KALIARTI000005846044",
+          "num": "22.8",
           "extension": "2024-09-12"
         }
       ],
@@ -360,7 +367,7 @@
         "formule": "Les minima hiérarchiques mensuels s'entendent à l'exclusion de toutes primes et gratifications (art. 22.8 des clauses communes)."
       },
       "notes": [
-        "La rémunération individuelle (art. 22.7) inclut les primes ; la comparaison aux minima retenue ici suit l'article 22.8, à confirmer."
+        "Article 22.8 relu : les minima s'entendent hors toutes primes et gratifications."
       ]
     },
     {
@@ -709,8 +716,8 @@
         "debut": "1976-01-01",
         "condition": "Convention du 30 décembre 1952 et ses avenants catégoriels, étendus par arrêté du 13 novembre 1956 ; article dans sa version étendue en vigueur."
       },
-      "statut": "brouillon",
-      "verifie_le": "2026-12-21",
+      "statut": "relu",
+      "verifie_le": "2026-12-23",
       "source": [
         {
           "texte": "KALITEXT000005677782",
@@ -722,12 +729,6 @@
           "texte": "KALITEXT000025991589",
           "titre_texte": "Avenant n° 2 du 14 mars 1955 relatif aux agents de maîtrise et certains techniciens",
           "article": "KALIARTI000005846431",
-          "num": "7"
-        },
-        {
-          "texte": "KALITEXT000005677770",
-          "titre_texte": "Avenant n° 3 du 16 juin 1955 relatif aux ingénieurs et cadres",
-          "article": "KALIARTI000005846306",
           "num": "7"
         }
       ],
@@ -782,10 +783,17 @@
         ]
       },
       "notes": [
-        "Toutes catégories : après 1 an de présence, 4 mois à plein tarif puis 4 mois à demi-tarif, chaque période augmentée d'1 mois par 3 années d'ancienneté, 6 mois au plus chacune.",
-        "Lecture « 1 mois par tranche de 3 ans d'ancienneté totale » à confirmer.",
-        "IJSS et part employeur de la prévoyance déduites ; durées appréciées par année civile."
-      ]
+        "IJSS et part employeur de la prévoyance déduites ; durées appréciées par année civile.",
+        "Après 1 an de présence, 4 mois à plein tarif puis 4 mois à demi-tarif ; chaque période est augmentée d'1 mois par 3 années d'ancienneté, 6 mois au plus chacune."
+      ],
+      "champ": {
+        "categories": [
+          "ouvrier",
+          "employe",
+          "technicien",
+          "agent_maitrise"
+        ]
+      }
     },
     {
       "id": "majorations",
@@ -2025,6 +2033,103 @@
         "14 semaines d'appointements, sous déduction des indemnités journalières, après 1 an de présence ; même règle dans les trois avenants (ouvriers et collaborateurs art. 24, agents de maîtrise et techniciens art. 8, ingénieurs et cadres art. 10).",
         "Si la salariée n'est pas rétablie à la fin du congé : congé de maladie conventionnel."
       ]
+    },
+    {
+      "id": "maladie.cadres",
+      "theme": "maladie",
+      "effet": {
+        "debut": "1976-01-01",
+        "condition": "Convention du 30 décembre 1952 et ses avenants catégoriels, étendus par arrêté du 13 novembre 1956 ; article dans sa version étendue en vigueur."
+      },
+      "statut": "brouillon",
+      "verifie_le": "2026-12-23",
+      "source": [
+        {
+          "texte": "KALITEXT000005677770",
+          "titre_texte": "Avenant n° 3 du 16 juin 1955 relatif aux ingénieurs et cadres",
+          "article": "KALIARTI000005846306",
+          "num": "7"
+        }
+      ],
+      "parametres": {
+        "origine": "toutes",
+        "carence_jours": 0,
+        "anciennete_min_mois": 12,
+        "deduction_ij": "brutes",
+        "assiette": "brut",
+        "plafond_net": false,
+        "base": "Appointements mensuels (avec prime d'ancienneté, sur l'horaire de l'atelier ou du service)",
+        "paliers": [
+          {
+            "anciennete_min_annees": 1,
+            "periodes": [
+              {
+                "jours": 120,
+                "taux": 100
+              },
+              {
+                "jours": 120,
+                "taux": 50
+              }
+            ]
+          }
+        ]
+      },
+      "notes": [
+        "Avenant n° 3 (ingénieurs et cadres), art. 7 : 4 mois à plein tarif puis 4 mois à demi-tarif après 1 an, sans augmentation avec l'ancienneté dans le texte affiché : à confirmer sur le texte d'origine.",
+        "IJSS et part employeur de la prévoyance déduites ; durées appréciées par année civile."
+      ],
+      "champ": {
+        "categories": [
+          "cadre"
+        ]
+      }
+    },
+    {
+      "id": "conges",
+      "theme": "conges",
+      "effet": {
+        "debut": "1956-12-13",
+        "debut_estime": true,
+        "condition": "Article dans sa version étendue en vigueur (date de version non relevée)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-23",
+      "source": [
+        {
+          "texte": "KALITEXT000005677758",
+          "titre_texte": "Convention collective nationale des industries chimiques et connexes du 30 décembre 1952",
+          "article": "KALIARTI000005846187",
+          "num": "35"
+        },
+        {
+          "texte": "KALITEXT000005677744",
+          "titre_texte": "Texte de base : Convention collective nationale des industries chimiques et connexes du 30 décembre 1952. Étendue par arrêté du 13 novembre 1956 JONC 12 décembre 1956",
+          "article": "KALIARTI000005846033",
+          "num": "18"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "age",
+            "libelle": "À partir de 59 ans : 1 semaine par an",
+            "jours": 6,
+            "unite": "ouvrables"
+          },
+          {
+            "type": "age",
+            "libelle": "Année du départ à la retraite : 2 semaines",
+            "jours": 12,
+            "unite": "ouvrables"
+          },
+          {
+            "type": "autre",
+            "libelle": "Rappel du salarié pendant ses congés",
+            "jours": 2
+          }
+        ]
+      }
     }
   ],
   "sans_disposition": {}

@@ -422,7 +422,7 @@
         {
           "texte": "KALITEXT000005688564",
           "titre_texte": "Convention collective nationale de la boulangerie-pâtisserie du 19 mars 1976",
-          "article": "KALIARTI000005873152",
+          "article": "KALIARTI000005873153",
           "num": "32"
         },
         {
@@ -523,7 +523,7 @@
         {
           "texte": "KALITEXT000005688564",
           "titre_texte": "Convention collective nationale de la boulangerie-pâtisserie du 19 mars 1976",
-          "article": "KALIARTI000005873167",
+          "article": "KALIARTI000051716561",
           "num": "37.1"
         }
       ],
@@ -588,7 +588,7 @@
         {
           "texte": "KALITEXT000005688564",
           "titre_texte": "Convention collective nationale de la boulangerie-pâtisserie du 19 mars 1976",
-          "article": "KALIARTI000005873167",
+          "article": "KALIARTI000051716561",
           "num": "37.1"
         }
       ],
@@ -651,7 +651,7 @@
         {
           "texte": "KALITEXT000005688564",
           "titre_texte": "Convention collective nationale de la boulangerie-pâtisserie du 19 mars 1976",
-          "article": "KALIARTI000005873134",
+          "article": "KALIARTI000005873137",
           "num": "23"
         },
         {
@@ -850,7 +850,7 @@
         {
           "texte": "KALITEXT000023387595",
           "titre_texte": "Avenant n° 97 du 20 juillet 2010 relatif aux classifications",
-          "article": "KALIARTI000023387601",
+          "article": "KALIARTI000036742801",
           "num": "2"
         }
       ],
@@ -1475,6 +1475,41 @@
             "libelle": "Durées maximales",
             "valeur": "8 h par jour (10 h exceptionnellement) ; 40 h sur 12 semaines, 44 h en cas de modulation",
             "heures": 40
+          }
+        ]
+      }
+    },
+    {
+      "id": "conges",
+      "theme": "conges",
+      "effet": {
+        "debut": "1976-03-19",
+        "debut_estime": true,
+        "condition": "Article dans sa version étendue en vigueur (date de version non relevée)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-23",
+      "source": [
+        {
+          "texte": "KALITEXT000005688564",
+          "titre_texte": "Convention collective nationale de la boulangerie-pâtisserie du 19 mars 1976",
+          "article": "KALIARTI000005873147",
+          "num": "29"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "fractionnement",
+            "libelle": "Au moins 6 jours du congé principal pris hors période",
+            "jours": 2,
+            "unite": "ouvrables"
+          },
+          {
+            "type": "fractionnement",
+            "libelle": "3 à 5 jours pris hors période",
+            "jours": 1,
+            "unite": "ouvrables"
           }
         ]
       }

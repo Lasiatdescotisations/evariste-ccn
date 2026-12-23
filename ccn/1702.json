@@ -973,7 +973,7 @@
         {
           "texte": "KALITEXT000005658951",
           "titre_texte": "Convention collective nationale des ouvriers des travaux publics du 15 décembre 1992",
-          "article": "KALIARTI000005801751",
+          "article": "KALIARTI000023732654",
           "num": "2.4"
         }
       ],
@@ -1066,7 +1066,7 @@
         {
           "texte": "KALITEXT000005658951",
           "titre_texte": "Convention collective nationale des ouvriers des travaux publics du 15 décembre 1992",
-          "article": "KALIARTI000005801810",
+          "article": "KALIARTI000005801811",
           "num": "6.3"
         }
       ],
@@ -1127,7 +1127,7 @@
         {
           "texte": "KALITEXT000005658951",
           "titre_texte": "Convention collective nationale des ouvriers des travaux publics du 15 décembre 1992",
-          "article": "KALIARTI000005801810",
+          "article": "KALIARTI000005801811",
           "num": "6.3"
         }
       ],
@@ -1183,7 +1183,7 @@
         {
           "texte": "KALITEXT000005658951",
           "titre_texte": "Convention collective nationale des ouvriers des travaux publics du 15 décembre 1992",
-          "article": "KALIARTI000005801804",
+          "article": "KALIARTI000005801805",
           "num": "5.8"
         }
       ],
@@ -1229,7 +1229,7 @@
         {
           "texte": "KALITEXT000005658951",
           "titre_texte": "Convention collective nationale des ouvriers des travaux publics du 15 décembre 1992",
-          "article": "KALIARTI000005801763",
+          "article": "KALIARTI000005801764",
           "num": "3.8"
         }
       ],
@@ -4033,7 +4033,7 @@
         {
           "texte": "KALITEXT000005658951",
           "titre_texte": "Convention collective nationale des ouvriers des travaux publics du 15 décembre 1992",
-          "article": "KALIARTI000005801796",
+          "article": "KALIARTI000027220590",
           "num": "5.2"
         }
       ],
@@ -4593,11 +4593,67 @@
           }
         ]
       }
+    },
+    {
+      "id": "conges.anciennete",
+      "theme": "conges",
+      "effet": {
+        "debut": "1993-06-01",
+        "debut_estime": true,
+        "condition": "Article dans sa version étendue en vigueur (date de version non relevée)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-23",
+      "source": [
+        {
+          "texte": "KALITEXT000005658951",
+          "titre_texte": "Convention collective nationale des ouvriers des travaux publics du 15 décembre 1992",
+          "article": "KALIARTI000005801802",
+          "num": "5.7"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "anciennete",
+            "libelle": "20 ans d'ancienneté dans l'entreprise",
+            "jours": 2,
+            "unite": "ouvrables",
+            "anciennete_min_annees": 20,
+            "categories": [
+              "ouvrier"
+            ]
+          },
+          {
+            "type": "anciennete",
+            "libelle": "25 ans d'ancienneté dans l'entreprise",
+            "jours": 4,
+            "unite": "ouvrables",
+            "anciennete_min_annees": 25,
+            "categories": [
+              "ouvrier"
+            ]
+          },
+          {
+            "type": "anciennete",
+            "libelle": "30 ans d'ancienneté dans l'entreprise",
+            "jours": 6,
+            "unite": "ouvrables",
+            "anciennete_min_annees": 30,
+            "categories": [
+              "ouvrier"
+            ]
+          }
+        ]
+      },
+      "notes": [
+        "Congé pris hors du congé principal, indemnisé par la caisse de congés payés.",
+        "5e semaine prise du 1er novembre au 31 mars à défaut d'accord, sans jours de fractionnement."
+      ]
     }
   ],
   "sans_disposition": {
     "anciennete": "Pas de prime d'ancienneté nationale pour les ouvriers des travaux publics.",
-    "conges": "Pas de congé d'ancienneté conventionnel pour les ouvriers : 30 jours ouvrables (5e semaine prise du 1er novembre au 31 mars à défaut d'accord, sans jours de fractionnement).",
     "avantages": "Indemnité de repas : voir le thème Déplacements."
   },
   "notes": [

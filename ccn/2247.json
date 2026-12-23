@@ -616,6 +616,55 @@
       }
     },
     {
+      "id": "temps.forfait_jours.2026",
+      "theme": "temps_travail",
+      "effet": {
+        "debut": "2026-08-05",
+        "condition": "Accord étendu (JO du 4 août 2026)."
+      },
+      "champ": {
+        "activite": "Salariés autonomes des classes E à H (forfait jours)"
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-23",
+      "source": [
+        {
+          "texte": "KALITEXT000054040420",
+          "titre_texte": "Accord relatif au forfait annuel en jours",
+          "article": "KALIARTI000054040428",
+          "num": "3",
+          "extension": "2026-08-04"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "forfait_jours",
+            "libelle": "Classes G et H, entreprises de plus de 10 salariés",
+            "jours": 217,
+            "valeur": "217 jours par an"
+          },
+          {
+            "type": "forfait_jours",
+            "libelle": "Classes E et F, entreprises de plus de 10 salariés",
+            "jours": 216,
+            "valeur": "216 jours par an"
+          },
+          {
+            "type": "forfait_jours",
+            "libelle": "Classes E à H, entreprises de 10 salariés au plus",
+            "jours": 216,
+            "valeur": "216 jours par an"
+          },
+          {
+            "type": "autre",
+            "libelle": "Dépassement du forfait",
+            "valeur": "Jours récupérés dans les 3 mois"
+          }
+        ]
+      }
+    },
+    {
       "id": "indemnites.2247",
       "theme": "indemnites",
       "effet": {

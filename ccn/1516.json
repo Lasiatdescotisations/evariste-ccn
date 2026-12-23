@@ -654,7 +654,7 @@
         {
           "texte": "KALITEXT000005644543",
           "titre_texte": "Convention collective nationale des organismes de formation du 10 juin 1988",
-          "article": "KALIARTI000005775558",
+          "article": "KALIARTI000047383187",
           "num": "7"
         }
       ],
@@ -704,7 +704,7 @@
         {
           "texte": "KALITEXT000005644543",
           "titre_texte": "Convention collective nationale des organismes de formation du 10 juin 1988",
-          "article": "KALIARTI000005775560",
+          "article": "KALIARTI000047518146",
           "num": "9.1"
         }
       ],
@@ -764,7 +764,7 @@
         {
           "texte": "KALITEXT000005644543",
           "titre_texte": "Convention collective nationale des organismes de formation du 10 juin 1988",
-          "article": "KALIARTI000005775566",
+          "article": "KALIARTI000048682898",
           "num": "14.1"
         }
       ],
@@ -885,7 +885,7 @@
         {
           "texte": "KALITEXT000005644543",
           "titre_texte": "Convention collective nationale des organismes de formation du 10 juin 1988",
-          "article": "KALIARTI000005775566",
+          "article": "KALIARTI000048682898",
           "num": "14.1"
         }
       ],
@@ -1005,7 +1005,7 @@
         {
           "texte": "KALITEXT000005644543",
           "titre_texte": "Convention collective nationale des organismes de formation du 10 juin 1988",
-          "article": "KALIARTI000005775564",
+          "article": "KALIARTI000048183502",
           "num": "13.1"
         }
       ],
@@ -1475,9 +1475,9 @@
       "id": "taux.sante.2026",
       "theme": "taux",
       "effet": {
-        "debut": "2026-01-01",
+        "debut": "2026-12-21",
         "fin": null,
-        "condition": "1er janvier 2026 (avenant du 24 octobre 2025, non étendu)"
+        "condition": "Avenant du 24 octobre 2025, étendu par arrêté du 11 décembre 2026 (JO du 20 décembre 2026) ; en vigueur le 1er janvier 2026 pour les adhérents."
       },
       "statut": "brouillon",
       "source": [
@@ -1486,7 +1486,7 @@
           "article": "KALIARTI000053434142",
           "num": "2.5",
           "titre_texte": "Avenant du 24 octobre 2025 à l'accord du 19 novembre 2015 relatif à la couverture complémentaire obligatoire frais de santé",
-          "extension": null
+          "extension": "2026-12-20"
         }
       ],
       "parametres": {
@@ -1506,11 +1506,6 @@
             "taux": 0.82,
             "unite": "pourcent_pmss"
           }
-        ]
-      },
-      "champ": {
-        "adherents": [
-          "organisations patronales signataires de l'avenant du 24 octobre 2025"
         ]
       },
       "notes": [
@@ -1643,6 +1638,35 @@
       "notes": [
         "Les minimums légaux plus favorables s'appliquent (art. L3142-4)."
       ]
+    },
+    {
+      "id": "conges",
+      "theme": "conges",
+      "effet": {
+        "debut": "2023-12-16",
+        "condition": "Article étendu (JO du 15/12/2023)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-23",
+      "source": [
+        {
+          "texte": "KALITEXT000005644543",
+          "titre_texte": "Convention collective nationale des organismes de formation du 10 juin 1988",
+          "article": "KALIARTI000005775563",
+          "num": "12",
+          "extension": "2023-12-15"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "autre",
+            "libelle": "Rappel du salarié pendant ses congés",
+            "jours": 3,
+            "unite": "ouvrables"
+          }
+        ]
+      }
     }
   ],
   "sans_disposition": {

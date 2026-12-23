@@ -359,21 +359,21 @@
         {
           "texte": "KALITEXT000005642626",
           "titre_texte": "Annexe I : Employés et ouvriers, personnel de livraison",
-          "article": "KALIARTI000005770826",
+          "article": "KALIARTI000041517469",
           "num": "2",
           "extension": "2021-06-04"
         },
         {
           "texte": "KALITEXT000005642662",
           "titre_texte": "Annexe II relative aux agents de maîtrise et techniciens",
-          "article": "KALIARTI000005771049",
+          "article": "KALIARTI000041517501",
           "num": "2",
           "extension": "2021-06-04"
         },
         {
           "texte": "KALITEXT000005642692",
           "titre_texte": "Annexe III : Cadres",
-          "article": "KALIARTI000005771197",
+          "article": "KALIARTI000023307103",
           "num": "2"
         }
       ],
@@ -424,21 +424,21 @@
         {
           "texte": "KALITEXT000005642626",
           "titre_texte": "Annexe I : Employés et ouvriers, personnel de livraison",
-          "article": "KALIARTI000005770860",
+          "article": "KALIARTI000041517480",
           "num": "5",
           "extension": "2021-06-04"
         },
         {
           "texte": "KALITEXT000005642662",
           "titre_texte": "Annexe II relative aux agents de maîtrise et techniciens",
-          "article": "KALIARTI000005771115",
+          "article": "KALIARTI000041517514",
           "num": "5",
           "extension": "2021-06-04"
         },
         {
           "texte": "KALITEXT000005642692",
           "titre_texte": "Annexe III : Cadres",
-          "article": "KALIARTI000005771245",
+          "article": "KALIARTI000041517551",
           "num": "5",
           "extension": "2021-06-04"
         }
@@ -506,14 +506,14 @@
         {
           "texte": "KALITEXT000005642626",
           "titre_texte": "Annexe I : Employés et ouvriers, personnel de livraison",
-          "article": "KALIARTI000005770839",
+          "article": "KALIARTI000041517472",
           "num": "3",
           "extension": "2021-06-04"
         },
         {
           "texte": "KALITEXT000005640939",
           "titre_texte": "Convention collective nationale du commerce de détail et de gros à prédominance alimentaire du 12 juillet 2001",
-          "article": "KALIARTI000005769906",
+          "article": "KALIARTI000041495545",
           "num": "7.4",
           "extension": "2021-06-04"
         }
@@ -631,14 +631,14 @@
         {
           "texte": "KALITEXT000005642662",
           "titre_texte": "Annexe II relative aux agents de maîtrise et techniciens",
-          "article": "KALIARTI000005771072",
+          "article": "KALIARTI000041517504",
           "num": "3",
           "extension": "2021-06-04"
         },
         {
           "texte": "KALITEXT000005640939",
           "titre_texte": "Convention collective nationale du commerce de détail et de gros à prédominance alimentaire du 12 juillet 2001",
-          "article": "KALIARTI000005769906",
+          "article": "KALIARTI000041495545",
           "num": "7.4",
           "extension": "2021-06-04"
         }
@@ -756,7 +756,7 @@
         {
           "texte": "KALITEXT000005642662",
           "titre_texte": "Annexe II relative aux agents de maîtrise et techniciens",
-          "article": "KALIARTI000005771072",
+          "article": "KALIARTI000041517504",
           "num": "3",
           "extension": "2021-06-04"
         }
@@ -873,14 +873,14 @@
         {
           "texte": "KALITEXT000005642692",
           "titre_texte": "Annexe III : Cadres",
-          "article": "KALIARTI000005771225",
+          "article": "KALIARTI000041517541",
           "num": "3",
           "extension": "2021-06-04"
         },
         {
           "texte": "KALITEXT000005640939",
           "titre_texte": "Convention collective nationale du commerce de détail et de gros à prédominance alimentaire du 12 juillet 2001",
-          "article": "KALIARTI000005769906",
+          "article": "KALIARTI000041495545",
           "num": "7.4",
           "extension": "2021-06-04"
         }
@@ -970,7 +970,7 @@
         {
           "texte": "KALITEXT000005642692",
           "titre_texte": "Annexe III : Cadres",
-          "article": "KALIARTI000005771225",
+          "article": "KALIARTI000041517541",
           "num": "3",
           "extension": "2021-06-04"
         }
@@ -2041,6 +2041,50 @@
         "1 an de présence à la date de la déclaration de grossesse.",
         "Durée légale du congé de maternité (16 semaines dans le cas général, codée 112 jours)."
       ]
+    },
+    {
+      "id": "conges",
+      "theme": "conges",
+      "effet": {
+        "debut": "2021-06-05",
+        "condition": "Article étendu (JO du 4/06/2021)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-23",
+      "source": [
+        {
+          "texte": "KALITEXT000005640939",
+          "titre_texte": "Convention collective nationale du commerce de détail et de gros à prédominance alimentaire du 12 juillet 2001",
+          "article": "KALIARTI000005769850",
+          "num": "7.1.2",
+          "extension": "2021-06-04"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "anciennete",
+            "libelle": "10 ans d'ancienneté",
+            "jours": 1,
+            "unite": "ouvrables",
+            "anciennete_min_annees": 10
+          },
+          {
+            "type": "anciennete",
+            "libelle": "15 ans d'ancienneté",
+            "jours": 2,
+            "unite": "ouvrables",
+            "anciennete_min_annees": 15
+          },
+          {
+            "type": "anciennete",
+            "libelle": "20 ans d'ancienneté",
+            "jours": 3,
+            "unite": "ouvrables",
+            "anciennete_min_annees": 20
+          }
+        ]
+      }
     }
   ],
   "sans_disposition": {

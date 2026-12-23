@@ -2133,6 +2133,80 @@
         "1 an de présence ; toute la durée du congé.",
         "Durée légale du congé de maternité (16 semaines dans le cas général, codée 112 jours)."
       ]
+    },
+    {
+      "id": "conges",
+      "theme": "conges",
+      "effet": {
+        "debut": "1977-05-02",
+        "debut_estime": true,
+        "condition": "Article dans sa version étendue en vigueur (date de version non relevée)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-23",
+      "source": [
+        {
+          "texte": "KALITEXT000005679762",
+          "titre_texte": "Convention collective nationale des maisons à succursales de vente au détail d'habillement du 30 juin 1972",
+          "article": "KALIARTI000005851086",
+          "num": "45"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "anciennete",
+            "libelle": "10 ans d'ancienneté",
+            "jours": 1,
+            "unite": "ouvrables",
+            "anciennete_min_annees": 10
+          },
+          {
+            "type": "anciennete",
+            "libelle": "20 ans d'ancienneté",
+            "jours": 2,
+            "unite": "ouvrables",
+            "anciennete_min_annees": 20
+          },
+          {
+            "type": "anciennete",
+            "libelle": "25 ans d'ancienneté",
+            "jours": 3,
+            "unite": "ouvrables",
+            "anciennete_min_annees": 25
+          },
+          {
+            "type": "anciennete",
+            "libelle": "30 ans d'ancienneté",
+            "jours": 4,
+            "unite": "ouvrables",
+            "anciennete_min_annees": 30
+          },
+          {
+            "type": "autre",
+            "libelle": "Travail en sous-sol : par période de 6 mois",
+            "jours": 1,
+            "unite": "ouvrables"
+          },
+          {
+            "type": "autre",
+            "libelle": "Rappel du salarié pendant ses congés",
+            "jours": 2
+          },
+          {
+            "type": "fractionnement",
+            "libelle": "Au moins 6 jours du congé principal pris hors période",
+            "jours": 2,
+            "unite": "ouvrables"
+          },
+          {
+            "type": "fractionnement",
+            "libelle": "3 à 5 jours pris hors période",
+            "jours": 1,
+            "unite": "ouvrables"
+          }
+        ]
+      }
     }
   ],
   "sans_disposition": {

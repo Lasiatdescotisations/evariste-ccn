@@ -160,6 +160,96 @@
           ]
         }
       ]
+    },
+    {
+      "id": "coef",
+      "libelle": "Anciens coefficients de la convention (établissements non adhérents), repères",
+      "niveaux": [
+        {
+          "id": "k176",
+          "libelle": "Coefficient 176",
+          "categorie": "tous",
+          "coefficient": 176
+        },
+        {
+          "id": "k200",
+          "libelle": "Coefficient 200",
+          "categorie": "tous",
+          "coefficient": 200
+        },
+        {
+          "id": "k220",
+          "libelle": "Coefficient 220",
+          "categorie": "tous",
+          "coefficient": 220
+        },
+        {
+          "id": "k242",
+          "libelle": "Coefficient 242",
+          "categorie": "tous",
+          "coefficient": 242
+        },
+        {
+          "id": "k243",
+          "libelle": "Coefficient 243",
+          "categorie": "tous",
+          "coefficient": 243
+        },
+        {
+          "id": "k260",
+          "libelle": "Coefficient 260",
+          "categorie": "tous",
+          "coefficient": 260
+        },
+        {
+          "id": "k280",
+          "libelle": "Coefficient 280",
+          "categorie": "tous",
+          "coefficient": 280
+        },
+        {
+          "id": "k300",
+          "libelle": "Coefficient 300",
+          "categorie": "tous",
+          "coefficient": 300
+        },
+        {
+          "id": "k325",
+          "libelle": "Coefficient 325",
+          "categorie": "tous",
+          "coefficient": 325
+        },
+        {
+          "id": "k350",
+          "libelle": "Coefficient 350",
+          "categorie": "tous",
+          "coefficient": 350
+        },
+        {
+          "id": "k400",
+          "libelle": "Coefficient 400",
+          "categorie": "tous",
+          "coefficient": 400
+        },
+        {
+          "id": "k450",
+          "libelle": "Coefficient 450",
+          "categorie": "tous",
+          "coefficient": 450
+        },
+        {
+          "id": "k500",
+          "libelle": "Coefficient 500",
+          "categorie": "tous",
+          "coefficient": 500
+        },
+        {
+          "id": "k600",
+          "libelle": "Coefficient 600",
+          "categorie": "tous",
+          "coefficient": 600
+        }
+      ]
     }
   ],
   "regles": [
@@ -269,8 +359,121 @@
       "notes": [
         "Rémunération minimale annuelle de niveau (RMAN), secteurs sanitaire et médico-social, pour 35 heures hebdomadaires en moyenne. Établissements thermaux : barème propre (annexe C ter), non repris.",
         "Niveau 1 (20 512 €) sous le SMIC annuel (22 768,20 €) : le SMIC s'applique. Aucune revalorisation de la RMAN postérieure à 2023 trouvée dans KALI (revalorisations éventuelles par recommandations patronales hors KALI).",
-        "Entreprises non adhérentes : anciennes grilles par coefficient et valeur du point (titres VII et XI de la convention et annexe du 10 décembre 2002), non modélisées ici.",
+        "Entreprises non adhérentes : anciennes grilles par coefficient (règle « Anciens coefficients »).",
         "Statuts par niveau (tableau de l'article 6 de l'avenant n° 33 non reproduit dans KALI) : niveaux 1 à 7 classés employés, 8 à 11 techniciens et agents de maîtrise, 12 à 17 cadres, rattachement estimé à vérifier."
+      ]
+    },
+    {
+      "id": "minima.coef.2023",
+      "theme": "minima",
+      "effet": {
+        "debut": "2023-03-01",
+        "condition": "Avenant n° 32 étendu (JO du 21 février 2023) : établissements sanitaires non adhérents le 1er mars 2023. EHPAD : même valeur du point (7,26 €) par l'avenant du 22 février 2023, étendu (JO du 1er juin 2023), le 1er juillet 2023."
+      },
+      "champ": {
+        "grille": "coef",
+        "activite": "Établissements non adhérents à la FHP, au SYNERPA ou au CNETh"
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-23",
+      "source": [
+        {
+          "texte": "KALITEXT000047137406",
+          "titre_texte": "Avenant n° 32 du 10 novembre 2022 relatif aux revalorisations salariales",
+          "article": "KALIARTI000047137425",
+          "num": "Annexe 1",
+          "extension": "2023-02-21"
+        },
+        {
+          "texte": "KALITEXT000047137406",
+          "titre_texte": "Avenant n° 32 du 10 novembre 2022 relatif aux revalorisations salariales",
+          "article": "KALIARTI000047137413",
+          "num": "4",
+          "extension": "2023-02-21"
+        },
+        {
+          "texte": "KALITEXT000047137406",
+          "titre_texte": "Avenant n° 32 du 10 novembre 2022 relatif aux revalorisations salariales",
+          "article": "KALIARTI000047137414",
+          "num": "5",
+          "extension": "2023-02-21"
+        },
+        {
+          "texte": "KALITEXT000047583116",
+          "titre_texte": "Avenant du 22 février 2023 à l'annexe du 10 décembre 2002 relatif aux salaires au 1er janvier 2023",
+          "article": "KALIARTI000047583119",
+          "num": "1er",
+          "extension": "2023-06-01"
+        }
+      ],
+      "parametres": {
+        "unite": "mensuel",
+        "valeur_point": 7.26,
+        "valeurs": [
+          {
+            "niveau": "k176",
+            "montant": 1729.36
+          },
+          {
+            "niveau": "k200",
+            "montant": 1740.36
+          },
+          {
+            "niveau": "k220",
+            "montant": 1750.36
+          },
+          {
+            "niveau": "k242",
+            "montant": 1761.36
+          },
+          {
+            "niveau": "k243",
+            "montant": 1764.18
+          },
+          {
+            "niveau": "k260",
+            "montant": 1887.6
+          },
+          {
+            "niveau": "k280",
+            "montant": 2032.8
+          },
+          {
+            "niveau": "k300",
+            "montant": 2178.0
+          },
+          {
+            "niveau": "k325",
+            "montant": 2359.5
+          },
+          {
+            "niveau": "k350",
+            "montant": 2541.0
+          },
+          {
+            "niveau": "k400",
+            "montant": 2904.0
+          },
+          {
+            "niveau": "k450",
+            "montant": 3267.0
+          },
+          {
+            "niveau": "k500",
+            "montant": 3630.0
+          },
+          {
+            "niveau": "k600",
+            "montant": 4356.0
+          }
+        ],
+        "assiette": "À partir du coefficient 243 : coefficient × 7,26 €. De 176 à 242 : montants forfaitaires de l'annexe 1 (tableau sanitaire)."
+      },
+      "notes": [
+        "Quatorze coefficients repères. Pour les autres : coefficient × 7,26 € (243 et plus).",
+        "S'ajoute, à partir du coefficient 243 dans le sanitaire, une rémunération annuelle garantie de 5,7 % des salaires mensuels conventionnels ; de 176 à 242, elle est comprise dans le forfait.",
+        "Dernière revalorisation étendue présente dans KALI : 2023. Le SMIC dépasse les minima jusqu'au coefficient 261.",
+        "EHPAD : plusieurs coefficients relevés au 1er janvier 2023 (223 à 225 → 236 ; 226 et 227 → 237 ; soignants : 231 → 241, 232 → 242, 238 → 248, 242 → 252)."
       ]
     },
     {
@@ -578,7 +781,8 @@
       "notes": [
         "Garantie du régime de prévoyance de branche, sans condition d'ancienneté : 100 % du net pendant 90 jours par année civile, puis 80 % du brut (moyenne des 6 derniers mois) maintenu en net tant que la sécurité sociale indemnise.",
         "Carence de 3 jours pour les non-cadres, aucune pour les cadres en cas de maladie.",
-        "Le texte comporte une seconde phrase prévoyant 100 % du net pendant toute l'incapacité : rédaction ambiguë, à vérifier."
+        "Le texte comporte une seconde phrase prévoyant 100 % du net pendant toute l'incapacité : rédaction ambiguë, à vérifier.",
+        "Article 84 remplacé le 1er janvier 2024 par une version non étendue (KALIARTI000048183350) au même texte : la contradiction (80 % ou 100 % après 90 jours) demeure ; un avis d'interprétation de l'article 84.1 est annexé à la convention."
       ]
     },
     {
@@ -624,7 +828,8 @@
         ]
       },
       "notes": [
-        "Maladie professionnelle, accident du travail ou de trajet : indemnisation immédiate, mêmes montants."
+        "Maladie professionnelle, accident du travail ou de trajet : indemnisation immédiate, mêmes montants.",
+        "Article 84 remplacé le 1er janvier 2024 par une version non étendue (KALIARTI000048183350) au même texte : la contradiction (80 % ou 100 % après 90 jours) demeure ; un avis d'interprétation de l'article 84.1 est annexé à la convention."
       ]
     },
     {
@@ -1592,6 +1797,47 @@
         "6 mois d'ancienneté ininterrompue au début du congé ; toute la durée légale.",
         "Durée légale du congé de maternité (16 semaines dans le cas général, codée 112 jours)."
       ]
+    },
+    {
+      "id": "conges",
+      "theme": "conges",
+      "effet": {
+        "debut": "2003-11-16",
+        "debut_estime": true,
+        "condition": "Article dans sa version étendue en vigueur (date de version non relevée)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-23",
+      "source": [
+        {
+          "texte": "KALITEXT000005658770",
+          "titre_texte": "Convention collective nationale de l'hospitalisation privée du 18 avril 2002",
+          "article": "KALIARTI000005802117",
+          "num": "58.4"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "fractionnement",
+            "libelle": "3 à 5 jours pris hors période",
+            "jours": 1,
+            "unite": "ouvrables"
+          },
+          {
+            "type": "fractionnement",
+            "libelle": "6 jours pris hors période",
+            "jours": 2,
+            "unite": "ouvrables"
+          },
+          {
+            "type": "fractionnement",
+            "libelle": "Par tranche de 6 jours au-delà",
+            "jours": 1,
+            "unite": "ouvrables"
+          }
+        ]
+      }
     }
   ],
   "sans_disposition": {}

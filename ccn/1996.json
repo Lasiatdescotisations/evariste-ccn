@@ -791,14 +791,14 @@
         {
           "texte": "KALITEXT000005671152",
           "titre_texte": "Convention collective nationale de la pharmacie d'officine du 3 décembre 1997",
-          "article": "KALIARTI000005829409",
+          "article": "KALIARTI000041761375",
           "num": "19",
           "extension": "2021-08-17"
         },
         {
           "texte": "KALITEXT000005671154",
           "titre_texte": "Convention collective nationale du 3 décembre 1997 relative aux dispositions particulières applicables aux cadres",
-          "article": "KALIARTI000005829441",
+          "article": "KALIARTI000041761364",
           "num": "4"
         }
       ],
@@ -842,14 +842,14 @@
         {
           "texte": "KALITEXT000005671152",
           "titre_texte": "Convention collective nationale de la pharmacie d'officine du 3 décembre 1997",
-          "article": "KALIARTI000005829411",
+          "article": "KALIARTI000041761335",
           "num": "20",
           "extension": "2021-08-17"
         },
         {
           "texte": "KALITEXT000005671154",
           "titre_texte": "Convention collective nationale du 3 décembre 1997 relative aux dispositions particulières applicables aux cadres",
-          "article": "KALIARTI000005829442",
+          "article": "KALIARTI000041761360",
           "num": "5"
         }
       ],
@@ -921,7 +921,7 @@
         {
           "texte": "KALITEXT000005671152",
           "titre_texte": "Convention collective nationale de la pharmacie d'officine du 3 décembre 1997",
-          "article": "KALIARTI000005829403",
+          "article": "KALIARTI000050953538",
           "num": "16",
           "extension": "2024-12-21"
         }
@@ -980,7 +980,7 @@
         {
           "texte": "KALITEXT000005671152",
           "titre_texte": "Convention collective nationale de la pharmacie d'officine du 3 décembre 1997",
-          "article": "KALIARTI000005829400",
+          "article": "KALIARTI000043992026",
           "num": "13"
         }
       ],
@@ -1022,17 +1022,16 @@
       "id": "primes.2019",
       "theme": "primes",
       "effet": {
-        "debut": "2019-12-19",
-        "debut_estime": true,
-        "condition": "Article 8 (révision de 2018), étendu (JO du 18 décembre 2019) — date à vérifier."
+        "debut": "2026-11-20",
+        "condition": "Article 8 modifié par l'avenant du 30 mars 2026, étendu (JO du 19 novembre 2026) : toutes les officines le 20 novembre 2026 (adhérents : 1er mai 2026). Avant cette date : 30 points (dermo-cosmétique) et 20 points (produits cosmétiques)."
       },
       "statut": "relu",
-      "verifie_le": "2026-12-13",
+      "verifie_le": "2026-12-23",
       "source": [
         {
           "texte": "KALITEXT000005671152",
           "titre_texte": "Convention collective nationale de la pharmacie d'officine du 3 décembre 1997",
-          "article": "KALIARTI000005829392",
+          "article": "KALIARTI000054805918",
           "num": "8"
         },
         {
@@ -1040,6 +1039,13 @@
           "titre_texte": "Annexe II : Formation professionnelle tout au long de la vie (Accord du 7 mars 2016)",
           "article": "KALIARTI000032730388",
           "num": "16.3"
+        },
+        {
+          "texte": "KALITEXT000054802056",
+          "titre_texte": "Avenant du 30 mars 2026 portant révision de la convention collective",
+          "article": "KALIARTI000054802063",
+          "num": "1er",
+          "extension": "2026-11-19"
         }
       ],
       "parametres": {
@@ -1090,11 +1096,142 @@
             "periodicite": "mensuelle",
             "type": "autre",
             "versement": "Pendant l'exercice effectif des fonctions de maître d'apprentissage ou de tuteur ; en vigueur depuis le 16/10/2016 (contrôle du 22/12/2026)"
+          },
+          {
+            "type": "autre",
+            "libelle": "Prime de CQP Dermo-cosmétique pharmaceutique : 40 fois la valeur du point",
+            "montant": 211.12,
+            "periodicite": "mensuelle",
+            "assiette": "Valeur du point conventionnel (5,278 € depuis le 17 avril 2026)",
+            "versement": "Préparateurs et pharmaciens adjoints titulaires, s'ils pratiquent les activités du CQP",
+            "formules": [
+              {
+                "nom": "Prime mensuelle",
+                "calcul": "40 * point",
+                "variables": [
+                  {
+                    "id": "point",
+                    "libelle": "Valeur du point",
+                    "unite": "€",
+                    "defaut": 5.278
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "autre",
+            "libelle": "Prime de CQP Produits cosmétiques et d'hygiène : 40 fois la valeur du point",
+            "montant": 211.12,
+            "periodicite": "mensuelle",
+            "assiette": "Valeur du point conventionnel (5,278 € depuis le 17 avril 2026)",
+            "versement": "Salariés titulaires, s'ils pratiquent les activités du CQP",
+            "formules": [
+              {
+                "nom": "Prime mensuelle",
+                "calcul": "40 * point",
+                "variables": [
+                  {
+                    "id": "point",
+                    "libelle": "Valeur du point",
+                    "unite": "€",
+                    "defaut": 5.278
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "autre",
+            "libelle": "Prime de CQP Dispensation de matériel médical à l'officine : 40 fois la valeur du point",
+            "montant": 211.12,
+            "periodicite": "mensuelle",
+            "assiette": "Valeur du point conventionnel (5,278 € depuis le 17 avril 2026)",
+            "versement": "Préparateurs et pharmaciens adjoints titulaires, s'ils pratiquent les activités du CQP",
+            "formules": [
+              {
+                "nom": "Prime mensuelle",
+                "calcul": "40 * point",
+                "variables": [
+                  {
+                    "id": "point",
+                    "libelle": "Valeur du point",
+                    "unite": "€",
+                    "defaut": 5.278
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "autre",
+            "libelle": "Prime de CQP Phytothérapie, aromathérapie et herboristerie : 40 fois la valeur du point",
+            "montant": 211.12,
+            "periodicite": "mensuelle",
+            "assiette": "Valeur du point conventionnel (5,278 € depuis le 17 avril 2026)",
+            "versement": "Préparateurs et pharmaciens adjoints titulaires, s'ils pratiquent les activités du CQP (3 tâches sur 4)",
+            "formules": [
+              {
+                "nom": "Prime mensuelle",
+                "calcul": "40 * point",
+                "variables": [
+                  {
+                    "id": "point",
+                    "libelle": "Valeur du point",
+                    "unite": "€",
+                    "defaut": 5.278
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "autre",
+            "libelle": "Prime pour réalisation de préparations pharmaceutiques : 25 fois la valeur du point",
+            "montant": 131.95,
+            "periodicite": "mensuelle",
+            "assiette": "Valeur du point conventionnel (5,278 € depuis le 17 avril 2026)",
+            "versement": "Préparateurs réalisant régulièrement des préparations allopathiques et homéopathiques",
+            "formules": [
+              {
+                "nom": "Prime mensuelle",
+                "calcul": "25 * point",
+                "variables": [
+                  {
+                    "id": "point",
+                    "libelle": "Valeur du point",
+                    "unite": "€",
+                    "defaut": 5.278
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "autre",
+            "libelle": "Prime du titre de conseiller en dermo-cosmétique (ancien titre)",
+            "taux": 10,
+            "assiette": "salaire minimum du coefficient",
+            "periodicite": "mensuelle",
+            "formules": [
+              {
+                "nom": "Prime mensuelle",
+                "calcul": "minimum * 10%",
+                "variables": [
+                  {
+                    "id": "minimum",
+                    "libelle": "Salaire minimum du coefficient",
+                    "unite": "€"
+                  }
+                ]
+              }
+            ]
           }
         ]
       },
       "notes": [
-        "Prime pour le titre de conseiller en dermo-cosmétique : voir art. 8."
+        "Langues étrangères : + 4 points de pourcentage par langue supplémentaire.",
+        "Primes de langues et de sous-sol au prorata des heures ; ces primes figurent sur une ligne distincte du bulletin et ne modifient pas le coefficient."
       ]
     },
     {
@@ -1888,6 +2025,49 @@
       "notes": [
         "Avenant du 7 septembre 2026 (non étendu, applicable aux adhérents) : 14 jours pour le décès d'un enfant, 10 jours pour l'annonce d'un handicap, d'une pathologie chronique ou d'un cancer chez un enfant.",
         "Les minimums légaux plus favorables s'appliquent (art. L3142-4)."
+      ]
+    },
+    {
+      "id": "conges",
+      "theme": "conges",
+      "effet": {
+        "debut": "2021-08-18",
+        "condition": "Article étendu (JO du 17/08/2021)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-23",
+      "source": [
+        {
+          "texte": "KALITEXT000005671154",
+          "titre_texte": "Convention collective nationale du 3 décembre 1997 relative aux dispositions particulières applicables aux cadres",
+          "article": "KALIARTI000005829448",
+          "num": "9 (cadres)",
+          "extension": "2021-08-17"
+        },
+        {
+          "texte": "KALITEXT000005671152",
+          "titre_texte": "Convention collective nationale de la pharmacie d'officine du 3 décembre 1997",
+          "article": "KALIARTI000005829421",
+          "num": "25",
+          "extension": "2021-08-17"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "anciennete",
+            "libelle": "6 ans d'ancienneté",
+            "jours": 2,
+            "unite": "ouvrables",
+            "anciennete_min_annees": 6,
+            "categories": [
+              "cadre"
+            ]
+          }
+        ]
+      },
+      "notes": [
+        "Fractionnement et enfants à charge : article 25, selon les règles du Code du travail."
       ]
     }
   ],

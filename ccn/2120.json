@@ -151,7 +151,8 @@
       "theme": "minima",
       "effet": {
         "debut": "2026-06-28",
-        "condition": "Accord du 16 avril 2026 étendu par arrêté du 11 juin 2026 (JO du 27 juin 2026) : toutes les entreprises le 28 juin 2026 (adhérents de l'AFB : 1er avril 2026)."
+        "condition": "Accord du 16 avril 2026 étendu par arrêté du 11 juin 2026 (JO du 27 juin 2026) : toutes les entreprises le 28 juin 2026 (adhérents de l'AFB : 1er avril 2026).",
+        "fin": "2026-09-19"
       },
       "statut": "relu",
       "verifie_le": "2026-12-18",
@@ -227,11 +228,100 @@
       ]
     },
     {
+      "id": "minima.2026-09",
+      "theme": "minima",
+      "effet": {
+        "debut": "2026-09-20",
+        "condition": "Avenant du 26 juin 2026 étendu (JO du 19 septembre 2026) : toutes les entreprises le 20 septembre 2026 (adhérents de l'AFB : 1er juillet 2026)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-23",
+      "source": [
+        {
+          "texte": "KALITEXT000054982028",
+          "titre_texte": "Avenant du 26 juin 2026 à l'accord du 21 juillet 2022 relatif à la réévaluation des salaires minima inférieurs au Smic",
+          "article": "KALIARTI000054982032",
+          "num": "1er",
+          "extension": "2026-09-19"
+        },
+        {
+          "texte": "KALITEXT000054802084",
+          "titre_texte": "Accord du 16 avril 2026 relatif aux salaires",
+          "article": "KALIARTI000054802100",
+          "num": "Annexe VI",
+          "extension": "2026-06-27"
+        },
+        {
+          "texte": "KALITEXT000005678018",
+          "titre_texte": "Convention collective nationale de la banque du 10 janvier 2000",
+          "article": "KALIARTI000005802231",
+          "num": "40"
+        }
+      ],
+      "parametres": {
+        "unite": "annuel",
+        "valeurs": [
+          {
+            "niveau": "A",
+            "montant": 23524
+          },
+          {
+            "niveau": "B",
+            "montant": 23524
+          },
+          {
+            "niveau": "C",
+            "montant": 23524
+          },
+          {
+            "niveau": "D",
+            "montant": 23524
+          },
+          {
+            "niveau": "E",
+            "montant": 24240
+          },
+          {
+            "niveau": "F",
+            "montant": 26272
+          },
+          {
+            "niveau": "G",
+            "montant": 28929
+          },
+          {
+            "niveau": "H",
+            "montant": 31801
+          },
+          {
+            "niveau": "I",
+            "montant": 38734
+          },
+          {
+            "niveau": "J",
+            "montant": 46764
+          },
+          {
+            "niveau": "K",
+            "montant": 55641
+          }
+        ],
+        "assiette": "Salaire de base annuel (13 mensualités), hors primes fixes ou exceptionnelles et éléments variables (art. 39)."
+      },
+      "notes": [
+        "Minima annuels hors ancienneté, pour la durée légale ; les minima à 5, 10, 15 et 20 ans d'ancienneté sont au thème Ancienneté.",
+        "Cadres de plus de 50 ans : salaire annuel plancher de 36 500 € (art. 2 de l'accord).",
+        "Aucun minimum ne peut être inférieur à 23 524 € (SMIC annuel au 1er juin 2026 + 5 %) : cela relève les niveaux A à D, fixés à 23 387 € en avril.",
+        "Niveaux A à D : versés en 13 mensualités (1 809,54 €), la mensualité est sous le SMIC mensuel : un complément est dû chaque mois (le 13e mois ne compte que le mois où il est versé)."
+      ]
+    },
+    {
       "id": "anciennete.2026",
       "theme": "anciennete",
       "effet": {
         "debut": "2026-06-28",
-        "condition": "Accord du 16 avril 2026 étendu par arrêté du 11 juin 2026 (JO du 27 juin 2026) : toutes les entreprises le 28 juin 2026 (adhérents de l'AFB : 1er avril 2026)."
+        "condition": "Accord du 16 avril 2026 étendu par arrêté du 11 juin 2026 (JO du 27 juin 2026) : toutes les entreprises le 28 juin 2026 (adhérents de l'AFB : 1er avril 2026).",
+        "fin": "2026-09-19"
       },
       "statut": "relu",
       "verifie_le": "2026-12-18",
@@ -272,6 +362,65 @@
         ],
         "incluse_dans_minimum": true,
         "formule": "Pas de prime d'ancienneté : le salaire de base annuel doit atteindre le minimum du niveau ET du palier d'ancienneté dans l'entreprise (5, 10, 15, 20 ans). Barème 2026 (hors anc. / 5 / 10 / 15 / 20 ans) : A 23 387 / 23 387 / 23 387 / 23 387 / 23 387 ; B 23 387 / 23 387 / 23 387 / 23 387 / 23 649 ; C 23 387 / 23 387 / 23 387 / 23 456 / 24 100 ; D 23 387 / 23 768 / 24 424 / 25 090 / 25 788 ; E 24 240 / 24 800 / 25 487 / 26 196 / 26 928 ; F 26 272 / 26 874 / 27 626 / 28 401 / 29 216 ; G 28 929 / 29 624 / 30 478 / 31 364 / 32 270 ; H 31 801 / 32 560 / 33 532 / 34 518 / 35 541 ; I 38 734 / 39 690 / 40 868 / 42 088 / 43 352 ; J 46 764 / 47 923 / 49 363 / 50 852 / 52 378 ; K 55 641 / 57 038 / 58 739 / 60 508 / 62 323 €."
+      },
+      "notes": [
+        "Les taux des paliers valent 0 : la progression se lit dans les minima annuels par palier.",
+        "Garantie salariale individuelle (art. 41) : rattrapage si l'évolution sur 5 ans est inférieure à 3,3 % du minimum (exercices 2023 à 2027) et le salaire de base ≤ 35 000 €."
+      ]
+    },
+    {
+      "id": "anciennete.2026-09",
+      "theme": "anciennete",
+      "effet": {
+        "debut": "2026-09-20",
+        "condition": "Avenant du 26 juin 2026 étendu (JO du 19 septembre 2026) : toutes les entreprises le 20 septembre 2026 (adhérents de l'AFB : 1er juillet 2026)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-23",
+      "source": [
+        {
+          "texte": "KALITEXT000054982028",
+          "titre_texte": "Avenant du 26 juin 2026 à l'accord du 21 juillet 2022 relatif à la réévaluation des salaires minima inférieurs au Smic",
+          "article": "KALIARTI000054982032",
+          "num": "1er",
+          "extension": "2026-09-19"
+        },
+        {
+          "texte": "KALITEXT000054802084",
+          "titre_texte": "Accord du 16 avril 2026 relatif aux salaires",
+          "article": "KALIARTI000054802100",
+          "num": "Annexe VII",
+          "extension": "2026-06-27"
+        },
+        {
+          "texte": "KALITEXT000005678018",
+          "titre_texte": "Convention collective nationale de la banque du 10 janvier 2000",
+          "article": "KALIARTI000005802231",
+          "num": "40"
+        }
+      ],
+      "parametres": {
+        "base": "montant_fixe",
+        "paliers": [
+          {
+            "annees": 5,
+            "taux": 0
+          },
+          {
+            "annees": 10,
+            "taux": 0
+          },
+          {
+            "annees": 15,
+            "taux": 0
+          },
+          {
+            "annees": 20,
+            "taux": 0
+          }
+        ],
+        "incluse_dans_minimum": true,
+        "formule": "Pas de prime d'ancienneté : le salaire de base annuel doit atteindre le minimum du niveau ET du palier d'ancienneté dans l'entreprise (5, 10, 15, 20 ans). Barème au 20 septembre 2026 (hors anc. / 5 / 10 / 15 / 20 ans) : A 23 524 / 23 524 / 23 524 / 23 524 / 23 524 ; B 23 524 / 23 524 / 23 524 / 23 524 / 23 649 ; C 23 524 / 23 524 / 23 524 / 23 524 / 24 100 ; D 23 524 / 23 768 / 24 424 / 25 090 / 25 788 ; E 24 240 / 24 800 / 25 487 / 26 196 / 26 928 ; F 26 272 / 26 874 / 27 626 / 28 401 / 29 216 ; G 28 929 / 29 624 / 30 478 / 31 364 / 32 270 ; H 31 801 / 32 560 / 33 532 / 34 518 / 35 541 ; I 38 734 / 39 690 / 40 868 / 42 088 / 43 352 ; J 46 764 / 47 923 / 49 363 / 50 852 / 52 378 ; K 55 641 / 57 038 / 58 739 / 60 508 / 62 323 €."
       },
       "notes": [
         "Les taux des paliers valent 0 : la progression se lit dans les minima annuels par palier.",

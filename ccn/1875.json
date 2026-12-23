@@ -69,6 +69,72 @@
           ]
         }
       ]
+    },
+    {
+      "id": "vp",
+      "libelle": "Vétérinaires praticiens salariés, au mois (151,67 h)",
+      "niveaux": [
+        {
+          "id": "vp1",
+          "libelle": "Échelon 1 (élève, non cadre)",
+          "categorie": "employe",
+          "coefficient": 132
+        },
+        {
+          "id": "vp2",
+          "libelle": "Échelon 2 (cadre intégré)",
+          "categorie": "cadre",
+          "coefficient": 152
+        },
+        {
+          "id": "vp3",
+          "libelle": "Échelon 3 (cadre intégré)",
+          "categorie": "cadre",
+          "coefficient": 182
+        },
+        {
+          "id": "vp4",
+          "libelle": "Échelon 4 (cadre intégré)",
+          "categorie": "cadre",
+          "coefficient": 210
+        },
+        {
+          "id": "vp5",
+          "libelle": "Échelon 5 (cadre intégré)",
+          "categorie": "cadre",
+          "coefficient": 240
+        }
+      ]
+    },
+    {
+      "id": "vpa",
+      "libelle": "Vétérinaires praticiens cadres autonomes (forfait 216 jours)",
+      "niveaux": [
+        {
+          "id": "vpa2",
+          "libelle": "Échelon 2, cadre autonome",
+          "categorie": "cadre",
+          "coefficient": 2184
+        },
+        {
+          "id": "vpa3",
+          "libelle": "Échelon 3, cadre autonome",
+          "categorie": "cadre",
+          "coefficient": 2616
+        },
+        {
+          "id": "vpa4",
+          "libelle": "Échelon 4, cadre autonome",
+          "categorie": "cadre",
+          "coefficient": 3024
+        },
+        {
+          "id": "vpa5",
+          "libelle": "Échelon 5, cadre autonome",
+          "categorie": "cadre",
+          "coefficient": 3456
+        }
+      ]
     }
   ],
   "regles": [
@@ -127,8 +193,125 @@
       "notes": [
         "Salaire minimum = coefficient × valeur du point (17,96 € pour 151,67 heures).",
         "Chaque CQP obtenu (CCV, TSV, ADE, ACC) ajoute 3 points au coefficient (annexe II).",
-        "Échelon 1 (105 × 17,96 = 1 885,80 €) sous le SMIC mensuel (1 897,35 € au 1er décembre 2026) : le SMIC s'applique.",
-        "Vétérinaires praticiens salariés (annexe VII, grille propre) non modélisés."
+        "Échelon 1 (105 × 17,96 = 1 885,80 €) sous le SMIC mensuel (1 897,35 € au 1er décembre 2026) : le SMIC s'applique."
+      ],
+      "champ": {
+        "grille": "classif",
+        "activite": "Personnel des cabinets et cliniques (hors vétérinaires praticiens)"
+      }
+    },
+    {
+      "id": "minima.praticiens.2026",
+      "theme": "minima",
+      "effet": {
+        "debut": "2026-01-01",
+        "condition": "Avenant n° 91, étendu (JO du 17 avril 2026), « impérativement à compter du 1er janvier 2026 »."
+      },
+      "champ": {
+        "grille": "vp",
+        "activite": "Vétérinaires praticiens salariés"
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-23",
+      "source": [
+        {
+          "texte": "KALITEXT000054066637",
+          "titre_texte": "Avenant n° 91 du 6 janvier 2026 relatif à la valeur du point conventionnel pour l'année 2026",
+          "article": "KALIARTI000054066642",
+          "num": "Article unique",
+          "extension": "2026-04-17"
+        },
+        {
+          "texte": "KALITEXT000005671994",
+          "titre_texte": "Annexe II de l'annexe VII : salaires minima des vétérinaires praticiens salariés",
+          "article": "KALIARTI000046296041",
+          "num": "Annexe II"
+        }
+      ],
+      "parametres": {
+        "unite": "mensuel",
+        "base_horaire_mensuelle": 151.67,
+        "valeur_point": 17.96,
+        "valeurs": [
+          {
+            "niveau": "vp1",
+            "montant": 2370.72
+          },
+          {
+            "niveau": "vp2",
+            "montant": 2729.92
+          },
+          {
+            "niveau": "vp3",
+            "montant": 3268.72
+          },
+          {
+            "niveau": "vp4",
+            "montant": 3771.6
+          },
+          {
+            "niveau": "vp5",
+            "montant": 4310.4
+          }
+        ]
+      },
+      "notes": [
+        "Salaire minimum = coefficient × valeur du point (17,96 €)."
+      ]
+    },
+    {
+      "id": "minima.praticiens_autonomes.2026",
+      "theme": "minima",
+      "effet": {
+        "debut": "2026-01-01",
+        "condition": "Avenant n° 91, étendu (JO du 17 avril 2026), « impérativement à compter du 1er janvier 2026 »."
+      },
+      "champ": {
+        "grille": "vpa",
+        "activite": "Vétérinaires praticiens salariés"
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-23",
+      "source": [
+        {
+          "texte": "KALITEXT000054066637",
+          "titre_texte": "Avenant n° 91 du 6 janvier 2026 relatif à la valeur du point conventionnel pour l'année 2026",
+          "article": "KALIARTI000054066642",
+          "num": "Article unique",
+          "extension": "2026-04-17"
+        },
+        {
+          "texte": "KALITEXT000005671994",
+          "titre_texte": "Annexe II de l'annexe VII : salaires minima des vétérinaires praticiens salariés",
+          "article": "KALIARTI000046296041",
+          "num": "Annexe II"
+        }
+      ],
+      "parametres": {
+        "unite": "annuel",
+        "valeur_point": 17.96,
+        "hors_smic": "Forfait annuel de 216 jours : pas de comparaison directe avec le SMIC horaire.",
+        "valeurs": [
+          {
+            "niveau": "vpa2",
+            "montant": 39224.64
+          },
+          {
+            "niveau": "vpa3",
+            "montant": 46983.36
+          },
+          {
+            "niveau": "vpa4",
+            "montant": 54311.04
+          },
+          {
+            "niveau": "vpa5",
+            "montant": 62069.76
+          }
+        ]
+      },
+      "notes": [
+        "Points annuels pour un forfait de 216 jours : 2 184, 2 616, 3 024 et 3 456 points (échelons 2 à 5) × 17,96 €."
       ]
     },
     {
@@ -196,7 +379,50 @@
       "notes": [
         "Durée unique de 2 mois en CDI, sans renouvellement prévu ; CDD : règles légales.",
         "Délai de prévenance de l'employeur : 2 semaines après 1 mois de présence (sous réserve de L1221-25)."
-      ]
+      ],
+      "champ": {
+        "activite": "Personnel des cabinets et cliniques (hors vétérinaires praticiens)"
+      }
+    },
+    {
+      "id": "essai.praticiens",
+      "theme": "periode_essai",
+      "effet": {
+        "debut": "2012-12-09",
+        "debut_estime": true,
+        "condition": "Annexe VII, article dans sa version étendue en vigueur (date d'effet pour toutes les entreprises non relevée)."
+      },
+      "champ": {
+        "activite": "Vétérinaires praticiens salariés"
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-23",
+      "source": [
+        {
+          "texte": "KALITEXT000005671986",
+          "titre_texte": "Annexe VII : dispositions propres aux vétérinaires praticiens salariés",
+          "article": "KALIARTI000023586403",
+          "num": "18"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "categories": [
+              "employe"
+            ],
+            "duree": 3,
+            "unite": "mois"
+          },
+          {
+            "categories": [
+              "cadre"
+            ],
+            "duree": 4,
+            "unite": "mois"
+          }
+        ]
+      }
     },
     {
       "id": "preavis",
@@ -271,7 +497,81 @@
       },
       "notes": [
         "Départ volontaire à la retraite : 1 mois avant 2 ans, 2 mois à partir de 2 ans (art. 53)."
-      ]
+      ],
+      "champ": {
+        "activite": "Personnel des cabinets et cliniques (hors vétérinaires praticiens)"
+      }
+    },
+    {
+      "id": "preavis.praticiens",
+      "theme": "preavis",
+      "effet": {
+        "debut": "2012-12-09",
+        "debut_estime": true,
+        "condition": "Annexe VII, article dans sa version étendue en vigueur (date d'effet pour toutes les entreprises non relevée)."
+      },
+      "champ": {
+        "activite": "Vétérinaires praticiens salariés"
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-23",
+      "source": [
+        {
+          "texte": "KALITEXT000005671986",
+          "titre_texte": "Annexe VII : dispositions propres aux vétérinaires praticiens salariés",
+          "article": "KALIARTI000023586324",
+          "num": "59"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "motif": "tous",
+            "categories": [
+              "employe"
+            ],
+            "duree": 15,
+            "unite": "jours",
+            "condition": "Moins de 6 mois"
+          },
+          {
+            "motif": "tous",
+            "categories": [
+              "employe"
+            ],
+            "anciennete_min_annees": 0.5,
+            "duree": 1,
+            "unite": "mois"
+          },
+          {
+            "motif": "tous",
+            "categories": [
+              "employe"
+            ],
+            "anciennete_min_annees": 2,
+            "duree": 2,
+            "unite": "mois"
+          },
+          {
+            "motif": "tous",
+            "categories": [
+              "cadre"
+            ],
+            "duree": 1,
+            "unite": "mois",
+            "condition": "Moins d'un an"
+          },
+          {
+            "motif": "tous",
+            "categories": [
+              "cadre"
+            ],
+            "anciennete_min_annees": 1,
+            "duree": 3,
+            "unite": "mois"
+          }
+        ]
+      }
     },
     {
       "id": "maladie",
@@ -584,6 +884,100 @@
       "notes": [
         "Les indemnités de nuit, de dimanche et de jour férié (15 %) ne se cumulent pas entre elles.",
         "Heures complémentaires : la loi impose au moins 10 % puis 25 % (L3123-8 et L3123-29) : même niveau."
+      ],
+      "champ": {
+        "activite": "Personnel des cabinets et cliniques (hors vétérinaires praticiens)"
+      }
+    },
+    {
+      "id": "majorations.praticiens",
+      "theme": "majorations",
+      "effet": {
+        "debut": "2012-12-09",
+        "debut_estime": true,
+        "condition": "Annexe VII, article dans sa version étendue en vigueur (date d'effet pour toutes les entreprises non relevée)."
+      },
+      "champ": {
+        "activite": "Vétérinaires praticiens salariés"
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-23",
+      "source": [
+        {
+          "texte": "KALITEXT000005671986",
+          "titre_texte": "Annexe VII : dispositions propres aux vétérinaires praticiens salariés",
+          "article": "KALIARTI000023586391",
+          "num": "23"
+        },
+        {
+          "texte": "KALITEXT000005671986",
+          "titre_texte": "Annexe VII : dispositions propres aux vétérinaires praticiens salariés",
+          "article": "KALIARTI000026142658",
+          "num": "22"
+        },
+        {
+          "texte": "KALITEXT000005671994",
+          "titre_texte": "Annexe II de l'annexe VII : salaires minima des vétérinaires praticiens salariés",
+          "article": "KALIARTI000046296041",
+          "num": "Annexe II"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "heures_supplementaires",
+            "libelle": "36e à 43e heure",
+            "taux": 25,
+            "unite": "pourcent"
+          },
+          {
+            "type": "heures_supplementaires",
+            "libelle": "Au-delà de la 43e heure",
+            "taux": 50,
+            "unite": "pourcent"
+          },
+          {
+            "type": "heures_complementaires",
+            "libelle": "Dans la limite de 1/10 de la durée contractuelle",
+            "taux": 10,
+            "unite": "pourcent"
+          },
+          {
+            "type": "heures_complementaires",
+            "libelle": "Au-delà de 1/10",
+            "taux": 25,
+            "unite": "pourcent"
+          },
+          {
+            "type": "nuit",
+            "libelle": "Garde de nuit",
+            "taux": 20,
+            "unite": "pourcent"
+          },
+          {
+            "type": "dimanche",
+            "libelle": "Garde du dimanche",
+            "taux": 20,
+            "unite": "pourcent"
+          },
+          {
+            "type": "jour_ferie",
+            "libelle": "Garde d'un jour férié",
+            "taux": 20,
+            "unite": "pourcent"
+          },
+          {
+            "type": "astreinte",
+            "libelle": "Astreinte non dérangée (non-cadres et cadres intégrés), en part du taux horaire",
+            "taux": 20,
+            "unite": "pourcent"
+          }
+        ]
+      },
+      "notes": [
+        "Majorations de garde de nuit, du dimanche et des jours fériés non cumulables entre elles ; elles s'ajoutent aux heures supplémentaires.",
+        "Cadres autonomes, astreinte non dérangée de 12 heures au plus : 2,40, 2,90, 3,40 ou 3,90 points (échelons 2 à 5), moitié si 6 heures au plus.",
+        "Astreinte dérangée : temps de travail, payé au taux horaire du cadre intégré."
       ]
     },
     {
@@ -636,6 +1030,88 @@
             "valeur": "Auxiliaires et ASV ; garde sur place = travail effectif ; planning communiqué 15 jours à l'avance"
           }
         ]
+      },
+      "champ": {
+        "activite": "Personnel des cabinets et cliniques (hors vétérinaires praticiens)"
+      }
+    },
+    {
+      "id": "temps.praticiens",
+      "theme": "temps_travail",
+      "effet": {
+        "debut": "2012-12-09",
+        "debut_estime": true,
+        "condition": "Annexe VII, article dans sa version étendue en vigueur (date d'effet pour toutes les entreprises non relevée)."
+      },
+      "champ": {
+        "activite": "Vétérinaires praticiens salariés"
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-23",
+      "source": [
+        {
+          "texte": "KALITEXT000005671986",
+          "titre_texte": "Annexe VII : dispositions propres aux vétérinaires praticiens salariés",
+          "article": "KALIARTI000023586391",
+          "num": "23"
+        },
+        {
+          "texte": "KALITEXT000005671986",
+          "titre_texte": "Annexe VII : dispositions propres aux vétérinaires praticiens salariés",
+          "article": "KALIARTI000026142658",
+          "num": "22"
+        },
+        {
+          "texte": "KALITEXT000005671986",
+          "titre_texte": "Annexe VII : dispositions propres aux vétérinaires praticiens salariés",
+          "article": "KALIARTI000023586332",
+          "num": "57"
+        },
+        {
+          "texte": "KALITEXT000005671986",
+          "titre_texte": "Annexe VII : dispositions propres aux vétérinaires praticiens salariés",
+          "article": "KALIARTI000027935432",
+          "num": "58"
+        },
+        {
+          "texte": "KALITEXT000005671986",
+          "titre_texte": "Annexe VII : dispositions propres aux vétérinaires praticiens salariés",
+          "article": "KALIARTI000005831849",
+          "num": "28"
+        },
+        {
+          "texte": "KALITEXT000005671986",
+          "titre_texte": "Annexe VII : dispositions propres aux vétérinaires praticiens salariés",
+          "article": "KALIARTI000032035147",
+          "num": "30"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "contingent_hs",
+            "libelle": "Contingent annuel d'heures supplémentaires",
+            "heures": 280,
+            "valeur": "280 heures"
+          },
+          {
+            "type": "complementaires_limite",
+            "libelle": "Heures complémentaires",
+            "valeur": "Jusqu'au tiers de la durée contractuelle"
+          },
+          {
+            "type": "forfait_heures",
+            "libelle": "Forfait annuel en heures",
+            "heures": 1827,
+            "valeur": "1 827 heures par an"
+          },
+          {
+            "type": "forfait_jours",
+            "libelle": "Forfait annuel en jours (cadres autonomes)",
+            "jours": 216,
+            "valeur": "216 jours par an"
+          }
+        ]
       }
     },
     {
@@ -684,6 +1160,61 @@
             "libelle": "Indemnité de poste de nuit",
             "taux": 15,
             "valeur": "15 % du salaire horaire du coefficient (service continu)"
+          }
+        ]
+      },
+      "champ": {
+        "activite": "Personnel des cabinets et cliniques (hors vétérinaires praticiens)"
+      }
+    },
+    {
+      "id": "nuit.praticiens",
+      "theme": "nuit",
+      "effet": {
+        "debut": "2012-04-12",
+        "debut_estime": true,
+        "condition": "Annexe VII, article dans sa version étendue en vigueur (date d'effet pour toutes les entreprises non relevée)."
+      },
+      "champ": {
+        "activite": "Vétérinaires praticiens salariés"
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-23",
+      "source": [
+        {
+          "texte": "KALITEXT000005671986",
+          "titre_texte": "Annexe VII : dispositions propres aux vétérinaires praticiens salariés",
+          "article": "KALIARTI000025141272",
+          "num": "29"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "plage",
+            "libelle": "Plage de nuit",
+            "valeur": "22 h - 7 h"
+          },
+          {
+            "type": "travailleur_nuit",
+            "libelle": "Travailleur de nuit",
+            "valeur": "3 h au moins 2 fois par semaine, ou 22 h par mois"
+          },
+          {
+            "type": "duree_max",
+            "libelle": "Durées maximales",
+            "valeur": "12 heures par jour ; 44 heures par semaine en moyenne sur 12 semaines"
+          },
+          {
+            "type": "contrepartie_financiere",
+            "libelle": "Indemnité de nuit",
+            "taux": 20,
+            "valeur": "20 %"
+          },
+          {
+            "type": "contrepartie_repos",
+            "libelle": "Repos compensateur",
+            "valeur": "1 nuit de repos par tranche de 270 heures de nuit, 6 au plus"
           }
         ]
       }
@@ -744,6 +1275,70 @@
       },
       "notes": [
         "Pas de condition d'ancienneté pour le maintien du salaire (la loi exige 3 mois)."
+      ],
+      "champ": {
+        "activite": "Personnel des cabinets et cliniques (hors vétérinaires praticiens)"
+      }
+    },
+    {
+      "id": "feries.praticiens",
+      "theme": "feries",
+      "effet": {
+        "debut": "1996-01-24",
+        "debut_estime": true,
+        "condition": "Annexe VII, article dans sa version étendue en vigueur (date d'effet pour toutes les entreprises non relevée)."
+      },
+      "champ": {
+        "activite": "Vétérinaires praticiens salariés"
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-23",
+      "source": [
+        {
+          "texte": "KALITEXT000005671986",
+          "titre_texte": "Annexe VII : dispositions propres aux vétérinaires praticiens salariés",
+          "article": "KALIARTI000005831861",
+          "num": "39"
+        },
+        {
+          "texte": "KALITEXT000005671986",
+          "titre_texte": "Annexe VII : dispositions propres aux vétérinaires praticiens salariés",
+          "article": "KALIARTI000005831862",
+          "num": "40"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "chomes",
+            "libelle": "10 jours fériés légaux chômés",
+            "valeur": "Sans réduction de salaire"
+          },
+          {
+            "type": "travaille",
+            "libelle": "Jour férié travaillé en service continu",
+            "valeur": "Un jour de repos compensateur ou le paiement de la journée en plus du salaire"
+          },
+          {
+            "type": "autre",
+            "libelle": "Jour férié tombant un jour de repos (service continu)",
+            "jours": 5,
+            "valeur": "Repos compensateur ou paiement, dans la limite de 5 jours par an"
+          },
+          {
+            "type": "autre",
+            "libelle": "1er mai tombant un jour de repos",
+            "valeur": "Une journée de repos supplémentaire"
+          },
+          {
+            "type": "solidarite",
+            "libelle": "Journée de solidarité",
+            "valeur": "Lundi de Pentecôte, 7 heures, sauf autre jour convenu avec le salarié"
+          }
+        ]
+      },
+      "notes": [
+        "La majoration des jours fériés ne se cumule pas avec celle du dimanche."
       ]
     },
     {
@@ -776,7 +1371,43 @@
       },
       "notes": [
         "Plus favorable que la loi (2 jours au plus) dès la 3e semaine imposée hors période."
-      ]
+      ],
+      "champ": {
+        "activite": "Personnel des cabinets et cliniques (hors vétérinaires praticiens)"
+      }
+    },
+    {
+      "id": "conges.praticiens",
+      "theme": "conges",
+      "effet": {
+        "debut": "1996-01-24",
+        "debut_estime": true,
+        "condition": "Annexe VII, article dans sa version étendue en vigueur (date d'effet pour toutes les entreprises non relevée)."
+      },
+      "champ": {
+        "activite": "Vétérinaires praticiens salariés"
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-23",
+      "source": [
+        {
+          "texte": "KALITEXT000005671986",
+          "titre_texte": "Annexe VII : dispositions propres aux vétérinaires praticiens salariés",
+          "article": "KALIARTI000023586383",
+          "num": "33"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "fractionnement",
+            "libelle": "Congés imposés hors période légale",
+            "jours": 2,
+            "unite": "ouvrables",
+            "condition": "2 jours pour la 1re semaine imposée hors période, puis 1 jour par semaine suivante"
+          }
+        ]
+      }
     },
     {
       "id": "absences",
@@ -885,6 +1516,119 @@
       "notes": [
         "Un jour de plus si la cérémonie a lieu à plus de 300 km.",
         "Le minimum légal (L3142-4) est plus favorable pour le PACS (4 j), le décès d'un parent, d'un frère ou d'une sœur (3 j), d'un enfant (12 ou 14 j ouvrés), et le handicap d'un enfant (5 j) : il s'applique."
+      ],
+      "champ": {
+        "activite": "Personnel des cabinets et cliniques (hors vétérinaires praticiens)"
+      }
+    },
+    {
+      "id": "absences.praticiens",
+      "theme": "absences",
+      "effet": {
+        "debut": "2012-12-09",
+        "debut_estime": true,
+        "condition": "Annexe VII, article dans sa version étendue en vigueur (date d'effet pour toutes les entreprises non relevée)."
+      },
+      "champ": {
+        "activite": "Vétérinaires praticiens salariés"
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-23",
+      "source": [
+        {
+          "texte": "KALITEXT000005671986",
+          "titre_texte": "Annexe VII : dispositions propres aux vétérinaires praticiens salariés",
+          "article": "KALIARTI000023586367",
+          "num": "41"
+        },
+        {
+          "texte": "KALITEXT000005671986",
+          "titre_texte": "Annexe VII : dispositions propres aux vétérinaires praticiens salariés",
+          "article": "KALIARTI000023586362",
+          "num": "43"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "evenement": "demenagement",
+            "libelle": "Déménagement",
+            "jours": 1,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "naissance",
+            "libelle": "Naissance ou adoption",
+            "jours": 3,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "mariage_pacs",
+            "libelle": "Mariage du salarié",
+            "jours": 5,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "mariage_pacs",
+            "libelle": "PACS du salarié",
+            "jours": 1,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "mariage_enfant",
+            "libelle": "Mariage d'un enfant",
+            "jours": 2,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "deces_parent",
+            "libelle": "Décès du père ou de la mère",
+            "jours": 2,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "deces_frere_soeur",
+            "libelle": "Décès d'un frère ou d'une sœur",
+            "jours": 2,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "deces_beau_parent",
+            "libelle": "Décès d'un beau-parent",
+            "jours": 1,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "deces_grand_parent",
+            "libelle": "Décès d'un grand-parent",
+            "jours": 1,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "deces_conjoint",
+            "libelle": "Décès du conjoint, concubin ou partenaire de PACS",
+            "jours": 7,
+            "unite": "calendaires",
+            "condition": "1 semaine"
+          },
+          {
+            "evenement": "deces_enfant",
+            "libelle": "Décès d'un enfant",
+            "jours": 7,
+            "unite": "calendaires",
+            "condition": "1 semaine"
+          },
+          {
+            "evenement": "enfant_malade",
+            "libelle": "Enfant malade",
+            "jours": 12,
+            "condition": "Par an (20 jours si plusieurs enfants), dont 3 jours payés"
+          }
+        ]
+      },
+      "notes": [
+        "1 jour de plus si l'événement a lieu à plus de 300 km.",
+        "Les minimums légaux plus favorables s'appliquent (art. L3142-4)."
       ]
     },
     {
@@ -932,7 +1676,57 @@
       },
       "notes": [
         "Reprise partielle de l'ancienneté acquise dans la branche : 25 % (échelons 1 à 3), 50 % (échelons 4 et 5)."
-      ]
+      ],
+      "champ": {
+        "activite": "Personnel des cabinets et cliniques (hors vétérinaires praticiens)"
+      }
+    },
+    {
+      "id": "anciennete.praticiens",
+      "theme": "anciennete",
+      "effet": {
+        "debut": "2011-05-24",
+        "debut_estime": true,
+        "condition": "Annexe VII, article dans sa version étendue en vigueur (date d'effet pour toutes les entreprises non relevée)."
+      },
+      "champ": {
+        "activite": "Vétérinaires praticiens salariés"
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-23",
+      "source": [
+        {
+          "texte": "KALITEXT000005671986",
+          "titre_texte": "Annexe VII : dispositions propres aux vétérinaires praticiens salariés",
+          "article": "KALIARTI000005831853",
+          "num": "31"
+        }
+      ],
+      "parametres": {
+        "base": "minimum_conventionnel",
+        "paliers": [
+          {
+            "annees": 3,
+            "taux": 5
+          },
+          {
+            "annees": 5,
+            "taux": 7
+          },
+          {
+            "annees": 10,
+            "taux": 10
+          },
+          {
+            "annees": 15,
+            "taux": 15
+          },
+          {
+            "annees": 20,
+            "taux": 20
+          }
+        ]
+      }
     },
     {
       "id": "avantages",
@@ -1276,7 +2070,297 @@
       },
       "notes": [
         "Reprise automatique de l'outil de calcul d'indemnités V4.10 (moteur contrôlé contre le simulateur du Code du travail numérique). Barème en mois de salaire de référence, calculé pour un salarié de 45 ans (et 58 ans si l'âge change le montant)."
-      ]
+      ],
+      "champ": {
+        "activite": "Personnel des cabinets et cliniques (hors vétérinaires praticiens)"
+      }
+    },
+    {
+      "id": "indemnites.praticiens",
+      "theme": "indemnites",
+      "effet": {
+        "debut": "2026-11-24",
+        "debut_estime": true,
+        "condition": "Règle en vigueur à la date de l'outil de calcul d'indemnités V4.10 (novembre 2026) ; date d'effet du texte non relevée."
+      },
+      "statut": "brouillon",
+      "source": [
+        {
+          "texte": "KALITEXT000005671986",
+          "titre_texte": "Annexe VII : dispositions propres aux vétérinaires praticiens salariés",
+          "article": "KALIARTI000020472204",
+          "num": "62"
+        },
+        {
+          "texte": "KALITEXT000005671986",
+          "titre_texte": "Annexe VII : dispositions propres aux vétérinaires praticiens salariés",
+          "article": "KALIARTI000024579730",
+          "num": "64"
+        },
+        {
+          "texte": "KALITEXT000005671986",
+          "titre_texte": "Annexe VII : dispositions propres aux vétérinaires praticiens salariés",
+          "article": "KALIARTI000024579639",
+          "num": "63"
+        }
+      ],
+      "parametres": {
+        "salaire_reference": "max_12_3",
+        "lignes": [
+          {
+            "motifs": [
+              "licenciement",
+              "inaptitude_non_pro",
+              "rupture_conventionnelle"
+            ],
+            "formule": "Vétérinaires (art. 62) : 1/5 de mois par année = 2 mois",
+            "anciennete_min_mois": 12,
+            "comparaison_legal": "moins_favorable",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0.2,
+                "legal": 0.25
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0.4,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 1,
+                "legal": 1.25
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 1.6,
+                "legal": 2.0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 2,
+                "legal": 2.5
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 3.6667,
+                "legal": 4.1667
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 5.3333,
+                "legal": 5.8333
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 7,
+                "legal": 7.5
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 8.6667,
+                "legal": 9.1667
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 12,
+                "legal": 12.5
+              }
+            ]
+          },
+          {
+            "motifs": [
+              "inaptitude_pro"
+            ],
+            "formule": "Vétérinaires (art. 62) : 1/5 de mois par année = 2 mois",
+            "anciennete_min_mois": 12,
+            "comparaison_legal": "moins_favorable",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0.2,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0.4,
+                "legal": 1.0
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 1,
+                "legal": 2.5
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 1.6,
+                "legal": 4.0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 2,
+                "legal": 5.0
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 3.6667,
+                "legal": 8.3333
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 5.3333,
+                "legal": 11.6667
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 7,
+                "legal": 15.0
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 8.6667,
+                "legal": 18.3333
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 12,
+                "legal": 25.0
+              }
+            ]
+          },
+          {
+            "motifs": [
+              "mise_retraite"
+            ],
+            "formule": "Vétérinaires (art. 64) : 1/5 de mois par année = 2 mois",
+            "anciennete_min_mois": 12,
+            "comparaison_legal": "moins_favorable",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0.2,
+                "legal": 0.25
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0.4,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 1,
+                "legal": 1.25
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 1.6,
+                "legal": 2.0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 2,
+                "legal": 2.5
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 3.6667,
+                "legal": 4.1667
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 5.3333,
+                "legal": 5.8333
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 7,
+                "legal": 7.5
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 8.6667,
+                "legal": 9.1667
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 12,
+                "legal": 12.5
+              }
+            ]
+          },
+          {
+            "motifs": [
+              "depart_retraite"
+            ],
+            "formule": "Vétérinaires (art. 63 : barème légal) : renvoi au barème légal (D1237-1) = 0,5 mois.",
+            "renvoi_legal": true,
+            "anciennete_min_mois": 120,
+            "comparaison_legal": "egal",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 0,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 0,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 0.5,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 1,
+                "legal": 1
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 1.5,
+                "legal": 1.5
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 1.5,
+                "legal": 1.5
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 2,
+                "legal": 2
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 2,
+                "legal": 2
+              }
+            ]
+          }
+        ],
+        "notes": [
+          "Articles 62 à 64 de l'annexe VII relus sur Légifrance le 23 décembre 2026 : mêmes barèmes que pour le reste du personnel (articles 51 à 53)."
+        ]
+      },
+      "notes": [
+        "Reprise automatique de l'outil de calcul d'indemnités V4.10 (moteur contrôlé contre le simulateur du Code du travail numérique). Barème en mois de salaire de référence, calculé pour un salarié de 45 ans (et 58 ans si l'âge change le montant)."
+      ],
+      "champ": {
+        "activite": "Vétérinaires praticiens salariés"
+      }
     },
     {
       "id": "taux.prevoyance.2026",
@@ -1358,6 +2442,46 @@
             "taux": 0.71,
             "unite": "pourcent_pmss",
             "repartition": "50 % employeur, 50 % salarié"
+          }
+        ]
+      }
+    },
+    {
+      "id": "primes.praticiens",
+      "theme": "primes",
+      "effet": {
+        "debut": "2026-01-01",
+        "debut_estime": true,
+        "condition": "Annexe VII, article dans sa version étendue en vigueur (date d'effet pour toutes les entreprises non relevée)."
+      },
+      "champ": {
+        "activite": "Vétérinaires praticiens salariés"
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-23",
+      "source": [
+        {
+          "texte": "KALITEXT000005671994",
+          "titre_texte": "Annexe II de l'annexe VII : salaires minima des vétérinaires praticiens salariés",
+          "article": "KALIARTI000046296041",
+          "num": "Annexe II"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "autre",
+            "libelle": "Prime de remplacement de l'employeur absent (au moins 15 jours)",
+            "taux": 10,
+            "assiette": "Salaire",
+            "periodicite": "par_evenement"
+          },
+          {
+            "type": "autre",
+            "libelle": "Prime d'administrateur de domicile professionnel (10 % au moins)",
+            "taux": 10,
+            "assiette": "Salaire",
+            "periodicite": "mensuelle"
           }
         ]
       }
