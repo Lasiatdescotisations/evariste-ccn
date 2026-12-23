@@ -17,6 +17,7 @@ Chaque règle porte sa période d'effet, son statut de relecture et sa source (i
 | `reference/` | Règles légales (`code-travail.json`) et SMIC (`smic.json`) |
 | `outils/valider.py` | Validation du schéma et de la cohérence |
 | `outils/consultation.py` | Génération de la page |
+| `outils/calculs.js` | Calculateurs (préavis, maladie, ancienneté, rupture) |
 
 ## Contribuer
 

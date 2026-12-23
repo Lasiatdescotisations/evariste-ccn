@@ -378,7 +378,18 @@
           }
         ],
         "incluse_dans_minimum": false,
-        "formule": "Prime annuelle = 3, 6, 9, 12 ou 15 fois la valeur du point de base après 3, 6, 9, 12 ou 15 ans ; versée par douzièmes, proratisée à temps partiel."
+        "formule": "Prime annuelle = 3, 6, 9, 12 ou 15 fois la valeur du point de base après 3, 6, 9, 12 ou 15 ans ; versée par douzièmes, proratisée à temps partiel.",
+        "calcul": {
+          "formule": "montant / 12",
+          "variables": [
+            {
+              "id": "montant",
+              "libelle": "Montant annuel selon l'ancienneté",
+              "unite": "€",
+              "ref": "palier"
+            }
+          ]
+        }
       },
       "notes": [
         "Montants annuels (valeur de base 131,54 €)."
@@ -722,6 +733,11 @@
                 "mois": 12.5,
                 "legal": 12.5
               }
+            ],
+            "courbes": [
+              {
+                "segments": "0:0 8:0.16666667:0.02083333 121:2.52777778:0.02777778"
+              }
             ]
           },
           {
@@ -783,6 +799,11 @@
                 "mois": 12.5,
                 "legal": 25.0
               }
+            ],
+            "courbes": [
+              {
+                "segments": "0:0 8:0.16666667:0.02083333 121:2.52777778:0.02777778"
+              }
             ]
           },
           {
@@ -842,6 +863,11 @@
                 "anciennete_mois": 480,
                 "mois": 4.5,
                 "legal": 2
+              }
+            ],
+            "courbes": [
+              {
+                "segments": "0:0 60:1 72:1.1 84:1.2 96:1.3 108:1.4 120:1.5 132:1.6 144:1.7 156:1.8 168:1.9 180:2 192:2.1 204:2.2 216:2.3 228:2.4 240:2.5 252:2.6 264:2.7 276:2.8 288:2.9 300:3 312:3.1 324:3.2 336:3.3 348:3.4 360:3.5 372:3.6 384:3.7 396:3.8 408:3.9 420:4 432:4.1 444:4.2 456:4.3 468:4.4 480:4.5 492:4.6 504:4.7 516:4.8 528:4.9 540:5 552:5.1 564:5.2 576:5.3 588:5.4 600:5.5"
               }
             ]
           }

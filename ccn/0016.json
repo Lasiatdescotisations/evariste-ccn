@@ -1675,7 +1675,25 @@
             "taux": 8
           }
         ],
-        "formule": "Le minimum à l'embauche est majoré du taux selon l'ancienneté : c'est un minimum garanti, pas une prime séparée."
+        "formule": "Le minimum à l'embauche est majoré du taux selon l'ancienneté : c'est un minimum garanti, pas une prime séparée.",
+        "calcul": {
+          "nature": "minimum_garanti",
+          "formule": "minimum * (1 + taux)",
+          "variables": [
+            {
+              "id": "minimum",
+              "libelle": "Minimum mensuel du niveau",
+              "unite": "€",
+              "ref": "minimum"
+            },
+            {
+              "id": "taux",
+              "libelle": "Taux selon l'ancienneté",
+              "unite": "%",
+              "ref": "taux"
+            }
+          ]
+        }
       },
       "notes": [
         "Conducteurs grands routiers ou longue distance titulaires du CAP de conduite routière (ou CFP, BEP conduite et service, avenant du 30 mai 2001) : ancienneté majorée de 2 ans à l'embauche et à chaque palier (accord du 23 novembre 1994, art. 4.3)."
@@ -1731,7 +1749,25 @@
             "taux": 15
           }
         ],
-        "formule": "Le minimum à l'embauche est majoré du taux selon l'ancienneté : c'est un minimum garanti, pas une prime séparée."
+        "formule": "Le minimum à l'embauche est majoré du taux selon l'ancienneté : c'est un minimum garanti, pas une prime séparée.",
+        "calcul": {
+          "nature": "minimum_garanti",
+          "formule": "minimum * (1 + taux)",
+          "variables": [
+            {
+              "id": "minimum",
+              "libelle": "Minimum mensuel du niveau",
+              "unite": "€",
+              "ref": "minimum"
+            },
+            {
+              "id": "taux",
+              "libelle": "Taux selon l'ancienneté",
+              "unite": "%",
+              "ref": "taux"
+            }
+          ]
+        }
       }
     },
     {
@@ -1775,7 +1811,25 @@
             "taux": 15
           }
         ],
-        "formule": "Le minimum à l'embauche est majoré du taux selon l'ancienneté : c'est un minimum garanti, pas une prime séparée."
+        "formule": "Le minimum à l'embauche est majoré du taux selon l'ancienneté : c'est un minimum garanti, pas une prime séparée.",
+        "calcul": {
+          "nature": "minimum_garanti",
+          "formule": "minimum * (1 + taux)",
+          "variables": [
+            {
+              "id": "minimum",
+              "libelle": "Minimum mensuel du niveau",
+              "unite": "€",
+              "ref": "minimum"
+            },
+            {
+              "id": "taux",
+              "libelle": "Taux selon l'ancienneté",
+              "unite": "%",
+              "ref": "taux"
+            }
+          ]
+        }
       }
     },
     {
@@ -1835,7 +1889,25 @@
             "taux": 20
           }
         ],
-        "formule": "Le minimum à l'embauche est majoré du taux selon l'ancienneté : c'est un minimum garanti, pas une prime séparée."
+        "formule": "Le minimum à l'embauche est majoré du taux selon l'ancienneté : c'est un minimum garanti, pas une prime séparée.",
+        "calcul": {
+          "nature": "minimum_garanti",
+          "formule": "minimum * (1 + taux)",
+          "variables": [
+            {
+              "id": "minimum",
+              "libelle": "Minimum mensuel du niveau",
+              "unite": "€",
+              "ref": "minimum"
+            },
+            {
+              "id": "taux",
+              "libelle": "Taux selon l'ancienneté",
+              "unite": "%",
+              "ref": "taux"
+            }
+          ]
+        }
       }
     },
     {
@@ -1900,7 +1972,25 @@
             "taux": 20
           }
         ],
-        "formule": "Le minimum à l'embauche est majoré du taux selon l'ancienneté : c'est un minimum garanti, pas une prime séparée."
+        "formule": "Le minimum à l'embauche est majoré du taux selon l'ancienneté : c'est un minimum garanti, pas une prime séparée.",
+        "calcul": {
+          "nature": "minimum_garanti",
+          "formule": "minimum * (1 + taux)",
+          "variables": [
+            {
+              "id": "minimum",
+              "libelle": "Minimum mensuel du niveau",
+              "unite": "€",
+              "ref": "minimum"
+            },
+            {
+              "id": "taux",
+              "libelle": "Taux selon l'ancienneté",
+              "unite": "%",
+              "ref": "taux"
+            }
+          ]
+        }
       }
     },
     {
@@ -1956,7 +2046,25 @@
             "taux": 20
           }
         ],
-        "formule": "Le minimum à l'embauche est majoré du taux selon l'ancienneté : c'est un minimum garanti, pas une prime séparée."
+        "formule": "Le minimum à l'embauche est majoré du taux selon l'ancienneté : c'est un minimum garanti, pas une prime séparée.",
+        "calcul": {
+          "nature": "minimum_garanti",
+          "formule": "minimum * (1 + taux)",
+          "variables": [
+            {
+              "id": "minimum",
+              "libelle": "Minimum mensuel du niveau",
+              "unite": "€",
+              "ref": "minimum"
+            },
+            {
+              "id": "taux",
+              "libelle": "Taux selon l'ancienneté",
+              "unite": "%",
+              "ref": "taux"
+            }
+          ]
+        }
       }
     },
     {
@@ -2011,7 +2119,25 @@
             "taux": 8
           }
         ],
-        "formule": "Le minimum à l'embauche est majoré du taux selon l'ancienneté : c'est un minimum garanti, pas une prime séparée."
+        "formule": "Le minimum à l'embauche est majoré du taux selon l'ancienneté : c'est un minimum garanti, pas une prime séparée.",
+        "calcul": {
+          "nature": "minimum_garanti",
+          "formule": "minimum * (1 + taux)",
+          "variables": [
+            {
+              "id": "minimum",
+              "libelle": "Minimum mensuel du niveau",
+              "unite": "€",
+              "ref": "minimum"
+            },
+            {
+              "id": "taux",
+              "libelle": "Taux selon l'ancienneté",
+              "unite": "%",
+              "ref": "taux"
+            }
+          ]
+        }
       }
     },
     {
@@ -2071,7 +2197,25 @@
             "taux": 15
           }
         ],
-        "formule": "Le minimum à l'embauche est majoré du taux selon l'ancienneté : c'est un minimum garanti, pas une prime séparée."
+        "formule": "Le minimum à l'embauche est majoré du taux selon l'ancienneté : c'est un minimum garanti, pas une prime séparée.",
+        "calcul": {
+          "nature": "minimum_garanti",
+          "formule": "minimum * (1 + taux)",
+          "variables": [
+            {
+              "id": "minimum",
+              "libelle": "Minimum mensuel du niveau",
+              "unite": "€",
+              "ref": "minimum"
+            },
+            {
+              "id": "taux",
+              "libelle": "Taux selon l'ancienneté",
+              "unite": "%",
+              "ref": "taux"
+            }
+          ]
+        }
       }
     },
     {
@@ -2122,7 +2266,25 @@
             "taux": 15
           }
         ],
-        "formule": "Le minimum à l'embauche est majoré du taux selon l'ancienneté : c'est un minimum garanti, pas une prime séparée."
+        "formule": "Le minimum à l'embauche est majoré du taux selon l'ancienneté : c'est un minimum garanti, pas une prime séparée.",
+        "calcul": {
+          "nature": "minimum_garanti",
+          "formule": "minimum * (1 + taux)",
+          "variables": [
+            {
+              "id": "minimum",
+              "libelle": "Minimum mensuel du niveau",
+              "unite": "€",
+              "ref": "minimum"
+            },
+            {
+              "id": "taux",
+              "libelle": "Taux selon l'ancienneté",
+              "unite": "%",
+              "ref": "taux"
+            }
+          ]
+        }
       }
     },
     {
@@ -2177,7 +2339,26 @@
             "taux": 8
           }
         ],
-        "formule": "Le taux après 6 mois est majoré du pourcentage selon l'ancienneté : c'est un minimum garanti, pas une prime séparée. Après 20 ans : taux après 15 ans + 0,10 € de l'heure (garantie annuelle + 182 €)."
+        "formule": "Le taux après 6 mois est majoré du pourcentage selon l'ancienneté : c'est un minimum garanti, pas une prime séparée. Après 20 ans : taux après 15 ans + 0,10 € de l'heure (garantie annuelle + 182 €).",
+        "calcul": {
+          "nature": "minimum_garanti",
+          "formule": "minimum * (1 + taux)",
+          "variables": [
+            {
+              "id": "minimum",
+              "libelle": "Minimum mensuel du niveau",
+              "unite": "€",
+              "ref": "minimum"
+            },
+            {
+              "id": "taux",
+              "libelle": "Taux selon l'ancienneté",
+              "unite": "%",
+              "ref": "taux"
+            }
+          ],
+          "note": "Après 20 ans, le texte ajoute un complément au montant obtenu après 15 ans (voir la règle)."
+        }
       }
     },
     {
@@ -2244,7 +2425,26 @@
             "taux": 15
           }
         ],
-        "formule": "Le taux après 6 mois (employés) ou à l'embauche (techniciens et agents de maîtrise) est majoré du pourcentage selon l'ancienneté : c'est un minimum garanti, pas une prime séparée. Après 20 ans : taux après 15 ans + 0,10 € de l'heure (garantie annuelle + 182 €)."
+        "formule": "Le taux après 6 mois (employés) ou à l'embauche (techniciens et agents de maîtrise) est majoré du pourcentage selon l'ancienneté : c'est un minimum garanti, pas une prime séparée. Après 20 ans : taux après 15 ans + 0,10 € de l'heure (garantie annuelle + 182 €).",
+        "calcul": {
+          "nature": "minimum_garanti",
+          "formule": "minimum * (1 + taux)",
+          "variables": [
+            {
+              "id": "minimum",
+              "libelle": "Minimum mensuel du niveau",
+              "unite": "€",
+              "ref": "minimum"
+            },
+            {
+              "id": "taux",
+              "libelle": "Taux selon l'ancienneté",
+              "unite": "%",
+              "ref": "taux"
+            }
+          ],
+          "note": "Après 20 ans, le texte ajoute un complément au montant obtenu après 15 ans (voir la règle)."
+        }
       }
     },
     {
@@ -2295,7 +2495,26 @@
             "taux": 15
           }
         ],
-        "formule": "Le minimum à l'embauche est majoré du taux selon l'ancienneté : c'est un minimum garanti, pas une prime séparée. Après 20 ans : montant après 15 ans + 180 € par an."
+        "formule": "Le minimum à l'embauche est majoré du taux selon l'ancienneté : c'est un minimum garanti, pas une prime séparée. Après 20 ans : montant après 15 ans + 180 € par an.",
+        "calcul": {
+          "nature": "minimum_garanti",
+          "formule": "minimum * (1 + taux)",
+          "variables": [
+            {
+              "id": "minimum",
+              "libelle": "Minimum mensuel du niveau",
+              "unite": "€",
+              "ref": "minimum"
+            },
+            {
+              "id": "taux",
+              "libelle": "Taux selon l'ancienneté",
+              "unite": "%",
+              "ref": "taux"
+            }
+          ],
+          "note": "Après 20 ans, le texte ajoute un complément au montant obtenu après 15 ans (voir la règle)."
+        }
       }
     },
     {
@@ -4114,6 +4333,16 @@
                 "mois": 8,
                 "legal": 12.5
               }
+            ],
+            "courbes": [
+              {
+                "segments": "0:0 24:0.2:0.00833333 36:0.6:0.01666667"
+              }
+            ],
+            "courbes_eco": [
+              {
+                "segments": "0:0"
+              }
             ]
           },
           {
@@ -4175,6 +4404,11 @@
                 "mois": 8,
                 "legal": 25.0
               }
+            ],
+            "courbes": [
+              {
+                "segments": "0:0 24:0.2:0.00833333 36:0.6:0.01666667"
+              }
             ]
           },
           {
@@ -4237,6 +4471,16 @@
                 "mois": 12.5,
                 "legal": 12.5
               }
+            ],
+            "courbes": [
+              {
+                "age_min": 18,
+                "segments": "0:0 8:0.16666667:0.02083333 121:2.52777778:0.02777778"
+              },
+              {
+                "age_min": 60,
+                "segments": "0:0 120:0.5 180:1 240:1.5 300:2 360:2.5"
+              }
             ]
           },
           {
@@ -4298,6 +4542,16 @@
                 "anciennete_mois": 480,
                 "mois": 2,
                 "legal": 2
+              }
+            ],
+            "courbes": [
+              {
+                "age_min": 18,
+                "segments": "0:0 120:0.5 180:1 240:1.5 360:2"
+              },
+              {
+                "age_min": 60,
+                "segments": "0:0 120:0.5 180:1 240:1.5 300:2 360:2.5"
               }
             ]
           },
@@ -4362,6 +4616,16 @@
                 "mois": 8,
                 "legal": 12.5
               }
+            ],
+            "courbes": [
+              {
+                "segments": "0:0 24:0.2:0.00833333 36:0.6:0.01666667"
+              }
+            ],
+            "courbes_eco": [
+              {
+                "segments": "0:0"
+              }
             ]
           },
           {
@@ -4423,6 +4687,11 @@
                 "mois": 8,
                 "legal": 25.0
               }
+            ],
+            "courbes": [
+              {
+                "segments": "0:0 24:0.2:0.00833333 36:0.6:0.01666667"
+              }
             ]
           },
           {
@@ -4485,6 +4754,16 @@
                 "mois": 12.5,
                 "legal": 12.5
               }
+            ],
+            "courbes": [
+              {
+                "age_min": 18,
+                "segments": "0:0 8:0.16666667:0.02083333 121:2.52777778:0.02777778"
+              },
+              {
+                "age_min": 60,
+                "segments": "0:0 120:0.5 180:1 240:1.5 300:2 360:2.5"
+              }
             ]
           },
           {
@@ -4546,6 +4825,16 @@
                 "anciennete_mois": 480,
                 "mois": 2,
                 "legal": 2
+              }
+            ],
+            "courbes": [
+              {
+                "age_min": 18,
+                "segments": "0:0 120:0.5 180:1 240:1.5 360:2"
+              },
+              {
+                "age_min": 60,
+                "segments": "0:0 120:0.5 180:1 240:1.5 300:2 360:2.5"
               }
             ]
           },
@@ -4610,6 +4899,16 @@
                 "mois": 12,
                 "legal": 12.5
               }
+            ],
+            "courbes": [
+              {
+                "segments": "0:0 24:0.2:0.00833333 36:0.9:0.025"
+              }
+            ],
+            "courbes_eco": [
+              {
+                "segments": "0:0"
+              }
             ]
           },
           {
@@ -4670,6 +4969,11 @@
                 "anciennete_mois": 480,
                 "mois": 12,
                 "legal": 25.0
+              }
+            ],
+            "courbes": [
+              {
+                "segments": "0:0 24:0.2:0.00833333 36:0.9:0.025"
               }
             ]
           },
@@ -4733,6 +5037,16 @@
                 "mois": 12.5,
                 "legal": 12.5
               }
+            ],
+            "courbes": [
+              {
+                "age_min": 18,
+                "segments": "0:0 8:0.16666667:0.02083333 121:2.52777778:0.02777778"
+              },
+              {
+                "age_min": 60,
+                "segments": "0:0 120:0.5 180:1 240:1.5 300:2 360:2.5"
+              }
             ]
           },
           {
@@ -4794,6 +5108,16 @@
                 "anciennete_mois": 480,
                 "mois": 2,
                 "legal": 2
+              }
+            ],
+            "courbes": [
+              {
+                "age_min": 18,
+                "segments": "0:0 120:0.5 180:1 240:1.5 360:2"
+              },
+              {
+                "age_min": 60,
+                "segments": "0:0 120:0.5 180:1 240:1.5 300:2 360:2.5"
               }
             ]
           },
@@ -4858,6 +5182,16 @@
                 "mois": 16,
                 "legal": 12.5
               }
+            ],
+            "courbes": [
+              {
+                "segments": "0:0 36:1.2:0.03333333"
+              }
+            ],
+            "courbes_eco": [
+              {
+                "segments": "0:0"
+              }
             ]
           },
           {
@@ -4918,6 +5252,11 @@
                 "anciennete_mois": 480,
                 "mois": 16,
                 "legal": 25.0
+              }
+            ],
+            "courbes": [
+              {
+                "segments": "0:0 36:1.2:0.03333333"
               }
             ]
           },
@@ -4979,6 +5318,11 @@
                 "anciennete_mois": 480,
                 "mois": 3,
                 "legal": 12.5
+              }
+            ],
+            "courbes": [
+              {
+                "segments": "0:0 8:0.16666667:0.02083333 120:0.54 180:1.2 240:2.04 300:2.52 360:3"
               }
             ]
           },
@@ -5040,6 +5384,11 @@
                 "anciennete_mois": 480,
                 "mois": 3,
                 "legal": 2
+              }
+            ],
+            "courbes": [
+              {
+                "segments": "0:0 120:0.54 180:1.2 240:2.04 300:2.52 360:3"
               }
             ]
           }

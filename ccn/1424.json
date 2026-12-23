@@ -434,7 +434,26 @@
             "taux": 23
           }
         ],
-        "formule": "Majoration du salaire de base à l'embauche de l'emploi : 3 % après 6 mois de stage, puis 7 % (1 an) à 23 % (25 ans) ; agents de maîtrise, techniciens et dessinateurs : 25 % après 25 ans, 30 % après 30 ans."
+        "formule": "Majoration du salaire de base à l'embauche de l'emploi : 3 % après 6 mois de stage, puis 7 % (1 an) à 23 % (25 ans) ; agents de maîtrise, techniciens et dessinateurs : 25 % après 25 ans, 30 % après 30 ans.",
+        "calcul": {
+          "nature": "minimum_garanti",
+          "formule": "minimum * (1 + taux)",
+          "variables": [
+            {
+              "id": "minimum",
+              "libelle": "Minimum mensuel du niveau",
+              "unite": "€",
+              "ref": "minimum"
+            },
+            {
+              "id": "taux",
+              "libelle": "Taux selon l'ancienneté",
+              "unite": "%",
+              "ref": "taux"
+            }
+          ],
+          "note": "Minimum : montant à l'embauche. Agents de maîtrise, techniciens et dessinateurs : 25 % après 25 ans, 30 % après 30 ans."
+        }
       },
       "notes": [
         "Majoration intégrée au salaire minimum national (annexe VI)."
@@ -501,7 +520,26 @@
             "taux": 60
           }
         ],
-        "formule": "5 % tous les 2 ans et demi pendant les 10 premières années, puis 10 % tous les 5 ans dans un même grade."
+        "formule": "5 % tous les 2 ans et demi pendant les 10 premières années, puis 10 % tous les 5 ans dans un même grade.",
+        "calcul": {
+          "nature": "minimum_garanti",
+          "formule": "minimum * (1 + taux)",
+          "variables": [
+            {
+              "id": "minimum",
+              "libelle": "Minimum mensuel du niveau",
+              "unite": "€",
+              "ref": "minimum"
+            },
+            {
+              "id": "taux",
+              "libelle": "Taux selon l'ancienneté",
+              "unite": "%",
+              "ref": "taux"
+            }
+          ],
+          "note": "Minimum : montant à l'embauche. Agents de maîtrise, techniciens et dessinateurs : 25 % après 25 ans, 30 % après 30 ans."
+        }
       },
       "notes": [
         "Paliers au-delà de 10 ans déduits de la règle « 10 % tous les cinq ans dans un même grade »."
@@ -1054,6 +1092,11 @@
                 "mois": 6.0,
                 "legal": 12.5
               }
+            ],
+            "courbes": [
+              {
+                "segments": "0:0 24:0.2:0.00833333 121:1.01388889:0.01388889"
+              }
             ]
           },
           {
@@ -1176,6 +1219,11 @@
                 "mois": 2.75,
                 "legal": 2
               }
+            ],
+            "courbes": [
+              {
+                "segments": "0:0:0.00277778 120:0.75 180:1.25 240:1.75 300:2.25 360:2.75"
+              }
             ]
           },
           {
@@ -1240,6 +1288,11 @@
                 "mois": 12.0,
                 "legal": 12.5
               }
+            ],
+            "courbes": [
+              {
+                "segments": "0:0:0.025"
+              }
             ]
           },
           {
@@ -1303,6 +1356,11 @@
                 "anciennete_mois": 480,
                 "mois": 18.0,
                 "legal": 12.5
+              }
+            ],
+            "courbes": [
+              {
+                "segments": "0:0:0.0375"
               }
             ]
           },
@@ -1426,6 +1484,11 @@
                 "mois": 2.75,
                 "legal": 2
               }
+            ],
+            "courbes": [
+              {
+                "segments": "0:0:0.00555556 120:0.75 136:0.75555556:0.00555556 180:1.25 226:1.25555556:0.00555556 240:1.75 300:2.25 360:2.75 496:2.75555556:0.00555556"
+              }
             ]
           },
           {
@@ -1489,6 +1552,11 @@
                 "anciennete_mois": 480,
                 "mois": 40.0,
                 "legal": 12.5
+              }
+            ],
+            "courbes": [
+              {
+                "segments": "0:0:0.08333333"
               }
             ]
           },
@@ -1611,6 +1679,11 @@
                 "anciennete_mois": 480,
                 "mois": 4,
                 "legal": 2
+              }
+            ],
+            "courbes": [
+              {
+                "segments": "0:0:0.00277778 120:0.75 180:1.25 240:2 300:3 360:4"
               }
             ]
           }
