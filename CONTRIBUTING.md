@@ -20,6 +20,13 @@ Vous ne voulez pas modifier vous-même ? Utilisez **« Signaler une erreur »** 
 
 Thème `anciennete_absences` : pour chaque absence, `prise_en_compte` vaut `totale`, `moitie`, `limitee` ou `aucune`. Une limite se décrit avec `mode` (`excedent` : seul l'excédent au-delà de `limite_jours` est déduit ; `plafond_cumule` ; `seuil` : comptée si l'absence continue ne dépasse pas la limite). Les absences non citées suivent le Code du travail (`reference/code-travail.json`, clé `anciennete_absences`).
 
+## Échéances et alertes
+
+L'onglet « Échéances et alertes » suit les conventions favorites (enregistrées dans le navigateur).
+
+- **Échéancier (12 mois)** : règles dont `effet.debut` est à venir, règles dont `effet.fin` approche sans suite connue, valeurs légales `suivant`, et primes annuelles dont les lignes portent `echeances` : `nature` (`paie`, `limite` ou `appreciation`), `mois`, `jour`, `texte`, et `exercice: "precedent"` si la prime versée se rapporte à l'année d'avant. Si l'article ne fixe pas de date, ne rien inventer : décrire la modalité dans `versement`.
+- **Alertes** : `reference/alertes.json` (textes parus, articles à venir, Journal officiel) et les notes de type `regles` ou `corrections` qui visent 6 conventions au plus. Un texte cité par une règle est affiché « Repris dans les règles » ; sinon, ajouter `"suite": "repris"` ou une courte explication à son alerte.
+
 ## Notes de mise à jour
 
 L'onglet « Nouveautés » affiche `reference/notes.json` : une entrée par jour de publication, la plus récente en premier. À chaque changement visible (convention ajoutée, règle actualisée, nouvelle fonction, correction), ajoutez un point à l'entrée du jour, ou créez-la. `type` vaut `conventions`, `regles`, `travail`, `page` ou `corrections` ; `idcc` (facultatif) liste les conventions concernées, affichées en boutons. Le numéro de version est calculé à la génération.

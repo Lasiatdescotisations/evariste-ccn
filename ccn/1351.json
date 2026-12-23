@@ -2455,6 +2455,18 @@
                   }
                 ]
               }
+            ],
+            "echeances": [
+              {
+                "nature": "appreciation",
+                "mois": 10,
+                "jour": 31,
+                "texte": "Présence appréciée au 31 octobre (et 1 an d'ancienneté)"
+              },
+              {
+                "nature": "paie",
+                "mois": 11
+              }
             ]
           },
           {
@@ -2463,7 +2475,33 @@
             "assiette": "Part fixe de 500 € par an (montant d'origine, revalorisé comme la grille) + part variable selon critères d'entreprise (50 %) et assiduité (50 %)",
             "periodicite": "annuelle",
             "anciennete_min_mois": 6,
-            "versement": "À trimestre échu, aux présents au dernier jour du trimestre"
+            "versement": "À trimestre échu, aux présents au dernier jour du trimestre",
+            "echeances": [
+              {
+                "nature": "appreciation",
+                "mois": 3,
+                "jour": 31,
+                "texte": "Fin de trimestre : prime due à trimestre échu aux salariés présents ce jour"
+              },
+              {
+                "nature": "appreciation",
+                "mois": 6,
+                "jour": 30,
+                "texte": "Fin de trimestre : prime due à trimestre échu aux salariés présents ce jour"
+              },
+              {
+                "nature": "appreciation",
+                "mois": 9,
+                "jour": 30,
+                "texte": "Fin de trimestre : prime due à trimestre échu aux salariés présents ce jour"
+              },
+              {
+                "nature": "appreciation",
+                "mois": 12,
+                "jour": 31,
+                "texte": "Fin de trimestre : prime due à trimestre échu aux salariés présents ce jour"
+              }
+            ]
           },
           {
             "type": "panier",

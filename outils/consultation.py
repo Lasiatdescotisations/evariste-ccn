@@ -44,6 +44,7 @@ html = (open(os.path.join(R, "outils", "consultation.tpl.html"), encoding="utf-8
         .replace("/*DATA*/[]", blob).replace("/*CT*/null", lire("reference", "code-travail.json"))
         .replace("/*SMIC*/null", lire("reference", "smic.json")).replace("/*SITE*/null", json.dumps(site, ensure_ascii=False)).replace("/*VER*/null", json.dumps(ver))
         .replace("/*NOTES*/null", json.dumps(notes, ensure_ascii=False).replace("</", "<\\/"))
+        .replace("/*ALE*/null", lire("reference", "alertes.json").replace("</", "<\\/"))
         .replace("/*PIC*/null", lire("reference", "pictogrammes.json")))
 if site:
     html = re.sub(r"<title>.*?</title>", "<title>Évariste CCN · La convention collective exécutable &amp; libre</title>", html, count=1)
