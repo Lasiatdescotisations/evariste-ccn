@@ -245,7 +245,7 @@
         {
           "texte": "KALITEXT000005681857",
           "titre_texte": "Convention collective nationale du personnel des cabinets médicaux du 14 octobre 1981",
-          "article": "KALIARTI000005856084",
+          "article": "KALIARTI000020714999",
           "num": "21",
           "extension": "2009-10-17"
         }
@@ -288,7 +288,7 @@
         {
           "texte": "KALITEXT000005681857",
           "titre_texte": "Convention collective nationale du personnel des cabinets médicaux du 14 octobre 1981",
-          "article": "KALIARTI000005856089",
+          "article": "KALIARTI000027745280",
           "num": "25 § 1",
           "extension": "2014-01-04"
         }
@@ -349,7 +349,7 @@
         {
           "texte": "KALITEXT000005681857",
           "titre_texte": "Convention collective nationale du personnel des cabinets médicaux du 14 octobre 1981",
-          "article": "KALIARTI000005856110",
+          "article": "KALIARTI000005856111",
           "num": "43"
         }
       ],
@@ -414,7 +414,7 @@
         {
           "texte": "KALITEXT000005681857",
           "titre_texte": "Convention collective nationale du personnel des cabinets médicaux du 14 octobre 1981",
-          "article": "KALIARTI000005856110",
+          "article": "KALIARTI000005856111",
           "num": "43"
         }
       ],
@@ -1057,6 +1057,50 @@
         "+1 jour sur justification du déplacement ; à prendre dans les 15 jours entourant l'événement.",
         "Les minimums légaux plus favorables s'appliquent (art. L3142-4)."
       ]
+    },
+    {
+      "id": "conges",
+      "theme": "conges",
+      "effet": {
+        "debut": "2024-06-02",
+        "condition": "Article étendu (JO du 1/06/2024)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-23",
+      "source": [
+        {
+          "texte": "KALITEXT000005681857",
+          "titre_texte": "Convention collective nationale du personnel des cabinets médicaux du 14 octobre 1981",
+          "article": "KALIARTI000005856096",
+          "num": "31",
+          "extension": "2024-06-01"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "anciennete",
+            "libelle": "10 ans d'ancienneté",
+            "jours": 1,
+            "unite": "ouvrables",
+            "anciennete_min_annees": 10
+          },
+          {
+            "type": "anciennete",
+            "libelle": "20 ans d'ancienneté",
+            "jours": 2,
+            "unite": "ouvrables",
+            "anciennete_min_annees": 20
+          },
+          {
+            "type": "anciennete",
+            "libelle": "30 ans d'ancienneté",
+            "jours": 3,
+            "unite": "ouvrables",
+            "anciennete_min_annees": 30
+          }
+        ]
+      }
     }
   ],
   "sans_disposition": {

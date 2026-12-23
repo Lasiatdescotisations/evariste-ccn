@@ -946,7 +946,7 @@
         {
           "texte": "KALITEXT000005673619",
           "titre_texte": "Convention collective nationale des commerces de gros du 23 juin 1970",
-          "article": "KALIARTI000005836399",
+          "article": "KALIARTI000026802018",
           "num": "33",
           "extension": "2013-10-23"
         }
@@ -997,7 +997,7 @@
         {
           "texte": "KALITEXT000005673619",
           "titre_texte": "Convention collective nationale des commerces de gros du 23 juin 1970",
-          "article": "KALIARTI000005836402",
+          "article": "KALIARTI000026802012",
           "num": "35",
           "extension": "2013-10-23"
         }
@@ -1060,7 +1060,7 @@
         {
           "texte": "KALITEXT000005673619",
           "titre_texte": "Convention collective nationale des commerces de gros du 23 juin 1970",
-          "article": "KALIARTI000005836426",
+          "article": "KALIARTI000026801969",
           "num": "53",
           "extension": "2013-10-23"
         }
@@ -1215,7 +1215,7 @@
         {
           "texte": "KALITEXT000005673619",
           "titre_texte": "Convention collective nationale des commerces de gros du 23 juin 1970",
-          "article": "KALIARTI000005836426",
+          "article": "KALIARTI000026801969",
           "num": "53",
           "extension": "2013-10-23"
         }
@@ -1413,7 +1413,7 @@
         {
           "texte": "KALITEXT000005673627",
           "titre_texte": "Accord du 5 mai 1992 relatif à la classification et au salaire conventionnel",
-          "article": "KALIARTI000005836497",
+          "article": "KALIARTI000026802051",
           "num": "Titre IV, A",
           "extension": "2013-10-23"
         }
@@ -2619,6 +2619,72 @@
       },
       "notes": [
         "Cadres : 75 % du salaire pendant les 4 premières semaines du congé légal, après 1 an de travail dans l'entreprise."
+      ]
+    },
+    {
+      "id": "conges",
+      "theme": "conges",
+      "effet": {
+        "debut": "2021-09-30",
+        "condition": "Article étendu (JO du 29/09/2021)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-23",
+      "source": [
+        {
+          "texte": "KALITEXT000005673619",
+          "titre_texte": "Convention collective nationale des commerces de gros du 23 juin 1970",
+          "article": "KALIARTI000039458428",
+          "num": "Textiles (ex-IDCC 1761)",
+          "extension": "2020-12-24"
+        },
+        {
+          "texte": "KALITEXT000005673619",
+          "titre_texte": "Convention collective nationale des commerces de gros du 23 juin 1970",
+          "article": "KALIARTI000043111311",
+          "num": "Dentaire (ex-IDCC 635)",
+          "extension": "2021-09-29"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "anciennete",
+            "libelle": "Négoce de textiles (ex-IDCC 1761) : 10 ans d'ancienneté",
+            "jours": 1,
+            "unite": "ouvres"
+          },
+          {
+            "type": "anciennete",
+            "libelle": "Négoce de textiles (ex-IDCC 1761) : 15 ans",
+            "jours": 2,
+            "unite": "ouvres"
+          },
+          {
+            "type": "anciennete",
+            "libelle": "Fournitures dentaires (ex-IDCC 635) : 15 ans",
+            "jours": 1,
+            "unite": "ouvrables",
+            "condition": "Contrats en cours au 31 décembre 2020"
+          },
+          {
+            "type": "anciennete",
+            "libelle": "Fournitures dentaires (ex-IDCC 635) : 20 ans",
+            "jours": 2,
+            "unite": "ouvrables",
+            "condition": "Contrats en cours au 31 décembre 2020"
+          },
+          {
+            "type": "anciennete",
+            "libelle": "Fournitures dentaires (ex-IDCC 635) : 25 ans",
+            "jours": 3,
+            "unite": "ouvrables",
+            "condition": "Contrats en cours au 31 décembre 2020"
+          }
+        ]
+      },
+      "notes": [
+        "Aucun congé d'ancienneté dans le texte général de la convention : seules les deux anciennes conventions fusionnées en prévoient."
       ]
     }
   ],

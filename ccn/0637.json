@@ -1129,6 +1129,44 @@
       ]
     },
     {
+      "id": "primes.transport.2026",
+      "theme": "primes",
+      "effet": {
+        "debut": "2026-10-04",
+        "fin": "2026-10-31",
+        "condition": "Accord étendu (JO du 3 octobre 2026) ; prime due au titre des mois de juillet à octobre 2026."
+      },
+      "champ": {
+        "activite": "Lieux de travail non desservis par les transports en commun, ou horaires incompatibles"
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-23",
+      "source": [
+        {
+          "texte": "KALITEXT000055051031",
+          "titre_texte": "Accord relatif à la prime exceptionnelle de transport",
+          "article": "KALIARTI000055051038",
+          "num": "3.1",
+          "extension": "2026-10-03"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "autre",
+            "libelle": "Prime exceptionnelle de transport (30 € par mois de juillet à octobre 2026, ou 120 € en une fois)",
+            "montant": 30,
+            "periodicite": "mensuelle",
+            "incluse_dans_minimum": false
+          }
+        ]
+      },
+      "notes": [
+        "Temps partiel : prime entière à partir d'un mi-temps.",
+        "Exclue de la comparaison avec les minima."
+      ]
+    },
+    {
       "id": "temps",
       "theme": "temps_travail",
       "effet": {

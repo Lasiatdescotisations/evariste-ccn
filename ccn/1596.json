@@ -1206,7 +1206,7 @@
         {
           "texte": "KALITEXT000005647125",
           "titre_texte": "Convention collective nationale des ouvriers du bâtiment (jusqu'à 10 salariés) du 8 octobre 1990",
-          "article": "KALIARTI000005778316",
+          "article": "KALIARTI000005778317",
           "num": "6-12"
         },
         {
@@ -1350,7 +1350,7 @@
         {
           "texte": "KALITEXT000005647125",
           "titre_texte": "Convention collective nationale des ouvriers du bâtiment (jusqu'à 10 salariés) du 8 octobre 1990",
-          "article": "KALIARTI000005778281",
+          "article": "KALIARTI000005778282",
           "num": "3-17"
         }
       ],
@@ -3757,7 +3757,7 @@
         {
           "texte": "KALITEXT000005647125",
           "titre_texte": "Convention collective nationale des ouvriers du bâtiment (jusqu'à 10 salariés) du 8 octobre 1990",
-          "article": "KALIARTI000005778276",
+          "article": "KALIARTI000005778277",
           "num": "3-13"
         }
       ],
@@ -4206,11 +4206,67 @@
       "notes": [
         "Taux fixés par le régime BTP Prévoyance, hors texte de la convention ; lus dans un tableau CAPEB, à confirmer auprès de PRO BTP."
       ]
+    },
+    {
+      "id": "conges.anciennete",
+      "theme": "conges",
+      "effet": {
+        "debut": "1990-10-08",
+        "debut_estime": true,
+        "condition": "Article dans sa version étendue en vigueur (date de version non relevée)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-23",
+      "source": [
+        {
+          "texte": "KALITEXT000005647125",
+          "titre_texte": "Convention collective nationale des ouvriers du bâtiment (jusqu'à 10 salariés) du 8 octobre 1990",
+          "article": "KALIARTI000005778312",
+          "num": "5-24"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "anciennete",
+            "libelle": "20 ans d'ancienneté dans l'entreprise : indemnité équivalente",
+            "jours": 2,
+            "unite": "ouvrables",
+            "anciennete_min_annees": 20,
+            "categories": [
+              "ouvrier"
+            ]
+          },
+          {
+            "type": "anciennete",
+            "libelle": "25 ans d'ancienneté dans l'entreprise : indemnité équivalente",
+            "jours": 4,
+            "unite": "ouvrables",
+            "anciennete_min_annees": 25,
+            "categories": [
+              "ouvrier"
+            ]
+          },
+          {
+            "type": "anciennete",
+            "libelle": "30 ans d'ancienneté dans l'entreprise : indemnité équivalente",
+            "jours": 6,
+            "unite": "ouvrables",
+            "anciennete_min_annees": 30,
+            "categories": [
+              "ouvrier"
+            ]
+          }
+        ]
+      },
+      "notes": [
+        "Versement d'une indemnité équivalente à 2, 4 ou 6 jours, par la caisse de congés payés.",
+        "5e semaine prise du 1er novembre au 31 mars à défaut d'accord, sans jours de fractionnement."
+      ]
     }
   ],
   "sans_disposition": {
     "anciennete": "Pas de prime d'ancienneté conventionnelle nationale.",
-    "conges": "Pas de congé d'ancienneté conventionnel pour les ouvriers : 30 jours ouvrables (5e semaine prise du 1er novembre au 31 mars à défaut d'accord, sans jours de fractionnement).",
     "avantages": "Indemnité de repas : voir le thème Déplacements.",
     "nuit": "Pas de disposition nationale sur le travail de nuit relevée : l'accord Nord - Pas-de-Calais du 3 octobre 2014 (100 %, 20 h - 6 h, panier de nuit) et l'accord de l'Isère du 9 décembre 2019 sont régionaux."
   },

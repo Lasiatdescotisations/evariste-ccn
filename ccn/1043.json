@@ -420,7 +420,7 @@
         {
           "texte": "KALITEXT000021180979",
           "titre_texte": "Convention collective nationale des gardiens, concierges et employés d'immeubles du 11 décembre 1979 (réécrite par l'avenant n° 74)",
-          "article": "KALIARTI000021181014",
+          "article": "KALIARTI000034978041",
           "num": "11",
           "extension": "2017-05-06"
         }
@@ -472,7 +472,7 @@
         {
           "texte": "KALITEXT000021180979",
           "titre_texte": "Convention collective nationale des gardiens, concierges et employés d'immeubles du 11 décembre 1979 (réécrite par l'avenant n° 74)",
-          "article": "KALIARTI000021181021",
+          "article": "KALIARTI000034978399",
           "num": "14",
           "extension": "2017-05-06"
         }
@@ -806,7 +806,7 @@
         {
           "texte": "KALITEXT000021180979",
           "titre_texte": "Convention collective nationale des gardiens, concierges et employés d'immeubles du 11 décembre 1979 (réécrite par l'avenant n° 74)",
-          "article": "KALIARTI000021181044",
+          "article": "KALIARTI000037034388",
           "num": "24",
           "extension": "2017-05-06"
         }
@@ -858,7 +858,7 @@
         {
           "texte": "KALITEXT000021180979",
           "titre_texte": "Convention collective nationale des gardiens, concierges et employés d'immeubles du 11 décembre 1979 (réécrite par l'avenant n° 74)",
-          "article": "KALIARTI000021181035",
+          "article": "KALIARTI000044606210",
           "num": "19",
           "extension": "2021-12-23"
         }
@@ -1689,6 +1689,57 @@
         "Maintien intégral pendant la durée légale du congé de maternité ou d'adoption.",
         "Durée légale du congé de maternité (16 semaines dans le cas général, codée 112 jours)."
       ]
+    },
+    {
+      "id": "conges",
+      "theme": "conges",
+      "effet": {
+        "debut": "2017-05-07",
+        "condition": "Article étendu (JO du 6/05/2017)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-23",
+      "source": [
+        {
+          "texte": "KALITEXT000021180979",
+          "titre_texte": "Convention collective nationale des gardiens, concierges et employés d'immeubles du 11 décembre 1979 (réécrite par l'avenant n° 74)",
+          "article": "KALIARTI000021181045",
+          "num": "25",
+          "extension": "2017-05-06"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "anciennete",
+            "libelle": "10 ans d'ancienneté",
+            "jours": 1,
+            "unite": "ouvrables",
+            "anciennete_min_annees": 10
+          },
+          {
+            "type": "anciennete",
+            "libelle": "15 ans d'ancienneté",
+            "jours": 2,
+            "unite": "ouvrables",
+            "anciennete_min_annees": 15
+          },
+          {
+            "type": "anciennete",
+            "libelle": "20 ans d'ancienneté",
+            "jours": 3,
+            "unite": "ouvrables",
+            "anciennete_min_annees": 20
+          },
+          {
+            "type": "anciennete",
+            "libelle": "25 ans d'ancienneté",
+            "jours": 4,
+            "unite": "ouvrables",
+            "anciennete_min_annees": 25
+          }
+        ]
+      }
     }
   ],
   "notes": [

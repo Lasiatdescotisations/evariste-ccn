@@ -551,7 +551,7 @@
         {
           "texte": "KALITEXT000027036235",
           "titre_texte": "Convention collective nationale de l'esthétique-cosmétique et de l'enseignement technique et professionnel lié aux métiers de l'esthétique et de la parfumerie du 24 juin 2011",
-          "article": "KALIARTI000027036254",
+          "article": "KALIARTI000050327246",
           "num": "7.1"
         }
       ],
@@ -632,7 +632,7 @@
         {
           "texte": "KALITEXT000027036235",
           "titre_texte": "Convention collective nationale de l'esthétique-cosmétique et de l'enseignement technique et professionnel lié aux métiers de l'esthétique et de la parfumerie du 24 juin 2011",
-          "article": "KALIARTI000027036257",
+          "article": "KALIARTI000050340242",
           "num": "8"
         }
       ],
@@ -982,7 +982,7 @@
         {
           "texte": "KALITEXT000027036235",
           "titre_texte": "Convention collective nationale de l'esthétique-cosmétique et de l'enseignement technique et professionnel lié aux métiers de l'esthétique et de la parfumerie du 24 juin 2011",
-          "article": "KALIARTI000027036259",
+          "article": "KALIARTI000046440836",
           "num": "10"
         }
       ],
@@ -1505,6 +1505,50 @@
             "taux": 5,
             "type": "autre",
             "versement": "En une fois le mois suivant la fin du tutorat ; au plus 10 % du salaire mensuel conventionnel pour les tutorats de plus de 100 h"
+          }
+        ]
+      }
+    },
+    {
+      "id": "conges",
+      "theme": "conges",
+      "effet": {
+        "debut": "2020-12-01",
+        "debut_estime": true,
+        "condition": "Article dans sa version étendue en vigueur (date de version non relevée)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-23",
+      "source": [
+        {
+          "texte": "KALITEXT000027036235",
+          "titre_texte": "Convention collective nationale de l'esthétique-cosmétique et de l'enseignement technique et professionnel lié aux métiers de l'esthétique et de la parfumerie du 24 juin 2011",
+          "article": "KALIARTI000050327246",
+          "num": "7.1"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "anciennete",
+            "libelle": "5 ans d'ancienneté",
+            "jours": 1,
+            "unite": "ouvrables",
+            "anciennete_min_annees": 5
+          },
+          {
+            "type": "anciennete",
+            "libelle": "10 ans d'ancienneté",
+            "jours": 3,
+            "unite": "ouvrables",
+            "anciennete_min_annees": 10
+          },
+          {
+            "type": "anciennete",
+            "libelle": "15 ans d'ancienneté",
+            "jours": 6,
+            "unite": "ouvrables",
+            "anciennete_min_annees": 15
           }
         ]
       }

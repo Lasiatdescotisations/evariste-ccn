@@ -696,7 +696,8 @@
           "enum": [
             "mensuel",
             "annuel",
-            "horaire"
+            "horaire",
+            "cachet"
           ]
         },
         "base_horaire_mensuelle": {
@@ -732,6 +733,10 @@
               }
             }
           }
+        },
+        "hors_smic": {
+          "type": "string",
+          "description": "Motif pour lequel ce minimum ne se compare pas au SMIC horaire (ex. assistants maternels). Absent = comparaison faite."
         }
       }
     },

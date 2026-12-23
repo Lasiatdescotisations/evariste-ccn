@@ -119,6 +119,22 @@
           ]
         }
       ]
+    },
+    {
+      "id": "am",
+      "libelle": "Assistants maternels du particulier employeur (annexe 5)",
+      "niveaux": [
+        {
+          "id": "am",
+          "libelle": "Assistant maternel, par heure et par enfant accueilli",
+          "categorie": "employe"
+        },
+        {
+          "id": "am-titre",
+          "libelle": "Titulaire du titre assistant maternel – assistant parental (+ 4 %)",
+          "categorie": "employe"
+        }
+      ]
     }
   ],
   "regles": [
@@ -197,8 +213,59 @@
       "notes": [
         "Salaire horaire brut minimum des salariés du particulier employeur (annexe n° 6), pour une durée conventionnelle de 40 heures par semaine.",
         "Majoration pour certification de branche de niveau 3 ou 4 : + 4 % aux niveaux I à IV, + 5 % aux niveaux V et VI (art. 144.1 et avenant).",
-        "Assistants maternels (socle spécifique « assistant maternel ») non modélisés : rémunération par enfant accueilli.",
         "Niveaux I à III au-dessus du SMIC horaire (12,51 €) de peu ; le SMIC s'applique s'il est revalorisé."
+      ],
+      "champ": {
+        "activite": "Salariés du particulier employeur"
+      }
+    },
+    {
+      "id": "minima.am.2026",
+      "theme": "minima",
+      "effet": {
+        "debut": "2026-06-01",
+        "condition": "Premier jour du mois suivant la publication de l'arrêté d'extension (JO du 8 mai 2026) : 1er juin 2026."
+      },
+      "champ": {
+        "grille": "am",
+        "activite": "Assistants maternels"
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-23",
+      "source": [
+        {
+          "texte": "KALITEXT000054254151",
+          "titre_texte": "Avenant n° 10 du 5 février 2026 relatif à la modification de l'annexe 5 « Salaires minima conventionnels applicables aux assistants maternels »",
+          "article": "KALIARTI000054254156",
+          "num": "1er",
+          "extension": "2026-05-08"
+        },
+        {
+          "texte": "KALITEXT000043941642",
+          "titre_texte": "Convention collective nationale de la branche du secteur des particuliers employeurs et de l'emploi à domicile du 15 mars 2021",
+          "article": "KALIARTI000043942283",
+          "num": "107",
+          "extension": "2021-10-16"
+        }
+      ],
+      "parametres": {
+        "unite": "horaire",
+        "valeurs": [
+          {
+            "niveau": "am",
+            "montant": 4.2
+          },
+          {
+            "niveau": "am-titre",
+            "montant": 4.37
+          }
+        ],
+        "assiette": "Salaire horaire brut par enfant ; indemnités d'entretien, de repas et kilométriques exclues.",
+        "hors_smic": "Le SMIC horaire ne s'applique pas : le minimum légal est de 0,281 fois le SMIC horaire par heure et par enfant (art. D. 423-9 du code de l'action sociale et des familles)."
+      },
+      "notes": [
+        "Salaire mensualisé : accueil 52 semaines = heures par semaine × 52 / 12 × taux horaire ; 46 semaines ou moins = heures par semaine × semaines programmées / 12 × taux horaire, congés payés en plus (art. 109).",
+        "Enfant présentant des difficultés particulières : majoration du salaire fixée au contrat (art. 110.3)."
       ]
     },
     {
@@ -264,7 +331,52 @@
       },
       "notes": [
         "Essai prévu par écrit, renouvelable une fois après information écrite du salarié ; étendu sous réserve des articles L1221-25 et L1221-26 (délai de prévenance)."
-      ]
+      ],
+      "champ": {
+        "activite": "Salariés du particulier employeur"
+      }
+    },
+    {
+      "id": "essai.am",
+      "theme": "periode_essai",
+      "effet": {
+        "debut": "2022-01-01",
+        "condition": "Convention du 15 mars 2021 étendue par arrêté du 6 octobre 2021 (JO du 16 octobre 2021), applicable au 1er janvier 2022."
+      },
+      "champ": {
+        "activite": "Assistants maternels"
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-23",
+      "source": [
+        {
+          "texte": "KALITEXT000043941642",
+          "titre_texte": "Convention collective nationale de la branche du secteur des particuliers employeurs et de l'emploi à domicile du 15 mars 2021",
+          "article": "KALIARTI000043942248",
+          "num": "95.1",
+          "extension": "2021-10-16"
+        }
+      ],
+      "parametres": {
+        "conclu_le": "2021-03-15",
+        "lignes": [
+          {
+            "duree": 3,
+            "unite": "mois",
+            "condition": "Accueil 1, 2 ou 3 jours par semaine"
+          },
+          {
+            "duree": 2,
+            "unite": "mois",
+            "condition": "Accueil 4 jours et plus par semaine"
+          },
+          {
+            "duree": 30,
+            "unite": "jours",
+            "condition": "Nouveau contrat pour un autre enfant de la même famille"
+          }
+        ]
+      }
     },
     {
       "id": "preavis",
@@ -334,6 +446,57 @@
       "notes": [
         "Départ et mise à la retraite : même préavis que le licenciement (art. 162.5).",
         "Recherche d'emploi pendant le préavis (40 h et plus par semaine) : 2 heures par jour pendant 6 jours ouvrables (moins de 2 ans) ou 10 jours ouvrables (2 ans et plus), art. 162.4.2."
+      ],
+      "champ": {
+        "activite": "Salariés du particulier employeur"
+      }
+    },
+    {
+      "id": "preavis.am",
+      "theme": "preavis",
+      "effet": {
+        "debut": "2022-01-01",
+        "condition": "Convention du 15 mars 2021 étendue par arrêté du 6 octobre 2021 (JO du 16 octobre 2021), applicable au 1er janvier 2022."
+      },
+      "champ": {
+        "activite": "Assistants maternels"
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-23",
+      "source": [
+        {
+          "texte": "KALITEXT000043941642",
+          "titre_texte": "Convention collective nationale de la branche du secteur des particuliers employeurs et de l'emploi à domicile du 15 mars 2021",
+          "article": "KALIARTI000043942318",
+          "num": "120",
+          "extension": "2021-10-16"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "motif": "tous",
+            "duree": 8,
+            "unite": "jours",
+            "condition": "Enfant accueilli depuis moins de 3 mois"
+          },
+          {
+            "motif": "tous",
+            "anciennete_min_annees": 0.25,
+            "duree": 15,
+            "unite": "jours"
+          },
+          {
+            "motif": "tous",
+            "anciennete_min_annees": 1,
+            "duree": 1,
+            "unite": "mois"
+          }
+        ]
+      },
+      "notes": [
+        "Jours calendaires. Pas de préavis en cas de faute grave ou lourde, ou de retrait ou suspension d'agrément.",
+        "Décès de l'enfant : indemnité égale au préavis due (art. 119.4.2)."
       ]
     },
     {
@@ -412,6 +575,77 @@
       "notes": [
         "Heures supplémentaires : au-delà de 40 h par semaine (durée conventionnelle), payées ou récupérées avec la même majoration.",
         "Repos hebdomadaire travaillé : majoration ou repos rémunéré majoré de 25 %."
+      ],
+      "champ": {
+        "activite": "Salariés du particulier employeur"
+      }
+    },
+    {
+      "id": "majorations.am",
+      "theme": "majorations",
+      "effet": {
+        "debut": "2022-01-01",
+        "condition": "Convention du 15 mars 2021 étendue par arrêté du 6 octobre 2021 (JO du 16 octobre 2021), applicable au 1er janvier 2022."
+      },
+      "champ": {
+        "activite": "Assistants maternels"
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-23",
+      "source": [
+        {
+          "texte": "KALITEXT000043941642",
+          "titre_texte": "Convention collective nationale de la branche du secteur des particuliers employeurs et de l'emploi à domicile du 15 mars 2021",
+          "article": "KALIARTI000043942293",
+          "num": "110.1",
+          "extension": "2021-10-16"
+        },
+        {
+          "texte": "KALITEXT000043941642",
+          "titre_texte": "Convention collective nationale de la branche du secteur des particuliers employeurs et de l'emploi à domicile du 15 mars 2021",
+          "article": "KALIARTI000043942294",
+          "num": "110.2",
+          "extension": "2021-10-16"
+        },
+        {
+          "texte": "KALITEXT000043941642",
+          "titre_texte": "Convention collective nationale de la branche du secteur des particuliers employeurs et de l'emploi à domicile du 15 mars 2021",
+          "article": "KALIARTI000043942117",
+          "num": "47.2",
+          "extension": "2021-10-16"
+        },
+        {
+          "texte": "KALITEXT000043941642",
+          "titre_texte": "Convention collective nationale de la branche du secteur des particuliers employeurs et de l'emploi à domicile du 15 mars 2021",
+          "article": "KALIARTI000043942116",
+          "num": "47.1",
+          "extension": "2021-10-16"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "heures_supplementaires",
+            "libelle": "Heures au-delà de 45 h par semaine (taux fixé au contrat, 10 % au minimum)",
+            "taux": 10,
+            "unite": "pourcent"
+          },
+          {
+            "type": "jour_ferie",
+            "libelle": "Jour férié ordinaire travaillé",
+            "taux": 10,
+            "unite": "pourcent"
+          },
+          {
+            "type": "jour_ferie",
+            "libelle": "1er mai travaillé",
+            "taux": 100,
+            "unite": "pourcent"
+          }
+        ]
+      },
+      "notes": [
+        "Heures complémentaires (jusqu'à 45 h) : majoration seulement si le contrat la prévoit."
       ]
     },
     {
@@ -465,6 +699,73 @@
             "valeur": "1 heure de présence responsable = 2/3 d'heure de travail effectif (domaines adulte et enfant)"
           }
         ]
+      },
+      "champ": {
+        "activite": "Salariés du particulier employeur"
+      }
+    },
+    {
+      "id": "temps.am",
+      "theme": "temps_travail",
+      "effet": {
+        "debut": "2022-01-01",
+        "condition": "Convention du 15 mars 2021 étendue par arrêté du 6 octobre 2021 (JO du 16 octobre 2021), applicable au 1er janvier 2022."
+      },
+      "champ": {
+        "activite": "Assistants maternels"
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-23",
+      "source": [
+        {
+          "texte": "KALITEXT000043941642",
+          "titre_texte": "Convention collective nationale de la branche du secteur des particuliers employeurs et de l'emploi à domicile du 15 mars 2021",
+          "article": "KALIARTI000043942251",
+          "num": "96.1",
+          "extension": "2021-10-16"
+        },
+        {
+          "texte": "KALITEXT000043941642",
+          "titre_texte": "Convention collective nationale de la branche du secteur des particuliers employeurs et de l'emploi à domicile du 15 mars 2021",
+          "article": "KALIARTI000043942252",
+          "num": "96.2",
+          "extension": "2021-10-16"
+        },
+        {
+          "texte": "KALITEXT000043941642",
+          "titre_texte": "Convention collective nationale de la branche du secteur des particuliers employeurs et de l'emploi à domicile du 15 mars 2021",
+          "article": "KALIARTI000043942253",
+          "num": "96.3",
+          "extension": "2021-10-16"
+        },
+        {
+          "texte": "KALITEXT000043941642",
+          "titre_texte": "Convention collective nationale de la branche du secteur des particuliers employeurs et de l'emploi à domicile du 15 mars 2021",
+          "article": "KALIARTI000043942278",
+          "num": "105",
+          "extension": "2021-10-16"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "duree_hebdo",
+            "libelle": "Durée conventionnelle",
+            "heures": 45,
+            "valeur": "45 heures par semaine, 9 heures par jour"
+          },
+          {
+            "type": "duree_max",
+            "libelle": "Durée maximale",
+            "heures": 48,
+            "valeur": "48 h par semaine en moyenne sur 4 mois ; repos quotidien de 11 h"
+          },
+          {
+            "type": "autre",
+            "libelle": "Enfant absent",
+            "valeur": "Salaire dû, sauf certificat médical ou hospitalisation : non rémunéré dans la limite de 5 jours par an, ou de 14 jours calendaires consécutifs"
+          }
+        ]
       }
     },
     {
@@ -510,6 +811,9 @@
             "valeur": "Heures de travail effectif payées au salaire horaire contractuel, 12 h consécutives au plus"
           }
         ]
+      },
+      "champ": {
+        "activite": "Salariés du particulier employeur"
       }
     },
     {
@@ -767,7 +1071,10 @@
       },
       "notes": [
         "Les prestations en nature dont le salarié cesse de bénéficier pendant ses congés ne sont pas déduites."
-      ]
+      ],
+      "champ": {
+        "activite": "Salariés du particulier employeur"
+      }
     },
     {
       "id": "indemnites.3239",
@@ -1063,7 +1370,73 @@
       },
       "notes": [
         "Reprise automatique de l'outil de calcul d'indemnités V4.10 (moteur contrôlé contre le simulateur du Code du travail numérique). Barème en mois de salaire de référence, calculé pour un salarié de 45 ans (et 58 ans si l'âge change le montant)."
-      ]
+      ],
+      "champ": {
+        "activite": "Salariés du particulier employeur"
+      }
+    },
+    {
+      "id": "indemnites.am",
+      "theme": "indemnites",
+      "effet": {
+        "debut": "2022-01-01",
+        "condition": "Convention du 15 mars 2021 étendue par arrêté du 6 octobre 2021 (JO du 16 octobre 2021), applicable au 1er janvier 2022."
+      },
+      "champ": {
+        "activite": "Assistants maternels"
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-23",
+      "source": [
+        {
+          "texte": "KALITEXT000043941642",
+          "titre_texte": "Convention collective nationale de la branche du secteur des particuliers employeurs et de l'emploi à domicile du 15 mars 2021",
+          "article": "KALIARTI000043942321",
+          "num": "121.1",
+          "extension": "2021-10-16"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "motifs": [
+              "licenciement"
+            ],
+            "salaries": "Assistants maternels (retrait de l'enfant)",
+            "anciennete_min_mois": 9,
+            "formule": "1/80 du total des salaires bruts perçus pendant le contrat, hors indemnités d'entretien, de repas et kilométriques",
+            "bareme": [
+              {
+                "anciennete_mois": 9,
+                "mois": 0.1125
+              },
+              {
+                "anciennete_mois": 12,
+                "mois": 0.15
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0.3
+              },
+              {
+                "anciennete_mois": 36,
+                "mois": 0.45
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 0.75
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 1.5
+              }
+            ]
+          }
+        ],
+        "notes": [
+          "Barème en mois de salaire moyen. Indemnité non due en cas de faute grave ou lourde, ou de modification, suspension ou retrait d'agrément."
+        ]
+      }
     },
     {
       "id": "taux.prevoyance.2024",
@@ -1113,6 +1486,64 @@
       },
       "notes": [
         "Total 2,24 % (1,20 % employeur, 1,04 % salarié), collecté par l'URSSAF (CESU, Pajemploi)."
+      ]
+    },
+    {
+      "id": "deplacements.am",
+      "theme": "deplacements",
+      "effet": {
+        "debut": "2022-01-01",
+        "condition": "Convention du 15 mars 2021 étendue par arrêté du 6 octobre 2021 (JO du 16 octobre 2021), applicable au 1er janvier 2022."
+      },
+      "champ": {
+        "activite": "Assistants maternels"
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-23",
+      "source": [
+        {
+          "texte": "KALITEXT000043941642",
+          "titre_texte": "Convention collective nationale de la branche du secteur des particuliers employeurs et de l'emploi à domicile du 15 mars 2021",
+          "article": "KALIARTI000043942300",
+          "num": "114.1",
+          "extension": "2021-10-16"
+        },
+        {
+          "texte": "KALITEXT000043941642",
+          "titre_texte": "Convention collective nationale de la branche du secteur des particuliers employeurs et de l'emploi à domicile du 15 mars 2021",
+          "article": "KALIARTI000043942301",
+          "num": "114.2",
+          "extension": "2022-10-08"
+        },
+        {
+          "texte": "KALITEXT000043941642",
+          "titre_texte": "Convention collective nationale de la branche du secteur des particuliers employeurs et de l'emploi à domicile du 15 mars 2021",
+          "article": "KALIARTI000043942298",
+          "num": "113",
+          "extension": "2021-10-16"
+        },
+        {
+          "texte": "KALITEXT000043941642",
+          "titre_texte": "Convention collective nationale de la branche du secteur des particuliers employeurs et de l'emploi à domicile du 15 mars 2021",
+          "article": "KALIARTI000043942166",
+          "num": "57",
+          "extension": "2021-10-16"
+        }
+      ],
+      "parametres": {
+        "frais": [
+          {
+            "type": "autre",
+            "libelle": "Indemnité d'entretien : minimum par jour d'accueil",
+            "montant": 2.65,
+            "article": "114.1",
+            "condition": "Au moins 90 % du minimum garanti pour 9 h d'accueil : 3,95 € avec un minimum garanti de 4,39 €"
+          }
+        ]
+      },
+      "notes": [
+        "Indemnité de repas : montant fixé au contrat si l'assistant maternel fournit les repas.",
+        "Véhicule personnel : indemnité kilométrique entre le barème de l'administration et le barème fiscal, partagée selon le nombre d'enfants transportés."
       ]
     }
   ],

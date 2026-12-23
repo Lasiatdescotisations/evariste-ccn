@@ -379,6 +379,255 @@
           ]
         }
       ]
+    },
+    {
+      "id": "dem_ouv",
+      "libelle": "Déménagement : ouvriers",
+      "categorie": "ouvrier",
+      "niveaux": [
+        {
+          "id": "dem-1A",
+          "libelle": "1 A DEM",
+          "categorie": "ouvrier"
+        },
+        {
+          "id": "dem-1B",
+          "libelle": "1 B DEM",
+          "categorie": "ouvrier"
+        },
+        {
+          "id": "dem-1C",
+          "libelle": "1 C DEM",
+          "categorie": "ouvrier"
+        },
+        {
+          "id": "dem-1D",
+          "libelle": "1 D DEM",
+          "categorie": "ouvrier"
+        }
+      ]
+    },
+    {
+      "id": "dem_emp",
+      "libelle": "Déménagement : employés",
+      "categorie": "employe",
+      "niveaux": [
+        {
+          "id": "dem-2A",
+          "libelle": "2 A DEM",
+          "categorie": "employe"
+        },
+        {
+          "id": "dem-2B",
+          "libelle": "2 B DEM",
+          "categorie": "employe"
+        },
+        {
+          "id": "dem-2C",
+          "libelle": "2 C DEM",
+          "categorie": "employe"
+        },
+        {
+          "id": "dem-2D",
+          "libelle": "2 D DEM",
+          "categorie": "employe"
+        }
+      ]
+    },
+    {
+      "id": "dem_tam",
+      "libelle": "Déménagement : techniciens et agents de maîtrise",
+      "categorie": "agent_maitrise",
+      "niveaux": [
+        {
+          "id": "dem-3A",
+          "libelle": "3 A DEM",
+          "categorie": "agent_maitrise"
+        },
+        {
+          "id": "dem-3B",
+          "libelle": "3 B DEM",
+          "categorie": "agent_maitrise"
+        },
+        {
+          "id": "dem-3C",
+          "libelle": "3 C DEM",
+          "categorie": "agent_maitrise"
+        },
+        {
+          "id": "dem-3D",
+          "libelle": "3 D DEM",
+          "categorie": "agent_maitrise"
+        }
+      ]
+    },
+    {
+      "id": "dem_cad",
+      "libelle": "Déménagement : ingénieurs et cadres",
+      "categorie": "cadre",
+      "niveaux": [
+        {
+          "id": "dem-4A",
+          "libelle": "4 A DEM",
+          "categorie": "cadre"
+        },
+        {
+          "id": "dem-4B",
+          "libelle": "4 B DEM",
+          "categorie": "cadre"
+        },
+        {
+          "id": "dem-4C",
+          "libelle": "4 C DEM",
+          "categorie": "cadre"
+        }
+      ]
+    },
+    {
+      "id": "log_ouv",
+      "libelle": "Prestations logistiques : ouvriers",
+      "categorie": "ouvrier",
+      "niveaux": [
+        {
+          "id": "log_ouv-110",
+          "libelle": "110 L : opérateur/emballeur, manutentionnaire",
+          "categorie": "ouvrier",
+          "coefficient": 110
+        },
+        {
+          "id": "log_ouv-115",
+          "libelle": "115 L : préparateur de commandes, agent logistique",
+          "categorie": "ouvrier",
+          "coefficient": 115
+        },
+        {
+          "id": "log_ouv-120",
+          "libelle": "120 L : contrôleur/flasheur, agent de maintenance d'entrepôt",
+          "categorie": "ouvrier",
+          "coefficient": 120
+        },
+        {
+          "id": "log_ouv-125",
+          "libelle": "125 L : cariste en prestation logistique",
+          "categorie": "ouvrier",
+          "coefficient": 125
+        },
+        {
+          "id": "log_ouv-138",
+          "libelle": "138 L : opérateur de ligne",
+          "categorie": "ouvrier",
+          "coefficient": 138
+        }
+      ]
+    },
+    {
+      "id": "log_emp",
+      "libelle": "Prestations logistiques : employés",
+      "categorie": "employe",
+      "niveaux": [
+        {
+          "id": "log_emp-110",
+          "libelle": "110 L : assistant inventaire",
+          "categorie": "employe",
+          "coefficient": 110
+        },
+        {
+          "id": "log_emp-120",
+          "libelle": "120 L : employé d'ordonnancement, agent administratif logistique",
+          "categorie": "employe",
+          "coefficient": 120
+        }
+      ]
+    },
+    {
+      "id": "log_tam",
+      "libelle": "Prestations logistiques : techniciens et agents de maîtrise",
+      "categorie": "agent_maitrise",
+      "niveaux": [
+        {
+          "id": "log_tam-150",
+          "libelle": "150 L : technicien de maintenance d'entrepôt",
+          "categorie": "agent_maitrise",
+          "coefficient": 150
+        },
+        {
+          "id": "log_tam-157_5",
+          "libelle": "157,5 L : chef d'équipe, gestionnaire de stocks, superviseur de lignes",
+          "categorie": "agent_maitrise",
+          "coefficient": 157.5
+        },
+        {
+          "id": "log_tam-165",
+          "libelle": "165 L : chef de quai logistique",
+          "categorie": "agent_maitrise",
+          "coefficient": 165
+        },
+        {
+          "id": "log_tam-200",
+          "libelle": "200 L : chef d'exploitation, responsable maintenance, service client ou conditionnement",
+          "categorie": "agent_maitrise",
+          "coefficient": 200
+        }
+      ]
+    },
+    {
+      "id": "log_cad",
+      "libelle": "Prestations logistiques : ingénieurs et cadres",
+      "categorie": "cadre",
+      "niveaux": [
+        {
+          "id": "log_cad-100",
+          "libelle": "100 L : responsable management de la qualité",
+          "categorie": "cadre",
+          "coefficient": 100
+        },
+        {
+          "id": "log_cad-106_5",
+          "libelle": "106,5 L : chef de projet, responsable sécurité",
+          "categorie": "cadre",
+          "coefficient": 106.5
+        },
+        {
+          "id": "log_cad-113",
+          "libelle": "113 L : directeur d'exploitation ou méthode logistique",
+          "categorie": "cadre",
+          "coefficient": 113
+        },
+        {
+          "id": "log_cad-119",
+          "libelle": "119 L : directeur de site ou conditionnement à façon",
+          "categorie": "cadre",
+          "coefficient": 119
+        },
+        {
+          "id": "log_cad-132",
+          "libelle": "132 L : directeur de sites logistiques",
+          "categorie": "cadre",
+          "coefficient": 132
+        }
+      ]
+    },
+    {
+      "id": "san",
+      "libelle": "Transport sanitaire : personnels ambulanciers",
+      "categorie": "ouvrier",
+      "niveaux": [
+        {
+          "id": "san-1",
+          "libelle": "Ambulancier niveau 1",
+          "categorie": "ouvrier"
+        },
+        {
+          "id": "san-2",
+          "libelle": "Ambulancier niveau 2",
+          "categorie": "ouvrier"
+        },
+        {
+          "id": "san-3",
+          "libelle": "Ambulancier niveau 3",
+          "categorie": "ouvrier"
+        }
+      ]
     }
   ],
   "regles": [
@@ -890,6 +1139,486 @@
       }
     },
     {
+      "id": "minima.dem_ouv.2026",
+      "theme": "minima",
+      "effet": {
+        "debut": "2026-06-01",
+        "condition": "Premier jour du mois suivant la publication de l'arrêté d'extension (JO du 16 mai 2026) : 1er juin 2026, toutes les entreprises de déménagement."
+      },
+      "champ": {
+        "grille": "dem_ouv",
+        "activite": "Transport de déménagement"
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-23",
+      "source": [
+        {
+          "texte": "KALITEXT000054253951",
+          "titre_texte": "Avenant n° 24 du 21 janvier 2026 relatif aux rémunérations conventionnelles dans les entreprises de transport de déménagement",
+          "article": "KALIARTI000054253962",
+          "num": "Annexe",
+          "extension": "2026-05-16"
+        },
+        {
+          "texte": "KALITEXT000054253951",
+          "titre_texte": "Avenant n° 24 du 21 janvier 2026 relatif aux rémunérations conventionnelles dans les entreprises de transport de déménagement",
+          "article": "KALIARTI000054253960",
+          "num": "5",
+          "extension": "2026-05-16"
+        }
+      ],
+      "parametres": {
+        "unite": "horaire",
+        "valeurs": [
+          {
+            "niveau": "dem-1A",
+            "montant": 12.03
+          },
+          {
+            "niveau": "dem-1B",
+            "montant": 12.21
+          },
+          {
+            "niveau": "dem-1C",
+            "montant": 12.68
+          },
+          {
+            "niveau": "dem-1D",
+            "montant": 13.59
+          }
+        ]
+      },
+      "notes": [
+        "Taux horaire à l'embauche.",
+        "Taux majorés pour les conducteurs : DC 0 : 12,15 / 12,33 / 12,81 / 13,73 € ; DC 1 : 12,27 / 12,45 / 12,93 / 13,86 € ; DC 2 : 12,39 / 12,58 / 13,06 / 14,00 € (1 A, 1 B, 1 C, 1 D). Ces majorations ne se cumulent pas.",
+        "Heure de dépassement d'amplitude et heure de temps de liaison : 7,65 €."
+      ]
+    },
+    {
+      "id": "minima.dem_emp.2026",
+      "theme": "minima",
+      "effet": {
+        "debut": "2026-06-01",
+        "condition": "Premier jour du mois suivant la publication de l'arrêté d'extension (JO du 16 mai 2026) : 1er juin 2026, toutes les entreprises de déménagement."
+      },
+      "champ": {
+        "grille": "dem_emp",
+        "activite": "Transport de déménagement"
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-23",
+      "source": [
+        {
+          "texte": "KALITEXT000054253951",
+          "titre_texte": "Avenant n° 24 du 21 janvier 2026 relatif aux rémunérations conventionnelles dans les entreprises de transport de déménagement",
+          "article": "KALIARTI000054253962",
+          "num": "Annexe",
+          "extension": "2026-05-16"
+        },
+        {
+          "texte": "KALITEXT000054253951",
+          "titre_texte": "Avenant n° 24 du 21 janvier 2026 relatif aux rémunérations conventionnelles dans les entreprises de transport de déménagement",
+          "article": "KALIARTI000054253960",
+          "num": "5",
+          "extension": "2026-05-16"
+        }
+      ],
+      "parametres": {
+        "unite": "horaire",
+        "valeurs": [
+          {
+            "niveau": "dem-2A",
+            "montant": 12.03
+          },
+          {
+            "niveau": "dem-2B",
+            "montant": 12.11
+          },
+          {
+            "niveau": "dem-2C",
+            "montant": 12.44
+          },
+          {
+            "niveau": "dem-2D",
+            "montant": 12.85
+          }
+        ]
+      },
+      "notes": [
+        "Taux horaire à l'embauche."
+      ]
+    },
+    {
+      "id": "minima.dem_tam.2026",
+      "theme": "minima",
+      "effet": {
+        "debut": "2026-06-01",
+        "condition": "Premier jour du mois suivant la publication de l'arrêté d'extension (JO du 16 mai 2026) : 1er juin 2026, toutes les entreprises de déménagement."
+      },
+      "champ": {
+        "grille": "dem_tam",
+        "activite": "Transport de déménagement"
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-23",
+      "source": [
+        {
+          "texte": "KALITEXT000054253951",
+          "titre_texte": "Avenant n° 24 du 21 janvier 2026 relatif aux rémunérations conventionnelles dans les entreprises de transport de déménagement",
+          "article": "KALIARTI000054253962",
+          "num": "Annexe",
+          "extension": "2026-05-16"
+        },
+        {
+          "texte": "KALITEXT000054253951",
+          "titre_texte": "Avenant n° 24 du 21 janvier 2026 relatif aux rémunérations conventionnelles dans les entreprises de transport de déménagement",
+          "article": "KALIARTI000054253960",
+          "num": "5",
+          "extension": "2026-05-16"
+        }
+      ],
+      "parametres": {
+        "unite": "horaire",
+        "valeurs": [
+          {
+            "niveau": "dem-3A",
+            "montant": 13.44
+          },
+          {
+            "niveau": "dem-3B",
+            "montant": 14.19
+          },
+          {
+            "niveau": "dem-3C",
+            "montant": 16.23
+          },
+          {
+            "niveau": "dem-3D",
+            "montant": 18.29
+          }
+        ]
+      },
+      "notes": [
+        "Taux horaire à l'embauche."
+      ]
+    },
+    {
+      "id": "minima.dem_cad.2026",
+      "theme": "minima",
+      "effet": {
+        "debut": "2026-06-01",
+        "condition": "Premier jour du mois suivant la publication de l'arrêté d'extension (JO du 16 mai 2026) : 1er juin 2026, toutes les entreprises de déménagement."
+      },
+      "champ": {
+        "grille": "dem_cad",
+        "activite": "Transport de déménagement"
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-23",
+      "source": [
+        {
+          "texte": "KALITEXT000054253951",
+          "titre_texte": "Avenant n° 24 du 21 janvier 2026 relatif aux rémunérations conventionnelles dans les entreprises de transport de déménagement",
+          "article": "KALIARTI000054253962",
+          "num": "Annexe",
+          "extension": "2026-05-16"
+        },
+        {
+          "texte": "KALITEXT000054253951",
+          "titre_texte": "Avenant n° 24 du 21 janvier 2026 relatif aux rémunérations conventionnelles dans les entreprises de transport de déménagement",
+          "article": "KALIARTI000054253960",
+          "num": "5",
+          "extension": "2026-05-16"
+        }
+      ],
+      "parametres": {
+        "unite": "annuel",
+        "valeurs": [
+          {
+            "niveau": "dem-4A",
+            "montant": 41578.56
+          },
+          {
+            "niveau": "dem-4B",
+            "montant": 46458.07
+          },
+          {
+            "niveau": "dem-4C",
+            "montant": 56608.91
+          }
+        ],
+        "base_horaire_mensuelle": 169,
+        "assiette": "Rémunération annuelle garantie jusqu'à 5 ans d'ancienneté, pour 169 h par mois."
+      },
+      "notes": [
+        "Garantie annuelle pour 169 heures par mois. Paiement mensuel minimum : 3 118,39 € (4 A), 3 484,36 € (4 B), 4 245,67 € (4 C)."
+      ]
+    },
+    {
+      "id": "minima.log_ouv.2026",
+      "theme": "minima",
+      "effet": {
+        "debut": "2026-07-15",
+        "condition": "Avenant applicable au 1er avril 2026 (adhérents) ; toutes les entreprises de prestations logistiques le 15 juillet 2026, lendemain de la publication de l'arrêté d'extension (JO du 14 juillet 2026)."
+      },
+      "champ": {
+        "grille": "log_ouv",
+        "activite": "Prestations logistiques"
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-23",
+      "source": [
+        {
+          "texte": "KALITEXT000054454039",
+          "titre_texte": "Avenant n° 17 du 12 mars 2026 relatif à la revalorisation des minima conventionnels (prestations logistiques)",
+          "article": "KALIARTI000054454049",
+          "num": "Annexe 1",
+          "extension": "2026-07-14"
+        },
+        {
+          "texte": "KALITEXT000054454039",
+          "titre_texte": "Avenant n° 17 du 12 mars 2026 relatif à la revalorisation des minima conventionnels (prestations logistiques)",
+          "article": "KALIARTI000054454044",
+          "num": "2",
+          "extension": "2026-07-14"
+        }
+      ],
+      "parametres": {
+        "unite": "horaire",
+        "valeurs": [
+          {
+            "niveau": "log_ouv-110",
+            "montant": 12.03
+          },
+          {
+            "niveau": "log_ouv-115",
+            "montant": 12.03
+          },
+          {
+            "niveau": "log_ouv-120",
+            "montant": 12.04
+          },
+          {
+            "niveau": "log_ouv-125",
+            "montant": 12.07
+          },
+          {
+            "niveau": "log_ouv-138",
+            "montant": 12.1
+          }
+        ]
+      },
+      "notes": [
+        "Taux horaire à l'embauche ; après 6 mois : 12,08 € (110 L), 12,17 € (115 L), 12,24 € (120 L), 12,30 € (125 L), 12,38 € (138 L).",
+        "Garantie annuelle de rémunération à l'embauche (151,67 h) : 23 146,10 € (110 L), 23 343,57 € (115 L), 23 442,97 € (120 L), 23 601,52 € (125 L), 23 697,76 € (138 L) ; elle suit les mêmes paliers d'ancienneté.",
+        "Caristes 1er et 2e degré (coefficients 115 et 120) : barème des ouvriers du transport de marchandises."
+      ]
+    },
+    {
+      "id": "minima.log_emp.2026",
+      "theme": "minima",
+      "effet": {
+        "debut": "2026-07-15",
+        "condition": "Avenant applicable au 1er avril 2026 (adhérents) ; toutes les entreprises de prestations logistiques le 15 juillet 2026, lendemain de la publication de l'arrêté d'extension (JO du 14 juillet 2026)."
+      },
+      "champ": {
+        "grille": "log_emp",
+        "activite": "Prestations logistiques"
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-23",
+      "source": [
+        {
+          "texte": "KALITEXT000054454039",
+          "titre_texte": "Avenant n° 17 du 12 mars 2026 relatif à la revalorisation des minima conventionnels (prestations logistiques)",
+          "article": "KALIARTI000054454050",
+          "num": "Annexe 2",
+          "extension": "2026-07-14"
+        },
+        {
+          "texte": "KALITEXT000054454039",
+          "titre_texte": "Avenant n° 17 du 12 mars 2026 relatif à la revalorisation des minima conventionnels (prestations logistiques)",
+          "article": "KALIARTI000054454044",
+          "num": "2",
+          "extension": "2026-07-14"
+        }
+      ],
+      "parametres": {
+        "unite": "horaire",
+        "valeurs": [
+          {
+            "niveau": "log_emp-110",
+            "montant": 12.1
+          },
+          {
+            "niveau": "log_emp-120",
+            "montant": 12.15
+          }
+        ]
+      },
+      "notes": [
+        "Taux horaire à l'embauche ; après 6 mois : 12,30 € (110 L), 12,38 € (120 L).",
+        "Garantie annuelle de rémunération à l'embauche : 23 559,85 € (110 L) ; 23 698,11 € (120 L)."
+      ]
+    },
+    {
+      "id": "minima.log_tam.2026",
+      "theme": "minima",
+      "effet": {
+        "debut": "2026-07-15",
+        "condition": "Avenant applicable au 1er avril 2026 (adhérents) ; toutes les entreprises de prestations logistiques le 15 juillet 2026, lendemain de la publication de l'arrêté d'extension (JO du 14 juillet 2026)."
+      },
+      "champ": {
+        "grille": "log_tam",
+        "activite": "Prestations logistiques"
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-23",
+      "source": [
+        {
+          "texte": "KALITEXT000054454039",
+          "titre_texte": "Avenant n° 17 du 12 mars 2026 relatif à la revalorisation des minima conventionnels (prestations logistiques)",
+          "article": "KALIARTI000054454051",
+          "num": "Annexe 3",
+          "extension": "2026-07-14"
+        },
+        {
+          "texte": "KALITEXT000054454039",
+          "titre_texte": "Avenant n° 17 du 12 mars 2026 relatif à la revalorisation des minima conventionnels (prestations logistiques)",
+          "article": "KALIARTI000054454044",
+          "num": "2",
+          "extension": "2026-07-14"
+        }
+      ],
+      "parametres": {
+        "unite": "horaire",
+        "valeurs": [
+          {
+            "niveau": "log_tam-150",
+            "montant": 13.68
+          },
+          {
+            "niveau": "log_tam-157_5",
+            "montant": 13.78
+          },
+          {
+            "niveau": "log_tam-165",
+            "montant": 14.29
+          },
+          {
+            "niveau": "log_tam-200",
+            "montant": 16.93
+          }
+        ]
+      },
+      "notes": [
+        "Taux horaire à l'embauche.",
+        "Garantie annuelle de rémunération à l'embauche : 26 489,65 € (150 L), 26 655,75 € (157,5 L), 27 679,89 € (165 L), 32 639,46 € (200 L)."
+      ]
+    },
+    {
+      "id": "minima.log_cad.2026",
+      "theme": "minima",
+      "effet": {
+        "debut": "2026-07-15",
+        "condition": "Avenant applicable au 1er avril 2026 (adhérents) ; toutes les entreprises de prestations logistiques le 15 juillet 2026, lendemain de la publication de l'arrêté d'extension (JO du 14 juillet 2026)."
+      },
+      "champ": {
+        "grille": "log_cad",
+        "activite": "Prestations logistiques"
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-23",
+      "source": [
+        {
+          "texte": "KALITEXT000054454039",
+          "titre_texte": "Avenant n° 17 du 12 mars 2026 relatif à la revalorisation des minima conventionnels (prestations logistiques)",
+          "article": "KALIARTI000054454052",
+          "num": "Annexe 4",
+          "extension": "2026-07-14"
+        },
+        {
+          "texte": "KALITEXT000054454039",
+          "titre_texte": "Avenant n° 17 du 12 mars 2026 relatif à la revalorisation des minima conventionnels (prestations logistiques)",
+          "article": "KALIARTI000054454044",
+          "num": "2",
+          "extension": "2026-07-14"
+        }
+      ],
+      "parametres": {
+        "unite": "annuel",
+        "valeurs": [
+          {
+            "niveau": "log_cad-100",
+            "montant": 40952.69
+          },
+          {
+            "niveau": "log_cad-106_5",
+            "montant": 43624.81
+          },
+          {
+            "niveau": "log_cad-113",
+            "montant": 46277.13
+          },
+          {
+            "niveau": "log_cad-119",
+            "montant": 48395.04
+          },
+          {
+            "niveau": "log_cad-132",
+            "montant": 54079.38
+          }
+        ],
+        "assiette": "Rémunération annuelle garantie à l'embauche, pour 151,67 h par mois."
+      },
+      "notes": [
+        "Paiement mensuel minimum à l'embauche : 3 071,45 € (100 L), 3 271,86 € (106,5 L), 3 470,78 € (113 L), 3 629,63 € (119 L), 4 055,95 € (132 L)."
+      ]
+    },
+    {
+      "id": "minima.san.2025",
+      "theme": "minima",
+      "effet": {
+        "debut": "2025-07-30",
+        "condition": "Avenant applicable au 1er juin 2025 (adhérents) ; toutes les entreprises de transport sanitaire le 30 juillet 2025, lendemain de la publication de l'arrêté d'extension (JO du 29 juillet 2025)."
+      },
+      "champ": {
+        "grille": "san",
+        "activite": "Transport sanitaire (personnels ambulanciers)"
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-23",
+      "source": [
+        {
+          "texte": "KALITEXT000052051824",
+          "titre_texte": "Avenant n° 8 du 6 mai 2025 à l'accord du 16 février 2004 relatif aux rémunérations conventionnelles des personnels ambulanciers",
+          "article": "KALIARTI000052051828",
+          "num": "1er",
+          "extension": "2025-07-29"
+        }
+      ],
+      "parametres": {
+        "unite": "horaire",
+        "valeurs": [
+          {
+            "niveau": "san-1",
+            "montant": 11.89
+          },
+          {
+            "niveau": "san-2",
+            "montant": 11.9
+          },
+          {
+            "niveau": "san-3",
+            "montant": 12.79
+          }
+        ]
+      },
+      "notes": [
+        "Taux horaire garanti à l'embauche. Aucun avenant plus récent dans KALI au 23/12/2026."
+      ]
+    },
+    {
       "id": "anciennete.ouv.trm.2023",
       "theme": "anciennete",
       "effet": {
@@ -1231,6 +1960,345 @@
       }
     },
     {
+      "id": "anciennete.dem.ouv.2026",
+      "theme": "anciennete",
+      "effet": {
+        "debut": "2026-06-01",
+        "condition": "Premier jour du mois suivant la publication de l'arrêté d'extension (JO du 16 mai 2026) : 1er juin 2026, toutes les entreprises de déménagement."
+      },
+      "champ": {
+        "categories": [
+          "ouvrier"
+        ],
+        "activite": "Transport de déménagement"
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-23",
+      "source": [
+        {
+          "texte": "KALITEXT000054253951",
+          "titre_texte": "Avenant n° 24 du 21 janvier 2026 relatif aux rémunérations conventionnelles dans les entreprises de transport de déménagement",
+          "article": "KALIARTI000054253962",
+          "num": "Annexe",
+          "extension": "2026-05-16"
+        },
+        {
+          "texte": "KALITEXT000054253951",
+          "titre_texte": "Avenant n° 24 du 21 janvier 2026 relatif aux rémunérations conventionnelles dans les entreprises de transport de déménagement",
+          "article": "KALIARTI000054253960",
+          "num": "5",
+          "extension": "2026-05-16"
+        }
+      ],
+      "parametres": {
+        "base": "minimum_conventionnel",
+        "incluse_dans_minimum": true,
+        "paliers": [
+          {
+            "annees": 2,
+            "taux": 2
+          },
+          {
+            "annees": 5,
+            "taux": 4
+          },
+          {
+            "annees": 10,
+            "taux": 6
+          },
+          {
+            "annees": 15,
+            "taux": 8
+          }
+        ],
+        "formule": "Le minimum à l'embauche est majoré du taux selon l'ancienneté : c'est un minimum garanti, pas une prime séparée."
+      }
+    },
+    {
+      "id": "anciennete.dem.emp_tam.2026",
+      "theme": "anciennete",
+      "effet": {
+        "debut": "2026-06-01",
+        "condition": "Premier jour du mois suivant la publication de l'arrêté d'extension (JO du 16 mai 2026) : 1er juin 2026, toutes les entreprises de déménagement."
+      },
+      "champ": {
+        "categories": [
+          "employe",
+          "agent_maitrise"
+        ],
+        "activite": "Transport de déménagement"
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-23",
+      "source": [
+        {
+          "texte": "KALITEXT000054253951",
+          "titre_texte": "Avenant n° 24 du 21 janvier 2026 relatif aux rémunérations conventionnelles dans les entreprises de transport de déménagement",
+          "article": "KALIARTI000054253962",
+          "num": "Annexe",
+          "extension": "2026-05-16"
+        },
+        {
+          "texte": "KALITEXT000054253951",
+          "titre_texte": "Avenant n° 24 du 21 janvier 2026 relatif aux rémunérations conventionnelles dans les entreprises de transport de déménagement",
+          "article": "KALIARTI000054253960",
+          "num": "5",
+          "extension": "2026-05-16"
+        }
+      ],
+      "parametres": {
+        "base": "minimum_conventionnel",
+        "incluse_dans_minimum": true,
+        "paliers": [
+          {
+            "annees": 3,
+            "taux": 3
+          },
+          {
+            "annees": 6,
+            "taux": 6
+          },
+          {
+            "annees": 9,
+            "taux": 9
+          },
+          {
+            "annees": 12,
+            "taux": 12
+          },
+          {
+            "annees": 15,
+            "taux": 15
+          }
+        ],
+        "formule": "Le minimum à l'embauche est majoré du taux selon l'ancienneté : c'est un minimum garanti, pas une prime séparée."
+      }
+    },
+    {
+      "id": "anciennete.dem.cad.2026",
+      "theme": "anciennete",
+      "effet": {
+        "debut": "2026-06-01",
+        "condition": "Premier jour du mois suivant la publication de l'arrêté d'extension (JO du 16 mai 2026) : 1er juin 2026, toutes les entreprises de déménagement."
+      },
+      "champ": {
+        "categories": [
+          "cadre"
+        ],
+        "activite": "Transport de déménagement"
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-23",
+      "source": [
+        {
+          "texte": "KALITEXT000054253951",
+          "titre_texte": "Avenant n° 24 du 21 janvier 2026 relatif aux rémunérations conventionnelles dans les entreprises de transport de déménagement",
+          "article": "KALIARTI000054253962",
+          "num": "Annexe",
+          "extension": "2026-05-16"
+        },
+        {
+          "texte": "KALITEXT000054253951",
+          "titre_texte": "Avenant n° 24 du 21 janvier 2026 relatif aux rémunérations conventionnelles dans les entreprises de transport de déménagement",
+          "article": "KALIARTI000054253960",
+          "num": "5",
+          "extension": "2026-05-16"
+        }
+      ],
+      "parametres": {
+        "base": "minimum_conventionnel",
+        "incluse_dans_minimum": true,
+        "paliers": [
+          {
+            "annees": 5,
+            "taux": 5
+          },
+          {
+            "annees": 10,
+            "taux": 10
+          },
+          {
+            "annees": 15,
+            "taux": 15
+          }
+        ],
+        "formule": "Le minimum à l'embauche est majoré du taux selon l'ancienneté : c'est un minimum garanti, pas une prime séparée."
+      }
+    },
+    {
+      "id": "anciennete.log.ouv.2026",
+      "theme": "anciennete",
+      "effet": {
+        "debut": "2026-07-15",
+        "condition": "Avenant applicable au 1er avril 2026 (adhérents) ; toutes les entreprises de prestations logistiques le 15 juillet 2026, lendemain de la publication de l'arrêté d'extension (JO du 14 juillet 2026)."
+      },
+      "champ": {
+        "categories": [
+          "ouvrier"
+        ],
+        "activite": "Prestations logistiques"
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-23",
+      "source": [
+        {
+          "texte": "KALITEXT000054454039",
+          "titre_texte": "Avenant n° 17 du 12 mars 2026 relatif à la revalorisation des minima conventionnels (prestations logistiques)",
+          "article": "KALIARTI000054454049",
+          "num": "Annexe 1",
+          "extension": "2026-07-14"
+        },
+        {
+          "texte": "KALITEXT000054454039",
+          "titre_texte": "Avenant n° 17 du 12 mars 2026 relatif à la revalorisation des minima conventionnels (prestations logistiques)",
+          "article": "KALIARTI000054454044",
+          "num": "2",
+          "extension": "2026-07-14"
+        }
+      ],
+      "parametres": {
+        "base": "minimum_conventionnel",
+        "incluse_dans_minimum": true,
+        "paliers": [
+          {
+            "annees": 2,
+            "taux": 2
+          },
+          {
+            "annees": 5,
+            "taux": 4
+          },
+          {
+            "annees": 10,
+            "taux": 6
+          },
+          {
+            "annees": 15,
+            "taux": 8
+          }
+        ],
+        "formule": "Le taux après 6 mois est majoré du pourcentage selon l'ancienneté : c'est un minimum garanti, pas une prime séparée. Après 20 ans : taux après 15 ans + 0,10 € de l'heure (garantie annuelle + 182 €)."
+      }
+    },
+    {
+      "id": "anciennete.log.emp_tam.2026",
+      "theme": "anciennete",
+      "effet": {
+        "debut": "2026-07-15",
+        "condition": "Avenant applicable au 1er avril 2026 (adhérents) ; toutes les entreprises de prestations logistiques le 15 juillet 2026, lendemain de la publication de l'arrêté d'extension (JO du 14 juillet 2026)."
+      },
+      "champ": {
+        "categories": [
+          "employe",
+          "agent_maitrise"
+        ],
+        "activite": "Prestations logistiques"
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-23",
+      "source": [
+        {
+          "texte": "KALITEXT000054454039",
+          "titre_texte": "Avenant n° 17 du 12 mars 2026 relatif à la revalorisation des minima conventionnels (prestations logistiques)",
+          "article": "KALIARTI000054454050",
+          "num": "Annexe 2",
+          "extension": "2026-07-14"
+        },
+        {
+          "texte": "KALITEXT000054454039",
+          "titre_texte": "Avenant n° 17 du 12 mars 2026 relatif à la revalorisation des minima conventionnels (prestations logistiques)",
+          "article": "KALIARTI000054454044",
+          "num": "2",
+          "extension": "2026-07-14"
+        },
+        {
+          "texte": "KALITEXT000054454039",
+          "titre_texte": "Avenant n° 17 du 12 mars 2026 relatif à la revalorisation des minima conventionnels (prestations logistiques)",
+          "article": "KALIARTI000054454051",
+          "num": "Annexe 3",
+          "extension": "2026-07-14"
+        }
+      ],
+      "parametres": {
+        "base": "minimum_conventionnel",
+        "incluse_dans_minimum": true,
+        "paliers": [
+          {
+            "annees": 3,
+            "taux": 3
+          },
+          {
+            "annees": 6,
+            "taux": 6
+          },
+          {
+            "annees": 9,
+            "taux": 9
+          },
+          {
+            "annees": 12,
+            "taux": 12
+          },
+          {
+            "annees": 15,
+            "taux": 15
+          }
+        ],
+        "formule": "Le taux après 6 mois (employés) ou à l'embauche (techniciens et agents de maîtrise) est majoré du pourcentage selon l'ancienneté : c'est un minimum garanti, pas une prime séparée. Après 20 ans : taux après 15 ans + 0,10 € de l'heure (garantie annuelle + 182 €)."
+      }
+    },
+    {
+      "id": "anciennete.log.cad.2026",
+      "theme": "anciennete",
+      "effet": {
+        "debut": "2026-07-15",
+        "condition": "Avenant applicable au 1er avril 2026 (adhérents) ; toutes les entreprises de prestations logistiques le 15 juillet 2026, lendemain de la publication de l'arrêté d'extension (JO du 14 juillet 2026)."
+      },
+      "champ": {
+        "categories": [
+          "cadre"
+        ],
+        "activite": "Prestations logistiques"
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-23",
+      "source": [
+        {
+          "texte": "KALITEXT000054454039",
+          "titre_texte": "Avenant n° 17 du 12 mars 2026 relatif à la revalorisation des minima conventionnels (prestations logistiques)",
+          "article": "KALIARTI000054454052",
+          "num": "Annexe 4",
+          "extension": "2026-07-14"
+        },
+        {
+          "texte": "KALITEXT000054454039",
+          "titre_texte": "Avenant n° 17 du 12 mars 2026 relatif à la revalorisation des minima conventionnels (prestations logistiques)",
+          "article": "KALIARTI000054454044",
+          "num": "2",
+          "extension": "2026-07-14"
+        }
+      ],
+      "parametres": {
+        "base": "minimum_conventionnel",
+        "incluse_dans_minimum": true,
+        "paliers": [
+          {
+            "annees": 5,
+            "taux": 5
+          },
+          {
+            "annees": 10,
+            "taux": 10
+          },
+          {
+            "annees": 15,
+            "taux": 15
+          }
+        ],
+        "formule": "Le minimum à l'embauche est majoré du taux selon l'ancienneté : c'est un minimum garanti, pas une prime séparée. Après 20 ans : montant après 15 ans + 180 € par an."
+      }
+    },
+    {
       "id": "essai.ouvriers",
       "theme": "periode_essai",
       "effet": {
@@ -1249,7 +2317,7 @@
         {
           "texte": "KALITEXT000005678895",
           "titre_texte": "Accord du 16 juin 1961 relatif aux ouvriers (annexe I)",
-          "article": "KALIARTI000005849362",
+          "article": "KALIARTI000005849363",
           "num": "3"
         }
       ],
@@ -1292,19 +2360,19 @@
         {
           "texte": "KALITEXT000005678903",
           "titre_texte": "Accord du 27 février 1951 relatif aux employés (annexe II)",
-          "article": "KALIARTI000005849506",
+          "article": "KALIARTI000005849507",
           "num": "11"
         },
         {
           "texte": "KALITEXT000005678889",
           "titre_texte": "Accord du 30 mars 1951 relatif aux techniciens et agents de maîtrise (annexe III)",
-          "article": "KALIARTI000005849254",
+          "article": "KALIARTI000005849255",
           "num": "11"
         },
         {
           "texte": "KALITEXT000005678909",
           "titre_texte": "Accord du 30 octobre 1951 relatif aux ingénieurs et cadres (annexe IV)",
-          "article": "KALIARTI000005849559",
+          "article": "KALIARTI000005849560",
           "num": "8"
         }
       ],
@@ -1377,7 +2445,7 @@
         {
           "texte": "KALITEXT000005678895",
           "titre_texte": "Accord du 16 juin 1961 relatif aux ouvriers (annexe I)",
-          "article": "KALIARTI000005849372",
+          "article": "KALIARTI000045968978",
           "num": "5"
         }
       ],
@@ -1541,14 +2609,14 @@
         {
           "texte": "KALITEXT000005678895",
           "titre_texte": "Accord du 16 juin 1961 relatif aux ouvriers (annexe I)",
-          "article": "KALIARTI000005849391",
+          "article": "KALIARTI000050425308",
           "num": "10 ter",
           "extension": "2024-10-31"
         },
         {
           "texte": "KALITEXT000005678903",
           "titre_texte": "Accord du 27 février 1951 relatif aux employés (annexe II)",
-          "article": "KALIARTI000005849518",
+          "article": "KALIARTI000050425306",
           "num": "17 bis",
           "extension": "2024-10-31"
         }
@@ -1651,14 +2719,14 @@
         {
           "texte": "KALITEXT000005678895",
           "titre_texte": "Accord du 16 juin 1961 relatif aux ouvriers (annexe I)",
-          "article": "KALIARTI000005849391",
+          "article": "KALIARTI000050425308",
           "num": "10 ter",
           "extension": "2024-10-31"
         },
         {
           "texte": "KALITEXT000005678903",
           "titre_texte": "Accord du 27 février 1951 relatif aux employés (annexe II)",
-          "article": "KALIARTI000005849518",
+          "article": "KALIARTI000050425306",
           "num": "17 bis",
           "extension": "2024-10-31"
         }
@@ -1763,7 +2831,7 @@
         {
           "texte": "KALITEXT000005678889",
           "titre_texte": "Accord du 30 mars 1951 relatif aux techniciens et agents de maîtrise (annexe III)",
-          "article": "KALIARTI000005849272",
+          "article": "KALIARTI000050425304",
           "num": "21 bis",
           "extension": "2024-10-31"
         }
@@ -1866,7 +2934,7 @@
         {
           "texte": "KALITEXT000005678889",
           "titre_texte": "Accord du 30 mars 1951 relatif aux techniciens et agents de maîtrise (annexe III)",
-          "article": "KALIARTI000005849272",
+          "article": "KALIARTI000050425304",
           "num": "21 bis",
           "extension": "2024-10-31"
         }
@@ -1971,7 +3039,7 @@
         {
           "texte": "KALITEXT000005678889",
           "titre_texte": "Accord du 30 mars 1951 relatif aux techniciens et agents de maîtrise (annexe III)",
-          "article": "KALIARTI000005849272",
+          "article": "KALIARTI000050425304",
           "num": "21 bis",
           "extension": "2024-10-31"
         }
@@ -2073,7 +3141,7 @@
         {
           "texte": "KALITEXT000005678909",
           "titre_texte": "Accord du 30 octobre 1951 relatif aux ingénieurs et cadres (annexe IV)",
-          "article": "KALIARTI000005849580",
+          "article": "KALIARTI000050425301",
           "num": "21 bis",
           "extension": "2024-10-31"
         }
@@ -2173,7 +3241,7 @@
         {
           "texte": "KALITEXT000005678909",
           "titre_texte": "Accord du 30 octobre 1951 relatif aux ingénieurs et cadres (annexe IV)",
-          "article": "KALIARTI000005849580",
+          "article": "KALIARTI000050425301",
           "num": "21 bis",
           "extension": "2024-10-31"
         }
@@ -4115,14 +5183,14 @@
         {
           "texte": "KALITEXT000005678895",
           "titre_texte": "Accord du 16 juin 1961 relatif aux ouvriers (annexe I)",
-          "article": "KALIARTI000005849391",
+          "article": "KALIARTI000050425308",
           "num": "10 ter",
           "extension": "2024-10-31"
         },
         {
           "texte": "KALITEXT000005678903",
           "titre_texte": "Accord du 27 février 1951 relatif aux employés (annexe II)",
-          "article": "KALIARTI000005849518",
+          "article": "KALIARTI000050425306",
           "num": "17 bis",
           "extension": "2024-10-31"
         }
@@ -4227,14 +5295,14 @@
         {
           "texte": "KALITEXT000005678895",
           "titre_texte": "Accord du 16 juin 1961 relatif aux ouvriers (annexe I)",
-          "article": "KALIARTI000005849391",
+          "article": "KALIARTI000050425308",
           "num": "10 ter",
           "extension": "2024-10-31"
         },
         {
           "texte": "KALITEXT000005678903",
           "titre_texte": "Accord du 27 février 1951 relatif aux employés (annexe II)",
-          "article": "KALIARTI000005849518",
+          "article": "KALIARTI000050425306",
           "num": "17 bis",
           "extension": "2024-10-31"
         },
@@ -4347,7 +5415,7 @@
         {
           "texte": "KALITEXT000005678889",
           "titre_texte": "Accord du 30 mars 1951 relatif aux techniciens et agents de maîtrise (annexe III)",
-          "article": "KALIARTI000005849272",
+          "article": "KALIARTI000050425304",
           "num": "21 bis",
           "extension": "2024-10-31"
         }
@@ -4451,7 +5519,7 @@
         {
           "texte": "KALITEXT000005678889",
           "titre_texte": "Accord du 30 mars 1951 relatif aux techniciens et agents de maîtrise (annexe III)",
-          "article": "KALIARTI000005849272",
+          "article": "KALIARTI000050425304",
           "num": "21 bis",
           "extension": "2024-10-31"
         }
@@ -4553,7 +5621,7 @@
         {
           "texte": "KALITEXT000005678909",
           "titre_texte": "Accord du 30 octobre 1951 relatif aux ingénieurs et cadres (annexe IV)",
-          "article": "KALIARTI000005849580",
+          "article": "KALIARTI000050425301",
           "num": "21 bis",
           "extension": "2024-10-31"
         }
@@ -5878,7 +6946,7 @@
     }
   ],
   "notes": [
-    "Deux secteurs ont des grilles distinctes : transport de marchandises et activités auxiliaires (TRM, dernière grille étendue : décembre 2023) et transport de voyageurs (TRV, janvier 2026). Déménagement, logistique et ambulances : grilles propres, non modélisées.",
+    "Cinq secteurs ont des grilles distinctes : transport de marchandises et activités auxiliaires (TRM, dernière grille étendue : décembre 2023), transport de voyageurs (TRV, avril 2026), déménagement (juin 2026), prestations logistiques (juillet 2026) et transport sanitaire (juillet 2025).",
     "Toutes les grilles TRM de décembre 2023 sont sous le SMIC actuel au bas de l'échelle : le SMIC s'applique.",
     "Les minima sont donnés à l'embauche ; les majorations d'ancienneté figurent dans le thème Ancienneté.",
     "Quand la convention ne prévoit rien (ancienneté insuffisante pour le maintien de salaire, heures supplémentaires TRM…), le légal s'applique : c'est indiqué dans la note de la règle concernée."

@@ -1754,6 +1754,157 @@
         "Minimums : à prendre dans la quinzaine de l'événement ; 1 ou 2 jours de plus selon les délais de route.",
         "Avenant n° 330 du 14 janvier 2015 non étendu : la CCN 66 s'applique aux adhérents (Nexem) et sur agrément."
       ]
+    },
+    {
+      "id": "conges",
+      "theme": "conges",
+      "effet": {
+        "debut": "1976-09-15",
+        "debut_estime": true,
+        "condition": "Convention non étendue : établissements adhérents de Nexem ou appliquant volontairement la CCN 66."
+      },
+      "champ": {
+        "adherents": [
+          "Nexem (ou établissement appliquant volontairement la CCN 66)"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-23",
+      "source": [
+        {
+          "texte": "KALITEXT000022192697",
+          "titre_texte": "Convention collective nationale du 15 mars 1966 (personnes inadaptées et handicapées)",
+          "article": "KALIARTI000005863134",
+          "num": "22"
+        },
+        {
+          "texte": "KALITEXT000005684686",
+          "titre_texte": "Convention collective nationale du 15 mars 1966 (personnes inadaptées et handicapées), annexe 2",
+          "article": "KALIARTI000005863212",
+          "num": "6"
+        },
+        {
+          "texte": "KALITEXT000005684690",
+          "titre_texte": "Convention collective nationale du 15 mars 1966 (personnes inadaptées et handicapées), annexe 3",
+          "article": "KALIARTI000005863291",
+          "num": "6"
+        },
+        {
+          "texte": "KALITEXT000005684706",
+          "titre_texte": "Convention collective nationale du 15 mars 1966 (personnes inadaptées et handicapées), annexe 4",
+          "article": "KALIARTI000005863374",
+          "num": "6"
+        },
+        {
+          "texte": "KALITEXT000005684715",
+          "titre_texte": "Convention collective nationale du 15 mars 1966 (personnes inadaptées et handicapées), annexe 5",
+          "article": "KALIARTI000005863398",
+          "num": "8"
+        },
+        {
+          "texte": "KALITEXT000005684719",
+          "titre_texte": "Convention collective nationale du 15 mars 1966 (personnes inadaptées et handicapées), annexe 6",
+          "article": "KALIARTI000022837402",
+          "num": "17"
+        },
+        {
+          "texte": "KALITEXT000005684723",
+          "titre_texte": "Convention collective nationale du 15 mars 1966 (personnes inadaptées et handicapées), annexe 7",
+          "article": "KALIARTI000005863431",
+          "num": "4"
+        },
+        {
+          "texte": "KALITEXT000005684745",
+          "titre_texte": "Convention collective nationale du 15 mars 1966 (personnes inadaptées et handicapées), annexe 9",
+          "article": "KALIARTI000005863508",
+          "num": "11"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "anciennete",
+            "libelle": "5 ans d'ancienneté",
+            "jours": 2,
+            "unite": "ouvrables",
+            "anciennete_min_annees": 5
+          },
+          {
+            "type": "anciennete",
+            "libelle": "10 ans d'ancienneté",
+            "jours": 4,
+            "unite": "ouvrables",
+            "anciennete_min_annees": 10
+          },
+          {
+            "type": "anciennete",
+            "libelle": "15 ans d'ancienneté",
+            "jours": 6,
+            "unite": "ouvrables",
+            "anciennete_min_annees": 15
+          },
+          {
+            "type": "autre",
+            "libelle": "Congé annuel pris hors période normale à la demande de l'employeur",
+            "jours": 3,
+            "unite": "ouvrables"
+          },
+          {
+            "type": "autre",
+            "libelle": "Congés trimestriels : Personnel de direction (annexe 2)",
+            "jours": 6,
+            "condition": "Par trimestre ne comprenant pas le congé annuel (3 trimestres), jours consécutifs"
+          },
+          {
+            "type": "autre",
+            "libelle": "Congés trimestriels : Personnel administratif (annexe 2)",
+            "jours": 3,
+            "condition": "Par trimestre ne comprenant pas le congé annuel (3 trimestres), jours consécutifs"
+          },
+          {
+            "type": "autre",
+            "libelle": "Congés trimestriels : Personnel éducatif, pédagogique et social (annexe 3)",
+            "jours": 6,
+            "condition": "Par trimestre ne comprenant pas le congé annuel (3 trimestres), jours consécutifs"
+          },
+          {
+            "type": "autre",
+            "libelle": "Congés trimestriels : Psychologues, chefs de service paramédical, ergothérapeutes, kinésithérapeutes, orthophonistes, orthoptistes, psychomotriciens (annexe 4)",
+            "jours": 6,
+            "condition": "Par trimestre ne comprenant pas le congé annuel (3 trimestres), jours consécutifs"
+          },
+          {
+            "type": "autre",
+            "libelle": "Congés trimestriels : Autre personnel paramédical (annexe 4)",
+            "jours": 3,
+            "condition": "Par trimestre ne comprenant pas le congé annuel (3 trimestres), jours consécutifs"
+          },
+          {
+            "type": "autre",
+            "libelle": "Congés trimestriels : Services généraux (annexe 5)",
+            "jours": 3,
+            "condition": "Par trimestre ne comprenant pas le congé annuel (3 trimestres), jours consécutifs"
+          },
+          {
+            "type": "autre",
+            "libelle": "Congés trimestriels : Cadres (annexe 6), 6 ou 3 jours selon le poste",
+            "jours": 6,
+            "condition": "Par trimestre ne comprenant pas le congé annuel (3 trimestres), jours consécutifs"
+          },
+          {
+            "type": "autre",
+            "libelle": "Centres de formation (annexe 7) : à Noël et à Pâques",
+            "jours": 9,
+            "condition": "9 jours consécutifs à chaque période"
+          }
+        ]
+      },
+      "notes": [
+        "Ancienneté : 2 jours par période de 5 ans, 6 au plus.",
+        "Personnel relevant de l'annexe 10 (établissements pour adultes) : pas de congés trimestriels.",
+        "Annexe 9 (déficients auditifs et visuels) : enseignants alignés sur les instituts nationaux, sans congés supplémentaires ; autres personnels selon leur annexe.",
+        "Droit apprécié selon les périodes de travail effectif de l'article 22."
+      ]
     }
   ],
   "notes": [

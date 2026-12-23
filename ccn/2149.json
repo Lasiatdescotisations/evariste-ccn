@@ -545,11 +545,13 @@
       "champ": {
         "categories": [
           "ouvrier",
+          "employe",
+          "technicien",
           "agent_maitrise"
         ]
       },
-      "statut": "brouillon",
-      "verifie_le": "2026-12-21",
+      "statut": "relu",
+      "verifie_le": "2026-12-23",
       "source": [
         {
           "texte": "KALITEXT000039179294",
@@ -647,8 +649,7 @@
       },
       "notes": [
         "Indemnisation à partir du 4e jour ; dès le 1er jour en cas d'hospitalisation d'au moins 3 jours.",
-        "Durées appréciées sur 12 mois glissants.",
-        "Tableau lu à plat dans KALI (colonnes maladie et AT entrelacées) : lecture à confirmer."
+        "Durées appréciées sur 12 mois glissants."
       ]
     },
     {
@@ -661,11 +662,13 @@
       "champ": {
         "categories": [
           "ouvrier",
+          "employe",
+          "technicien",
           "agent_maitrise"
         ]
       },
-      "statut": "brouillon",
-      "verifie_le": "2026-12-21",
+      "statut": "relu",
+      "verifie_le": "2026-12-23",
       "source": [
         {
           "texte": "KALITEXT000039179294",
@@ -748,8 +751,7 @@
         ]
       },
       "notes": [
-        "Dès le 1er jour.",
-        "Tableau lu à plat dans KALI : lecture à confirmer."
+        "Dès le 1er jour."
       ]
     },
     {
@@ -765,13 +767,20 @@
         ]
       },
       "statut": "relu",
-      "verifie_le": "2026-12-21",
+      "verifie_le": "2026-12-23",
       "source": [
         {
           "texte": "KALITEXT000039179294",
           "titre_texte": "Convention collective nationale des activités du déchet du 16 avril 2019 (avenant n° 62)",
           "article": "KALIARTI000039179352",
           "num": "2.17.2",
+          "extension": "2021-02-11"
+        },
+        {
+          "texte": "KALITEXT000039179294",
+          "titre_texte": "Convention collective nationale des activités du déchet du 16 avril 2019 (avenant n° 62)",
+          "article": "KALIARTI000039179351",
+          "num": "2.17.1",
           "extension": "2021-02-11"
         }
       ],
@@ -782,7 +791,7 @@
         "deduction_ij": "brutes",
         "assiette": "net",
         "plafond_net": true,
-        "base": "Salaire de base et primes mensuelles",
+        "base": "Salaire de base et primes mensuelles (horaire collectif)",
         "paliers": [
           {
             "anciennete_min_annees": 1,
@@ -839,8 +848,8 @@
         ]
       },
       "notes": [
-        "3 mois à 100 % puis 3 mois à 50 %, chaque période augmentée d'1 mois par 5 ans de présence (6 mois au plus) ; mois comptés 30 jours.",
-        "Dès le 1er jour."
+        "Cadres (niveau V et plus), dès le 1er jour : 3 mois à 100 % puis 3 mois à 50 %, chaque période augmentée d'1 mois par 5 années de présence, 6 mois au plus.",
+        "Durées appréciées sur 12 mois glissants."
       ]
     },
     {
@@ -1945,6 +1954,97 @@
           }
         ]
       }
+    },
+    {
+      "id": "conges",
+      "theme": "conges",
+      "effet": {
+        "debut": "2021-02-12",
+        "condition": "Article étendu (JO du 11/02/2021)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-23",
+      "source": [
+        {
+          "texte": "KALITEXT000039179294",
+          "titre_texte": "Convention collective nationale des activités du déchet du 16 avril 2019 (avenant n° 62)",
+          "article": "KALIARTI000039179354",
+          "num": "2.18",
+          "extension": "2021-02-11"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "anciennete",
+            "libelle": "10 ans d'ancienneté",
+            "jours": 1,
+            "unite": "ouvrables",
+            "anciennete_min_annees": 10,
+            "categories": [
+              "ouvrier",
+              "employe",
+              "technicien",
+              "agent_maitrise"
+            ]
+          },
+          {
+            "type": "anciennete",
+            "libelle": "15 ans d'ancienneté",
+            "jours": 2,
+            "unite": "ouvrables",
+            "anciennete_min_annees": 15,
+            "categories": [
+              "ouvrier",
+              "employe",
+              "technicien",
+              "agent_maitrise"
+            ]
+          },
+          {
+            "type": "anciennete",
+            "libelle": "20 ans d'ancienneté",
+            "jours": 3,
+            "unite": "ouvrables",
+            "anciennete_min_annees": 20,
+            "categories": [
+              "ouvrier",
+              "employe",
+              "technicien",
+              "agent_maitrise"
+            ]
+          },
+          {
+            "type": "anciennete",
+            "libelle": "25 ans d'ancienneté",
+            "jours": 4,
+            "unite": "ouvrables",
+            "anciennete_min_annees": 25,
+            "categories": [
+              "ouvrier",
+              "employe",
+              "technicien",
+              "agent_maitrise"
+            ]
+          },
+          {
+            "type": "anciennete",
+            "libelle": "30 ans d'ancienneté",
+            "jours": 6,
+            "unite": "ouvrables",
+            "anciennete_min_annees": 30,
+            "categories": [
+              "ouvrier",
+              "employe",
+              "technicien",
+              "agent_maitrise"
+            ]
+          }
+        ]
+      },
+      "notes": [
+        "Niveaux I à IV."
+      ]
     }
   ],
   "sans_disposition": {}

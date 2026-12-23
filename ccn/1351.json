@@ -361,7 +361,7 @@
       "notes": [
         "Agents de maîtrise et agents d'exploitation partagent les coefficients 150 et 160 avec des montants différents : le code DSN des agents de maîtrise n'est pas déduit du seul coefficient.",
         "Coefficient 120 (1 883,85 €) sous le SMIC au 1er décembre 2026 (1 897,35 €) : le SMIC s'applique.",
-        "Sûreté aérienne et aéroportuaire (annexe VIII) : dispositions particulières non modélisées (panier 6,87 € au 1er janvier 2026).",
+        "Sûreté aérienne et aéroportuaire (annexe VIII) : mêmes minima. Coefficients à l'embauche, puis après l'essai : agent de sûreté 140/150, profileur et opérateur qualifié 150/160, opérateur confirmé 160/175, coordinateur 175/190, chef d'équipe 185/200, superviseur 235/255.",
         "L'accord triennal couvre 2024 à 2026 : aucun accord salaires 2027 dans KALI au 18/12/2026."
       ]
     },
@@ -1084,6 +1084,50 @@
       "notes": [
         "Majorations de nuit et de dimanche calculées sur le minimum conventionnel, non cumulées dans l'assiette l'une de l'autre.",
         "Heures supplémentaires : régime légal."
+      ]
+    },
+    {
+      "id": "majorations.surete",
+      "theme": "majorations",
+      "effet": {
+        "debut": "2004-01-01",
+        "debut_estime": true,
+        "condition": "Annexe VIII, articles 3.04 et 3.05 (étendus) ; date d'effet exacte non relevée."
+      },
+      "champ": {
+        "activite": "Sûreté aérienne et aéroportuaire (annexe VIII)"
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-23",
+      "source": [
+        {
+          "texte": "KALITEXT000005680938",
+          "titre_texte": "Annexe VIII : Dispositions particulières aux emplois de la sûreté aérienne et aéroportuaire",
+          "article": "KALIARTI000005853868",
+          "num": "3.04 et 3.05",
+          "extension": "2020-02-25"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "nuit",
+            "libelle": "Heures entre 21 h et 6 h (sur le taux horaire de base du salarié)",
+            "de_heure": 21,
+            "a_heure": 6,
+            "taux": 25,
+            "unite": "pourcent"
+          },
+          {
+            "type": "dimanche",
+            "libelle": "Heures du dimanche (sur le taux horaire de base du salarié)",
+            "taux": 50,
+            "unite": "pourcent"
+          }
+        ]
+      },
+      "notes": [
+        "Ces deux majorations se cumulent entre elles. Elles remplacent, pour ces salariés, les taux de 10 % du reste de la branche."
       ]
     },
     {
@@ -2324,29 +2368,255 @@
       "theme": "primes",
       "effet": {
         "debut": "2026-06-06",
-        "condition": "Avenant n° 2 du 3 septembre 2025, étendu (JO du 05/06/2026) : applicable à toute la branche depuis le 06/06/2026 ; montant fixé depuis le 1er janvier 2025."
+        "condition": "Avenant n° 2 du 3 septembre 2025, étendu (JO du 5 juin 2026) : applicable à toute la branche depuis le 6 juin 2026 ; montant de 4,48 € fixé au 1er janvier 2026 par l'accord triennal étendu."
       },
       "statut": "relu",
-      "verifie_le": "2026-12-22",
+      "verifie_le": "2026-12-23",
       "source": [
         {
           "texte": "KALITEXT000053576553",
           "titre_texte": "Avenant n° 2 du 3 septembre 2025 à l'accord du 1er avril 2021 relatif à la durée minimale d'une période de travail",
           "article": "KALIARTI000053576562",
           "num": "3"
+        },
+        {
+          "texte": "KALITEXT000049067287",
+          "titre_texte": "Accord collectif triennal du 25 septembre 2023 relatif aux revalorisations salariales pour 2024, 2025 et 2026",
+          "article": "KALIARTI000049067305",
+          "num": "Annexe (grille 2026)",
+          "extension": "2023-12-22"
         }
       ],
       "parametres": {
         "lignes": [
           {
-            "libelle": "Indemnité de panier : 4,36 € au moins par vacation d'au moins 6 h de travail effectif",
-            "montant": 4.36,
+            "libelle": "Indemnité de panier : 4,48 € au moins par vacation d'au moins 6 h de travail effectif, continues ou non",
+            "montant": 4.48,
             "periodicite": "par_jour",
             "type": "panier",
             "versement": "Une seule indemnité pour une vacation de 12 h ; revalorisée comme la grille des salaires ; agents d'exploitation (annexe IV)"
           }
         ]
       }
+    },
+    {
+      "id": "primes.surete",
+      "theme": "primes",
+      "effet": {
+        "debut": "2026-01-01",
+        "condition": "Annexe VIII (étendue) ; panier au montant du 1er janvier 2026 (accord triennal étendu, JO du 22 décembre 2023)."
+      },
+      "champ": {
+        "activite": "Sûreté aérienne et aéroportuaire (annexe VIII)"
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-23",
+      "source": [
+        {
+          "texte": "KALITEXT000005680938",
+          "titre_texte": "Annexe VIII : Dispositions particulières aux emplois de la sûreté aérienne et aéroportuaire",
+          "article": "KALIARTI000005853866",
+          "num": "2.5",
+          "extension": "2022-07-13"
+        },
+        {
+          "texte": "KALITEXT000005680938",
+          "titre_texte": "Annexe VIII : Dispositions particulières aux emplois de la sûreté aérienne et aéroportuaire",
+          "article": "KALIARTI000005853868",
+          "num": "3",
+          "extension": "2020-02-25"
+        },
+        {
+          "texte": "KALITEXT000049067287",
+          "titre_texte": "Accord collectif triennal du 25 septembre 2023 relatif aux revalorisations salariales pour 2024, 2025 et 2026",
+          "article": "KALIARTI000049067305",
+          "num": "Annexe (grille 2026)",
+          "extension": "2023-12-22"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "annuelle",
+            "libelle": "Prime annuelle de sûreté aéroportuaire (PASA) : 1 mois de salaire de base",
+            "assiette": "Dernier salaire brut de base",
+            "periodicite": "annuelle",
+            "anciennete_min_mois": 12,
+            "versement": "En novembre, présence au 31 octobre ; pas de prorata, sauf transfert de marché",
+            "formules": [
+              {
+                "nom": "Prime annuelle",
+                "calcul": "base",
+                "variables": [
+                  {
+                    "id": "base",
+                    "libelle": "Dernier salaire mensuel brut de base",
+                    "unite": "€"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "autre",
+            "libelle": "Prime de performance individuelle (PPI) : jusqu'à 1 mois de salaire de base par an",
+            "assiette": "Part fixe de 500 € par an (montant d'origine, revalorisé comme la grille) + part variable selon critères d'entreprise (50 %) et assiduité (50 %)",
+            "periodicite": "annuelle",
+            "anciennete_min_mois": 6,
+            "versement": "À trimestre échu, aux présents au dernier jour du trimestre"
+          },
+          {
+            "type": "panier",
+            "libelle": "Indemnité de panier : 6,87 € par vacation d'au moins 6 h continues",
+            "montant": 6.87,
+            "periodicite": "par_jour",
+            "versement": "Une seule indemnité pour une vacation de 12 h"
+          },
+          {
+            "type": "habillage",
+            "libelle": "Prime d'habillage : 10 minutes par jour travaillé au minimum du coefficient 140",
+            "assiette": "Minimum conventionnel du coefficient 140 (12,96 € de l'heure en 2026)",
+            "periodicite": "mensuelle",
+            "formules": [
+              {
+                "nom": "Prime mensuelle",
+                "calcul": "minimum / 151.67 * jours / 6",
+                "variables": [
+                  {
+                    "id": "minimum",
+                    "libelle": "Minimum mensuel du coefficient 140",
+                    "unite": "€",
+                    "defaut": 1965.78
+                  },
+                  {
+                    "id": "jours",
+                    "libelle": "Jours travaillés dans le mois",
+                    "unite": "jours",
+                    "defaut": 21
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "autre",
+            "libelle": "Indemnité de nettoyage de la tenue",
+            "montant": 12.2,
+            "periodicite": "mensuelle",
+            "versement": "11 mois par an, sur justificatif"
+          }
+        ]
+      },
+      "notes": [
+        "Retenues sur la part variable de la PPI : un tiers de la moitié « assiduité » par mois comptant deux retards, ou un retard de plus de 20 minutes ; suppression pour le trimestre en cas d'absence injustifiée."
+      ]
+    },
+    {
+      "id": "deplacements.surete",
+      "theme": "deplacements",
+      "effet": {
+        "debut": "2004-01-01",
+        "debut_estime": true,
+        "condition": "Annexe VIII, article 3.01 (étendu) ; date d'effet exacte non relevée."
+      },
+      "champ": {
+        "activite": "Sûreté aérienne et aéroportuaire (annexe VIII)"
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-23",
+      "source": [
+        {
+          "texte": "KALITEXT000005680938",
+          "titre_texte": "Annexe VIII : Dispositions particulières aux emplois de la sûreté aérienne et aéroportuaire",
+          "article": "KALIARTI000005853868",
+          "num": "3.01",
+          "extension": "2020-02-25"
+        }
+      ],
+      "parametres": {
+        "frais": [
+          {
+            "type": "autre",
+            "libelle": "Trajet domicile-travail avec véhicule personnel, 0 à 15 km (aller simple), par aller-retour",
+            "montant": 1.5,
+            "article": "3.01"
+          },
+          {
+            "type": "autre",
+            "libelle": "16 à 30 km",
+            "montant": 2.0,
+            "article": "3.01"
+          },
+          {
+            "type": "autre",
+            "libelle": "31 à 50 km",
+            "montant": 2.3,
+            "article": "3.01"
+          },
+          {
+            "type": "autre",
+            "libelle": "Plus de 50 km",
+            "montant": 2.6,
+            "article": "3.01"
+          }
+        ]
+      },
+      "notes": [
+        "Montants du texte d'origine : ils suivent chaque année l'évolution du barème kilométrique d'un véhicule de 6 CV. Les montants à jour ne sont pas publiés dans KALI.",
+        "Exclut le remboursement d'un titre de transport en commun."
+      ]
+    },
+    {
+      "id": "temps.periode_minimale",
+      "theme": "temps_travail",
+      "effet": {
+        "debut": "2026-06-06",
+        "condition": "Avenant n° 2 du 3 septembre 2025 (article 7.12 de la convention), étendu (JO du 5 juin 2026)."
+      },
+      "champ": {
+        "categories": [
+          "employe",
+          "technicien",
+          "agent_maitrise"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-23",
+      "source": [
+        {
+          "texte": "KALITEXT000053576553",
+          "titre_texte": "Avenant n° 2 du 3 septembre 2025 à l'accord du 1er avril 2021 relatif à la durée minimale d'une période de travail",
+          "article": "KALIARTI000053576558",
+          "num": "2",
+          "extension": "2026-06-05"
+        },
+        {
+          "texte": "KALITEXT000053576553",
+          "titre_texte": "Avenant n° 2 du 3 septembre 2025 à l'accord du 1er avril 2021 relatif à la durée minimale d'une période de travail",
+          "article": "KALIARTI000053576557",
+          "num": "1er",
+          "extension": "2026-06-05"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "autre",
+            "libelle": "Période de travail : 6 heures payées au minimum",
+            "heures": 6,
+            "valeur": "Deux périodes séparées par une coupure de 2 h au plus comptent pour une seule"
+          },
+          {
+            "type": "coupure",
+            "libelle": "Coupure de plus de 2 heures",
+            "valeur": "Toute l'amplitude est payée, du début de la première prise de poste à la fin de la dernière, avec un minimum de 6 heures"
+          }
+        ]
+      },
+      "notes": [
+        "Exceptions : interventions d'astreinte, visites médicales, réunions collectives, formation, temps partiel thérapeutique.",
+        "Cadres et personnel administratif : seulement s'ils sont affectés à la protection sur site. Sûreté aérienne (annexe VIII) : exclue."
+      ]
     }
   ],
   "sans_disposition": {}

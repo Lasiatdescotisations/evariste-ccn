@@ -617,14 +617,14 @@
         {
           "texte": "KALITEXT000005675211",
           "titre_texte": "Convention collective nationale du commerce de détail de l'habillement et des articles textiles du 25 novembre 1987",
-          "article": "KALIARTI000005840259",
+          "article": "KALIARTI000022017239",
           "num": "13",
           "extension": "2010-04-27"
         },
         {
           "texte": "KALITEXT000005675211",
           "titre_texte": "Convention collective nationale du commerce de détail de l'habillement et des articles textiles du 25 novembre 1987",
-          "article": "KALIARTI000005840295",
+          "article": "KALIARTI000022017236",
           "num": "3 (encadrement)",
           "extension": "2010-04-27"
         }
@@ -750,7 +750,7 @@
         {
           "texte": "KALITEXT000005675211",
           "titre_texte": "Convention collective nationale du commerce de détail de l'habillement et des articles textiles du 25 novembre 1987",
-          "article": "KALIARTI000005840276",
+          "article": "KALIARTI000020615513",
           "num": "27",
           "extension": "2009-10-17"
         }
@@ -894,7 +894,7 @@
         {
           "texte": "KALITEXT000005675211",
           "titre_texte": "Convention collective nationale du commerce de détail de l'habillement et des articles textiles du 25 novembre 1987",
-          "article": "KALIARTI000005840277",
+          "article": "KALIARTI000020615515",
           "num": "28",
           "extension": "2009-10-17"
         }
@@ -2091,6 +2091,55 @@
         "Hors période de congés payés ; +1 jour pour un décès à plus de 300 km (aller).",
         "Les minimums légaux plus favorables s'appliquent (art. L3142-4), notamment 12 jours pour le décès d'un enfant."
       ]
+    },
+    {
+      "id": "conges",
+      "theme": "conges",
+      "effet": {
+        "debut": "1987-11-25",
+        "debut_estime": true,
+        "condition": "Article dans sa version étendue en vigueur (date de version non relevée)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-23",
+      "source": [
+        {
+          "texte": "KALITEXT000005675211",
+          "titre_texte": "Convention collective nationale du commerce de détail de l'habillement et des articles textiles du 25 novembre 1987",
+          "article": "KALIARTI000005840270",
+          "num": "22"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "anciennete",
+            "libelle": "20 ans d'ancienneté",
+            "jours": 1,
+            "unite": "ouvrables",
+            "anciennete_min_annees": 20
+          },
+          {
+            "type": "anciennete",
+            "libelle": "25 ans d'ancienneté",
+            "jours": 2,
+            "unite": "ouvrables",
+            "anciennete_min_annees": 25
+          },
+          {
+            "type": "anciennete",
+            "libelle": "30 ans d'ancienneté",
+            "jours": 3,
+            "unite": "ouvrables",
+            "anciennete_min_annees": 30
+          },
+          {
+            "type": "autre",
+            "libelle": "Rappel du salarié pendant ses congés",
+            "jours": 2
+          }
+        ]
+      }
     }
   ],
   "sans_disposition": {

@@ -1143,6 +1143,70 @@
       "notes": [
         "Les minimums légaux plus favorables s'appliquent (art. L3142-4), notamment pour le décès d'un enfant et l'annonce d'un handicap."
       ]
+    },
+    {
+      "id": "conges",
+      "theme": "conges",
+      "effet": {
+        "debut": "2023-02-18",
+        "condition": "Article étendu (JO du 17/02/2023)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-23",
+      "source": [
+        {
+          "texte": "KALITEXT000026803629",
+          "titre_texte": "Convention collective nationale des commerces de détail non alimentaires du 9 mai 2012",
+          "article": "KALIARTI000047185411",
+          "num": "1er (chapitre VII)",
+          "extension": "2023-02-17"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "anciennete",
+            "libelle": "10 ans d'ancienneté",
+            "jours": 1,
+            "unite": "ouvres",
+            "anciennete_min_annees": 10
+          },
+          {
+            "type": "anciennete",
+            "libelle": "15 ans d'ancienneté",
+            "jours": 2,
+            "unite": "ouvres",
+            "anciennete_min_annees": 15
+          },
+          {
+            "type": "anciennete",
+            "libelle": "20 ans d'ancienneté",
+            "jours": 3,
+            "unite": "ouvres",
+            "anciennete_min_annees": 20
+          },
+          {
+            "type": "anciennete",
+            "libelle": "25 ans d'ancienneté",
+            "jours": 4,
+            "unite": "ouvres",
+            "anciennete_min_annees": 25
+          },
+          {
+            "type": "anciennete",
+            "libelle": "30 ans d'ancienneté",
+            "jours": 5,
+            "unite": "ouvres",
+            "anciennete_min_annees": 30
+          },
+          {
+            "type": "enfants",
+            "libelle": "Par enfant à charge",
+            "jours": 2,
+            "unite": "ouvrables"
+          }
+        ]
+      }
     }
   ],
   "sans_disposition": {

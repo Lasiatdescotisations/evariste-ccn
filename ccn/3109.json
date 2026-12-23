@@ -545,8 +545,8 @@
         "debut": "2013-06-01",
         "condition": "Convention étendue par arrêté du 24 mai 2013 (JO du 31 mai 2013)."
       },
-      "statut": "brouillon",
-      "verifie_le": "2026-12-21",
+      "statut": "relu",
+      "verifie_le": "2026-12-23",
       "source": [
         {
           "texte": "KALITEXT000027035745",
@@ -721,9 +721,7 @@
           }
         ]
       },
-      "notes": [
-        "Tableau de l'article 4.9.4 lu à plat dans KALI : répartition des durées ouvriers et employés à confirmer."
-      ]
+      "notes": []
     },
     {
       "id": "maladie",
@@ -737,8 +735,8 @@
           "ouvrier"
         ]
       },
-      "statut": "brouillon",
-      "verifie_le": "2026-12-21",
+      "statut": "relu",
+      "verifie_le": "2026-12-23",
       "source": [
         {
           "texte": "KALITEXT000027035745",
@@ -746,6 +744,12 @@
           "article": "KALIARTI000046546482",
           "num": "9.2",
           "extension": "2015-06-13"
+        },
+        {
+          "texte": "KALITEXT000027035745",
+          "titre_texte": "Convention collective nationale des 5 branches industries alimentaires diverses du 21 mars 2012",
+          "article": "KALIARTI000029576448",
+          "num": "9.1"
         }
       ],
       "parametres": {
@@ -768,13 +772,86 @@
                 "taux": 75
               }
             ]
+          },
+          {
+            "anciennete_min_annees": 13,
+            "periodes": [
+              {
+                "jours": 50,
+                "taux": 90
+              },
+              {
+                "jours": 130,
+                "taux": 75
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 18,
+            "periodes": [
+              {
+                "jours": 60,
+                "taux": 90
+              },
+              {
+                "jours": 120,
+                "taux": 75
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 23,
+            "periodes": [
+              {
+                "jours": 70,
+                "taux": 90
+              },
+              {
+                "jours": 110,
+                "taux": 75
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 28,
+            "periodes": [
+              {
+                "jours": 80,
+                "taux": 90
+              },
+              {
+                "jours": 100,
+                "taux": 75
+              },
+              {
+                "jours": 10,
+                "taux": 66.67
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 33,
+            "periodes": [
+              {
+                "jours": 90,
+                "taux": 90
+              },
+              {
+                "jours": 90,
+                "taux": 75
+              },
+              {
+                "jours": 30,
+                "taux": 66.67
+              }
+            ]
           }
         ]
       },
       "notes": [
-        "Ouvriers et employés (article 9.2, intitulé de section supposé). Hospitalisation : dès 6 mois d'ancienneté, sans carence, 45 jours à 90 % puis 135 jours à 75 %.",
-        "Le tableau de l'article 9.1 (dispositions communes) prolonge les durées avec l'ancienneté (50 + 130 jours à 13 ans… 90 + 90 jours à 33 ans) : non modélisé.",
-        "Total des jours indemnisés limité par année civile."
+        "Article 9.2 (ouvriers et employés). Hospitalisation : dès 6 mois d'ancienneté, sans carence, 45 jours à 90 % puis 135 jours à 75 %.",
+        "Total des jours indemnisés limité par année civile.",
+        "Le tableau des dispositions communes (art. 9.1) prévoit davantage avec l'ancienneté, sans hospitalisation : 50 jours à 90 % puis 130 à 75 % à partir de 13 ans ; 60 + 120 à 18 ans ; 70 + 110 à 23 ans ; 80 + 100 à 28 ans (+ 10 jours aux 2/3) ; 90 + 90 à 33 ans (+ 30 jours aux 2/3). Paliers repris ici."
       ]
     },
     {
@@ -789,8 +866,8 @@
           "ouvrier"
         ]
       },
-      "statut": "brouillon",
-      "verifie_le": "2026-12-21",
+      "statut": "relu",
+      "verifie_le": "2026-12-23",
       "source": [
         {
           "texte": "KALITEXT000027035745",
@@ -835,8 +912,8 @@
           "agent_maitrise"
         ]
       },
-      "statut": "brouillon",
-      "verifie_le": "2026-12-21",
+      "statut": "relu",
+      "verifie_le": "2026-12-23",
       "source": [
         {
           "texte": "KALITEXT000027035745",
@@ -896,7 +973,7 @@
         ]
       },
       "notes": [
-        "Article 9.3 attribué aux techniciens et agents de maîtrise (intitulé de section non lu).",
+        "Article 9.3 (techniciens et agents de maîtrise).",
         "Hospitalisation : 135 jours à 75 % après 1 an, 120 jours après 5 ans."
       ]
     },
@@ -912,8 +989,8 @@
           "cadre"
         ]
       },
-      "statut": "brouillon",
-      "verifie_le": "2026-12-21",
+      "statut": "relu",
+      "verifie_le": "2026-12-23",
       "source": [
         {
           "texte": "KALITEXT000027035745",
@@ -1025,7 +1102,7 @@
         ]
       },
       "notes": [
-        "Article 9.4 attribué aux cadres (intitulé de section non lu).",
+        "Article 9.4 (cadres).",
         "Total limité par année civile."
       ]
     },

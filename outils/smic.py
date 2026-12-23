@@ -45,6 +45,8 @@ def comparer(regle, date=None):
     Retourne [{debut, fin, smic_horaire, smic_equivalent, niveaux: [{niveau, montant, ecart}]}],
     une entrée par période SMIC où au moins un niveau est en dessous."""
     out = []
+    if regle["parametres"].get("hors_smic"):
+        return out
     for d0, d1, p in periodes_smic(regle):
         if date and not (d0 <= date <= d1):
             continue
