@@ -20,6 +20,16 @@ Vous ne voulez pas modifier vous-même ? Utilisez **« Signaler une erreur »** 
 
 Thème `anciennete_absences` : pour chaque absence, `prise_en_compte` vaut `totale`, `moitie`, `limitee` ou `aucune`. Une limite se décrit avec `mode` (`excedent` : seul l'excédent au-delà de `limite_jours` est déduit ; `plafond_cumule` ; `seuil` : comptée si l'absence continue ne dépasse pas la limite). Les absences non citées suivent le Code du travail (`reference/code-travail.json`, clé `anciennete_absences`).
 
+## Calculateurs
+
+`outils/calculs.js` contient les quatre calculateurs de la page (préavis, maintien de salaire en maladie, prime d'ancienneté, indemnités de rupture). Ce sont des fonctions pures : elles reçoivent une convention, la situation du salarié et les valeurs légales, et rendent le résultat avec le détail du calcul. Rien n'est enregistré ni envoyé. Chaque résultat compare la convention au Code du travail et retient le plus favorable au salarié.
+
+- **`courbes`** (lignes d'indemnités) : montant en mois de salaire pour chaque ancienneté, en segments « mois:valeur:pente ». Le validateur vérifie que la courbe redonne le `bareme` affiché. Sans courbe, la page affiche la formule du texte et le minimum légal.
+- **`calcul`** (règles d'ancienneté) : formule propre à la convention. Sans ce champ : minimum du niveau × taux, salaire × taux ou montant du palier, au prorata du temps de travail.
+- **Préavis** : la ligne la plus précise l'emporte (niveau, puis catégorie, puis tous), et à précision égale l'ancienneté minimale la plus élevée. Si le texte ne permet pas de trancher, la page demande la situation.
+
+Après toute modification d'une convention ou d'un calculateur : `node outils/test_calculs.js` (cas recalculés à la main, puis toutes les conventions et tous les niveaux).
+
 ## Échéances et alertes
 
 L'onglet « Échéances et alertes » suit les conventions favorites (enregistrées dans le navigateur).
@@ -36,4 +46,5 @@ L'onglet « Nouveautés » affiche `reference/notes.json` : une entrée par jour
 ```sh
 pip install jsonschema
 python3 outils/valider.py
+node outils/test_calculs.js
 ```

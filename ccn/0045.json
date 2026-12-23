@@ -647,7 +647,30 @@
         ],
         "incluse_dans_minimum": false,
         "annees_min": 3,
-        "formule": "3 % après 3 ans, 6 % après 6 ans, 9 % après 9 ans, 12 % après 12 ans, 15 % après 15 ans, calculés sur le salaire minimum hiérarchique (coefficient × valeur du point, sans le TEG), selon l'horaire de travail hors heures supplémentaires. Ligne distincte du bulletin."
+        "formule": "3 % après 3 ans, 6 % après 6 ans, 9 % après 9 ans, 12 % après 12 ans, 15 % après 15 ans, calculés sur le salaire minimum hiérarchique (coefficient × valeur du point, sans le TEG), selon l'horaire de travail hors heures supplémentaires. Ligne distincte du bulletin.",
+        "calcul": {
+          "formule": "coefficient * point * taux",
+          "variables": [
+            {
+              "id": "coefficient",
+              "libelle": "Coefficient",
+              "unite": "nombre",
+              "ref": "coefficient"
+            },
+            {
+              "id": "point",
+              "libelle": "Valeur du point",
+              "unite": "€",
+              "defaut": 7.45
+            },
+            {
+              "id": "taux",
+              "libelle": "Taux selon l'ancienneté",
+              "unite": "%",
+              "ref": "taux"
+            }
+          ]
+        }
       },
       "notes": [
         "Ingénieurs et cadres : pas de prime d'ancienneté."
@@ -1662,6 +1685,11 @@
                 "mois": 12.3,
                 "legal": 12.5
               }
+            ],
+            "courbes": [
+              {
+                "segments": "0:0 8:0.16666667:0.02083333 12:0.5 37:0.58333333:0.08333333 49:1.525:0.025"
+              }
             ]
           },
           {
@@ -1722,6 +1750,11 @@
                 "anciennete_mois": 480,
                 "mois": 12.3,
                 "legal": 25.0
+              }
+            ],
+            "courbes": [
+              {
+                "segments": "0:0 8:0.16666667:0.02083333 12:0.5 37:0.58333333:0.08333333 49:1.525:0.025"
               }
             ]
           },
@@ -1784,6 +1817,11 @@
                 "mois": 12.3,
                 "legal": 12.5
               }
+            ],
+            "courbes": [
+              {
+                "segments": "0:0 8:0.16666667:0.02083333 12:0.5 37:0.58333333:0.08333333 49:1.525:0.025"
+              }
             ]
           },
           {
@@ -1844,6 +1882,11 @@
                 "anciennete_mois": 480,
                 "mois": 12.3,
                 "legal": 2
+              }
+            ],
+            "courbes": [
+              {
+                "segments": "0:0 12:0.5 37:0.58333333:0.08333333 49:1.525:0.025"
               }
             ]
           },
@@ -1908,6 +1951,11 @@
                 "mois": 12,
                 "legal": 12.5
               }
+            ],
+            "courbes": [
+              {
+                "segments": "0:0 8:0.16666667:0.02083333 36:0.9:0.025"
+              }
             ]
           },
           {
@@ -1968,6 +2016,11 @@
                 "anciennete_mois": 480,
                 "mois": 12,
                 "legal": 25.0
+              }
+            ],
+            "courbes": [
+              {
+                "segments": "0:0 8:0.16666667:0.02083333 36:0.9:0.025"
               }
             ]
           },
@@ -2031,6 +2084,11 @@
                 "mois": 12.5,
                 "legal": 12.5
               }
+            ],
+            "courbes": [
+              {
+                "segments": "0:0 8:0.16666667:0.02083333 121:2.52777778:0.02777778"
+              }
             ]
           },
           {
@@ -2091,6 +2149,11 @@
                 "anciennete_mois": 480,
                 "mois": 12,
                 "legal": 2
+              }
+            ],
+            "courbes": [
+              {
+                "segments": "0:0 36:0.9:0.025"
               }
             ]
           },

@@ -151,7 +151,25 @@
           }
         ],
         "incluse_dans_minimum": true,
-        "formule": "Prime horaire par heure de travail effectif (ou assimilée) : 0,05 € après 2 ans, 0,15 € après 5 ans, 0,25 € après 10 ans."
+        "formule": "Prime horaire par heure de travail effectif (ou assimilée) : 0,05 € après 2 ans, 0,15 € après 5 ans, 0,25 € après 10 ans.",
+        "calcul": {
+          "formule": "montant * heures",
+          "variables": [
+            {
+              "id": "montant",
+              "libelle": "Prime par heure selon l'ancienneté",
+              "unite": "€",
+              "ref": "palier"
+            },
+            {
+              "id": "heures",
+              "libelle": "Heures de travail effectif du mois",
+              "unite": "h",
+              "defaut": 151.67
+            }
+          ],
+          "prorata": false
+        }
       },
       "notes": [
         "Montants en euros par heure ; ligne spécifique sur le bulletin."
@@ -421,6 +439,11 @@
                 "mois": 12,
                 "legal": 12.5
               }
+            ],
+            "courbes": [
+              {
+                "segments": "0:0 12:0.2:0.01666667 121:2.02777778:0.02777778"
+              }
             ]
           },
           {
@@ -480,6 +503,11 @@
                 "anciennete_mois": 480,
                 "mois": 12,
                 "legal": 25.0
+              }
+            ],
+            "courbes": [
+              {
+                "segments": "0:0 12:0.2:0.01666667 121:2.02777778:0.02777778"
               }
             ]
           },
@@ -542,6 +570,11 @@
                 "mois": 12.5,
                 "legal": 12.5
               }
+            ],
+            "courbes": [
+              {
+                "segments": "0:0 8:0.16666667:0.02083333 121:2.52777778:0.02777778"
+              }
             ]
           },
           {
@@ -601,6 +634,11 @@
                 "anciennete_mois": 480,
                 "mois": 2,
                 "legal": 2
+              }
+            ],
+            "courbes": [
+              {
+                "segments": "0:0 120:0.5 180:1 240:1.5 360:2"
               }
             ]
           }

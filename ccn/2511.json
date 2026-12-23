@@ -759,7 +759,25 @@
         ],
         "annees_min": 2,
         "annees_max": 30,
-        "formule": "1 % du salaire minimum conventionnel (SMC) du GROUPE 3, quel que soit le groupe du salarié, après 24 mois de travail effectif, puis +1 % par nouvelle période de 24 mois, jusqu'à 15 %. Versée chaque mois au prorata du temps de travail effectif, sur une ligne séparée du bulletin."
+        "formule": "1 % du salaire minimum conventionnel (SMC) du GROUPE 3, quel que soit le groupe du salarié, après 24 mois de travail effectif, puis +1 % par nouvelle période de 24 mois, jusqu'à 15 %. Versée chaque mois au prorata du temps de travail effectif, sur une ligne séparée du bulletin.",
+        "calcul": {
+          "formule": "minimum * taux",
+          "variables": [
+            {
+              "id": "minimum",
+              "libelle": "Minimum mensuel du groupe 3",
+              "unite": "€",
+              "ref": "minimum:3"
+            },
+            {
+              "id": "taux",
+              "libelle": "Taux selon l'ancienneté",
+              "unite": "%",
+              "ref": "taux"
+            }
+          ],
+          "note": "Ancienneté comptée en périodes de 24 mois de travail effectif. Groupe 1 : voir aussi la prime exceptionnelle de 5 % au bout de 3 ans."
+        }
       },
       "notes": [
         "Les années des paliers sont des périodes de 24 mois de travail effectif, pas d'ancienneté calendaire.",
@@ -944,6 +962,11 @@
                 "mois": 12.5,
                 "legal": 12.5
               }
+            ],
+            "courbes": [
+              {
+                "segments": "0:0 8:0.16666667:0.02083333 121:2.52777778:0.02777778"
+              }
             ]
           },
           {
@@ -1003,6 +1026,11 @@
                 "anciennete_mois": 480,
                 "mois": 12.5,
                 "legal": 25.0
+              }
+            ],
+            "courbes": [
+              {
+                "segments": "0:0 8:0.16666667:0.02083333 121:2.52777778:0.02777778"
               }
             ]
           },
@@ -1064,6 +1092,11 @@
                 "mois": 12.5,
                 "legal": 12.5
               }
+            ],
+            "courbes": [
+              {
+                "segments": "0:0 8:0.16666667:0.02083333 121:2.52777778:0.02777778"
+              }
             ]
           },
           {
@@ -1123,6 +1156,11 @@
                 "anciennete_mois": 480,
                 "mois": 5,
                 "legal": 2
+              }
+            ],
+            "courbes": [
+              {
+                "segments": "0:0 120:1.5 180:2 240:4 360:5"
               }
             ]
           }

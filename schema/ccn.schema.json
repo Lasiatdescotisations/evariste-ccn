@@ -814,6 +814,83 @@
         "parametre_externe": {
           "type": "string",
           "description": "Paramètre fixé hors de la convention nationale (ex. valeur du point territoriale)."
+        },
+        "calcul": {
+          "type": "object",
+          "additionalProperties": false,
+          "description": "Mode de calcul pour le calculateur, quand la règle générale (minimum du niveau × taux, salaire × taux ou montant du palier, au prorata du temps de travail) ne suffit pas.",
+          "properties": {
+            "nature": {
+              "enum": [
+                "prime",
+                "minimum_garanti"
+              ]
+            },
+            "periode": {
+              "enum": [
+                "mensuel",
+                "annuel"
+              ]
+            },
+            "impossible": {
+              "type": "string",
+              "description": "Raison pour laquelle le montant ne se calcule pas."
+            },
+            "formule": {
+              "type": "string",
+              "description": "Expression, même syntaxe que p_primes.formules.calcul, plus arrondi_inf."
+            },
+            "variables": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "required": [
+                  "id",
+                  "libelle",
+                  "unite"
+                ],
+                "additionalProperties": false,
+                "properties": {
+                  "id": {
+                    "type": "string",
+                    "pattern": "^[a-z_][a-z0-9_]*$"
+                  },
+                  "libelle": {
+                    "type": "string"
+                  },
+                  "unite": {
+                    "type": "string"
+                  },
+                  "defaut": {
+                    "type": "number"
+                  },
+                  "ref": {
+                    "type": "string",
+                    "pattern": "^(minimum(:.+)?|taux|palier|annees|coefficient|taux_niveau|table|salaire|smic_mensuel)$",
+                    "description": "Valeur reprise automatiquement : minimum du niveau (ou d'un niveau fixe, « minimum:I »), taux ou montant du palier atteint, années entières, table…"
+                  }
+                }
+              }
+            },
+            "prorata": {
+              "type": "boolean",
+              "description": "false : le résultat n'est pas proratisé au temps de travail."
+            },
+            "niveaux": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              },
+              "description": "Seuls niveaux ayant droit à la prime."
+            },
+            "table": {
+              "type": "object",
+              "description": "Valeur par niveau : nombre, ou liste [années, montant]."
+            },
+            "note": {
+              "type": "string"
+            }
+          }
         }
       }
     },
@@ -2107,6 +2184,52 @@
                     },
                     "legal": {
                       "type": "number"
+                    }
+                  }
+                }
+              },
+              "courbes": {
+                "type": "array",
+                "minItems": 1,
+                "description": "Montant pour chaque mois d'ancienneté (0 à 600), utilisé par le calculateur ; redonne les valeurs de bareme.",
+                "items": {
+                  "type": "object",
+                  "required": [
+                    "segments"
+                  ],
+                  "additionalProperties": false,
+                  "properties": {
+                    "age_min": {
+                      "type": "integer",
+                      "description": "Âge à partir duquel cette courbe s'applique (absent = tout âge)."
+                    },
+                    "segments": {
+                      "type": "string",
+                      "pattern": "^\\d+:\\d+(\\.\\d+)?(:-?\\d+(\\.\\d+)?)?( \\d+:\\d+(\\.\\d+)?(:-?\\d+(\\.\\d+)?)?)*$",
+                      "description": "Segments « mois:valeur » ou « mois:valeur:pente » : à partir de ce mois d'ancienneté, valeur (en mois de salaire) + pente par mois écoulé, jusqu'au segment suivant."
+                    }
+                  }
+                }
+              },
+              "courbes_eco": {
+                "type": "array",
+                "minItems": 1,
+                "description": "Même chose pour un licenciement économique, quand la convention prévoit un montant différent.",
+                "items": {
+                  "type": "object",
+                  "required": [
+                    "segments"
+                  ],
+                  "additionalProperties": false,
+                  "properties": {
+                    "age_min": {
+                      "type": "integer",
+                      "description": "Âge à partir duquel cette courbe s'applique (absent = tout âge)."
+                    },
+                    "segments": {
+                      "type": "string",
+                      "pattern": "^\\d+:\\d+(\\.\\d+)?(:-?\\d+(\\.\\d+)?)?( \\d+:\\d+(\\.\\d+)?(:-?\\d+(\\.\\d+)?)?)*$",
+                      "description": "Segments « mois:valeur » ou « mois:valeur:pente » : à partir de ce mois d'ancienneté, valeur (en mois de salaire) + pente par mois écoulé, jusqu'au segment suivant."
                     }
                   }
                 }

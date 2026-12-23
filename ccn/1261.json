@@ -101,7 +101,26 @@
         ],
         "incluse_dans_minimum": true,
         "annees_min": 1,
-        "formule": "1 point par an (55 € par an) à la date anniversaire d'embauche, pour l'ancienneté dans la branche ALISFA (50 % du point de 0,23 à 0,50 ETP, 25 % en dessous). S'ajoute au salaire minimum hiérarchique, avec les points de compétences (4 paliers, tous les 24 mois)."
+        "formule": "1 point par an (55 € par an) à la date anniversaire d'embauche, pour l'ancienneté dans la branche ALISFA (50 % du point de 0,23 à 0,50 ETP, 25 % en dessous). S'ajoute au salaire minimum hiérarchique, avec les points de compétences (4 paliers, tous les 24 mois).",
+        "calcul": {
+          "formule": "annees * point / 12",
+          "variables": [
+            {
+              "id": "annees",
+              "libelle": "Années d'ancienneté entières",
+              "unite": "ans",
+              "ref": "annees"
+            },
+            {
+              "id": "point",
+              "libelle": "Valeur annuelle du point",
+              "unite": "€",
+              "defaut": 55
+            }
+          ],
+          "prorata": false,
+          "note": "Calcul pour un temps de travail supérieur à 0,50 ETP ; le point est réduit à 50 % de 0,23 à 0,50 ETP et à 25 % en dessous. Ajouter les points repris d’un emploi précédent dans la branche."
+        }
       },
       "notes": [
         "Reprise obligatoire des points acquis chez un employeur ALISFA précédent (1 point par an au plus) ; 50 % après une interruption, sous conditions."
@@ -764,6 +783,11 @@
                 "mois": 6,
                 "legal": 12.5
               }
+            ],
+            "courbes": [
+              {
+                "segments": "0:0 24:1:0.04166667 145:6"
+              }
             ]
           },
           {
@@ -824,6 +848,11 @@
                 "anciennete_mois": 480,
                 "mois": 6,
                 "legal": 25.0
+              }
+            ],
+            "courbes": [
+              {
+                "segments": "0:0 24:1:0.04166667 145:6"
               }
             ]
           },
@@ -886,6 +915,11 @@
                 "mois": 3,
                 "legal": 12.5
               }
+            ],
+            "courbes": [
+              {
+                "segments": "0:0:0.01666667 181:3"
+              }
             ]
           },
           {
@@ -946,6 +980,11 @@
                 "anciennete_mois": 480,
                 "mois": 3,
                 "legal": 2
+              }
+            ],
+            "courbes": [
+              {
+                "segments": "0:0:0.01666667 181:3"
               }
             ]
           },
@@ -1010,6 +1049,11 @@
                 "mois": 9,
                 "legal": 12.5
               }
+            ],
+            "courbes": [
+              {
+                "segments": "0:0 13:0.54166667:0.04166667 217:9"
+              }
             ]
           },
           {
@@ -1070,6 +1114,11 @@
                 "anciennete_mois": 480,
                 "mois": 9,
                 "legal": 25.0
+              }
+            ],
+            "courbes": [
+              {
+                "segments": "0:0 13:0.54166667:0.04166667 217:9"
               }
             ]
           },
@@ -1132,6 +1181,11 @@
                 "mois": 3,
                 "legal": 12.5
               }
+            ],
+            "courbes": [
+              {
+                "segments": "0:0:0.01666667 181:3"
+              }
             ]
           },
           {
@@ -1192,6 +1246,11 @@
                 "anciennete_mois": 480,
                 "mois": 3,
                 "legal": 2
+              }
+            ],
+            "courbes": [
+              {
+                "segments": "0:0:0.01666667 181:3"
               }
             ]
           }

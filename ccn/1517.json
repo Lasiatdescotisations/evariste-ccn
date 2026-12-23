@@ -709,7 +709,32 @@
             "taux": 15
           }
         ],
-        "formule": "Taux × salaire minimum mensuel du niveau I (quel que soit le niveau du salarié), niveaux I à VI seulement."
+        "formule": "Taux × salaire minimum mensuel du niveau I (quel que soit le niveau du salarié), niveaux I à VI seulement.",
+        "calcul": {
+          "formule": "minimum * taux",
+          "variables": [
+            {
+              "id": "minimum",
+              "libelle": "Minimum mensuel du niveau I",
+              "unite": "€",
+              "ref": "minimum:I"
+            },
+            {
+              "id": "taux",
+              "libelle": "Taux selon l'ancienneté",
+              "unite": "%",
+              "ref": "taux"
+            }
+          ],
+          "niveaux": [
+            "I",
+            "II",
+            "III",
+            "IV",
+            "V",
+            "VI"
+          ]
+        }
       },
       "notes": [
         "Prorata pour le temps partiel et les absences non indemnisées ; congé parental à temps plein compté pour moitié."
@@ -862,6 +887,11 @@
                 "mois": 14.5,
                 "legal": 12.5
               }
+            ],
+            "courbes": [
+              {
+                "segments": "0:0 8:0.16666667:0.02083333 121:2.53333333:0.03333333"
+              }
             ]
           },
           {
@@ -922,6 +952,11 @@
                 "mois": 14.5,
                 "legal": 25.0
               }
+            ],
+            "courbes": [
+              {
+                "segments": "0:0 8:0.16666667:0.02083333 121:2.53333333:0.03333333"
+              }
             ]
           },
           {
@@ -981,6 +1016,11 @@
                 "anciennete_mois": 480,
                 "mois": 3,
                 "legal": 2
+              }
+            ],
+            "courbes": [
+              {
+                "segments": "0:0 120:1 180:1.5 240:2 300:2.5 360:3"
               }
             ]
           }

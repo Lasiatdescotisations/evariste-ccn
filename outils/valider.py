@@ -38,6 +38,13 @@ def charger_kali(dossier, cont):
     return arts
 
 
+def lire_courbe(courbes, mois, age):
+    c = [x for x in courbes if x.get("age_min", 0) <= age][-1]
+    s = [[float(y) for y in x.split(":")] for x in c["segments"].split()]
+    s = [x for x in s if x[0] <= mois][-1]
+    return s[1] + (s[2] if len(s) > 2 else 0) * (mois - s[0])
+
+
 def valider(chemin, validateur, kali):
     erreurs, alertes = [], []
     with open(chemin, encoding="utf-8") as f:
@@ -77,6 +84,14 @@ def valider(chemin, validateur, kali):
         cites += [x["niveau"] for x in p.get("taux_par_niveau", [])]
         for l in p.get("lignes", []):
             cites += l.get("niveaux", [])
+            if l.get("courbes") and "bareme" in l:   # la courbe du calculateur redonne le barème affiché
+                for b in l["bareme"]:
+                    for age, cle in ((45, "mois"), (58, "mois_58")):
+                        if b.get(cle) is not None and abs(lire_courbe(l["courbes"], b["anciennete_mois"], age) - b[cle]) > 2e-4:
+                            erreurs.append(f"règle {r['id']} : courbe différente du barème à {b['anciennete_mois']} mois ({cle})")
+        calcul = p.get("calcul", {})
+        cites += list(calcul.get("niveaux", [])) + list(calcul.get("table", {}))
+        cites += [v["ref"][8:] for v in calcul.get("variables", []) if v.get("ref", "").startswith("minimum:")]
         for n in cites:
             if n not in connus:
                 erreurs.append(f"règle {r['id']} : niveau inconnu {n}")

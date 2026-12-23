@@ -24,6 +24,8 @@ jobs:
       - run: pip install jsonschema
       - name: Valider les conventions
         run: python3 outils/valider.py
+      - name: Tester les calculateurs
+        run: node outils/test_calculs.js
       - name: Générer la page
         run: python3 outils/consultation.py --site "${{ github.repository }}" site/index.html
       - if: github.event_name != 'pull_request'
