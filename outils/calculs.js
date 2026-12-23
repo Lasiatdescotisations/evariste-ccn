@@ -19,7 +19,8 @@ const Calculs = (() => {
     if (!NIV.has(c)) { const m = new Map(); for (const g of c.classifications) for (const n of g.niveaux) if (!m.has(n.id)) m.set(n.id, { ...n, categorie: n.categorie || g.categorie, grille: g.id }); NIV.set(c, m) }
     return NIV.get(c).get(id) || null;
   };
-  const categorie = (c, s) => niveau(c, s.niv)?.categorie || s.cat || null;
+  /* Un niveau commun à toutes les catégories (« tous ») ne dit rien : la catégorie donnée l'emporte alors */
+  const categorie = (c, s) => { const k = niveau(c, s.niv)?.categorie; return k && k !== "tous" ? k : s.cat || k || null };
 
   /* Activité déduite du niveau, quand ses minima n'existent que pour une activité (grilles propres à un secteur) */
   const activiteDe = (c, id) => {
@@ -43,22 +44,32 @@ const Calculs = (() => {
   }
   /* Niveaux nommés dans un texte (« Niveaux I à IV », « coefficient < 250 », « Groupes d'emplois F à I ») comparés au libellé
      du niveau choisi : 1 = visé, 0 = non visé, null = le texte ne permet pas de conclure */
-  const ROM = ["i", "ii", "iii", "iv", "v", "vi", "vii", "viii", "ix", "x", "xi", "xii"], MN = "(niveau|coefficient|classe|échelon|groupe|catégorie)[xs]?(?: d'emplois?)?", VN = "(\\d+|[ivx]+|[a-z])(?![\\p{L}\\d-])";
-  const RN = new RegExp(`${MN}\\s+(?:(<|>|≤|≥)\\s*)?${VN}(?:\\s+(à|et|ou)\\s+${VN})?`, "iu");
+  const ROM = ["i", "ii", "iii", "iv", "v", "vi", "vii", "viii", "ix", "x", "xi", "xii"], MN = "(niveau|coefficient|classe|échelon|groupe|catégorie)[xs]?(?: d'emplois?)?";
   const rang = (t, romain) => /^\d/.test(t) ? +t : romain ? ROM.indexOf(t) + 1 : t.charCodeAt(0);
+  const VS = "(\\d+|[ivx]+|[a-z])(-\\d+)?(?![\\p{L}\\d])"; // « III-2 » : niveau III, échelon 2
+  const RL = new RegExp(`${MN}\\s+(?:(<|>|≤|≥)\\s*)?(${VS}(?:(?:\\s*(?:,|à|et|ou)\\s*|\\s+(?=[\\divx]))${VS})*)(\\s+(?:et|ou)\\s+(?:plus|suivants?|au-delà))?`, "iu");
   function viseNiv(texte, n) {
     const t = (texte || "").toLowerCase(), lib = (n?.libelle || "").toLowerCase();
     if (!t || !lib) return null;
     const sec = /^secteur (\p{L}+)/u.exec(t), sl = /^(\p{L}+),/u.exec(lib);
     if (sec && sl) return sec[1] === sl[1] ? 1 : 0;
-    const m = RN.exec(t), l = m && new RegExp(`${m[1]}\\s+(?:d'emplois?\\s+)?(\\d+|[ivx]+|[a-z])(?![\\p{L}\\d])`, "iu").exec(lib);
+    const m = RL.exec(t), l = m && new RegExp(`${m[1]}\\s+(?:d'emplois?\\s+)?(\\d+|[ivx]+|[a-z])(?![\\p{L}\\d])`, "iu").exec(lib);
     if (!l) return null;
-    const romain = m[1] === "niveau", f = z => rang(z, romain), a = f(m[3]), b = m[5] ? f(m[5]) : a, v = f(l[1]);
-    if (!romain && /^\d/.test(m[3]) !== /^\d/.test(l[1])) return null;
-    const ok = m[2] ? { "<": v < a, ">": v > a, "≤": v <= a, "≥": v >= a }[m[2]] : m[4] && m[4] !== "à" ? v === a || v === b : v >= a && v <= b;
-    return ok ? 1 : / ou /.test(t.replace(m[0], "")) ? null : 0;
+    const romain = m[1] === "niveau", f = z => rang(z, romain), v = f(l[1]);
+    /* liste et intervalles : « V, VI et VII », « I à III-2 », « 4 et 5 » */
+    const J = [...m[3].matchAll(new RegExp(`(?:^|\\s*(,|à|et|ou)\\s*|\\s+)${VS}`, "giu"))].map(z => ({ lien: z[1], brut: z[2], v: f(z[2]), sous: !!z[3] }));
+    if (J.some(z => /^\d/.test(z.brut) !== /^\d/.test(l[1])) && !romain) return null;
+    let ok = false, doute = false;
+    if (m[2]) { const a = J[0].v; ok = { "<": v < a, ">": v > a, "≤": v <= a, "≥": v >= a }[m[2]] }
+    else if (m[m.length - 1]) ok = v >= J[0].v || J.some(z => z.v === v);
+    else J.forEach((z, i) => {
+      const a = z.lien === "à" ? J[i - 1].v : z.v;
+      if (v < a || v > z.v) return;
+      if (v === z.v && z.sous || v === a && z.lien === "à" && J[i - 1].sous) doute = true; else ok = true;
+    });
+    return ok ? 1 : doute || / ou /.test(t.replace(m[0], "")) ? null : 0;
   }
-  const sansNiv = t => t.replace(RN, "").replace(/[\s,;]+/g, " ").trim();
+  const sansNiv = t => t.replace(RL, "").replace(/[\s,;]+/g, " ").trim();
 
   /* Règles d'un thème applicables au salarié, les plus sûres d'abord ; une règle réservée aux adhérents remplace la règle générale */
   function regles(c, theme, s, d, filtre = () => true) {
@@ -97,14 +108,18 @@ const Calculs = (() => {
       .filter(({ l, v }) => v > 0 && [motif, "tous", undefined].includes(l.motif));
     /* condition qui ne porte que sur le niveau : tranchée dès que le niveau est choisi */
     const nv = niveau(c, s.niv), cond = l => { const t = sansAnc(l.condition); return viseNiv(t, nv) === 1 ? sansNiv(t) : t };
-    L = L.filter(({ l }) => viseNiv(sansAnc(l.condition), nv) !== 0);
+    /* le texte n'écarte pas un niveau que la ligne vise expressément, ni un niveau cité entre parenthèses (« niveaux 8 à 10 (niveau 7 : 3 mois) ») */
+    const cite = l => [...(l.condition || "").matchAll(/\(([^)]*)\)/g)].some(z => viseNiv(z[1], nv) === 1);
+    L = L.filter(({ l }) => l.niveaux?.includes(nv?.id) || cite(l) || viseNiv(sansAnc(l.condition), nv) !== 0);
     const connues = L.length;
     if (s.anc == null) return { manque: "Indiquez l'ancienneté." };
     L = L.filter(({ l }) => { const b = bornes(l.condition); return Math.max((l.anciennete_min_annees || 0) * 12, b.min) <= s.anc && s.anc < b.max });
     /* une ligne qui nomme le niveau prime sur une ligne de catégorie, puis sur une ligne générale */
     const pr = y => y.l.niveaux?.length ? 2 : y.l.categories?.length && !y.l.categories.includes("tous") ? 1 : 0;
     const top = Math.max(-1, ...L.filter(y => y.v === 1).map(pr));
-    L = L.filter(y => y.v < 1 || pr(y) === top);
+    /* … sauf palier d'ancienneté général plus élevé et plus long : « 8 jours pour les ouvriers, 2 mois pour tous après 2 ans » */
+    const an = y => y.l.anciennete_min_annees || 0, P = L.filter(y => y.v === 1 && pr(y) === top), gen = top === 1 ? L.filter(y => y.v === 1 && pr(y) === 0 && P.every(z => an(y) > an(z) && enMois(y.l) > enMois(z.l))) : [];
+    L = gen.length ? gen : L.filter(y => y.v < 1 || pr(y) === top);
     /* même public : on garde l'ancienneté la plus élevée, puis la ligne propre au motif */
     const G = new Map();
     for (const y of L) { const k = JSON.stringify(y.v === 1 ? [cond(y.l)] : [y.r.id, y.l.categories, y.l.niveaux, sansAnc(y.l.condition)]), o = G.get(k) || []; o.push(y); G.set(k, o) }
@@ -320,12 +335,13 @@ const Calculs = (() => {
     if (l) E.push(["Convention", sansCourbe ? "calcul propre à la convention, à faire d'après sa formule : " + (l.formule || "voir le barème") : cv == null ? "pas d'indemnité propre : le Code du travail s'applique" : cv ? `${nb(cv, 4)} mois de salaire pour ${duree(s.anc)}${age ? ` et ${s.age} ans d'âge` : ""}` : `pas de droit à ${duree(s.anc)} d'ancienneté`]);
     else E.push(["Convention", "aucune règle relevée pour cette situation"]);
     if (lg) E.push([`Code du travail (art. ${lg.art})`, lg.txt]);
+    if (sansCourbe) R.plancher = true;   // montant de la convention non calculé : le minimum légal n'est qu'un plancher
     if (sansCourbe) alertes.push("Le résultat affiché est le minimum légal : le comparer au montant de la convention.");
     if (m0 === "inaptitude_pro") alertes.push("Le doublement vise l'indemnité légale ; l'indemnité de la convention n'est doublée que si le texte le prévoit.");
     if (m0 === "licenciement") alertes.push("Pas d'indemnité en cas de faute grave ou lourde, sauf clause plus favorable de la convention.");
     alertes.push("L'ancienneté se compte jusqu'à la fin du préavis pour le montant ; retirer les absences qui ne comptent pas (rubrique « Absences et ancienneté »).");
     const mm = Math.max(cv || 0, lg?.mois || 0);
-    if (!s12 && !s3) return { ...R, titre: nb(mm, 2) + " mois de salaire", sous: `Indemnité de ${MOTR[mo]}. Indiquez le salaire pour obtenir le montant.`, mois: mm };
+    if (!s12 && !s3) return { ...R, titre: sansCourbe ? (mm ? `Au moins ${nb(mm, 2)} mois de salaire` : "À calculer d'après la convention") : nb(mm, 2) + " mois de salaire", sous: `Indemnité de ${MOTR[mo]}. Indiquez le salaire pour obtenir le montant.`, mois: mm };
     const refL = Math.max(s12 || 0, s3 || 0), refC = p?.salaire_reference === "moyenne_12" && s12 ? s12 : refL;
     E.push(["Salaire de référence légal", s12 && s3 && s12 !== s3 ? `le plus élevé de ${eu(s12)} (12 mois) et ${eu(s3)} (3 mois) = ${eu(refL)}` : eu(refL)]);
     if (cv && refC !== refL) E.push(["Salaire de référence de la convention", `${eu(refC)} (moyenne des 12 derniers mois)`]);
@@ -333,7 +349,7 @@ const Calculs = (() => {
     if (cv) E.push(["Montant de la convention", `${nb(cv, 4)} × ${eu(refC)} = ${eu(mc)}`]);
     if (lg?.mois) E.push(["Montant légal", `${nb(lg.mois, 4)} × ${eu(refL)} = ${eu(ml)}`]);
     const v = Math.max(mc, ml), org = Math.abs(mc - ml) < .02 ? (v ? "convention et Code du travail identiques" : "") : mc > ml ? "convention" + (lg?.mois ? ", plus favorable" : "") : "Code du travail" + (cv ? ", plus favorable" : "");
-    return { ...R, titre: v ? eu(v) : "Pas d'indemnité", sous: `Indemnité de ${MOTR[mo]}${org ? ` (${org})` : ""}`, valeur: v, legal: ml, conventionnel: mc };
+    return { ...R, titre: sansCourbe ? (v ? "Au moins " + eu(v) : "À calculer d'après la convention") : v ? eu(v) : "Pas d'indemnité", sous: `Indemnité de ${MOTR[mo]}${org ? ` (${org})` : ""}`, valeur: v, legal: ml, conventionnel: mc };
   }
   return { preavis, anciennete, maladie, rupture, minimum, niveau, viseNiv, categorie, duree, courbe, legalRupture, MOTR };
 })();
