@@ -611,7 +611,7 @@ function qsFocus(){const z=qFoc;qFoc=null;if(!z)return;const R=document.getEleme
 /* Fonctionnalités que l'utilisateur peut activer dans les Paramètres : [clé, nom, description, active par défaut].
    Pour en ajouter une : une ligne ici, puis tester actif("clé") là où elle s'affiche. Sans quatrième
    valeur, la fonctionnalité est désactivée par défaut. Seuls les choix de l'utilisateur sont enregistrés (localStorage ccnx_fct). */
-const FCT=[["cas","Mon cas","L'interrupteur « Toute la convention / Mon cas » : seulement les règles qui s'appliquent au salarié décrit."],
+const FCT=[["cas","Mon cas","L'interrupteur « Toute la convention / Mon cas » : seulement les règles qui s'appliquent au salarié décrit.",1],
  ["norme","Convention ou loi","Sous chaque rubrique, qui prime entre la branche, l'accord d'entreprise et la loi ; question sur votre accord d'entreprise dans « Mon cas »."],
  ["ech","Échéances et alertes","L'onglet de vos conventions favorites et le rappel en tête de la Synthèse."],
  ["regles","Recherche de règles","Les propositions sous la barre de recherche, comme « HCR apprenti ». Sans elles, la barre ne cherche que des conventions.",1],
