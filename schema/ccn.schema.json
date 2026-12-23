@@ -332,6 +332,10 @@
               "type": "string",
               "description": "Territoire d'application (région, département) pour les règles fixées par accord territorial. Absent = national."
             },
+            "region": {
+              "type": "string",
+              "description": "Région administrative de la règle, quand la convention est négociée par région (bâtiment, travaux publics). Sert au choix de la région sur la page ; 'territoire' garde le libellé exact (région, ancienne région ou départements)."
+            },
             "adherents": {
               "type": "array",
               "items": {
