@@ -157,6 +157,30 @@ def valider_notes():
     return erreurs
 
 
+def valider_articulation():
+    """« Convention ou loi » : textes cités connus, thèmes et conventions présents dans la base."""
+    with open(os.path.join(RACINE, "reference", "articulation.json"), encoding="utf-8") as f:
+        a = json.load(f)
+    themes = set()
+    for ch in glob.glob(os.path.join(RACINE, "ccn", "*.json")):
+        with open(ch, encoding="utf-8") as f:
+            themes |= {r["theme"] for r in json.load(f)["regles"]}
+    erreurs = [f"thème {t} sans classement" for t in sorted(themes - set(a["themes"]))]
+    for k, t in a["themes"].items():
+        if t["regime"] not in ("branche", "entreprise", "partage"):
+            erreurs.append(f"{k} : régime inconnu « {t['regime']} »")
+        if (t["regime"] == "partage") != bool(t.get("partage")):
+            erreurs.append(f"{k} : « partage » attendu seulement pour le régime partage")
+    for r in [r for t in a["themes"].values() for r in t["raisonnement"]] + a["general"]:
+        erreurs += [f"texte inconnu {x}" for x in r["textes"] if x not in a["textes"]]
+    for i, c in a["conventions"].items():
+        if not os.path.exists(os.path.join(RACINE, "ccn", i + ".json")):
+            erreurs.append(f"convention {i} absente de ccn/")
+        erreurs += [f"{i} : matière inconnue {m}" for m in c.get("reserves", {}).get("matieres", []) if m not in a["matieres"]]
+        erreurs += [f"{i} : thème inconnu {t}" for t in c.get("precisions", {}) if t not in a["themes"]]
+    return erreurs
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--kali")
@@ -179,6 +203,11 @@ def main():
         erreurs = valider_notes()
         total += len(erreurs)
         print("notes.json :", "KO" if erreurs else "ok")
+        for e in erreurs:
+            print("  erreur :", e)
+        erreurs = valider_articulation()
+        total += len(erreurs)
+        print("articulation.json :", "KO" if erreurs else "ok")
         for e in erreurs:
             print("  erreur :", e)
     sys.exit(1 if total else 0)
