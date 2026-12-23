@@ -2389,6 +2389,346 @@
           "valeur": "20 % (taux normal) ; 8 % sur la prévoyance et la mutuelle à partir de 11 salariés ; taux propres à l’épargne salariale (voir la rubrique Épargne salariale)",
           "source": "CSS, art. L. 137-15, L. 137-16",
           "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000044626637"
+        },
+        {
+          "groupe": "Assiettes particulières",
+          "libelle": "Assiettes forfaitaires et déduction forfaitaire spécifique",
+          "valeur": "Sport, animateurs de centres de vacances, formateurs occasionnels, vendeurs à domicile ; abattement pour frais professionnels (BTP, propreté, transport, spectacle…)",
+          "source": "Voir la rubrique",
+          "voir": "assiettes_forfaitaires"
+        }
+      ]
+    },
+    {
+      "id": "assiettes_forfaitaires",
+      "titre": "Assiettes forfaitaires et déduction forfaitaire spécifique",
+      "items": [
+        {
+          "groupe": "Principe",
+          "libelle": "Assiette forfaitaire",
+          "valeur": "Pour quelques activités, les cotisations de Sécurité sociale sont calculées sur une base fixée par arrêté (en SMIC horaires ou en plafonds journaliers), selon la tranche de rémunération, au lieu du salaire réel. C’est une faculté : le salaire réel peut toujours être retenu",
+          "source": "Arrêtés propres à chaque activité ; BOSS, « Assiettes et montants forfaitaires »",
+          "url": "https://boss.gouv.fr/portail/accueil/regles-dassujettissement/assiettes-et-montants-forfaita.html",
+          "note": "Les bases en SMIC se calculent avec le SMIC horaire du 1er janvier (12,02 € en 2026), celles en plafonds avec le plafond journalier (220 € en 2026, 224 € en 2027). L’assurance chômage, l’AGS et la retraite complémentaire restent calculées sur le salaire réel. Distinct de la déduction forfaitaire spécifique (plus bas), qui abat le salaire d’un pourcentage."
+        },
+        {
+          "groupe": "Sport",
+          "libelle": "Franchise par manifestation sportive",
+          "valeur": "154 € par manifestation (70 % du plafond journalier), dans la limite de 5 manifestations par mois (770 €) : aucune cotisation ni CSG-CRDS sur cette part",
+          "source": "Arrêté du 27 juillet 1994 ; circulaire DSS du 28 juillet 1994 ; fiche FFVB 2026",
+          "url": "https://extranet.ffvb.org/data/Files/manuel_juridique/fiches_pratiques_juridiques/FICHE_PRATIQUE_2-FRANCHISE_DE_COTISATIONS_ET_ASSIETTE_FORFAITAIRE.pdf",
+          "depuis": "2026-01-01",
+          "note": "Associations et clubs à but non lucratif de moins de 10 salariés permanents, pour une compétition opposant au moins deux clubs. Bénéficiaires : sportifs et personnes assurant le fonctionnement de la manifestation (guichetiers, billettistes, accompagnateurs). Exclus : éducateurs, moniteurs, entraîneurs, arbitres, personnel médical et administratif, dirigeants salariés.",
+          "suivant": {
+            "valeur": "156,80 € par manifestation (70 % de 224 €)",
+            "depuis": "2027-01-01",
+            "source": "Plafond journalier 2027"
+          },
+          "idcc": [
+            "2511"
+          ]
+        },
+        {
+          "groupe": "Sport",
+          "libelle": "Assiette forfaitaire dans le sport",
+          "valeur": "Rémunération mensuelle inférieure à 115 SMIC horaires (1 382 € en 2026) : cotisations sur une base de 5 à 50 SMIC horaires selon la tranche (de 60 € à 601 €), avec l’accord du salarié",
+          "source": "Arrêté du 27 juillet 1994 ; barème Urssaf 2026 repris par la FFVB et Associathèque",
+          "url": "https://www.associatheque.fr/fr/focus-associations-nouvelles-bases-forfaitaires-vous-concernent.html",
+          "depuis": "2026-01-01",
+          "note": "Organismes sportifs à but non lucratif (fédérations, clubs, associations agréées), sans limite d’effectif ; sociétés exclues. Sportifs, moniteurs, éducateurs, entraîneurs, guichetiers ; exclus : personnel administratif et médical, dirigeants salariés. Cumul avec la franchise : la base ne porte que sur la part au-delà, tant que le total reste sous 2 152 € par mois. Non cumulable avec les réductions de cotisations patronales.",
+          "tableaux": [
+            {
+              "titre": "Barème 2026 (SMIC horaire 12,02 €)",
+              "colonnes": [
+                "Rémunération brute mensuelle",
+                "Base de cotisations"
+              ],
+              "lignes": [
+                [
+                  "Moins de 45 SMIC (541 €)",
+                  "5 SMIC : 60 €"
+                ],
+                [
+                  "De 45 à moins de 60 SMIC (541 € à 721 €)",
+                  "15 SMIC : 180 €"
+                ],
+                [
+                  "De 60 à moins de 80 SMIC (721 € à 962 €)",
+                  "25 SMIC : 301 €"
+                ],
+                [
+                  "De 80 à moins de 100 SMIC (962 € à 1 202 €)",
+                  "35 SMIC : 421 €"
+                ],
+                [
+                  "De 100 à moins de 115 SMIC (1 202 € à 1 382 €)",
+                  "50 SMIC : 601 €"
+                ],
+                [
+                  "115 SMIC (1 382 €) et plus",
+                  "Salaire réel"
+                ]
+              ],
+              "note": "CSG et CRDS calculées sur la base forfaitaire, sans l’abattement de 1,75 %."
+            }
+          ],
+          "idcc": [
+            "2511"
+          ]
+        },
+        {
+          "groupe": "Centres de vacances et de loisirs",
+          "libelle": "Animateurs et directeurs des accueils collectifs de mineurs",
+          "valeur": "Personnel pédagogique occasionnel (contrat d’engagement éducatif compris) : base forfaitaire par jour, semaine ou mois selon la fonction, de 1 à 100 SMIC horaires",
+          "source": "Arrêté du 11 octobre 1976 ; bases Urssaf 2026 reprises par travail-industrie.com et Associathèque",
+          "url": "https://travail-industrie.com/outils/remuneration-contrat-engagement-educatif",
+          "depuis": "2026-01-01",
+          "note": "Accueils déclarés (centres de vacances, de loisirs, colonies). La CSG et la CRDS ne sont dues que par le personnel rémunéré en espèces. Semaines et mois comptés de date à date.",
+          "tableaux": [
+            {
+              "titre": "Bases 2026 (SMIC horaire 12,02 €)",
+              "colonnes": [
+                "Fonction",
+                "Par jour",
+                "Par semaine",
+                "Par mois"
+              ],
+              "lignes": [
+                [
+                  "Animateur au pair (nourri, logé)",
+                  "1 SMIC : 12 €",
+                  "5 SMIC : 60 €",
+                  "20 SMIC : 240 €"
+                ],
+                [
+                  "Animateur rémunéré, assistant sanitaire",
+                  "1,5 SMIC : 18 €",
+                  "7,5 SMIC : 90 €",
+                  "30 SMIC : 361 €"
+                ],
+                [
+                  "Directeur adjoint, économe",
+                  "—",
+                  "17,5 SMIC : 210 €",
+                  "70 SMIC : 841 €"
+                ],
+                [
+                  "Directeur",
+                  "—",
+                  "25 SMIC : 301 €",
+                  "100 SMIC : 1 202 €"
+                ]
+              ],
+              "note": "Montants arrondis à l’euro ; certaines fiches donnent 89 € et 356 € pour l’animateur rémunéré."
+            }
+          ],
+          "idcc": [
+            "1518"
+          ]
+        },
+        {
+          "groupe": "Formateurs occasionnels",
+          "libelle": "Formateurs occasionnels",
+          "valeur": "Base forfaitaire par journée de formation, selon la rémunération brute du jour : de 68,20 € (moins de 220 €) à 972,40 € (de 1 540 € à moins de 2 200 €) ; salaire réel à partir de 2 200 €",
+          "source": "Arrêté du 28 décembre 1987 ; barème Urssaf 2026 repris par LégiSocial",
+          "url": "https://www.legisocial.fr/reperes-sociaux/cotisations-forfaitaires-urssaf-formateurs-occasionnels-2026.html",
+          "depuis": "2026-01-01",
+          "note": "Formateur occasionnel : au plus 30 jours civils d’activité par an pour le même organisme. Une journée compte une fois, quels que soient la durée et le nombre d’interventions. Seuil dépassé : régularisation de l’année sur le salaire réel.",
+          "tableaux": [
+            {
+              "titre": "Barème 2026 (plafond journalier 220 €)",
+              "colonnes": [
+                "Rémunération brute de la journée",
+                "Base journalière"
+              ],
+              "lignes": [
+                [
+                  "Moins de 220 € (1 plafond)",
+                  "68,20 €"
+                ],
+                [
+                  "De 220 € à moins de 440 €",
+                  "206,80 €"
+                ],
+                [
+                  "De 440 € à moins de 660 €",
+                  "345,40 €"
+                ],
+                [
+                  "De 660 € à moins de 880 €",
+                  "481,80 €"
+                ],
+                [
+                  "De 880 € à moins de 1 100 €",
+                  "620,40 €"
+                ],
+                [
+                  "De 1 100 € à moins de 1 320 €",
+                  "715,00 €"
+                ],
+                [
+                  "De 1 320 € à moins de 1 540 €",
+                  "844,80 €"
+                ],
+                [
+                  "De 1 540 € à moins de 2 200 €",
+                  "972,40 €"
+                ],
+                [
+                  "2 200 € (10 plafonds) et plus",
+                  "Salaire réel"
+                ]
+              ],
+              "note": "Tranches et bases recalculées chaque 1er janvier avec le plafond journalier (224 € en 2027)."
+            }
+          ],
+          "idcc": [
+            "1516"
+          ]
+        },
+        {
+          "groupe": "Vente à domicile",
+          "libelle": "Vendeurs à domicile indépendants (VDI)",
+          "valeur": "Rémunération appréciée par trimestre civil : moins de 3 plafonds journaliers (660 € en 2026), aucune cotisation ; jusqu’à 27 plafonds journaliers (5 940 €), cotisation forfaitaire ou base forfaitaire par tranche ; au-delà, droit commun",
+          "source": "Arrêté du 31 mai 2001 ; circulaire DSS/FSS/5B n° 2001-286",
+          "url": "https://circulaires.ameli.fr/sites/default/files/directives/cir/2001/010925-A.PDF",
+          "depuis": "2026-01-01",
+          "note": "Abattement préalable de 10 % de la rémunération brute (entre 6 et 17 plafonds horaires) sous le seuil de 27 plafonds. Cotisations versées à la fin de chaque trimestre ; non cumulable avec les réductions de cotisations. Montants des tranches : voir l’arrêté ou le barème Urssaf."
+        },
+        {
+          "groupe": "Autres cas",
+          "libelle": "Gratification de stage",
+          "valeur": "Franchise de 15 % du plafond horaire par heure de stage (4,50 € en 2026) : seule la part au-delà est soumise à cotisations",
+          "source": "Code de l’éducation, art. L. 124-6 ; Code de la sécurité sociale, art. L. 242-4-1",
+          "depuis": "2026-01-01",
+          "voir": "jeunes"
+        },
+        {
+          "groupe": "Déduction forfaitaire spécifique (DFS)",
+          "libelle": "Principe",
+          "valeur": "Abattement d’un pourcentage du salaire pour frais professionnels, réservé à certaines professions, dans la limite de 7 600 € par salarié et par an. En voie de suppression : taux réduits chaque 1er janvier jusqu’à extinction (2029 à 2038 selon la profession)",
+          "source": "Arrêté du 4 septembre 2025 relatif aux frais professionnels (abroge l’arrêté du 20 décembre 2002) ; BOSS, Frais professionnels",
+          "url": "https://www.legisocial.fr/reperes-sociaux/deductions-forfaitaires-specifiques-dfs-2026.html",
+          "depuis": "2026-01-01",
+          "note": "Les remboursements et allocations de frais sont en principe ajoutés au salaire avant l’abattement (exceptions limitées). La base ne peut pas descendre sous le SMIC ou le minimum conventionnel. Ne s’applique ni à la CSG-CRDS ni aux contributions conventionnelles. Le salarié doit réellement supporter des frais."
+        },
+        {
+          "groupe": "Déduction forfaitaire spécifique (DFS)",
+          "libelle": "Mise en place",
+          "valeur": "Sur décision de l’employeur si un accord collectif le prévoit ou si le CSE a donné son accord (choix révisable chaque année) ; à défaut, chaque salarié accepte ou refuse, son silence valant accord",
+          "source": "Arrêté du 4 septembre 2025 ; BOSS (dispositions opposables depuis le 1er janvier 2026)",
+          "url": "https://formation.lefebvre-dalloz.fr/actualite/frais-professionnels-le-boss-integre-larrete-du-4-septembre-2025",
+          "depuis": "2026-01-01"
+        },
+        {
+          "groupe": "Déduction forfaitaire spécifique (DFS)",
+          "libelle": "Taux par profession",
+          "valeur": "2026 : construction 7 %, propreté 3 %, transport routier de marchandises 17 %, journalistes et VRP 24 %, aviation civile 26 %, casinos 5 %, spectacle 16 % ou 18 % ; autres professions : taux de 2025 diminué de 15 % de ce taux chaque année, nul en 2032",
+          "source": "Arrêté du 4 septembre 2025, art. 9 ; LégiSocial (taux 2026 et 2027)",
+          "url": "https://www.legisocial.fr/reperes-sociaux/deduction-forfaitaire-specifique-2027.html",
+          "depuis": "2026-01-01",
+          "suivant": {
+            "valeur": "Construction 6 %, propreté 2 %, transport routier 16 %, journalistes et VRP 22 %, aviation civile 25 %, casinos 4 %, spectacle 14 % ou 15 %",
+            "depuis": "2027-01-01",
+            "source": "Arrêté du 4 septembre 2025",
+            "url": "https://www.legisocial.fr/reperes-sociaux/deduction-forfaitaire-specifique-2027.html"
+          },
+          "tableaux": [
+            {
+              "titre": "Taux et calendrier par profession",
+              "colonnes": [
+                "Profession",
+                "2026",
+                "2027",
+                "Supprimée au"
+              ],
+              "lignes": [
+                [
+                  "Construction (ouvriers du bâtiment et des travaux publics)",
+                  "7 %",
+                  "6 %",
+                  "1er janvier 2032"
+                ],
+                [
+                  "Propreté (ouvriers du nettoyage de locaux)",
+                  "3 %",
+                  "2 %",
+                  "1er janvier 2029"
+                ],
+                [
+                  "Transport routier de marchandises (personnel roulant)",
+                  "17 %",
+                  "16 %",
+                  "1er janvier 2035"
+                ],
+                [
+                  "Aviation civile (personnel navigant)",
+                  "26 %",
+                  "25 %",
+                  "1er janvier 2033"
+                ],
+                [
+                  "Journalistes",
+                  "24 %",
+                  "22 %",
+                  "1er janvier 2038"
+                ],
+                [
+                  "VRP",
+                  "24 %",
+                  "22 %",
+                  "1er janvier 2038"
+                ],
+                [
+                  "Casinos et cercles de jeux",
+                  "5 %",
+                  "4 %",
+                  "1er janvier 2031"
+                ],
+                [
+                  "Spectacle, cat. 1 (musiciens, choristes, chefs d’orchestre, régisseurs de théâtre)",
+                  "16 %",
+                  "14 %",
+                  "1er janvier 2032"
+                ],
+                [
+                  "Spectacle, cat. 2 (artistes dramatiques, lyriques, cinématographiques, chorégraphiques)",
+                  "18 %",
+                  "15 %",
+                  "1er janvier 2032"
+                ],
+                [
+                  "Autres professions de la liste",
+                  "Taux 2025 − 15 %",
+                  "Taux 2025 − 30 %",
+                  "1er janvier 2032"
+                ]
+              ],
+              "note": "Exemple pour une profession à 30 % en 2025 : 26 % en 2026, 21 % en 2027, 17 % en 2028, 12 % en 2029, 8 % en 2030, 3 % en 2031."
+            }
+          ],
+          "idcc": [
+            "1596",
+            "1597",
+            "1702",
+            "3043",
+            "0016",
+            "3090",
+            "1285"
+          ]
+        },
+        {
+          "groupe": "Déduction forfaitaire spécifique (DFS)",
+          "libelle": "Bâtiment et travaux publics",
+          "valeur": "DFS réservée aux ouvriers (pas aux ETAM ni aux cadres). Les indemnités de petits déplacements sont ajoutées au salaire avant l’abattement ; restent hors base, notamment, le transport en véhicule de chantier et les voyages de début et de fin de chantier",
+          "source": "Arrêté du 4 septembre 2025 ; BOSS, Frais professionnels (annexe des frais exclus) ; Lefebvre Dalloz",
+          "url": "https://formation.lefebvre-dalloz.fr/actualite/frais-professionnels-le-boss-integre-larrete-du-4-septembre-2025",
+          "depuis": "2026-01-01",
+          "idcc": [
+            "1596",
+            "1597",
+            "1702"
+          ]
         }
       ]
     },
@@ -3733,6 +4073,7 @@
         "smic",
         "paie",
         "cotisations",
+        "assiettes_forfaitaires",
         "rgdu",
         "activite_partielle"
       ]
