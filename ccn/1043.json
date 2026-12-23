@@ -932,7 +932,13 @@
             "periodicite": "annuelle",
             "taux": 100,
             "type": "treizieme_mois",
-            "versement": "Avec la paie de décembre ; au prorata pour moins de 12 mois de présence (absences indemnisées à 90 % comptées comme présence) ; en vigueur depuis le 01/07/2018 (contrôle du 22/12/2026)"
+            "versement": "Avec la paie de décembre ; au prorata pour moins de 12 mois de présence (absences indemnisées à 90 % comptées comme présence) ; en vigueur depuis le 01/07/2018 (contrôle du 22/12/2026)",
+            "echeances": [
+              {
+                "nature": "paie",
+                "mois": 12
+              }
+            ]
           }
         ]
       },
