@@ -96,7 +96,8 @@
         "condition": "Toutes entreprises : lendemain de la publication de l'arrêté d'extension (JO du 30 mars 2024) ; adhérents : dès le 1er janvier 2024."
       },
       "champ": {
-        "territoire": "Auvergne-Rhône-Alpes"
+        "territoire": "Auvergne-Rhône-Alpes",
+        "region": "Auvergne-Rhône-Alpes"
       },
       "statut": "relu",
       "verifie_le": "2026-12-13",
@@ -155,7 +156,8 @@
         "condition": "Toutes entreprises : lendemain de la publication de l'arrêté d'extension (JO du 17 avril 2026) ; adhérents : dès le 1er janvier 2026."
       },
       "champ": {
-        "territoire": "Auvergne-Rhône-Alpes"
+        "territoire": "Auvergne-Rhône-Alpes",
+        "region": "Auvergne-Rhône-Alpes"
       },
       "statut": "relu",
       "verifie_le": "2026-12-13",
@@ -205,6 +207,887 @@
       },
       "notes": [
         "Minimum = partie fixe de 150 € + coefficient × valeur du point propre à chaque coefficient (11,16 € pour 150 … 9,06343 € pour 270)."
+      ]
+    },
+    {
+      "id": "minima.bourgogne_franche_comte.2026-09",
+      "theme": "minima",
+      "effet": {
+        "debut": "2026-09-05",
+        "fin": "2026-12-31",
+        "condition": "Toutes entreprises : extension publiée au Journal officiel du 4 septembre 2026 ; adhérents : dès le 1er juillet 2026."
+      },
+      "champ": {
+        "territoire": "Bourgogne-Franche-Comté",
+        "region": "Bourgogne-Franche-Comté"
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-23",
+      "source": [
+        {
+          "texte": "KALITEXT000054887658",
+          "titre_texte": "Bourgogne-Franche-Comté Accord du 30 avril 2026 relatif aux salaires minimaux au 1er juillet 2026 et 1er janvier 2027",
+          "article": "KALIARTI000054887662",
+          "num": "1er",
+          "extension": "2026-09-04"
+        }
+      ],
+      "parametres": {
+        "unite": "mensuel",
+        "base_horaire_mensuelle": 151.67,
+        "valeurs": [
+          {
+            "niveau": "I-1",
+            "montant": 1850.0
+          },
+          {
+            "niveau": "I-2",
+            "montant": 1868.0
+          },
+          {
+            "niveau": "II",
+            "montant": 1898.0
+          },
+          {
+            "niveau": "III-1",
+            "montant": 2080.0
+          },
+          {
+            "niveau": "III-2",
+            "montant": 2226.0
+          },
+          {
+            "niveau": "IV-1",
+            "montant": 2372.0
+          },
+          {
+            "niveau": "IV-2",
+            "montant": 2518.0
+          }
+        ]
+      }
+    },
+    {
+      "id": "minima.bourgogne_franche_comte.2027-01",
+      "theme": "minima",
+      "effet": {
+        "debut": "2027-01-01",
+        "condition": "À compter du 1er janvier 2027 (accord du 30 avril 2026, étendu : Journal officiel du 4 septembre 2026)."
+      },
+      "champ": {
+        "territoire": "Bourgogne-Franche-Comté",
+        "region": "Bourgogne-Franche-Comté"
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-23",
+      "source": [
+        {
+          "texte": "KALITEXT000054887658",
+          "titre_texte": "Bourgogne-Franche-Comté Accord du 30 avril 2026 relatif aux salaires minimaux au 1er juillet 2026 et 1er janvier 2027",
+          "article": "KALIARTI000054887662",
+          "num": "1er",
+          "extension": "2026-09-04"
+        }
+      ],
+      "parametres": {
+        "unite": "mensuel",
+        "base_horaire_mensuelle": 151.67,
+        "valeurs": [
+          {
+            "niveau": "I-1",
+            "montant": 1859.0
+          },
+          {
+            "niveau": "I-2",
+            "montant": 1877.0
+          },
+          {
+            "niveau": "II",
+            "montant": 1907.0
+          },
+          {
+            "niveau": "III-1",
+            "montant": 2091.0
+          },
+          {
+            "niveau": "III-2",
+            "montant": 2237.0
+          },
+          {
+            "niveau": "IV-1",
+            "montant": 2384.0
+          },
+          {
+            "niveau": "IV-2",
+            "montant": 2531.0
+          }
+        ]
+      }
+    },
+    {
+      "id": "minima.bretagne.2026-11",
+      "theme": "minima",
+      "effet": {
+        "debut": "2026-11-25",
+        "condition": "Toutes entreprises : extension publiée au Journal officiel du 24 novembre 2026 ; adhérents : dès le 1er octobre 2026."
+      },
+      "champ": {
+        "territoire": "Bretagne",
+        "region": "Bretagne"
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-23",
+      "source": [
+        {
+          "texte": "KALITEXT000055221601",
+          "titre_texte": "Bretagne Accord du 23 septembre 2026 relatif aux salaires minimaux au 1er octobre 2026",
+          "article": "KALIARTI000055221605",
+          "num": "2",
+          "extension": "2026-11-24"
+        }
+      ],
+      "parametres": {
+        "unite": "mensuel",
+        "base_horaire_mensuelle": 151.67,
+        "valeurs": [
+          {
+            "niveau": "I-1",
+            "montant": 1867.02
+          },
+          {
+            "niveau": "I-2",
+            "montant": 1868.17
+          },
+          {
+            "niveau": "II",
+            "montant": 1917.7
+          },
+          {
+            "niveau": "III-1",
+            "montant": 2064.78
+          },
+          {
+            "niveau": "III-2",
+            "montant": 2234.67
+          },
+          {
+            "niveau": "IV-1",
+            "montant": 2404.54
+          },
+          {
+            "niveau": "IV-2",
+            "montant": 2574.41
+          }
+        ]
+      },
+      "notes": [
+        "Nouvel accord signé le 27 novembre 2026 pour 2027 : pas encore étendu, il ne lie que les adhérents des organisations signataires."
+      ]
+    },
+    {
+      "id": "minima.centre_val_de_loire.2026-08",
+      "theme": "minima",
+      "effet": {
+        "debut": "2026-08-05",
+        "condition": "Toutes entreprises : extension publiée au Journal officiel du 4 août 2026 ; adhérents : dès le 1er mai 2026."
+      },
+      "champ": {
+        "territoire": "Centre-Val de Loire",
+        "region": "Centre-Val de Loire"
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-23",
+      "source": [
+        {
+          "texte": "KALITEXT000054936694",
+          "titre_texte": "Centre-Val de Loire Avenant du 10 avril 2026 relatif aux salaires au 1er mai 2026",
+          "article": "KALIARTI000054936699",
+          "num": "2",
+          "extension": "2026-08-04"
+        }
+      ],
+      "parametres": {
+        "unite": "mensuel",
+        "base_horaire_mensuelle": 151.67,
+        "valeurs": [
+          {
+            "niveau": "I-1",
+            "montant": 1823.0
+          },
+          {
+            "niveau": "I-2",
+            "montant": 1863.0
+          },
+          {
+            "niveau": "II",
+            "montant": 1907.0
+          },
+          {
+            "niveau": "III-1",
+            "montant": 2056.0
+          },
+          {
+            "niveau": "III-2",
+            "montant": 2175.0
+          },
+          {
+            "niveau": "IV-1",
+            "montant": 2293.0
+          },
+          {
+            "niveau": "IV-2",
+            "montant": 2412.0
+          }
+        ]
+      }
+    },
+    {
+      "id": "minima.corse.2026-06",
+      "theme": "minima",
+      "effet": {
+        "debut": "2026-06-07",
+        "condition": "Toutes entreprises : extension publiée au Journal officiel du 6 juin 2026 ; adhérents : dès le 1er avril 2026."
+      },
+      "champ": {
+        "territoire": "Corse",
+        "region": "Corse"
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-23",
+      "source": [
+        {
+          "texte": "KALITEXT000054092025",
+          "titre_texte": "Corse Accord du 15 décembre 2025 relatif aux salaires minimaux au 1er avril 2026",
+          "article": "KALIARTI000054092029",
+          "num": "2",
+          "extension": "2026-06-06"
+        }
+      ],
+      "parametres": {
+        "unite": "mensuel",
+        "base_horaire_mensuelle": 151.67,
+        "valeurs": [
+          {
+            "niveau": "I-1",
+            "montant": 1827.1
+          },
+          {
+            "niveau": "I-2",
+            "montant": 1870.6
+          },
+          {
+            "niveau": "II",
+            "montant": 1932.59
+          },
+          {
+            "niveau": "III-1",
+            "montant": 2100.92
+          },
+          {
+            "niveau": "III-2",
+            "montant": 2274.76
+          },
+          {
+            "niveau": "IV-1",
+            "montant": 2448.6
+          },
+          {
+            "niveau": "IV-2",
+            "montant": 2622.44
+          }
+        ]
+      }
+    },
+    {
+      "id": "minima.grand_est.2025-05",
+      "theme": "minima",
+      "effet": {
+        "debut": "2025-05-04",
+        "fin": "2026-12-19",
+        "condition": "Toutes entreprises : extension publiée au Journal officiel du 3 mai 2025 ; adhérents : dès le 1er mars 2025."
+      },
+      "champ": {
+        "territoire": "Grand Est",
+        "region": "Grand Est"
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-23",
+      "source": [
+        {
+          "texte": "KALITEXT000051664736",
+          "titre_texte": "Grand Est Accord du 16 janvier 2025 relatif aux salaires minima au 1er mars 2025",
+          "article": "KALIARTI000051664740",
+          "num": "2",
+          "extension": "2025-05-03"
+        }
+      ],
+      "parametres": {
+        "unite": "mensuel",
+        "base_horaire_mensuelle": 151.67,
+        "valeurs": [
+          {
+            "niveau": "I-1",
+            "montant": 1802.8
+          },
+          {
+            "niveau": "I-2",
+            "montant": 1864.76
+          },
+          {
+            "niveau": "II",
+            "montant": 1896.79
+          },
+          {
+            "niveau": "III-1",
+            "montant": 2101.77
+          },
+          {
+            "niveau": "III-2",
+            "montant": 2237.79
+          },
+          {
+            "niveau": "IV-1",
+            "montant": 2394.78
+          },
+          {
+            "niveau": "IV-2",
+            "montant": 2578.38
+          }
+        ]
+      }
+    },
+    {
+      "id": "minima.grand_est.2026-12",
+      "theme": "minima",
+      "effet": {
+        "debut": "2026-12-20",
+        "condition": "Toutes entreprises : extension publiée au Journal officiel du 19 décembre 2026 ; adhérents : dès le 1er novembre 2026."
+      },
+      "champ": {
+        "territoire": "Grand Est",
+        "region": "Grand Est"
+      },
+      "statut": "brouillon",
+      "verifie_le": "2026-12-23",
+      "source": [
+        {
+          "num": "art. 2",
+          "titre_texte": "Grand Est : accord du 28 septembre 2026 relatif aux salaires minimaux",
+          "extension": "2026-12-19",
+          "url": "https://presse.tripalio.fr/wp-content/uploads/2026/12/IDCC-1596-Avenant-regional-salaires-Grand-Est.pdf"
+        },
+        {
+          "num": "Arrêté d'extension",
+          "titre_texte": "Journal officiel du 19 décembre 2026",
+          "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055296653"
+        }
+      ],
+      "parametres": {
+        "unite": "mensuel",
+        "base_horaire_mensuelle": 151.67,
+        "valeurs": [
+          {
+            "niveau": "I-1",
+            "montant": 1869
+          },
+          {
+            "niveau": "I-2",
+            "montant": 1892.73
+          },
+          {
+            "niveau": "II",
+            "montant": 1919.55
+          },
+          {
+            "niveau": "III-1",
+            "montant": 2126.99
+          },
+          {
+            "niveau": "III-2",
+            "montant": 2264.64
+          },
+          {
+            "niveau": "IV-1",
+            "montant": 2423.52
+          },
+          {
+            "niveau": "IV-2",
+            "montant": 2609.32
+          }
+        ]
+      },
+      "notes": [
+        "Accord étendu, pas encore publié dans la base KALI au 23/12/2026 : montants relevés sur une reproduction du texte, à confirmer sur Légifrance."
+      ]
+    },
+    {
+      "id": "minima.hauts_de_france.2026-11",
+      "theme": "minima",
+      "effet": {
+        "debut": "2026-11-01",
+        "condition": "Toutes entreprises : extension publiée au Journal officiel du 31 octobre 2026 ; adhérents : dès le 1er septembre 2026."
+      },
+      "champ": {
+        "territoire": "Hauts-de-France",
+        "region": "Hauts-de-France"
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-23",
+      "source": [
+        {
+          "texte": "KALITEXT000055133870",
+          "titre_texte": "Hauts-de-France Accord du 10 juillet 2026 relatif aux salaires minimaux",
+          "article": "KALIARTI000055133874",
+          "num": "1er",
+          "extension": "2026-10-31"
+        }
+      ],
+      "parametres": {
+        "unite": "mensuel",
+        "base_horaire_mensuelle": 151.67,
+        "valeurs": [
+          {
+            "niveau": "I-1",
+            "montant": 1869.0
+          },
+          {
+            "niveau": "I-2",
+            "montant": 1892.0
+          },
+          {
+            "niveau": "II",
+            "montant": 1982.0
+          },
+          {
+            "niveau": "III-1",
+            "montant": 2138.0
+          },
+          {
+            "niveau": "III-2",
+            "montant": 2298.0
+          },
+          {
+            "niveau": "IV-1",
+            "montant": 2501.0
+          },
+          {
+            "niveau": "IV-2",
+            "montant": 2684.0
+          }
+        ]
+      }
+    },
+    {
+      "id": "minima.ile_de_france.2026-02",
+      "theme": "minima",
+      "effet": {
+        "debut": "2026-02-05",
+        "condition": "Toutes entreprises : date de publication de l'arrêté d'extension (JO du 5 février 2026)."
+      },
+      "champ": {
+        "territoire": "Île-de-France",
+        "region": "Île-de-France"
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-23",
+      "source": [
+        {
+          "texte": "KALITEXT000053504194",
+          "titre_texte": "Île-de-France Accord du 5 novembre 2025 relatif aux salaires minima",
+          "article": "KALIARTI000053504198",
+          "num": "1er",
+          "extension": "2026-02-05"
+        }
+      ],
+      "parametres": {
+        "unite": "mensuel",
+        "base_horaire_mensuelle": 151.67,
+        "valeurs": [
+          {
+            "niveau": "I-1",
+            "montant": 1843.0
+          },
+          {
+            "niveau": "I-2",
+            "montant": 1855.0
+          },
+          {
+            "niveau": "II",
+            "montant": 1899.0
+          },
+          {
+            "niveau": "III-1",
+            "montant": 2038.0
+          },
+          {
+            "niveau": "III-2",
+            "montant": 2164.0
+          },
+          {
+            "niveau": "IV-1",
+            "montant": 2292.0
+          },
+          {
+            "niveau": "IV-2",
+            "montant": 2510.0
+          }
+        ]
+      }
+    },
+    {
+      "id": "minima.normandie.2026-05",
+      "theme": "minima",
+      "effet": {
+        "debut": "2026-05-11",
+        "condition": "Toutes entreprises : extension publiée au Journal officiel du 10 mai 2026 ; adhérents : dès le 1er avril 2026."
+      },
+      "champ": {
+        "territoire": "Normandie",
+        "region": "Normandie"
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-23",
+      "source": [
+        {
+          "texte": "KALITEXT000054303863",
+          "titre_texte": "Normandie Accord du 10 février 2026 relatif aux salaires au 1er avril 2026",
+          "article": "KALIARTI000054303866",
+          "num": "2",
+          "extension": "2026-05-10"
+        }
+      ],
+      "parametres": {
+        "unite": "mensuel",
+        "base_horaire_mensuelle": 151.67,
+        "valeurs": [
+          {
+            "niveau": "I-1",
+            "montant": 1823.03
+          },
+          {
+            "niveau": "I-2",
+            "montant": 1845.73
+          },
+          {
+            "niveau": "II",
+            "montant": 1884.22
+          },
+          {
+            "niveau": "III-1",
+            "montant": 2065.63
+          },
+          {
+            "niveau": "III-2",
+            "montant": 2210.88
+          },
+          {
+            "niveau": "IV-1",
+            "montant": 2380.23
+          },
+          {
+            "niveau": "IV-2",
+            "montant": 2527.04
+          }
+        ]
+      }
+    },
+    {
+      "id": "minima.nouvelle_aquitaine.2026-01",
+      "theme": "minima",
+      "effet": {
+        "debut": "2026-01-18",
+        "condition": "Toutes entreprises : extension publiée au Journal officiel du 17 janvier 2026 ; adhérents : dès le 1er janvier 2026."
+      },
+      "champ": {
+        "territoire": "Nouvelle-Aquitaine",
+        "region": "Nouvelle-Aquitaine"
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-23",
+      "source": [
+        {
+          "texte": "KALITEXT000053497377",
+          "titre_texte": "Nouvelle-Aquitaine Accord du 22 octobre 2025 relatif aux salaires",
+          "article": "KALIARTI000053497380",
+          "num": "2",
+          "extension": "2026-01-17"
+        }
+      ],
+      "parametres": {
+        "unite": "mensuel",
+        "base_horaire_mensuelle": 151.67,
+        "valeurs": [
+          {
+            "niveau": "I-1",
+            "montant": 1838.24
+          },
+          {
+            "niveau": "I-2",
+            "montant": 1862.51
+          },
+          {
+            "niveau": "II",
+            "montant": 1912.56
+          },
+          {
+            "niveau": "III-1",
+            "montant": 2073.33
+          },
+          {
+            "niveau": "III-2",
+            "montant": 2229.55
+          },
+          {
+            "niveau": "IV-1",
+            "montant": 2399.42
+          },
+          {
+            "niveau": "IV-2",
+            "montant": 2560.19
+          }
+        ]
+      },
+      "notes": [
+        "Nouveaux accords signés le 14 octobre 2026 : extension demandée (avis au Journal officiel du 6 décembre 2026), pas encore obligatoires pour toutes les entreprises."
+      ]
+    },
+    {
+      "id": "minima.occitanie.2026-05",
+      "theme": "minima",
+      "effet": {
+        "debut": "2026-05-30",
+        "condition": "Toutes entreprises : extension publiée au Journal officiel du 29 mai 2026 ; adhérents : dès le 1er mai 2026."
+      },
+      "champ": {
+        "territoire": "Occitanie",
+        "region": "Occitanie"
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-23",
+      "source": [
+        {
+          "texte": "KALITEXT000054337421",
+          "titre_texte": "Occitanie Accord du 13 février 2026 relatif aux salaires au 1er mai 2026",
+          "article": "KALIARTI000054337425",
+          "num": "2",
+          "extension": "2026-05-29"
+        }
+      ],
+      "parametres": {
+        "unite": "mensuel",
+        "base_horaire_mensuelle": 151.67,
+        "valeurs": [
+          {
+            "niveau": "I-1",
+            "montant": 1836.33
+          },
+          {
+            "niveau": "I-2",
+            "montant": 1851.8
+          },
+          {
+            "niveau": "II",
+            "montant": 1902.53
+          },
+          {
+            "niveau": "III-1",
+            "montant": 2084.9
+          },
+          {
+            "niveau": "III-2",
+            "montant": 2248.73
+          },
+          {
+            "niveau": "IV-1",
+            "montant": 2380.1
+          },
+          {
+            "niveau": "IV-2",
+            "montant": 2547.01
+          }
+        ]
+      },
+      "notes": [
+        "Nouvel accord ouvriers signé en octobre 2026 : extension demandée (avis au Journal officiel du 20 décembre 2026), pas encore obligatoire pour toutes les entreprises."
+      ]
+    },
+    {
+      "id": "minima.provence_alpes_cote_d_azur.2026-10",
+      "theme": "minima",
+      "effet": {
+        "debut": "2026-10-17",
+        "condition": "Toutes entreprises : extension publiée au Journal officiel du 16 octobre 2026 ; adhérents : dès le 1er septembre 2026."
+      },
+      "champ": {
+        "territoire": "Provence-Alpes-Côte d'Azur",
+        "region": "Provence-Alpes-Côte d'Azur"
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-23",
+      "source": [
+        {
+          "texte": "KALITEXT000055056179",
+          "titre_texte": "PACA Accord du 6 juillet 2026 relatif aux salaires",
+          "article": "KALIARTI000055056184",
+          "num": "2",
+          "extension": "2026-10-16"
+        }
+      ],
+      "parametres": {
+        "unite": "mensuel",
+        "base_horaire_mensuelle": 151.67,
+        "valeurs": [
+          {
+            "niveau": "I-1",
+            "montant": 1900.0
+          },
+          {
+            "niveau": "I-2",
+            "montant": 1930.0
+          },
+          {
+            "niveau": "II",
+            "montant": 2040.0
+          },
+          {
+            "niveau": "III-1",
+            "montant": 2236.0
+          },
+          {
+            "niveau": "III-2",
+            "montant": 2410.0
+          },
+          {
+            "niveau": "IV-1",
+            "montant": 2581.0
+          },
+          {
+            "niveau": "IV-2",
+            "montant": 2756.0
+          }
+        ]
+      }
+    },
+    {
+      "id": "minima.pays_de_la_loire.2026-03",
+      "theme": "minima",
+      "effet": {
+        "debut": "2026-03-01",
+        "fin": "2026-12-31",
+        "condition": "Toutes entreprises : premier jour du mois civil suivant la publication de l'arrêté d'extension (JO du 4 février 2026)."
+      },
+      "champ": {
+        "territoire": "Pays de la Loire",
+        "region": "Pays de la Loire"
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-23",
+      "source": [
+        {
+          "texte": "KALITEXT000053504214",
+          "titre_texte": "Pays de la Loire Accord du 7 novembre 2025 relatif aux salaires minimaux",
+          "article": "KALIARTI000053504217",
+          "num": "1er",
+          "extension": "2026-02-04"
+        }
+      ],
+      "parametres": {
+        "unite": "mensuel",
+        "base_horaire_mensuelle": 151.67,
+        "valeurs": [
+          {
+            "niveau": "I-1",
+            "montant": 1832.17
+          },
+          {
+            "niveau": "I-2",
+            "montant": 1850.37
+          },
+          {
+            "niveau": "II",
+            "montant": 1864.02
+          },
+          {
+            "niveau": "III-1",
+            "montant": 2064.23
+          },
+          {
+            "niveau": "III-2",
+            "montant": 2244.72
+          },
+          {
+            "niveau": "IV-1",
+            "montant": 2425.2
+          },
+          {
+            "niveau": "IV-2",
+            "montant": 2607.21
+          }
+        ]
+      }
+    },
+    {
+      "id": "minima.pays_de_la_loire.2027-01",
+      "theme": "minima",
+      "effet": {
+        "debut": "2027-01-01",
+        "condition": "Toutes entreprises : extension publiée au Journal officiel du 19 décembre 2026 ; entrée en vigueur le premier jour du mois civil suivant."
+      },
+      "champ": {
+        "territoire": "Pays de la Loire",
+        "region": "Pays de la Loire"
+      },
+      "statut": "brouillon",
+      "verifie_le": "2026-12-23",
+      "source": [
+        {
+          "num": "art. 1er",
+          "titre_texte": "Pays de la Loire : accord du 8 octobre 2026 relatif aux salaires minimaux",
+          "extension": "2026-12-19",
+          "url": "https://presse.tripalio.fr/wp-content/uploads/2026/11/IDCC-1596-IDCC-1597-Accord-regional-salaires-Pays-de-la-Loire-.pdf"
+        },
+        {
+          "num": "Arrêté d'extension",
+          "titre_texte": "Journal officiel du 19 décembre 2026",
+          "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055296540"
+        }
+      ],
+      "parametres": {
+        "unite": "mensuel",
+        "base_horaire_mensuelle": 151.67,
+        "valeurs": [
+          {
+            "niveau": "I-1",
+            "montant": 1868.57
+          },
+          {
+            "niveau": "I-2",
+            "montant": 1886.77
+          },
+          {
+            "niveau": "II",
+            "montant": 1901.94
+          },
+          {
+            "niveau": "III-1",
+            "montant": 2105.18
+          },
+          {
+            "niveau": "III-2",
+            "montant": 2290.22
+          },
+          {
+            "niveau": "IV-1",
+            "montant": 2475.25
+          },
+          {
+            "niveau": "IV-2",
+            "montant": 2660.29
+          }
+        ]
+      },
+      "notes": [
+        "Accord étendu, pas encore publié dans la base KALI au 23/12/2026 : montants relevés sur une reproduction du texte, à confirmer sur Légifrance."
       ]
     },
     {
@@ -547,7 +1430,8 @@
         "categories": [
           "ouvrier"
         ],
-        "territoire": "Allier, Cantal, Haute-Loire, Puy-de-Dôme"
+        "territoire": "Allier, Cantal, Haute-Loire, Puy-de-Dôme",
+        "region": "Auvergne-Rhône-Alpes"
       },
       "statut": "relu",
       "verifie_le": "2026-12-13",
@@ -623,7 +1507,8 @@
         "categories": [
           "ouvrier"
         ],
-        "territoire": "Rhône (entreprises situées dans la métropole de Lyon)"
+        "territoire": "Rhône (entreprises situées dans la métropole de Lyon)",
+        "region": "Auvergne-Rhône-Alpes"
       },
       "statut": "relu",
       "verifie_le": "2026-12-13",
@@ -693,7 +1578,8 @@
         "categories": [
           "ouvrier"
         ],
-        "territoire": "Rhône (entreprises situées hors de la métropole de Lyon)"
+        "territoire": "Rhône (entreprises situées hors de la métropole de Lyon)",
+        "region": "Auvergne-Rhône-Alpes"
       },
       "statut": "relu",
       "verifie_le": "2026-12-13",
@@ -770,7 +1656,8 @@
         "categories": [
           "ouvrier"
         ],
-        "territoire": "Isère"
+        "territoire": "Isère",
+        "region": "Auvergne-Rhône-Alpes"
       },
       "statut": "relu",
       "verifie_le": "2026-12-13",
@@ -846,7 +1733,8 @@
         "categories": [
           "ouvrier"
         ],
-        "territoire": "Haute-Savoie"
+        "territoire": "Haute-Savoie",
+        "region": "Auvergne-Rhône-Alpes"
       },
       "statut": "relu",
       "verifie_le": "2026-12-13",
@@ -922,7 +1810,8 @@
         "categories": [
           "ouvrier"
         ],
-        "territoire": "Savoie"
+        "territoire": "Savoie",
+        "region": "Auvergne-Rhône-Alpes"
       },
       "statut": "relu",
       "verifie_le": "2026-12-13",
@@ -932,6 +1821,13 @@
           "titre_texte": "Savoie Accord du 16 décembre 2025 relatif aux indemnités de petits déplacements au 1er janvier 2026",
           "article": "KALIARTI000054033880",
           "num": "2",
+          "extension": "2026-02-24"
+        },
+        {
+          "texte": "KALITEXT000054033876",
+          "titre_texte": "Savoie Accord du 16 décembre 2025 relatif aux indemnités de petits déplacements au 1er janvier 2026",
+          "article": "KALIARTI000054033879",
+          "num": "1er",
           "extension": "2026-02-24"
         }
       ],
@@ -973,10 +1869,10 @@
             "transport": 21.67
           }
         ],
-        "mesure": "vol d'oiseau, ou kilomètres réels quand ils sont supérieurs"
+        "mesure": "vol d'oiseau, ou kilomètres réels quand ils sont supérieurs",
+        "repas": 12.25
       },
       "notes": [
-        "Indemnité de repas : non fixée par les accords départementaux présents dans KALI ; à relever.",
         "Ouvriers non sédentaires, pour les petits déplacements quotidiens vers le chantier (titre VIII, chapitre 1)."
       ]
     },
@@ -991,7 +1887,8 @@
         "categories": [
           "ouvrier"
         ],
-        "territoire": "Loire"
+        "territoire": "Loire",
+        "region": "Auvergne-Rhône-Alpes"
       },
       "statut": "relu",
       "verifie_le": "2026-12-13",
@@ -1067,7 +1964,8 @@
         "categories": [
           "ouvrier"
         ],
-        "territoire": "Drôme, Ardèche"
+        "territoire": "Drôme, Ardèche",
+        "region": "Auvergne-Rhône-Alpes"
       },
       "statut": "relu",
       "verifie_le": "2026-12-13",
@@ -1143,7 +2041,8 @@
         "categories": [
           "ouvrier"
         ],
-        "territoire": "Ain"
+        "territoire": "Ain",
+        "region": "Auvergne-Rhône-Alpes"
       },
       "statut": "relu",
       "verifie_le": "2026-12-13",
@@ -1206,6 +2105,1508 @@
       },
       "notes": [
         "Chantiers dans les 130 communes classées en zone de montagne : trajet et transport majorés de 25 %.",
+        "Ouvriers non sédentaires, pour les petits déplacements quotidiens vers le chantier (titre VIII, chapitre 1)."
+      ]
+    },
+    {
+      "id": "deplacements.bourgogne_franche_comte.2026-09",
+      "theme": "deplacements",
+      "effet": {
+        "debut": "2026-09-05",
+        "fin": "2026-12-31",
+        "condition": "Toutes entreprises : extension publiée au Journal officiel du 4 septembre 2026 ; adhérents : dès le 1er juillet 2026."
+      },
+      "champ": {
+        "categories": [
+          "ouvrier"
+        ],
+        "territoire": "Bourgogne-Franche-Comté",
+        "region": "Bourgogne-Franche-Comté"
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-23",
+      "source": [
+        {
+          "texte": "KALITEXT000054887668",
+          "titre_texte": "Bourgogne-Franche-Comté Accord du 30 avril 2026 relatif aux indemnités de petits déplacements au 1er juillet 2026 et 1er janvier 2027",
+          "article": "KALIARTI000054887672",
+          "num": "1er",
+          "extension": "2026-09-04"
+        }
+      ],
+      "parametres": {
+        "zones": [
+          {
+            "zone": "1",
+            "km_min": 0,
+            "km_max": 10,
+            "trajet": 1.79,
+            "transport": 2.69
+          },
+          {
+            "zone": "2",
+            "km_min": 10,
+            "km_max": 20,
+            "trajet": 3.43,
+            "transport": 5.65
+          },
+          {
+            "zone": "3",
+            "km_min": 20,
+            "km_max": 30,
+            "trajet": 4.77,
+            "transport": 9.2
+          },
+          {
+            "zone": "4",
+            "km_min": 30,
+            "km_max": 40,
+            "trajet": 6.7,
+            "transport": 11.85
+          },
+          {
+            "zone": "5",
+            "km_min": 40,
+            "km_max": 50,
+            "trajet": 7.89,
+            "transport": 14.73
+          }
+        ],
+        "repas": 11.61,
+        "mesure": "zones concentriques de 10 km (art. VIII-13)"
+      },
+      "notes": [
+        "Ouvriers non sédentaires, pour les petits déplacements quotidiens vers le chantier (titre VIII, chapitre 1)."
+      ]
+    },
+    {
+      "id": "deplacements.bourgogne_franche_comte.2027-01",
+      "theme": "deplacements",
+      "effet": {
+        "debut": "2027-01-01",
+        "condition": "À compter du 1er janvier 2027 (accord du 30 avril 2026, étendu : Journal officiel du 4 septembre 2026)."
+      },
+      "champ": {
+        "categories": [
+          "ouvrier"
+        ],
+        "territoire": "Bourgogne-Franche-Comté",
+        "region": "Bourgogne-Franche-Comté"
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-23",
+      "source": [
+        {
+          "texte": "KALITEXT000054887668",
+          "titre_texte": "Bourgogne-Franche-Comté Accord du 30 avril 2026 relatif aux indemnités de petits déplacements au 1er juillet 2026 et 1er janvier 2027",
+          "article": "KALIARTI000054887672",
+          "num": "1er",
+          "extension": "2026-09-04"
+        }
+      ],
+      "parametres": {
+        "zones": [
+          {
+            "zone": "1",
+            "km_min": 0,
+            "km_max": 10,
+            "trajet": 1.8,
+            "transport": 2.7
+          },
+          {
+            "zone": "2",
+            "km_min": 10,
+            "km_max": 20,
+            "trajet": 3.45,
+            "transport": 5.68
+          },
+          {
+            "zone": "3",
+            "km_min": 20,
+            "km_max": 30,
+            "trajet": 4.79,
+            "transport": 9.24
+          },
+          {
+            "zone": "4",
+            "km_min": 30,
+            "km_max": 40,
+            "trajet": 6.73,
+            "transport": 11.9
+          },
+          {
+            "zone": "5",
+            "km_min": 40,
+            "km_max": 50,
+            "trajet": 7.93,
+            "transport": 14.8
+          }
+        ],
+        "repas": 11.67,
+        "mesure": "zones concentriques de 10 km (art. VIII-13)"
+      },
+      "notes": [
+        "Ouvriers non sédentaires, pour les petits déplacements quotidiens vers le chantier (titre VIII, chapitre 1)."
+      ]
+    },
+    {
+      "id": "deplacements.bretagne.2026-02",
+      "theme": "deplacements",
+      "effet": {
+        "debut": "2026-02-06",
+        "condition": "Toutes entreprises : extension publiée au Journal officiel du 5 février 2026 ; adhérents : dès le 1er janvier 2026."
+      },
+      "champ": {
+        "categories": [
+          "ouvrier"
+        ],
+        "territoire": "Bretagne",
+        "region": "Bretagne"
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-23",
+      "source": [
+        {
+          "texte": "KALITEXT000053715867",
+          "titre_texte": "Bretagne Accord du 27 novembre 2025 relatif aux indemnités de petits déplacements au 1er janvier 2026",
+          "article": "KALIARTI000053715871",
+          "num": "2",
+          "extension": "2026-02-05"
+        }
+      ],
+      "parametres": {
+        "zones": [
+          {
+            "zone": "1A",
+            "km_min": 0,
+            "km_max": 4,
+            "trajet": 0.47,
+            "transport": 0.58
+          },
+          {
+            "zone": "1B",
+            "km_min": 4,
+            "km_max": 10,
+            "trajet": 1.51,
+            "transport": 2.86
+          },
+          {
+            "zone": "2",
+            "km_min": 10,
+            "km_max": 20,
+            "trajet": 2.08,
+            "transport": 5.73
+          },
+          {
+            "zone": "3",
+            "km_min": 20,
+            "km_max": 30,
+            "trajet": 3.11,
+            "transport": 7.86
+          },
+          {
+            "zone": "4",
+            "km_min": 30,
+            "km_max": 40,
+            "trajet": 4.36,
+            "transport": 10.08
+          },
+          {
+            "zone": "5",
+            "km_min": 40,
+            "km_max": 50,
+            "trajet": 5.21,
+            "transport": 12.27
+          }
+        ],
+        "repas": 12.3,
+        "mesure": "zones concentriques de 10 km (art. VIII-13)"
+      },
+      "notes": [
+        "Zone 1A avec une pause de midi d'au moins 1 h 30 : l'ouvrier est réputé déjeuner chez lui, sans indemnité de repas, sauf situation contraire dans les faits.",
+        "Nouveau barème signé pour 2027 : pas encore étendu (repas et transport revalorisés).",
+        "Ouvriers non sédentaires, pour les petits déplacements quotidiens vers le chantier (titre VIII, chapitre 1)."
+      ]
+    },
+    {
+      "id": "deplacements.corse.2026-06",
+      "theme": "deplacements",
+      "effet": {
+        "debut": "2026-06-07",
+        "condition": "Toutes entreprises : extension publiée au Journal officiel du 6 juin 2026 ; adhérents : dès le 1er avril 2026."
+      },
+      "champ": {
+        "categories": [
+          "ouvrier"
+        ],
+        "territoire": "Corse",
+        "region": "Corse"
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-23",
+      "source": [
+        {
+          "texte": "KALITEXT000054092035",
+          "titre_texte": "Corse Accord du 15 décembre 2025 relatif aux indemnités de petits déplacements au 1er avril 2026",
+          "article": "KALIARTI000054092039",
+          "num": "2",
+          "extension": "2026-06-06"
+        }
+      ],
+      "parametres": {
+        "zones": [
+          {
+            "zone": "1",
+            "km_min": 0,
+            "km_max": 10,
+            "trajet": 1.56,
+            "transport": 2.54
+          },
+          {
+            "zone": "2",
+            "km_min": 10,
+            "km_max": 20,
+            "trajet": 2.9,
+            "transport": 5.26
+          },
+          {
+            "zone": "3",
+            "km_min": 20,
+            "km_max": 30,
+            "trajet": 4.24,
+            "transport": 8.22
+          },
+          {
+            "zone": "4",
+            "km_min": 30,
+            "km_max": 40,
+            "trajet": 5.69,
+            "transport": 11.26
+          },
+          {
+            "zone": "5",
+            "km_min": 40,
+            "km_max": 50,
+            "trajet": 8.55,
+            "transport": 14.36
+          },
+          {
+            "zone": "6",
+            "km_min": 50,
+            "km_max": 65,
+            "trajet": 10.89,
+            "transport": 18.18
+          },
+          {
+            "zone": "7",
+            "km_min": 65,
+            "km_max": 80,
+            "trajet": 12.91,
+            "transport": 22.25
+          }
+        ],
+        "repas": 11.0,
+        "mesure": "zones concentriques de 10 km (art. VIII-13)"
+      },
+      "notes": [
+        "Ouvriers non sédentaires, pour les petits déplacements quotidiens vers le chantier (titre VIII, chapitre 1)."
+      ]
+    },
+    {
+      "id": "deplacements.hauts_de_france.2026-11",
+      "theme": "deplacements",
+      "effet": {
+        "debut": "2026-11-01",
+        "condition": "Toutes entreprises : extension publiée au Journal officiel du 31 octobre 2026 ; adhérents : dès le 1er septembre 2026."
+      },
+      "champ": {
+        "categories": [
+          "ouvrier"
+        ],
+        "territoire": "Hauts-de-France",
+        "region": "Hauts-de-France"
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-23",
+      "source": [
+        {
+          "texte": "KALITEXT000055133883",
+          "titre_texte": "Hauts-de-France Accord du 10 juillet 2026 relatif aux indemnités de petits déplacements",
+          "article": "KALIARTI000055133886",
+          "num": "1er",
+          "extension": "2026-10-31"
+        }
+      ],
+      "parametres": {
+        "zones": [
+          {
+            "zone": "1",
+            "km_min": 0,
+            "km_max": 10,
+            "trajet": 1.57,
+            "transport": 2.76
+          },
+          {
+            "zone": "2",
+            "km_min": 10,
+            "km_max": 20,
+            "trajet": 3.14,
+            "transport": 6.56
+          },
+          {
+            "zone": "3",
+            "km_min": 20,
+            "km_max": 30,
+            "trajet": 4.71,
+            "transport": 10.14
+          },
+          {
+            "zone": "4",
+            "km_min": 30,
+            "km_max": 40,
+            "trajet": 6.28,
+            "transport": 13.33
+          },
+          {
+            "zone": "5",
+            "km_min": 40,
+            "km_max": 50,
+            "trajet": 7.86,
+            "transport": 17.04
+          }
+        ],
+        "repas": 14.0,
+        "mesure": "zones concentriques de 10 km (art. VIII-13)"
+      },
+      "notes": [
+        "Ouvriers non sédentaires, pour les petits déplacements quotidiens vers le chantier (titre VIII, chapitre 1)."
+      ]
+    },
+    {
+      "id": "deplacements.ile_de_france.2026-02",
+      "theme": "deplacements",
+      "effet": {
+        "debut": "2026-02-05",
+        "condition": "Toutes entreprises : date de publication de l'arrêté d'extension (JO du 5 février 2026)."
+      },
+      "champ": {
+        "categories": [
+          "ouvrier"
+        ],
+        "territoire": "Île-de-France",
+        "region": "Île-de-France"
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-23",
+      "source": [
+        {
+          "texte": "KALITEXT000053504204",
+          "titre_texte": "Île-de-France Accord du 5 novembre 2025 relatif aux indemnités de petits déplacements",
+          "article": "KALIARTI000053504208",
+          "num": "2",
+          "extension": "2026-02-05"
+        }
+      ],
+      "parametres": {
+        "zones": [
+          {
+            "zone": "1",
+            "km_min": 0,
+            "km_max": 10,
+            "trajet": 2.54,
+            "transport": 2.69
+          },
+          {
+            "zone": "2",
+            "km_min": 10,
+            "km_max": 20,
+            "trajet": 3.44,
+            "transport": 3.39
+          },
+          {
+            "zone": "3",
+            "km_min": 20,
+            "km_max": 30,
+            "trajet": 5.07,
+            "transport": 5.07
+          },
+          {
+            "zone": "4",
+            "km_min": 30,
+            "km_max": 40,
+            "trajet": 5.78,
+            "transport": 6.33
+          },
+          {
+            "zone": "5",
+            "km_min": 40,
+            "km_max": 50,
+            "trajet": 7.29,
+            "transport": 8.07
+          },
+          {
+            "zone": "6",
+            "km_min": 50,
+            "trajet": 8.23,
+            "transport": 9.55
+          }
+        ],
+        "repas": 11.85,
+        "mesure": "zones concentriques de 10 km (art. VIII-13)"
+      },
+      "notes": [
+        "Zone 6 : au-delà de 50 km, tant que les conditions du grand déplacement ne sont pas réunies (accord du 7 novembre 2024).",
+        "Ouvriers non sédentaires, pour les petits déplacements quotidiens vers le chantier (titre VIII, chapitre 1)."
+      ]
+    },
+    {
+      "id": "deplacements.normandie.2026-05",
+      "theme": "deplacements",
+      "effet": {
+        "debut": "2026-05-11",
+        "condition": "Toutes entreprises : extension publiée au Journal officiel du 10 mai 2026 ; adhérents : dès le 1er avril 2026."
+      },
+      "champ": {
+        "categories": [
+          "ouvrier"
+        ],
+        "territoire": "Normandie",
+        "region": "Normandie"
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-23",
+      "source": [
+        {
+          "texte": "KALITEXT000054303871",
+          "titre_texte": "Normandie Accord du 10 février 2026 relatif aux indemnités de petits déplacements",
+          "article": "KALIARTI000054303874",
+          "num": "2",
+          "extension": "2026-05-10"
+        }
+      ],
+      "parametres": {
+        "zones": [
+          {
+            "zone": "1",
+            "km_min": 0,
+            "km_max": 10,
+            "trajet": 1.68,
+            "transport": 3.04
+          },
+          {
+            "zone": "2",
+            "km_min": 10,
+            "km_max": 20,
+            "trajet": 3.36,
+            "transport": 6.7
+          },
+          {
+            "zone": "3",
+            "km_min": 20,
+            "km_max": 30,
+            "trajet": 5.03,
+            "transport": 10.05
+          },
+          {
+            "zone": "4",
+            "km_min": 30,
+            "km_max": 40,
+            "trajet": 6.67,
+            "transport": 14.08
+          },
+          {
+            "zone": "5",
+            "km_min": 40,
+            "km_max": 50,
+            "trajet": 8.39,
+            "transport": 18.1
+          }
+        ],
+        "repas": 12.5,
+        "mesure": "zones concentriques de 10 km (art. VIII-13)"
+      },
+      "notes": [
+        "Ouvriers non sédentaires, pour les petits déplacements quotidiens vers le chantier (titre VIII, chapitre 1)."
+      ]
+    },
+    {
+      "id": "deplacements.nouvelle_aquitaine.2026-01",
+      "theme": "deplacements",
+      "effet": {
+        "debut": "2026-01-18",
+        "condition": "Toutes entreprises : extension publiée au Journal officiel du 17 janvier 2026 ; adhérents : dès le 1er janvier 2026."
+      },
+      "champ": {
+        "categories": [
+          "ouvrier"
+        ],
+        "territoire": "Nouvelle-Aquitaine",
+        "region": "Nouvelle-Aquitaine"
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-23",
+      "source": [
+        {
+          "texte": "KALITEXT000053497386",
+          "titre_texte": "Nouvelle-Aquitaine Accord du 22 octobre 2025 relatif aux indemnités de petits déplacements",
+          "article": "KALIARTI000053497389",
+          "num": "2",
+          "extension": "2026-01-17"
+        }
+      ],
+      "parametres": {
+        "zones": [
+          {
+            "zone": "1A",
+            "trajet": 0.74,
+            "transport": 0.89
+          },
+          {
+            "zone": "1B",
+            "trajet": 1.67,
+            "transport": 2.35
+          },
+          {
+            "zone": "2",
+            "km_min": 10,
+            "km_max": 20,
+            "trajet": 3.45,
+            "transport": 5.12
+          },
+          {
+            "zone": "3",
+            "km_min": 20,
+            "km_max": 30,
+            "trajet": 4.9,
+            "transport": 8.5
+          },
+          {
+            "zone": "4",
+            "km_min": 30,
+            "km_max": 40,
+            "trajet": 6.37,
+            "transport": 11.93
+          },
+          {
+            "zone": "5",
+            "km_min": 40,
+            "km_max": 50,
+            "trajet": 7.88,
+            "transport": 15.33
+          }
+        ],
+        "repas": 11.2,
+        "mesure": "zones concentriques de 10 km (art. VIII-13)"
+      },
+      "notes": [
+        "Limites des sous-zones 1A et 1B non rappelées par l'accord.",
+        "Nouveaux accords signés le 14 octobre 2026 : extension demandée (avis au Journal officiel du 6 décembre 2026), pas encore obligatoires pour toutes les entreprises.",
+        "Ouvriers non sédentaires, pour les petits déplacements quotidiens vers le chantier (titre VIII, chapitre 1)."
+      ]
+    },
+    {
+      "id": "deplacements.occitanie.2026-05",
+      "theme": "deplacements",
+      "effet": {
+        "debut": "2026-05-30",
+        "condition": "Toutes entreprises : extension publiée au Journal officiel du 29 mai 2026 ; adhérents : dès le 1er mai 2026."
+      },
+      "champ": {
+        "categories": [
+          "ouvrier"
+        ],
+        "territoire": "Occitanie",
+        "region": "Occitanie"
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-23",
+      "source": [
+        {
+          "texte": "KALITEXT000054337431",
+          "titre_texte": "Occitanie Accord du 13 février 2026 relatif aux indemnités de petits déplacements au 1er mai 2026",
+          "article": "KALIARTI000054337435",
+          "num": "2",
+          "extension": "2026-05-29"
+        }
+      ],
+      "parametres": {
+        "zones": [
+          {
+            "zone": "1A",
+            "trajet": 2.06,
+            "transport": 3.19
+          },
+          {
+            "zone": "1B",
+            "trajet": 2.06,
+            "transport": 3.19
+          },
+          {
+            "zone": "2",
+            "km_min": 10,
+            "km_max": 20,
+            "trajet": 4.38,
+            "transport": 6.43
+          },
+          {
+            "zone": "3",
+            "km_min": 20,
+            "km_max": 30,
+            "trajet": 5.58,
+            "transport": 9.59
+          },
+          {
+            "zone": "4",
+            "km_min": 30,
+            "km_max": 40,
+            "trajet": 7.42,
+            "transport": 12.7
+          },
+          {
+            "zone": "5",
+            "km_min": 40,
+            "km_max": 50,
+            "trajet": 9.4,
+            "transport": 16.13
+          }
+        ],
+        "repas": 13.2,
+        "mesure": "zones concentriques de 10 km (art. VIII-13)"
+      },
+      "notes": [
+        "Limites des sous-zones 1A et 1B non rappelées par l'accord.",
+        "Ouvriers non sédentaires, pour les petits déplacements quotidiens vers le chantier (titre VIII, chapitre 1)."
+      ]
+    },
+    {
+      "id": "deplacements.provence_alpes_cote_d_azur.2026-10",
+      "theme": "deplacements",
+      "effet": {
+        "debut": "2026-10-17",
+        "condition": "Toutes entreprises : extension publiée au Journal officiel du 16 octobre 2026 ; adhérents : dès le 1er septembre 2026."
+      },
+      "champ": {
+        "categories": [
+          "ouvrier"
+        ],
+        "territoire": "Provence-Alpes-Côte d'Azur",
+        "region": "Provence-Alpes-Côte d'Azur"
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-23",
+      "source": [
+        {
+          "texte": "KALITEXT000055056165",
+          "titre_texte": "PACA Accord du 6 juillet 2026 relatif à l'indemnité de petits déplacements",
+          "article": "KALIARTI000055056171",
+          "num": "3",
+          "extension": "2026-10-16"
+        },
+        {
+          "texte": "KALITEXT000055056165",
+          "titre_texte": "PACA Accord du 6 juillet 2026 relatif à l'indemnité de petits déplacements",
+          "article": "KALIARTI000055056172",
+          "num": "4",
+          "extension": "2026-10-16"
+        },
+        {
+          "texte": "KALITEXT000055056165",
+          "titre_texte": "PACA Accord du 6 juillet 2026 relatif à l'indemnité de petits déplacements",
+          "article": "KALIARTI000055056173",
+          "num": "5",
+          "extension": "2026-10-16"
+        }
+      ],
+      "parametres": {
+        "zones": [
+          {
+            "zone": "1",
+            "km_min": 0,
+            "km_max": 10,
+            "trajet": 2.05,
+            "transport": 3.8
+          },
+          {
+            "zone": "2",
+            "km_min": 10,
+            "km_max": 20,
+            "trajet": 3.25,
+            "transport": 6.68
+          },
+          {
+            "zone": "3",
+            "km_min": 20,
+            "km_max": 30,
+            "trajet": 4.38,
+            "transport": 8.98
+          },
+          {
+            "zone": "4",
+            "km_min": 30,
+            "km_max": 40,
+            "trajet": 5.81,
+            "transport": 11.71
+          },
+          {
+            "zone": "5",
+            "km_min": 40,
+            "km_max": 50,
+            "trajet": 6.9,
+            "transport": 15.39
+          }
+        ],
+        "repas": 12.6,
+        "mesure": "zones concentriques de 10 km (art. VIII-13)"
+      },
+      "notes": [
+        "Ouvriers non sédentaires, pour les petits déplacements quotidiens vers le chantier (titre VIII, chapitre 1)."
+      ]
+    },
+    {
+      "id": "deplacements.pays_de_la_loire.2026-03",
+      "theme": "deplacements",
+      "effet": {
+        "debut": "2026-03-01",
+        "fin": "2026-12-31",
+        "condition": "Toutes entreprises : premier jour du mois civil suivant la publication de l'arrêté d'extension (JO du 4 février 2026)."
+      },
+      "champ": {
+        "categories": [
+          "ouvrier"
+        ],
+        "territoire": "Pays de la Loire",
+        "region": "Pays de la Loire"
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-23",
+      "source": [
+        {
+          "texte": "KALITEXT000053504226",
+          "titre_texte": "Pays de la Loire Accord du 7 novembre 2025 relatif aux indemnités de petits déplacements (repas, transports, trajets)",
+          "article": "KALIARTI000053504229",
+          "num": "1er",
+          "extension": "2026-02-04"
+        },
+        {
+          "texte": "KALITEXT000053504226",
+          "titre_texte": "Pays de la Loire Accord du 7 novembre 2025 relatif aux indemnités de petits déplacements (repas, transports, trajets)",
+          "article": "KALIARTI000053504230",
+          "num": "2",
+          "extension": "2026-02-04"
+        }
+      ],
+      "parametres": {
+        "zones": [
+          {
+            "zone": "1A",
+            "km_min": 0,
+            "km_max": 5,
+            "trajet": 0.48,
+            "transport": 0.9
+          },
+          {
+            "zone": "1B",
+            "km_min": 5,
+            "km_max": 10,
+            "trajet": 0.67,
+            "transport": 1.14
+          },
+          {
+            "zone": "2",
+            "km_min": 10,
+            "km_max": 20,
+            "trajet": 1.9,
+            "transport": 4.46
+          },
+          {
+            "zone": "3",
+            "km_min": 20,
+            "km_max": 30,
+            "trajet": 4.08,
+            "transport": 8.42
+          },
+          {
+            "zone": "4",
+            "km_min": 30,
+            "km_max": 40,
+            "trajet": 5.12,
+            "transport": 12.88
+          },
+          {
+            "zone": "5",
+            "km_min": 40,
+            "km_max": 50,
+            "trajet": 6.11,
+            "transport": 19.19
+          },
+          {
+            "zone": "6",
+            "km_min": 50,
+            "km_max": 65,
+            "trajet": 6.86,
+            "transport": 20.54
+          },
+          {
+            "zone": "7",
+            "km_min": 65,
+            "km_max": 80,
+            "trajet": 8.17,
+            "transport": 24.88
+          }
+        ],
+        "repas": 12.0,
+        "mesure": "zones concentriques de 10 km (art. VIII-13)"
+      },
+      "notes": [
+        "Ouvriers non sédentaires, pour les petits déplacements quotidiens vers le chantier (titre VIII, chapitre 1)."
+      ]
+    },
+    {
+      "id": "deplacements.pays_de_la_loire.2027-01",
+      "theme": "deplacements",
+      "effet": {
+        "debut": "2027-01-01",
+        "condition": "Toutes entreprises : extension publiée au Journal officiel du 19 décembre 2026 ; entrée en vigueur le premier jour du mois civil suivant."
+      },
+      "champ": {
+        "categories": [
+          "ouvrier"
+        ],
+        "territoire": "Pays de la Loire",
+        "region": "Pays de la Loire"
+      },
+      "statut": "brouillon",
+      "verifie_le": "2026-12-23",
+      "source": [
+        {
+          "num": "art. 1er et 2",
+          "titre_texte": "Pays de la Loire : accord du 8 octobre 2026 relatif aux indemnités de petits déplacements",
+          "extension": "2026-12-19",
+          "url": "https://presse.tripalio.fr/wp-content/uploads/2026/11/IDCC-1596-IDCC-1597-Accord-regional-IPD-Pays-de-la-Loire.pdf"
+        },
+        {
+          "num": "Arrêté d'extension",
+          "titre_texte": "Journal officiel du 19 décembre 2026",
+          "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055296540"
+        }
+      ],
+      "parametres": {
+        "zones": [
+          {
+            "zone": "1A",
+            "km_min": 0,
+            "km_max": 5,
+            "trajet": 0.48,
+            "transport": 0.92
+          },
+          {
+            "zone": "1B",
+            "km_min": 5,
+            "km_max": 10,
+            "trajet": 0.67,
+            "transport": 1.16
+          },
+          {
+            "zone": "2",
+            "km_min": 10,
+            "km_max": 20,
+            "trajet": 1.9,
+            "transport": 4.55
+          },
+          {
+            "zone": "3",
+            "km_min": 20,
+            "km_max": 30,
+            "trajet": 4.08,
+            "transport": 8.59
+          },
+          {
+            "zone": "4",
+            "km_min": 30,
+            "km_max": 40,
+            "trajet": 5.12,
+            "transport": 13.14
+          },
+          {
+            "zone": "5",
+            "km_min": 40,
+            "km_max": 50,
+            "trajet": 6.11,
+            "transport": 19.57
+          },
+          {
+            "zone": "6",
+            "km_min": 50,
+            "km_max": 65,
+            "trajet": 6.86,
+            "transport": 20.95
+          },
+          {
+            "zone": "7",
+            "km_min": 65,
+            "km_max": 80,
+            "trajet": 8.17,
+            "transport": 25.38
+          }
+        ],
+        "repas": 12.5,
+        "mesure": "zones concentriques de 10 km (art. VIII-13)"
+      },
+      "notes": [
+        "Accord étendu, pas encore publié dans la base KALI au 23/12/2026 : montants relevés sur une reproduction du texte, à confirmer sur Légifrance.",
+        "Ouvriers non sédentaires, pour les petits déplacements quotidiens vers le chantier (titre VIII, chapitre 1)."
+      ]
+    },
+    {
+      "id": "deplacements.alsace.2025-05",
+      "theme": "deplacements",
+      "effet": {
+        "debut": "2025-05-04",
+        "fin": "2026-12-19",
+        "condition": "Toutes entreprises : extension publiée au Journal officiel du 3 mai 2025 ; adhérents : dès le 1er mars 2025."
+      },
+      "champ": {
+        "categories": [
+          "ouvrier"
+        ],
+        "territoire": "Alsace (Grand Est)",
+        "region": "Grand Est"
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-23",
+      "source": [
+        {
+          "texte": "KALITEXT000051664746",
+          "titre_texte": "Grand Est Accord du 16 janvier 2025 relatif aux indemnités de petits déplacements",
+          "article": "KALIARTI000051664750",
+          "num": "2",
+          "extension": "2025-05-03"
+        }
+      ],
+      "parametres": {
+        "zones": [
+          {
+            "zone": "1",
+            "km_min": 0,
+            "km_max": 10,
+            "trajet": 2,
+            "transport": 2.8
+          },
+          {
+            "zone": "2",
+            "km_min": 10,
+            "km_max": 20,
+            "trajet": 3.15,
+            "transport": 3.95
+          },
+          {
+            "zone": "3",
+            "km_min": 20,
+            "km_max": 30,
+            "trajet": 4.6,
+            "transport": 5
+          },
+          {
+            "zone": "4",
+            "km_min": 30,
+            "km_max": 40,
+            "trajet": 5.75,
+            "transport": 6.9
+          },
+          {
+            "zone": "5",
+            "km_min": 40,
+            "km_max": 50,
+            "trajet": 7.0,
+            "transport": 8.2
+          }
+        ],
+        "repas": 11.8,
+        "mesure": "zones concentriques de 10 km (art. VIII-13)"
+      },
+      "notes": [
+        "Ouvriers non sédentaires, pour les petits déplacements quotidiens vers le chantier (titre VIII, chapitre 1)."
+      ]
+    },
+    {
+      "id": "deplacements.alsace.2026-12",
+      "theme": "deplacements",
+      "effet": {
+        "debut": "2026-12-20",
+        "condition": "Toutes entreprises : extension publiée au Journal officiel du 19 décembre 2026 ; adhérents : dès le 1er novembre 2026."
+      },
+      "champ": {
+        "categories": [
+          "ouvrier"
+        ],
+        "territoire": "Alsace (Grand Est)",
+        "region": "Grand Est"
+      },
+      "statut": "brouillon",
+      "verifie_le": "2026-12-23",
+      "source": [
+        {
+          "num": "art. 2 et 3",
+          "titre_texte": "Grand Est : accord du 28 septembre 2026 relatif aux indemnités de petits déplacements",
+          "extension": "2026-12-19",
+          "url": "https://presse.tripalio.fr/wp-content/uploads/2026/12/IDCC-1596-Avenant-regional-indemnites-de-repas-Grand-Est.pdf"
+        },
+        {
+          "num": "Arrêté d'extension",
+          "titre_texte": "Journal officiel du 19 décembre 2026",
+          "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055296653"
+        },
+        {
+          "texte": "KALITEXT000051664746",
+          "titre_texte": "Grand Est Accord du 16 janvier 2025 relatif aux indemnités de petits déplacements",
+          "article": "KALIARTI000051664750",
+          "num": "2",
+          "extension": "2025-05-03"
+        }
+      ],
+      "parametres": {
+        "zones": [
+          {
+            "zone": "1",
+            "km_min": 0,
+            "km_max": 10,
+            "trajet": 2,
+            "transport": 2.8
+          },
+          {
+            "zone": "2",
+            "km_min": 10,
+            "km_max": 20,
+            "trajet": 3.15,
+            "transport": 3.95
+          },
+          {
+            "zone": "3",
+            "km_min": 20,
+            "km_max": 30,
+            "trajet": 4.6,
+            "transport": 5
+          },
+          {
+            "zone": "4",
+            "km_min": 30,
+            "km_max": 40,
+            "trajet": 5.75,
+            "transport": 6.9
+          },
+          {
+            "zone": "5",
+            "km_min": 40,
+            "km_max": 50,
+            "trajet": 7.0,
+            "transport": 8.2
+          }
+        ],
+        "repas": 12.0,
+        "mesure": "zones concentriques de 10 km (art. VIII-13)"
+      },
+      "notes": [
+        "L'accord du 28 septembre 2026 porte le repas à 12 € et laisse le trajet et le transport de l'accord du 16 janvier 2025 inchangés.",
+        "Accord étendu, pas encore publié dans la base KALI au 23/12/2026 : montants relevés sur une reproduction du texte, à confirmer sur Légifrance.",
+        "Ouvriers non sédentaires, pour les petits déplacements quotidiens vers le chantier (titre VIII, chapitre 1)."
+      ]
+    },
+    {
+      "id": "deplacements.lorraine.2025-05",
+      "theme": "deplacements",
+      "effet": {
+        "debut": "2025-05-04",
+        "fin": "2026-12-19",
+        "condition": "Toutes entreprises : extension publiée au Journal officiel du 3 mai 2025 ; adhérents : dès le 1er mars 2025."
+      },
+      "champ": {
+        "categories": [
+          "ouvrier"
+        ],
+        "territoire": "Lorraine (Grand Est)",
+        "region": "Grand Est"
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-23",
+      "source": [
+        {
+          "texte": "KALITEXT000051664746",
+          "titre_texte": "Grand Est Accord du 16 janvier 2025 relatif aux indemnités de petits déplacements",
+          "article": "KALIARTI000051664750",
+          "num": "2",
+          "extension": "2025-05-03"
+        }
+      ],
+      "parametres": {
+        "zones": [
+          {
+            "zone": "1",
+            "km_min": 0,
+            "km_max": 10,
+            "trajet": 2,
+            "transport": 2.8
+          },
+          {
+            "zone": "2",
+            "km_min": 10,
+            "km_max": 20,
+            "trajet": 3.15,
+            "transport": 4.7
+          },
+          {
+            "zone": "3",
+            "km_min": 20,
+            "km_max": 30,
+            "trajet": 4.6,
+            "transport": 7.6
+          },
+          {
+            "zone": "4",
+            "km_min": 30,
+            "km_max": 40,
+            "trajet": 5.75,
+            "transport": 11.45
+          },
+          {
+            "zone": "5",
+            "km_min": 40,
+            "km_max": 50,
+            "trajet": 7.4,
+            "transport": 13.35
+          }
+        ],
+        "repas": 11.8,
+        "mesure": "zones concentriques de 10 km (art. VIII-13)"
+      },
+      "notes": [
+        "Ouvriers non sédentaires, pour les petits déplacements quotidiens vers le chantier (titre VIII, chapitre 1)."
+      ]
+    },
+    {
+      "id": "deplacements.lorraine.2026-12",
+      "theme": "deplacements",
+      "effet": {
+        "debut": "2026-12-20",
+        "condition": "Toutes entreprises : extension publiée au Journal officiel du 19 décembre 2026 ; adhérents : dès le 1er novembre 2026."
+      },
+      "champ": {
+        "categories": [
+          "ouvrier"
+        ],
+        "territoire": "Lorraine (Grand Est)",
+        "region": "Grand Est"
+      },
+      "statut": "brouillon",
+      "verifie_le": "2026-12-23",
+      "source": [
+        {
+          "num": "art. 2 et 3",
+          "titre_texte": "Grand Est : accord du 28 septembre 2026 relatif aux indemnités de petits déplacements",
+          "extension": "2026-12-19",
+          "url": "https://presse.tripalio.fr/wp-content/uploads/2026/12/IDCC-1596-Avenant-regional-indemnites-de-repas-Grand-Est.pdf"
+        },
+        {
+          "num": "Arrêté d'extension",
+          "titre_texte": "Journal officiel du 19 décembre 2026",
+          "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055296653"
+        },
+        {
+          "texte": "KALITEXT000051664746",
+          "titre_texte": "Grand Est Accord du 16 janvier 2025 relatif aux indemnités de petits déplacements",
+          "article": "KALIARTI000051664750",
+          "num": "2",
+          "extension": "2025-05-03"
+        }
+      ],
+      "parametres": {
+        "zones": [
+          {
+            "zone": "1",
+            "km_min": 0,
+            "km_max": 10,
+            "trajet": 2,
+            "transport": 2.8
+          },
+          {
+            "zone": "2",
+            "km_min": 10,
+            "km_max": 20,
+            "trajet": 3.15,
+            "transport": 4.7
+          },
+          {
+            "zone": "3",
+            "km_min": 20,
+            "km_max": 30,
+            "trajet": 4.6,
+            "transport": 7.6
+          },
+          {
+            "zone": "4",
+            "km_min": 30,
+            "km_max": 40,
+            "trajet": 5.75,
+            "transport": 11.45
+          },
+          {
+            "zone": "5",
+            "km_min": 40,
+            "km_max": 50,
+            "trajet": 7.4,
+            "transport": 13.35
+          }
+        ],
+        "repas": 12.0,
+        "mesure": "zones concentriques de 10 km (art. VIII-13)"
+      },
+      "notes": [
+        "L'accord du 28 septembre 2026 porte le repas à 12 € et laisse le trajet et le transport de l'accord du 16 janvier 2025 inchangés.",
+        "Accord étendu, pas encore publié dans la base KALI au 23/12/2026 : montants relevés sur une reproduction du texte, à confirmer sur Légifrance.",
+        "Ouvriers non sédentaires, pour les petits déplacements quotidiens vers le chantier (titre VIII, chapitre 1)."
+      ]
+    },
+    {
+      "id": "deplacements.champagne_ardenne.2025-05",
+      "theme": "deplacements",
+      "effet": {
+        "debut": "2025-05-04",
+        "fin": "2026-12-19",
+        "condition": "Toutes entreprises : extension publiée au Journal officiel du 3 mai 2025 ; adhérents : dès le 1er mars 2025."
+      },
+      "champ": {
+        "categories": [
+          "ouvrier"
+        ],
+        "territoire": "Champagne-Ardenne (Grand Est)",
+        "region": "Grand Est"
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-23",
+      "source": [
+        {
+          "texte": "KALITEXT000051664746",
+          "titre_texte": "Grand Est Accord du 16 janvier 2025 relatif aux indemnités de petits déplacements",
+          "article": "KALIARTI000051664750",
+          "num": "2",
+          "extension": "2025-05-03"
+        }
+      ],
+      "parametres": {
+        "zones": [
+          {
+            "zone": "1",
+            "km_min": 0,
+            "km_max": 10,
+            "trajet": 2,
+            "transport": 2.8
+          },
+          {
+            "zone": "2",
+            "km_min": 10,
+            "km_max": 20,
+            "trajet": 3.15,
+            "transport": 4.7
+          },
+          {
+            "zone": "3",
+            "km_min": 20,
+            "km_max": 30,
+            "trajet": 4.6,
+            "transport": 7.45
+          },
+          {
+            "zone": "4",
+            "km_min": 30,
+            "km_max": 40,
+            "trajet": 5.75,
+            "transport": 9.8
+          },
+          {
+            "zone": "5",
+            "km_min": 40,
+            "km_max": 50,
+            "trajet": 8.25,
+            "transport": 11.8
+          }
+        ],
+        "repas": 11.8,
+        "mesure": "zones concentriques de 10 km (art. VIII-13)"
+      },
+      "notes": [
+        "Ouvriers non sédentaires, pour les petits déplacements quotidiens vers le chantier (titre VIII, chapitre 1)."
+      ]
+    },
+    {
+      "id": "deplacements.champagne_ardenne.2026-12",
+      "theme": "deplacements",
+      "effet": {
+        "debut": "2026-12-20",
+        "condition": "Toutes entreprises : extension publiée au Journal officiel du 19 décembre 2026 ; adhérents : dès le 1er novembre 2026."
+      },
+      "champ": {
+        "categories": [
+          "ouvrier"
+        ],
+        "territoire": "Champagne-Ardenne (Grand Est)",
+        "region": "Grand Est"
+      },
+      "statut": "brouillon",
+      "verifie_le": "2026-12-23",
+      "source": [
+        {
+          "num": "art. 2 et 3",
+          "titre_texte": "Grand Est : accord du 28 septembre 2026 relatif aux indemnités de petits déplacements",
+          "extension": "2026-12-19",
+          "url": "https://presse.tripalio.fr/wp-content/uploads/2026/12/IDCC-1596-Avenant-regional-indemnites-de-repas-Grand-Est.pdf"
+        },
+        {
+          "num": "Arrêté d'extension",
+          "titre_texte": "Journal officiel du 19 décembre 2026",
+          "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055296653"
+        },
+        {
+          "texte": "KALITEXT000051664746",
+          "titre_texte": "Grand Est Accord du 16 janvier 2025 relatif aux indemnités de petits déplacements",
+          "article": "KALIARTI000051664750",
+          "num": "2",
+          "extension": "2025-05-03"
+        }
+      ],
+      "parametres": {
+        "zones": [
+          {
+            "zone": "1",
+            "km_min": 0,
+            "km_max": 10,
+            "trajet": 2,
+            "transport": 2.8
+          },
+          {
+            "zone": "2",
+            "km_min": 10,
+            "km_max": 20,
+            "trajet": 3.15,
+            "transport": 4.7
+          },
+          {
+            "zone": "3",
+            "km_min": 20,
+            "km_max": 30,
+            "trajet": 4.6,
+            "transport": 7.45
+          },
+          {
+            "zone": "4",
+            "km_min": 30,
+            "km_max": 40,
+            "trajet": 5.75,
+            "transport": 9.8
+          },
+          {
+            "zone": "5",
+            "km_min": 40,
+            "km_max": 50,
+            "trajet": 8.25,
+            "transport": 11.8
+          }
+        ],
+        "repas": 12.0,
+        "mesure": "zones concentriques de 10 km (art. VIII-13)"
+      },
+      "notes": [
+        "L'accord du 28 septembre 2026 porte le repas à 12 € et laisse le trajet et le transport de l'accord du 16 janvier 2025 inchangés.",
+        "Accord étendu, pas encore publié dans la base KALI au 23/12/2026 : montants relevés sur une reproduction du texte, à confirmer sur Légifrance.",
+        "Ouvriers non sédentaires, pour les petits déplacements quotidiens vers le chantier (titre VIII, chapitre 1)."
+      ]
+    },
+    {
+      "id": "deplacements.centre_val_de_loire.2026-08",
+      "theme": "deplacements",
+      "effet": {
+        "debut": "2026-08-05",
+        "condition": "Toutes entreprises : extension publiée au Journal officiel du 4 août 2026 ; adhérents : dès le 1er mai 2026."
+      },
+      "champ": {
+        "categories": [
+          "ouvrier"
+        ],
+        "territoire": "Centre-Val de Loire",
+        "region": "Centre-Val de Loire"
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-23",
+      "source": [
+        {
+          "texte": "KALITEXT000054936683",
+          "titre_texte": "Centre-Val de Loire Avenant du 10 avril 2026 relatif aux indemnités de petits déplacements au 1er mai 2026",
+          "article": "KALIARTI000054936688",
+          "num": "3",
+          "extension": "2026-08-04"
+        },
+        {
+          "texte": "KALITEXT000054936683",
+          "titre_texte": "Centre-Val de Loire Avenant du 10 avril 2026 relatif aux indemnités de petits déplacements au 1er mai 2026",
+          "article": "KALIARTI000054936689",
+          "num": "4",
+          "extension": "2026-08-04"
+        },
+        {
+          "texte": "KALITEXT000054936683",
+          "titre_texte": "Centre-Val de Loire Avenant du 10 avril 2026 relatif aux indemnités de petits déplacements au 1er mai 2026",
+          "article": "KALIARTI000054936690",
+          "num": "5",
+          "extension": "2026-08-04"
+        }
+      ],
+      "parametres": {
+        "zones": [
+          {
+            "zone": "1A",
+            "km_min": 0,
+            "km_max": 3,
+            "trajet": 0.42,
+            "transport": 0.54
+          },
+          {
+            "zone": "1B",
+            "km_min": 3,
+            "km_max": 10,
+            "trajet": 2.63,
+            "transport": 3.82
+          },
+          {
+            "zone": "2",
+            "km_min": 10,
+            "km_max": 20,
+            "trajet": 4.29,
+            "transport": 8.03
+          },
+          {
+            "zone": "3",
+            "km_min": 20,
+            "km_max": 30,
+            "trajet": 5.28,
+            "transport": 11.87
+          },
+          {
+            "zone": "4",
+            "km_min": 30,
+            "km_max": 40,
+            "trajet": 6.62,
+            "transport": 16.43
+          },
+          {
+            "zone": "5",
+            "km_min": 40,
+            "km_max": 50,
+            "trajet": 8.25,
+            "transport": 21.02
+          }
+        ],
+        "repas": 11.17,
+        "mesure": "zones concentriques de 10 km (art. VIII-13)"
+      },
+      "notes": [
         "Ouvriers non sédentaires, pour les petits déplacements quotidiens vers le chantier (titre VIII, chapitre 1)."
       ]
     },
@@ -1814,7 +4215,7 @@
     "nuit": "Pas de disposition nationale sur le travail de nuit relevée : l'accord Nord - Pas-de-Calais du 3 octobre 2014 (100 %, 20 h - 6 h, panier de nuit) et l'accord de l'Isère du 9 décembre 2019 sont régionaux."
   },
   "notes": [
-    "Minima régionaux : seule la région Auvergne-Rhône-Alpes est modélisée (région test).",
-    "Indemnités de petits déplacements : relevées pour la région Auvergne-Rhône-Alpes (accords départementaux et régionaux en vigueur en 2026)."
+    "Minima fixés par accord régional : les 13 régions de métropole sont relevées. Outre-mer : non couvert ici (conventions locales propres à chaque territoire).",
+    "Indemnités de petits déplacements : relevées pour les 13 régions (accords régionaux ou départementaux)."
   ]
 }

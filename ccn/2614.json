@@ -114,7 +114,8 @@
         "condition": "Lendemain de la publication de l'arrêté d'extension (JO du 30 mars 2024)."
       },
       "champ": {
-        "territoire": "Auvergne-Rhône-Alpes"
+        "territoire": "Auvergne-Rhône-Alpes",
+        "region": "Auvergne-Rhône-Alpes"
       },
       "statut": "relu",
       "verifie_le": "2026-12-13",
@@ -165,8 +166,8 @@
         ]
       },
       "notes": [
-        "Dernier accord régional Auvergne-Rhône-Alpes publié dans KALI au 13/12/2026 (grille 2024). Les grilles 2025 et 2026 éventuelles n'y figurent pas : à vérifier auprès de la FRTP.",
-        "Base 35 heures hebdomadaires ou en moyenne sur l'année."
+        "Base 35 heures hebdomadaires ou en moyenne sur l'année.",
+        "Dernier accord régional étendu : barème 2024. La fédération régionale a pris une décision unilatérale pour 2026, réservée à ses adhérents (visible avec la case « entreprise adhérente »)."
       ]
     },
     {
@@ -183,7 +184,8 @@
           "H"
         ],
         "territoire": "Auvergne-Rhône-Alpes",
-        "activite": "ETAM en convention de forfait annuel en jours"
+        "activite": "ETAM en convention de forfait annuel en jours",
+        "region": "Auvergne-Rhône-Alpes"
       },
       "statut": "relu",
       "verifie_le": "2026-12-13",
@@ -214,7 +216,1435 @@
         ]
       },
       "notes": [
-        "Dernier accord régional Auvergne-Rhône-Alpes publié dans KALI au 13/12/2026 (grille 2024). Les grilles 2025 et 2026 éventuelles n'y figurent pas : à vérifier auprès de la FRTP."
+        "Dernier accord régional étendu : barème 2024. La fédération régionale a pris une décision unilatérale pour 2026, réservée à ses adhérents (visible avec la case « entreprise adhérente »)."
+      ]
+    },
+    {
+      "id": "minima.bourgogne_franche_comte.2026",
+      "theme": "minima",
+      "effet": {
+        "debut": "2026-03-06",
+        "condition": "Toutes entreprises : extension publiée au Journal officiel du 5 mars 2026 ; adhérents : dès le 1er janvier 2026."
+      },
+      "champ": {
+        "territoire": "Bourgogne-Franche-Comté",
+        "region": "Bourgogne-Franche-Comté"
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-23",
+      "source": [
+        {
+          "texte": "KALITEXT000053748366",
+          "titre_texte": "Bourgogne Franche-Comté Accord du 9 décembre 2025 relatif aux salaires minima hiérarchiques pour 2026",
+          "article": "KALIARTI000053748370",
+          "num": "1er",
+          "extension": "2026-03-05"
+        }
+      ],
+      "parametres": {
+        "unite": "annuel",
+        "valeurs": [
+          {
+            "niveau": "A",
+            "montant": 23287.0
+          },
+          {
+            "niveau": "B",
+            "montant": 24054.0
+          },
+          {
+            "niveau": "C",
+            "montant": 26607.0
+          },
+          {
+            "niveau": "D",
+            "montant": 29066.0
+          },
+          {
+            "niveau": "E",
+            "montant": 31634.0
+          },
+          {
+            "niveau": "F",
+            "montant": 35061.0
+          },
+          {
+            "niveau": "G",
+            "montant": 38922.0
+          },
+          {
+            "niveau": "H",
+            "montant": 39824.0
+          }
+        ]
+      }
+    },
+    {
+      "id": "minima.bourgogne_franche_comte.2026.forfait_jours",
+      "theme": "minima",
+      "effet": {
+        "debut": "2026-03-06",
+        "condition": "Toutes entreprises : extension publiée au Journal officiel du 5 mars 2026 ; adhérents : dès le 1er janvier 2026."
+      },
+      "champ": {
+        "niveaux": [
+          "F",
+          "G",
+          "H"
+        ],
+        "activite": "ETAM en convention de forfait annuel en jours",
+        "territoire": "Bourgogne-Franche-Comté",
+        "region": "Bourgogne-Franche-Comté"
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-23",
+      "source": [
+        {
+          "texte": "KALITEXT000053748366",
+          "titre_texte": "Bourgogne Franche-Comté Accord du 9 décembre 2025 relatif aux salaires minima hiérarchiques pour 2026",
+          "article": "KALIARTI000053748371",
+          "num": "2",
+          "extension": "2026-03-05"
+        }
+      ],
+      "parametres": {
+        "unite": "annuel",
+        "valeurs": [
+          {
+            "niveau": "F",
+            "montant": 40321.0
+          },
+          {
+            "niveau": "G",
+            "montant": 44761.0
+          },
+          {
+            "niveau": "H",
+            "montant": 45797.0
+          }
+        ]
+      }
+    },
+    {
+      "id": "minima.bretagne.2026",
+      "theme": "minima",
+      "effet": {
+        "debut": "2026-02-25",
+        "condition": "Toutes entreprises : extension publiée au Journal officiel du 24 février 2026 ; adhérents : dès le 1er janvier 2026."
+      },
+      "champ": {
+        "territoire": "Bretagne",
+        "region": "Bretagne"
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-23",
+      "source": [
+        {
+          "texte": "KALITEXT000054034018",
+          "titre_texte": "Bretagne Accord du 9 décembre 2025 relatif aux salaires minima hiérarchiques pour 2026",
+          "article": "KALIARTI000054034022",
+          "num": "1er",
+          "extension": "2026-02-24"
+        }
+      ],
+      "parametres": {
+        "unite": "annuel",
+        "valeurs": [
+          {
+            "niveau": "A",
+            "montant": 23941.0
+          },
+          {
+            "niveau": "B",
+            "montant": 25034.0
+          },
+          {
+            "niveau": "C",
+            "montant": 26863.0
+          },
+          {
+            "niveau": "D",
+            "montant": 29570.0
+          },
+          {
+            "niveau": "E",
+            "montant": 32110.0
+          },
+          {
+            "niveau": "F",
+            "montant": 35551.0
+          },
+          {
+            "niveau": "G",
+            "montant": 39715.0
+          },
+          {
+            "niveau": "H",
+            "montant": 41936.0
+          }
+        ]
+      },
+      "notes": [
+        "Pas d'accord 2027 : recommandation patronale de la FRTP Bretagne et de la CNATP du 9 décembre 2026, pour leurs seuls adhérents."
+      ]
+    },
+    {
+      "id": "minima.bretagne.2026.forfait_jours",
+      "theme": "minima",
+      "effet": {
+        "debut": "2026-02-25",
+        "condition": "Toutes entreprises : extension publiée au Journal officiel du 24 février 2026 ; adhérents : dès le 1er janvier 2026."
+      },
+      "champ": {
+        "niveaux": [
+          "F",
+          "G",
+          "H"
+        ],
+        "activite": "ETAM en convention de forfait annuel en jours",
+        "territoire": "Bretagne",
+        "region": "Bretagne"
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-23",
+      "source": [
+        {
+          "texte": "KALITEXT000054034018",
+          "titre_texte": "Bretagne Accord du 9 décembre 2025 relatif aux salaires minima hiérarchiques pour 2026",
+          "article": "KALIARTI000054034023",
+          "num": "2",
+          "extension": "2026-02-24"
+        }
+      ],
+      "parametres": {
+        "unite": "annuel",
+        "valeurs": [
+          {
+            "niveau": "F",
+            "montant": 40883.0
+          },
+          {
+            "niveau": "G",
+            "montant": 45673.0
+          },
+          {
+            "niveau": "H",
+            "montant": 48226.0
+          }
+        ]
+      },
+      "notes": [
+        "Pas d'accord 2027 : recommandation patronale de la FRTP Bretagne et de la CNATP du 9 décembre 2026, pour leurs seuls adhérents."
+      ]
+    },
+    {
+      "id": "minima.centre_val_de_loire.2026",
+      "theme": "minima",
+      "effet": {
+        "debut": "2026-03-21",
+        "condition": "Toutes entreprises : extension publiée au Journal officiel du 20 mars 2026 ; adhérents : dès le 1er janvier 2026."
+      },
+      "champ": {
+        "territoire": "Centre-Val de Loire",
+        "region": "Centre-Val de Loire"
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-23",
+      "source": [
+        {
+          "texte": "KALITEXT000054040652",
+          "titre_texte": "Centre-Val de Loire Accord du 23 décembre 2025 relatif à la fixation des salaires minima hiérarchiques pour l'année 2026",
+          "article": "KALIARTI000054040656",
+          "num": "1er",
+          "extension": "2026-03-20"
+        }
+      ],
+      "parametres": {
+        "unite": "annuel",
+        "valeurs": [
+          {
+            "niveau": "A",
+            "montant": 22899.0
+          },
+          {
+            "niveau": "B",
+            "montant": 23673.0
+          },
+          {
+            "niveau": "C",
+            "montant": 25958.0
+          },
+          {
+            "niveau": "D",
+            "montant": 28118.0
+          },
+          {
+            "niveau": "E",
+            "montant": 31605.0
+          },
+          {
+            "niveau": "F",
+            "montant": 35078.0
+          },
+          {
+            "niveau": "G",
+            "montant": 37494.0
+          },
+          {
+            "niveau": "H",
+            "montant": 38985.0
+          }
+        ]
+      }
+    },
+    {
+      "id": "minima.centre_val_de_loire.2026.forfait_jours",
+      "theme": "minima",
+      "effet": {
+        "debut": "2026-03-21",
+        "condition": "Toutes entreprises : extension publiée au Journal officiel du 20 mars 2026 ; adhérents : dès le 1er janvier 2026."
+      },
+      "champ": {
+        "niveaux": [
+          "F",
+          "G",
+          "H"
+        ],
+        "activite": "ETAM en convention de forfait annuel en jours",
+        "territoire": "Centre-Val de Loire",
+        "region": "Centre-Val de Loire"
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-23",
+      "source": [
+        {
+          "texte": "KALITEXT000054040652",
+          "titre_texte": "Centre-Val de Loire Accord du 23 décembre 2025 relatif à la fixation des salaires minima hiérarchiques pour l'année 2026",
+          "article": "KALIARTI000054040657",
+          "num": "2",
+          "extension": "2026-03-20"
+        }
+      ],
+      "parametres": {
+        "unite": "annuel",
+        "valeurs": [
+          {
+            "niveau": "F",
+            "montant": 40340.0
+          },
+          {
+            "niveau": "G",
+            "montant": 43118.0
+          },
+          {
+            "niveau": "H",
+            "montant": 44833.0
+          }
+        ]
+      }
+    },
+    {
+      "id": "minima.grand_est.2026",
+      "theme": "minima",
+      "effet": {
+        "debut": "2026-03-21",
+        "condition": "Toutes entreprises : extension publiée au Journal officiel du 20 mars 2026 ; adhérents : dès le 1er janvier 2026."
+      },
+      "champ": {
+        "territoire": "Grand Est",
+        "region": "Grand Est"
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-23",
+      "source": [
+        {
+          "texte": "KALITEXT000053973475",
+          "titre_texte": "Grand Est Accord du 28 novembre 2025 relatif aux salaires minima hiérarchiques pour 2026",
+          "article": "KALIARTI000053973479",
+          "num": "1er",
+          "extension": "2026-03-20"
+        }
+      ],
+      "parametres": {
+        "unite": "annuel",
+        "valeurs": [
+          {
+            "niveau": "A",
+            "montant": 23340.0
+          },
+          {
+            "niveau": "B",
+            "montant": 24135.0
+          },
+          {
+            "niveau": "C",
+            "montant": 26050.0
+          },
+          {
+            "niveau": "D",
+            "montant": 28884.0
+          },
+          {
+            "niveau": "E",
+            "montant": 31136.0
+          },
+          {
+            "niveau": "F",
+            "montant": 34612.0
+          },
+          {
+            "niveau": "G",
+            "montant": 38830.0
+          },
+          {
+            "niveau": "H",
+            "montant": 40644.0
+          }
+        ]
+      }
+    },
+    {
+      "id": "minima.grand_est.2026.forfait_jours",
+      "theme": "minima",
+      "effet": {
+        "debut": "2026-03-21",
+        "condition": "Toutes entreprises : extension publiée au Journal officiel du 20 mars 2026 ; adhérents : dès le 1er janvier 2026."
+      },
+      "champ": {
+        "niveaux": [
+          "F",
+          "G",
+          "H"
+        ],
+        "activite": "ETAM en convention de forfait annuel en jours",
+        "territoire": "Grand Est",
+        "region": "Grand Est"
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-23",
+      "source": [
+        {
+          "texte": "KALITEXT000053973475",
+          "titre_texte": "Grand Est Accord du 28 novembre 2025 relatif aux salaires minima hiérarchiques pour 2026",
+          "article": "KALIARTI000053973480",
+          "num": "2",
+          "extension": "2026-03-20"
+        }
+      ],
+      "parametres": {
+        "unite": "annuel",
+        "valeurs": [
+          {
+            "niveau": "F",
+            "montant": 39804.0
+          },
+          {
+            "niveau": "G",
+            "montant": 44655.0
+          },
+          {
+            "niveau": "H",
+            "montant": 46741.0
+          }
+        ]
+      }
+    },
+    {
+      "id": "minima.hauts_de_france.2026",
+      "theme": "minima",
+      "effet": {
+        "debut": "2026-03-21",
+        "condition": "Toutes entreprises : extension publiée au Journal officiel du 20 mars 2026 ; adhérents : dès le 1er janvier 2026."
+      },
+      "champ": {
+        "territoire": "Hauts-de-France",
+        "region": "Hauts-de-France"
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-23",
+      "source": [
+        {
+          "texte": "KALITEXT000053914252",
+          "titre_texte": "Hauts-de-France Accord du 5 décembre 2025 relatif aux salaires minima hiérarchiques pour l'année 2026",
+          "article": "KALIARTI000053914256",
+          "num": "1er",
+          "extension": "2026-03-20"
+        }
+      ],
+      "parametres": {
+        "unite": "annuel",
+        "valeurs": [
+          {
+            "niveau": "A",
+            "montant": 23224.0
+          },
+          {
+            "niveau": "B",
+            "montant": 24372.0
+          },
+          {
+            "niveau": "C",
+            "montant": 26334.0
+          },
+          {
+            "niveau": "D",
+            "montant": 28987.0
+          },
+          {
+            "niveau": "E",
+            "montant": 32084.0
+          },
+          {
+            "niveau": "F",
+            "montant": 36038.0
+          },
+          {
+            "niveau": "G",
+            "montant": 39370.0
+          },
+          {
+            "niveau": "H",
+            "montant": 41203.0
+          }
+        ]
+      },
+      "notes": [
+        "Accord 2027 signé le 4 décembre 2026 : pas encore étendu, il ne lie que les adhérents des organisations signataires."
+      ]
+    },
+    {
+      "id": "minima.hauts_de_france.2026.forfait_jours",
+      "theme": "minima",
+      "effet": {
+        "debut": "2026-03-21",
+        "condition": "Toutes entreprises : extension publiée au Journal officiel du 20 mars 2026 ; adhérents : dès le 1er janvier 2026."
+      },
+      "champ": {
+        "niveaux": [
+          "F",
+          "G",
+          "H"
+        ],
+        "activite": "ETAM en convention de forfait annuel en jours",
+        "territoire": "Hauts-de-France",
+        "region": "Hauts-de-France"
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-23",
+      "source": [
+        {
+          "texte": "KALITEXT000053914252",
+          "titre_texte": "Hauts-de-France Accord du 5 décembre 2025 relatif aux salaires minima hiérarchiques pour l'année 2026",
+          "article": "KALIARTI000053914257",
+          "num": "2",
+          "extension": "2026-03-20"
+        }
+      ],
+      "parametres": {
+        "unite": "annuel",
+        "valeurs": [
+          {
+            "niveau": "F",
+            "montant": 41444.0
+          },
+          {
+            "niveau": "G",
+            "montant": 45275.0
+          },
+          {
+            "niveau": "H",
+            "montant": 47383.0
+          }
+        ]
+      },
+      "notes": [
+        "Accord 2027 signé le 4 décembre 2026 : pas encore étendu, il ne lie que les adhérents des organisations signataires."
+      ]
+    },
+    {
+      "id": "minima.ile_de_france.2026",
+      "theme": "minima",
+      "effet": {
+        "debut": "2026-04-18",
+        "condition": "Toutes entreprises : extension publiée au Journal officiel du 17 avril 2026 ; adhérents : dès le 1er janvier 2026."
+      },
+      "champ": {
+        "territoire": "Île-de-France",
+        "region": "Île-de-France"
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-23",
+      "source": [
+        {
+          "texte": "KALITEXT000054162121",
+          "titre_texte": "Île-de-France Accord du 16 janvier 2026 relatif aux salaires minima hiérarchiques pour 2026",
+          "article": "KALIARTI000054162125",
+          "num": "1er",
+          "extension": "2026-04-17"
+        }
+      ],
+      "parametres": {
+        "unite": "annuel",
+        "valeurs": [
+          {
+            "niveau": "A",
+            "montant": 23545.0
+          },
+          {
+            "niveau": "B",
+            "montant": 25372.0
+          },
+          {
+            "niveau": "C",
+            "montant": 27185.0
+          },
+          {
+            "niveau": "D",
+            "montant": 29847.0
+          },
+          {
+            "niveau": "E",
+            "montant": 33260.0
+          },
+          {
+            "niveau": "F",
+            "montant": 37255.0
+          },
+          {
+            "niveau": "G",
+            "montant": 39628.0
+          },
+          {
+            "niveau": "H",
+            "montant": 40624.0
+          }
+        ]
+      }
+    },
+    {
+      "id": "minima.ile_de_france.2026.forfait_jours",
+      "theme": "minima",
+      "effet": {
+        "debut": "2026-04-18",
+        "condition": "Toutes entreprises : extension publiée au Journal officiel du 17 avril 2026 ; adhérents : dès le 1er janvier 2026."
+      },
+      "champ": {
+        "niveaux": [
+          "F",
+          "G",
+          "H"
+        ],
+        "activite": "ETAM en convention de forfait annuel en jours",
+        "territoire": "Île-de-France",
+        "region": "Île-de-France"
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-23",
+      "source": [
+        {
+          "texte": "KALITEXT000054162121",
+          "titre_texte": "Île-de-France Accord du 16 janvier 2026 relatif aux salaires minima hiérarchiques pour 2026",
+          "article": "KALIARTI000054162126",
+          "num": "2",
+          "extension": "2026-04-17"
+        }
+      ],
+      "parametres": {
+        "unite": "annuel",
+        "valeurs": [
+          {
+            "niveau": "F",
+            "montant": 42843.0
+          },
+          {
+            "niveau": "G",
+            "montant": 45572.0
+          },
+          {
+            "niveau": "H",
+            "montant": 46718.0
+          }
+        ]
+      }
+    },
+    {
+      "id": "minima.normandie.2026",
+      "theme": "minima",
+      "effet": {
+        "debut": "2026-02-25",
+        "condition": "Toutes entreprises : extension publiée au Journal officiel du 24 février 2026 ; adhérents : dès le 1er janvier 2026."
+      },
+      "champ": {
+        "territoire": "Normandie",
+        "region": "Normandie"
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-23",
+      "source": [
+        {
+          "texte": "KALITEXT000054034002",
+          "titre_texte": "Normandie Accord du 26 novembre 2025 relatif aux salaires minima hiérarchiques pour l'année 2026",
+          "article": "KALIARTI000054034006",
+          "num": "1er",
+          "extension": "2026-02-24"
+        }
+      ],
+      "parametres": {
+        "unite": "annuel",
+        "valeurs": [
+          {
+            "niveau": "A",
+            "montant": 23542.0
+          },
+          {
+            "niveau": "B",
+            "montant": 23979.0
+          },
+          {
+            "niveau": "C",
+            "montant": 25699.0
+          },
+          {
+            "niveau": "D",
+            "montant": 29281.0
+          },
+          {
+            "niveau": "E",
+            "montant": 31618.0
+          },
+          {
+            "niveau": "F",
+            "montant": 34979.0
+          },
+          {
+            "niveau": "G",
+            "montant": 38839.0
+          },
+          {
+            "niveau": "H",
+            "montant": 40913.0
+          }
+        ]
+      }
+    },
+    {
+      "id": "minima.normandie.2026.forfait_jours",
+      "theme": "minima",
+      "effet": {
+        "debut": "2026-02-25",
+        "condition": "Toutes entreprises : extension publiée au Journal officiel du 24 février 2026 ; adhérents : dès le 1er janvier 2026."
+      },
+      "champ": {
+        "niveaux": [
+          "F",
+          "G",
+          "H"
+        ],
+        "activite": "ETAM en convention de forfait annuel en jours",
+        "territoire": "Normandie",
+        "region": "Normandie"
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-23",
+      "source": [
+        {
+          "texte": "KALITEXT000054034002",
+          "titre_texte": "Normandie Accord du 26 novembre 2025 relatif aux salaires minima hiérarchiques pour l'année 2026",
+          "article": "KALIARTI000054034007",
+          "num": "2",
+          "extension": "2026-02-24"
+        }
+      ],
+      "parametres": {
+        "unite": "annuel",
+        "valeurs": [
+          {
+            "niveau": "F",
+            "montant": 40226.0
+          },
+          {
+            "niveau": "G",
+            "montant": 44665.0
+          },
+          {
+            "niveau": "H",
+            "montant": 47050.0
+          }
+        ]
+      }
+    },
+    {
+      "id": "minima.nouvelle_aquitaine.2026",
+      "theme": "minima",
+      "effet": {
+        "debut": "2026-04-18",
+        "condition": "Toutes entreprises : extension publiée au Journal officiel du 17 avril 2026 ; adhérents : dès le 1er janvier 2026."
+      },
+      "champ": {
+        "territoire": "Nouvelle-Aquitaine",
+        "region": "Nouvelle-Aquitaine"
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-23",
+      "source": [
+        {
+          "texte": "KALITEXT000054092323",
+          "titre_texte": "Nouvelle-Aquitaine Accord du 11 décembre 2025 relatif aux salaires minima hiérarchiques pour l'année 2026",
+          "article": "KALIARTI000054092327",
+          "num": "1er",
+          "extension": "2026-04-17"
+        }
+      ],
+      "parametres": {
+        "unite": "annuel",
+        "valeurs": [
+          {
+            "niveau": "A",
+            "montant": 23106.0
+          },
+          {
+            "niveau": "B",
+            "montant": 23874.0
+          },
+          {
+            "niveau": "C",
+            "montant": 26234.0
+          },
+          {
+            "niveau": "D",
+            "montant": 28113.0
+          },
+          {
+            "niveau": "E",
+            "montant": 30745.0
+          },
+          {
+            "niveau": "F",
+            "montant": 34817.0
+          },
+          {
+            "niveau": "G",
+            "montant": 38529.0
+          },
+          {
+            "niveau": "H",
+            "montant": 40138.0
+          }
+        ]
+      }
+    },
+    {
+      "id": "minima.nouvelle_aquitaine.2026.forfait_jours",
+      "theme": "minima",
+      "effet": {
+        "debut": "2026-04-18",
+        "condition": "Toutes entreprises : extension publiée au Journal officiel du 17 avril 2026 ; adhérents : dès le 1er janvier 2026."
+      },
+      "champ": {
+        "niveaux": [
+          "F",
+          "G",
+          "H"
+        ],
+        "activite": "ETAM en convention de forfait annuel en jours",
+        "territoire": "Nouvelle-Aquitaine",
+        "region": "Nouvelle-Aquitaine"
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-23",
+      "source": [
+        {
+          "texte": "KALITEXT000054092323",
+          "titre_texte": "Nouvelle-Aquitaine Accord du 11 décembre 2025 relatif aux salaires minima hiérarchiques pour l'année 2026",
+          "article": "KALIARTI000054092328",
+          "num": "2",
+          "extension": "2026-04-17"
+        }
+      ],
+      "parametres": {
+        "unite": "annuel",
+        "valeurs": [
+          {
+            "niveau": "F",
+            "montant": 40039.0
+          },
+          {
+            "niveau": "G",
+            "montant": 44309.0
+          },
+          {
+            "niveau": "H",
+            "montant": 46159.0
+          }
+        ]
+      }
+    },
+    {
+      "id": "minima.occitanie.2026",
+      "theme": "minima",
+      "effet": {
+        "debut": "2026-03-21",
+        "condition": "Toutes entreprises : extension publiée au Journal officiel du 20 mars 2026 ; adhérents : dès le 1er janvier 2026."
+      },
+      "champ": {
+        "territoire": "Occitanie",
+        "region": "Occitanie"
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-23",
+      "source": [
+        {
+          "texte": "KALITEXT000054040636",
+          "titre_texte": "Occitanie Accord du 8 décembre 2025 relatif à la fixation des salaires minima hiérarchiques pour l'année 2026",
+          "article": "KALIARTI000054040640",
+          "num": "1er",
+          "extension": "2026-03-20"
+        }
+      ],
+      "parametres": {
+        "unite": "annuel",
+        "valeurs": [
+          {
+            "niveau": "A",
+            "montant": 23057.0
+          },
+          {
+            "niveau": "B",
+            "montant": 24033.0
+          },
+          {
+            "niveau": "C",
+            "montant": 26546.0
+          },
+          {
+            "niveau": "D",
+            "montant": 28891.0
+          },
+          {
+            "niveau": "E",
+            "montant": 32058.0
+          },
+          {
+            "niveau": "F",
+            "montant": 35970.0
+          },
+          {
+            "niveau": "G",
+            "montant": 39406.0
+          },
+          {
+            "niveau": "H",
+            "montant": 41405.0
+          }
+        ]
+      }
+    },
+    {
+      "id": "minima.occitanie.2026.forfait_jours",
+      "theme": "minima",
+      "effet": {
+        "debut": "2026-03-21",
+        "condition": "Toutes entreprises : extension publiée au Journal officiel du 20 mars 2026 ; adhérents : dès le 1er janvier 2026."
+      },
+      "champ": {
+        "niveaux": [
+          "F",
+          "G",
+          "H"
+        ],
+        "activite": "ETAM en convention de forfait annuel en jours",
+        "territoire": "Occitanie",
+        "region": "Occitanie"
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-23",
+      "source": [
+        {
+          "texte": "KALITEXT000054040636",
+          "titre_texte": "Occitanie Accord du 8 décembre 2025 relatif à la fixation des salaires minima hiérarchiques pour l'année 2026",
+          "article": "KALIARTI000054040641",
+          "num": "2",
+          "extension": "2026-03-20"
+        }
+      ],
+      "parametres": {
+        "unite": "annuel",
+        "valeurs": [
+          {
+            "niveau": "F",
+            "montant": 41365.0
+          },
+          {
+            "niveau": "G",
+            "montant": 45317.0
+          },
+          {
+            "niveau": "H",
+            "montant": 47616.0
+          }
+        ]
+      }
+    },
+    {
+      "id": "minima.provence_alpes_cote_d_azur.2024",
+      "theme": "minima",
+      "effet": {
+        "debut": "2024-03-17",
+        "condition": "Toutes entreprises : extension publiée au Journal officiel du 16 mars 2024 ; adhérents : dès le 1er janvier 2024."
+      },
+      "champ": {
+        "territoire": "Provence-Alpes-Côte d'Azur",
+        "region": "Provence-Alpes-Côte d'Azur"
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-23",
+      "source": [
+        {
+          "texte": "KALITEXT000049150699",
+          "titre_texte": "PACA Accord du 11 décembre 2023 relatif aux salaires minima hiérarchiques pour 2024",
+          "article": "KALIARTI000049150703",
+          "num": "1er",
+          "extension": "2024-03-16"
+        }
+      ],
+      "parametres": {
+        "unite": "annuel",
+        "valeurs": [
+          {
+            "niveau": "A",
+            "montant": 22722.0
+          },
+          {
+            "niveau": "B",
+            "montant": 23973.0
+          },
+          {
+            "niveau": "C",
+            "montant": 25226.0
+          },
+          {
+            "niveau": "D",
+            "montant": 28311.0
+          },
+          {
+            "niveau": "E",
+            "montant": 31127.0
+          },
+          {
+            "niveau": "F",
+            "montant": 34304.0
+          },
+          {
+            "niveau": "G",
+            "montant": 38683.0
+          },
+          {
+            "niveau": "H",
+            "montant": 41160.0
+          }
+        ]
+      },
+      "notes": [
+        "Dernier accord régional étendu : barème 2024. La fédération régionale a pris une décision unilatérale pour 2026, réservée à ses adhérents (visible avec la case « entreprise adhérente »)."
+      ]
+    },
+    {
+      "id": "minima.provence_alpes_cote_d_azur.2024.forfait_jours",
+      "theme": "minima",
+      "effet": {
+        "debut": "2024-03-17",
+        "condition": "Toutes entreprises : extension publiée au Journal officiel du 16 mars 2024 ; adhérents : dès le 1er janvier 2024."
+      },
+      "champ": {
+        "niveaux": [
+          "F",
+          "G",
+          "H"
+        ],
+        "activite": "ETAM en convention de forfait annuel en jours",
+        "territoire": "Provence-Alpes-Côte d'Azur",
+        "region": "Provence-Alpes-Côte d'Azur"
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-23",
+      "source": [
+        {
+          "texte": "KALITEXT000049150699",
+          "titre_texte": "PACA Accord du 11 décembre 2023 relatif aux salaires minima hiérarchiques pour 2024",
+          "article": "KALIARTI000049150704",
+          "num": "2",
+          "extension": "2024-03-16"
+        }
+      ],
+      "parametres": {
+        "unite": "annuel",
+        "valeurs": [
+          {
+            "niveau": "F",
+            "montant": 39450.0
+          },
+          {
+            "niveau": "G",
+            "montant": 44485.0
+          },
+          {
+            "niveau": "H",
+            "montant": 47335.0
+          }
+        ]
+      },
+      "notes": [
+        "Dernier accord régional étendu : barème 2024. La fédération régionale a pris une décision unilatérale pour 2026, réservée à ses adhérents (visible avec la case « entreprise adhérente »)."
+      ]
+    },
+    {
+      "id": "minima.pays_de_la_loire.2026",
+      "theme": "minima",
+      "effet": {
+        "debut": "2026-09-05",
+        "condition": "Toutes entreprises : extension publiée au Journal officiel du 4 septembre 2026 ; adhérents : dès le 1er janvier 2026."
+      },
+      "champ": {
+        "territoire": "Pays de la Loire",
+        "region": "Pays de la Loire"
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-23",
+      "source": [
+        {
+          "texte": "KALITEXT000054886424",
+          "titre_texte": "Pays de la Loire Accord du 4 décembre 2025 relatif aux salaires minima hiérarchiques pour 2026",
+          "article": "KALIARTI000054886428",
+          "num": "1er",
+          "extension": "2026-09-04"
+        }
+      ],
+      "parametres": {
+        "unite": "annuel",
+        "valeurs": [
+          {
+            "niveau": "A",
+            "montant": 23535.0
+          },
+          {
+            "niveau": "B",
+            "montant": 24403.0
+          },
+          {
+            "niveau": "C",
+            "montant": 26190.0
+          },
+          {
+            "niveau": "D",
+            "montant": 29006.0
+          },
+          {
+            "niveau": "E",
+            "montant": 31777.0
+          },
+          {
+            "niveau": "F",
+            "montant": 35247.0
+          },
+          {
+            "niveau": "G",
+            "montant": 39418.0
+          },
+          {
+            "niveau": "H",
+            "montant": 42412.0
+          }
+        ]
+      }
+    },
+    {
+      "id": "minima.pays_de_la_loire.2026.forfait_jours",
+      "theme": "minima",
+      "effet": {
+        "debut": "2026-09-05",
+        "condition": "Toutes entreprises : extension publiée au Journal officiel du 4 septembre 2026 ; adhérents : dès le 1er janvier 2026."
+      },
+      "champ": {
+        "niveaux": [
+          "F",
+          "G",
+          "H"
+        ],
+        "activite": "ETAM en convention de forfait annuel en jours",
+        "territoire": "Pays de la Loire",
+        "region": "Pays de la Loire"
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-23",
+      "source": [
+        {
+          "texte": "KALITEXT000054886424",
+          "titre_texte": "Pays de la Loire Accord du 4 décembre 2025 relatif aux salaires minima hiérarchiques pour 2026",
+          "article": "KALIARTI000054886429",
+          "num": "2",
+          "extension": "2026-09-04"
+        }
+      ],
+      "parametres": {
+        "unite": "annuel",
+        "valeurs": [
+          {
+            "niveau": "F",
+            "montant": 40534.0
+          },
+          {
+            "niveau": "G",
+            "montant": 45330.0
+          },
+          {
+            "niveau": "H",
+            "montant": 48774.0
+          }
+        ]
+      }
+    },
+    {
+      "id": "minima.auvergne_rhone_alpes.2026.adherents",
+      "theme": "minima",
+      "effet": {
+        "debut": "2026-01-01",
+        "condition": "Décision unilatérale de la fédération régionale (FRTP), non étendue : ne s'applique qu'aux entreprises adhérentes."
+      },
+      "champ": {
+        "territoire": "Auvergne-Rhône-Alpes",
+        "region": "Auvergne-Rhône-Alpes",
+        "adherents": [
+          "FRTP Auvergne-Rhône-Alpes"
+        ]
+      },
+      "statut": "brouillon",
+      "verifie_le": "2026-12-23",
+      "source": [
+        {
+          "num": "Barème 2026",
+          "titre_texte": "Auvergne-Rhône-Alpes : décision unilatérale du 17 décembre 2025",
+          "url": "https://frtpaura.fntp.fr/2025/12/31/minima-2026-auvergne-rhone-alpes/"
+        },
+        {
+          "num": "Grilles CFTC BATI-MAT-TP",
+          "url": "https://batimattp-cftc.fr/vos-droits/salaires/grille-salaire-btp-materiaux/convention-collective-travaux-publics/"
+        }
+      ],
+      "parametres": {
+        "unite": "annuel",
+        "valeurs": [
+          {
+            "niveau": "A",
+            "montant": 23678.0
+          },
+          {
+            "niveau": "B",
+            "montant": 25196.0
+          },
+          {
+            "niveau": "C",
+            "montant": 26974.0
+          },
+          {
+            "niveau": "D",
+            "montant": 29261.0
+          },
+          {
+            "niveau": "E",
+            "montant": 32793.0
+          },
+          {
+            "niveau": "F",
+            "montant": 36457.0
+          },
+          {
+            "niveau": "G",
+            "montant": 39285.0
+          },
+          {
+            "niveau": "H",
+            "montant": 40476.0
+          }
+        ]
+      },
+      "notes": [
+        "Aucun accord régional signé depuis 2024. Montants relevés sur deux sites (CFTC BATI-MAT-TP et SalaireBTP), à confirmer sur le barème de la fédération."
+      ]
+    },
+    {
+      "id": "minima.auvergne_rhone_alpes.2026.adherents.forfait_jours",
+      "theme": "minima",
+      "effet": {
+        "debut": "2026-01-01",
+        "condition": "Décision unilatérale de la fédération régionale (FRTP), non étendue : ne s'applique qu'aux entreprises adhérentes."
+      },
+      "champ": {
+        "niveaux": [
+          "F",
+          "G",
+          "H"
+        ],
+        "activite": "ETAM en convention de forfait annuel en jours",
+        "territoire": "Auvergne-Rhône-Alpes",
+        "region": "Auvergne-Rhône-Alpes",
+        "adherents": [
+          "FRTP Auvergne-Rhône-Alpes"
+        ]
+      },
+      "statut": "brouillon",
+      "verifie_le": "2026-12-23",
+      "source": [
+        {
+          "num": "Barème 2026",
+          "titre_texte": "Auvergne-Rhône-Alpes : décision unilatérale du 17 décembre 2025",
+          "url": "https://frtpaura.fntp.fr/2025/12/31/minima-2026-auvergne-rhone-alpes/"
+        },
+        {
+          "num": "Grilles CFTC BATI-MAT-TP",
+          "url": "https://batimattp-cftc.fr/vos-droits/salaires/grille-salaire-btp-materiaux/convention-collective-travaux-publics/"
+        }
+      ],
+      "parametres": {
+        "unite": "annuel",
+        "valeurs": [
+          {
+            "niveau": "F",
+            "montant": 41925.0
+          },
+          {
+            "niveau": "G",
+            "montant": 45177.0
+          },
+          {
+            "niveau": "H",
+            "montant": 46547.0
+          }
+        ]
+      },
+      "notes": [
+        "Aucun accord régional signé depuis 2024. Montants relevés sur deux sites (CFTC BATI-MAT-TP et SalaireBTP), à confirmer sur le barème de la fédération."
+      ]
+    },
+    {
+      "id": "minima.provence_alpes_cote_d_azur.2026.adherents",
+      "theme": "minima",
+      "effet": {
+        "debut": "2026-01-01",
+        "condition": "Décision unilatérale de la fédération régionale (FRTP), non étendue : ne s'applique qu'aux entreprises adhérentes."
+      },
+      "champ": {
+        "territoire": "Provence-Alpes-Côte d'Azur",
+        "region": "Provence-Alpes-Côte d'Azur",
+        "adherents": [
+          "FRTP Provence-Alpes-Côte d'Azur"
+        ]
+      },
+      "statut": "brouillon",
+      "verifie_le": "2026-12-23",
+      "source": [
+        {
+          "num": "Barème 2026",
+          "titre_texte": "Provence-Alpes-Côte d'Azur : décision unilatérale du 8 décembre 2025",
+          "url": "https://www.salairebtp.fr/grille-salaire-travaux-publics/provence-alpes-cote-d-azur"
+        },
+        {
+          "num": "Grilles CFTC BATI-MAT-TP",
+          "url": "https://batimattp-cftc.fr/vos-droits/salaires/grille-salaire-btp-materiaux/convention-collective-travaux-publics/"
+        }
+      ],
+      "parametres": {
+        "unite": "annuel",
+        "valeurs": [
+          {
+            "niveau": "A",
+            "montant": 23294.0
+          },
+          {
+            "niveau": "B",
+            "montant": 24576.0
+          },
+          {
+            "niveau": "C",
+            "montant": 25860.0
+          },
+          {
+            "niveau": "D",
+            "montant": 29023.0
+          },
+          {
+            "niveau": "E",
+            "montant": 31910.0
+          },
+          {
+            "niveau": "F",
+            "montant": 35167.0
+          },
+          {
+            "niveau": "G",
+            "montant": 39656.0
+          },
+          {
+            "niveau": "H",
+            "montant": 42195.0
+          }
+        ]
+      },
+      "notes": [
+        "Aucun accord régional signé depuis 2024. Montants relevés sur deux sites (CFTC BATI-MAT-TP et SalaireBTP), à confirmer sur le barème de la fédération."
+      ]
+    },
+    {
+      "id": "minima.provence_alpes_cote_d_azur.2026.adherents.forfait_jours",
+      "theme": "minima",
+      "effet": {
+        "debut": "2026-01-01",
+        "condition": "Décision unilatérale de la fédération régionale (FRTP), non étendue : ne s'applique qu'aux entreprises adhérentes."
+      },
+      "champ": {
+        "niveaux": [
+          "F",
+          "G",
+          "H"
+        ],
+        "activite": "ETAM en convention de forfait annuel en jours",
+        "territoire": "Provence-Alpes-Côte d'Azur",
+        "region": "Provence-Alpes-Côte d'Azur",
+        "adherents": [
+          "FRTP Provence-Alpes-Côte d'Azur"
+        ]
+      },
+      "statut": "brouillon",
+      "verifie_le": "2026-12-23",
+      "source": [
+        {
+          "num": "Barème 2026",
+          "titre_texte": "Provence-Alpes-Côte d'Azur : décision unilatérale du 8 décembre 2025",
+          "url": "https://www.salairebtp.fr/grille-salaire-travaux-publics/provence-alpes-cote-d-azur"
+        },
+        {
+          "num": "Grilles CFTC BATI-MAT-TP",
+          "url": "https://batimattp-cftc.fr/vos-droits/salaires/grille-salaire-btp-materiaux/convention-collective-travaux-publics/"
+        }
+      ],
+      "parametres": {
+        "unite": "annuel",
+        "valeurs": [
+          {
+            "niveau": "F",
+            "montant": 40442.0
+          },
+          {
+            "niveau": "G",
+            "montant": 45604.0
+          },
+          {
+            "niveau": "H",
+            "montant": 48524.0
+          }
+        ]
+      },
+      "notes": [
+        "Aucun accord régional signé depuis 2024. Montants relevés sur deux sites (CFTC BATI-MAT-TP et SalaireBTP), à confirmer sur le barème de la fédération."
       ]
     },
     {
@@ -557,7 +1987,8 @@
       },
       "champ": {
         "territoire": "Ain",
-        "activite": "ETAM non sédentaires"
+        "activite": "ETAM non sédentaires",
+        "region": "Auvergne-Rhône-Alpes"
       },
       "statut": "relu",
       "verifie_le": "2026-12-13",
@@ -582,42 +2013,36 @@
             "zone": "1A",
             "km_min": 0,
             "km_max": 4,
-            "trajet": 0.57,
             "transport": 0.86
           },
           {
             "zone": "1B",
             "km_min": 4,
             "km_max": 10,
-            "trajet": 1.35,
             "transport": 3.0
           },
           {
             "zone": "2",
             "km_min": 10,
             "km_max": 20,
-            "trajet": 2.66,
             "transport": 6.42
           },
           {
             "zone": "3",
             "km_min": 20,
             "km_max": 30,
-            "trajet": 4.04,
             "transport": 10.53
           },
           {
             "zone": "4",
             "km_min": 30,
             "km_max": 40,
-            "trajet": 5.34,
             "transport": 14.81
           },
           {
             "zone": "5",
             "km_min": 40,
             "km_max": 50,
-            "trajet": 6.86,
             "transport": 19.03
           }
         ],
@@ -625,8 +2050,10 @@
         "mesure": "zones concentriques autour du point de départ (siège, agence ou bureau)"
       },
       "notes": [
-        "Transport et trajet majorés de 25 % en zone de montagne.",
-        "Barème des ouvriers des travaux publics (2024, dernier publié dans KALI), applicable aux ETAM non sédentaires par l'article 7.1.9. Non cumulable avec le grand déplacement."
+        "Transport majoré de 25 % en zone de montagne.",
+        "Dernier accord régional étendu : barème 2024. La fédération régionale a pris une décision unilatérale pour 2026, réservée à ses adhérents (visible avec la case « entreprise adhérente »).",
+        "Barème des ouvriers des travaux publics : seules les indemnités de repas et de transport s'appliquent aux ETAM non sédentaires (art. 7.1.9), pas l'indemnité de trajet.",
+        "Non cumulable avec l'indemnité de grand déplacement."
       ]
     },
     {
@@ -638,7 +2065,8 @@
       },
       "champ": {
         "territoire": "Drôme, Ardèche",
-        "activite": "ETAM non sédentaires"
+        "activite": "ETAM non sédentaires",
+        "region": "Auvergne-Rhône-Alpes"
       },
       "statut": "relu",
       "verifie_le": "2026-12-13",
@@ -663,42 +2091,36 @@
             "zone": "1A",
             "km_min": 0,
             "km_max": 5,
-            "trajet": 0.78,
             "transport": 1.88
           },
           {
             "zone": "1B",
             "km_min": 5,
             "km_max": 10,
-            "trajet": 1.4,
             "transport": 3.2
           },
           {
             "zone": "2",
             "km_min": 10,
             "km_max": 20,
-            "trajet": 3.06,
             "transport": 6.36
           },
           {
             "zone": "3",
             "km_min": 20,
             "km_max": 30,
-            "trajet": 4.46,
             "transport": 10.18
           },
           {
             "zone": "4",
             "km_min": 30,
             "km_max": 40,
-            "trajet": 6.07,
             "transport": 14.3
           },
           {
             "zone": "5",
             "km_min": 40,
             "km_max": 50,
-            "trajet": 7.44,
             "transport": 18.22
           }
         ],
@@ -706,7 +2128,9 @@
         "mesure": "zones concentriques autour du point de départ (siège, agence ou bureau)"
       },
       "notes": [
-        "Barème des ouvriers des travaux publics (2024, dernier publié dans KALI), applicable aux ETAM non sédentaires par l'article 7.1.9. Non cumulable avec le grand déplacement."
+        "Dernier accord régional étendu : barème 2024. La fédération régionale a pris une décision unilatérale pour 2026, réservée à ses adhérents (visible avec la case « entreprise adhérente »).",
+        "Barème des ouvriers des travaux publics : seules les indemnités de repas et de transport s'appliquent aux ETAM non sédentaires (art. 7.1.9), pas l'indemnité de trajet.",
+        "Non cumulable avec l'indemnité de grand déplacement."
       ]
     },
     {
@@ -718,7 +2142,8 @@
       },
       "champ": {
         "territoire": "Isère",
-        "activite": "ETAM non sédentaires"
+        "activite": "ETAM non sédentaires",
+        "region": "Auvergne-Rhône-Alpes"
       },
       "statut": "relu",
       "verifie_le": "2026-12-13",
@@ -743,42 +2168,36 @@
             "zone": "1A",
             "km_min": 0,
             "km_max": 5,
-            "trajet": 0.69,
             "transport": 1.16
           },
           {
             "zone": "1B",
             "km_min": 5,
             "km_max": 10,
-            "trajet": 1.97,
             "transport": 3.5
           },
           {
             "zone": "2",
             "km_min": 10,
             "km_max": 20,
-            "trajet": 3.81,
             "transport": 6.87
           },
           {
             "zone": "3",
             "km_min": 20,
             "km_max": 30,
-            "trajet": 5.89,
             "transport": 11.23
           },
           {
             "zone": "4",
             "km_min": 30,
             "km_max": 40,
-            "trajet": 7.97,
             "transport": 15.55
           },
           {
             "zone": "5",
             "km_min": 40,
             "km_max": 50,
-            "trajet": 9.93,
             "transport": 19.62
           }
         ],
@@ -787,7 +2206,9 @@
       },
       "notes": [
         "Repas de nuit : 13,97 €. Clause « panier » propre à l'Isère maintenue.",
-        "Barème des ouvriers des travaux publics (2024, dernier publié dans KALI), applicable aux ETAM non sédentaires par l'article 7.1.9. Non cumulable avec le grand déplacement."
+        "Dernier accord régional étendu : barème 2024. La fédération régionale a pris une décision unilatérale pour 2026, réservée à ses adhérents (visible avec la case « entreprise adhérente »).",
+        "Barème des ouvriers des travaux publics : seules les indemnités de repas et de transport s'appliquent aux ETAM non sédentaires (art. 7.1.9), pas l'indemnité de trajet.",
+        "Non cumulable avec l'indemnité de grand déplacement."
       ]
     },
     {
@@ -799,7 +2220,8 @@
       },
       "champ": {
         "territoire": "Loire",
-        "activite": "ETAM non sédentaires"
+        "activite": "ETAM non sédentaires",
+        "region": "Auvergne-Rhône-Alpes"
       },
       "statut": "relu",
       "verifie_le": "2026-12-13",
@@ -824,35 +2246,30 @@
             "zone": "1",
             "km_min": 0,
             "km_max": 10,
-            "trajet": 1.62,
             "transport": 3.34
           },
           {
             "zone": "2",
             "km_min": 10,
             "km_max": 20,
-            "trajet": 3.33,
             "transport": 6.8
           },
           {
             "zone": "3",
             "km_min": 20,
             "km_max": 30,
-            "trajet": 4.95,
             "transport": 11.05
           },
           {
             "zone": "4",
             "km_min": 30,
             "km_max": 40,
-            "trajet": 6.7,
             "transport": 15.51
           },
           {
             "zone": "5",
             "km_min": 40,
             "km_max": 50,
-            "trajet": 8.64,
             "transport": 20.2
           }
         ],
@@ -861,7 +2278,9 @@
       },
       "notes": [
         "Limites des zones non rappelées par l'accord : lecture 0-10, 10-20… km.",
-        "Barème des ouvriers des travaux publics (2024, dernier publié dans KALI), applicable aux ETAM non sédentaires par l'article 7.1.9. Non cumulable avec le grand déplacement."
+        "Dernier accord régional étendu : barème 2024. La fédération régionale a pris une décision unilatérale pour 2026, réservée à ses adhérents (visible avec la case « entreprise adhérente »).",
+        "Barème des ouvriers des travaux publics : seules les indemnités de repas et de transport s'appliquent aux ETAM non sédentaires (art. 7.1.9), pas l'indemnité de trajet.",
+        "Non cumulable avec l'indemnité de grand déplacement."
       ]
     },
     {
@@ -873,7 +2292,8 @@
       },
       "champ": {
         "territoire": "Rhône (entreprises situées hors de la métropole de Lyon)",
-        "activite": "ETAM non sédentaires"
+        "activite": "ETAM non sédentaires",
+        "region": "Auvergne-Rhône-Alpes"
       },
       "statut": "relu",
       "verifie_le": "2026-12-13",
@@ -898,42 +2318,36 @@
             "zone": "1A",
             "km_min": 0,
             "km_max": 4,
-            "trajet": 1.06,
             "transport": 3.71
           },
           {
             "zone": "1B",
             "km_min": 4,
             "km_max": 10,
-            "trajet": 1.78,
             "transport": 4.65
           },
           {
             "zone": "2",
             "km_min": 10,
             "km_max": 20,
-            "trajet": 3.3,
             "transport": 8.91
           },
           {
             "zone": "3",
             "km_min": 20,
             "km_max": 30,
-            "trajet": 4.76,
             "transport": 13.84
           },
           {
             "zone": "4",
             "km_min": 30,
             "km_max": 40,
-            "trajet": 6.22,
             "transport": 19.18
           },
           {
             "zone": "5",
             "km_min": 40,
             "km_max": 50,
-            "trajet": 7.58,
             "transport": 24.21
           }
         ],
@@ -941,7 +2355,9 @@
         "mesure": "zones concentriques autour du point de départ (siège, agence ou bureau)"
       },
       "notes": [
-        "Barème des ouvriers des travaux publics (2024, dernier publié dans KALI), applicable aux ETAM non sédentaires par l'article 7.1.9. Non cumulable avec le grand déplacement."
+        "Dernier accord régional étendu : barème 2024. La fédération régionale a pris une décision unilatérale pour 2026, réservée à ses adhérents (visible avec la case « entreprise adhérente »).",
+        "Barème des ouvriers des travaux publics : seules les indemnités de repas et de transport s'appliquent aux ETAM non sédentaires (art. 7.1.9), pas l'indemnité de trajet.",
+        "Non cumulable avec l'indemnité de grand déplacement."
       ]
     },
     {
@@ -953,7 +2369,8 @@
       },
       "champ": {
         "territoire": "Rhône (entreprises situées dans la métropole de Lyon)",
-        "activite": "ETAM non sédentaires"
+        "activite": "ETAM non sédentaires",
+        "region": "Auvergne-Rhône-Alpes"
       },
       "statut": "relu",
       "verifie_le": "2026-12-13",
@@ -978,35 +2395,30 @@
             "zone": "1",
             "km_min": 0,
             "km_max": 10,
-            "trajet": 1.78,
             "transport": 4.65
           },
           {
             "zone": "2",
             "km_min": 10,
             "km_max": 20,
-            "trajet": 3.3,
             "transport": 8.91
           },
           {
             "zone": "3",
             "km_min": 20,
             "km_max": 30,
-            "trajet": 4.76,
             "transport": 13.84
           },
           {
             "zone": "4",
             "km_min": 30,
             "km_max": 40,
-            "trajet": 6.22,
             "transport": 19.18
           },
           {
             "zone": "5",
             "km_min": 40,
             "km_max": 50,
-            "trajet": 7.58,
             "transport": 24.21
           }
         ],
@@ -1015,7 +2427,9 @@
       },
       "notes": [
         "Siège, agence ou bureau dans la métropole de Lyon : zone 1 de 0 à 10 km ; zones suivantes lues comme celles du Rhône.",
-        "Barème des ouvriers des travaux publics (2024, dernier publié dans KALI), applicable aux ETAM non sédentaires par l'article 7.1.9. Non cumulable avec le grand déplacement."
+        "Dernier accord régional étendu : barème 2024. La fédération régionale a pris une décision unilatérale pour 2026, réservée à ses adhérents (visible avec la case « entreprise adhérente »).",
+        "Barème des ouvriers des travaux publics : seules les indemnités de repas et de transport s'appliquent aux ETAM non sédentaires (art. 7.1.9), pas l'indemnité de trajet.",
+        "Non cumulable avec l'indemnité de grand déplacement."
       ]
     },
     {
@@ -1027,7 +2441,8 @@
       },
       "champ": {
         "territoire": "Savoie",
-        "activite": "ETAM non sédentaires"
+        "activite": "ETAM non sédentaires",
+        "region": "Auvergne-Rhône-Alpes"
       },
       "statut": "relu",
       "verifie_le": "2026-12-13",
@@ -1052,35 +2467,30 @@
             "zone": "1",
             "km_min": 0,
             "km_max": 10,
-            "trajet": 2.17,
             "transport": 4.79
           },
           {
             "zone": "2",
             "km_min": 10,
             "km_max": 20,
-            "trajet": 4.22,
             "transport": 9.57
           },
           {
             "zone": "3",
             "km_min": 20,
             "km_max": 30,
-            "trajet": 6.51,
             "transport": 14.36
           },
           {
             "zone": "4",
             "km_min": 30,
             "km_max": 40,
-            "trajet": 8.45,
             "transport": 19.14
           },
           {
             "zone": "5",
             "km_min": 40,
             "km_max": 50,
-            "trajet": 10.62,
             "transport": 23.93
           }
         ],
@@ -1089,7 +2499,9 @@
       },
       "notes": [
         "Clause « zone montagne » de Savoie maintenue.",
-        "Barème des ouvriers des travaux publics (2024, dernier publié dans KALI), applicable aux ETAM non sédentaires par l'article 7.1.9. Non cumulable avec le grand déplacement."
+        "Dernier accord régional étendu : barème 2024. La fédération régionale a pris une décision unilatérale pour 2026, réservée à ses adhérents (visible avec la case « entreprise adhérente »).",
+        "Barème des ouvriers des travaux publics : seules les indemnités de repas et de transport s'appliquent aux ETAM non sédentaires (art. 7.1.9), pas l'indemnité de trajet.",
+        "Non cumulable avec l'indemnité de grand déplacement."
       ]
     },
     {
@@ -1101,7 +2513,8 @@
       },
       "champ": {
         "territoire": "Haute-Savoie",
-        "activite": "ETAM non sédentaires"
+        "activite": "ETAM non sédentaires",
+        "region": "Auvergne-Rhône-Alpes"
       },
       "statut": "relu",
       "verifie_le": "2026-12-13",
@@ -1126,42 +2539,36 @@
             "zone": "1A",
             "km_min": 0,
             "km_max": 5,
-            "trajet": 0.95,
             "transport": 1.93
           },
           {
             "zone": "1B",
             "km_min": 5,
             "km_max": 10,
-            "trajet": 1.58,
             "transport": 2.87
           },
           {
             "zone": "2",
             "km_min": 10,
             "km_max": 20,
-            "trajet": 3.13,
             "transport": 6.67
           },
           {
             "zone": "3",
             "km_min": 20,
             "km_max": 30,
-            "trajet": 4.61,
             "transport": 10.51
           },
           {
             "zone": "4",
             "km_min": 30,
             "km_max": 40,
-            "trajet": 5.98,
             "transport": 14.56
           },
           {
             "zone": "5",
             "km_min": 40,
             "km_max": 50,
-            "trajet": 7.65,
             "transport": 18.44
           }
         ],
@@ -1170,7 +2577,9 @@
       },
       "notes": [
         "Limites des zones 1A/1B non rappelées : lecture 0-5 / 5-10 km.",
-        "Barème des ouvriers des travaux publics (2024, dernier publié dans KALI), applicable aux ETAM non sédentaires par l'article 7.1.9. Non cumulable avec le grand déplacement."
+        "Dernier accord régional étendu : barème 2024. La fédération régionale a pris une décision unilatérale pour 2026, réservée à ses adhérents (visible avec la case « entreprise adhérente »).",
+        "Barème des ouvriers des travaux publics : seules les indemnités de repas et de transport s'appliquent aux ETAM non sédentaires (art. 7.1.9), pas l'indemnité de trajet.",
+        "Non cumulable avec l'indemnité de grand déplacement."
       ]
     },
     {
@@ -1182,7 +2591,8 @@
       },
       "champ": {
         "territoire": "Allier, Cantal, Haute-Loire, Puy-de-Dôme",
-        "activite": "ETAM non sédentaires"
+        "activite": "ETAM non sédentaires",
+        "region": "Auvergne-Rhône-Alpes"
       },
       "statut": "relu",
       "verifie_le": "2026-12-13",
@@ -1207,42 +2617,36 @@
             "zone": "1A",
             "km_min": 0,
             "km_max": 5,
-            "trajet": 0.92,
             "transport": 0.93
           },
           {
             "zone": "1B",
             "km_min": 5,
             "km_max": 10,
-            "trajet": 2.04,
             "transport": 2.78
           },
           {
             "zone": "2",
             "km_min": 10,
             "km_max": 20,
-            "trajet": 3.32,
             "transport": 5.59
           },
           {
             "zone": "3",
             "km_min": 20,
             "km_max": 30,
-            "trajet": 5.1,
             "transport": 9.3
           },
           {
             "zone": "4",
             "km_min": 30,
             "km_max": 40,
-            "trajet": 6.78,
             "transport": 13.0
           },
           {
             "zone": "5",
             "km_min": 40,
             "km_max": 50,
-            "trajet": 8.6,
             "transport": 16.75
           }
         ],
@@ -1251,7 +2655,2025 @@
       },
       "notes": [
         "Ancienne région Auvergne.",
-        "Barème des ouvriers des travaux publics (2024, dernier publié dans KALI), applicable aux ETAM non sédentaires par l'article 7.1.9. Non cumulable avec le grand déplacement."
+        "Dernier accord régional étendu : barème 2024. La fédération régionale a pris une décision unilatérale pour 2026, réservée à ses adhérents (visible avec la case « entreprise adhérente »).",
+        "Barème des ouvriers des travaux publics : seules les indemnités de repas et de transport s'appliquent aux ETAM non sédentaires (art. 7.1.9), pas l'indemnité de trajet.",
+        "Non cumulable avec l'indemnité de grand déplacement."
+      ]
+    },
+    {
+      "id": "deplacements.aquitaine.2026",
+      "theme": "deplacements",
+      "effet": {
+        "debut": "2026-04-18",
+        "condition": "Toutes entreprises : extension publiée au Journal officiel du 17 avril 2026 ; adhérents : dès le 1er janvier 2026."
+      },
+      "champ": {
+        "activite": "ETAM non sédentaires",
+        "territoire": "Aquitaine (Nouvelle-Aquitaine)",
+        "region": "Nouvelle-Aquitaine"
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-23",
+      "source": [
+        {
+          "texte": "KALITEXT000054092202",
+          "titre_texte": "Aquitaine Accord du 11 décembre 2025 relatif aux indemnités de petits déplacements pour l'année 2026",
+          "article": "KALIARTI000054092205",
+          "num": "1er",
+          "extension": "2026-04-17"
+        },
+        {
+          "texte": "KALITEXT000018926214",
+          "titre_texte": "Convention collective nationale des employés, techniciens et agents de maîtrise des travaux publics du 12 juillet 2006",
+          "article": "KALIARTI000018926420",
+          "num": "7.1.9"
+        }
+      ],
+      "parametres": {
+        "zones": [
+          {
+            "zone": "1",
+            "km_min": 0,
+            "km_max": 10,
+            "transport": 2.86
+          },
+          {
+            "zone": "2",
+            "km_min": 10,
+            "km_max": 20,
+            "transport": 5.78
+          },
+          {
+            "zone": "3",
+            "km_min": 20,
+            "km_max": 30,
+            "transport": 9.66
+          },
+          {
+            "zone": "4",
+            "km_min": 30,
+            "km_max": 40,
+            "transport": 12.8
+          },
+          {
+            "zone": "5",
+            "km_min": 40,
+            "km_max": 50,
+            "transport": 16.65
+          }
+        ],
+        "repas": 14.2,
+        "mesure": "zones concentriques autour du point de départ (siège, agence ou bureau)"
+      },
+      "notes": [
+        "Barème des ouvriers des travaux publics : seules les indemnités de repas et de transport s'appliquent aux ETAM non sédentaires (art. 7.1.9), pas l'indemnité de trajet.",
+        "Non cumulable avec l'indemnité de grand déplacement."
+      ]
+    },
+    {
+      "id": "deplacements.limousin.2026",
+      "theme": "deplacements",
+      "effet": {
+        "debut": "2026-04-18",
+        "condition": "Toutes entreprises : extension publiée au Journal officiel du 17 avril 2026 ; adhérents : dès le 1er janvier 2026."
+      },
+      "champ": {
+        "activite": "ETAM non sédentaires",
+        "territoire": "Limousin (Nouvelle-Aquitaine)",
+        "region": "Nouvelle-Aquitaine"
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-23",
+      "source": [
+        {
+          "texte": "KALITEXT000054092164",
+          "titre_texte": "Limousin Accord du 11 décembre 2025 relatif aux indemnités de petits déplacements pour l'année 2026",
+          "article": "KALIARTI000054092167",
+          "num": "1er",
+          "extension": "2026-04-17"
+        },
+        {
+          "texte": "KALITEXT000054092190",
+          "titre_texte": "Limousin Accord du 11 décembre 2025 relatif aux indemnités de petits déplacements en zone 6 pour l'année 2026",
+          "article": "KALIARTI000054092193",
+          "num": "1er",
+          "extension": "2026-04-17"
+        },
+        {
+          "texte": "KALITEXT000018926214",
+          "titre_texte": "Convention collective nationale des employés, techniciens et agents de maîtrise des travaux publics du 12 juillet 2006",
+          "article": "KALIARTI000018926420",
+          "num": "7.1.9"
+        }
+      ],
+      "parametres": {
+        "zones": [
+          {
+            "zone": "1A",
+            "km_min": 0,
+            "km_max": 5,
+            "transport": 0.86
+          },
+          {
+            "zone": "1B",
+            "km_min": 5,
+            "km_max": 10,
+            "transport": 1.88
+          },
+          {
+            "zone": "2",
+            "km_min": 10,
+            "km_max": 20,
+            "transport": 5.67
+          },
+          {
+            "zone": "3",
+            "km_min": 20,
+            "km_max": 30,
+            "transport": 9.52
+          },
+          {
+            "zone": "4",
+            "km_min": 30,
+            "km_max": 40,
+            "transport": 13.27
+          },
+          {
+            "zone": "5",
+            "km_min": 40,
+            "km_max": 50,
+            "transport": 17.07
+          },
+          {
+            "zone": "6",
+            "km_min": 50,
+            "km_max": 60,
+            "transport": 20.37
+          }
+        ],
+        "repas": 14.2,
+        "mesure": "zones concentriques autour du point de départ (siège, agence ou bureau)"
+      },
+      "notes": [
+        "Barème des ouvriers des travaux publics : seules les indemnités de repas et de transport s'appliquent aux ETAM non sédentaires (art. 7.1.9), pas l'indemnité de trajet.",
+        "Non cumulable avec l'indemnité de grand déplacement."
+      ]
+    },
+    {
+      "id": "deplacements.poitou_charentes.2026",
+      "theme": "deplacements",
+      "effet": {
+        "debut": "2026-04-18",
+        "condition": "Toutes entreprises : extension publiée au Journal officiel du 17 avril 2026 ; adhérents : dès le 1er janvier 2026."
+      },
+      "champ": {
+        "activite": "ETAM non sédentaires",
+        "territoire": "Poitou-Charentes (Nouvelle-Aquitaine)",
+        "region": "Nouvelle-Aquitaine"
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-23",
+      "source": [
+        {
+          "texte": "KALITEXT000054092177",
+          "titre_texte": "Poitou-Charentes Accord du 11 décembre 2025 relatif aux indemnités de petits déplacements pour 2026",
+          "article": "KALIARTI000054092180",
+          "num": "1er",
+          "extension": "2026-04-17"
+        },
+        {
+          "texte": "KALITEXT000018926214",
+          "titre_texte": "Convention collective nationale des employés, techniciens et agents de maîtrise des travaux publics du 12 juillet 2006",
+          "article": "KALIARTI000018926420",
+          "num": "7.1.9"
+        }
+      ],
+      "parametres": {
+        "zones": [
+          {
+            "zone": "1A",
+            "km_min": 0,
+            "km_max": 5,
+            "transport": 2.17
+          },
+          {
+            "zone": "1B",
+            "km_min": 5,
+            "km_max": 10,
+            "transport": 3.54
+          },
+          {
+            "zone": "2",
+            "km_min": 10,
+            "km_max": 20,
+            "transport": 6.98
+          },
+          {
+            "zone": "3",
+            "km_min": 20,
+            "km_max": 30,
+            "transport": 11.08
+          },
+          {
+            "zone": "4",
+            "km_min": 30,
+            "km_max": 40,
+            "transport": 15.66
+          },
+          {
+            "zone": "5",
+            "km_min": 40,
+            "km_max": 50,
+            "transport": 19.55
+          }
+        ],
+        "repas": 14.2,
+        "mesure": "zones concentriques autour du point de départ (siège, agence ou bureau)"
+      },
+      "notes": [
+        "Barème des ouvriers des travaux publics : seules les indemnités de repas et de transport s'appliquent aux ETAM non sédentaires (art. 7.1.9), pas l'indemnité de trajet.",
+        "Non cumulable avec l'indemnité de grand déplacement."
+      ]
+    },
+    {
+      "id": "deplacements.bourgogne.2026",
+      "theme": "deplacements",
+      "effet": {
+        "debut": "2026-03-06",
+        "condition": "Toutes entreprises : extension publiée au Journal officiel du 5 mars 2026 ; adhérents : dès le 1er janvier 2026."
+      },
+      "champ": {
+        "activite": "ETAM non sédentaires",
+        "territoire": "Bourgogne (Bourgogne-Franche-Comté)",
+        "region": "Bourgogne-Franche-Comté"
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-23",
+      "source": [
+        {
+          "texte": "KALITEXT000053748321",
+          "titre_texte": "Bourgogne Accord du 9 décembre 2025 relatif aux indemnités de petits déplacements pour 2026",
+          "article": "KALIARTI000053748324",
+          "num": "1er",
+          "extension": "2026-03-05"
+        },
+        {
+          "texte": "KALITEXT000018926214",
+          "titre_texte": "Convention collective nationale des employés, techniciens et agents de maîtrise des travaux publics du 12 juillet 2006",
+          "article": "KALIARTI000018926420",
+          "num": "7.1.9"
+        }
+      ],
+      "parametres": {
+        "zones": [
+          {
+            "zone": "1",
+            "km_min": 0,
+            "km_max": 10,
+            "transport": 2.65
+          },
+          {
+            "zone": "2",
+            "km_min": 10,
+            "km_max": 20,
+            "transport": 5.31
+          },
+          {
+            "zone": "3",
+            "km_min": 20,
+            "km_max": 30,
+            "transport": 8.45
+          },
+          {
+            "zone": "4",
+            "km_min": 30,
+            "km_max": 40,
+            "transport": 10.6
+          },
+          {
+            "zone": "5",
+            "km_min": 40,
+            "km_max": 50,
+            "transport": 13.25
+          }
+        ],
+        "repas": 13.5,
+        "mesure": "zones concentriques autour du point de départ (siège, agence ou bureau)"
+      },
+      "notes": [
+        "Barème des ouvriers des travaux publics : seules les indemnités de repas et de transport s'appliquent aux ETAM non sédentaires (art. 7.1.9), pas l'indemnité de trajet.",
+        "Non cumulable avec l'indemnité de grand déplacement."
+      ]
+    },
+    {
+      "id": "deplacements.franche_comte.2026",
+      "theme": "deplacements",
+      "effet": {
+        "debut": "2026-03-06",
+        "condition": "Toutes entreprises : extension publiée au Journal officiel du 5 mars 2026 ; adhérents : dès le 1er janvier 2026."
+      },
+      "champ": {
+        "activite": "ETAM non sédentaires",
+        "territoire": "Franche-Comté (Bourgogne-Franche-Comté)",
+        "region": "Bourgogne-Franche-Comté"
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-23",
+      "source": [
+        {
+          "texte": "KALITEXT000053748308",
+          "titre_texte": "Franche-Comté Accord du 9 décembre 2025 relatif aux indemnités de petits déplacements pour 2026",
+          "article": "KALIARTI000053748311",
+          "num": "1er",
+          "extension": "2026-03-05"
+        },
+        {
+          "texte": "KALITEXT000018926214",
+          "titre_texte": "Convention collective nationale des employés, techniciens et agents de maîtrise des travaux publics du 12 juillet 2006",
+          "article": "KALIARTI000018926420",
+          "num": "7.1.9"
+        }
+      ],
+      "parametres": {
+        "zones": [
+          {
+            "zone": "1",
+            "km_min": 0,
+            "km_max": 10,
+            "transport": 2.67
+          },
+          {
+            "zone": "2",
+            "km_min": 10,
+            "km_max": 20,
+            "transport": 5.57
+          },
+          {
+            "zone": "3",
+            "km_min": 20,
+            "km_max": 30,
+            "transport": 9.7
+          },
+          {
+            "zone": "4",
+            "km_min": 30,
+            "km_max": 40,
+            "transport": 13.3
+          },
+          {
+            "zone": "5",
+            "km_min": 40,
+            "km_max": 50,
+            "transport": 16.33
+          },
+          {
+            "zone": "6",
+            "km_min": 50,
+            "km_max": 70,
+            "transport": 20.72
+          }
+        ],
+        "repas": 13.5,
+        "mesure": "zones concentriques autour du point de départ (siège, agence ou bureau)"
+      },
+      "notes": [
+        "Barème des ouvriers des travaux publics : seules les indemnités de repas et de transport s'appliquent aux ETAM non sédentaires (art. 7.1.9), pas l'indemnité de trajet.",
+        "Non cumulable avec l'indemnité de grand déplacement."
+      ]
+    },
+    {
+      "id": "deplacements.bretagne.2026",
+      "theme": "deplacements",
+      "effet": {
+        "debut": "2026-02-25",
+        "condition": "Toutes entreprises : extension publiée au Journal officiel du 24 février 2026 ; adhérents : dès le 1er janvier 2026."
+      },
+      "champ": {
+        "activite": "ETAM non sédentaires",
+        "territoire": "Bretagne",
+        "region": "Bretagne"
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-23",
+      "source": [
+        {
+          "texte": "KALITEXT000054033933",
+          "titre_texte": "Bretagne Accord du 9 décembre 2025 relatif aux indemnités de petits déplacements pour 2026",
+          "article": "KALIARTI000054033936",
+          "num": "1er",
+          "extension": "2026-02-24"
+        },
+        {
+          "texte": "KALITEXT000018926214",
+          "titre_texte": "Convention collective nationale des employés, techniciens et agents de maîtrise des travaux publics du 12 juillet 2006",
+          "article": "KALIARTI000018926420",
+          "num": "7.1.9"
+        }
+      ],
+      "parametres": {
+        "zones": [
+          {
+            "zone": "1",
+            "km_min": 0,
+            "km_max": 10,
+            "transport": 4.04
+          },
+          {
+            "zone": "2",
+            "km_min": 10,
+            "km_max": 20,
+            "transport": 6.93
+          },
+          {
+            "zone": "3",
+            "km_min": 20,
+            "km_max": 30,
+            "transport": 9.84
+          },
+          {
+            "zone": "4",
+            "km_min": 30,
+            "km_max": 40,
+            "transport": 12.58
+          },
+          {
+            "zone": "5",
+            "km_min": 40,
+            "km_max": 50,
+            "transport": 15.53
+          }
+        ],
+        "repas": 14.5,
+        "mesure": "zones concentriques autour du point de départ (siège, agence ou bureau)"
+      },
+      "notes": [
+        "Pas d'accord 2027 : recommandation patronale de la FRTP Bretagne et de la CNATP du 9 décembre 2026, pour leurs seuls adhérents.",
+        "Barème des ouvriers des travaux publics : seules les indemnités de repas et de transport s'appliquent aux ETAM non sédentaires (art. 7.1.9), pas l'indemnité de trajet.",
+        "Non cumulable avec l'indemnité de grand déplacement."
+      ]
+    },
+    {
+      "id": "deplacements.centre_val_de_loire.2026",
+      "theme": "deplacements",
+      "effet": {
+        "debut": "2026-03-21",
+        "condition": "Toutes entreprises : extension publiée au Journal officiel du 20 mars 2026 ; adhérents : dès le 1er janvier 2026."
+      },
+      "champ": {
+        "activite": "ETAM non sédentaires",
+        "territoire": "Centre-Val de Loire",
+        "region": "Centre-Val de Loire"
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-23",
+      "source": [
+        {
+          "texte": "KALITEXT000054040372",
+          "titre_texte": "Centre-Val de Loire Accord du 11 décembre 2025 relatif aux indemnités de petits déplacements pour l'année 2026",
+          "article": "KALIARTI000054040375",
+          "num": "1er",
+          "extension": "2026-03-20"
+        },
+        {
+          "texte": "KALITEXT000018926214",
+          "titre_texte": "Convention collective nationale des employés, techniciens et agents de maîtrise des travaux publics du 12 juillet 2006",
+          "article": "KALIARTI000018926420",
+          "num": "7.1.9"
+        }
+      ],
+      "parametres": {
+        "zones": [
+          {
+            "zone": "1",
+            "km_min": 0,
+            "km_max": 10,
+            "transport": 3.76
+          },
+          {
+            "zone": "2",
+            "km_min": 10,
+            "km_max": 20,
+            "transport": 7.96
+          },
+          {
+            "zone": "3",
+            "km_min": 20,
+            "km_max": 30,
+            "transport": 11.65
+          },
+          {
+            "zone": "4",
+            "km_min": 30,
+            "km_max": 40,
+            "transport": 16.1
+          },
+          {
+            "zone": "5",
+            "km_min": 40,
+            "km_max": 50,
+            "transport": 20.62
+          }
+        ],
+        "repas": 14.3,
+        "mesure": "zones concentriques autour du point de départ (siège, agence ou bureau)"
+      },
+      "notes": [
+        "Barème des ouvriers des travaux publics : seules les indemnités de repas et de transport s'appliquent aux ETAM non sédentaires (art. 7.1.9), pas l'indemnité de trajet.",
+        "Non cumulable avec l'indemnité de grand déplacement."
+      ]
+    },
+    {
+      "id": "deplacements.grand_est_hors_alsace.2026",
+      "theme": "deplacements",
+      "effet": {
+        "debut": "2026-03-21",
+        "condition": "Toutes entreprises : extension publiée au Journal officiel du 20 mars 2026 ; adhérents : dès le 1er janvier 2026."
+      },
+      "champ": {
+        "activite": "ETAM non sédentaires",
+        "territoire": "Grand Est (hors Alsace)",
+        "region": "Grand Est"
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-23",
+      "source": [
+        {
+          "texte": "KALITEXT000053973343",
+          "titre_texte": "Grand Est Accord du 28 novembre 2025 relatif au barème des indemnités de petits déplacements pour 2026",
+          "article": "KALIARTI000053973346",
+          "num": "1er",
+          "extension": "2026-03-20"
+        },
+        {
+          "texte": "KALITEXT000018926214",
+          "titre_texte": "Convention collective nationale des employés, techniciens et agents de maîtrise des travaux publics du 12 juillet 2006",
+          "article": "KALIARTI000018926420",
+          "num": "7.1.9"
+        }
+      ],
+      "parametres": {
+        "zones": [
+          {
+            "zone": "1",
+            "km_min": 0,
+            "km_max": 10,
+            "transport": 3.15
+          },
+          {
+            "zone": "2",
+            "km_min": 10,
+            "km_max": 20,
+            "transport": 6.5
+          },
+          {
+            "zone": "3",
+            "km_min": 20,
+            "km_max": 30,
+            "transport": 9.85
+          },
+          {
+            "zone": "4",
+            "km_min": 30,
+            "km_max": 40,
+            "transport": 13.2
+          },
+          {
+            "zone": "5",
+            "km_min": 40,
+            "km_max": 50,
+            "transport": 15.22
+          }
+        ],
+        "repas": 13.8,
+        "mesure": "zones concentriques autour du point de départ (siège, agence ou bureau)"
+      },
+      "notes": [
+        "Barème des ouvriers des travaux publics : seules les indemnités de repas et de transport s'appliquent aux ETAM non sédentaires (art. 7.1.9), pas l'indemnité de trajet.",
+        "Non cumulable avec l'indemnité de grand déplacement."
+      ]
+    },
+    {
+      "id": "deplacements.alsace.2026",
+      "theme": "deplacements",
+      "effet": {
+        "debut": "2026-03-21",
+        "condition": "Toutes entreprises : extension publiée au Journal officiel du 20 mars 2026 ; adhérents : dès le 1er janvier 2026."
+      },
+      "champ": {
+        "activite": "ETAM non sédentaires",
+        "territoire": "Alsace (Grand Est)",
+        "region": "Grand Est"
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-23",
+      "source": [
+        {
+          "texte": "KALITEXT000053973343",
+          "titre_texte": "Grand Est Accord du 28 novembre 2025 relatif au barème des indemnités de petits déplacements pour 2026",
+          "article": "KALIARTI000053973346",
+          "num": "1er",
+          "extension": "2026-03-20"
+        },
+        {
+          "texte": "KALITEXT000018926214",
+          "titre_texte": "Convention collective nationale des employés, techniciens et agents de maîtrise des travaux publics du 12 juillet 2006",
+          "article": "KALIARTI000018926420",
+          "num": "7.1.9"
+        }
+      ],
+      "parametres": {
+        "zones": [
+          {
+            "zone": "1",
+            "km_min": 0,
+            "km_max": 10,
+            "transport": 3.15
+          },
+          {
+            "zone": "2",
+            "km_min": 10,
+            "km_max": 20,
+            "transport": 6.5
+          },
+          {
+            "zone": "3",
+            "km_min": 20,
+            "km_max": 30,
+            "transport": 9.85
+          },
+          {
+            "zone": "4",
+            "km_min": 30,
+            "km_max": 40,
+            "transport": 13.2
+          },
+          {
+            "zone": "5",
+            "km_min": 40,
+            "km_max": 50,
+            "transport": 15.22
+          },
+          {
+            "zone": "6",
+            "km_min": 50,
+            "transport": 17.75
+          }
+        ],
+        "repas": 13.8,
+        "mesure": "zones concentriques autour du point de départ (siège, agence ou bureau)"
+      },
+      "notes": [
+        "Barème du Grand Est, avec une zone 6 (au-delà de 50 km) propre à l'Alsace.",
+        "Barème des ouvriers des travaux publics : seules les indemnités de repas et de transport s'appliquent aux ETAM non sédentaires (art. 7.1.9), pas l'indemnité de trajet.",
+        "Non cumulable avec l'indemnité de grand déplacement."
+      ]
+    },
+    {
+      "id": "deplacements.hauts_de_france.2026",
+      "theme": "deplacements",
+      "effet": {
+        "debut": "2026-03-21",
+        "fin": "2026-12-18",
+        "condition": "Toutes entreprises : extension publiée au Journal officiel du 20 mars 2026 ; adhérents : dès le 1er janvier 2026."
+      },
+      "champ": {
+        "activite": "ETAM non sédentaires",
+        "territoire": "Hauts-de-France",
+        "region": "Hauts-de-France"
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-23",
+      "source": [
+        {
+          "texte": "KALITEXT000053914194",
+          "titre_texte": "Hauts-de-France Accord du 5 décembre 2025 relatif au barème des indemnités de petits déplacements pour l'année 2026",
+          "article": "KALIARTI000053914197",
+          "num": "1er",
+          "extension": "2026-03-20"
+        },
+        {
+          "texte": "KALITEXT000018926214",
+          "titre_texte": "Convention collective nationale des employés, techniciens et agents de maîtrise des travaux publics du 12 juillet 2006",
+          "article": "KALIARTI000018926420",
+          "num": "7.1.9"
+        }
+      ],
+      "parametres": {
+        "zones": [
+          {
+            "zone": "1",
+            "km_min": 0,
+            "km_max": 10,
+            "transport": 2.79
+          },
+          {
+            "zone": "2",
+            "km_min": 10,
+            "km_max": 20,
+            "transport": 6.51
+          },
+          {
+            "zone": "3",
+            "km_min": 20,
+            "km_max": 30,
+            "transport": 9.61
+          },
+          {
+            "zone": "4",
+            "km_min": 30,
+            "km_max": 40,
+            "transport": 13.43
+          },
+          {
+            "zone": "5",
+            "km_min": 40,
+            "km_max": 50,
+            "transport": 17.3
+          }
+        ],
+        "repas": 14.4,
+        "mesure": "zones concentriques autour du point de départ (siège, agence ou bureau)"
+      },
+      "notes": [
+        "Barème des ouvriers des travaux publics : seules les indemnités de repas et de transport s'appliquent aux ETAM non sédentaires (art. 7.1.9), pas l'indemnité de trajet.",
+        "Non cumulable avec l'indemnité de grand déplacement."
+      ]
+    },
+    {
+      "id": "deplacements.hauts_de_france.2026-12",
+      "theme": "deplacements",
+      "effet": {
+        "debut": "2026-12-19",
+        "condition": "Toutes entreprises : date de publication de l'arrêté d'extension (JO du 19 décembre 2026) ; adhérents : dès le 1er octobre 2026."
+      },
+      "champ": {
+        "activite": "ETAM non sédentaires",
+        "territoire": "Hauts-de-France",
+        "region": "Hauts-de-France"
+      },
+      "statut": "brouillon",
+      "verifie_le": "2026-12-23",
+      "source": [
+        {
+          "num": "art. 1er",
+          "titre_texte": "Hauts-de-France : accord du 25 août 2026 relatif aux indemnités de petits déplacements",
+          "extension": "2026-12-19",
+          "url": "https://presse.tripalio.fr/wp-content/uploads/2026/11/IDCC-1702-Accord-collectif-IPD-Hauts-de-France.pdf"
+        },
+        {
+          "num": "Arrêté d'extension",
+          "titre_texte": "Journal officiel du 19 décembre 2026",
+          "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055296530"
+        },
+        {
+          "texte": "KALITEXT000053914194",
+          "titre_texte": "Hauts-de-France Accord du 5 décembre 2025 relatif au barème des indemnités de petits déplacements pour l'année 2026",
+          "article": "KALIARTI000053914197",
+          "num": "1er",
+          "extension": "2026-03-20"
+        },
+        {
+          "texte": "KALITEXT000018926214",
+          "titre_texte": "Convention collective nationale des employés, techniciens et agents de maîtrise des travaux publics du 12 juillet 2006",
+          "article": "KALIARTI000018926420",
+          "num": "7.1.9"
+        }
+      ],
+      "parametres": {
+        "zones": [
+          {
+            "zone": "1",
+            "km_min": 0,
+            "km_max": 10,
+            "transport": 2.99
+          },
+          {
+            "zone": "2",
+            "km_min": 10,
+            "km_max": 20,
+            "transport": 6.97
+          },
+          {
+            "zone": "3",
+            "km_min": 20,
+            "km_max": 30,
+            "transport": 10.28
+          },
+          {
+            "zone": "4",
+            "km_min": 30,
+            "km_max": 40,
+            "transport": 14.37
+          },
+          {
+            "zone": "5",
+            "km_min": 40,
+            "km_max": 50,
+            "transport": 18.52
+          }
+        ],
+        "repas": 14.4,
+        "mesure": "zones concentriques autour du point de départ (siège, agence ou bureau)"
+      },
+      "notes": [
+        "L'accord du 25 août 2026 relève le transport seul : le trajet et le repas de l'accord du 5 décembre 2025 restent applicables.",
+        "Barème 2027 signé le 4 décembre 2026 : pas encore étendu.",
+        "Accord étendu, pas encore publié dans la base KALI au 23/12/2026 : montants relevés sur une reproduction du texte, à confirmer sur Légifrance.",
+        "Barème des ouvriers des travaux publics : seules les indemnités de repas et de transport s'appliquent aux ETAM non sédentaires (art. 7.1.9), pas l'indemnité de trajet.",
+        "Non cumulable avec l'indemnité de grand déplacement."
+      ]
+    },
+    {
+      "id": "deplacements.ile_de_france.2026",
+      "theme": "deplacements",
+      "effet": {
+        "debut": "2026-04-18",
+        "condition": "Toutes entreprises : extension publiée au Journal officiel du 17 avril 2026 ; adhérents : dès le 1er janvier 2026."
+      },
+      "champ": {
+        "activite": "ETAM non sédentaires",
+        "territoire": "Île-de-France",
+        "region": "Île-de-France"
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-23",
+      "source": [
+        {
+          "texte": "KALITEXT000054161994",
+          "titre_texte": "Île-de-France Accord du 16 janvier 2026 relatif aux indemnités de petits déplacements pour 2026",
+          "article": "KALIARTI000054161997",
+          "num": "1er",
+          "extension": "2026-04-17"
+        },
+        {
+          "texte": "KALITEXT000018926214",
+          "titre_texte": "Convention collective nationale des employés, techniciens et agents de maîtrise des travaux publics du 12 juillet 2006",
+          "article": "KALIARTI000018926420",
+          "num": "7.1.9"
+        }
+      ],
+      "parametres": {
+        "zones": [
+          {
+            "zone": "1",
+            "km_min": 0,
+            "km_max": 10,
+            "transport": 2.32
+          },
+          {
+            "zone": "2",
+            "km_min": 10,
+            "km_max": 20,
+            "transport": 4.06
+          },
+          {
+            "zone": "3",
+            "km_min": 20,
+            "km_max": 30,
+            "transport": 6.4
+          },
+          {
+            "zone": "4",
+            "km_min": 30,
+            "km_max": 40,
+            "transport": 7.51
+          },
+          {
+            "zone": "5",
+            "km_min": 40,
+            "km_max": 50,
+            "transport": 8.95
+          },
+          {
+            "zone": "6",
+            "km_min": 50,
+            "transport": 10.77
+          }
+        ],
+        "repas": 14.0,
+        "mesure": "zones concentriques autour du point de départ (siège, agence ou bureau)"
+      },
+      "notes": [
+        "Zone 6 : au-delà de 50 km, sauf grand déplacement.",
+        "Barème des ouvriers des travaux publics : seules les indemnités de repas et de transport s'appliquent aux ETAM non sédentaires (art. 7.1.9), pas l'indemnité de trajet.",
+        "Non cumulable avec l'indemnité de grand déplacement."
+      ]
+    },
+    {
+      "id": "deplacements.normandie.2026",
+      "theme": "deplacements",
+      "effet": {
+        "debut": "2026-02-25",
+        "condition": "Toutes entreprises : extension publiée au Journal officiel du 24 février 2026 ; adhérents : dès le 1er janvier 2026."
+      },
+      "champ": {
+        "activite": "ETAM non sédentaires",
+        "territoire": "Normandie",
+        "region": "Normandie"
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-23",
+      "source": [
+        {
+          "texte": "KALITEXT000054033920",
+          "titre_texte": "Normandie Accord du 26 novembre 2025 relatif aux indemnités de petits déplacements pour 2026",
+          "article": "KALIARTI000054033923",
+          "num": "1er",
+          "extension": "2026-02-24"
+        },
+        {
+          "texte": "KALITEXT000018926214",
+          "titre_texte": "Convention collective nationale des employés, techniciens et agents de maîtrise des travaux publics du 12 juillet 2006",
+          "article": "KALIARTI000018926420",
+          "num": "7.1.9"
+        }
+      ],
+      "parametres": {
+        "zones": [
+          {
+            "zone": "1",
+            "km_min": 0,
+            "km_max": 10,
+            "transport": 4.25
+          },
+          {
+            "zone": "2",
+            "km_min": 10,
+            "km_max": 20,
+            "transport": 8.52
+          },
+          {
+            "zone": "3",
+            "km_min": 20,
+            "km_max": 30,
+            "transport": 12.77
+          },
+          {
+            "zone": "4",
+            "km_min": 30,
+            "km_max": 40,
+            "transport": 17.05
+          },
+          {
+            "zone": "5",
+            "km_min": 40,
+            "km_max": 50,
+            "transport": 21.31
+          }
+        ],
+        "repas": 14.5,
+        "mesure": "zones concentriques autour du point de départ (siège, agence ou bureau)"
+      },
+      "notes": [
+        "Barème des ouvriers des travaux publics : seules les indemnités de repas et de transport s'appliquent aux ETAM non sédentaires (art. 7.1.9), pas l'indemnité de trajet.",
+        "Non cumulable avec l'indemnité de grand déplacement."
+      ]
+    },
+    {
+      "id": "deplacements.occitanie.2026",
+      "theme": "deplacements",
+      "effet": {
+        "debut": "2026-03-21",
+        "condition": "Toutes entreprises : extension publiée au Journal officiel du 20 mars 2026 ; adhérents : dès le 1er janvier 2026."
+      },
+      "champ": {
+        "activite": "ETAM non sédentaires",
+        "territoire": "Occitanie",
+        "region": "Occitanie"
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-23",
+      "source": [
+        {
+          "texte": "KALITEXT000054040359",
+          "titre_texte": "Occitanie Accord du 8 décembre 2025 relatif aux indemnités de petits déplacements pour l'année 2026",
+          "article": "KALIARTI000054040362",
+          "num": "1er",
+          "extension": "2026-03-20"
+        },
+        {
+          "texte": "KALITEXT000018926214",
+          "titre_texte": "Convention collective nationale des employés, techniciens et agents de maîtrise des travaux publics du 12 juillet 2006",
+          "article": "KALIARTI000018926420",
+          "num": "7.1.9"
+        }
+      ],
+      "parametres": {
+        "zones": [
+          {
+            "zone": "1",
+            "km_min": 0,
+            "km_max": 10,
+            "transport": 3.63
+          },
+          {
+            "zone": "2",
+            "km_min": 10,
+            "km_max": 20,
+            "transport": 7.25
+          },
+          {
+            "zone": "3",
+            "km_min": 20,
+            "km_max": 30,
+            "transport": 10.86
+          },
+          {
+            "zone": "4",
+            "km_min": 30,
+            "km_max": 40,
+            "transport": 14.49
+          },
+          {
+            "zone": "5",
+            "km_min": 40,
+            "km_max": 50,
+            "transport": 18.09
+          }
+        ],
+        "repas": 14.1,
+        "mesure": "zones concentriques autour du point de départ (siège, agence ou bureau)"
+      },
+      "notes": [
+        "Barème des ouvriers des travaux publics : seules les indemnités de repas et de transport s'appliquent aux ETAM non sédentaires (art. 7.1.9), pas l'indemnité de trajet.",
+        "Non cumulable avec l'indemnité de grand déplacement."
+      ]
+    },
+    {
+      "id": "deplacements.provence_alpes_cote_d_azur.2024",
+      "theme": "deplacements",
+      "effet": {
+        "debut": "2024-03-17",
+        "condition": "Toutes entreprises : extension publiée au Journal officiel du 16 mars 2024 ; adhérents : dès le 1er janvier 2024."
+      },
+      "champ": {
+        "activite": "ETAM non sédentaires",
+        "territoire": "Provence-Alpes-Côte d'Azur",
+        "region": "Provence-Alpes-Côte d'Azur"
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-23",
+      "source": [
+        {
+          "texte": "KALITEXT000049150446",
+          "titre_texte": "PACA Accord du 11 décembre 2023 relatif aux indemnités de petits déplacements pour 2024",
+          "article": "KALIARTI000049150449",
+          "num": "1er",
+          "extension": "2024-03-16"
+        },
+        {
+          "texte": "KALITEXT000018926214",
+          "titre_texte": "Convention collective nationale des employés, techniciens et agents de maîtrise des travaux publics du 12 juillet 2006",
+          "article": "KALIARTI000018926420",
+          "num": "7.1.9"
+        }
+      ],
+      "parametres": {
+        "zones": [
+          {
+            "zone": "1",
+            "km_min": 0,
+            "km_max": 10,
+            "transport": 2.63
+          },
+          {
+            "zone": "2",
+            "km_min": 10,
+            "km_max": 20,
+            "transport": 5.21
+          },
+          {
+            "zone": "3",
+            "km_min": 20,
+            "km_max": 30,
+            "transport": 9.03
+          },
+          {
+            "zone": "4",
+            "km_min": 30,
+            "km_max": 40,
+            "transport": 11.55
+          },
+          {
+            "zone": "5",
+            "km_min": 40,
+            "km_max": 50,
+            "transport": 14.89
+          }
+        ],
+        "repas": 13.8,
+        "mesure": "zones concentriques autour du point de départ (siège, agence ou bureau)"
+      },
+      "notes": [
+        "Dernier accord régional étendu : barème 2024. La fédération régionale a pris une décision unilatérale pour 2026, réservée à ses adhérents (visible avec la case « entreprise adhérente »).",
+        "Barème des ouvriers des travaux publics : seules les indemnités de repas et de transport s'appliquent aux ETAM non sédentaires (art. 7.1.9), pas l'indemnité de trajet.",
+        "Non cumulable avec l'indemnité de grand déplacement."
+      ]
+    },
+    {
+      "id": "deplacements.pays_de_la_loire.2026",
+      "theme": "deplacements",
+      "effet": {
+        "debut": "2026-09-05",
+        "condition": "Toutes entreprises : extension publiée au Journal officiel du 4 septembre 2026 ; adhérents : dès le 1er janvier 2026."
+      },
+      "champ": {
+        "activite": "ETAM non sédentaires",
+        "territoire": "Pays de la Loire",
+        "region": "Pays de la Loire"
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-23",
+      "source": [
+        {
+          "texte": "KALITEXT000054886395",
+          "titre_texte": "Pays de la Loire Accord du 4 décembre 2025 relatif aux indemnités de petits déplacements pour 2026",
+          "article": "KALIARTI000054886398",
+          "num": "1er",
+          "extension": "2026-09-04"
+        },
+        {
+          "texte": "KALITEXT000018926214",
+          "titre_texte": "Convention collective nationale des employés, techniciens et agents de maîtrise des travaux publics du 12 juillet 2006",
+          "article": "KALIARTI000018926420",
+          "num": "7.1.9"
+        }
+      ],
+      "parametres": {
+        "zones": [
+          {
+            "zone": "1",
+            "km_min": 0,
+            "km_max": 10,
+            "transport": 3.23
+          },
+          {
+            "zone": "2",
+            "km_min": 10,
+            "km_max": 20,
+            "transport": 7.22
+          },
+          {
+            "zone": "3",
+            "km_min": 20,
+            "km_max": 30,
+            "transport": 12.08
+          },
+          {
+            "zone": "4",
+            "km_min": 30,
+            "km_max": 40,
+            "transport": 16.57
+          },
+          {
+            "zone": "5",
+            "km_min": 40,
+            "km_max": 50,
+            "transport": 21.2
+          }
+        ],
+        "repas": 14.5,
+        "mesure": "zones concentriques autour du point de départ (siège, agence ou bureau)"
+      },
+      "notes": [
+        "Barème des ouvriers des travaux publics : seules les indemnités de repas et de transport s'appliquent aux ETAM non sédentaires (art. 7.1.9), pas l'indemnité de trajet.",
+        "Non cumulable avec l'indemnité de grand déplacement."
+      ]
+    },
+    {
+      "id": "deplacements.provence_alpes_cote_d_azur.2026.adherents",
+      "theme": "deplacements",
+      "effet": {
+        "debut": "2026-01-01",
+        "condition": "Décision unilatérale de la fédération régionale (FRTP), non étendue : ne s'applique qu'aux entreprises adhérentes."
+      },
+      "champ": {
+        "activite": "ETAM non sédentaires",
+        "territoire": "Provence-Alpes-Côte d'Azur",
+        "region": "Provence-Alpes-Côte d'Azur",
+        "adherents": [
+          "FRTP Provence-Alpes-Côte d'Azur"
+        ]
+      },
+      "statut": "brouillon",
+      "verifie_le": "2026-12-23",
+      "source": [
+        {
+          "num": "Barème 2026",
+          "titre_texte": "Provence-Alpes-Côte d'Azur : décision unilatérale du 8 décembre 2025",
+          "url": "https://www.salairebtp.fr/grille-salaire-travaux-publics/provence-alpes-cote-d-azur"
+        },
+        {
+          "num": "Indemnités de transport (CFTC BATI-MAT-TP)",
+          "url": "https://batimattp-cftc.fr/vos-droits/salaires/grille-salaire-btp-materiaux/travaux-publics-indemnites-transport/"
+        },
+        {
+          "num": "Indemnité de repas (SalaireBTP)",
+          "url": "https://www.salairebtp.fr/grille-salaire-travaux-publics/provence-alpes-cote-d-azur"
+        },
+        {
+          "texte": "KALITEXT000018926214",
+          "titre_texte": "Convention collective nationale des employés, techniciens et agents de maîtrise des travaux publics du 12 juillet 2006",
+          "article": "KALIARTI000018926420",
+          "num": "7.1.9"
+        }
+      ],
+      "parametres": {
+        "zones": [
+          {
+            "zone": "1",
+            "km_min": 0,
+            "km_max": 10,
+            "transport": 2.7
+          },
+          {
+            "zone": "2",
+            "km_min": 10,
+            "km_max": 20,
+            "transport": 5.34
+          },
+          {
+            "zone": "3",
+            "km_min": 20,
+            "km_max": 30,
+            "transport": 9.26
+          },
+          {
+            "zone": "4",
+            "km_min": 30,
+            "km_max": 40,
+            "transport": 11.84
+          },
+          {
+            "zone": "5",
+            "km_min": 40,
+            "km_max": 50,
+            "transport": 15.26
+          }
+        ],
+        "repas": 14.15,
+        "mesure": "zones concentriques autour du point de départ (siège, agence ou bureau)"
+      },
+      "notes": [
+        "Montants relevés sur des sites secondaires, à confirmer sur le barème de la fédération.",
+        "Barème des ouvriers des travaux publics : seules les indemnités de repas et de transport s'appliquent aux ETAM non sédentaires (art. 7.1.9), pas l'indemnité de trajet.",
+        "Non cumulable avec l'indemnité de grand déplacement."
+      ]
+    },
+    {
+      "id": "deplacements.ain.2026.adherents",
+      "theme": "deplacements",
+      "effet": {
+        "debut": "2026-01-01",
+        "condition": "Décision unilatérale de la fédération régionale (FRTP), non étendue : ne s'applique qu'aux entreprises adhérentes."
+      },
+      "champ": {
+        "activite": "ETAM non sédentaires",
+        "territoire": "Ain",
+        "region": "Auvergne-Rhône-Alpes",
+        "adherents": [
+          "FRTP Auvergne-Rhône-Alpes"
+        ]
+      },
+      "statut": "brouillon",
+      "verifie_le": "2026-12-23",
+      "source": [
+        {
+          "num": "Barème 2026",
+          "titre_texte": "Auvergne-Rhône-Alpes : décision unilatérale du 17 décembre 2025",
+          "url": "https://frtpaura.fntp.fr/2025/12/31/minima-2026-auvergne-rhone-alpes/"
+        },
+        {
+          "num": "Indemnités de transport (CFTC BATI-MAT-TP)",
+          "url": "https://batimattp-cftc.fr/vos-droits/salaires/grille-salaire-btp-materiaux/travaux-publics-indemnites-transport/"
+        },
+        {
+          "num": "Indemnité de repas (SalaireBTP)",
+          "url": "https://www.salairebtp.fr/grille-salaire-travaux-publics/auvergne-rhone-alpes"
+        },
+        {
+          "texte": "KALITEXT000018926214",
+          "titre_texte": "Convention collective nationale des employés, techniciens et agents de maîtrise des travaux publics du 12 juillet 2006",
+          "article": "KALIARTI000018926420",
+          "num": "7.1.9"
+        }
+      ],
+      "parametres": {
+        "zones": [
+          {
+            "zone": "1A",
+            "km_min": 0,
+            "km_max": 4,
+            "transport": 0.87
+          },
+          {
+            "zone": "1B",
+            "km_min": 4,
+            "km_max": 10,
+            "transport": 3.02
+          },
+          {
+            "zone": "2",
+            "km_min": 10,
+            "km_max": 20,
+            "transport": 6.47
+          },
+          {
+            "zone": "3",
+            "km_min": 20,
+            "km_max": 30,
+            "transport": 10.62
+          },
+          {
+            "zone": "4",
+            "km_min": 30,
+            "km_max": 40,
+            "transport": 14.92
+          },
+          {
+            "zone": "5",
+            "km_min": 40,
+            "km_max": 50,
+            "transport": 19.19
+          }
+        ],
+        "repas": 13.61,
+        "mesure": "zones concentriques autour du point de départ (siège, agence ou bureau)"
+      },
+      "notes": [
+        "Montants relevés sur des sites secondaires, à confirmer sur le barème de la fédération.",
+        "Barème des ouvriers des travaux publics : seules les indemnités de repas et de transport s'appliquent aux ETAM non sédentaires (art. 7.1.9), pas l'indemnité de trajet.",
+        "Non cumulable avec l'indemnité de grand déplacement."
+      ]
+    },
+    {
+      "id": "deplacements.allier_cantal_haute_loire_puy_de_dome.2026.adherents",
+      "theme": "deplacements",
+      "effet": {
+        "debut": "2026-01-01",
+        "condition": "Décision unilatérale de la fédération régionale (FRTP), non étendue : ne s'applique qu'aux entreprises adhérentes."
+      },
+      "champ": {
+        "activite": "ETAM non sédentaires",
+        "territoire": "Allier, Cantal, Haute-Loire, Puy-de-Dôme",
+        "region": "Auvergne-Rhône-Alpes",
+        "adherents": [
+          "FRTP Auvergne-Rhône-Alpes"
+        ]
+      },
+      "statut": "brouillon",
+      "verifie_le": "2026-12-23",
+      "source": [
+        {
+          "num": "Barème 2026",
+          "titre_texte": "Auvergne-Rhône-Alpes : décision unilatérale du 17 décembre 2025",
+          "url": "https://frtpaura.fntp.fr/2025/12/31/minima-2026-auvergne-rhone-alpes/"
+        },
+        {
+          "num": "Indemnités de transport (CFTC BATI-MAT-TP)",
+          "url": "https://batimattp-cftc.fr/vos-droits/salaires/grille-salaire-btp-materiaux/travaux-publics-indemnites-transport/"
+        },
+        {
+          "num": "Indemnité de repas (SalaireBTP)",
+          "url": "https://www.salairebtp.fr/grille-salaire-travaux-publics/auvergne-rhone-alpes"
+        },
+        {
+          "texte": "KALITEXT000018926214",
+          "titre_texte": "Convention collective nationale des employés, techniciens et agents de maîtrise des travaux publics du 12 juillet 2006",
+          "article": "KALIARTI000018926420",
+          "num": "7.1.9"
+        }
+      ],
+      "parametres": {
+        "zones": [
+          {
+            "zone": "1A",
+            "km_min": 0,
+            "km_max": 5,
+            "transport": 0.94
+          },
+          {
+            "zone": "1B",
+            "km_min": 5,
+            "km_max": 10,
+            "transport": 2.8
+          },
+          {
+            "zone": "2",
+            "km_min": 10,
+            "km_max": 20,
+            "transport": 5.64
+          },
+          {
+            "zone": "3",
+            "km_min": 20,
+            "km_max": 30,
+            "transport": 9.38
+          },
+          {
+            "zone": "4",
+            "km_min": 30,
+            "km_max": 40,
+            "transport": 13.11
+          },
+          {
+            "zone": "5",
+            "km_min": 40,
+            "km_max": 50,
+            "transport": 16.88
+          }
+        ],
+        "repas": 13.61,
+        "mesure": "zones concentriques autour du point de départ (siège, agence ou bureau)"
+      },
+      "notes": [
+        "Montants relevés sur des sites secondaires, à confirmer sur le barème de la fédération.",
+        "Barème des ouvriers des travaux publics : seules les indemnités de repas et de transport s'appliquent aux ETAM non sédentaires (art. 7.1.9), pas l'indemnité de trajet.",
+        "Non cumulable avec l'indemnité de grand déplacement."
+      ]
+    },
+    {
+      "id": "deplacements.drome_ardeche.2026.adherents",
+      "theme": "deplacements",
+      "effet": {
+        "debut": "2026-01-01",
+        "condition": "Décision unilatérale de la fédération régionale (FRTP), non étendue : ne s'applique qu'aux entreprises adhérentes."
+      },
+      "champ": {
+        "activite": "ETAM non sédentaires",
+        "territoire": "Drôme, Ardèche",
+        "region": "Auvergne-Rhône-Alpes",
+        "adherents": [
+          "FRTP Auvergne-Rhône-Alpes"
+        ]
+      },
+      "statut": "brouillon",
+      "verifie_le": "2026-12-23",
+      "source": [
+        {
+          "num": "Barème 2026",
+          "titre_texte": "Auvergne-Rhône-Alpes : décision unilatérale du 17 décembre 2025",
+          "url": "https://frtpaura.fntp.fr/2025/12/31/minima-2026-auvergne-rhone-alpes/"
+        },
+        {
+          "num": "Indemnités de transport (CFTC BATI-MAT-TP)",
+          "url": "https://batimattp-cftc.fr/vos-droits/salaires/grille-salaire-btp-materiaux/travaux-publics-indemnites-transport/"
+        },
+        {
+          "num": "Indemnité de repas (SalaireBTP)",
+          "url": "https://www.salairebtp.fr/grille-salaire-travaux-publics/auvergne-rhone-alpes"
+        },
+        {
+          "texte": "KALITEXT000018926214",
+          "titre_texte": "Convention collective nationale des employés, techniciens et agents de maîtrise des travaux publics du 12 juillet 2006",
+          "article": "KALIARTI000018926420",
+          "num": "7.1.9"
+        }
+      ],
+      "parametres": {
+        "zones": [
+          {
+            "zone": "1A",
+            "km_min": 0,
+            "km_max": 5,
+            "transport": 1.9
+          },
+          {
+            "zone": "1B",
+            "km_min": 5,
+            "km_max": 10,
+            "transport": 3.23
+          },
+          {
+            "zone": "2",
+            "km_min": 10,
+            "km_max": 20,
+            "transport": 6.41
+          },
+          {
+            "zone": "3",
+            "km_min": 20,
+            "km_max": 30,
+            "transport": 10.26
+          },
+          {
+            "zone": "4",
+            "km_min": 30,
+            "km_max": 40,
+            "transport": 14.42
+          },
+          {
+            "zone": "5",
+            "km_min": 40,
+            "km_max": 50,
+            "transport": 18.36
+          }
+        ],
+        "repas": 13.61,
+        "mesure": "zones concentriques autour du point de départ (siège, agence ou bureau)"
+      },
+      "notes": [
+        "Montants relevés sur des sites secondaires, à confirmer sur le barème de la fédération.",
+        "Barème des ouvriers des travaux publics : seules les indemnités de repas et de transport s'appliquent aux ETAM non sédentaires (art. 7.1.9), pas l'indemnité de trajet.",
+        "Non cumulable avec l'indemnité de grand déplacement."
+      ]
+    },
+    {
+      "id": "deplacements.haute_savoie.2026.adherents",
+      "theme": "deplacements",
+      "effet": {
+        "debut": "2026-01-01",
+        "condition": "Décision unilatérale de la fédération régionale (FRTP), non étendue : ne s'applique qu'aux entreprises adhérentes."
+      },
+      "champ": {
+        "activite": "ETAM non sédentaires",
+        "territoire": "Haute-Savoie",
+        "region": "Auvergne-Rhône-Alpes",
+        "adherents": [
+          "FRTP Auvergne-Rhône-Alpes"
+        ]
+      },
+      "statut": "brouillon",
+      "verifie_le": "2026-12-23",
+      "source": [
+        {
+          "num": "Barème 2026",
+          "titre_texte": "Auvergne-Rhône-Alpes : décision unilatérale du 17 décembre 2025",
+          "url": "https://frtpaura.fntp.fr/2025/12/31/minima-2026-auvergne-rhone-alpes/"
+        },
+        {
+          "num": "Indemnités de transport (CFTC BATI-MAT-TP)",
+          "url": "https://batimattp-cftc.fr/vos-droits/salaires/grille-salaire-btp-materiaux/travaux-publics-indemnites-transport/"
+        },
+        {
+          "num": "Indemnité de repas (SalaireBTP)",
+          "url": "https://www.salairebtp.fr/grille-salaire-travaux-publics/auvergne-rhone-alpes"
+        },
+        {
+          "texte": "KALITEXT000018926214",
+          "titre_texte": "Convention collective nationale des employés, techniciens et agents de maîtrise des travaux publics du 12 juillet 2006",
+          "article": "KALIARTI000018926420",
+          "num": "7.1.9"
+        }
+      ],
+      "parametres": {
+        "zones": [
+          {
+            "zone": "1A",
+            "km_min": 0,
+            "km_max": 5,
+            "transport": 1.95
+          },
+          {
+            "zone": "1B",
+            "km_min": 5,
+            "km_max": 10,
+            "transport": 2.89
+          },
+          {
+            "zone": "2",
+            "km_min": 10,
+            "km_max": 20,
+            "transport": 6.72
+          },
+          {
+            "zone": "3",
+            "km_min": 20,
+            "km_max": 30,
+            "transport": 10.6
+          },
+          {
+            "zone": "4",
+            "km_min": 30,
+            "km_max": 40,
+            "transport": 14.68
+          },
+          {
+            "zone": "5",
+            "km_min": 40,
+            "km_max": 50,
+            "transport": 18.59
+          }
+        ],
+        "repas": 13.61,
+        "mesure": "zones concentriques autour du point de départ (siège, agence ou bureau)"
+      },
+      "notes": [
+        "Montants relevés sur des sites secondaires, à confirmer sur le barème de la fédération.",
+        "Barème des ouvriers des travaux publics : seules les indemnités de repas et de transport s'appliquent aux ETAM non sédentaires (art. 7.1.9), pas l'indemnité de trajet.",
+        "Non cumulable avec l'indemnité de grand déplacement."
+      ]
+    },
+    {
+      "id": "deplacements.isere.2026.adherents",
+      "theme": "deplacements",
+      "effet": {
+        "debut": "2026-01-01",
+        "condition": "Décision unilatérale de la fédération régionale (FRTP), non étendue : ne s'applique qu'aux entreprises adhérentes."
+      },
+      "champ": {
+        "activite": "ETAM non sédentaires",
+        "territoire": "Isère",
+        "region": "Auvergne-Rhône-Alpes",
+        "adherents": [
+          "FRTP Auvergne-Rhône-Alpes"
+        ]
+      },
+      "statut": "brouillon",
+      "verifie_le": "2026-12-23",
+      "source": [
+        {
+          "num": "Barème 2026",
+          "titre_texte": "Auvergne-Rhône-Alpes : décision unilatérale du 17 décembre 2025",
+          "url": "https://frtpaura.fntp.fr/2025/12/31/minima-2026-auvergne-rhone-alpes/"
+        },
+        {
+          "num": "Indemnités de transport (CFTC BATI-MAT-TP)",
+          "url": "https://batimattp-cftc.fr/vos-droits/salaires/grille-salaire-btp-materiaux/travaux-publics-indemnites-transport/"
+        },
+        {
+          "num": "Indemnité de repas (SalaireBTP)",
+          "url": "https://www.salairebtp.fr/grille-salaire-travaux-publics/auvergne-rhone-alpes"
+        },
+        {
+          "texte": "KALITEXT000018926214",
+          "titre_texte": "Convention collective nationale des employés, techniciens et agents de maîtrise des travaux publics du 12 juillet 2006",
+          "article": "KALIARTI000018926420",
+          "num": "7.1.9"
+        }
+      ],
+      "parametres": {
+        "zones": [
+          {
+            "zone": "1A",
+            "km_min": 0,
+            "km_max": 5,
+            "transport": 1.17
+          },
+          {
+            "zone": "1B",
+            "km_min": 5,
+            "km_max": 10,
+            "transport": 3.53
+          },
+          {
+            "zone": "2",
+            "km_min": 10,
+            "km_max": 20,
+            "transport": 6.92
+          },
+          {
+            "zone": "3",
+            "km_min": 20,
+            "km_max": 30,
+            "transport": 11.32
+          },
+          {
+            "zone": "4",
+            "km_min": 30,
+            "km_max": 40,
+            "transport": 15.68
+          },
+          {
+            "zone": "5",
+            "km_min": 40,
+            "km_max": 50,
+            "transport": 19.78
+          }
+        ],
+        "repas": 13.61,
+        "mesure": "zones concentriques autour du point de départ (siège, agence ou bureau)"
+      },
+      "notes": [
+        "Montants relevés sur des sites secondaires, à confirmer sur le barème de la fédération.",
+        "Barème des ouvriers des travaux publics : seules les indemnités de repas et de transport s'appliquent aux ETAM non sédentaires (art. 7.1.9), pas l'indemnité de trajet.",
+        "Non cumulable avec l'indemnité de grand déplacement."
+      ]
+    },
+    {
+      "id": "deplacements.loire.2026.adherents",
+      "theme": "deplacements",
+      "effet": {
+        "debut": "2026-01-01",
+        "condition": "Décision unilatérale de la fédération régionale (FRTP), non étendue : ne s'applique qu'aux entreprises adhérentes."
+      },
+      "champ": {
+        "activite": "ETAM non sédentaires",
+        "territoire": "Loire",
+        "region": "Auvergne-Rhône-Alpes",
+        "adherents": [
+          "FRTP Auvergne-Rhône-Alpes"
+        ]
+      },
+      "statut": "brouillon",
+      "verifie_le": "2026-12-23",
+      "source": [
+        {
+          "num": "Barème 2026",
+          "titre_texte": "Auvergne-Rhône-Alpes : décision unilatérale du 17 décembre 2025",
+          "url": "https://frtpaura.fntp.fr/2025/12/31/minima-2026-auvergne-rhone-alpes/"
+        },
+        {
+          "num": "Indemnités de transport (CFTC BATI-MAT-TP)",
+          "url": "https://batimattp-cftc.fr/vos-droits/salaires/grille-salaire-btp-materiaux/travaux-publics-indemnites-transport/"
+        },
+        {
+          "num": "Indemnité de repas (SalaireBTP)",
+          "url": "https://www.salairebtp.fr/grille-salaire-travaux-publics/auvergne-rhone-alpes"
+        },
+        {
+          "texte": "KALITEXT000018926214",
+          "titre_texte": "Convention collective nationale des employés, techniciens et agents de maîtrise des travaux publics du 12 juillet 2006",
+          "article": "KALIARTI000018926420",
+          "num": "7.1.9"
+        }
+      ],
+      "parametres": {
+        "zones": [
+          {
+            "zone": "1",
+            "km_min": 0,
+            "km_max": 10,
+            "transport": 3.37
+          },
+          {
+            "zone": "2",
+            "km_min": 10,
+            "km_max": 20,
+            "transport": 6.85
+          },
+          {
+            "zone": "3",
+            "km_min": 20,
+            "km_max": 30,
+            "transport": 11.14
+          },
+          {
+            "zone": "4",
+            "km_min": 30,
+            "km_max": 40,
+            "transport": 15.63
+          },
+          {
+            "zone": "5",
+            "km_min": 40,
+            "km_max": 50,
+            "transport": 20.37
+          }
+        ],
+        "repas": 13.61,
+        "mesure": "zones concentriques autour du point de départ (siège, agence ou bureau)"
+      },
+      "notes": [
+        "Montants relevés sur des sites secondaires, à confirmer sur le barème de la fédération.",
+        "Barème des ouvriers des travaux publics : seules les indemnités de repas et de transport s'appliquent aux ETAM non sédentaires (art. 7.1.9), pas l'indemnité de trajet.",
+        "Non cumulable avec l'indemnité de grand déplacement."
+      ]
+    },
+    {
+      "id": "deplacements.rhone_entreprises_situees_hors_de_la_met.2026.adherents",
+      "theme": "deplacements",
+      "effet": {
+        "debut": "2026-01-01",
+        "condition": "Décision unilatérale de la fédération régionale (FRTP), non étendue : ne s'applique qu'aux entreprises adhérentes."
+      },
+      "champ": {
+        "activite": "ETAM non sédentaires",
+        "territoire": "Rhône (entreprises situées hors de la métropole de Lyon)",
+        "region": "Auvergne-Rhône-Alpes",
+        "adherents": [
+          "FRTP Auvergne-Rhône-Alpes"
+        ]
+      },
+      "statut": "brouillon",
+      "verifie_le": "2026-12-23",
+      "source": [
+        {
+          "num": "Barème 2026",
+          "titre_texte": "Auvergne-Rhône-Alpes : décision unilatérale du 17 décembre 2025",
+          "url": "https://frtpaura.fntp.fr/2025/12/31/minima-2026-auvergne-rhone-alpes/"
+        },
+        {
+          "num": "Indemnités de transport (CFTC BATI-MAT-TP)",
+          "url": "https://batimattp-cftc.fr/vos-droits/salaires/grille-salaire-btp-materiaux/travaux-publics-indemnites-transport/"
+        },
+        {
+          "num": "Indemnité de repas (SalaireBTP)",
+          "url": "https://www.salairebtp.fr/grille-salaire-travaux-publics/auvergne-rhone-alpes"
+        },
+        {
+          "texte": "KALITEXT000018926214",
+          "titre_texte": "Convention collective nationale des employés, techniciens et agents de maîtrise des travaux publics du 12 juillet 2006",
+          "article": "KALIARTI000018926420",
+          "num": "7.1.9"
+        }
+      ],
+      "parametres": {
+        "zones": [
+          {
+            "zone": "1A",
+            "km_min": 0,
+            "km_max": 4,
+            "transport": 3.74
+          },
+          {
+            "zone": "1B",
+            "km_min": 4,
+            "km_max": 10,
+            "transport": 4.69
+          },
+          {
+            "zone": "2",
+            "km_min": 10,
+            "km_max": 20,
+            "transport": 8.98
+          },
+          {
+            "zone": "3",
+            "km_min": 20,
+            "km_max": 30,
+            "transport": 13.95
+          },
+          {
+            "zone": "4",
+            "km_min": 30,
+            "km_max": 40,
+            "transport": 19.34
+          },
+          {
+            "zone": "5",
+            "km_min": 40,
+            "km_max": 50,
+            "transport": 24.41
+          }
+        ],
+        "repas": 13.61,
+        "mesure": "zones concentriques autour du point de départ (siège, agence ou bureau)"
+      },
+      "notes": [
+        "Montants relevés sur des sites secondaires, à confirmer sur le barème de la fédération.",
+        "Barème des ouvriers des travaux publics : seules les indemnités de repas et de transport s'appliquent aux ETAM non sédentaires (art. 7.1.9), pas l'indemnité de trajet.",
+        "Non cumulable avec l'indemnité de grand déplacement."
+      ]
+    },
+    {
+      "id": "deplacements.rhone_entreprises_situees_dans_de_la_met.2026.adherents",
+      "theme": "deplacements",
+      "effet": {
+        "debut": "2026-01-01",
+        "condition": "Décision unilatérale de la fédération régionale (FRTP), non étendue : ne s'applique qu'aux entreprises adhérentes."
+      },
+      "champ": {
+        "activite": "ETAM non sédentaires",
+        "territoire": "Rhône (entreprises situées dans de la métropole de Lyon)",
+        "region": "Auvergne-Rhône-Alpes",
+        "adherents": [
+          "FRTP Auvergne-Rhône-Alpes"
+        ]
+      },
+      "statut": "brouillon",
+      "verifie_le": "2026-12-23",
+      "source": [
+        {
+          "num": "Barème 2026",
+          "titre_texte": "Auvergne-Rhône-Alpes : décision unilatérale du 17 décembre 2025",
+          "url": "https://frtpaura.fntp.fr/2025/12/31/minima-2026-auvergne-rhone-alpes/"
+        },
+        {
+          "num": "Indemnités de transport (CFTC BATI-MAT-TP)",
+          "url": "https://batimattp-cftc.fr/vos-droits/salaires/grille-salaire-btp-materiaux/travaux-publics-indemnites-transport/"
+        },
+        {
+          "num": "Indemnité de repas (SalaireBTP)",
+          "url": "https://www.salairebtp.fr/grille-salaire-travaux-publics/auvergne-rhone-alpes"
+        },
+        {
+          "texte": "KALITEXT000018926214",
+          "titre_texte": "Convention collective nationale des employés, techniciens et agents de maîtrise des travaux publics du 12 juillet 2006",
+          "article": "KALIARTI000018926420",
+          "num": "7.1.9"
+        }
+      ],
+      "parametres": {
+        "zones": [
+          {
+            "zone": "1",
+            "km_min": 0,
+            "km_max": 10,
+            "transport": 4.69
+          },
+          {
+            "zone": "2",
+            "km_min": 10,
+            "km_max": 20,
+            "transport": 8.98
+          },
+          {
+            "zone": "3",
+            "km_min": 20,
+            "km_max": 30,
+            "transport": 13.95
+          },
+          {
+            "zone": "4",
+            "km_min": 30,
+            "km_max": 40,
+            "transport": 19.34
+          },
+          {
+            "zone": "5",
+            "km_min": 40,
+            "km_max": 50,
+            "transport": 24.41
+          }
+        ],
+        "repas": 13.61,
+        "mesure": "zones concentriques autour du point de départ (siège, agence ou bureau)"
+      },
+      "notes": [
+        "Montants relevés sur des sites secondaires, à confirmer sur le barème de la fédération.",
+        "Barème des ouvriers des travaux publics : seules les indemnités de repas et de transport s'appliquent aux ETAM non sédentaires (art. 7.1.9), pas l'indemnité de trajet.",
+        "Non cumulable avec l'indemnité de grand déplacement."
+      ]
+    },
+    {
+      "id": "deplacements.savoie.2026.adherents",
+      "theme": "deplacements",
+      "effet": {
+        "debut": "2026-01-01",
+        "condition": "Décision unilatérale de la fédération régionale (FRTP), non étendue : ne s'applique qu'aux entreprises adhérentes."
+      },
+      "champ": {
+        "activite": "ETAM non sédentaires",
+        "territoire": "Savoie",
+        "region": "Auvergne-Rhône-Alpes",
+        "adherents": [
+          "FRTP Auvergne-Rhône-Alpes"
+        ]
+      },
+      "statut": "brouillon",
+      "verifie_le": "2026-12-23",
+      "source": [
+        {
+          "num": "Barème 2026",
+          "titre_texte": "Auvergne-Rhône-Alpes : décision unilatérale du 17 décembre 2025",
+          "url": "https://frtpaura.fntp.fr/2025/12/31/minima-2026-auvergne-rhone-alpes/"
+        },
+        {
+          "num": "Indemnités de transport (CFTC BATI-MAT-TP)",
+          "url": "https://batimattp-cftc.fr/vos-droits/salaires/grille-salaire-btp-materiaux/travaux-publics-indemnites-transport/"
+        },
+        {
+          "num": "Indemnité de repas (SalaireBTP)",
+          "url": "https://www.salairebtp.fr/grille-salaire-travaux-publics/auvergne-rhone-alpes"
+        },
+        {
+          "texte": "KALITEXT000018926214",
+          "titre_texte": "Convention collective nationale des employés, techniciens et agents de maîtrise des travaux publics du 12 juillet 2006",
+          "article": "KALIARTI000018926420",
+          "num": "7.1.9"
+        }
+      ],
+      "parametres": {
+        "zones": [
+          {
+            "zone": "1",
+            "km_min": 0,
+            "km_max": 10,
+            "transport": 4.83
+          },
+          {
+            "zone": "2",
+            "km_min": 10,
+            "km_max": 20,
+            "transport": 9.64
+          },
+          {
+            "zone": "3",
+            "km_min": 20,
+            "km_max": 30,
+            "transport": 14.47
+          },
+          {
+            "zone": "4",
+            "km_min": 30,
+            "km_max": 40,
+            "transport": 19.29
+          },
+          {
+            "zone": "5",
+            "km_min": 40,
+            "km_max": 50,
+            "transport": 24.12
+          }
+        ],
+        "repas": 13.61,
+        "mesure": "zones concentriques autour du point de départ (siège, agence ou bureau)"
+      },
+      "notes": [
+        "Montants relevés sur des sites secondaires, à confirmer sur le barème de la fédération.",
+        "Barème des ouvriers des travaux publics : seules les indemnités de repas et de transport s'appliquent aux ETAM non sédentaires (art. 7.1.9), pas l'indemnité de trajet.",
+        "Non cumulable avec l'indemnité de grand déplacement."
       ]
     },
     {
@@ -1904,5 +5326,8 @@
   "sans_disposition": {
     "anciennete": "Pas de prime d'ancienneté conventionnelle pour les ETAM des travaux publics.",
     "avantages": "Pas d'avantage en nature conventionnel relevé."
-  }
+  },
+  "notes": [
+    "Minima fixés par accord régional : 12 régions de métropole sont relevées. Corse : aucun accord récent (dernier publié : 30 juin 2006), pas de grille régionale applicable ; le SMIC est le plancher. Outre-mer : non couvert ici (conventions locales propres à chaque territoire)."
+  ]
 }
