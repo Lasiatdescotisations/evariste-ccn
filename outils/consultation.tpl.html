@@ -148,6 +148,14 @@ ul.syn li.m-warn{list-style:none;margin-left:-1.1rem;padding:4px 10px;border-lef
 .majc{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 10px}.majc button{min-height:32px;padding:3px 10px;font:14px var(--f);border:1px solid var(--line);border-radius:var(--rad);background:var(--bg);color:var(--ink);cursor:pointer;text-align:left}.majc button:hover{border-color:var(--ink)}
 .ctcc{margin:8px 0 2px;align-items:center}.ctcc span{font-size:13px;color:var(--mut,inherit);margin-right:2px}
 @media(max-width:600px){.vues{display:grid;grid-template-columns:1fr 1fr}.maj dl{grid-template-columns:1fr;gap:4px}.maj dd{margin-bottom:12px}.majc button{min-height:44px}}
+/* Échéancier et alertes */
+.nbn,.echt .ctcats small{display:inline-block;min-width:20px;margin-left:6px;padding:0 6px;border-radius:999px;background:var(--sous);color:light-dark(#fff,#141414);font:700 12px/20px var(--f);text-align:center;opacity:1}
+.echt{display:flex;flex-wrap:wrap;align-items:center;gap:8px 24px;padding:12px 0 4px}.echt .ctcats{margin:0}.echl{display:flex;flex-wrap:wrap;align-items:center;gap:8px;font-size:14px;color:var(--mut)}.echl select{min-height:40px;max-width:100%;padding:4px 10px;font:15px var(--f);color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:min(var(--rad),8px)}.echl select:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.echx{list-style:none;margin:12px 0 0;padding:0;color:var(--ink);font-size:inherit}.echx>li{display:grid;grid-template-columns:150px 1fr;gap:4px 20px;padding:12px 0;border-top:1px solid var(--line);max-width:100ch}.echx.sd>li{grid-template-columns:1fr}.echx>li:first-child{border-top:0}
+.echx time{font-weight:600;font-variant-numeric:tabular-nums}.echx p{margin:2px 0}.echc{margin-right:12px;font-size:14px;color:var(--mut)}.echc b{color:var(--acc)}.echx .echn{font-weight:600}.echx .echa{display:flex;flex-wrap:wrap;gap:4px 18px;margin-top:4px;font-size:14px}.echa .lien{min-height:28px;color:var(--acc);border-radius:0}.echa a{color:var(--acc);line-height:28px}.echx .echs{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0 0}
+.echv{margin:4px 0 0;padding-left:18px;color:var(--ink);font-size:inherit}.echv li{margin:3px 0}.echv a{color:var(--mut);font-size:13px}
+.echr{display:flex;flex-wrap:wrap;align-items:center;gap:6px 4px;margin:12px 0;padding:8px 14px;background:var(--soft);border-left:4px solid var(--acc)}.echr p{margin:0 8px 0 0;flex:1 1 260px}
+@media(max-width:600px){.echx>li{grid-template-columns:1fr}.vues [data-v=ech]{order:1;grid-column:1/-1}.echr .ctfs,.echa .lien,.echa a{min-height:40px}.echa a{line-height:40px}}
 /* Paramètres */
 .par{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:14px;margin:14px 0 6px}
 .par label{display:block;border:1px solid var(--line);padding:14px;cursor:pointer;background:var(--bg);border-radius:var(--rad)}
@@ -292,7 +300,7 @@ ul.syn li.m-warn{list-style:none;margin-left:-1.1rem;padding:4px 10px;border-lef
 <header class="top">
 <div class="brand"><svg class="logo" viewBox="0 0 64 64" aria-hidden="true"><path d="M8 6h40a8 8 0 0 1 8 8v36a8 8 0 0 1-8 8H8z" fill="var(--lg-bg)"/><rect x="8" y="6" width="6" height="52" fill="#000" opacity=".25"/><rect x="45" y="6" width="3" height="52" fill="var(--lg-fg)" opacity=".45"/><path d="M38.5 21.5C34.5 17.5 21.5 17.5 21.5 25C21.5 30 26.5 31.5 30.5 31.5M30.5 31.5C25.5 31.5 19.5 33 19.5 39C19.5 46.5 33.5 47 39.5 42" fill="none" stroke="var(--lg-fg)" stroke-width="5.5" stroke-linecap="round"/></svg><h1 id="titre">Conventions collectives exécutables</h1><button type="button" class="vtit" id="vtit" data-maj hidden></button></div>
 <p id="sig" class="sig" hidden></p>
-<div class="vues" id="vues" role="group" aria-label="Vue"><button data-v="ccn">Conventions</button><button data-v="ct">Code du travail</button><button data-v="maj">Nouveautés</button><button data-v="par">Paramètres</button></div>
+<div class="vues" id="vues" role="group" aria-label="Vue"><button data-v="ccn">Conventions</button><button data-v="ct">Code du travail</button><button data-v="ech">Échéances et alertes</button><button data-v="maj">Nouveautés</button><button data-v="par">Paramètres</button></div>
 <div class="rech" id="rech"><span class="qw"><input id="q" type="search" placeholder="Convention ou règle : HCR apprenti, retraite syntec, 1486 préavis…" aria-label="Rechercher une convention ou une règle" autocomplete="off" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="qs"><ul id="qs" class="qs" role="listbox" aria-label="Règles trouvées" hidden></ul><button id="qx" type="button" aria-label="Effacer la recherche" title="Effacer la recherche" hidden>×</button></span><button id="favf" type="button" aria-pressed="false">★ Mes favoris</button><span id="qn"></span></div>
 <div class="ccns" id="ccns" role="group" aria-label="Convention"></div>
 <div class="c3d" id="c3d" hidden></div>
@@ -536,7 +544,7 @@ function regTable(c,k){const R=c.regles.filter(r=>r.theme===k&&r.champ?.region&&
 function synthese(c){const T=TH.filter(([k])=>k!=="synthese");let h="";
  for(const [k,lab] of T){const rs=c.regles.filter(r=>r.theme===k&&enCours(r)&&!(r.champ?.region&&!region)),rr=region?0:new Set(c.regles.filter(r=>r.theme===k&&r.champ?.region&&enCours(r)).map(r=>r.champ.region)).size;if(!rs.length&&!rr)continue;
   h+=`<section class="rule"><h3><button type="button" class="syng" data-go="${k}" title="Ouvrir la rubrique ${e(lab)}">${e(lab)}<span aria-hidden="true"> ›</span></button></h3><ul class="syn">${rr?`<li>${rr} régions relevées : choisissez votre région ci-dessus, ou <button type="button" class="regl" data-go="${k}">comparez-les</button>.</li>`:""}${rs.map(r=>{const tg=[r.champ?.categories?.map(x=>CAT[x]).join(", "),r.champ?.territoire,r.champ?.activite].filter(Boolean).join(" · ");const al=alertes(c,r);return resume(c,r).map((t,i)=>{const a=al.filter(x=>x[2]===i||(x[2]==null&&i===0)),cl=a.some(x=>x[0]==="sous")?"m-sous":a.length?"m-warn":"";return `<li class="${cl}">${tg?`<b>${e(tg)}</b> : `:""}${e(t)}${a.map(x=>` <span class="tag ${x[0]}">${e(x[1])}</span>`).join("")}</li>`}).join("")}).join("")}</ul></section>`}
- return `<p class="cond">Toutes les règles conventionnelles en vigueur aujourd'hui${adh?"":" (hors textes réservés aux entreprises adhérentes)"}. Détail et sources dans chaque rubrique.</p><p class="leg"><span><i style="background:#c2341f"></i>Le légal est plus favorable : il s'applique</span><span><i style="background:#d08a00"></i>Le légal peut être plus favorable selon le cas : à comparer</span></p>`+(h||`<p class="none">Aucune règle en vigueur.</p>`)+(()=>{const NT=nonTraites(c);return NT.length?`<section class="rule"><h3><button type="button" class="syng" data-go="non_traite">Non prévu par la convention<span aria-hidden="true"> ›</span></button></h3><p class="cond">${e(NT.map(x=>x[1]).join(", "))} : le Code du travail s'applique.</p></section>`:""})()}
+ return echRappel(c)+`<p class="cond">Toutes les règles conventionnelles en vigueur aujourd'hui${adh?"":" (hors textes réservés aux entreprises adhérentes)"}. Détail et sources dans chaque rubrique.</p><p class="leg"><span><i style="background:#c2341f"></i>Le légal est plus favorable : il s'applique</span><span><i style="background:#d08a00"></i>Le légal peut être plus favorable selon le cas : à comparer</span></p>`+(h||`<p class="none">Aucune règle en vigueur.</p>`)+(()=>{const NT=nonTraites(c);return NT.length?`<section class="rule"><h3><button type="button" class="syng" data-go="non_traite">Non prévu par la convention<span aria-hidden="true"> ›</span></button></h3><p class="cond">${e(NT.map(x=>x[1]).join(", "))} : le Code du travail s'applique.</p></section>`:""})()}
 /* Formules de calcul explicites des primes (champ « formules » des lignes) : texte lisible, copie, petit calculateur */
 const FXF={min:1,max:1,arrondi_sup:1,si:1},FXO={"*":" × ","/":" ÷ ","+":" + ","-":" − ","<":" < ",">":" > ","<=":" ≤ ",">=":" ≥ "};
 function fxParse(s){const T=[],re=/\s*(?:(\d+(?:\.\d+)?)(%?)|([a-z_][a-z0-9_]*)|(<=|>=|[-+*\/(),<>]))\s*/y;while(re.lastIndex<s.length){const m=re.exec(s);if(!m)throw Error("formule illisible : "+s);if(m[1]!=null)T.push({t:"n",v:+m[1]/(m[2]?100:1),p:!!m[2],s:m[1]});else if(m[3])T.push({t:"id",v:m[3]});else T.push({t:"op",v:m[4]})}
@@ -691,13 +699,93 @@ function pos3b(){const box=document.getElementById("c3d"),n=ol3.length;
   b.style.transform=`translateY(${d*20}px) rotateY(${-d*20}deg) translateZ(${R}px)`;b.style.opacity=vis?1-a/11:0;b.style.visibility=vis?"visible":"hidden";b.tabIndex=a<=3?0:-1;b.setAttribute("aria-pressed",b.dataset.c===cur)})}
 let tm3=0;
 function go3(k){const n=ol3.length;if(!n)return;t3=((k%n)+n)%n;cur=ol3[t3].idcc;pos3();clearTimeout(tm3);tm3=setTimeout(draw,250)}
+/* Échéancier et alertes des conventions favorites. Échéances : règles datées dans le futur, champ « echeances » des primes, valeurs légales « suivant ». Alertes : reference/alertes.json (veille du lundi) et notes de mise à jour. */
+const ALE=/*ALE*/null;
+let echO="ech",echF="",alLu=new Set();try{alLu=new Set(JSON.parse(localStorage.getItem("ccnx_alu")||"[]"))}catch(_){}
+const isoD=d=>`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,"0")}-${String(d.getDate()).padStart(2,"0")}`,decal=n=>{const d=new Date(today+"T12:00");d.setDate(d.getDate()+n);return isoD(d)};
+const jourF=(s,o={day:"numeric",month:"long",year:"numeric"})=>new Date(s+"T12:00").toLocaleDateString("fr-FR",o).replace(/^1 /,"1er "),MOISN=m=>new Date(2026,m-1,15).toLocaleDateString("fr-FR",{month:"long"}),deM=m=>(/^[ao]/.test(MOISN(m))?"d'":"de ")+MOISN(m);
+const nomC=c=>c.titre_court||c.titre;
+const echAdh=c=>favA(c.idcc)||(c.idcc===cur&&adh),echOk=(c,r)=>(!r.champ?.adherents||echAdh(c))&&(!region||!r.champ?.region||r.champ.region===region);
+const quiR=r=>[r.champ?.categories?.map(x=>CAT[x]).join(", "),r.champ?.territoire,r.champ?.activite].filter(Boolean).join(" · ");
+const thL=k=>TH.find(x=>x[0]===k)?.[1]||k;
+/* Hausse des minima par rapport à la grille précédente du même champ */
+function hausse(c,r){if(r.theme!=="minima")return"";const k=x=>JSON.stringify(x.champ||{}),p=c.regles.filter(x=>x!==r&&x.theme==="minima"&&k(x)===k(r)&&x.effet.debut<r.effet.debut&&x.parametres.unite===r.parametres.unite).sort((a,b)=>b.effet.debut.localeCompare(a.effet.debut))[0];if(!p)return"";
+ const o=new Map(p.parametres.valeurs.map(v=>[v.niveau,v.montant])),h=r.parametres.valeurs.filter(v=>o.get(v.niveau)).map(v=>(v.montant/o.get(v.niveau)-1)*100);if(!h.length)return"";const f=x=>(x>0?"+":"")+x.toLocaleString("fr-FR",{maximumFractionDigits:1})+" %",a=f(Math.min(...h)),b=f(Math.max(...h));return a===b?a:`de ${a} à ${b}`}
+function echeances(c){const out=[],fin=decal(365);
+ for(const r of c.regles){if(!echOk(c,r))continue;const d=r.effet.debut,q=quiR(r),lien={c:c.idcc,rt:r.theme};
+  if(d>today&&d<=fin){const v=r.theme==="minima"&&r.parametres.valeurs.map(x=>x.montant),h=hausse(c,r);
+   out.push({d,k:thL(r.theme),t:r.theme==="minima"?"Nouveaux salaires minima":r.theme==="primes"?"Nouvelles règles de primes":"Nouvelles valeurs : "+thL(r.theme).toLowerCase(),l:[(q?q+" : ":"")+(v?`de ${eur(Math.min(...v),r.parametres.unite)} à ${eur(Math.max(...v),r.parametres.unite)}${h?`, ${h}`:""}`:r.theme==="primes"?r.parametres.lignes.map(l=>l.libelle).join(" ; "):resume(c,r).join(" ; "))+(r.statut==="brouillon"?" (à confirmer)":"")],ad:!!r.champ?.adherents,...lien})}
+  const f=r.effet.fin;if(f&&f>=today&&f<=fin&&d<=today&&!c.regles.some(x=>x!==r&&x.theme===r.theme&&x.effet.debut>r.effet.debut&&(!x.effet.fin||x.effet.fin>f)&&JSON.stringify(x.champ||{})===JSON.stringify(r.champ||{})&&(r.theme!=="taux"||x.parametres.type===r.parametres.type)))
+   out.push({d:f,k:thL(r.theme),t:"Fin d'application prévue : "+thL(r.theme).toLowerCase(),l:[(q?q+" : ":"")+(r.parametres.lignes?.map(l=>l.libelle).slice(0,3).join(" ; ")||"grille en vigueur")+". Suite pas encore connue."],ad:!!r.champ?.adherents,...lien});
+  if(r.theme==="primes")for(const l of r.parametres.lignes)for(const x of l.echeances||[]){const y0=+today.slice(0,4);for(const y of [y0,y0+1]){const j=x.jour||new Date(y,x.mois,0).getDate(),dt=`${y}-${String(x.mois).padStart(2,"0")}-${String(j).padStart(2,"0")}`;if(dt<today||dt>fin)continue;
+    const ref=x.exercice?`${y-1}-12-31`:dt;if(r.effet.debut>ref||(r.effet.fin&&r.effet.fin<ref))continue;
+    out.push({d:dt,p:x.nature==="paie"?"Paie "+deM(x.mois):"",k:"Prime",t:l.libelle,l:[(q?q+" : ":"")+(x.texte||(x.nature==="paie"?"À verser avec la paie "+deM(x.mois):x.nature==="limite"?`À verser au plus tard le ${jourF(dt,{day:"numeric",month:"long"})}${x.exercice?`, pour l'année ${y-1}`:""}`:"Condition appréciée à cette date"))],ad:!!r.champ?.adherents,...lien})}}}
+ for(const a of ALE?.articles||[])if(a.idcc.includes(c.idcc)&&a.debut>today&&a.debut<=fin){const r=c.regles.find(r=>enCoursE(c,r)&&r.source.some(s=>s.article===a.article));if(!r)continue;const n=r.source.find(s=>s.article===a.article).num,ne=a.etat==="VIGUEUR_NON_ETEN";out.push({d:a.debut,k:"Texte",t:`Nouvelle version de l'article ${n}`,l:[ne?"Version non étendue à la dernière veille : adhérents seulement":"Version étendue"],u:"https://www.legifrance.gouv.fr/conv_coll/id/"+a.version,c:c.idcc,rt:r.theme})}
+ const M=new Map();for(const x of out){const k=[x.d,x.k,x.t,x.ad].join("|"),y=M.get(k);if(y){for(const z of x.l)if(!y.l.includes(z))y.l.push(z)}else M.set(k,x)}
+ return [...M.values()].sort((a,b)=>a.d.localeCompare(b.d))}
+function echLegal(){const G={},add=(d,x)=>{if(d>today&&d<=decal(365))(G[d]??=[]).push(x)};
+ const sp=smicAu(today);for(const p of SM?.periodes||[])add(p.debut,{t:"SMIC horaire",v:n2(p.horaire)+" €",s:p.texte,u:p.url,i:1});if(sp?.mayotte_suivant)add(sp.mayotte_suivant.debut,{t:"SMIC horaire à Mayotte",v:n2(sp.mayotte_suivant.horaire)+" €",s:sp.mayotte_suivant.texte,u:sp.mayotte_suivant.url,i:1});
+ for(const s of CT?.sections||[])for(const it of s.items)if(it.suivant)add(it.suivant.depuis,{t:it.libelle,g:s.titre,v:it.suivant.valeur,s:it.suivant.source,u:it.suivant.url,i:s.id==="smic"});
+ return G}
+/* Alertes : texte paru (veille) ou règle actualisée (notes visant 6 conventions au plus : les relectures d'ensemble restent dans Nouveautés) */
+const RECENT=30,cite=(c,id)=>c.regles.find(r=>r.source.some(s=>s.texte===id));
+function alertesDe(c){const A=[];
+ for(const x of ALE?.textes||[]){if(x.idcc!==c.idcc)continue;const r=cite(c,x.id),et=!/NON_ETEN/.test(x.etat||"")||!!r?.source.find(s=>s.texte===x.id)?.extension;
+  A.push({id:x.idcc+":"+x.id+(x.etat_avant?":"+x.etat:""),d:x.repere,c,hb:x.hors_base&&!r,t:x.titre,s:x.signe,u:"https://www.legifrance.gouv.fr/conv_coll/id/"+x.id,et,ch:x.etat_avant&&et,th:r?.theme,su:r||x.suite==="repris"?1:x.suite||0})}
+ for(const n of NOTES?.notes||[])for(const p of n.points)if(p.idcc?.includes(c.idcc)&&p.idcc.length<=6&&(p.type==="regles"||p.type==="corrections"))A.push({id:"n:"+n.date+":"+c.idcc+":"+nrm(p.texte).slice(0,40),d:n.date,c,n:p.type,t:p.texte});
+ return A.sort((a,b)=>b.d.localeCompare(a.d)||(b.s||"").localeCompare(a.s||""))}
+const alNew=a=>!a.hb&&a.d>=decal(-RECENT)&&!(a.ids||[a.id]).every(i=>alLu.has(i)),favC=()=>D.filter(c=>favAny(c.idcc));
+/* Une même note visant plusieurs favorites ne compte qu'une fois */
+function alertesP(P){const N=new Map(),A=[];for(const a of P.flatMap(alertesDe)){const k=a.n&&a.d+a.t,y=k&&N.get(k);if(y){y.cs.push(a.c);y.ids.push(a.id)}else{const x={...a,cs:[a.c],ids:[a.id]};if(k)N.set(k,x);A.push(x)}}return A.sort((a,b)=>b.d.localeCompare(a.d)||!!a.n-!!b.n||nomC(a.c).localeCompare(nomC(b.c)))}
+const nbNew=P=>alertesP(P||favC()).filter(alNew).length;
+function alBadge(){const b=document.querySelector("#vues [data-v=ech]");if(!b)return;const n=nbNew();b.innerHTML="Échéances et alertes"+(n?` <span class="nbn" aria-hidden="true">${n}</span>`:"");b.setAttribute("aria-label","Échéances et alertes"+(n?`, ${n} nouvelle${n>1?"s":""} alerte${n>1?"s":""}`:""))}
+function alMark(ids){for(const i of ids)alLu.add(i);try{localStorage.setItem("ccnx_alu",JSON.stringify([...alLu].slice(-1500)))}catch(_){}}
+/* Rappel en tête de la Synthèse de la convention affichée */
+function echRappel(c){const E=echeances(c)[0],n=alertesDe(c).filter(alNew).length;if(!E&&!n)return"";
+ return `<div class="echr">${E?`<p><b>${e(E.p||jourF(E.d))}</b> ${e(E.t)}${E.k==="Prime"?` : ${e(E.l[0])}`:""}</p>`:""}<button type="button" class="ctfs" data-ech="ech" data-ec="${e(c.idcc)}">Échéancier</button>${n?`<button type="button" class="ctfs" data-ech="al" data-ec="${e(c.idcc)}">${n} alerte${n>1?"s":""} récente${n>1?"s":""}</button>`:""}</div>`}
+const echSel=()=>{const F=favC(),x=D.find(c=>c.idcc===echF);return x?[x]:F.length?F:[D.find(c=>c.idcc===cur)]};
+function drawEch(){
+ const F=favC(),C0=D.find(x=>x.idcc===cur),P=echSel(),S=document.getElementById("sous");S.classList.remove("cad");S.textContent="Ce qui arrive et ce qui a changé dans vos conventions favorites.";
+ document.getElementById("kpi").innerHTML="";document.getElementById("kpr").innerHTML="";
+ const nn=nbNew(P),op=[...F,...P.filter(c=>!F.includes(c))];
+ const tete=`<div class="echt"><div class="ctcats" role="group" aria-label="Affichage"><button type="button" data-echo="ech" aria-pressed="${echO==="ech"}">Échéancier</button><button type="button" data-echo="al" aria-pressed="${echO==="al"}">Alertes${nn?`<small>${nn}</small>`:""}</button></div>${F.length?`<label class="echl">Convention <select id="echf"><option value="">Toutes mes favorites (${F.length})</option>${op.map(c=>`<option value="${e(c.idcc)}"${echF===c.idcc?" selected":""}>${e(nomC(c))} · ${e(c.idcc)}</option>`).join("")}</select></label>`:""}</div>`+
+  (F.length?"":`<p class="none">Aucune convention favorite : voici ${e(nomC(C0))}, la dernière consultée. Ajoutez vos conventions aux favoris pour les suivre toutes ici.</p>`);
+ const bc=(c,ad)=>`<span class="echc"><b>${e(nomC(c))}</b> <small>${e(c.idcc)}${ad?" · adhérents":""}</small></span>`;
+ let h="";
+ if(echO==="ech"){const L=P.flatMap(c=>echeances(c).map(x=>({...x,o:c}))),G=echLegal(),Mo=new Map(),mk=d=>{const m=d.slice(0,7);if(!Mo.has(m))Mo.set(m,[]);return Mo.get(m)};
+  for(const [d,V] of Object.entries(G))mk(d).push({d,V});for(const x of L)mk(x.d).push(x);
+  const li=x=>`<li>${e(x.t)}${x.g&&!x.i?` (${e(x.g)})`:""} : <b>${e(x.v)}</b>${x.u?` <a href="${e(x.u)}" target="_blank" rel="noopener">${e(x.s)}</a>`:""}</li>`;
+  h=[...Mo.keys()].sort().map(m=>`<section class="ctsec"><h3>${e(jourF(m+"-01",{month:"long",year:"numeric"}).replace(/^./,x=>x.toUpperCase()))}</h3><ul class="echx">${Mo.get(m).sort((a,b)=>a.d.localeCompare(b.d)||!!b.V-!!a.V).map(x=>{const dl=`<time datetime="${x.d}">${e(x.p||jourF(x.d,{day:"numeric",month:"long"}))}</time>`;
+   if(x.V){const I=x.V.filter(v=>v.i),R=x.V.filter(v=>!v.i);return `<li>${dl}<div><span class="echc"><b>Valeurs légales</b> <small>toutes conventions</small></span>${I.length?`<ul class="echv">${I.map(li).join("")}</ul>`:""}${R.length?`<details class="rsf"><summary>${R.length} autre${R.length>1?"s":""} valeur${R.length>1?"s":""} légale${R.length>1?"s":""}</summary><ul class="echv">${R.map(li).join("")}</ul></details>`:""}</div></li>`}
+   const dt=x.l.length>4?`<details class="rsf"><summary>${x.l.length} lignes</summary><ul class="echv">${x.l.map(z=>`<li>${e(z)}</li>`).join("")}</ul></details>`:x.l.length>1?`<ul class="echv">${x.l.map(z=>`<li>${e(z)}</li>`).join("")}</ul>`:`<p>${e(x.l[0])}</p>`;
+   return `<li>${dl}<div>${bc(x.o,x.ad)}<p class="echn">${e(x.t)}</p>${dt}<p class="echa">${x.rt?`<button type="button" class="lien" data-er="${e(x.c)}|${e(x.rt)}">Voir la règle</button>`:""}${x.u?`<a href="${e(x.u)}" target="_blank" rel="noopener">Lire l'article</a>`:""}</p></div></li>`}).join("")}</ul></section>`).join("");
+  if(!L.length)h=`<p class="none">Aucune échéance conventionnelle datée dans les 12 prochains mois pour ${P.length>1?"vos favorites":"cette convention"}.</p>`+h;
+  const SD=P.flatMap(c=>c.regles.filter(r=>r.theme==="primes"&&enCoursE(c,r)).flatMap(r=>{const V=new Map();for(const l of r.parametres.lignes)if(l.periodicite==="annuelle"&&!l.echeances)V.set(l.versement||"",[...(V.get(l.versement||"")||[]),l]);return [...V].map(([v,ls])=>({c,ad:!!r.champ?.adherents,v,n:ls.length>1&&ls.every(l=>l.libelle.split(",")[0]===ls[0].libelle.split(",")[0])?[ls[0].libelle.split(",")[0]]:ls.map(l=>l.libelle)}))}));
+  if(SD.length)h+=`<section class="ctsec"><h3>Primes annuelles sans date fixe</h3><p class="cond">La convention ne donne pas de jour ou de mois de versement : à placer selon l'usage ou l'accord de l'entreprise.</p><ul class="echx sd">${SD.map(x=>`<li><div>${bc(x.c,x.ad)}${x.n.map(z=>`<p>${e(z)}</p>`).join("")}${x.v?`<p class="note">${e(x.v)}</p>`:""}<p class="echa"><button type="button" class="lien" data-er="${e(x.c.idcc)}|primes">Voir la règle</button></p></div></li>`).join("")}</ul></section>`;
+  h+=`<p class="cond">Sur 12 mois, d'après les textes déjà relevés. Un accord d'entreprise peut prévoir d'autres dates de versement.</p>`}
+ else{const A=alertesP(P),V=A.filter(a=>!a.hb),H=A.filter(a=>a.hb);
+  const row=a=>`<li${alNew(a)?' class="neuf"':""}><time datetime="${a.d}">${e(jourF(a.d,{day:"numeric",month:"long"}))}</time><div>${a.cs.map(c=>bc(c)).join(" ")}<p class="echn">${alNew(a)?'<span class="tag sous">Nouveau</span> ':""}${a.n?(a.n==="corrections"?"Règle corrigée sur la page":"Règles actualisées sur la page"):a.ch?"Texte désormais étendu":"Texte paru"}</p><p>${e(a.t)}</p>${a.n?"":`<p class="echs"><span class="tag">${a.et?"Étendu":"Non étendu à la dernière veille"}</span>${a.hb?"":a.su===1?'<span class="tag relu">Repris dans les règles</span>':a.su?`<span class="tag">${e(a.su)}</span>`:'<span class="tag warn">Pas encore repris dans les règles</span>'}</p>`}<p class="echa">${a.u?`<a href="${e(a.u)}" target="_blank" rel="noopener">Lire sur Légifrance</a>`:""}${a.n||a.su===1?`<button type="button" class="lien" data-er="${e(a.c.idcc)}|${e(a.th||"synthese")}">Voir les règles</button>`:""}</p></div></li>`;
+  const J=(ALE?.jo||[]).filter(x=>x.publie>=decal(-90)).slice(0,8);
+  h=`<section class="ctsec"><h3>Mes conventions${nn?` <button type="button" class="ctfs" data-lu="1">Tout marquer comme lu</button>`:""}</h3>${V.length?`<ul class="echx">${V.slice(0,echT?999:20).map(row).join("")}</ul>${V.length>20&&!echT?`<p><button type="button" class="ctfs" data-tout="1">Voir les ${V.length-20} alertes plus anciennes</button></p>`:""}`:`<p class="none">Aucune alerte pour ${P.length>1?"vos favorites":"cette convention"}.</p>`}${H.length?`<details class="rsf"><summary>${H.length} autre${H.length>1?"s":""} texte${H.length>1?"s":""} hors des règles suivies (prévoyance, formation, dialogue social…)</summary><ul class="echx">${H.map(row).join("")}</ul></details>`:""}</section>`+
+  (J.length?`<section class="ctsec"><h3>Textes légaux parus depuis 3 mois</h3><ul class="echx">${J.map(x=>`<li><time datetime="${x.publie}">${e(jourF(x.publie,{day:"numeric",month:"long"}))}</time><div><span class="echc"><b>${e(x.cible)}</b> <small>toutes conventions</small></span><p>${e(x.titre)}</p><p class="echa"><a href="https://www.legifrance.gouv.fr/jorf/id/${e(x.id)}" target="_blank" rel="noopener">Lire sur Légifrance</a></p></div></li>`).join("")}</ul></section>`:"")+
+  `<p class="cond">Alertes tirées de la veille de Légifrance, chaque lundi${ALE?.derniere_veille?` (dernière le ${e(jourF(ALE.derniere_veille))})`:""}, et des notes de mise à jour ; la date est celle du repérage. Une extension récente peut ne pas encore y figurer. Les alertes lues sont gardées sur cet appareil.</p>`}
+ document.getElementById("regles").innerHTML=tete+h}
+const enCoursE=(c,r)=>echOk(c,r)&&r.effet.debut<=today&&(!r.effet.fin||r.effet.fin>=today);
+let echT=false;
+document.getElementById("regles").addEventListener("change",ev=>{if(ev.target.id==="echf"){echF=ev.target.value;echT=false;draw();document.getElementById("echf")?.focus({preventScroll:true})}});
+document.getElementById("regles").addEventListener("click",ev=>{const b=ev.target.closest("[data-ech],[data-echo],[data-er],[data-lu],[data-tout]");if(!b)return;ev.stopPropagation();const s=b.dataset;
+ if(s.echo){echO=s.echo;echT=false;draw();document.querySelector(`#regles [data-echo="${echO}"]`)?.focus({preventScroll:true});return}
+ if(s.tout){echT=true;draw();return}
+ if(s.lu){alMark(alertesP(echSel()).filter(alNew).flatMap(a=>a.ids));draw();document.querySelector('#regles [data-echo="al"]')?.focus({preventScroll:true});return}
+ if(s.ech){echO=s.ech;echF=s.ec;vue="ech"}else{const [c,t]=s.er.split("|"),o=D.find(x=>x.idcc===c);if(c!==cur)adh=false;cur=c;if(hasAdh(o)&&favA(c)&&!favS(c))adh=true;vue="ccn";th=t||"synthese"}
+ draw();window.scrollTo({top:0});document.getElementById("contenu").focus({preventScroll:true})});
 function draw(){
  try{localStorage.setItem("ccnx",JSON.stringify({c:cur,t:th,a:adh,v:vue,s:cts}))}catch(_){}
  for(const b of document.querySelectorAll("#vues button"))b.setAttribute("aria-pressed",b.dataset.v===vue);
  document.getElementById("themes").classList.add("wrap");document.getElementById("themes").classList.remove("fich");
  document.getElementById("regb").hidden=vue!=="ccn";
- document.getElementById("themes").hidden=vue==="par"||vue==="maj";document.getElementById("ctcats").hidden=vue!=="ct";document.querySelector("#vues [data-v=maj]").hidden=!NOTES;
- if(vue==="par"||vue==="maj"){for(const id of ["rech","ccns","c3d","adhl","favb"])document.getElementById(id).hidden=true;document.getElementById("vues").hidden=false;return vue==="maj"?drawMaj():drawPar()}
+ document.getElementById("themes").hidden=["par","maj","ech"].includes(vue);alBadge();document.getElementById("ctcats").hidden=vue!=="ct";document.querySelector("#vues [data-v=maj]").hidden=!NOTES;
+ if(["par","maj","ech"].includes(vue)){for(const id of ["rech","ccns","c3d","adhl","favb"])document.getElementById(id).hidden=true;document.getElementById("vues").hidden=false;return vue==="maj"?drawMaj():vue==="ech"?drawEch():drawPar()}
  document.getElementById("ccns").hidden=vue!=="ccn";document.getElementById("rech").hidden=false;document.getElementById("favf").hidden=vue!=="ccn";document.getElementById("c3d").hidden=vue!=="ccn"||menu!=="3d";if(vue==="ccn"&&menu==="3d"){document.getElementById("ccns").hidden=true;favOnly=false}document.getElementById("favf").hidden=menu==="3d"||vue!=="ccn";
  document.querySelector('#vues [data-v=ct]').hidden=!CT?.sections?.length;
  if(vue==="ct"){document.getElementById("adhl").hidden=true;document.getElementById("favb").hidden=true;document.getElementById("themes").setAttribute("aria-label","Rubrique");return drawCT()}
@@ -817,13 +905,13 @@ let st=null,ann="";const dit=m=>{if(!m)return;A.textContent="";clearTimeout(ann)
 const d0=draw;draw=function(){const a=document.activeElement,s=sel(a),z=a?.closest?.("#themes,#regles");d0();
  const fich=T.classList.contains("fich"),bs=fich?[]:[...T.querySelectorAll(":scope>button")];
  if(fich)T.setAttribute("role","group");else{T.setAttribute("role","toolbar");const on=bs.find(b=>b.getAttribute("aria-pressed")==="true")||bs[0];for(const b of bs)b.tabIndex=b===on?0:-1}
- const pb=T.querySelector('[aria-pressed="true"]'),c=D.find(x=>x.idcc===cur),r=vue==="par"?"Paramètres":vue==="maj"?"Notes de mise à jour":vue==="ct"?"Code du travail : "+lab(pb):"Règles : "+lab(pb);H.textContent=r;
+ const pb=T.querySelector('[aria-pressed="true"]'),c=D.find(x=>x.idcc===cur),r=vue==="par"?"Paramètres":vue==="maj"?"Notes de mise à jour":vue==="ech"?"Échéances et alertes":vue==="ct"?"Code du travail : "+lab(pb):"Règles : "+lab(pb);H.textContent=r;
  if(document.activeElement===document.body||!document.activeElement){let f=s&&document.querySelector(s);if(!f||f.hidden||!f.offsetParent)f=z?T.querySelector('[aria-pressed="true"]'):null;f?.focus({preventScroll:true})}
  const n={v:vue,c:cur,a:adh,r:lab(pb),f:[...fav].sort().join()};
  if(st){let m=[];if(n.f!==st.f)m.push(fav.size>st.f.split(",").filter(Boolean).length?"Ajoutée à vos favoris.":"Retirée de vos favoris.");
   if(vue==="ccn"&&(n.c!==st.c||n.a!==st.a||n.v!==st.v)&&c)m.push(`${c.titre_court||c.titre}, IDCC ${c.idcc}${adh&&hasAdh(c)?", version adhérente":""}.`);
-  else if(n.v!==st.v)m.push(vue==="ct"?"Code du travail.":vue==="maj"?"Notes de mise à jour.":"Paramètres.");
-  if(n.r!==st.r&&vue!=="par"&&vue!=="maj")m.push(`Rubrique ${n.r}.`);dit(m.join(" "))}
+  else if(n.v!==st.v)m.push(vue==="ct"?"Code du travail.":vue==="maj"?"Notes de mise à jour.":vue==="ech"?"Échéances et alertes.":"Paramètres.");
+  if(n.r!==st.r&&!["par","maj","ech"].includes(vue))m.push(`Rubrique ${n.r}.`);dit(m.join(" "))}
  st=n;
  const fb=document.getElementById("favb"),fv=document.querySelector("#c3d .c3fv");if(fv){const on=fb.getAttribute("aria-pressed")==="true";fv.setAttribute("aria-pressed",on);fv.textContent=on?"★ Favori":"☆ Favori";fv.setAttribute("aria-label",fb.textContent.replace(/^[★☆] /,""))}
  if(!fich&&T.scrollWidth>T.clientWidth&&pb){const l=pb.offsetLeft-T.offsetLeft;if(l<T.scrollLeft||l+pb.offsetWidth>T.scrollLeft+T.clientWidth)T.scrollLeft=Math.max(0,l-24)}fin()};

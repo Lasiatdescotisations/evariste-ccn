@@ -736,6 +736,14 @@
                   }
                 ]
               }
+            ],
+            "echeances": [
+              {
+                "nature": "paie",
+                "mois": 1,
+                "texte": "Au plus tard avec la paie de janvier, pour le 13e mois de l'année précédente",
+                "exercice": "precedent"
+              }
             ]
           },
           {
@@ -776,6 +784,13 @@
                     "unite": "h"
                   }
                 ]
+              }
+            ],
+            "echeances": [
+              {
+                "nature": "paie",
+                "mois": 9,
+                "texte": "Au plus tard avec la paie de septembre, à défaut d'accord d'entreprise sur les dates"
               }
             ]
           }

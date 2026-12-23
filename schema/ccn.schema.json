@@ -1182,6 +1182,25 @@
                 "type": "string",
                 "description": "Date ou période de versement en clair."
               },
+              "echeances": {
+                "type": "array",
+                "description": "Dates récurrentes de la prime, lues par l'échéancier de la page. Absent si l'article ne fixe pas de date (préciser alors `versement`).",
+                "items": {
+                  "type": "object",
+                  "required": ["nature", "mois"],
+                  "additionalProperties": false,
+                  "properties": {
+                    "nature": {
+                      "enum": ["paie", "limite", "appreciation"],
+                      "description": "paie : versée avec la paie du mois ; limite : versée au plus tard à cette date ; appreciation : date à laquelle s'apprécie une condition ou se calcule la prime."
+                    },
+                    "mois": {"type": "integer", "minimum": 1, "maximum": 12},
+                    "jour": {"type": "integer", "minimum": 1, "maximum": 31},
+                    "texte": {"type": "string", "description": "Remplace le texte affiché par défaut."},
+                    "exercice": {"const": "precedent", "description": "La prime versée se rapporte à l'année civile précédente."}
+                  }
+                }
+              },
               "anciennete_min_mois": {
                 "type": "number"
               },

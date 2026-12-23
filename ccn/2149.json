@@ -373,7 +373,16 @@
           {
             "type": "treizieme_mois",
             "libelle": "Prime de treizième mois : 1 mois de salaire, 6 mois d'ancienneté et présence au 31 décembre (prorata à l'embauche, au départ en retraite ou en cas de changement de titulaire d'un marché)",
-            "periodicite": "annuelle"
+            "periodicite": "annuelle",
+            "echeances": [
+              {
+                "nature": "appreciation",
+                "mois": 12,
+                "jour": 31,
+                "texte": "Présence dans l'entreprise appréciée au 31 décembre"
+              }
+            ],
+            "versement": "Modalités fixées dans l'entreprise ; présence au 31 décembre"
           }
         ]
       },
