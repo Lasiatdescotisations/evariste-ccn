@@ -45,6 +45,7 @@ html = (open(os.path.join(R, "outils", "consultation.tpl.html"), encoding="utf-8
         .replace("/*SMIC*/null", lire("reference", "smic.json")).replace("/*SITE*/null", json.dumps(site, ensure_ascii=False)).replace("/*VER*/null", json.dumps(ver))
         .replace("/*NOTES*/null", json.dumps(notes, ensure_ascii=False).replace("</", "<\\/"))
         .replace("/*ART*/null", lire("reference", "articulation.json").replace("</", "<\\/"))
+        .replace("/*SRC*/null", lire("reference", "sources.json").replace("</", "<\\/"))
         .replace("/*ALE*/null", lire("reference", "alertes.json").replace("</", "<\\/"))
         .replace("/*PIC*/null", lire("reference", "pictogrammes.json")))
 if site:
