@@ -484,7 +484,30 @@
             "taux": 18
           }
         ],
-        "formule": "Coefficient × 5,90 € (valeur au 1er avril 2026) × taux selon l'ancienneté, au prorata du temps partiel, hors heures supplémentaires."
+        "formule": "Coefficient × 5,90 € (valeur au 1er avril 2026) × taux selon l'ancienneté, au prorata du temps partiel, hors heures supplémentaires.",
+        "calcul": {
+          "formule": "coefficient * point * taux",
+          "variables": [
+            {
+              "id": "coefficient",
+              "libelle": "Coefficient",
+              "unite": "nombre",
+              "ref": "coefficient"
+            },
+            {
+              "id": "point",
+              "libelle": "Valeur du point (1er avril 2026)",
+              "unite": "€",
+              "defaut": 5.9
+            },
+            {
+              "id": "taux",
+              "libelle": "Taux selon l'ancienneté",
+              "unite": "%",
+              "ref": "taux"
+            }
+          ]
+        }
       },
       "notes": [
         "Cadres des niveaux VI et VII : pas de prime d'ancienneté, elle est incluse dans leurs minima (art. 10.13)."
@@ -1206,6 +1229,11 @@
                 "mois": 10.5,
                 "legal": 12.5
               }
+            ],
+            "courbes": [
+              {
+                "segments": "0:0 12:0.1:0.00833333 60:1:0.01666667 181:3.025:0.025"
+              }
             ]
           },
           {
@@ -1266,6 +1294,11 @@
                 "anciennete_mois": 480,
                 "mois": 10.5,
                 "legal": 25.0
+              }
+            ],
+            "courbes": [
+              {
+                "segments": "0:0 12:0.1:0.00833333 60:1:0.01666667 181:3.025:0.025"
               }
             ]
           },
@@ -1328,6 +1361,11 @@
                 "mois": 7,
                 "legal": 12.5
               }
+            ],
+            "courbes": [
+              {
+                "segments": "0:0:0.025 281:7"
+              }
             ]
           },
           {
@@ -1388,6 +1426,11 @@
                 "anciennete_mois": 480,
                 "mois": 4,
                 "legal": 2
+              }
+            ],
+            "courbes": [
+              {
+                "segments": "0:0 120:1.5 180:2 240:2.5 300:3 360:3.5 420:4"
               }
             ]
           },
@@ -1452,6 +1495,11 @@
                 "mois": 18,
                 "legal": 12.5
               }
+            ],
+            "courbes": [
+              {
+                "segments": "0:0 12:0.2:0.01666667 96:3.2:0.03333333 192:9.6:0.05 361:18"
+              }
             ]
           },
           {
@@ -1512,6 +1560,11 @@
                 "anciennete_mois": 480,
                 "mois": 18,
                 "legal": 25.0
+              }
+            ],
+            "courbes": [
+              {
+                "segments": "0:0 12:0.2:0.01666667 96:3.2:0.03333333 192:9.6:0.05 361:18"
               }
             ]
           },
@@ -1574,6 +1627,11 @@
                 "mois": 7,
                 "legal": 12.5
               }
+            ],
+            "courbes": [
+              {
+                "segments": "0:0:0.025 281:7"
+              }
             ]
           },
           {
@@ -1634,6 +1692,11 @@
                 "anciennete_mois": 480,
                 "mois": 4,
                 "legal": 2
+              }
+            ],
+            "courbes": [
+              {
+                "segments": "0:0 120:1.5 180:2 240:2.5 300:3 360:3.5 420:4"
               }
             ]
           }

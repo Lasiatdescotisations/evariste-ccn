@@ -699,7 +699,18 @@
           }
         ],
         "formule": "32 € par mois × nombre de périodes entières de 3 ans d'ancienneté, versé à partir du 1er janvier suivant chaque échéance (sans plafond).",
-        "incluse_dans_minimum": false
+        "incluse_dans_minimum": false,
+        "calcul": {
+          "formule": "32 * arrondi_inf(annees / 3)",
+          "variables": [
+            {
+              "id": "annees",
+              "libelle": "Années d'ancienneté entières",
+              "unite": "ans",
+              "ref": "annees"
+            }
+          ]
+        }
       },
       "notes": [
         "Majoration du salaire global brut mensuel contractuel ; les paliers au-delà de 15 ans continuent de 32 € en 32 €."
@@ -927,6 +938,11 @@
                 "mois": 12.5,
                 "legal": 12.5
               }
+            ],
+            "courbes": [
+              {
+                "segments": "0:0 8:0.16666667:0.02083333 121:2.52777778:0.02777778"
+              }
             ]
           },
           {
@@ -988,6 +1004,11 @@
                 "mois": 12.5,
                 "legal": 25.0
               }
+            ],
+            "courbes": [
+              {
+                "segments": "0:0 8:0.16666667:0.02083333 121:2.52777778:0.02777778"
+              }
             ]
           },
           {
@@ -1047,6 +1068,11 @@
                 "anciennete_mois": 480,
                 "mois": 4.5,
                 "legal": 2
+              }
+            ],
+            "courbes": [
+              {
+                "segments": "0:0 60:0.6 84:0.8 108:1 132:1.2 156:1.4 180:1.6 204:1.8 228:2.1 252:2.4 276:2.7 300:3 324:3.3 348:3.6 372:3.9 396:4.2 420:4.5"
               }
             ]
           }

@@ -41,6 +41,7 @@ for n in notes["notes"]:  # version publiée en fin de journée = nombre de comm
 blob = json.dumps(data, ensure_ascii=False).replace("</", "<\\/")
 lire = lambda *p: json.dumps(json.load(open(os.path.join(R, *p), encoding="utf-8")), ensure_ascii=False)
 html = (open(os.path.join(R, "outils", "consultation.tpl.html"), encoding="utf-8").read()
+        .replace("/*CALCULS*/", open(os.path.join(R, "outils", "calculs.js"), encoding="utf-8").read())
         .replace("/*DATA*/[]", blob).replace("/*CT*/null", lire("reference", "code-travail.json"))
         .replace("/*SMIC*/null", lire("reference", "smic.json")).replace("/*SITE*/null", json.dumps(site, ensure_ascii=False)).replace("/*VER*/null", json.dumps(ver))
         .replace("/*NOTES*/null", json.dumps(notes, ensure_ascii=False).replace("</", "<\\/"))

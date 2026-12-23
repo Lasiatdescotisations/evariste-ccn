@@ -561,7 +561,24 @@
           }
         ],
         "incluse_dans_minimum": false,
-        "formule": "2 points V1 après chaque période de 12 mois de travail effectif (ou assimilé), soit 14,46 € par tranche en 2026 ; proratisés à temps partiel."
+        "formule": "2 points V1 après chaque période de 12 mois de travail effectif (ou assimilé), soit 14,46 € par tranche en 2026 ; proratisés à temps partiel.",
+        "calcul": {
+          "formule": "points * v1",
+          "variables": [
+            {
+              "id": "points",
+              "libelle": "Points selon l'ancienneté",
+              "unite": "points",
+              "ref": "palier"
+            },
+            {
+              "id": "v1",
+              "libelle": "Valeur du point V1",
+              "unite": "€",
+              "defaut": 7.23
+            }
+          ]
+        }
       },
       "notes": [
         "Paliers affichés jusqu'à 40 ans, sans plafond dans le texte.",
@@ -947,6 +964,11 @@
                 "mois": 12.5,
                 "legal": 12.5
               }
+            ],
+            "courbes": [
+              {
+                "segments": "0:0 8:0.16666667:0.02083333 121:2.52777778:0.02777778"
+              }
             ]
           },
           {
@@ -1006,6 +1028,11 @@
                 "anciennete_mois": 480,
                 "mois": 12.5,
                 "legal": 25.0
+              }
+            ],
+            "courbes": [
+              {
+                "segments": "0:0 8:0.16666667:0.02083333 121:2.52777778:0.02777778"
               }
             ]
           },
@@ -1067,6 +1094,11 @@
                 "mois": 12.5,
                 "legal": 12.5
               }
+            ],
+            "courbes": [
+              {
+                "segments": "0:0 8:0.16666667:0.02083333 121:2.52777778:0.02777778"
+              }
             ]
           },
           {
@@ -1126,6 +1158,11 @@
                 "anciennete_mois": 480,
                 "mois": 12.5,
                 "legal": 2
+              }
+            ],
+            "courbes": [
+              {
+                "segments": "0:0 8:0.16666667:0.02083333 121:2.52777778:0.02777778"
               }
             ]
           }

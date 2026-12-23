@@ -231,7 +231,37 @@
             "taux": 1
           }
         ],
-        "formule": "Prime d'expérience annuelle : 1 % de la RMA de la classe par année de présence effective, due à partir du mois qui suit la 3e année révolue, dans la limite de 20 années (classe 1), 15 (classe 2), 10 (classe 3) et 5 (classe 4)."
+        "formule": "Prime d'expérience annuelle : 1 % de la RMA de la classe par année de présence effective, due à partir du mois qui suit la 3e année révolue, dans la limite de 20 années (classe 1), 15 (classe 2), 10 (classe 3) et 5 (classe 4).",
+        "calcul": {
+          "periode": "annuel",
+          "formule": "12 * minimum * 1% * min(annees, plafond)",
+          "variables": [
+            {
+              "id": "minimum",
+              "libelle": "Minimum annuel de la classe ÷ 12",
+              "unite": "€",
+              "ref": "minimum"
+            },
+            {
+              "id": "annees",
+              "libelle": "Années d'ancienneté entières",
+              "unite": "ans",
+              "ref": "annees"
+            },
+            {
+              "id": "plafond",
+              "libelle": "Nombre maximal d'années de la classe",
+              "unite": "ans",
+              "ref": "table"
+            }
+          ],
+          "table": {
+            "C1": 20,
+            "C2": 15,
+            "C3": 10,
+            "C4": 5
+          }
+        }
       },
       "notes": [
         "Exclue de la comparaison avec la RMA.",
@@ -679,6 +709,16 @@
                 "legal": 12.5,
                 "mois_58": 21.6
               }
+            ],
+            "courbes": [
+              {
+                "age_min": 18,
+                "segments": "0:0 37:0.925:0.025 120:3.6:0.03 240:8.4:0.035 360:14.4:0.04"
+              },
+              {
+                "age_min": 50,
+                "segments": "0:0 37:1.11:0.03 120:4.2:0.035 240:9.6:0.04 360:16.2:0.045"
+              }
             ]
           },
           {
@@ -748,6 +788,16 @@
                 "legal": 25.0,
                 "mois_58": 21.6
               }
+            ],
+            "courbes": [
+              {
+                "age_min": 18,
+                "segments": "0:0 37:0.925:0.025 120:3.6:0.03 240:8.4:0.035 360:14.4:0.04"
+              },
+              {
+                "age_min": 50,
+                "segments": "0:0 37:1.11:0.03 120:4.2:0.035 240:9.6:0.04 360:16.2:0.045"
+              }
             ]
           },
           {
@@ -809,6 +859,11 @@
                 "mois": 6,
                 "legal": 12.5
               }
+            ],
+            "courbes": [
+              {
+                "segments": "0:0 8:0.16666667:0.02083333 24:0.2:0.00833333 121:1.01388889:0.01388889"
+              }
             ]
           },
           {
@@ -869,6 +924,11 @@
                 "anciennete_mois": 480,
                 "mois": 4,
                 "legal": 2
+              }
+            ],
+            "courbes": [
+              {
+                "segments": "0:0 120:1:0.00833333"
               }
             ]
           },
@@ -941,6 +1001,26 @@
                 "legal": 12.5,
                 "mois_58": 30
               }
+            ],
+            "courbes": [
+              {
+                "age_min": 18,
+                "segments": "0:0 37:1.48:0.04 120:5.4:0.045 240:12:0.05 360:19.8:0.055"
+              },
+              {
+                "age_min": 50,
+                "segments": "0:0 37:1.7575:0.0475 120:6.3:0.0525 240:13.8:0.0575 360:22.5:0.0625"
+              }
+            ],
+            "courbes_eco": [
+              {
+                "age_min": 18,
+                "segments": "0:0 37:0.925:0.025 120:3.6:0.03 240:8.4:0.035 360:14.4:0.04"
+              },
+              {
+                "age_min": 50,
+                "segments": "0:0 37:1.11:0.03 120:4.2:0.035 240:9.6:0.04 360:16.2:0.045"
+              }
             ]
           },
           {
@@ -1010,6 +1090,16 @@
                 "legal": 25.0,
                 "mois_58": 30
               }
+            ],
+            "courbes": [
+              {
+                "age_min": 18,
+                "segments": "0:0 37:1.48:0.04 120:5.4:0.045 240:12:0.05 360:19.8:0.055"
+              },
+              {
+                "age_min": 50,
+                "segments": "0:0 37:1.7575:0.0475 120:6.3:0.0525 240:13.8:0.0575 360:22.5:0.0625"
+              }
             ]
           },
           {
@@ -1071,6 +1161,11 @@
                 "mois": 6,
                 "legal": 12.5
               }
+            ],
+            "courbes": [
+              {
+                "segments": "0:0 8:0.16666667:0.02083333 24:0.2:0.00833333 121:1.01388889:0.01388889"
+              }
             ]
           },
           {
@@ -1131,6 +1226,11 @@
                 "anciennete_mois": 480,
                 "mois": 4,
                 "legal": 2
+              }
+            ],
+            "courbes": [
+              {
+                "segments": "0:0 120:1:0.00833333"
               }
             ]
           }
