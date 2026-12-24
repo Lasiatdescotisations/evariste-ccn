@@ -483,6 +483,7 @@ ul.syn li.m-warn{list-style:none;margin-left:-1.1rem;padding:4px 10px;border-lef
 <div class="ctcats" id="ctcats" role="group" aria-label="Catégorie de règles" hidden></div>
 <div class="themes" id="themes" role="group" aria-label="Thème"></div>
 <div id="regb" class="regb" hidden></div>
+<div class="majc" id="remp" hidden></div>
 <div id="fbr" class="fbr" hidden></div>
 <div id="regles"></div>
 </main>
@@ -746,6 +747,10 @@ const filtreBr=c=>sansBr&&actif("br")?{...c,regles:c.regles.filter(r=>r.statut!=
 const nbBr=(c,k)=>(c._br||[]).filter(r=>!k||r.theme===k).length;
 const brTxt=n=>`${n} règle${n>1?"s":""} en brouillon masquée${n>1?"s":""}`;
 const brNote=(c,k)=>{const n=nbBr(c,k);return n?`<p class="none">${brTxt(n)}${k?" dans cette rubrique":""}. <button type="button" class="regl" data-br>${n>1?"Les afficher":"L'afficher"}</button></p>`:""};
+/* Fusion de branches : convention remplacée (remplacee_par) ou qui en remplace d'autres (remplace) */
+const nomI=i=>{const x=D.find(x=>x.idcc===i);return x?`<button type="button" data-majc="${e(i)}">${e(x.titre_court||x.titre)} · ${e(i)}</button>`:`IDCC ${e(i)}`};
+function rempBarre(c){const B=document.getElementById("remp"),r=c.remplacee_par,n=c.remplace,x=r||n;B.hidden=!x;if(!x){B.innerHTML="";return}
+ const fut=x.date>today;B.innerHTML=r?`<span>${fut?`Cette convention cesse de s'appliquer le ${e(fd(x.date))}. Elle sera remplacée par :`:`Convention remplacée le ${e(fd(x.date))} par :`}</span>${nomI(r.idcc)}`:`<span>${fut?`Cette convention s'applique à partir du ${e(fd(x.date))}. Règles à venir : ouvrez une rubrique pour les lire. Jusque-là, l'ancienne convention s'applique`:`Cette convention remplace depuis le ${e(fd(x.date))} les anciennes conventions`} (IDCC ${e(n.idcc.join(" et "))}) :</span>${n.idcc.filter(i=>D.some(x=>x.idcc===i)).map(nomI).join("")}`}
 function brBarre(c){const B=document.getElementById("fbr"),n=c.regles.filter(r=>r.statut==="brouillon").length;B.hidden=!n||!actif("br");
  B.innerHTML=n?`<label><input type="checkbox" id="sbr"${sansBr?" checked":""}> Masquer les brouillons (${n})</label><span>Brouillon : règle à confirmer avec le texte officiel.</span>`:""}
 const setBr=x=>{sansBr=x;try{localStorage.setItem("ccnx_sansbr",x?"1":"0")}catch(_){}draw();document.getElementById("sbr")?.focus({preventScroll:true})};
@@ -932,7 +937,7 @@ function drawPar(){
 document.getElementById("regles").addEventListener("click",ev=>{const b=ev.target.closest("[data-fct]");if(!b)return;const x=b.dataset.fct==="1";choix=Object.fromEntries(FCT.map(([k])=>[k,x]));saveFct();if(!x){QS=[];qsDraw()}draw();document.getElementById("fct-"+FCT[0][0])?.focus({preventScroll:true});document.getElementById("annonce").textContent=x?"Toutes les fonctionnalités sont activées.":"Toutes les fonctionnalités sont désactivées."});
 document.getElementById("regles").addEventListener("change",ev=>{if(ev.target.name==="fct"){setFct(ev.target.value,ev.target.checked);return}if(ev.target.name==="cas"){cas=ev.target.value==="a"?"a":"c";try{localStorage.setItem("ccnx_cas",cas)}catch(_){}return}if(ev.target.name==="rubct"){rubct=ev.target.value==="fichier"?"fichier":"onglets";try{localStorage.setItem("ccnx_rubct",rubct)}catch(_){}return}if(ev.target.name==="rub"){rub=ev.target.value==="fichier"?"fichier":"onglets";try{localStorage.setItem("ccnx_rub",rub)}catch(_){}return}if(ev.target.name==="adhui"){adhui=ev.target.value==="sceau"?"sceau":"inter";try{localStorage.setItem("ccnx_adhui",adhui)}catch(_){}return}if(ev.target.name==="fa"){fa=ev.target.value==="d"?"d":"c";k3="";try{localStorage.setItem("ccnx_fa",fa)}catch(_){}return}if(ev.target.name==="menu"){menu=ev.target.value==="3d"?"3d":"liste";try{localStorage.setItem("ccnx_menu",menu)}catch(_){}return}if(ev.target.name!=="da")return;const k=ev.target.value;if(k==="c")delete document.documentElement.dataset.da;else document.documentElement.dataset.da=k;try{localStorage.setItem("ccnx_da",k)}catch(_){}});
 const FAM=[["btp","Bâtiment et travaux publics"],["com","Commerce"],["ali","Alimentation et restauration"],["san","Santé"],["ser","Services aux entreprises"],["ind","Industrie, automobile, transport"],["cul","Culture, sport, animation"],["soi","Soins, services à la personne"],["agr","Agriculture et paysage"],["aut","Autres conventions"]];
-const SECT={};for(const [f,l] of Object.entries({btp:"1412 1596 1597 1702 2332 2420 2609 2614 3212 3216",com:"0573 0675 1408 1431 1483 1505 1517 1539 1557 1606 1686 1880 1978 2198 2216 3013 3237 3251",ali:"0493 0843 0953 1266 1267 1286 1501 1534 1979 2060 3109 3254",san:"0029 0176 0413 0959 1147 1619 1982 1996 2264",ser:"0086 0478 0759 0787 1043 1351 1424 1486 1516 1527 1672 1951 2002 2098 2120 2128 2149 2205 2247 2335 3043 3239 3253",ind:"0016 0018 0044 0045 0292 0637 1090 1404 3222 3248",cul:"1285 1518 1790 2121 2511 3090 3168",soi:"1261 1631 1875 1909 2596 2941 3032 3127",agr:"7018 7024 7025"}))for(const i of l.split(" "))SECT[i]=f;
+const SECT={};for(const [f,l] of Object.entries({btp:"1412 1596 1597 1702 2332 2420 2609 2614 3212 3216",com:"0573 0675 1408 1431 1483 1505 1517 1539 1557 1606 1686 1880 1978 2198 2216 3013 3237 3251",ali:"0493 0843 0953 1266 1267 1286 1501 1534 1979 2060 3109 3254",san:"0029 0176 0413 0959 1147 1619 1982 1996 2264",ser:"0086 0478 0759 0787 1043 1351 1424 1486 1516 1527 1672 1951 2002 2098 2120 2128 2149 2205 2247 2335 3043 3239 3253",ind:"0016 0018 0044 0045 0292 0637 1090 1404 3222 3248",cul:"1285 1518 1790 2121 2511 3090 3168",soi:"1261 1631 1875 1909 2596 2941 3032 3127 3256",agr:"7018 7024 7025"}))for(const i of l.split(" "))SECT[i]=f;
 const secOf=c=>SECT[c.idcc]||"aut",famOf=c=>FAM.find(f=>f[0]===secOf(c))[1];
 let menu="liste";try{if(localStorage.getItem("ccnx_menu")==="3d")menu="3d"}catch(_){}
 let t3=0,k3="",ol3=[];
@@ -1024,11 +1029,13 @@ const thL=k=>TH.find(x=>x[0]===k)?.[1]||k;
 /* Hausse des minima par rapport à la grille précédente du même champ */
 function hausse(c,r){if(r.theme!=="minima")return"";const k=x=>JSON.stringify(x.champ||{}),p=c.regles.filter(x=>x!==r&&x.theme==="minima"&&k(x)===k(r)&&x.effet.debut<r.effet.debut&&x.parametres.unite===r.parametres.unite).sort((a,b)=>b.effet.debut.localeCompare(a.effet.debut))[0];if(!p)return"";
  const o=new Map(p.parametres.valeurs.map(v=>[v.niveau,v.montant])),h=r.parametres.valeurs.filter(v=>o.get(v.niveau)).map(v=>(v.montant/o.get(v.niveau)-1)*100);if(!h.length)return"";const f=x=>(x>0?"+":"")+x.toLocaleString("fr-FR",{maximumFractionDigits:1})+" %",a=f(Math.min(...h)),b=f(Math.max(...h));return a===b?a:`de ${a} à ${b}`}
-function echeances(c){const out=[],fin=decal(365);
+function echeances(c){const out=[],fin=decal(365),RP=c.remplacee_par,RN=c.remplace,rp=x=>x&&x.date>today&&x.date<=fin;
+ if(rp(RP))out.push({d:RP.date,k:"Convention",t:`Remplacée par la convention IDCC ${RP.idcc}`,l:[RP.texte||""],c:RP.idcc,rt:"minima"});
+ if(rp(RN))out.push({d:RN.date,k:"Convention",t:"Entrée en vigueur de la convention",l:["Remplace "+RN.idcc.map(i=>"IDCC "+i).join(" et ")],c:c.idcc,rt:"minima"});
  for(const r of c.regles){if(!echOk(c,r))continue;const d=r.effet.debut,q=quiR(r),lien={c:c.idcc,rt:r.theme};
-  if(d>today&&d<=fin){const v=r.theme==="minima"&&r.parametres.valeurs.map(x=>x.montant),h=hausse(c,r);
+  if(d>today&&d<=fin&&!(rp(RN)&&d===RN.date&&r.theme!=="minima")){const v=r.theme==="minima"&&r.parametres.valeurs.map(x=>x.montant),h=hausse(c,r);
    out.push({d,k:thL(r.theme),t:r.theme==="minima"?"Nouveaux salaires minima":r.theme==="primes"?"Nouvelles règles de primes":"Nouvelles valeurs : "+thL(r.theme).toLowerCase(),l:[(q?q+" : ":"")+(v?`de ${eur(Math.min(...v),r.parametres.unite)} à ${eur(Math.max(...v),r.parametres.unite)}${h?`, ${h}`:""}`:r.theme==="primes"?r.parametres.lignes.map(l=>l.libelle).join(" ; "):resume(c,r).join(" ; "))+(r.statut==="brouillon"?" (à confirmer)":"")],ad:!!r.champ?.adherents,...lien})}
-  const f=r.effet.fin;if(f&&f>=today&&f<=fin&&d<=today&&!c.regles.some(x=>x!==r&&x.theme===r.theme&&x.effet.debut>r.effet.debut&&(!x.effet.fin||x.effet.fin>f)&&JSON.stringify(x.champ||{})===JSON.stringify(r.champ||{})&&(r.theme!=="taux"||x.parametres.type===r.parametres.type)))
+  const f=r.effet.fin;if(f&&f>=today&&f<=fin&&d<=today&&!(RP&&f<RP.date)&&!c.regles.some(x=>x!==r&&x.theme===r.theme&&x.effet.debut>r.effet.debut&&(!x.effet.fin||x.effet.fin>f)&&JSON.stringify(x.champ||{})===JSON.stringify(r.champ||{})&&(r.theme!=="taux"||x.parametres.type===r.parametres.type)))
    out.push({d:f,k:thL(r.theme),t:"Fin d'application prévue : "+thL(r.theme).toLowerCase(),l:[(q?q+" : ":"")+(r.parametres.lignes?.map(l=>l.libelle).slice(0,3).join(" ; ")||"grille en vigueur")+". Suite pas encore connue."],ad:!!r.champ?.adherents,...lien});
   if(r.theme==="primes")for(const l of r.parametres.lignes)for(const x of l.echeances||[]){const y0=+today.slice(0,4);for(const y of [y0,y0+1]){const j=x.jour||new Date(y,x.mois,0).getDate(),dt=`${y}-${String(x.mois).padStart(2,"0")}-${String(j).padStart(2,"0")}`;if(dt<today||dt>fin)continue;
     const ref=x.exercice?`${y-1}-12-31`:dt;if(r.effet.debut>ref||(r.effet.fin&&r.effet.fin<ref))continue;
@@ -1119,7 +1126,7 @@ function draw(){if(vue==="ech"&&!actif("ech"))vue="ccn";
   document.getElementById("ccns").innerHTML=fv.map(cbt).join("")+(ci?cbt(ci):"")+(ot.length?`<div class="lsh">${fv.length&&!qq?`<button type="button" class="lst" aria-expanded="${open}" aria-controls="lsg">${open?"▾":"▸"} Autres conventions <span>${ot.length}</span></button>`:`<b class="lsn">${qq?"Résultats":"Conventions"} <span>${ot.length}</span></b>`}${qq?"":`<label class="lstri">Trier par <select id="tri">${[["alpha","nom"],["idcc","n° IDCC"],["secteur","secteur"]].map(([k,n])=>`<option value="${k}"${k===lsTri?" selected":""}>${n}</option>`).join("")}</select></label>`}</div><div class="lsg" id="lsg"${open?"":" hidden"}>${og}</div>`:"")}
  const c0=c,hasA=c0.regles.some(r=>r.champ?.adherents);document.getElementById("adhl").hidden=true;
  if(menu!=="3d"&&hasA){const pb=[...document.querySelectorAll(`#ccns button[data-c="${CSS.escape(cur)}"]`)].filter(x=>!x.closest("[hidden]")).pop();if(pb)(pb.closest(".tal")||pb).insertAdjacentHTML("afterend",adhCtl())}document.getElementById("adh").checked=adh;
- {const cR=parReg(c0),c=filtreBr(cR);brBarre(cR);
+ {const cR=parReg(c0),c=filtreBr(cR);brBarre(cR);rempBarre(c0);
  const st=s=>c.regles.filter(r=>r.statut===s).length;
  document.getElementById("sous").textContent=c.titre;document.getElementById("sous").classList.add("cad");
  document.getElementById("kpr").innerHTML=`<small>IDCC ${e(c.idcc)}${hasAdh(c0)?(adh?" · version adhérente":" · version standard"):""}</small>${e(c.titre_court||c.titre)}`;

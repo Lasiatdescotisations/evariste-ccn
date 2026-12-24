@@ -1,0 +1,2402 @@
+{
+  "idcc": "3256",
+  "titre": "Convention collective nationale des établissements de soins vétérinaires du 24 juin 2025",
+  "titre_court": "Établissements de soins vétérinaires",
+  "mots_cles": [
+    "vétérinaire",
+    "clinique vétérinaire",
+    "cabinet vétérinaire",
+    "ASV",
+    "auxiliaire vétérinaire",
+    "AVQ",
+    "vétérinaire salarié",
+    "2564",
+    "1875",
+    "SPA",
+    "centre hospitalier vétérinaire"
+  ],
+  "kali": {
+    "cont": "KALICONT000055320061",
+    "piste": "2026-12-24"
+  },
+  "remplace": {
+    "idcc": [
+      "1875",
+      "2564"
+    ],
+    "date": "2027-01-01",
+    "texte": "Article 89 de la convention du 24 juin 2025"
+  },
+  "classifications": [
+    {
+      "id": "nv",
+      "libelle": "Personnel non vétérinaire, échelons 1 à 5 (annexe 1, art. 93)",
+      "niveaux": [
+        {
+          "id": "1",
+          "libelle": "Échelon 1 : personnel de nettoyage et d'entretien des locaux",
+          "categorie": "employe",
+          "coefficient": 105,
+          "alias_dsn": [
+            "^\\s*105\\s*$",
+            "^\\s*(ech|échelon)?\\s*1\\s*$"
+          ]
+        },
+        {
+          "id": "2",
+          "libelle": "Échelon 2 : personnel d'accueil et de secrétariat",
+          "categorie": "employe",
+          "coefficient": 108,
+          "alias_dsn": [
+            "^\\s*108\\s*$",
+            "^\\s*(ech|échelon)?\\s*2\\s*$"
+          ]
+        },
+        {
+          "id": "3",
+          "libelle": "Échelon 3 : auxiliaire vétérinaire",
+          "categorie": "employe",
+          "coefficient": 110,
+          "alias_dsn": [
+            "^\\s*110\\s*$",
+            "^\\s*(ech|échelon)?\\s*3\\s*$"
+          ]
+        },
+        {
+          "id": "4",
+          "libelle": "Échelon 4 : auxiliaire vétérinaire qualifié (AVQ)",
+          "categorie": "employe",
+          "coefficient": 113,
+          "alias_dsn": [
+            "^\\s*113\\s*$",
+            "^\\s*(ech|échelon)?\\s*4\\s*$"
+          ]
+        },
+        {
+          "id": "5",
+          "libelle": "Échelon 5 : auxiliaire spécialisé vétérinaire (ASV)",
+          "categorie": "employe",
+          "coefficient": 120,
+          "alias_dsn": [
+            "^\\s*120\\s*$",
+            "^\\s*(ech|échelon)?\\s*5\\s*$"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vet",
+      "libelle": "Vétérinaires, au mois (151,67 h) (annexe 1, art. 94)",
+      "niveaux": [
+        {
+          "id": "v1",
+          "libelle": "Échelon 1 : élève vétérinaire (non cadre)",
+          "categorie": "employe",
+          "coefficient": 132,
+          "alias_dsn": [
+            "^\\s*132\\s*$"
+          ]
+        },
+        {
+          "id": "v2",
+          "libelle": "Échelon 2 : cadre débutant",
+          "categorie": "cadre",
+          "coefficient": 152,
+          "alias_dsn": [
+            "^\\s*152\\s*$"
+          ]
+        },
+        {
+          "id": "v3",
+          "libelle": "Échelon 3 : cadre confirmé A",
+          "categorie": "cadre",
+          "coefficient": 182,
+          "alias_dsn": [
+            "^\\s*182\\s*$"
+          ]
+        },
+        {
+          "id": "v4",
+          "libelle": "Échelon 4 : cadre confirmé B",
+          "categorie": "cadre",
+          "coefficient": 210,
+          "alias_dsn": [
+            "^\\s*210\\s*$"
+          ]
+        },
+        {
+          "id": "v5",
+          "libelle": "Échelon 5 : cadre spécialisé",
+          "categorie": "cadre",
+          "coefficient": 240,
+          "alias_dsn": [
+            "^\\s*240\\s*$"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "forfait",
+      "libelle": "Vétérinaires au forfait annuel de 216 jours",
+      "niveaux": [
+        {
+          "id": "va2",
+          "libelle": "Échelon 2, cadre autonome",
+          "categorie": "cadre",
+          "coefficient": 2184
+        },
+        {
+          "id": "va3",
+          "libelle": "Échelon 3, cadre autonome",
+          "categorie": "cadre",
+          "coefficient": 2616
+        },
+        {
+          "id": "va4",
+          "libelle": "Échelon 4, cadre autonome",
+          "categorie": "cadre",
+          "coefficient": 3024
+        },
+        {
+          "id": "va5",
+          "libelle": "Échelon 5, cadre autonome",
+          "categorie": "cadre",
+          "coefficient": 3456
+        }
+      ]
+    }
+  ],
+  "regles": [
+    {
+      "id": "minima.nv.2027",
+      "theme": "minima",
+      "effet": {
+        "debut": "2027-01-01",
+        "condition": "Convention étendue par arrêté du 16 décembre 2026 (JO du 19 décembre 2026), en vigueur le 1er janvier 2027 (art. 90)."
+      },
+      "champ": {
+        "grille": "nv",
+        "activite": "Personnel non vétérinaire"
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-24",
+      "source": [
+        {
+          "texte": "KALITEXT000052344369",
+          "titre_texte": "Convention collective nationale des établissements de soins vétérinaires du 24 juin 2025",
+          "article": "KALIARTI000052344605",
+          "num": "95",
+          "extension": "2026-12-19"
+        },
+        {
+          "texte": "KALITEXT000052344369",
+          "titre_texte": "Convention collective nationale des établissements de soins vétérinaires du 24 juin 2025",
+          "article": "KALIARTI000055320987",
+          "num": "93",
+          "extension": "2026-12-19"
+        }
+      ],
+      "parametres": {
+        "unite": "mensuel",
+        "base_horaire_mensuelle": 151.67,
+        "valeur_point": 17.75,
+        "valeurs": [
+          {
+            "niveau": "1",
+            "montant": 1863.75
+          },
+          {
+            "niveau": "2",
+            "montant": 1917.0
+          },
+          {
+            "niveau": "3",
+            "montant": 1952.5
+          },
+          {
+            "niveau": "4",
+            "montant": 2005.75
+          },
+          {
+            "niveau": "5",
+            "montant": 2130.0
+          }
+        ]
+      },
+      "notes": [
+        "Salaire minimum = coefficient × valeur du point (17,75 € pour 151,67 heures).",
+        "Chaque CQP obtenu (CCV, TSV, ADE, ACC) ajoute 3 points au coefficient.",
+        "Échelon 1 (105 × 17,75 = 1 863,75 €) sous le SMIC mensuel (1 897,35 € au 1er décembre 2026) : le SMIC s'applique.",
+        "Le point fixé à 17,96 € pour 2026 (avenant n° 91 à l'ancienne convention, IDCC 1875) ne figure pas parmi les textes que l'article 89 maintient : au 1er janvier 2027, la valeur étendue est celle de la nouvelle convention, 17,75 €.",
+        "Valeur annoncée pour 2027 : 18,35 € (avenant n° 4 du 6 octobre 2026), en attente d'extension. Seuls les adhérents du SNVEL doivent l'appliquer dès le 1er janvier 2027."
+      ]
+    },
+    {
+      "id": "minima.nv.2027.adherents",
+      "theme": "minima",
+      "effet": {
+        "debut": "2027-01-01",
+        "condition": "Avenant n° 4 du 6 octobre 2026, applicable au 1er janvier 2027 aux adhérents du SNVEL ; pour les autres entreprises, après extension."
+      },
+      "champ": {
+        "grille": "nv",
+        "activite": "Personnel non vétérinaire",
+        "adherents": [
+          "SNVEL"
+        ]
+      },
+      "statut": "brouillon",
+      "verifie_le": "2026-12-24",
+      "source": [
+        {
+          "num": "Avenant n° 4 du 6 octobre 2026",
+          "titre_texte": "Point conventionnel revalorisé pour 2027 (SNVEL)",
+          "url": "https://www.veterinaireliberal.fr/social/point-conventionnel-revalorise-2027/",
+          "extension": null
+        },
+        {
+          "num": "Avenant n° 4 du 6 octobre 2026",
+          "titre_texte": "Salaires des vétérinaires et des ASV au 1er janvier 2027 (Le Point Vétérinaire)",
+          "url": "https://www.lepointveterinaire.fr/veterinaire/activite-pro/rh-et-management/salaires-veterinaires-asv-change-1er-janvier-2027-1fsv8gb",
+          "extension": null
+        }
+      ],
+      "parametres": {
+        "unite": "mensuel",
+        "base_horaire_mensuelle": 151.67,
+        "valeur_point": 18.35,
+        "valeurs": [
+          {
+            "niveau": "1",
+            "montant": 1926.75
+          },
+          {
+            "niveau": "2",
+            "montant": 1981.8
+          },
+          {
+            "niveau": "3",
+            "montant": 2018.5
+          },
+          {
+            "niveau": "4",
+            "montant": 2073.55
+          },
+          {
+            "niveau": "5",
+            "montant": 2202.0
+          }
+        ]
+      },
+      "notes": [
+        "Point à 18,35 € (+ 2,17 % par rapport à 17,96 €).",
+        "Reste en brouillon : avenant n° 4 non publié sur Légifrance et non étendu au 24 décembre 2026 (avis d'extension au JO du 24 novembre 2026). Lu sur des sites professionnels."
+      ]
+    },
+    {
+      "id": "minima.vet.2027",
+      "theme": "minima",
+      "effet": {
+        "debut": "2027-01-01",
+        "condition": "Convention étendue par arrêté du 16 décembre 2026 (JO du 19 décembre 2026), en vigueur le 1er janvier 2027 (art. 90)."
+      },
+      "champ": {
+        "grille": "vet",
+        "activite": "Vétérinaires salariés"
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-24",
+      "source": [
+        {
+          "texte": "KALITEXT000052344369",
+          "titre_texte": "Convention collective nationale des établissements de soins vétérinaires du 24 juin 2025",
+          "article": "KALIARTI000052344606",
+          "num": "96",
+          "extension": "2026-12-19"
+        },
+        {
+          "texte": "KALITEXT000052344369",
+          "titre_texte": "Convention collective nationale des établissements de soins vétérinaires du 24 juin 2025",
+          "article": "KALIARTI000052344601",
+          "num": "94",
+          "extension": "2026-12-19"
+        }
+      ],
+      "parametres": {
+        "unite": "mensuel",
+        "base_horaire_mensuelle": 151.67,
+        "valeur_point": 17.75,
+        "valeurs": [
+          {
+            "niveau": "v1",
+            "montant": 2343.0
+          },
+          {
+            "niveau": "v2",
+            "montant": 2698.0
+          },
+          {
+            "niveau": "v3",
+            "montant": 3230.5
+          },
+          {
+            "niveau": "v4",
+            "montant": 3727.5
+          },
+          {
+            "niveau": "v5",
+            "montant": 4260.0
+          }
+        ]
+      },
+      "notes": [
+        "Salaire minimum = coefficient × valeur du point (17,75 € pour 151,67 heures).",
+        "Le point fixé à 17,96 € pour 2026 (avenant n° 91 à l'ancienne convention, IDCC 1875) ne figure pas parmi les textes que l'article 89 maintient : au 1er janvier 2027, la valeur étendue est celle de la nouvelle convention, 17,75 €.",
+        "Valeur annoncée pour 2027 : 18,35 € (avenant n° 4 du 6 octobre 2026), en attente d'extension. Seuls les adhérents du SNVEL doivent l'appliquer dès le 1er janvier 2027."
+      ]
+    },
+    {
+      "id": "minima.vet.2027.adherents",
+      "theme": "minima",
+      "effet": {
+        "debut": "2027-01-01",
+        "condition": "Avenant n° 4 du 6 octobre 2026, applicable au 1er janvier 2027 aux adhérents du SNVEL ; pour les autres entreprises, après extension."
+      },
+      "champ": {
+        "grille": "vet",
+        "activite": "Vétérinaires salariés",
+        "adherents": [
+          "SNVEL"
+        ]
+      },
+      "statut": "brouillon",
+      "verifie_le": "2026-12-24",
+      "source": [
+        {
+          "num": "Avenant n° 4 du 6 octobre 2026",
+          "titre_texte": "Point conventionnel revalorisé pour 2027 (SNVEL)",
+          "url": "https://www.veterinaireliberal.fr/social/point-conventionnel-revalorise-2027/",
+          "extension": null
+        },
+        {
+          "num": "Avenant n° 4 du 6 octobre 2026",
+          "titre_texte": "Salaires des vétérinaires et des ASV au 1er janvier 2027 (Le Point Vétérinaire)",
+          "url": "https://www.lepointveterinaire.fr/veterinaire/activite-pro/rh-et-management/salaires-veterinaires-asv-change-1er-janvier-2027-1fsv8gb",
+          "extension": null
+        }
+      ],
+      "parametres": {
+        "unite": "mensuel",
+        "base_horaire_mensuelle": 151.67,
+        "valeur_point": 18.35,
+        "valeurs": [
+          {
+            "niveau": "v1",
+            "montant": 2422.2
+          },
+          {
+            "niveau": "v2",
+            "montant": 2789.2
+          },
+          {
+            "niveau": "v3",
+            "montant": 3339.7
+          },
+          {
+            "niveau": "v4",
+            "montant": 3853.5
+          },
+          {
+            "niveau": "v5",
+            "montant": 4404.0
+          }
+        ]
+      },
+      "notes": [
+        "Point à 18,35 € (+ 2,17 % par rapport à 17,96 €).",
+        "Reste en brouillon : avenant n° 4 non publié sur Légifrance et non étendu au 24 décembre 2026 (avis d'extension au JO du 24 novembre 2026). Lu sur des sites professionnels."
+      ]
+    },
+    {
+      "id": "minima.forfait.2027",
+      "theme": "minima",
+      "effet": {
+        "debut": "2027-01-01",
+        "condition": "Convention étendue par arrêté du 16 décembre 2026 (JO du 19 décembre 2026), en vigueur le 1er janvier 2027 (art. 90)."
+      },
+      "champ": {
+        "grille": "forfait",
+        "activite": "Vétérinaires salariés"
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-24",
+      "source": [
+        {
+          "texte": "KALITEXT000052344369",
+          "titre_texte": "Convention collective nationale des établissements de soins vétérinaires du 24 juin 2025",
+          "article": "KALIARTI000052344606",
+          "num": "96",
+          "extension": "2026-12-19"
+        },
+        {
+          "texte": "KALITEXT000052344369",
+          "titre_texte": "Convention collective nationale des établissements de soins vétérinaires du 24 juin 2025",
+          "article": "KALIARTI000052344601",
+          "num": "94",
+          "extension": "2026-12-19"
+        }
+      ],
+      "parametres": {
+        "unite": "annuel",
+        "hors_smic": "Forfait annuel de 216 jours : pas de comparaison directe avec le SMIC horaire.",
+        "valeur_point": 17.75,
+        "valeurs": [
+          {
+            "niveau": "va2",
+            "montant": 38766.0
+          },
+          {
+            "niveau": "va3",
+            "montant": 46434.0
+          },
+          {
+            "niveau": "va4",
+            "montant": 53676.0
+          },
+          {
+            "niveau": "va5",
+            "montant": 61344.0
+          }
+        ]
+      },
+      "notes": [
+        "Points annuels pour un forfait de 216 jours : 2 184, 2 616, 3 024 et 3 456 points (échelons 2 à 5) × 17,75 €, congés payés compris. Forfait réduit : au prorata.",
+        "Le point fixé à 17,96 € pour 2026 (avenant n° 91 à l'ancienne convention, IDCC 1875) ne figure pas parmi les textes que l'article 89 maintient : au 1er janvier 2027, la valeur étendue est celle de la nouvelle convention, 17,75 €.",
+        "Valeur annoncée pour 2027 : 18,35 € (avenant n° 4 du 6 octobre 2026), en attente d'extension. Seuls les adhérents du SNVEL doivent l'appliquer dès le 1er janvier 2027."
+      ]
+    },
+    {
+      "id": "minima.forfait.2027.adherents",
+      "theme": "minima",
+      "effet": {
+        "debut": "2027-01-01",
+        "condition": "Avenant n° 4 du 6 octobre 2026, applicable au 1er janvier 2027 aux adhérents du SNVEL ; pour les autres entreprises, après extension."
+      },
+      "champ": {
+        "grille": "forfait",
+        "activite": "Vétérinaires salariés",
+        "adherents": [
+          "SNVEL"
+        ]
+      },
+      "statut": "brouillon",
+      "verifie_le": "2026-12-24",
+      "source": [
+        {
+          "num": "Avenant n° 4 du 6 octobre 2026",
+          "titre_texte": "Point conventionnel revalorisé pour 2027 (SNVEL)",
+          "url": "https://www.veterinaireliberal.fr/social/point-conventionnel-revalorise-2027/",
+          "extension": null
+        },
+        {
+          "num": "Avenant n° 4 du 6 octobre 2026",
+          "titre_texte": "Salaires des vétérinaires et des ASV au 1er janvier 2027 (Le Point Vétérinaire)",
+          "url": "https://www.lepointveterinaire.fr/veterinaire/activite-pro/rh-et-management/salaires-veterinaires-asv-change-1er-janvier-2027-1fsv8gb",
+          "extension": null
+        }
+      ],
+      "parametres": {
+        "unite": "annuel",
+        "hors_smic": "Forfait annuel de 216 jours : pas de comparaison directe avec le SMIC horaire.",
+        "valeur_point": 18.35,
+        "valeurs": [
+          {
+            "niveau": "va2",
+            "montant": 40076.4
+          },
+          {
+            "niveau": "va3",
+            "montant": 48003.6
+          },
+          {
+            "niveau": "va4",
+            "montant": 55490.4
+          },
+          {
+            "niveau": "va5",
+            "montant": 63417.6
+          }
+        ]
+      },
+      "notes": [
+        "Point à 18,35 € (+ 2,17 % par rapport à 17,96 €).",
+        "Reste en brouillon : avenant n° 4 non publié sur Légifrance et non étendu au 24 décembre 2026 (avis d'extension au JO du 24 novembre 2026). Lu sur des sites professionnels."
+      ]
+    },
+    {
+      "id": "rag",
+      "theme": "assiette_minima",
+      "effet": {
+        "debut": "2027-01-01",
+        "condition": "Convention étendue par arrêté du 16 décembre 2026 (JO du 19 décembre 2026), en vigueur le 1er janvier 2027 (art. 90)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-24",
+      "source": [
+        {
+          "texte": "KALITEXT000052344369",
+          "titre_texte": "Convention collective nationale des établissements de soins vétérinaires du 24 juin 2025",
+          "article": "KALIARTI000052344549",
+          "num": "63",
+          "extension": "2026-12-19"
+        },
+        {
+          "texte": "KALITEXT000052344369",
+          "titre_texte": "Convention collective nationale des établissements de soins vétérinaires du 24 juin 2025",
+          "article": "KALIARTI000052344499",
+          "num": "37",
+          "extension": "2026-12-19"
+        }
+      ],
+      "parametres": {
+        "periode": "mensuelle",
+        "inclus": [
+          "Salaire de base"
+        ],
+        "exclus": [
+          "Prime d'ancienneté (s'ajoute à la rémunération, art. 37)"
+        ],
+        "formule": "Salaire de base ≥ coefficient × valeur du point ; la prime d'ancienneté s'ajoute au minimum."
+      }
+    },
+    {
+      "id": "essai",
+      "theme": "periode_essai",
+      "effet": {
+        "debut": "2027-01-01",
+        "condition": "Convention étendue par arrêté du 16 décembre 2026 (JO du 19 décembre 2026), en vigueur le 1er janvier 2027 (art. 90)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-24",
+      "source": [
+        {
+          "texte": "KALITEXT000052344369",
+          "titre_texte": "Convention collective nationale des établissements de soins vétérinaires du 24 juin 2025",
+          "article": "KALIARTI000052344663",
+          "num": "18",
+          "extension": "2026-12-19"
+        }
+      ],
+      "parametres": {
+        "conclu_le": "2025-06-24",
+        "lignes": [
+          {
+            "categories": [
+              "employe"
+            ],
+            "duree": 2,
+            "unite": "mois",
+            "renouvellement": 0
+          },
+          {
+            "categories": [
+              "cadre"
+            ],
+            "duree": 4,
+            "unite": "mois",
+            "renouvellement": 0
+          }
+        ]
+      },
+      "notes": [
+        "Pas de renouvellement possible.",
+        "CDD : règles légales. Délais de prévenance légaux.",
+        "Pas de nouvelle période d'essai si le CDI suit, dans la même entreprise, un CDD, un apprentissage, une professionnalisation ou un intérim.",
+        "Vétérinaire recruté en métropole par un employeur d'outre-mer : voyage aller remboursé, et retour si l'employeur rompt l'essai."
+      ]
+    },
+    {
+      "id": "preavis",
+      "theme": "preavis",
+      "effet": {
+        "debut": "2027-01-01",
+        "condition": "Convention étendue par arrêté du 16 décembre 2026 (JO du 19 décembre 2026), en vigueur le 1er janvier 2027 (art. 90)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-24",
+      "source": [
+        {
+          "texte": "KALITEXT000052344369",
+          "titre_texte": "Convention collective nationale des établissements de soins vétérinaires du 24 juin 2025",
+          "article": "KALIARTI000052344572",
+          "num": "68",
+          "extension": "2026-12-19"
+        },
+        {
+          "texte": "KALITEXT000052344369",
+          "titre_texte": "Convention collective nationale des établissements de soins vétérinaires du 24 juin 2025",
+          "article": "KALIARTI000052344574",
+          "num": "70",
+          "extension": "2026-12-19"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "motif": "tous",
+            "categories": [
+              "employe"
+            ],
+            "duree": 8,
+            "unite": "jours",
+            "condition": "Moins de 6 mois"
+          },
+          {
+            "motif": "tous",
+            "categories": [
+              "employe"
+            ],
+            "anciennete_min_annees": 0.5,
+            "duree": 1,
+            "unite": "mois"
+          },
+          {
+            "motif": "licenciement",
+            "categories": [
+              "employe"
+            ],
+            "anciennete_min_annees": 2,
+            "duree": 2,
+            "unite": "mois"
+          },
+          {
+            "motif": "demission",
+            "categories": [
+              "employe"
+            ],
+            "anciennete_min_annees": 2,
+            "duree": 2,
+            "unite": "mois",
+            "condition": "Échelons 2 à 5 et élèves vétérinaires (échelon 1 non vétérinaire : 1 mois)"
+          },
+          {
+            "motif": "tous",
+            "categories": [
+              "cadre"
+            ],
+            "duree": 1,
+            "unite": "mois",
+            "condition": "Moins d'un an"
+          },
+          {
+            "motif": "tous",
+            "categories": [
+              "cadre"
+            ],
+            "anciennete_min_annees": 1,
+            "duree": 3,
+            "unite": "mois"
+          }
+        ]
+      },
+      "notes": [
+        "Recherche d'emploi : 2 heures par jour ou, avec accord, 1 jour par semaine (art. 70).",
+        "Départ volontaire à la retraite : 1 mois avant 2 ans d'ancienneté, 2 mois à partir de 2 ans (art. 72)."
+      ]
+    },
+    {
+      "id": "maladie",
+      "theme": "maladie",
+      "effet": {
+        "debut": "2027-01-01",
+        "condition": "Convention étendue par arrêté du 16 décembre 2026 (JO du 19 décembre 2026), en vigueur le 1er janvier 2027 (art. 90)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-24",
+      "source": [
+        {
+          "texte": "KALITEXT000052344369",
+          "titre_texte": "Convention collective nationale des établissements de soins vétérinaires du 24 juin 2025",
+          "article": "KALIARTI000052373907",
+          "num": "3 (annexe 4)",
+          "extension": "2026-12-19"
+        },
+        {
+          "texte": "KALITEXT000052344369",
+          "titre_texte": "Convention collective nationale des établissements de soins vétérinaires du 24 juin 2025",
+          "article": "KALIARTI000052374048",
+          "num": "11 (annexe 4)",
+          "extension": "2026-12-19"
+        },
+        {
+          "texte": "KALITEXT000052344369",
+          "titre_texte": "Convention collective nationale des établissements de soins vétérinaires du 24 juin 2025",
+          "article": "KALIARTI000052373913",
+          "num": "4 (annexe 4)",
+          "extension": "2026-12-19"
+        }
+      ],
+      "parametres": {
+        "origine": "non_professionnelle",
+        "carence_jours": 3,
+        "anciennete_min_mois": 12,
+        "periode_reference_mois": 12,
+        "deduction_ij": "brutes",
+        "assiette": "brut",
+        "plafond_net": true,
+        "base": "salaire de référence (art. 11 de l'annexe 4)",
+        "salaire_reference": "moyenne mensuelle des salaires bruts des 12 mois civils précédant celui de l'arrêt, dans la limite de 4 plafonds de sécurité sociale",
+        "decompte": "période de 12 mois consécutifs",
+        "paliers": [
+          {
+            "anciennete_min_annees": 1,
+            "periodes": [
+              {
+                "jours": 30,
+                "taux": 90
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 6,
+            "periodes": [
+              {
+                "jours": 40,
+                "taux": 90
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 11,
+            "periodes": [
+              {
+                "jours": 50,
+                "taux": 90
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 16,
+            "periodes": [
+              {
+                "jours": 60,
+                "taux": 90
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 21,
+            "periodes": [
+              {
+                "jours": 70,
+                "taux": 90
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 26,
+            "periodes": [
+              {
+                "jours": 80,
+                "taux": 90
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 31,
+            "periodes": [
+              {
+                "jours": 90,
+                "taux": 90
+              }
+            ]
+          }
+        ]
+      },
+      "notes": [
+        "Carence de 3 jours à chaque arrêt.",
+        "Au-delà, incapacité temporaire : 82 % du salaire de référence, indemnités journalières brutes déduites, versés par l'employeur et financés par la prévoyance (art. 4). Avant 1 an d'ancienneté : dès le 4e jour.",
+        "La loi (L1226-1 : 90 % puis 2/3) reste due si elle est plus favorable sur une période donnée."
+      ]
+    },
+    {
+      "id": "maladie.at",
+      "theme": "maladie",
+      "effet": {
+        "debut": "2027-01-01",
+        "condition": "Convention étendue par arrêté du 16 décembre 2026 (JO du 19 décembre 2026), en vigueur le 1er janvier 2027 (art. 90)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-24",
+      "source": [
+        {
+          "texte": "KALITEXT000052344369",
+          "titre_texte": "Convention collective nationale des établissements de soins vétérinaires du 24 juin 2025",
+          "article": "KALIARTI000052373907",
+          "num": "3 (annexe 4)",
+          "extension": "2026-12-19"
+        },
+        {
+          "texte": "KALITEXT000052344369",
+          "titre_texte": "Convention collective nationale des établissements de soins vétérinaires du 24 juin 2025",
+          "article": "KALIARTI000052374048",
+          "num": "11 (annexe 4)",
+          "extension": "2026-12-19"
+        }
+      ],
+      "parametres": {
+        "origine": "professionnelle",
+        "carence_jours": 0,
+        "anciennete_min_mois": 12,
+        "periode_reference_mois": 12,
+        "deduction_ij": "brutes",
+        "assiette": "brut",
+        "plafond_net": true,
+        "base": "salaire de référence (art. 11 de l'annexe 4)",
+        "salaire_reference": "moyenne mensuelle des salaires bruts des 12 mois civils précédant celui de l'arrêt, dans la limite de 4 plafonds de sécurité sociale",
+        "decompte": "période de 12 mois consécutifs",
+        "paliers": [
+          {
+            "anciennete_min_annees": 1,
+            "periodes": [
+              {
+                "jours": 30,
+                "taux": 90
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 6,
+            "periodes": [
+              {
+                "jours": 40,
+                "taux": 90
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 11,
+            "periodes": [
+              {
+                "jours": 50,
+                "taux": 90
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 16,
+            "periodes": [
+              {
+                "jours": 60,
+                "taux": 90
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 21,
+            "periodes": [
+              {
+                "jours": 70,
+                "taux": 90
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 26,
+            "periodes": [
+              {
+                "jours": 80,
+                "taux": 90
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 31,
+            "periodes": [
+              {
+                "jours": 90,
+                "taux": 90
+              }
+            ]
+          }
+        ]
+      },
+      "notes": [
+        "Accident du travail ou maladie professionnelle : dès le 1er jour d'absence."
+      ]
+    },
+    {
+      "id": "majorations.nv",
+      "theme": "majorations",
+      "effet": {
+        "debut": "2027-01-01",
+        "condition": "Convention étendue par arrêté du 16 décembre 2026 (JO du 19 décembre 2026), en vigueur le 1er janvier 2027 (art. 90)."
+      },
+      "champ": {
+        "activite": "Personnel non vétérinaire"
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-24",
+      "source": [
+        {
+          "texte": "KALITEXT000052344369",
+          "titre_texte": "Convention collective nationale des établissements de soins vétérinaires du 24 juin 2025",
+          "article": "KALIARTI000052344449",
+          "num": "30",
+          "extension": "2026-12-19"
+        },
+        {
+          "texte": "KALITEXT000052344369",
+          "titre_texte": "Convention collective nationale des établissements de soins vétérinaires du 24 juin 2025",
+          "article": "KALIARTI000052344440",
+          "num": "23",
+          "extension": "2026-12-19"
+        },
+        {
+          "texte": "KALITEXT000052344369",
+          "titre_texte": "Convention collective nationale des établissements de soins vétérinaires du 24 juin 2025",
+          "article": "KALIARTI000052344609",
+          "num": "97.1.1",
+          "extension": "2026-12-19"
+        },
+        {
+          "texte": "KALITEXT000052344369",
+          "titre_texte": "Convention collective nationale des établissements de soins vétérinaires du 24 juin 2025",
+          "article": "KALIARTI000052344610",
+          "num": "97.1.2",
+          "extension": "2026-12-19"
+        },
+        {
+          "texte": "KALITEXT000052344369",
+          "titre_texte": "Convention collective nationale des établissements de soins vétérinaires du 24 juin 2025",
+          "article": "KALIARTI000052344611",
+          "num": "97.1.3",
+          "extension": "2026-12-19"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "heures_supplementaires",
+            "libelle": "8 premières heures (36e à 43e)",
+            "taux": 25,
+            "unite": "pourcent"
+          },
+          {
+            "type": "heures_supplementaires",
+            "libelle": "Au-delà",
+            "taux": 50,
+            "unite": "pourcent"
+          },
+          {
+            "type": "heures_complementaires",
+            "libelle": "Dans la limite de 1/10 de la durée contractuelle",
+            "taux": 10,
+            "unite": "pourcent"
+          },
+          {
+            "type": "heures_complementaires",
+            "libelle": "Au-delà de 1/10, ou dès la 1re heure si le délai de prévenance de 15 jours n'est pas respecté",
+            "taux": 25,
+            "unite": "pourcent"
+          },
+          {
+            "type": "nuit",
+            "libelle": "Travail entre 22 h et 7 h",
+            "taux": 20,
+            "unite": "pourcent"
+          },
+          {
+            "type": "dimanche",
+            "libelle": "Dimanche",
+            "taux": 20,
+            "unite": "pourcent"
+          },
+          {
+            "type": "jour_ferie",
+            "libelle": "Jour férié",
+            "taux": 20,
+            "unite": "pourcent"
+          },
+          {
+            "type": "astreinte",
+            "libelle": "Astreinte non dérangée",
+            "taux": 25,
+            "unite": "pourcent"
+          },
+          {
+            "type": "astreinte",
+            "libelle": "Astreinte dérangée (intervention, trajet compris)",
+            "taux": 50,
+            "unite": "pourcent"
+          }
+        ]
+      },
+      "notes": [
+        "Nuit, dimanche et jour férié ne se cumulent pas entre eux, mais se cumulent avec les heures supplémentaires.",
+        "15 % au lieu de 20 % pour les salariés qui gardent l'avantage des jours fériés en service continu acquis avant 2027 (art. 46).",
+        "1er mai travaillé : paiement double, règle légale (réserve de l'arrêté d'extension)."
+      ]
+    },
+    {
+      "id": "majorations.vet",
+      "theme": "majorations",
+      "effet": {
+        "debut": "2027-01-01",
+        "condition": "Convention étendue par arrêté du 16 décembre 2026 (JO du 19 décembre 2026), en vigueur le 1er janvier 2027 (art. 90)."
+      },
+      "champ": {
+        "activite": "Vétérinaires salariés"
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-24",
+      "source": [
+        {
+          "texte": "KALITEXT000052344369",
+          "titre_texte": "Convention collective nationale des établissements de soins vétérinaires du 24 juin 2025",
+          "article": "KALIARTI000052344449",
+          "num": "30",
+          "extension": "2026-12-19"
+        },
+        {
+          "texte": "KALITEXT000052344369",
+          "titre_texte": "Convention collective nationale des établissements de soins vétérinaires du 24 juin 2025",
+          "article": "KALIARTI000052344440",
+          "num": "23",
+          "extension": "2026-12-19"
+        },
+        {
+          "texte": "KALITEXT000052344369",
+          "titre_texte": "Convention collective nationale des établissements de soins vétérinaires du 24 juin 2025",
+          "article": "KALIARTI000052344609",
+          "num": "97.1.1",
+          "extension": "2026-12-19"
+        },
+        {
+          "texte": "KALITEXT000052344369",
+          "titre_texte": "Convention collective nationale des établissements de soins vétérinaires du 24 juin 2025",
+          "article": "KALIARTI000052344610",
+          "num": "97.1.2",
+          "extension": "2026-12-19"
+        },
+        {
+          "texte": "KALITEXT000052344369",
+          "titre_texte": "Convention collective nationale des établissements de soins vétérinaires du 24 juin 2025",
+          "article": "KALIARTI000052344611",
+          "num": "97.1.3",
+          "extension": "2026-12-19"
+        },
+        {
+          "texte": "KALITEXT000052344369",
+          "titre_texte": "Convention collective nationale des établissements de soins vétérinaires du 24 juin 2025",
+          "article": "KALIARTI000052344613",
+          "num": "97.2.1",
+          "extension": "2026-12-19"
+        },
+        {
+          "texte": "KALITEXT000052344369",
+          "titre_texte": "Convention collective nationale des établissements de soins vétérinaires du 24 juin 2025",
+          "article": "KALIARTI000052344614",
+          "num": "97.2.2",
+          "extension": "2026-12-19"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "heures_supplementaires",
+            "libelle": "8 premières heures (36e à 43e)",
+            "taux": 25,
+            "unite": "pourcent"
+          },
+          {
+            "type": "heures_supplementaires",
+            "libelle": "Au-delà",
+            "taux": 50,
+            "unite": "pourcent"
+          },
+          {
+            "type": "heures_complementaires",
+            "libelle": "Dans la limite de 1/10 de la durée contractuelle",
+            "taux": 10,
+            "unite": "pourcent"
+          },
+          {
+            "type": "heures_complementaires",
+            "libelle": "Au-delà de 1/10, ou dès la 1re heure si le délai de prévenance de 15 jours n'est pas respecté",
+            "taux": 25,
+            "unite": "pourcent"
+          },
+          {
+            "type": "nuit",
+            "libelle": "Travail entre 22 h et 7 h",
+            "taux": 20,
+            "unite": "pourcent"
+          },
+          {
+            "type": "dimanche",
+            "libelle": "Dimanche",
+            "taux": 20,
+            "unite": "pourcent"
+          },
+          {
+            "type": "jour_ferie",
+            "libelle": "Jour férié",
+            "taux": 20,
+            "unite": "pourcent"
+          },
+          {
+            "type": "astreinte",
+            "libelle": "Astreinte non dérangée",
+            "taux": 20,
+            "unite": "pourcent"
+          },
+          {
+            "type": "astreinte",
+            "libelle": "Astreinte dérangée (intervention, trajet compris)",
+            "taux": 20,
+            "unite": "pourcent"
+          }
+        ]
+      },
+      "notes": [
+        "Nuit, dimanche et jour férié ne se cumulent pas entre eux, mais se cumulent avec les heures supplémentaires.",
+        "Forfait jours : astreinte, dérangée ou non, à 20 % du taux horaire du cadre intégré de même échelon ; 4 heures dérangées comptent en plus pour une demi-journée du forfait, 8 heures pour une journée.",
+        "1er mai travaillé : paiement double, règle légale (réserve de l'arrêté d'extension)."
+      ]
+    },
+    {
+      "id": "temps",
+      "theme": "temps_travail",
+      "effet": {
+        "debut": "2027-01-01",
+        "condition": "Convention étendue par arrêté du 16 décembre 2026 (JO du 19 décembre 2026), en vigueur le 1er janvier 2027 (art. 90)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-24",
+      "source": [
+        {
+          "texte": "KALITEXT000052344369",
+          "titre_texte": "Convention collective nationale des établissements de soins vétérinaires du 24 juin 2025",
+          "article": "KALIARTI000052344436",
+          "num": "20",
+          "extension": "2026-12-19"
+        },
+        {
+          "texte": "KALITEXT000052344369",
+          "titre_texte": "Convention collective nationale des établissements de soins vétérinaires du 24 juin 2025",
+          "article": "KALIARTI000052344438",
+          "num": "21",
+          "extension": "2026-12-19"
+        },
+        {
+          "texte": "KALITEXT000052344369",
+          "titre_texte": "Convention collective nationale des établissements de soins vétérinaires du 24 juin 2025",
+          "article": "KALIARTI000052344440",
+          "num": "23",
+          "extension": "2026-12-19"
+        },
+        {
+          "texte": "KALITEXT000052344369",
+          "titre_texte": "Convention collective nationale des établissements de soins vétérinaires du 24 juin 2025",
+          "article": "KALIARTI000052344441",
+          "num": "24",
+          "extension": "2026-12-19"
+        },
+        {
+          "texte": "KALITEXT000052344369",
+          "titre_texte": "Convention collective nationale des établissements de soins vétérinaires du 24 juin 2025",
+          "article": "KALIARTI000052344443",
+          "num": "25",
+          "extension": "2026-12-19"
+        },
+        {
+          "texte": "KALITEXT000052344369",
+          "titre_texte": "Convention collective nationale des établissements de soins vétérinaires du 24 juin 2025",
+          "article": "KALIARTI000052344445",
+          "num": "27",
+          "extension": "2026-12-19"
+        },
+        {
+          "texte": "KALITEXT000052344369",
+          "titre_texte": "Convention collective nationale des établissements de soins vétérinaires du 24 juin 2025",
+          "article": "KALIARTI000052344449",
+          "num": "30",
+          "extension": "2026-12-19"
+        },
+        {
+          "texte": "KALITEXT000052344369",
+          "titre_texte": "Convention collective nationale des établissements de soins vétérinaires du 24 juin 2025",
+          "article": "KALIARTI000052344451",
+          "num": "32",
+          "extension": "2026-12-19"
+        },
+        {
+          "texte": "KALITEXT000052344369",
+          "titre_texte": "Convention collective nationale des établissements de soins vétérinaires du 24 juin 2025",
+          "article": "KALIARTI000055320675",
+          "num": "34",
+          "extension": "2026-12-19"
+        },
+        {
+          "texte": "KALITEXT000052344369",
+          "titre_texte": "Convention collective nationale des établissements de soins vétérinaires du 24 juin 2025",
+          "article": "KALIARTI000055320971",
+          "num": "35",
+          "extension": "2026-12-19"
+        },
+        {
+          "texte": "KALITEXT000052344369",
+          "titre_texte": "Convention collective nationale des établissements de soins vétérinaires du 24 juin 2025",
+          "article": "KALIARTI000055320981",
+          "num": "67.3",
+          "extension": "2026-12-19"
+        },
+        {
+          "texte": "KALITEXT000052344369",
+          "titre_texte": "Convention collective nationale des établissements de soins vétérinaires du 24 juin 2025",
+          "article": "KALIARTI000055320979",
+          "num": "67.4",
+          "extension": "2026-12-19"
+        },
+        {
+          "texte": "KALITEXT000052344369",
+          "titre_texte": "Convention collective nationale des établissements de soins vétérinaires du 24 juin 2025",
+          "article": "KALIARTI000052344568",
+          "num": "67.4.7",
+          "extension": "2026-12-19"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "duree_max",
+            "libelle": "Durées maximales",
+            "valeur": "12 heures par jour ; 48 heures par semaine et 44 heures en moyenne sur 12 semaines ; amplitude 12 heures (15 heures à titre exceptionnel pour les vétérinaires)"
+          },
+          {
+            "type": "contingent_hs",
+            "libelle": "Contingent annuel, personnel non vétérinaire",
+            "heures": 220,
+            "valeur": "220 heures"
+          },
+          {
+            "type": "contingent_hs",
+            "libelle": "Contingent annuel, vétérinaires",
+            "heures": 280,
+            "valeur": "280 heures"
+          },
+          {
+            "type": "autre",
+            "libelle": "Contrepartie obligatoire en repos au-delà du contingent",
+            "valeur": "50 % jusqu'à 20 salariés, 100 % au-delà"
+          },
+          {
+            "type": "autre",
+            "libelle": "Aménagement du temps de travail sur l'année",
+            "heures": 1607,
+            "valeur": "1 607 heures, semaines de 28 à 42 heures"
+          },
+          {
+            "type": "temps_partiel_min",
+            "libelle": "Échelon 1, non vétérinaire",
+            "heures": 8,
+            "valeur": "8 heures par mois"
+          },
+          {
+            "type": "temps_partiel_min",
+            "libelle": "Échelons 2 à 5, non vétérinaires",
+            "heures": 16,
+            "valeur": "16 heures par semaine"
+          },
+          {
+            "type": "temps_partiel_min",
+            "libelle": "Vétérinaires",
+            "heures": 11,
+            "valeur": "11 heures par semaine"
+          },
+          {
+            "type": "complementaires_limite",
+            "libelle": "Heures complémentaires",
+            "valeur": "Jusqu'au tiers de la durée contractuelle ; prévenance de 15 jours"
+          },
+          {
+            "type": "complements_heures",
+            "libelle": "Compléments d'heures par avenant (non-vétérinaires)",
+            "taux": 15,
+            "valeur": "4 avenants par an, 2 mois chacun et 8 mois au total ; + 15 %, puis + 25 % au-delà des heures de l'avenant"
+          },
+          {
+            "type": "coupure",
+            "libelle": "Coupures",
+            "valeur": "2 vacations par jour au plus ; coupure de plus de 2 heures : 10 minutes payées par heure"
+          },
+          {
+            "type": "pause",
+            "libelle": "Pause",
+            "valeur": "20 minutes dès 6 heures de travail"
+          },
+          {
+            "type": "habillage",
+            "libelle": "Habillage et déshabillage",
+            "valeur": "Temps de travail effectif"
+          },
+          {
+            "type": "astreinte",
+            "libelle": "Astreintes",
+            "valeur": "Planning communiqué 1 mois à l'avance"
+          },
+          {
+            "type": "forfait_heures",
+            "libelle": "Forfait annuel en heures (cadres autonomes)",
+            "heures": 1827,
+            "valeur": "1 827 heures par an au plus ; au-delà du forfait convenu : + 15 % jusqu'à 1 607 heures, + 25 % ensuite"
+          },
+          {
+            "type": "forfait_jours",
+            "libelle": "Forfait annuel en jours (cadres autonomes)",
+            "jours": 216,
+            "valeur": "216 jours ; rachat de jours de repos jusqu'à 235 jours, + 15 % au moins"
+          }
+        ]
+      },
+      "notes": [
+        "Repos quotidien : 11 heures ; 9 heures à titre exceptionnel pour les vétérinaires, avec 2 heures de repos en plus."
+      ]
+    },
+    {
+      "id": "nuit",
+      "theme": "nuit",
+      "effet": {
+        "debut": "2027-01-01",
+        "condition": "Convention étendue par arrêté du 16 décembre 2026 (JO du 19 décembre 2026), en vigueur le 1er janvier 2027 (art. 90)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-24",
+      "source": [
+        {
+          "texte": "KALITEXT000052344369",
+          "titre_texte": "Convention collective nationale des établissements de soins vétérinaires du 24 juin 2025",
+          "article": "KALIARTI000052344487",
+          "num": "36.1",
+          "extension": "2026-12-19"
+        },
+        {
+          "texte": "KALITEXT000052344369",
+          "titre_texte": "Convention collective nationale des établissements de soins vétérinaires du 24 juin 2025",
+          "article": "KALIARTI000052344489",
+          "num": "36.2",
+          "extension": "2026-12-19"
+        },
+        {
+          "texte": "KALITEXT000052344369",
+          "titre_texte": "Convention collective nationale des établissements de soins vétérinaires du 24 juin 2025",
+          "article": "KALIARTI000052344491",
+          "num": "36.3",
+          "extension": "2026-12-19"
+        },
+        {
+          "texte": "KALITEXT000052344369",
+          "titre_texte": "Convention collective nationale des établissements de soins vétérinaires du 24 juin 2025",
+          "article": "KALIARTI000052344493",
+          "num": "36.4",
+          "extension": "2026-12-19"
+        },
+        {
+          "texte": "KALITEXT000052344369",
+          "titre_texte": "Convention collective nationale des établissements de soins vétérinaires du 24 juin 2025",
+          "article": "KALIARTI000052344610",
+          "num": "97.1.2",
+          "extension": "2026-12-19"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "plage",
+            "libelle": "Plage de nuit",
+            "valeur": "22 h - 7 h"
+          },
+          {
+            "type": "travailleur_nuit",
+            "libelle": "Travailleur de nuit",
+            "valeur": "3 h au moins 2 fois par semaine, ou 22 h par mois"
+          },
+          {
+            "type": "duree_max",
+            "libelle": "Durées maximales",
+            "valeur": "12 heures par jour ; 44 heures par semaine en moyenne sur 12 semaines"
+          },
+          {
+            "type": "pause",
+            "libelle": "Pause payée",
+            "valeur": "20 minutes"
+          },
+          {
+            "type": "contrepartie_financiere",
+            "libelle": "Majoration du travailleur de nuit",
+            "taux": 20,
+            "valeur": "20 % dès le début du service de nuit et pendant toute sa durée"
+          },
+          {
+            "type": "contrepartie_repos",
+            "libelle": "Repos compensateur",
+            "valeur": "1 nuit de repos par tranche de 270 heures de nuit, 6 au plus"
+          }
+        ]
+      }
+    },
+    {
+      "id": "feries",
+      "theme": "feries",
+      "effet": {
+        "debut": "2027-01-01",
+        "condition": "Convention étendue par arrêté du 16 décembre 2026 (JO du 19 décembre 2026), en vigueur le 1er janvier 2027 (art. 90)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-24",
+      "source": [
+        {
+          "texte": "KALITEXT000052344369",
+          "titre_texte": "Convention collective nationale des établissements de soins vétérinaires du 24 juin 2025",
+          "article": "KALIARTI000052344519",
+          "num": "46",
+          "extension": "2026-12-19"
+        },
+        {
+          "texte": "KALITEXT000052344369",
+          "titre_texte": "Convention collective nationale des établissements de soins vétérinaires du 24 juin 2025",
+          "article": "KALIARTI000052344520",
+          "num": "47",
+          "extension": "2026-12-19"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "chomes",
+            "libelle": "10 jours fériés légaux chômés, en plus du 1er mai",
+            "valeur": "Sans réduction de salaire"
+          },
+          {
+            "type": "autre",
+            "libelle": "1er mai tombant un jour de repos",
+            "valeur": "Une journée de repos supplémentaire"
+          },
+          {
+            "type": "travaille",
+            "libelle": "Jour férié travaillé en service continu",
+            "valeur": "Repos rémunéré de même durée ou paiement en plus du salaire",
+            "condition": "Seulement les salariés qui avaient déjà cet avantage avant le 1er janvier 2027"
+          },
+          {
+            "type": "autre",
+            "libelle": "Jour férié tombant un jour de repos (service continu)",
+            "jours": 5,
+            "valeur": "Repos compensateur ou paiement, 5 jours par an au plus",
+            "condition": "Seulement les salariés qui avaient déjà cet avantage avant le 1er janvier 2027"
+          },
+          {
+            "type": "solidarite",
+            "libelle": "Journée de solidarité",
+            "valeur": "Lundi de Pentecôte, 7 heures"
+          }
+        ]
+      },
+      "notes": [
+        "Pas de condition d'ancienneté pour le maintien du salaire (la loi exige 3 mois).",
+        "Autres salariés travaillant un jour férié : majoration de 20 % (art. 97.1.1)."
+      ]
+    },
+    {
+      "id": "conges",
+      "theme": "conges",
+      "effet": {
+        "debut": "2027-01-01",
+        "condition": "Convention étendue par arrêté du 16 décembre 2026 (JO du 19 décembre 2026), en vigueur le 1er janvier 2027 (art. 90)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-24",
+      "source": [
+        {
+          "texte": "KALITEXT000052344369",
+          "titre_texte": "Convention collective nationale des établissements de soins vétérinaires du 24 juin 2025",
+          "article": "KALIARTI000052344503",
+          "num": "39",
+          "extension": "2026-12-19"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "fractionnement",
+            "libelle": "Congés pris hors période légale à la demande de l'employeur",
+            "jours": 3,
+            "unite": "ouvrables",
+            "condition": "2 jours pour la 1re semaine prise hors du 1er mai - 31 octobre, 1 jour pour la 2e"
+          }
+        ]
+      },
+      "notes": [
+        "Le salarié peut renoncer à ces jours."
+      ]
+    },
+    {
+      "id": "absences",
+      "theme": "absences",
+      "effet": {
+        "debut": "2027-01-01",
+        "condition": "Convention étendue par arrêté du 16 décembre 2026 (JO du 19 décembre 2026), en vigueur le 1er janvier 2027 (art. 90)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-24",
+      "source": [
+        {
+          "texte": "KALITEXT000052344369",
+          "titre_texte": "Convention collective nationale des établissements de soins vétérinaires du 24 juin 2025",
+          "article": "KALIARTI000052344522",
+          "num": "48",
+          "extension": "2026-12-19"
+        },
+        {
+          "texte": "KALITEXT000052344369",
+          "titre_texte": "Convention collective nationale des établissements de soins vétérinaires du 24 juin 2025",
+          "article": "KALIARTI000052344526",
+          "num": "51",
+          "extension": "2026-12-19"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "evenement": "demenagement",
+            "libelle": "Déménagement",
+            "jours": 1,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "naissance",
+            "libelle": "Naissance",
+            "jours": 3,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "adoption",
+            "libelle": "Adoption",
+            "jours": 3,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "mariage_pacs",
+            "libelle": "Mariage du salarié",
+            "jours": 5,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "mariage_pacs",
+            "libelle": "Pacs du salarié",
+            "jours": 4,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "mariage_enfant",
+            "libelle": "Mariage d'un enfant",
+            "jours": 2,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "deces_parent",
+            "libelle": "Décès du père ou de la mère",
+            "jours": 3,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "deces_frere_soeur",
+            "libelle": "Décès d'un frère ou d'une sœur",
+            "jours": 3,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "deces_beau_parent",
+            "libelle": "Décès d'un beau-parent",
+            "jours": 3,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "deces_grand_parent",
+            "libelle": "Décès d'un grand-parent",
+            "jours": 3,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "deces_conjoint",
+            "libelle": "Décès du conjoint, concubin ou partenaire de Pacs",
+            "jours": 6,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "deces_enfant",
+            "libelle": "Décès d'un enfant",
+            "jours": 12,
+            "unite": "ouvres",
+            "condition": "14 jours si l'enfant a moins de 25 ans ou s'il était lui-même parent"
+          },
+          {
+            "evenement": "handicap_enfant",
+            "libelle": "Annonce d'un handicap, d'une pathologie chronique ou d'un cancer chez un enfant",
+            "jours": 5,
+            "unite": "ouvres"
+          },
+          {
+            "evenement": "enfant_malade",
+            "libelle": "Enfant malade de moins de 16 ans",
+            "jours": 12,
+            "unite": "ouvrables",
+            "condition": "Par période de référence des congés (20 jours pour plusieurs enfants) ; plein salaire pendant 3 jours"
+          }
+        ]
+      },
+      "notes": [
+        "Un jour de plus peut être accordé si la cérémonie a lieu à plus de 300 km.",
+        "Jours consécutifs, à prendre au moment de l'événement ou dans un délai raisonnable."
+      ]
+    },
+    {
+      "id": "anciennete",
+      "theme": "anciennete",
+      "effet": {
+        "debut": "2027-01-01",
+        "condition": "Convention étendue par arrêté du 16 décembre 2026 (JO du 19 décembre 2026), en vigueur le 1er janvier 2027 (art. 90)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-24",
+      "source": [
+        {
+          "texte": "KALITEXT000052344369",
+          "titre_texte": "Convention collective nationale des établissements de soins vétérinaires du 24 juin 2025",
+          "article": "KALIARTI000052344499",
+          "num": "37",
+          "extension": "2026-12-19"
+        }
+      ],
+      "parametres": {
+        "base": "minimum_conventionnel",
+        "paliers": [
+          {
+            "annees": 3,
+            "taux": 5
+          },
+          {
+            "annees": 5,
+            "taux": 7
+          },
+          {
+            "annees": 10,
+            "taux": 10
+          },
+          {
+            "annees": 15,
+            "taux": 15
+          },
+          {
+            "annees": 20,
+            "taux": 20
+          }
+        ]
+      },
+      "notes": [
+        "Au prorata des heures, sans tenir compte des heures supplémentaires.",
+        "Palier de 7 % avancé de 6 à 5 ans d'ancienneté pour le personnel non vétérinaire.",
+        "Reprise partielle de l'ancienneté acquise dans la branche, hors vétérinaires : 25 % (échelons 1 à 3), 50 % (échelons 4 et 5)."
+      ]
+    },
+    {
+      "id": "anciennete-absences",
+      "theme": "anciennete_absences",
+      "effet": {
+        "debut": "2027-01-01",
+        "condition": "Convention étendue par arrêté du 16 décembre 2026 (JO du 19 décembre 2026), en vigueur le 1er janvier 2027 (art. 90)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-24",
+      "source": [
+        {
+          "texte": "KALITEXT000052344369",
+          "titre_texte": "Convention collective nationale des établissements de soins vétérinaires du 24 juin 2025",
+          "article": "KALIARTI000052344499",
+          "num": "37",
+          "extension": "2026-12-19"
+        },
+        {
+          "texte": "KALITEXT000052344369",
+          "titre_texte": "Convention collective nationale des établissements de soins vétérinaires du 24 juin 2025",
+          "article": "KALIARTI000052344528",
+          "num": "52",
+          "extension": "2026-12-19"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "absence": "maternite",
+            "prise_en_compte": "totale",
+            "pour": [
+              "prime_anciennete"
+            ],
+            "article": "art. 37"
+          },
+          {
+            "absence": "paternite",
+            "prise_en_compte": "totale",
+            "pour": [
+              "prime_anciennete"
+            ],
+            "article": "art. 37"
+          },
+          {
+            "absence": "adoption",
+            "prise_en_compte": "totale",
+            "pour": [
+              "prime_anciennete"
+            ],
+            "article": "art. 37"
+          },
+          {
+            "absence": "accident_travail",
+            "prise_en_compte": "totale",
+            "pour": [
+              "prime_anciennete"
+            ],
+            "article": "art. 37"
+          },
+          {
+            "absence": "maladie_professionnelle",
+            "prise_en_compte": "totale",
+            "pour": [
+              "prime_anciennete"
+            ],
+            "article": "art. 37"
+          },
+          {
+            "absence": "conge_parental_temps_plein",
+            "prise_en_compte": "moitie",
+            "pour": [
+              "prime_anciennete"
+            ],
+            "article": "art. 37"
+          },
+          {
+            "absence": "presence_parentale",
+            "prise_en_compte": "totale",
+            "article": "art. 52"
+          }
+        ]
+      },
+      "notes": [
+        "Les absences non citées suivent le Code du travail."
+      ]
+    },
+    {
+      "id": "primes",
+      "theme": "primes",
+      "effet": {
+        "debut": "2027-01-01",
+        "condition": "Convention étendue par arrêté du 16 décembre 2026 (JO du 19 décembre 2026), en vigueur le 1er janvier 2027 (art. 90)."
+      },
+      "champ": {
+        "activite": "Vétérinaires salariés"
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-24",
+      "source": [
+        {
+          "texte": "KALITEXT000052344369",
+          "titre_texte": "Convention collective nationale des établissements de soins vétérinaires du 24 juin 2025",
+          "article": "KALIARTI000055320673",
+          "num": "98",
+          "extension": "2026-12-19"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "autre",
+            "libelle": "Remplacement du responsable du domicile professionnel d'exercice (DPE) par un vétérinaire salarié",
+            "taux": 10,
+            "assiette": "Salaire pendant la durée du remplacement",
+            "periodicite": "par_evenement"
+          }
+        ]
+      },
+      "notes": [
+        "Due si le responsable est absent au moins 15 jours calendaires consécutifs."
+      ]
+    },
+    {
+      "id": "avantages",
+      "theme": "avantages",
+      "effet": {
+        "debut": "2027-01-01",
+        "condition": "Convention étendue par arrêté du 16 décembre 2026 (JO du 19 décembre 2026), en vigueur le 1er janvier 2027 (art. 90)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-24",
+      "source": [
+        {
+          "texte": "KALITEXT000052344369",
+          "titre_texte": "Convention collective nationale des établissements de soins vétérinaires du 24 juin 2025",
+          "article": "KALIARTI000052344550",
+          "num": "64",
+          "extension": "2026-12-19"
+        },
+        {
+          "texte": "KALITEXT000052344369",
+          "titre_texte": "Convention collective nationale des établissements de soins vétérinaires du 24 juin 2025",
+          "article": "KALIARTI000052344615",
+          "num": "97.3",
+          "extension": "2026-12-19"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "logement",
+            "libelle": "Logement mis à disposition",
+            "valeur": "Charges locatives à la charge de l'employeur ; avantage en nature évalué au forfait Urssaf"
+          }
+        ]
+      }
+    },
+    {
+      "id": "contrats",
+      "theme": "contrats_particuliers",
+      "effet": {
+        "debut": "2027-01-01",
+        "condition": "Convention étendue par arrêté du 16 décembre 2026 (JO du 19 décembre 2026), en vigueur le 1er janvier 2027 (art. 90)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-24",
+      "source": [
+        {
+          "texte": "KALITEXT000052344369",
+          "titre_texte": "Convention collective nationale des établissements de soins vétérinaires du 24 juin 2025",
+          "article": "KALIARTI000052344667",
+          "num": "75.2",
+          "extension": "2026-12-19"
+        },
+        {
+          "texte": "KALITEXT000052344369",
+          "titre_texte": "Convention collective nationale des établissements de soins vétérinaires du 24 juin 2025",
+          "article": "KALIARTI000052344674",
+          "num": "76",
+          "extension": "2026-12-19"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "apprentissage",
+            "libelle": "Apprentis : barème légal repris par la convention",
+            "article": "art. 75.2",
+            "baremes": [
+              {
+                "public": "18-20 ans",
+                "taux": [
+                  43,
+                  51,
+                  67
+                ],
+                "base": "smic",
+                "cle_legale": "app_18_20"
+              },
+              {
+                "public": "21-25 ans",
+                "taux": [
+                  53,
+                  61,
+                  78
+                ],
+                "base": "smic_ou_minimum",
+                "cle_legale": "app_21_25"
+              },
+              {
+                "public": "26 ans et plus",
+                "taux": [
+                  100,
+                  100,
+                  100
+                ],
+                "base": "smic_ou_minimum",
+                "cle_legale": "app_26"
+              }
+            ]
+          },
+          {
+            "type": "professionnalisation",
+            "libelle": "Contrats de professionnalisation : rémunération selon les barèmes légaux",
+            "article": "art. 76"
+          }
+        ]
+      }
+    },
+    {
+      "id": "indemnites.3256",
+      "theme": "indemnites",
+      "effet": {
+        "debut": "2027-01-01",
+        "condition": "Convention étendue par arrêté du 16 décembre 2026 (JO du 19 décembre 2026), en vigueur le 1er janvier 2027 (art. 90)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-24",
+      "source": [
+        {
+          "texte": "KALITEXT000052344369",
+          "titre_texte": "Convention collective nationale des établissements de soins vétérinaires du 24 juin 2025",
+          "article": "KALIARTI000052344575",
+          "num": "71",
+          "extension": "2026-12-19"
+        },
+        {
+          "texte": "KALITEXT000052344369",
+          "titre_texte": "Convention collective nationale des établissements de soins vétérinaires du 24 juin 2025",
+          "article": "KALIARTI000052344576",
+          "num": "72",
+          "extension": "2026-12-19"
+        },
+        {
+          "texte": "KALITEXT000052344369",
+          "titre_texte": "Convention collective nationale des établissements de soins vétérinaires du 24 juin 2025",
+          "article": "KALIARTI000052344578",
+          "num": "73",
+          "extension": "2026-12-19"
+        }
+      ],
+      "parametres": {
+        "salaire_reference": "max_12_3",
+        "lignes": [
+          {
+            "motifs": [
+              "licenciement",
+              "inaptitude_non_pro",
+              "rupture_conventionnelle"
+            ],
+            "formule": "Art. 71 (barème légal) : 1/4 de mois par année jusqu'à 10 ans, 1/3 au-delà = 2,5 mois pour 10 ans",
+            "anciennete_min_mois": 8,
+            "comparaison_legal": "egal",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0.25,
+                "legal": 0.25
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0.5,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 1.25,
+                "legal": 1.25
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 2.0,
+                "legal": 2.0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 2.5,
+                "legal": 2.5
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 4.1667,
+                "legal": 4.1667
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 5.8333,
+                "legal": 5.8333
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 7.5,
+                "legal": 7.5
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 9.1667,
+                "legal": 9.1667
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 12.5,
+                "legal": 12.5
+              }
+            ],
+            "courbes": [
+              {
+                "segments": "0:0 8:0.16666667:0.02083333 121:2.52777778:0.02777778"
+              }
+            ],
+            "renvoi_legal": true
+          },
+          {
+            "motifs": [
+              "inaptitude_pro"
+            ],
+            "formule": "Art. 71 (barème légal) : 1/4 de mois par année jusqu'à 10 ans, 1/3 au-delà = 2,5 mois pour 10 ans",
+            "anciennete_min_mois": 8,
+            "comparaison_legal": "moins_favorable",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0.25,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0.5,
+                "legal": 1.0
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 1.25,
+                "legal": 2.5
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 2.0,
+                "legal": 4.0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 2.5,
+                "legal": 5.0
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 4.1667,
+                "legal": 8.3333
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 5.8333,
+                "legal": 11.6667
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 7.5,
+                "legal": 15.0
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 9.1667,
+                "legal": 18.3333
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 12.5,
+                "legal": 25.0
+              }
+            ],
+            "courbes": [
+              {
+                "segments": "0:0 8:0.16666667:0.02083333 121:2.52777778:0.02777778"
+              }
+            ],
+            "renvoi_legal": true
+          },
+          {
+            "motifs": [
+              "mise_retraite"
+            ],
+            "formule": "Art. 73 (barème légal) : 1/4 de mois par année jusqu'à 10 ans, 1/3 au-delà = 2,5 mois pour 10 ans",
+            "anciennete_min_mois": 8,
+            "comparaison_legal": "egal",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0.25,
+                "legal": 0.25
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0.5,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 1.25,
+                "legal": 1.25
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 2.0,
+                "legal": 2.0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 2.5,
+                "legal": 2.5
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 4.1667,
+                "legal": 4.1667
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 5.8333,
+                "legal": 5.8333
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 7.5,
+                "legal": 7.5
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 9.1667,
+                "legal": 9.1667
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 12.5,
+                "legal": 12.5
+              }
+            ],
+            "courbes": [
+              {
+                "segments": "0:0 8:0.16666667:0.02083333 121:2.52777778:0.02777778"
+              }
+            ],
+            "renvoi_legal": true
+          },
+          {
+            "motifs": [
+              "depart_retraite"
+            ],
+            "formule": "Art. 72 (barème légal) : 1/2 mois dès 10 ans, 1 mois dès 15 ans, 1,5 mois dès 20 ans, 2 mois dès 30 ans = 0,5 mois pour 10 ans",
+            "anciennete_min_mois": 120,
+            "comparaison_legal": "egal",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 0,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 0,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 0.5,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 1,
+                "legal": 1
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 1.5,
+                "legal": 1.5
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 1.5,
+                "legal": 1.5
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 2,
+                "legal": 2
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 2,
+                "legal": 2
+              }
+            ],
+            "courbes": [
+              {
+                "segments": "0:0 120:0.5 180:1 240:1.5 360:2"
+              }
+            ],
+            "renvoi_legal": true
+          }
+        ]
+      },
+      "notes": [
+        "La convention reprend les barèmes légaux.",
+        "Inaptitude d'origine professionnelle : l'indemnité légale doublée est plus favorable et s'applique."
+      ]
+    },
+    {
+      "id": "taux.prevoyance.2027",
+      "theme": "taux",
+      "effet": {
+        "debut": "2027-01-01",
+        "condition": "Convention étendue par arrêté du 16 décembre 2026 (JO du 19 décembre 2026), en vigueur le 1er janvier 2027 (art. 90)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-24",
+      "source": [
+        {
+          "texte": "KALITEXT000053576713",
+          "titre_texte": "Avenant n° 90 du 15 octobre 2025 relatif au régime de prévoyance",
+          "article": "KALIARTI000053576716",
+          "num": "1er",
+          "extension": "2026-04-02"
+        },
+        {
+          "texte": "KALITEXT000052344369",
+          "titre_texte": "Convention collective nationale des établissements de soins vétérinaires du 24 juin 2025",
+          "article": "KALIARTI000055320989",
+          "num": "89",
+          "extension": "2026-12-19"
+        },
+        {
+          "texte": "KALITEXT000052344369",
+          "titre_texte": "Convention collective nationale des établissements de soins vétérinaires du 24 juin 2025",
+          "article": "KALIARTI000052374030",
+          "num": "13 (annexe 4)",
+          "extension": "2026-12-19"
+        }
+      ],
+      "parametres": {
+        "type": "prevoyance",
+        "lignes": [
+          {
+            "libelle": "Prévoyance (décès, rentes, mensualisation, incapacité, invalidité)",
+            "assiette": "Tranche A",
+            "taux": 2.17,
+            "taux_employeur": 1.65,
+            "taux_salarie": 0.52,
+            "unite": "pourcent"
+          },
+          {
+            "libelle": "Prévoyance (décès, rentes, mensualisation, incapacité, invalidité)",
+            "assiette": "Tranche B",
+            "taux": 3.67,
+            "taux_employeur": 1.97,
+            "taux_salarie": 1.7,
+            "unite": "pourcent"
+          }
+        ]
+      },
+      "notes": [
+        "Dont mensualisation (maintien de salaire) 0,83 % TA et 1,97 % TB, à la charge de l'employeur.",
+        "L'annexe 4 de la convention affiche encore les anciens taux (1,97 % et 3,34 %), mais l'article 89 maintient l'avenant n° 90 du 15 octobre 2025, étendu, qui les a relevés : ce sont ces derniers qui sont retenus."
+      ]
+    },
+    {
+      "id": "taux.sante.2027",
+      "theme": "taux",
+      "effet": {
+        "debut": "2027-01-01",
+        "condition": "Convention étendue par arrêté du 16 décembre 2026 (JO du 19 décembre 2026), en vigueur le 1er janvier 2027 (art. 90)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-24",
+      "source": [
+        {
+          "texte": "KALITEXT000052344369",
+          "titre_texte": "Convention collective nationale des établissements de soins vétérinaires du 24 juin 2025",
+          "article": "KALIARTI000052373555",
+          "num": "11 (annexe 3)",
+          "extension": "2026-12-19"
+        },
+        {
+          "texte": "KALITEXT000052344369",
+          "titre_texte": "Convention collective nationale des établissements de soins vétérinaires du 24 juin 2025",
+          "article": "KALIARTI000055320989",
+          "num": "89",
+          "extension": "2026-12-19"
+        }
+      ],
+      "parametres": {
+        "type": "sante",
+        "organisme": "AG2R (recommandé)",
+        "lignes": [
+          {
+            "libelle": "Frais de santé",
+            "salaries": "Régime général",
+            "assiette": "PMSS",
+            "taux": 1.31,
+            "unite": "pourcent_pmss",
+            "repartition": "50 % employeur, 50 % salarié"
+          },
+          {
+            "libelle": "Frais de santé",
+            "salaries": "Alsace-Moselle",
+            "assiette": "PMSS",
+            "taux": 0.71,
+            "unite": "pourcent_pmss",
+            "repartition": "50 % employeur, 50 % salarié"
+          }
+        ]
+      }
+    },
+    {
+      "id": "taux.formation.2027",
+      "theme": "taux",
+      "effet": {
+        "debut": "2027-01-01",
+        "condition": "Convention étendue par arrêté du 16 décembre 2026 (JO du 19 décembre 2026), en vigueur le 1er janvier 2027 (art. 90)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-24",
+      "source": [
+        {
+          "texte": "KALITEXT000052344369",
+          "titre_texte": "Convention collective nationale des établissements de soins vétérinaires du 24 juin 2025",
+          "article": "KALIARTI000052344708",
+          "num": "88",
+          "extension": "2026-12-19"
+        }
+      ],
+      "parametres": {
+        "type": "formation",
+        "organisme": "OPCO des entreprises de proximité (OPCO EP)",
+        "lignes": [
+          {
+            "libelle": "Contribution conventionnelle, moins de 11 salariés",
+            "assiette": "Masse salariale brute",
+            "taux": 0.45,
+            "taux_employeur": 0.45,
+            "unite": "pourcent"
+          },
+          {
+            "libelle": "Contribution conventionnelle, 11 salariés et plus",
+            "assiette": "Masse salariale brute",
+            "taux": 0.6,
+            "taux_employeur": 0.6,
+            "unite": "pourcent"
+          }
+        ]
+      },
+      "notes": [
+        "En plus de la contribution légale."
+      ]
+    }
+  ],
+  "sans_disposition": {
+    "primes": "Pas de 13e mois ni de prime annuelle conventionnelle."
+  }
+}
