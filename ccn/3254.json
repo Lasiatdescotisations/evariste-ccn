@@ -2485,13 +2485,37 @@
       "effet": {
         "debut": "2026-11-24",
         "debut_estime": true,
-        "condition": "Règle en vigueur à la date de l'outil de calcul d'indemnités V4.10 (novembre 2026) ; date d'effet du texte non relevée."
+        "condition": "Barème en vigueur en novembre 2026 (outil V4.10), relu le 24 décembre 2026 ; date d'effet du texte non relevée."
       },
-      "statut": "brouillon",
+      "statut": "relu",
       "source": [
         {
-          "num": "Indemnités de rupture",
-          "url": "https://code.travail.gouv.fr/outils/indemnite-licenciement"
+          "texte": "KALITEXT000050700202",
+          "article": "KALIARTI000050700391",
+          "num": "60",
+          "titre_texte": "Convention collective nationale de la boucherie, boucherie-charcuterie-traiteur, poissonnerie (détail et gros), écailler, traiteur de la mer du 24 septembre 2024 - Étendue par arrêté du 29 septembre 2025 JORF 4 octobre 2025",
+          "extension": "2025-10-04"
+        },
+        {
+          "texte": "KALITEXT000050700202",
+          "article": "KALIARTI000050700393",
+          "num": "61",
+          "titre_texte": "Convention collective nationale de la boucherie, boucherie-charcuterie-traiteur, poissonnerie (détail et gros), écailler, traiteur de la mer du 24 septembre 2024 - Étendue par arrêté du 29 septembre 2025 JORF 4 octobre 2025",
+          "extension": "2025-10-04"
+        },
+        {
+          "texte": "KALITEXT000050700202",
+          "article": "KALIARTI000050700457",
+          "num": "86",
+          "titre_texte": "Convention collective nationale de la boucherie, boucherie-charcuterie-traiteur, poissonnerie (détail et gros), écailler, traiteur de la mer du 24 septembre 2024 - Étendue par arrêté du 29 septembre 2025 JORF 4 octobre 2025",
+          "extension": "2025-10-04"
+        },
+        {
+          "texte": "KALITEXT000050700202",
+          "article": "KALIARTI000050700493",
+          "num": "107",
+          "titre_texte": "Convention collective nationale de la boucherie, boucherie-charcuterie-traiteur, poissonnerie (détail et gros), écailler, traiteur de la mer du 24 septembre 2024 - Étendue par arrêté du 29 septembre 2025 JORF 4 octobre 2025",
+          "extension": "2025-10-04"
         }
       ],
       "parametres": {
@@ -2909,12 +2933,13 @@
           "Départ volontaire, secteur boucherie (art. 86) : 1 mois après 10 ans, 2 après 15, 2,5 après 20, 3 après 25, 3,5 après 30, 4 après 35, 4,5 après 40 ; ancienneté dans les entreprises du secteur (ici : ancienneté saisie).",
           "Départ volontaire, secteur poissonnerie (art. 107) : 1 mois après 10 ans, 1,5 après 15, 2 après 20, 2,5 après 30. « Après N ans » = N ans révolus (lecture arbitrée par l'auteur).",
           "Salaire de référence : le plus favorable entre 1/12 des 12 derniers mois et 1/3 des 3 derniers (primes annuelles au prorata).",
-          "Inaptitude d'origine professionnelle : l'indemnité conventionnelle est doublée (lecture de l'outil de calcul d'indemnités)."
+          "Inaptitude d'origine professionnelle : la loi double l'indemnité légale (L1226-14) ; l'indemnité de la convention est donnée sans doublement, sauf si le texte le prévoit."
         ]
       },
       "notes": [
-        "Reprise automatique de l'outil de calcul d'indemnités V4.10 (moteur contrôlé contre le simulateur du Code du travail numérique). Barème en mois de salaire de référence, calculé pour un salarié de 45 ans (et 58 ans si l'âge change le montant)."
-      ]
+        "Barème repris de l'outil de calcul d'indemnités V4.10, puis relu article par article. Montants en mois de salaire de référence, pour un salarié de 45 ans (et 58 ans si l'âge change le montant)."
+      ],
+      "verifie_le": "2026-12-24"
     },
     {
       "id": "taux.prevoyance.2025",
@@ -2924,7 +2949,7 @@
         "fin": null,
         "condition": "Art. 89 (boucherie), en vigueur avec la convention fusionnée (1er novembre 2025)"
       },
-      "statut": "brouillon",
+      "statut": "relu",
       "source": [
         {
           "texte": "KALITEXT000050700202",
@@ -2982,7 +3007,8 @@
       },
       "notes": [
         "Avenant n° 11-B du 26 mars 2026 (non étendu) : nouvelle rédaction, mêmes taux."
-      ]
+      ],
+      "verifie_le": "2026-12-24"
     },
     {
       "id": "taux.prevoyance.2025.2",
@@ -2992,7 +3018,7 @@
         "fin": null,
         "condition": "Art. 110 (poissonnerie)"
       },
-      "statut": "brouillon",
+      "statut": "relu",
       "source": [
         {
           "texte": "KALITEXT000050700202",
@@ -3022,7 +3048,8 @@
       },
       "champ": {
         "activite": "Poissonnerie"
-      }
+      },
+      "verifie_le": "2026-12-24"
     },
     {
       "id": "taux.sante.2026",
@@ -3030,10 +3057,9 @@
       "effet": {
         "debut": "2026-11-19",
         "fin": null,
-        "condition": "Avenant n° 7-B du 27 novembre 2025, étendu en novembre 2026 ; Date d'effet non relevée : date de l'arrêté d'extension",
-        "debut_estime": true
+        "condition": "Avenant n° 7-B du 27 novembre 2025, étendu en novembre 2026 ; effet le 19 novembre 2026 (publication de l'arrêté d'extension ; adhérents : dès le 1er janvier 2026)"
       },
-      "statut": "brouillon",
+      "statut": "relu",
       "source": [
         {
           "texte": "KALITEXT000053721860",
@@ -3062,7 +3088,8 @@
       },
       "champ": {
         "activite": "Boucherie"
-      }
+      },
+      "verifie_le": "2026-12-24"
     },
     {
       "id": "taux.sante.2026.2",
@@ -3070,10 +3097,9 @@
       "effet": {
         "debut": "2026-06-05",
         "fin": null,
-        "condition": "Avenant n° 5-P du 15 octobre 2025, étendu en juin 2026 ; Date d'effet non relevée : date de l'arrêté d'extension",
-        "debut_estime": true
+        "condition": "Avenant n° 5-P du 15 octobre 2025, étendu en juin 2026 ; effet le 5 juin 2026 (publication de l'arrêté d'extension ; adhérents : dès le 1er novembre 2025)"
       },
-      "statut": "brouillon",
+      "statut": "relu",
       "source": [
         {
           "texte": "KALITEXT000053320952",
@@ -3118,7 +3144,8 @@
       },
       "champ": {
         "activite": "Poissonnerie"
-      }
+      },
+      "verifie_le": "2026-12-24"
     },
     {
       "id": "taux.formation.2025",
@@ -3128,7 +3155,7 @@
         "fin": null,
         "condition": "Art. 66.1 (boucherie)"
       },
-      "statut": "brouillon",
+      "statut": "relu",
       "source": [
         {
           "texte": "KALITEXT000050700202",
@@ -3154,12 +3181,21 @@
             "taux": 0.7,
             "unite": "pourcent",
             "assiette": "Masse salariale brute"
+          },
+          {
+            "libelle": "Contribution « Promo jeunes »",
+            "salaries": "Toutes les entreprises de boucherie",
+            "assiette": "Masse salariale brute",
+            "taux": 0.3,
+            "unite": "pourcent",
+            "condition": "Minimum 65 € HT"
           }
         ]
       },
       "champ": {
         "activite": "Boucherie"
-      }
+      },
+      "verifie_le": "2026-12-24"
     },
     {
       "id": "taux.paritarisme.2025",
@@ -3169,7 +3205,7 @@
         "fin": null,
         "condition": "Art. 8 (dispositions communes)"
       },
-      "statut": "brouillon",
+      "statut": "relu",
       "source": [
         {
           "texte": "KALITEXT000050700202",
@@ -3190,7 +3226,8 @@
             "unite": "pourcent"
           }
         ]
-      }
+      },
+      "verifie_le": "2026-12-24"
     },
     {
       "id": "contrats.controle",

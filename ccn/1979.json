@@ -1384,15 +1384,29 @@
       "effet": {
         "debut": "2026-11-24",
         "debut_estime": true,
-        "condition": "Règle en vigueur à la date de l'outil de calcul d'indemnités V4.10 (novembre 2026) ; date d'effet du texte non relevée."
+        "condition": "Barème en vigueur en novembre 2026 (outil V4.10), relu le 24 décembre 2026 ; date d'effet du texte non relevée."
       },
-      "statut": "brouillon",
+      "statut": "relu",
       "source": [
         {
           "texte": "KALITEXT000005670044",
           "article": "KALIARTI000005826298",
           "num": "32",
           "titre_texte": "Texte de base : Convention collective nationale des hôtels, cafés restaurants (HCR) du 30 avril 1997"
+        },
+        {
+          "texte": "KALITEXT000005670044",
+          "article": "KALIARTI000005826299",
+          "num": "33",
+          "titre_texte": "Convention collective nationale des hôtels, cafés restaurants (HCR) du 30 avril 1997",
+          "extension": "1997-12-06"
+        },
+        {
+          "texte": "KALITEXT000005670064",
+          "article": "KALIARTI000005826356",
+          "num": "14",
+          "titre_texte": "Avenant n° 1 du 13 juillet 2004 relatif à la durée et à l'aménagement du temps de travail, aux congés payés, au travail de nuit et à la prévoyance",
+          "extension": null
         }
       ],
       "parametres": {
@@ -1660,20 +1674,88 @@
               {
                 "segments": "0:0 120:0.5 180:1 240:1.5 360:2"
               }
+            ],
+            "salaries": "Non-cadres"
+          },
+          {
+            "motifs": [
+              "depart_retraite"
+            ],
+            "salaries": "Cadres",
+            "formule": "Avenant n° 1 du 13 juillet 2004, art. 14 : 1 mois après 5 ans, 2 après 10, 2,5 après 15, 3 après 20, 3,5 après 25, 4,5 après 30",
+            "anciennete_min_mois": 60,
+            "comparaison_legal": "plus_favorable",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 1,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 1,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 2,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 2.5,
+                "legal": 1
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 3,
+                "legal": 1.5
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 3.5,
+                "legal": 1.5
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 4.5,
+                "legal": 2
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 4.5,
+                "legal": 2
+              }
+            ],
+            "courbes": [
+              {
+                "segments": "0:0 60:1 120:2 180:2.5 240:3 300:3.5 360:4.5"
+              }
             ]
           }
         ],
         "notes": [
           "Licenciement (art. 32, relu sur Légifrance) : 2 ans d'ancienneté ininterrompue ; 1/10 de mois par année, plus 1/15 de mois par année au-delà de 10 ans (si le salarié relève de la mensualisation). Toujours inférieur au légal, qui s'applique.",
-          "Départ volontaire (art. 33.1) : 0,5 mois pour 10 ans, 1 pour 15, 1,5 pour 20, 2 pour 30 ans : identique au barème légal. Mise à la retraite (art. 33.2) : indemnité légale de licenciement.",
-          "Non lu : article 14 de l'avenant n° 1 du 13 juillet 2004, qui complète l'article 33.",
+          "Départ volontaire des non-cadres (art. 33.1) : 0,5 mois pour 10 ans, 1 pour 15, 1,5 pour 20, 2 pour 30 ans : identique au barème légal. Mise à la retraite (art. 33.2) : indemnité légale de licenciement.",
+          "Départ volontaire des cadres (avenant n° 1 du 13 juillet 2004, art. 14, étendu) : de 1 mois après 5 ans à 4,5 mois après 30 ans, plus favorable que la loi.",
           "Salaire de référence : le plus favorable entre 1/12 des 12 derniers mois et 1/3 des 3 derniers (primes annuelles au prorata).",
-          "Inaptitude d'origine professionnelle : l'indemnité conventionnelle est doublée (lecture de l'outil de calcul d'indemnités)."
+          "Inaptitude d'origine professionnelle : la loi double l'indemnité légale (L1226-14) ; l'indemnité de la convention est donnée sans doublement, sauf si le texte le prévoit."
         ]
       },
       "notes": [
-        "Reprise automatique de l'outil de calcul d'indemnités V4.10 (moteur contrôlé contre le simulateur du Code du travail numérique). Barème en mois de salaire de référence, calculé pour un salarié de 45 ans (et 58 ans si l'âge change le montant)."
-      ]
+        "Barème repris de l'outil de calcul d'indemnités V4.10, puis relu article par article. Montants en mois de salaire de référence, pour un salarié de 45 ans (et 58 ans si l'âge change le montant)."
+      ],
+      "verifie_le": "2026-12-24"
     },
     {
       "id": "taux.prevoyance.2021",
@@ -1683,7 +1765,7 @@
         "fin": null,
         "condition": "1er juillet 2021 (avenant n° 2 du 10 mai 2021 à l'avenant n° 1 du 13 juillet 2004, étendu le 17 décembre 2021)"
       },
-      "statut": "brouillon",
+      "statut": "relu",
       "source": [
         {
           "texte": "KALITEXT000044201741",
@@ -1709,7 +1791,8 @@
         "notes": [
           "Cadres : la part employeur s'impute sur la cotisation de 1,50 % de la tranche 1 à la charge exclusive de l'employeur (ANI du 17 novembre 2017)."
         ]
-      }
+      },
+      "verifie_le": "2026-12-24"
     },
     {
       "id": "taux.sante.2022",
@@ -1719,7 +1802,7 @@
         "fin": null,
         "condition": "1er juillet 2022 (accord du 28 juin 2022, non étendu)"
       },
-      "statut": "brouillon",
+      "statut": "relu",
       "source": [
         {
           "texte": "KALITEXT000046366445",
@@ -1769,17 +1852,18 @@
       },
       "notes": [
         "Accord non étendu : s'impose aux entreprises adhérentes des organisations signataires."
-      ]
+      ],
+      "verifie_le": "2026-12-24"
     },
     {
       "id": "taux.formation.2024",
       "theme": "taux",
       "effet": {
-        "debut": "2024-06-19",
+        "debut": "2026-01-01",
         "fin": null,
-        "condition": "Prise d'effet à l'extension de l'accord du 19 juin 2024 (art. 4), date d'extension non relevée"
+        "condition": "Accord du 19 juin 2024, étendu (JO du 14 juin 2025) ; effet le 1er janvier de l'année suivant la publication de l'arrêté (art. 4)"
       },
-      "statut": "brouillon",
+      "statut": "relu",
       "source": [
         {
           "texte": "KALITEXT000050394754",
@@ -1793,17 +1877,32 @@
         "type": "formation",
         "lignes": [
           {
-            "libelle": "Contribution conventionnelle formation professionnelle (taux cible)",
+            "libelle": "Contribution conventionnelle formation professionnelle",
+            "assiette": "Revenus d'activité des salariés",
+            "taux": 0.2,
+            "unite": "pourcent",
+            "condition": "Année 2026"
+          },
+          {
+            "libelle": "Contribution conventionnelle formation professionnelle",
+            "assiette": "Revenus d'activité des salariés",
+            "taux": 0.35,
+            "unite": "pourcent",
+            "condition": "Année 2027"
+          },
+          {
+            "libelle": "Contribution conventionnelle formation professionnelle",
             "assiette": "Revenus d'activité des salariés",
             "taux": 0.5,
             "unite": "pourcent",
-            "condition": "Montée progressive : 0,2 % la 1re année, 0,35 % la 2e, 0,5 % à partir de la 3e"
+            "condition": "À partir de 2028"
           }
         ]
       },
       "notes": [
-        "Année d'application à vérifier : le taux de l'année en cours dépend de la date d'extension."
-      ]
+        "Montée en charge sur trois années civiles (art. 2.1). En cas de collecte par l'OPCO, elle est calculée sur la masse salariale de l'année précédente."
+      ],
+      "verifie_le": "2026-12-24"
     },
     {
       "id": "taux.paritarisme.2025",
@@ -1813,7 +1912,7 @@
         "fin": null,
         "condition": "Accord du 22 janvier 2019 relatif à la CPPNI, version étendue le 30 juin 2025"
       },
-      "statut": "brouillon",
+      "statut": "relu",
       "source": [
         {
           "texte": "KALITEXT000038688196",
@@ -1831,10 +1930,12 @@
             "assiette": "Ensemble des rémunérations brutes",
             "taux": 0.05,
             "taux_employeur": 0.05,
-            "unite": "pourcent"
+            "unite": "pourcent",
+            "condition": "Minimum 50 € par an"
           }
         ]
-      }
+      },
+      "verifie_le": "2026-12-24"
     },
     {
       "id": "contrats.apprentis.2025",

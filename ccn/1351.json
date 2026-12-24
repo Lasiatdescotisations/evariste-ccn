@@ -1502,21 +1502,30 @@
       "effet": {
         "debut": "2026-11-24",
         "debut_estime": true,
-        "condition": "Règle en vigueur à la date de l'outil de calcul d'indemnités V4.10 (novembre 2026) ; date d'effet du texte non relevée."
+        "condition": "Barème en vigueur en novembre 2026 (outil V4.10), relu le 24 décembre 2026 ; date d'effet du texte non relevée."
       },
-      "statut": "brouillon",
+      "statut": "relu",
       "source": [
         {
-          "texte": "KALITEXT000005680914",
-          "article": "KALIARTI000029901337",
-          "num": "14",
-          "titre_texte": "Texte de base : Convention collective nationale des entreprises de prévention et de sécurité du 15 février 1985.  Etendue par arrêté du 25 juillet 1985 (JO du 30 juillet 1985)"
+          "texte": "KALITEXT000005680928",
+          "article": "KALIARTI000005853822",
+          "num": "10",
+          "titre_texte": "Annexe IV : Agents d'exploitation, employés administratifs et techniciens",
+          "extension": null
         },
         {
-          "texte": "KALITEXT000005680936",
-          "article": "KALIARTI000047104169",
-          "num": "2",
-          "titre_texte": "Annexe VII : Prévoyance "
+          "texte": "KALITEXT000005680930",
+          "article": "KALIARTI000005853833",
+          "num": "9",
+          "titre_texte": "Annexe V : Agents de maîtrise",
+          "extension": null
+        },
+        {
+          "texte": "KALITEXT000005680932",
+          "article": "KALIARTI000005853845",
+          "num": "10",
+          "titre_texte": "Annexe VI : Cadres",
+          "extension": null
         }
       ],
       "parametres": {
@@ -2330,23 +2339,23 @@
         "notes": [
           "Licenciement : le texte de base (art. 1 à 14, sommaire relu sur Légifrance) et les annexes ne prévoient pas d'indemnité propre : minimum légal.",
           "Départ en retraite (annexes IV, V et VI, relues dans KALI, étendues sous réserve de R1234-2) : barème par ancienneté et catégorie ; appliqué aussi à la mise à la retraite, sans cumul avec une indemnité de même nature.",
-          "Inaptitude d'origine professionnelle : l'indemnité conventionnelle est doublée (lecture de l'outil de calcul d'indemnités)."
+          "Inaptitude d'origine professionnelle : la loi double l'indemnité légale (L1226-14) ; l'indemnité de la convention est donnée sans doublement, sauf si le texte le prévoit."
         ]
       },
       "notes": [
-        "Reprise automatique de l'outil de calcul d'indemnités V4.10 (moteur contrôlé contre le simulateur du Code du travail numérique). Barème en mois de salaire de référence, calculé pour un salarié de 45 ans (et 58 ans si l'âge change le montant)."
-      ]
+        "Barème repris de l'outil de calcul d'indemnités V4.10, puis relu article par article. Montants en mois de salaire de référence, pour un salarié de 45 ans (et 58 ans si l'âge change le montant)."
+      ],
+      "verifie_le": "2026-12-24"
     },
     {
       "id": "taux.prevoyance.2023",
       "theme": "taux",
       "effet": {
-        "debut": "2023-01-01",
+        "debut": "2012-07-01",
         "fin": null,
-        "condition": "Annexe VII (prévoyance), version en vigueur ; date d'effet non relevée",
-        "debut_estime": true
+        "condition": "Annexe VII (prévoyance), version en vigueur ; effet le 1er juillet 2012 (version de l'article en vigueur sur Légifrance)"
       },
-      "statut": "brouillon",
+      "statut": "relu",
       "source": [
         {
           "texte": "KALITEXT000005680936",
@@ -2388,18 +2397,18 @@
             "unite": "pourcent"
           }
         ]
-      }
+      },
+      "verifie_le": "2026-12-24"
     },
     {
       "id": "taux.formation.2024",
       "theme": "taux",
       "effet": {
-        "debut": "2024-05-17",
+        "debut": "2024-07-01",
         "fin": null,
-        "condition": "Avenant n° 4 du 6 décembre 2023, étendu en mai 2024 ; Date d'effet non relevée : date de l'arrêté d'extension",
-        "debut_estime": true
+        "condition": "Avenant n° 4 du 6 décembre 2023, étendu en mai 2024 ; effet le 1er juillet 2024 (art. 5 : premier jour du mois suivant la publication de l'arrêté d'extension)"
       },
-      "statut": "brouillon",
+      "statut": "relu",
       "source": [
         {
           "texte": "KALITEXT000049271124",
@@ -2421,7 +2430,8 @@
             "condition": "Quel que soit l'effectif"
           }
         ]
-      }
+      },
+      "verifie_le": "2026-12-24"
     },
     {
       "id": "primes.controle",

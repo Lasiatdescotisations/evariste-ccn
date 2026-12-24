@@ -1198,39 +1198,22 @@
       "effet": {
         "debut": "2026-11-24",
         "debut_estime": true,
-        "condition": "Règle en vigueur à la date de l'outil de calcul d'indemnités V4.10 (novembre 2026) ; date d'effet du texte non relevée."
+        "condition": "Barème en vigueur en novembre 2026 (outil V4.10), relu le 24 décembre 2026 ; date d'effet du texte non relevée."
       },
-      "statut": "brouillon",
+      "statut": "relu",
       "source": [
-        {
-          "texte": "KALITEXT000005679885",
-          "article": "KALIARTI000047651985",
-          "num": "23 de l’Annexe IV. Enquêteurs. Accord du 16 décembre 1991",
-          "titre_texte": "Annexe IV. Enquêteurs. Accord du 16 décembre 1991"
-        },
-        {
-          "texte": "KALITEXT000005679885",
-          "article": "KALIARTI000005851322",
-          "num": "24 de l’Annexe IV. Enquêteurs. Accord du 16 décembre 1991",
-          "titre_texte": "Annexe IV. Enquêteurs. Accord du 16 décembre 1991"
-        },
-        {
-          "texte": "KALITEXT000044253019",
-          "article": "KALIARTI000047513827",
-          "num": "3.5",
-          "titre_texte": "Texte de base : Convention collective nationale des bureaux d'études techniques, des cabinets d'ingénieurs-conseils et des sociétés de conseils du 15 décembre 1987 mise à jour par avenant n° 46 du 16 juillet 2021 "
-        },
-        {
-          "texte": "KALITEXT000044253019",
-          "article": "KALIARTI000047513898",
-          "num": "11.6",
-          "titre_texte": "Texte de base : Convention collective nationale des bureaux d'études techniques, des cabinets d'ingénieurs-conseils et des sociétés de conseils du 15 décembre 1987 mise à jour par avenant n° 46 du 16 juillet 2021 "
-        },
         {
           "texte": "KALITEXT000044253019",
           "article": "KALIARTI000047513839",
           "num": "4.5 Avenant n°46",
           "titre_texte": "Texte de base : Convention collective nationale des bureaux d'études techniques, des cabinets d'ingénieurs-conseils et des sociétés de conseils du 15 décembre 1987 mise à jour par avenant n° 46 du 16 juillet 2021 "
+        },
+        {
+          "texte": "KALITEXT000044253019",
+          "article": "KALIARTI000047513843",
+          "num": "4.8",
+          "titre_texte": "Convention collective nationale des bureaux d'études techniques, des cabinets d'ingénieurs-conseils et des sociétés de conseils du 15 décembre 1987 mise à jour par avenant n° 46 du 16 juillet 2021",
+          "extension": "2023-04-28"
         }
       ],
       "parametres": {
@@ -1376,7 +1359,7 @@
             ],
             "salaries": "ETAM",
             "formule": "Syntec art. 4.5 ETAM : 10 an(s) × 1/4 + 0 an(s) × 1/3 = 2,5 mois de salaire (prorata des mois complets). Au-delà de 10 ans, lecture du simulateur du Code du travail numérique (1/3 sur les seules années au-delà de 10 ans), le texte pouvant se lire autrement. | Mise à la retraite : indemnité de l'art. 4.8, au moins égale à l'indemnité conventionnelle de licenciement (le plus élevé des deux retenu).",
-            "anciennete_min_mois": 6,
+            "anciennete_min_mois": 1,
             "comparaison_legal": "egal",
             "bareme": [
               {
@@ -1642,7 +1625,7 @@
             ],
             "salaries": "Ingénieurs et cadres",
             "formule": "Syntec art. 4.5 ingénieurs et cadres : ancienneté de 2 ans ou plus → 1/3 de mois par année de présence sur toute l'ancienneté : 10 an(s) × 1/3 = 3,3333 mois de salaire (prorata des mois complets) | Mise à la retraite : indemnité de l'art. 4.8, au moins égale à l'indemnité conventionnelle de licenciement (le plus élevé des deux retenu).",
-            "anciennete_min_mois": 6,
+            "anciennete_min_mois": 1,
             "comparaison_legal": "plus_favorable",
             "bareme": [
               {
@@ -1775,8 +1758,10 @@
         ]
       },
       "notes": [
-        "Reprise automatique de l'outil de calcul d'indemnités V4.10 (moteur contrôlé contre le simulateur du Code du travail numérique). Barème en mois de salaire de référence, calculé pour un salarié de 45 ans (et 58 ans si l'âge change le montant)."
-      ]
+        "Barème repris de l'outil de calcul d'indemnités V4.10, puis relu article par article. Montants en mois de salaire de référence, pour un salarié de 45 ans (et 58 ans si l'âge change le montant).",
+        "Enquêteurs (annexe IV) : barème propre, non repris ici."
+      ],
+      "verifie_le": "2026-12-24"
     },
     {
       "id": "taux.prevoyance.2026",
@@ -1786,7 +1771,7 @@
         "fin": null,
         "condition": "1er juillet 2026 (avenant n° 8, étendu par arrêté du 21 mai 2026)"
       },
-      "statut": "brouillon",
+      "statut": "relu",
       "source": [
         {
           "texte": "KALITEXT000054091937",
@@ -1816,24 +1801,80 @@
           "Répartition propre à chaque entreprise, la part salariale ne pouvant dépasser 50 % du total (annexe I, 3).",
           "Cadres : la cotisation de 1,50 % de la tranche 1 à la charge exclusive de l'employeur (ANI du 17 novembre 2017) reste due ; la part employeur du régime de branche s'y impute."
         ]
-      }
+      },
+      "verifie_le": "2026-12-24"
     },
     {
-      "id": "taux.sante.2024",
+      "id": "taux.sante.2026",
       "theme": "taux",
       "effet": {
-        "debut": "2024-07-01",
-        "fin": null,
-        "condition": "1er juillet 2024 (avenant n° 6 du 14 décembre 2023)"
+        "debut": "2026-01-01",
+        "fin": "2026-12-31",
+        "condition": "Avenant n° 9 du 22 octobre 2025, étendu (JO du 3 janvier 2026) ; effet le 1er janvier 2026 (art. 4)"
       },
-      "statut": "brouillon",
+      "statut": "relu",
       "source": [
         {
-          "texte": "KALITEXT000049300374",
-          "article": "KALIARTI000049300385",
-          "num": "Article",
-          "titre_texte": "Avenant n° 6 du 14 décembre 2023 à l'accord du 7 octobre 2015 relatif à la complémentaire santé portant revalorisation des cotisations",
-          "extension": "2024-05-29"
+          "texte": "KALITEXT000053497361",
+          "article": "KALIARTI000053497368",
+          "num": "3",
+          "titre_texte": "Avenant n° 9 du 22 octobre 2025 à l'accord du 7 octobre 2015 relatif à la complémentaire santé",
+          "extension": null
+        }
+      ],
+      "parametres": {
+        "type": "sante",
+        "lignes": [
+          {
+            "libelle": "Base + option 1 obligatoire (salarié + enfants)",
+            "salaries": "Régime général",
+            "montant": 80.5,
+            "unite": "euros_mois"
+          },
+          {
+            "libelle": "Base + option 1 obligatoire (isolé)",
+            "salaries": "Régime général",
+            "montant": 56.5,
+            "unite": "euros_mois"
+          }
+        ]
+      },
+      "notes": [
+        "Seuls les montants cités dans le texte sont repris. Le tableau complet de l'annexe III (base, options 2 et 3, Alsace-Moselle) est publié au Bulletin officiel n° 2025-49, pages 34 et 35",
+        "Employeur : au moins 50 % de la cotisation de la couverture minimale obligatoire."
+      ],
+      "verifie_le": "2026-12-24"
+    },
+    {
+      "id": "taux.sante.2027",
+      "theme": "taux",
+      "effet": {
+        "debut": "2027-01-01",
+        "fin": null,
+        "condition": "Accord du 27 mai 2026, étendu par arrêté du 11 décembre 2026 (JO du 20 décembre 2026) ; effet le premier jour du mois suivant (art. 10)"
+      },
+      "statut": "relu",
+      "source": [
+        {
+          "texte": "KALITEXT000054887570",
+          "article": "KALIARTI000054887629",
+          "num": "1er",
+          "titre_texte": "Accord du 27 mai 2026 relatif à la complémentaire santé",
+          "extension": "2026-12-20"
+        },
+        {
+          "texte": "KALITEXT000054887570",
+          "article": "KALIARTI000054887630",
+          "num": "2",
+          "titre_texte": "Accord du 27 mai 2026 relatif à la complémentaire santé",
+          "extension": "2026-12-20"
+        },
+        {
+          "texte": "KALITEXT000054887570",
+          "article": "KALIARTI000054887594",
+          "num": "4.1",
+          "titre_texte": "Accord du 27 mai 2026 relatif à la complémentaire santé",
+          "extension": "2026-12-20"
         }
       ],
       "parametres": {
@@ -1842,68 +1883,155 @@
           {
             "libelle": "Base obligatoire (salarié + enfants)",
             "salaries": "Régime général",
-            "montant": 55.0,
+            "montant": 64,
             "unite": "euros_mois"
           },
           {
-            "libelle": "Base : conjoint (facultatif)",
+            "libelle": "Base obligatoire (isolé)",
             "salaries": "Régime général",
-            "montant": 48.0,
+            "montant": 46.5,
             "unite": "euros_mois"
           },
           {
-            "libelle": "Base + option 1 obligatoire",
+            "libelle": "Base obligatoire (famille)",
             "salaries": "Régime général",
-            "montant": 66.0,
+            "montant": 122.5,
             "unite": "euros_mois"
           },
           {
-            "libelle": "Base + option 2 obligatoire",
+            "libelle": "Base + option 1 obligatoire (salarié + enfants)",
             "salaries": "Régime général",
-            "montant": 80.0,
+            "montant": 80.5,
             "unite": "euros_mois"
           },
           {
-            "libelle": "Base + option 3 obligatoire",
+            "libelle": "Base + option 1 obligatoire (isolé)",
             "salaries": "Régime général",
-            "montant": 109.0,
+            "montant": 56.5,
+            "unite": "euros_mois"
+          },
+          {
+            "libelle": "Base + option 1 obligatoire (famille)",
+            "salaries": "Régime général",
+            "montant": 151,
+            "unite": "euros_mois"
+          },
+          {
+            "libelle": "Base + option 2 obligatoire (salarié + enfants)",
+            "salaries": "Régime général",
+            "montant": 98,
+            "unite": "euros_mois"
+          },
+          {
+            "libelle": "Base + option 2 obligatoire (isolé)",
+            "salaries": "Régime général",
+            "montant": 68,
+            "unite": "euros_mois"
+          },
+          {
+            "libelle": "Base + option 2 obligatoire (famille)",
+            "salaries": "Régime général",
+            "montant": 184,
+            "unite": "euros_mois"
+          },
+          {
+            "libelle": "Base + option 3 obligatoire (salarié + enfants)",
+            "salaries": "Régime général",
+            "montant": 132.5,
+            "unite": "euros_mois"
+          },
+          {
+            "libelle": "Base + option 3 obligatoire (isolé)",
+            "salaries": "Régime général",
+            "montant": 92,
+            "unite": "euros_mois"
+          },
+          {
+            "libelle": "Base + option 3 obligatoire (famille)",
+            "salaries": "Régime général",
+            "montant": 248.5,
             "unite": "euros_mois"
           },
           {
             "libelle": "Base obligatoire (salarié + enfants)",
             "salaries": "Alsace-Moselle",
-            "montant": 36.5,
+            "montant": 42.5,
             "unite": "euros_mois"
           },
           {
-            "libelle": "Base : conjoint (facultatif)",
+            "libelle": "Base obligatoire (isolé)",
             "salaries": "Alsace-Moselle",
-            "montant": 32.0,
+            "montant": 31,
             "unite": "euros_mois"
           },
           {
-            "libelle": "Base + option 1 obligatoire",
+            "libelle": "Base obligatoire (famille)",
             "salaries": "Alsace-Moselle",
-            "montant": 47.5,
+            "montant": 82,
             "unite": "euros_mois"
           },
           {
-            "libelle": "Base + option 2 obligatoire",
+            "libelle": "Base + option 1 obligatoire (salarié + enfants)",
             "salaries": "Alsace-Moselle",
-            "montant": 61.5,
+            "montant": 58,
             "unite": "euros_mois"
           },
           {
-            "libelle": "Base + option 3 obligatoire",
+            "libelle": "Base + option 1 obligatoire (isolé)",
             "salaries": "Alsace-Moselle",
-            "montant": 90.5,
+            "montant": 40.5,
+            "unite": "euros_mois"
+          },
+          {
+            "libelle": "Base + option 1 obligatoire (famille)",
+            "salaries": "Alsace-Moselle",
+            "montant": 109,
+            "unite": "euros_mois"
+          },
+          {
+            "libelle": "Base + option 2 obligatoire (salarié + enfants)",
+            "salaries": "Alsace-Moselle",
+            "montant": 75.5,
+            "unite": "euros_mois"
+          },
+          {
+            "libelle": "Base + option 2 obligatoire (isolé)",
+            "salaries": "Alsace-Moselle",
+            "montant": 53,
+            "unite": "euros_mois"
+          },
+          {
+            "libelle": "Base + option 2 obligatoire (famille)",
+            "salaries": "Alsace-Moselle",
+            "montant": 142,
+            "unite": "euros_mois"
+          },
+          {
+            "libelle": "Base + option 3 obligatoire (salarié + enfants)",
+            "salaries": "Alsace-Moselle",
+            "montant": 110,
+            "unite": "euros_mois"
+          },
+          {
+            "libelle": "Base + option 3 obligatoire (isolé)",
+            "salaries": "Alsace-Moselle",
+            "montant": 76.5,
+            "unite": "euros_mois"
+          },
+          {
+            "libelle": "Base + option 3 obligatoire (famille)",
+            "salaries": "Alsace-Moselle",
+            "montant": 206.5,
             "unite": "euros_mois"
           }
         ]
       },
       "notes": [
-        "Montants mensuels lus dans le bulletin officiel 2024-06 (tableau absent de KALI). Options facultatives au-dessus de la base : option 1 13,00 €, option 2 29,50 €, option 3 58,00 € (salarié + enfants, régime général)."
-      ]
+        "Deux structures au choix de l'entreprise : « salarié + enfants » (conjoint facultatif) ou « isolé / famille ».",
+        "Conjoint facultatif : base 56,00 €, base + option 1 70,00 €, option 2 87,00 €, option 3 118,00 € (régime général) ; 37,50 €, 51,50 €, 68,50 € et 99,50 € (Alsace-Moselle).",
+        "Employeur : au moins 50 % de la cotisation de la couverture minimale obligatoire (art. 4.1). Montants des organismes recommandés."
+      ],
+      "verifie_le": "2026-12-24"
     },
     {
       "id": "taux.formation.2023",
@@ -1913,7 +2041,7 @@
         "fin": null,
         "condition": "Collecte à partir de la masse salariale 2023 (avenant n° 3 du 27 octobre 2022, étendu le 31 mars 2023)"
       },
-      "statut": "brouillon",
+      "statut": "relu",
       "source": [
         {
           "texte": "KALITEXT000047007009",
@@ -1944,7 +2072,8 @@
             "condition": "Versement minimum de 25 € par entreprise"
           }
         ]
-      }
+      },
+      "verifie_le": "2026-12-24"
     },
     {
       "id": "taux.paritarisme.2021",
@@ -1954,7 +2083,7 @@
         "fin": null,
         "condition": "Accord du 25 octobre 2007 modifié le 28 avril 2021 (étendu le 4 février 2022)"
       },
-      "statut": "brouillon",
+      "statut": "relu",
       "source": [
         {
           "texte": "KALITEXT000019385034",
@@ -1976,7 +2105,8 @@
             "taux_employeur": 0.2
           }
         ]
-      }
+      },
+      "verifie_le": "2026-12-24"
     }
   ],
   "sans_disposition": {

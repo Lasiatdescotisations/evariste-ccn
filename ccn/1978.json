@@ -1465,13 +1465,23 @@
       "effet": {
         "debut": "2026-11-24",
         "debut_estime": true,
-        "condition": "Règle en vigueur à la date de l'outil de calcul d'indemnités V4.10 (novembre 2026) ; date d'effet du texte non relevée."
+        "condition": "Barème en vigueur en novembre 2026 (outil V4.10), relu le 24 décembre 2026 ; date d'effet du texte non relevée."
       },
-      "statut": "brouillon",
+      "statut": "relu",
       "source": [
         {
-          "num": "Indemnités de rupture",
-          "url": "https://code.travail.gouv.fr/outils/indemnite-licenciement"
+          "texte": "KALITEXT000043234383",
+          "article": "KALIARTI000043234457",
+          "num": "6.6",
+          "titre_texte": "Convention collective nationale des fleuristes, de la vente et des services des animaux familiers du 21 janvier 1997, étendue par arrêté du 7 octobre 1997 JORF 21 octobre 1997- Actualisée par accord du 29 septembre 2020, étendue par arrêté du 17 décembre 2021 JORF 23 décembre 2021",
+          "extension": "2021-12-23"
+        },
+        {
+          "texte": "KALITEXT000043234383",
+          "article": "KALIARTI000043234458",
+          "num": "6.7",
+          "titre_texte": "Convention collective nationale des fleuristes, de la vente et des services des animaux familiers du 21 janvier 1997, étendue par arrêté du 7 octobre 1997 JORF 21 octobre 1997- Actualisée par accord du 29 septembre 2020, étendue par arrêté du 17 décembre 2021 JORF 23 décembre 2021",
+          "extension": "2021-12-23"
         }
       ],
       "parametres": {
@@ -2046,12 +2056,13 @@
           "Cadres de 50 ans révolus avec 10 ans d'ancienneté comme cadre : majoration de 10 % entre 50 et 55 ans, de 15 % à partir de 55 ans (le texte écrit « 5 ans révolus », lu comme 55 ans ; lecture au choix de l'utilisateur dans « Lectures du texte retenues ») ; l'ancienneté saisie est assimilée à l'ancienneté de cadre.",
           "Départ (art. 6.7) : non-cadres 1 mois de 10 à 14 ans, 1,5 de 15 à 19, 2 de 20 à 29, 2,5 après 30 ; cadres 1 / 2 / 2,5 / 3 mois. Mise à la retraite : indemnité légale de licenciement ou indemnité de départ si plus favorable.",
           "Salaire de référence : le plus favorable entre 1/12 des 12 derniers mois et 1/3 des 3 derniers (primes annuelles au prorata).",
-          "Inaptitude d'origine professionnelle : l'indemnité conventionnelle est doublée (lecture de l'outil de calcul d'indemnités)."
+          "Inaptitude d'origine professionnelle : la loi double l'indemnité légale (L1226-14) ; l'indemnité de la convention est donnée sans doublement, sauf si le texte le prévoit."
         ]
       },
       "notes": [
-        "Reprise automatique de l'outil de calcul d'indemnités V4.10 (moteur contrôlé contre le simulateur du Code du travail numérique). Barème en mois de salaire de référence, calculé pour un salarié de 45 ans (et 58 ans si l'âge change le montant)."
-      ]
+        "Barème repris de l'outil de calcul d'indemnités V4.10, puis relu article par article. Montants en mois de salaire de référence, pour un salarié de 45 ans (et 58 ans si l'âge change le montant)."
+      ],
+      "verifie_le": "2026-12-24"
     },
     {
       "id": "taux.prevoyance.2022",
@@ -2061,7 +2072,7 @@
         "fin": null,
         "condition": "1er juillet 2022 (avenant n° 2 du 13 juin 2022)"
       },
-      "statut": "brouillon",
+      "statut": "relu",
       "source": [
         {
           "texte": "KALITEXT000046314147",
@@ -2112,20 +2123,21 @@
           }
         ],
         "notes": [
-          "Parts employeur minimales et parts salariales maximales. Avenant n° 4 du 23 février 2026 non relu pour les taux."
+          "Parts employeur minimales et parts salariales maximales. L'avenant n° 4 du 23 février 2026 (étendu) ne change pas les taux.",
+          "L'avenant n° 5 du 9 juin 2026 modifie les taux ; il n'est pas étendu."
         ]
-      }
+      },
+      "verifie_le": "2026-12-24"
     },
     {
       "id": "taux.sante.2026",
       "theme": "taux",
       "effet": {
-        "debut": "2026-12-04",
+        "debut": "2027-01-01",
         "fin": null,
-        "condition": "Avenant n° 2 du 24 octobre 2025, version étendue publiée le 4 décembre 2026 ; Date d'effet non relevée : date de l'arrêté d'extension",
-        "debut_estime": true
+        "condition": "Avenant n° 2 du 24 octobre 2025, version étendue publiée le 4 décembre 2026 ; effet le 1er janvier 2027 (art. 5 : premier jour du mois suivant la publication de l'arrêté d'extension (JO du 4 décembre 2026) ; adhérents : dès le 1er janvier 2026)"
       },
-      "statut": "brouillon",
+      "statut": "relu",
       "source": [
         {
           "texte": "KALITEXT000053497395",
@@ -2167,7 +2179,8 @@
             "unite": "pourcent_pmss"
           }
         ]
-      }
+      },
+      "verifie_le": "2026-12-24"
     },
     {
       "id": "taux.formation.2026",
@@ -2175,10 +2188,9 @@
       "effet": {
         "debut": "2026-04-04",
         "fin": null,
-        "condition": "Avenant n° 4 du 21 mars 2025, étendu en avril 2026 ; Date d'effet non relevée : date de l'arrêté d'extension",
-        "debut_estime": true
+        "condition": "Avenant n° 4 du 21 mars 2025, étendu en avril 2026 ; effet le 4 avril 2026 (publication de l'arrêté d'extension ; adhérents : dès le 21 mars 2025)"
       },
-      "statut": "brouillon",
+      "statut": "relu",
       "source": [
         {
           "texte": "KALITEXT000051843347",
@@ -2221,18 +2233,18 @@
             "assiette": "Rémunérations de l'année de référence"
           }
         ]
-      }
+      },
+      "verifie_le": "2026-12-24"
     },
     {
       "id": "taux.paritarisme.2026",
       "theme": "taux",
       "effet": {
-        "debut": "2026-07-11",
+        "debut": "2027-01-01",
         "fin": null,
-        "condition": "Avenant n° 5 du 13 avril 2026, étendu en juillet 2026 ; Date d'effet non relevée : date de l'arrêté d'extension",
-        "debut_estime": true
+        "condition": "Avenant n° 5 du 13 avril 2026, étendu en juillet 2026 ; effet le 1er janvier 2027 (art. 5)"
       },
-      "statut": "brouillon",
+      "statut": "relu",
       "source": [
         {
           "texte": "KALITEXT000054426672",
@@ -2259,7 +2271,8 @@
             "unite": "pourcent"
           }
         ]
-      }
+      },
+      "verifie_le": "2026-12-24"
     }
   ],
   "sans_disposition": {

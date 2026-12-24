@@ -1633,12 +1633,15 @@
         "debut": "2026-11-27",
         "condition": "Date de relecture de la règle sur Légifrance ; la date d’effet du texte n’a pas été relevée."
       },
-      "statut": "brouillon",
-      "verifie_le": "2026-11-27",
+      "statut": "relu",
+      "verifie_le": "2026-12-24",
       "source": [
         {
-          "num": "art. « Ancienneté »",
-          "url": "https://www.legifrance.gouv.fr/conv_coll/id/KALICONT000005635912"
+          "texte": "KALITEXT000039748471",
+          "article": "KALIARTI000039748560",
+          "num": "29",
+          "titre_texte": "Convention collective nationale de l'optique-lunetterie de détail du 13 juin 2019 (actualisée par l'avenant du 13 juin 2019)",
+          "extension": "2021-06-09"
         }
       ],
       "parametres": {
@@ -1650,7 +1653,7 @@
             "absence": "toutes_suspensions",
             "libelle": "Toutes les périodes de suspension du contrat",
             "prise_en_compte": "totale",
-            "article": "art. « Ancienneté »"
+            "article": "art. 29"
           }
         ]
       },
@@ -1665,13 +1668,51 @@
       "effet": {
         "debut": "2026-11-24",
         "debut_estime": true,
-        "condition": "Règle en vigueur à la date de l'outil de calcul d'indemnités V4.10 (novembre 2026) ; date d'effet du texte non relevée."
+        "condition": "Barème en vigueur en novembre 2026 (outil V4.10), relu le 24 décembre 2026 ; date d'effet du texte non relevée."
       },
-      "statut": "brouillon",
+      "statut": "relu",
       "source": [
         {
-          "num": "Indemnités de rupture",
-          "url": "https://code.travail.gouv.fr/outils/indemnite-licenciement"
+          "texte": "KALITEXT000039748471",
+          "article": "KALIARTI000039748553",
+          "num": "23",
+          "titre_texte": "Convention collective nationale de l'optique-lunetterie de détail du 13 juin 2019 (actualisée par l'avenant du 13 juin 2019)",
+          "extension": "2021-06-09"
+        },
+        {
+          "texte": "KALITEXT000039748471",
+          "article": "KALIARTI000039748554",
+          "num": "24",
+          "titre_texte": "Convention collective nationale de l'optique-lunetterie de détail du 13 juin 2019 (actualisée par l'avenant du 13 juin 2019)",
+          "extension": "2021-06-09"
+        },
+        {
+          "texte": "KALITEXT000039748471",
+          "article": "KALIARTI000039748588",
+          "num": "5",
+          "titre_texte": "Convention collective nationale de l'optique-lunetterie de détail du 13 juin 2019 (actualisée par l'avenant du 13 juin 2019)",
+          "extension": "2021-06-09"
+        },
+        {
+          "texte": "KALITEXT000039748471",
+          "article": "KALIARTI000039748589",
+          "num": "6",
+          "titre_texte": "Convention collective nationale de l'optique-lunetterie de détail du 13 juin 2019 (actualisée par l'avenant du 13 juin 2019)",
+          "extension": "2021-06-09"
+        },
+        {
+          "texte": "KALITEXT000039748471",
+          "article": "KALIARTI000039748600",
+          "num": "5",
+          "titre_texte": "Convention collective nationale de l'optique-lunetterie de détail du 13 juin 2019 (actualisée par l'avenant du 13 juin 2019)",
+          "extension": "2021-06-09"
+        },
+        {
+          "texte": "KALITEXT000039748471",
+          "article": "KALIARTI000039748601",
+          "num": "6",
+          "titre_texte": "Convention collective nationale de l'optique-lunetterie de détail du 13 juin 2019 (actualisée par l'avenant du 13 juin 2019)",
+          "extension": "2021-06-09"
         }
       ],
       "parametres": {
@@ -1884,7 +1925,7 @@
             ],
             "salaries": "Employés et ouvriers",
             "formule": "Optique allocation de fin de carrière : 10 an(s) d'ancienneté → 1 mois de salaire",
-            "anciennete_min_mois": 96,
+            "anciennete_min_mois": 61,
             "comparaison_legal": "plus_favorable",
             "bareme": [
               {
@@ -2155,7 +2196,7 @@
             ],
             "salaries": "Agents de maîtrise",
             "formule": "Optique allocation de fin de carrière : 10 an(s) d'ancienneté → 1 mois de salaire",
-            "anciennete_min_mois": 96,
+            "anciennete_min_mois": 61,
             "comparaison_legal": "plus_favorable",
             "bareme": [
               {
@@ -2426,7 +2467,7 @@
             ],
             "salaries": "Cadres",
             "formule": "Optique allocation de fin de carrière : 10 an(s) d'ancienneté → 1,5 mois de salaire",
-            "anciennete_min_mois": 96,
+            "anciennete_min_mois": 61,
             "comparaison_legal": "plus_favorable",
             "bareme": [
               {
@@ -2493,12 +2534,13 @@
           "Départ volontaire à la retraite (art. 24 et annexes) : allocation de fin de carrière par paliers (« plus de » N ans) selon la catégorie. La mise à la retraite n'est possible qu'à partir de 70 ans : employés, indemnité légale ; agents de maîtrise et cadres, barème de l'allocation, sans pouvoir être inférieur au légal.",
           "Salaire de référence : le plus favorable entre 1/12 des 12 derniers mois et 1/3 des 3 derniers (primes annuelles au prorata).",
           "Statut « modélisé » : tous les motifs et catégories sont calculés ; minimum conventionnel de la catégorie à saisir dans la fiche (facultatif).",
-          "Inaptitude d'origine professionnelle : l'indemnité conventionnelle est doublée (lecture de l'outil de calcul d'indemnités)."
+          "Inaptitude d'origine professionnelle : la loi double l'indemnité légale (L1226-14) ; l'indemnité de la convention est donnée sans doublement, sauf si le texte le prévoit."
         ]
       },
       "notes": [
-        "Reprise automatique de l'outil de calcul d'indemnités V4.10 (moteur contrôlé contre le simulateur du Code du travail numérique). Barème en mois de salaire de référence, calculé pour un salarié de 45 ans (et 58 ans si l'âge change le montant)."
-      ]
+        "Barème repris de l'outil de calcul d'indemnités V4.10, puis relu article par article. Montants en mois de salaire de référence, pour un salarié de 45 ans (et 58 ans si l'âge change le montant)."
+      ],
+      "verifie_le": "2026-12-24"
     },
     {
       "id": "taux.paritarisme.2026",
@@ -2508,7 +2550,7 @@
         "fin": null,
         "condition": "1er mars 2026 (avenant du 25 février 2026, étendu le 11 juillet 2026)"
       },
-      "statut": "brouillon",
+      "statut": "relu",
       "source": [
         {
           "texte": "KALITEXT000054303823",
@@ -2530,7 +2572,8 @@
             "unite": "pourcent"
           }
         ]
-      }
+      },
+      "verifie_le": "2026-12-24"
     },
     {
       "id": "absences.controle",

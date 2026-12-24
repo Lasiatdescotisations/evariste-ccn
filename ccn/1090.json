@@ -1697,11 +1697,14 @@
         "condition": "Date de relecture de la règle sur Légifrance ; la date d’effet du texte n’a pas été relevée."
       },
       "statut": "brouillon",
-      "verifie_le": "2026-11-24",
+      "verifie_le": "2026-12-24",
       "source": [
         {
-          "num": "Convention",
-          "url": "https://www.legifrance.gouv.fr/conv_coll/id/KALICONT000005635191"
+          "texte": "KALITEXT000005685156",
+          "article": "KALIARTI000037958848",
+          "num": "1.13",
+          "titre_texte": "Convention collective nationale du commerce et de la réparation de l'automobile, du cycle et du motocycle et des activités connexes, ainsi que du contrôle technique automobile du 15 janvier 1981. Etendue par arrêté du 30 octobre 1981 JONC 3 décembre 1981.",
+          "extension": "1981-12-03"
         }
       ],
       "parametres": {
@@ -1719,7 +1722,8 @@
       },
       "notes": [
         "Maladie retenue dans la limite de 180 jours cumulés (cf. arbitrage). Les autres absences suivent le Code du travail. (Relu sur Légifrance le 24/11/2026.)",
-        "Repris de l’outil de calcul d’indemnités de rupture (V4.10), qui applique cette règle à l’ancienneté de l’indemnité. Les absences non citées suivent le Code du travail."
+        "Repris de l’outil de calcul d’indemnités de rupture (V4.10), qui applique cette règle à l’ancienneté de l’indemnité. Les absences non citées suivent le Code du travail.",
+        "Reste en brouillon : l'article 1.13 b limite chaque interruption à « six mois consécutifs » et ne parle pas de cumul ; la règle retient 180 jours cumulés, lecture de l'auteur à confirmer."
       ]
     },
     {
@@ -1757,21 +1761,22 @@
       "effet": {
         "debut": "2026-11-24",
         "debut_estime": true,
-        "condition": "Règle en vigueur à la date de l'outil de calcul d'indemnités V4.10 (novembre 2026) ; date d'effet du texte non relevée."
+        "condition": "Barème en vigueur en novembre 2026 (outil V4.10), relu le 24 décembre 2026 ; date d'effet du texte non relevée."
       },
-      "statut": "brouillon",
+      "statut": "relu",
       "source": [
-        {
-          "texte": "KALITEXT000005685156",
-          "article": "KALIARTI000037958848",
-          "num": "1.13",
-          "titre_texte": "Texte de base : Convention collective nationale du commerce et de la réparation de l'automobile, du cycle et du motocycle et des activités connexes, ainsi que du contrôle technique automobile du 15 janvier 1981. Etendue par arrêté du 30 octobre 1981 JONC 3 décembre 1981."
-        },
         {
           "texte": "KALITEXT000005685156",
           "article": "KALIARTI000037964084",
           "num": "2.13",
           "titre_texte": "Texte de base : Convention collective nationale du commerce et de la réparation de l'automobile, du cycle et du motocycle et des activités connexes, ainsi que du contrôle technique automobile du 15 janvier 1981. Etendue par arrêté du 30 octobre 1981 JONC 3 décembre 1981."
+        },
+        {
+          "texte": "KALITEXT000005685156",
+          "article": "KALIARTI000037964082",
+          "num": "4.11",
+          "titre_texte": "Convention collective nationale du commerce et de la réparation de l'automobile, du cycle et du motocycle et des activités connexes, ainsi que du contrôle technique automobile du 15 janvier 1981. Etendue par arrêté du 30 octobre 1981 JONC 3 décembre 1981.",
+          "extension": "1981-12-03"
         }
       ],
       "parametres": {
@@ -1983,12 +1988,13 @@
           "Relu sur Légifrance (art. 2.13 ouvriers et employés, art. 4.11 cadres, art. 1.23 retraite) : licenciement dès 8 mois, 1/4 de mois par année jusqu'à 10 ans et 1/3 à partir de la 11e année = barème légal, pour toutes les catégories (l'ancien barème 2/10 + 2/15 n'est plus en vigueur). Salaire : le plus favorable des 12 ou 3 derniers mois.",
           "Départ à la retraite (art. 1.23 c) : le capital de fin de carrière est versé par l'organisme de prévoyance de la branche (IRP Auto), selon son règlement ; à défaut de fonds suffisant, il incombe à l'employeur. L'outil calcule le minimum légal dû par l'employeur.",
           "Licenciement d'un salarié d'au moins 50 ans pour inaptitude d'origine professionnelle : règles particulières de l'art. 2.10 d, non calculées. Licenciement à 60 ans et plus : complément de capital de fin de carrière possible (règlement de prévoyance).",
-          "Inaptitude d'origine professionnelle : l'indemnité conventionnelle est doublée (lecture de l'outil de calcul d'indemnités)."
+          "Inaptitude d'origine professionnelle : la loi double l'indemnité légale (L1226-14) ; l'indemnité de la convention est donnée sans doublement, sauf si le texte le prévoit."
         ]
       },
       "notes": [
-        "Reprise automatique de l'outil de calcul d'indemnités V4.10 (moteur contrôlé contre le simulateur du Code du travail numérique). Barème en mois de salaire de référence, calculé pour un salarié de 45 ans (et 58 ans si l'âge change le montant)."
-      ]
+        "Barème repris de l'outil de calcul d'indemnités V4.10, puis relu article par article. Montants en mois de salaire de référence, pour un salarié de 45 ans (et 58 ans si l'âge change le montant)."
+      ],
+      "verifie_le": "2026-12-24"
     },
     {
       "id": "taux.prevoyance.2026",
@@ -1998,7 +2004,7 @@
         "fin": null,
         "condition": "Année 2026 (accord du 23 octobre 2025, étendu le 18 mars 2026)"
       },
-      "statut": "brouillon",
+      "statut": "relu",
       "source": [
         {
           "texte": "KALITEXT000053049639",
@@ -2062,7 +2068,8 @@
       "notes": [
         "Taux contractuels de l'annexe tarifaire (accord RGP du 13 mars 2025) ; la colonne unique de l'incapacité temporaire est comptée en part salariale, à confirmer.",
         "Détail ouvriers : ITT 0,23 % ; invalidité 0,12 / 0,65 % ; longue maladie 0,06 / 0,32 % ; décès 0,08 / 0,43 % ; rente de conjoint 0,02 / 0,14 % (salarié / employeur)."
-      ]
+      ],
+      "verifie_le": "2026-12-24"
     },
     {
       "id": "taux.paritarisme.2018",
@@ -2072,7 +2079,7 @@
         "fin": null,
         "condition": "Accord paritaire national du 24 mai 2018 (avenant n° 85), étendu le 31 janvier 2020"
       },
-      "statut": "brouillon",
+      "statut": "relu",
       "source": [
         {
           "texte": "KALITEXT000037547376",
@@ -2093,7 +2100,8 @@
             "unite": "pourcent"
           }
         ]
-      }
+      },
+      "verifie_le": "2026-12-24"
     },
     {
       "id": "contrats.controle",

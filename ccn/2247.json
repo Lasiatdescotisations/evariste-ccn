@@ -670,13 +670,23 @@
       "effet": {
         "debut": "2026-11-24",
         "debut_estime": true,
-        "condition": "Règle en vigueur à la date de l'outil de calcul d'indemnités V4.10 (novembre 2026) ; date d'effet du texte non relevée."
+        "condition": "Barème en vigueur en novembre 2026 (outil V4.10), relu le 24 décembre 2026 ; date d'effet du texte non relevée."
       },
-      "statut": "brouillon",
+      "statut": "relu",
       "source": [
         {
-          "num": "Indemnités de rupture",
-          "url": "https://code.travail.gouv.fr/outils/indemnite-licenciement"
+          "texte": "KALITEXT000005664567",
+          "article": "KALIARTI000042882188",
+          "num": "37",
+          "titre_texte": "Convention collective nationale des entreprises de courtage d'assurances et/ou de réassurances du 18 janvier 2002, étendue par arrêté du 14 octobre 2002 (JO du 25 octobre 2002)",
+          "extension": null
+        },
+        {
+          "texte": "KALITEXT000005664567",
+          "article": "KALIARTI000042882448",
+          "num": "39",
+          "titre_texte": "Convention collective nationale des entreprises de courtage d'assurances et/ou de réassurances du 18 janvier 2002, étendue par arrêté du 14 octobre 2002 (JO du 25 octobre 2002)",
+          "extension": null
         }
       ],
       "parametres": {
@@ -689,7 +699,7 @@
               "rupture_conventionnelle"
             ],
             "formule": "Courtage (art. 37, version étendue) : tranche en cours au prorata (lecture arbitrée par l'auteur), 0,5 + 1 + 25 % / 50 % / 75 % par année = 3,25 mois",
-            "anciennete_min_mois": 12,
+            "anciennete_min_mois": 9,
             "comparaison_legal": "variable",
             "bareme": [
               {
@@ -754,7 +764,7 @@
               "inaptitude_pro"
             ],
             "formule": "Courtage (art. 37, version étendue) : tranche en cours au prorata (lecture arbitrée par l'auteur), 0,5 + 1 + 25 % / 50 % / 75 % par année = 3,25 mois",
-            "anciennete_min_mois": 12,
+            "anciennete_min_mois": 9,
             "comparaison_legal": "moins_favorable",
             "bareme": [
               {
@@ -885,7 +895,7 @@
               "depart_retraite"
             ],
             "formule": "Courtage départ retraite (art. 39) : 20 % de mois × 10 an(s) = 2 mois",
-            "anciennete_min_mois": 6,
+            "anciennete_min_mois": 1,
             "comparaison_legal": "plus_favorable",
             "bareme": [
               {
@@ -950,13 +960,14 @@
           "Licenciement (art. 37, relu sur Légifrance) : 8 mois ; par tranches additionnelles : 0,5 mois de 8 à 18 mois, + 1 mois de 18 mois à 3 ans, puis 25 % de mois par année de 3 à 10 ans, 50 % de 10 à 20 ans, 75 % au-delà ; plafond 15 mois ; jamais moins que le légal. Année incomplète : la version étendue (avenant du 24 octobre 2019) prévoit un calcul pro rata temporis ; l'outil l'applique aussi à la tranche de 8 mois à 3 ans en cours (lecture arbitrée par l'auteur, autre lecture proposée). La version non étendue de 2026 verse les deux premières tranches en entier même incomplètes : appliquée si la case « entreprise adhérente » est cochée.",
           "Départ volontaire (art. 39, 1°) : taux appliqué à toutes les années selon l'ancienneté totale : 20 % de mois par année jusqu'à 20 ans, 25 % de 20 à 30 ans, 30 % au-delà ; plafond 12 mois ; au moins le légal. Mise à la retraite (art. 39, 2°) : barème légal, plafonné à 12 mois dans le texte (le minimum légal reste dû).",
           "Assiette : fixe + variable, hors éléments collectifs ou exceptionnels, plus favorable de 1/12 des 12 mois et 1/3 des 3 mois.",
-          "Inaptitude d'origine professionnelle : l'indemnité conventionnelle est doublée (lecture de l'outil de calcul d'indemnités)."
+          "Inaptitude d'origine professionnelle : la loi double l'indemnité légale (L1226-14) ; l'indemnité de la convention est donnée sans doublement, sauf si le texte le prévoit."
         ]
       },
       "notes": [
-        "Reprise automatique de l'outil de calcul d'indemnités V4.10 (moteur contrôlé contre le simulateur du Code du travail numérique). Barème en mois de salaire de référence, calculé pour un salarié de 45 ans (et 58 ans si l'âge change le montant).",
+        "Barème repris de l'outil de calcul d'indemnités V4.10, puis relu article par article. Montants en mois de salaire de référence, pour un salarié de 45 ans (et 58 ans si l'âge change le montant).",
         "Entreprises non adhérentes à une organisation signataire (texte non étendu) : la règle des adhérents est donnée à part."
-      ]
+      ],
+      "verifie_le": "2026-12-24"
     },
     {
       "id": "indemnites.2247.adherents",
@@ -964,13 +975,23 @@
       "effet": {
         "debut": "2026-11-24",
         "debut_estime": true,
-        "condition": "Règle en vigueur à la date de l'outil de calcul d'indemnités V4.10 (novembre 2026) ; date d'effet du texte non relevée."
+        "condition": "Barème en vigueur en novembre 2026 (outil V4.10), relu le 24 décembre 2026 ; date d'effet du texte non relevée."
       },
-      "statut": "brouillon",
+      "statut": "relu",
       "source": [
         {
-          "num": "Indemnités de rupture",
-          "url": "https://code.travail.gouv.fr/outils/indemnite-licenciement"
+          "texte": "KALITEXT000005664567",
+          "article": "KALIARTI000054307882",
+          "num": "37",
+          "titre_texte": "Convention collective nationale des entreprises de courtage d'assurances et/ou de réassurances du 18 janvier 2002, étendue par arrêté du 14 octobre 2002 (JO du 25 octobre 2002)",
+          "extension": null
+        },
+        {
+          "texte": "KALITEXT000005664567",
+          "article": "KALIARTI000054307885",
+          "num": "39",
+          "titre_texte": "Convention collective nationale des entreprises de courtage d'assurances et/ou de réassurances du 18 janvier 2002, étendue par arrêté du 14 octobre 2002 (JO du 25 octobre 2002)",
+          "extension": null
         }
       ],
       "parametres": {
@@ -1179,7 +1200,7 @@
               "depart_retraite"
             ],
             "formule": "Courtage départ retraite (art. 39) : 20 % de mois × 10 an(s) = 2 mois",
-            "anciennete_min_mois": 6,
+            "anciennete_min_mois": 1,
             "comparaison_legal": "plus_favorable",
             "bareme": [
               {
@@ -1244,32 +1265,61 @@
           "Licenciement (art. 37, relu sur Légifrance) : 8 mois ; par tranches additionnelles : 0,5 mois de 8 à 18 mois, + 1 mois de 18 mois à 3 ans, puis 25 % de mois par année de 3 à 10 ans, 50 % de 10 à 20 ans, 75 % au-delà ; plafond 15 mois ; jamais moins que le légal. Année incomplète : la version étendue (avenant du 24 octobre 2019) prévoit un calcul pro rata temporis ; l'outil l'applique aussi à la tranche de 8 mois à 3 ans en cours (lecture arbitrée par l'auteur, autre lecture proposée). La version non étendue de 2026 verse les deux premières tranches en entier même incomplètes : appliquée si la case « entreprise adhérente » est cochée.",
           "Départ volontaire (art. 39, 1°) : taux appliqué à toutes les années selon l'ancienneté totale : 20 % de mois par année jusqu'à 20 ans, 25 % de 20 à 30 ans, 30 % au-delà ; plafond 12 mois ; au moins le légal. Mise à la retraite (art. 39, 2°) : barème légal, plafonné à 12 mois dans le texte (le minimum légal reste dû).",
           "Assiette : fixe + variable, hors éléments collectifs ou exceptionnels, plus favorable de 1/12 des 12 mois et 1/3 des 3 mois.",
-          "Inaptitude d'origine professionnelle : l'indemnité conventionnelle est doublée (lecture de l'outil de calcul d'indemnités)."
+          "Inaptitude d'origine professionnelle : la loi double l'indemnité légale (L1226-14) ; l'indemnité de la convention est donnée sans doublement, sauf si le texte le prévoit."
         ]
       },
       "notes": [
-        "Reprise automatique de l'outil de calcul d'indemnités V4.10 (moteur contrôlé contre le simulateur du Code du travail numérique). Barème en mois de salaire de référence, calculé pour un salarié de 45 ans (et 58 ans si l'âge change le montant)."
+        "Barème repris de l'outil de calcul d'indemnités V4.10, puis relu article par article. Montants en mois de salaire de référence, pour un salarié de 45 ans (et 58 ans si l'âge change le montant)."
       ],
       "champ": {
         "adherents": [
           "organisation signataire"
         ]
-      }
+      },
+      "verifie_le": "2026-12-24"
     },
     {
       "id": "taux.formation.2024",
       "theme": "taux",
       "effet": {
         "debut": "2024-01-01",
-        "fin": null,
-        "condition": "1er janvier 2024 (accord du 21 décembre 2023)"
+        "fin": "2026-12-31",
+        "condition": "1er janvier 2024 (accord du 21 décembre 2023, étendu), conclu pour trois ans : fin le 31 décembre 2026 (art. 10)"
       },
-      "statut": "brouillon",
+      "statut": "relu",
       "source": [
         {
           "texte": "KALITEXT000049300720",
           "article": "KALIARTI000049300727",
           "num": "3",
+          "titre_texte": "Accord du 21 décembre 2023 relatif aux taux de contribution à la formation professionnelle",
+          "extension": "2024-06-01"
+        },
+        {
+          "texte": "KALITEXT000049300720",
+          "article": "KALIARTI000049300728",
+          "num": "4",
+          "titre_texte": "Accord du 21 décembre 2023 relatif aux taux de contribution à la formation professionnelle",
+          "extension": "2024-06-01"
+        },
+        {
+          "texte": "KALITEXT000049300720",
+          "article": "KALIARTI000049300729",
+          "num": "5",
+          "titre_texte": "Accord du 21 décembre 2023 relatif aux taux de contribution à la formation professionnelle",
+          "extension": "2024-06-01"
+        },
+        {
+          "texte": "KALITEXT000049300720",
+          "article": "KALIARTI000049300730",
+          "num": "6",
+          "titre_texte": "Accord du 21 décembre 2023 relatif aux taux de contribution à la formation professionnelle",
+          "extension": "2024-06-01"
+        },
+        {
+          "texte": "KALITEXT000049300720",
+          "article": "KALIARTI000049300731",
+          "num": "7",
           "titre_texte": "Accord du 21 décembre 2023 relatif aux taux de contribution à la formation professionnelle",
           "extension": "2024-06-01"
         }
@@ -1280,22 +1330,30 @@
           {
             "libelle": "Contribution conventionnelle formation",
             "salaries": "Moins de 11 salariés",
+            "assiette": "Masse salariale brute annuelle",
             "taux": 0.45,
-            "unite": "pourcent",
-            "assiette": "Masse salariale brute annuelle"
+            "unite": "pourcent"
           },
           {
             "libelle": "Contribution conventionnelle formation",
             "salaries": "11 à 299 salariés",
+            "assiette": "Masse salariale brute annuelle",
             "taux": 0.3,
-            "unite": "pourcent",
-            "assiette": "Masse salariale brute annuelle"
+            "unite": "pourcent"
+          },
+          {
+            "libelle": "Contribution conventionnelle formation",
+            "salaries": "300 salariés et plus (versement volontaire)",
+            "assiette": "Masse salariale brute annuelle",
+            "taux": 0,
+            "unite": "pourcent"
           }
         ]
       },
       "notes": [
-        "Taux des entreprises de 300 salariés et plus non relevés."
-      ]
+        "En plus de la contribution légale unique (0,55 % ou 1 % de formation, 0,60 % de taxe d'apprentissage, solde de 0,08 %)."
+      ],
+      "verifie_le": "2026-12-24"
     },
     {
       "id": "contrats.controle",

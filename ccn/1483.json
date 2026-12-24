@@ -1347,9 +1347,9 @@
       "effet": {
         "debut": "2026-11-24",
         "debut_estime": true,
-        "condition": "Règle en vigueur à la date de l'outil de calcul d'indemnités V4.10 (novembre 2026) ; date d'effet du texte non relevée."
+        "condition": "Barème en vigueur en novembre 2026 (outil V4.10), relu le 24 décembre 2026 ; date d'effet du texte non relevée."
       },
-      "statut": "brouillon",
+      "statut": "relu",
       "source": [
         {
           "texte": "KALITEXT000005675211",
@@ -1365,15 +1365,23 @@
         },
         {
           "texte": "KALITEXT000005675211",
-          "article": "KALIARTI000005840280",
-          "num": "31",
+          "article": "KALIARTI000022017243",
+          "num": "11, Chapitre II",
           "titre_texte": "Texte de base : Convention collective nationale du commerce de détail de l'habillement et des articles textiles du 25 novembre 1987, révisée par avenant du 17 juin 2004"
         },
         {
           "texte": "KALITEXT000005675211",
-          "article": "KALIARTI000022017243",
-          "num": "11, Chapitre II",
-          "titre_texte": "Texte de base : Convention collective nationale du commerce de détail de l'habillement et des articles textiles du 25 novembre 1987, révisée par avenant du 17 juin 2004"
+          "article": "KALIARTI000005840267",
+          "num": "19",
+          "titre_texte": "Convention collective nationale du commerce de détail de l'habillement et des articles textiles du 25 novembre 1987, révisée par avenant du 17 juin 2004",
+          "extension": "2004-12-26"
+        },
+        {
+          "texte": "KALITEXT000005675211",
+          "article": "KALIARTI000023097315",
+          "num": "12",
+          "titre_texte": "Convention collective nationale du commerce de détail de l'habillement et des articles textiles du 25 novembre 1987, révisée par avenant du 17 juin 2004",
+          "extension": "2004-12-26"
         }
       ],
       "parametres": {
@@ -1937,12 +1945,13 @@
           "Licenciement (art. 17 et 18 chap. I, art. 11 chap. II) : non-cadres 1/5 de mois par année jusqu'à 10 ans puis 1/3 au-delà ; encadrement 1/5 de 1 à 5 ans, puis 1/4 par année dès la première année, 1/3 au-delà de 16 ans ; majoration de 25 % pour l'encadrement licencié à 50 ans et plus avec 15 ans de présence. Seuil de 1 an. Années incomplètes au prorata.",
           "Allocation de fin de carrière, non-cadres (art. 19, relu sur Légifrance), départ dès 60 ans ou mise à la retraite : 1 mois à compter de 10 ans de présence, 1,5 à 15, 2 à 20, 2,5 à 25, 3 à 30 ; en mise à la retraite, jamais moins que l'indemnité légale de licenciement.",
           "Encadrement (chap. II, art. 12) : 1 mois après 8 ans, 1,5 après 10, 2,5 après 15, 3,5 après 20, 5 après 25 (« après N ans » = N ans révolus, lecture arbitrée par l'auteur) ; même barème en départ et en mise à la retraite.",
-          "Inaptitude d'origine professionnelle : l'indemnité conventionnelle est doublée (lecture de l'outil de calcul d'indemnités)."
+          "Inaptitude d'origine professionnelle : la loi double l'indemnité légale (L1226-14) ; l'indemnité de la convention est donnée sans doublement, sauf si le texte le prévoit."
         ]
       },
       "notes": [
-        "Reprise automatique de l'outil de calcul d'indemnités V4.10 (moteur contrôlé contre le simulateur du Code du travail numérique). Barème en mois de salaire de référence, calculé pour un salarié de 45 ans (et 58 ans si l'âge change le montant)."
-      ]
+        "Barème repris de l'outil de calcul d'indemnités V4.10, puis relu article par article. Montants en mois de salaire de référence, pour un salarié de 45 ans (et 58 ans si l'âge change le montant)."
+      ],
+      "verifie_le": "2026-12-24"
     },
     {
       "id": "taux.prevoyance.2025",
@@ -1952,7 +1961,7 @@
         "fin": null,
         "condition": "1er janvier 2025 (avenant n° 3 du 14 janvier 2025, étendu le 16 mai 2025)"
       },
-      "statut": "brouillon",
+      "statut": "relu",
       "source": [
         {
           "texte": "KALITEXT000051367197",
@@ -1987,7 +1996,8 @@
             "unite": "pourcent"
           }
         ]
-      }
+      },
+      "verifie_le": "2026-12-24"
     },
     {
       "id": "taux.sante.2025",
@@ -1997,7 +2007,7 @@
         "fin": null,
         "condition": "1er janvier 2025 (avenant n° 1 du 5 mars 2025, étendu le 12 septembre 2025)"
       },
-      "statut": "brouillon",
+      "statut": "relu",
       "source": [
         {
           "texte": "KALITEXT000052018182",
@@ -2014,6 +2024,21 @@
             "libelle": "Frais de santé : base obligatoire (salarié)",
             "salaries": "Régime général",
             "assiette": "PMSS",
+            "taux": 1.26,
+            "unite": "pourcent_pmss",
+            "condition": "Option facultative : + 0,65 %"
+          },
+          {
+            "libelle": "Frais de santé : base + option obligatoire (salarié)",
+            "salaries": "Régime général",
+            "assiette": "PMSS",
+            "taux": 1.82,
+            "unite": "pourcent_pmss"
+          },
+          {
+            "libelle": "Frais de santé : base obligatoire (salarié)",
+            "salaries": "Alsace-Moselle",
+            "assiette": "PMSS",
             "taux": 0.83,
             "unite": "pourcent_pmss",
             "condition": "Option facultative : + 0,65 %"
@@ -2028,8 +2053,10 @@
         ]
       },
       "notes": [
-        "Ayants droit facultatifs (régime général) : conjoint 0,94 %, enfant 0,45 % du PMSS."
-      ]
+        "Ayants droit facultatifs, base : conjoint 1,41 %, enfant 0,73 % du PMSS (régime général) ; conjoint 0,94 %, enfant 0,45 % (Alsace-Moselle).",
+        "Taux des organismes assureurs recommandés par la branche."
+      ],
+      "verifie_le": "2026-12-24"
     },
     {
       "id": "absences.controle",

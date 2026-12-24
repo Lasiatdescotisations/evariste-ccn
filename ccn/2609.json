@@ -548,7 +548,8 @@
         ]
       },
       "notes": [
-        "Accord étendu, pas encore publié dans la base KALI au 23/12/2026 : montants relevés sur une reproduction du texte, à confirmer sur Légifrance."
+        "Accord étendu, pas encore publié dans la base KALI au 23/12/2026 : montants relevés sur une reproduction du texte, à confirmer sur Légifrance.",
+        "Reste en brouillon : accord étendu, mais son texte n'est publié ni dans KALI ni au Bulletin officiel (n° 2026-44 compris) au 24 décembre 2026 ; montants relevés sur une reproduction."
       ]
     },
     {
@@ -739,7 +740,8 @@
         ]
       },
       "notes": [
-        "Accord étendu, pas encore publié dans la base KALI au 23/12/2026 : montants relevés sur une reproduction du texte, à confirmer sur Légifrance."
+        "Accord étendu, pas encore publié dans la base KALI au 23/12/2026 : montants relevés sur une reproduction du texte, à confirmer sur Légifrance.",
+        "Reste en brouillon : accord étendu, mais son texte n'est publié ni dans KALI ni au Bulletin officiel (n° 2026-44 compris) au 24 décembre 2026 ; montants relevés sur une reproduction."
       ]
     },
     {
@@ -1238,7 +1240,8 @@
         ]
       },
       "notes": [
-        "Accord étendu, pas encore publié dans la base KALI au 23/12/2026 : montants relevés sur une reproduction du texte, à confirmer sur Légifrance."
+        "Accord étendu, pas encore publié dans la base KALI au 23/12/2026 : montants relevés sur une reproduction du texte, à confirmer sur Légifrance.",
+        "Reste en brouillon : accord étendu, mais son texte n'est publié ni dans KALI ni au Bulletin officiel (n° 2026-44 compris) au 24 décembre 2026 ; montants relevés sur une reproduction."
       ]
     },
     {
@@ -1814,9 +1817,9 @@
       "effet": {
         "debut": "2026-11-24",
         "debut_estime": true,
-        "condition": "Règle en vigueur à la date de l'outil de calcul d'indemnités V4.10 (novembre 2026) ; date d'effet du texte non relevée."
+        "condition": "Barème en vigueur en novembre 2026 (outil V4.10), relu le 24 décembre 2026 ; date d'effet du texte non relevée."
       },
-      "statut": "brouillon",
+      "statut": "relu",
       "source": [
         {
           "texte": "KALITEXT000018773681",
@@ -1841,6 +1844,13 @@
           "article": "KALIARTI000018773870",
           "num": "8.7",
           "titre_texte": "Texte de base : Convention collective nationale des employés, techniciens et agents de maîtrise du bâtiment du 12 juillet 2006"
+        },
+        {
+          "texte": "KALITEXT000018773681",
+          "article": "KALIARTI000018773873",
+          "num": "8.10",
+          "titre_texte": "Convention collective nationale des employés, techniciens et agents de maîtrise du bâtiment du 12 juillet 2006",
+          "extension": null
         }
       ],
       "parametres": {
@@ -2011,7 +2021,7 @@
               "mise_retraite"
             ],
             "formule": "ETAM mise à la retraite (art. 8.7, < 65 ans) : 1,5/10 de mois par année jusqu'à 10 ans + 2,5/10 au-delà = 1,5 mois",
-            "anciennete_min_mois": 24,
+            "anciennete_min_mois": 8,
             "comparaison_legal": "moins_favorable",
             "bareme": [
               {
@@ -2149,8 +2159,9 @@
         ]
       },
       "notes": [
-        "Reprise automatique de l'outil de calcul d'indemnités V4.10 (moteur contrôlé contre le simulateur du Code du travail numérique). Barème en mois de salaire de référence, calculé pour un salarié de 45 ans (et 58 ans si l'âge change le montant)."
-      ]
+        "Barème repris de l'outil de calcul d'indemnités V4.10, puis relu article par article. Montants en mois de salaire de référence, pour un salarié de 45 ans (et 58 ans si l'âge change le montant)."
+      ],
+      "verifie_le": "2026-12-24"
     },
     {
       "id": "taux.formation.2020",
@@ -2187,8 +2198,10 @@
       },
       "notes": [
         "Cotisation spécifique des employeurs du BTP prévue par le Code du travail ; son taux est fixé par cet accord.",
-        "Prévoyance et frais de santé du BTP (PRO BTP) : taux fixés hors convention collective, non relevés."
-      ]
+        "Prévoyance et frais de santé du BTP (PRO BTP) : taux fixés hors convention collective, non relevés.",
+        "Reste en brouillon : l'accord fixe 0,15 %, un barème professionnel de 2026 indique 0,30 % ; aucun texte plus récent trouvé dans KALI."
+      ],
+      "verifie_le": "2026-12-24"
     },
     {
       "id": "taux.prevoyance.2026",
@@ -2221,7 +2234,8 @@
         ]
       },
       "notes": [
-        "Taux fixés par le régime BTP Prévoyance, hors texte de la convention ; lus dans un tableau CAPEB, à confirmer auprès de PRO BTP."
+        "Taux fixés par le régime BTP Prévoyance, hors texte de la convention ; lus dans un tableau CAPEB, à confirmer auprès de PRO BTP.",
+        "Reste en brouillon : taux fixés par PRO BTP hors convention, lus sur une source secondaire."
       ]
     }
   ],

@@ -837,13 +837,23 @@
       "effet": {
         "debut": "2026-11-24",
         "debut_estime": true,
-        "condition": "Règle en vigueur à la date de l'outil de calcul d'indemnités V4.10 (novembre 2026) ; date d'effet du texte non relevée."
+        "condition": "Barème en vigueur en novembre 2026 (outil V4.10), relu le 24 décembre 2026 ; date d'effet du texte non relevée."
       },
-      "statut": "brouillon",
+      "statut": "relu",
       "source": [
         {
-          "num": "Indemnités de rupture",
-          "url": "https://code.travail.gouv.fr/outils/indemnite-licenciement"
+          "texte": "KALITEXT000005662356",
+          "article": "KALIARTI000053627910",
+          "num": "IV.3",
+          "titre_texte": "Convention collective nationale des entreprises d'architecture du 27 février 2003. Etendue par arrêté du 6 janvier 2004 JORF 16 janvier 2004.",
+          "extension": "2004-01-16"
+        },
+        {
+          "texte": "KALITEXT000005662356",
+          "article": "KALIARTI000053628155",
+          "num": "XIV.1.2",
+          "titre_texte": "Convention collective nationale des entreprises d'architecture du 27 février 2003. Etendue par arrêté du 6 janvier 2004 JORF 16 janvier 2004.",
+          "extension": "2004-01-16"
         }
       ],
       "parametres": {
@@ -1054,7 +1064,7 @@
               "depart_retraite"
             ],
             "formule": "Architecture, allocation de fin de carrière (art. XIV.1.2) : 12,5 % de mois par année de présence × 10 = 1,25 mois",
-            "anciennete_min_mois": 6,
+            "anciennete_min_mois": 1,
             "comparaison_legal": "plus_favorable",
             "bareme": [
               {
@@ -1118,12 +1128,13 @@
         "notes": [
           "Relu sur Légifrance le 28/11/2026. Licenciement pour motif personnel (art. IV.3) : 8 mois ; 1/4 de mois par année jusqu'à 10 ans, 1/3 au-delà ; années incomplètes proratisées : identique au légal. Licenciement économique : Code du travail.",
           "Allocation de fin de carrière (art. XIV.1.2) : départ à l'initiative du salarié, 12,5 % du salaire (le plus favorable des 3 ou 12 derniers mois) par année de présence, fraction d'année au prorata des mois entiers, sans condition d'ancienneté ; mise à la retraite, 1/4 par année jusqu'à 10 ans puis 1/3 (= légal).",
-          "Inaptitude d'origine professionnelle : l'indemnité conventionnelle est doublée (lecture de l'outil de calcul d'indemnités)."
+          "Inaptitude d'origine professionnelle : la loi double l'indemnité légale (L1226-14) ; l'indemnité de la convention est donnée sans doublement, sauf si le texte le prévoit."
         ]
       },
       "notes": [
-        "Reprise automatique de l'outil de calcul d'indemnités V4.10 (moteur contrôlé contre le simulateur du Code du travail numérique). Barème en mois de salaire de référence, calculé pour un salarié de 45 ans (et 58 ans si l'âge change le montant)."
-      ]
+        "Barème repris de l'outil de calcul d'indemnités V4.10, puis relu article par article. Montants en mois de salaire de référence, pour un salarié de 45 ans (et 58 ans si l'âge change le montant)."
+      ],
+      "verifie_le": "2026-12-24"
     },
     {
       "id": "taux.prevoyance.2026",
@@ -1133,7 +1144,7 @@
         "fin": null,
         "condition": "1er janvier 2026 (avenant n° 14 du 27 novembre 2025, étendu le 8 avril 2026)"
       },
-      "statut": "brouillon",
+      "statut": "relu",
       "source": [
         {
           "texte": "KALITEXT000053576847",
@@ -1177,7 +1188,8 @@
         "notes": [
           "Taux contractuels : non-cadres 1,89 % ; cadres 2,88 % T1 et 3,51 % T2."
         ]
-      }
+      },
+      "verifie_le": "2026-12-24"
     },
     {
       "id": "taux.paritarisme.2024",
@@ -1187,7 +1199,7 @@
         "fin": null,
         "condition": "1er janvier 2024 (avenant du 16 novembre 2023)"
       },
-      "statut": "brouillon",
+      "statut": "relu",
       "source": [
         {
           "texte": "KALITEXT000048954007",
@@ -1208,7 +1220,8 @@
             "unite": "pourcent"
           }
         ]
-      }
+      },
+      "verifie_le": "2026-12-24"
     },
     {
       "id": "absences.controle",

@@ -510,13 +510,30 @@
       "effet": {
         "debut": "2026-11-24",
         "debut_estime": true,
-        "condition": "Règle en vigueur à la date de l'outil de calcul d'indemnités V4.10 (novembre 2026) ; date d'effet du texte non relevée."
+        "condition": "Barème en vigueur en novembre 2026 (outil V4.10), relu le 24 décembre 2026 ; date d'effet du texte non relevée."
       },
-      "statut": "brouillon",
+      "statut": "relu",
       "source": [
         {
-          "num": "Indemnités de rupture",
-          "url": "https://code.travail.gouv.fr/outils/indemnite-licenciement"
+          "texte": "KALITEXT000042949839",
+          "article": "KALIARTI000042949949",
+          "num": "9.1",
+          "titre_texte": "Convention collective nationale de la production agricole et CUMA du 15 septembre 2020",
+          "extension": "2021-01-10"
+        },
+        {
+          "texte": "KALITEXT000042949839",
+          "article": "KALIARTI000042949951",
+          "num": "9.2",
+          "titre_texte": "Convention collective nationale de la production agricole et CUMA du 15 septembre 2020",
+          "extension": "2021-01-10"
+        },
+        {
+          "texte": "KALITEXT000042949839",
+          "article": "KALIARTI000042949953",
+          "num": "9.3",
+          "titre_texte": "Convention collective nationale de la production agricole et CUMA du 15 septembre 2020",
+          "extension": "2021-01-10"
         }
       ],
       "parametres": {
@@ -933,23 +950,23 @@
           "Texte du 15/09/2020 relu sur Légifrance. Licenciement (art. 9.2) : au moins 1/4 de mois par année pour les 10 premières années, 1/3 ensuite : barème légal. Mise à la retraite (art. 9.3.2) : indemnité de licenciement.",
           "Départ volontaire (art. 9.3.1) : non-cadres 1 mois entre 10 et 20 ans, 2 entre 20 et 30, 3 après 30 ; TAM et cadres 1,5 / 3 / 4 mois.",
           "Salaire de référence : le plus favorable entre 1/12 des 12 derniers mois et 1/3 des 3 derniers (primes annuelles au prorata).",
-          "Inaptitude d'origine professionnelle : l'indemnité conventionnelle est doublée (lecture de l'outil de calcul d'indemnités)."
+          "Inaptitude d'origine professionnelle : la loi double l'indemnité légale (L1226-14) ; l'indemnité de la convention est donnée sans doublement, sauf si le texte le prévoit."
         ]
       },
       "notes": [
-        "Reprise automatique de l'outil de calcul d'indemnités V4.10 (moteur contrôlé contre le simulateur du Code du travail numérique). Barème en mois de salaire de référence, calculé pour un salarié de 45 ans (et 58 ans si l'âge change le montant)."
-      ]
+        "Barème repris de l'outil de calcul d'indemnités V4.10, puis relu article par article. Montants en mois de salaire de référence, pour un salarié de 45 ans (et 58 ans si l'âge change le montant)."
+      ],
+      "verifie_le": "2026-12-24"
     },
     {
       "id": "taux.sante.2015",
       "theme": "taux",
       "effet": {
-        "debut": "2015-12-22",
+        "debut": "2016-01-01",
         "fin": null,
-        "condition": "Accord national du 10 juin 2008 modifié (art. 6.1.1), version étendue le 22 décembre 2015 ; Date d'effet non relevée : date de l'arrêté d'extension",
-        "debut_estime": true
+        "condition": "Accord national du 10 juin 2008 modifié (art. 6.1.1), version étendue le 22 décembre 2015 ; effet le 1er janvier 2016 (version en vigueur sur Légifrance)"
       },
-      "statut": "brouillon",
+      "statut": "relu",
       "source": [
         {
           "texte": "KALITEXT000019819300",
@@ -973,18 +990,18 @@
         "notes": [
           "Les taux sont fixés par les accords territoriaux (départementaux ou régionaux) rattachés à la convention, non modélisés."
         ]
-      }
+      },
+      "verifie_le": "2026-12-24"
     },
     {
       "id": "taux.prevoyance.2015",
       "theme": "taux",
       "effet": {
-        "debut": "2015-12-22",
+        "debut": "2016-01-01",
         "fin": null,
-        "condition": "Accord national du 10 juin 2008 modifié (art. 6.1.2) ; Date d'effet non relevée : date de l'arrêté d'extension",
-        "debut_estime": true
+        "condition": "Accord national du 10 juin 2008 modifié (art. 6.1.2) ; effet le 1er janvier 2016 (version en vigueur sur Légifrance)"
       },
-      "statut": "brouillon",
+      "statut": "relu",
       "source": [
         {
           "texte": "KALITEXT000019819300",
@@ -1009,7 +1026,8 @@
           "Fonds de solidarité : au moins 1 % des cotisations (art. 1er, avenant n° 8 du 28 octobre 2024).",
           "Les taux sont fixés par les accords territoriaux, non modélisés."
         ]
-      }
+      },
+      "verifie_le": "2026-12-24"
     }
   ],
   "sans_disposition": {

@@ -1357,9 +1357,9 @@
       "effet": {
         "debut": "2026-11-24",
         "debut_estime": true,
-        "condition": "Règle en vigueur à la date de l'outil de calcul d'indemnités V4.10 (novembre 2026) ; date d'effet du texte non relevée."
+        "condition": "Barème en vigueur en novembre 2026 (outil V4.10), relu le 24 décembre 2026 ; date d'effet du texte non relevée."
       },
-      "statut": "brouillon",
+      "statut": "relu",
       "source": [
         {
           "texte": "KALITEXT000005671152",
@@ -1378,6 +1378,13 @@
           "article": "KALIARTI000041761357",
           "num": "6 de l'annexe Cadres",
           "titre_texte": "Convention collective nationale du 3 décembre 1997 relative aux dispositions particulières applicables aux cadres"
+        },
+        {
+          "texte": "KALITEXT000005671152",
+          "article": "KALIARTI000028318837",
+          "num": "22",
+          "titre_texte": "Convention collective nationale de la pharmacie d'officine du 3 décembre 1997. Etendue par arrêté du 13 août 1998 (JO du 8 septembre 1998).",
+          "extension": null
         }
       ],
       "parametres": {
@@ -1925,12 +1932,13 @@
           "Licenciement (art. 21 et annexe cadres, art. 6) : non-cadres 1/4 de mois par année jusqu'à 10 ans puis 3,34/10 à compter de la 11e année ; cadres 1/4 sous 5 ans, puis 3/10 jusqu'à 15 ans et 5/10 à compter de la 16e année. Cadres de 5 ans et plus licenciés pour motif économique : 3/10 jusqu'à 10 ans, 3,34/10 de la 11e à la 15e année, 5/10 ensuite (licenciement pour motif économique). Ancienneté appréciée à la fin du préavis dans le texte : date de sortie saisie ici.",
           "Départ volontaire (art. 22, relu sur Légifrance) : 0,5 mois après 10 ans, 1 après 15, 1,5 après 20, 2 après 25, 2,5 après 30 (« après N ans » = N ans révolus, lecture arbitrée par l'auteur).",
           "Mise à la retraite (art. 22) : au moins l'indemnité légale ou, si elle est plus favorable, l'indemnité conventionnelle de licenciement.",
-          "Inaptitude d'origine professionnelle : l'indemnité conventionnelle est doublée (lecture de l'outil de calcul d'indemnités)."
+          "Inaptitude d'origine professionnelle : la loi double l'indemnité légale (L1226-14) ; l'indemnité de la convention est donnée sans doublement, sauf si le texte le prévoit."
         ]
       },
       "notes": [
-        "Reprise automatique de l'outil de calcul d'indemnités V4.10 (moteur contrôlé contre le simulateur du Code du travail numérique). Barème en mois de salaire de référence, calculé pour un salarié de 45 ans (et 58 ans si l'âge change le montant)."
-      ]
+        "Barème repris de l'outil de calcul d'indemnités V4.10, puis relu article par article. Montants en mois de salaire de référence, pour un salarié de 45 ans (et 58 ans si l'âge change le montant)."
+      ],
+      "verifie_le": "2026-12-24"
     },
     {
       "id": "taux.sante.2026",
@@ -1940,7 +1948,7 @@
         "fin": null,
         "condition": "1er janvier 2026 (avenant du 13 octobre 2025, étendu le 13 novembre 2026)"
       },
-      "statut": "brouillon",
+      "statut": "relu",
       "source": [
         {
           "texte": "KALITEXT000053497426",
@@ -1973,7 +1981,8 @@
             "repartition": "11,79 € employeur, 11,79 € salarié"
           }
         ]
-      }
+      },
+      "verifie_le": "2026-12-24"
     },
     {
       "id": "absences.controle",

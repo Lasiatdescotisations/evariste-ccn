@@ -1550,13 +1550,23 @@
       "effet": {
         "debut": "2026-11-24",
         "debut_estime": true,
-        "condition": "Règle en vigueur à la date de l'outil de calcul d'indemnités V4.10 (novembre 2026) ; date d'effet du texte non relevée."
+        "condition": "Barème en vigueur en novembre 2026 (outil V4.10), relu le 24 décembre 2026 ; date d'effet du texte non relevée."
       },
-      "statut": "brouillon",
+      "statut": "relu",
       "source": [
         {
-          "num": "Indemnités de rupture",
-          "url": "https://code.travail.gouv.fr/outils/indemnite-licenciement"
+          "texte": "KALITEXT000005658127",
+          "article": "KALIARTI000036801967",
+          "num": "79",
+          "titre_texte": "Convention collective nationale des industries et du commerce de la récupération du 6 décembre 1971. Etendue par arrêté du 4 janvier 1974 JONC 23 janvier 1974. Elargie par arrêté du 16 janvier 1985 JONC 25 janvier 1985.",
+          "extension": "1974-01-23"
+        },
+        {
+          "texte": "KALITEXT000005658127",
+          "article": "KALIARTI000043829534",
+          "num": "80",
+          "titre_texte": "Convention collective nationale des industries et du commerce de la récupération du 6 décembre 1971. Etendue par arrêté du 4 janvier 1974 JONC 23 janvier 1974. Elargie par arrêté du 16 janvier 1985 JONC 25 janvier 1985.",
+          "extension": "1974-01-23"
         }
       ],
       "parametres": {
@@ -1768,12 +1778,13 @@
           "Départ volontaire (art. 80, avenant du 9 décembre 2020) : 1,5 mois après 10 ans, 2 après 15, 3 après 20, 3,5 après 25, 4 après 30, 4,5 après 35, 5 après 40 ans (seuils lus comme « N ans ou plus ») ; même salaire de référence.",
           "Mise à la retraite (art. 80) : indemnité égale à l'indemnité de licenciement de l'article 79.",
           "Préavis (art. 78) : 1 semaine avant 6 mois, 1 mois de 6 mois à 2 ans, puis 2 mois (niveaux I à IV) ou 3 mois (niveaux V à VII). En inaptitude non professionnelle, saisir 3 mois pour les niveaux V à VII.",
-          "Inaptitude d'origine professionnelle : l'indemnité conventionnelle est doublée (lecture de l'outil de calcul d'indemnités)."
+          "Inaptitude d'origine professionnelle : la loi double l'indemnité légale (L1226-14) ; l'indemnité de la convention est donnée sans doublement, sauf si le texte le prévoit."
         ]
       },
       "notes": [
-        "Reprise automatique de l'outil de calcul d'indemnités V4.10 (moteur contrôlé contre le simulateur du Code du travail numérique). Barème en mois de salaire de référence, calculé pour un salarié de 45 ans (et 58 ans si l'âge change le montant)."
-      ]
+        "Barème repris de l'outil de calcul d'indemnités V4.10, puis relu article par article. Montants en mois de salaire de référence, pour un salarié de 45 ans (et 58 ans si l'âge change le montant)."
+      ],
+      "verifie_le": "2026-12-24"
     },
     {
       "id": "taux.sante.2026",
@@ -1781,10 +1792,9 @@
       "effet": {
         "debut": "2026-12-04",
         "fin": null,
-        "condition": "Accord du 10 octobre 2019 modifié (art. 9.2), version étendue publiée le 4 décembre 2026 ; Date d'effet non relevée : date de l'arrêté d'extension",
-        "debut_estime": true
+        "condition": "Accord du 10 octobre 2019 modifié (art. 9.2), version étendue publiée le 4 décembre 2026 ; effet le 4 décembre 2026 (publication de l'arrêté d'extension ; adhérents : dès le 1er janvier 2026)"
       },
-      "statut": "brouillon",
+      "statut": "relu",
       "source": [
         {
           "texte": "KALITEXT000041752236",
@@ -1843,18 +1853,18 @@
         "notes": [
           "Options (salarié seul / 1 ayant droit / 2 et plus) : obligatoire 4,94 / 9,34 / 14,40 € ; facultative 5,84 / 11,28 / 17,26 €."
         ]
-      }
+      },
+      "verifie_le": "2026-12-24"
     },
     {
       "id": "taux.paritarisme.2025",
       "theme": "taux",
       "effet": {
-        "debut": "2025-02-21",
+        "debut": "2025-02-22",
         "fin": null,
-        "condition": "Accord du 6 décembre 2017 modifié, version étendue le 21 février 2025 ; Date d'effet non relevée : date de l'arrêté d'extension",
-        "debut_estime": true
+        "condition": "Accord du 6 décembre 2017 modifié, version étendue le 21 février 2025 ; effet le 22 février 2025 (version en vigueur sur Légifrance)"
       },
-      "statut": "brouillon",
+      "statut": "relu",
       "source": [
         {
           "texte": "KALITEXT000037041407",
@@ -1875,7 +1885,8 @@
             "unite": "pourcent"
           }
         ]
-      }
+      },
+      "verifie_le": "2026-12-24"
     }
   ],
   "sans_disposition": {

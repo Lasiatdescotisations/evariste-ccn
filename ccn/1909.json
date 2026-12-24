@@ -764,9 +764,9 @@
       "effet": {
         "debut": "2026-11-24",
         "debut_estime": true,
-        "condition": "Règle en vigueur à la date de l'outil de calcul d'indemnités V4.10 (novembre 2026) ; date d'effet du texte non relevée."
+        "condition": "Barème en vigueur en novembre 2026 (outil V4.10), relu le 24 décembre 2026 ; date d'effet du texte non relevée."
       },
-      "statut": "brouillon",
+      "statut": "relu",
       "source": [
         {
           "texte": "KALITEXT000005668281",
@@ -996,7 +996,7 @@
               "mise_retraite"
             ],
             "formule": "Organismes de tourisme fin de carrière (art. 13.3) : 25 % de mois × 10 an(s) = 2,5 mois",
-            "anciennete_min_mois": 6,
+            "anciennete_min_mois": 1,
             "comparaison_legal": "moins_favorable",
             "bareme": [
               {
@@ -1061,7 +1061,7 @@
               "depart_retraite"
             ],
             "formule": "Organismes de tourisme fin de carrière (art. 13.3) : 25 % de mois × 10 an(s) = 2,5 mois",
-            "anciennete_min_mois": 6,
+            "anciennete_min_mois": 1,
             "comparaison_legal": "plus_favorable",
             "bareme": [
               {
@@ -1126,12 +1126,13 @@
         "notes": [
           "Relu sur Légifrance (art. 13). Licenciement et rupture conventionnelle (art. 13.2) : 8 mois ; 25 % du salaire brut mensuel par année pour les 10 premières années, 1/3 à partir de la 11e (= barème légal) ; indemnité de licenciement doublée pour les salariés de plus de 52 ans licenciés après 20 ans d'ancienneté. Salaire brut mensuel : salaire de base + prime d'ancienneté (art. 13.1.1), calcul selon R1234-4.",
           "Fin de carrière (art. 13.3) : au moins 25 % du salaire brut mensuel par année de présence effective ; appliquée ici au départ et à la mise à la retraite (jamais moins que l'indemnité légale de licenciement en cas de mise).",
-          "Inaptitude d'origine professionnelle : l'indemnité conventionnelle est doublée (lecture de l'outil de calcul d'indemnités)."
+          "Inaptitude d'origine professionnelle : la loi double l'indemnité légale (L1226-14) ; l'indemnité de la convention est donnée sans doublement, sauf si le texte le prévoit."
         ]
       },
       "notes": [
-        "Reprise automatique de l'outil de calcul d'indemnités V4.10 (moteur contrôlé contre le simulateur du Code du travail numérique). Barème en mois de salaire de référence, calculé pour un salarié de 45 ans (et 58 ans si l'âge change le montant)."
-      ]
+        "Barème repris de l'outil de calcul d'indemnités V4.10, puis relu article par article. Montants en mois de salaire de référence, pour un salarié de 45 ans (et 58 ans si l'âge change le montant)."
+      ],
+      "verifie_le": "2026-12-24"
     },
     {
       "id": "taux.prevoyance.2024",
@@ -1139,10 +1140,9 @@
       "effet": {
         "debut": "2024-01-01",
         "fin": null,
-        "condition": "Accord n° 41 du 30 août 2023, art. 13 (tableaux de cotisations)",
-        "debut_estime": true
+        "condition": "Accord n° 41 du 30 août 2023, art. 13 (tableaux de cotisations) ; effet le 1er janvier 2024 (art. 2)"
       },
-      "statut": "brouillon",
+      "statut": "relu",
       "source": [
         {
           "texte": "KALITEXT000048558715",
@@ -1184,7 +1184,8 @@
       "notes": [
         "Régime financé intégralement par l'employeur (art. 12).",
         "Régime facultatif (base comprise) : 2,15 % T1 et 3,28 % T2 pour les cadres, 1,30 % pour les non-cadres. Date d'effet estimée."
-      ]
+      ],
+      "verifie_le": "2026-12-24"
     }
   ]
 }

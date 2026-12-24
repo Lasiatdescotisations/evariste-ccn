@@ -923,33 +923,44 @@
       "effet": {
         "debut": "2026-11-24",
         "debut_estime": true,
-        "condition": "Règle en vigueur à la date de l'outil de calcul d'indemnités V4.10 (novembre 2026) ; date d'effet du texte non relevée."
+        "condition": "Barème en vigueur en novembre 2026 (outil V4.10), relu le 24 décembre 2026 ; date d'effet du texte non relevée."
       },
-      "statut": "brouillon",
+      "statut": "relu",
       "source": [
         {
-          "texte": "KALITEXT000005677750",
-          "article": "KALIARTI000005846100",
+          "texte": "KALITEXT000005677782",
+          "article": "KALIARTI000005846397",
           "num": "28",
-          "titre_texte": "Accord du 15 janvier 1991 relatif à la politique de l'emploi"
+          "titre_texte": "Avenant n° 1 du 11 février 1971 relatif aux ouvriers et collaborateurs",
+          "extension": null
         },
         {
-          "texte": "KALITEXT000005677744",
-          "article": "KALIARTI000005846038",
+          "texte": "KALITEXT000005677795",
+          "article": "KALIARTI000005846463",
           "num": "21",
-          "titre_texte": "Texte de base : Convention collective nationale des industries chimiques et connexes du 30 décembre 1952. Étendue par arrêté du 13 novembre 1956 JONC 12 décembre 1956"
+          "titre_texte": "Avenant n° 2 du 14 mars 1955 relatif aux agents de maîtrise et certains techniciens",
+          "extension": null
         },
         {
-          "texte": "KALITEXT000005677744",
-          "article": "KALIARTI000005846027",
+          "texte": "KALITEXT000005677770",
+          "article": "KALIARTI000005846317",
           "num": "14",
-          "titre_texte": "Texte de base : Convention collective nationale des industries chimiques et connexes du 30 décembre 1952. Étendue par arrêté du 13 novembre 1956 JONC 12 décembre 1956"
+          "titre_texte": "Avenant n° 3 du 16 juin 1955 relatif aux ingénieurs et cadres",
+          "extension": null
         },
         {
-          "texte": "KALITEXT000005677750",
-          "article": "KALIARTI000005846101",
+          "texte": "KALITEXT000005677782",
+          "article": "KALIARTI000005846398",
           "num": "29",
-          "titre_texte": "Accord du 15 janvier 1991 relatif à la politique de l'emploi"
+          "titre_texte": "Avenant n° 1 du 11 février 1971 relatif aux ouvriers et collaborateurs",
+          "extension": null
+        },
+        {
+          "texte": "KALITEXT000005677770",
+          "article": "KALIARTI000005846318",
+          "num": "15",
+          "titre_texte": "Avenant n° 3 du 16 juin 1955 relatif aux ingénieurs et cadres",
+          "extension": null
         }
       ],
       "parametres": {
@@ -1202,7 +1213,7 @@
             "salaries": "Ouvriers et collaborateurs (avenant 1)",
             "formule": "Chimie (moins de 60 ans : pas d'indemnité conventionnelle de retraite) : renvoi au barème légal (D1237-1) = 0,5 mois.",
             "renvoi_legal": true,
-            "anciennete_min_mois": 120,
+            "anciennete_min_mois": 60,
             "comparaison_legal": "egal",
             "bareme": [
               {
@@ -1544,7 +1555,7 @@
             "salaries": "Agents de maîtrise et techniciens (avenant 2)",
             "formule": "Chimie (moins de 60 ans : pas d'indemnité conventionnelle de retraite) : renvoi au barème légal (D1237-1) = 0,5 mois.",
             "renvoi_legal": true,
-            "anciennete_min_mois": 120,
+            "anciennete_min_mois": 60,
             "comparaison_legal": "egal",
             "bareme": [
               {
@@ -1868,7 +1879,7 @@
             "salaries": "Ingénieurs et cadres (avenant 3)",
             "formule": "Chimie (moins de 60 ans : pas d'indemnité conventionnelle de retraite) : renvoi au barème légal (D1237-1) = 0,5 mois.",
             "renvoi_legal": true,
-            "anciennete_min_mois": 120,
+            "anciennete_min_mois": 1,
             "comparaison_legal": "egal",
             "bareme": [
               {
@@ -1962,23 +1973,24 @@
           "Salaire : le plus favorable du dernier mois et de la moyenne des 12 derniers mois.",
           "Retraite (avenant 1, art. 29 et 30 ; avenant 2, art. 22 et 23 ; avenant 3, art. 15 et 15 bis, relus le 28/11/2026) : à partir de 65 ans, départ ou mise à la retraite ; de 60 à 64 ans, départ sur demande du salarié avec l'accord de l'employeur, ancienneté calculée comme si le salarié était resté jusqu'à 65 ans ; avant 60 ans, indemnité légale.",
           "Avenant 1, art. 30 (allocation de départ de 60 à 64 ans) : le texte omet le palier de 20 ans (1 ; 1,5 ; 2,5 ; 3 ; 3,5 mois) ; lu comme un oubli de rédaction, 2 mois à 20 ans comme à l'art. 29 (décision de l'auteur du 05/12/2026).",
-          "Inaptitude d'origine professionnelle : l'indemnité conventionnelle est doublée (lecture de l'outil de calcul d'indemnités)."
+          "Inaptitude d'origine professionnelle : la loi double l'indemnité légale (L1226-14) ; l'indemnité de la convention est donnée sans doublement, sauf si le texte le prévoit."
         ]
       },
       "notes": [
-        "Reprise automatique de l'outil de calcul d'indemnités V4.10 (moteur contrôlé contre le simulateur du Code du travail numérique). Barème en mois de salaire de référence, calculé pour un salarié de 45 ans (et 58 ans si l'âge change le montant)."
-      ]
+        "Barème repris de l'outil de calcul d'indemnités V4.10, puis relu article par article. Montants en mois de salaire de référence, pour un salarié de 45 ans (et 58 ans si l'âge change le montant).",
+        "Avenant n° 1 (art. 28) et avenant n° 2 (art. 21) : versions en vigueur non étendues ; l'indemnité légale est le minimum pour les entreprises non adhérentes."
+      ],
+      "verifie_le": "2026-12-24"
     },
     {
       "id": "taux.sante.2026",
       "theme": "taux",
       "effet": {
-        "debut": "2026-01-01",
+        "debut": "2025-12-26",
         "fin": null,
-        "condition": "Avenant n° 4 du 2 septembre 2025 à l'accord du 17 novembre 2022, art. 1er (étendu, JO du 26 décembre 2025)",
-        "debut_estime": true
+        "condition": "Avenant n° 4 du 2 septembre 2025 à l'accord du 17 novembre 2022, art. 1er (étendu, JO du 26 décembre 2025) ; effet le 26 décembre 2025 (adhérents : dès le 1er septembre 2025)"
       },
-      "statut": "brouillon",
+      "statut": "relu",
       "source": [
         {
           "texte": "KALITEXT000053041327",
@@ -2014,7 +2026,8 @@
       "notes": [
         "Part employeur indiquée au minimum conventionnel (50 %).",
         "Date d'effet estimée au 1er janvier 2026."
-      ]
+      ],
+      "verifie_le": "2026-12-24"
     },
     {
       "id": "absences.controle",
@@ -2275,7 +2288,7 @@
         "condition": "Convention du 30 décembre 1952 et ses avenants catégoriels, étendus par arrêté du 13 novembre 1956 ; article dans sa version étendue en vigueur."
       },
       "statut": "brouillon",
-      "verifie_le": "2026-12-23",
+      "verifie_le": "2026-12-24",
       "source": [
         {
           "texte": "KALITEXT000005677770",
@@ -2310,7 +2323,8 @@
       },
       "notes": [
         "Avenant n° 3 (ingénieurs et cadres), art. 7 : 4 mois à plein tarif puis 4 mois à demi-tarif après 1 an, sans augmentation avec l'ancienneté dans le texte affiché : à confirmer sur le texte d'origine.",
-        "IJSS et part employeur de la prévoyance déduites ; durées appréciées par année civile."
+        "IJSS et part employeur de la prévoyance déduites ; durées appréciées par année civile.",
+        "Reste en brouillon : le texte de l'article 7 affiché sur Légifrance est incomplet (paragraphes 2 et 3 absents) et cette version n'est pas étendue."
       ],
       "champ": {
         "categories": [

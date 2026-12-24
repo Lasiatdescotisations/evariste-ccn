@@ -1042,9 +1042,9 @@
       "effet": {
         "debut": "2026-11-24",
         "debut_estime": true,
-        "condition": "Règle en vigueur à la date de l'outil de calcul d'indemnités V4.10 (novembre 2026) ; date d'effet du texte non relevée."
+        "condition": "Barème en vigueur en novembre 2026 (outil V4.10), relu le 24 décembre 2026 ; date d'effet du texte non relevée."
       },
-      "statut": "brouillon",
+      "statut": "relu",
       "source": [
         {
           "texte": "KALITEXT000039179294",
@@ -1279,7 +1279,7 @@
             ],
             "salaries": "Ouvriers et employés",
             "formule": "Déchets départ volontaire (art. 2.24.1) : 1,5/10 de mois par année × 10 = 1,5 mois",
-            "anciennete_min_mois": 6,
+            "anciennete_min_mois": 1,
             "comparaison_legal": "plus_favorable",
             "bareme": [
               {
@@ -1545,7 +1545,7 @@
             ],
             "salaries": "Techniciens et agents de maîtrise",
             "formule": "Déchets départ volontaire (art. 2.24.1) : 1,5/10 de mois par année × 10 = 1,5 mois",
-            "anciennete_min_mois": 6,
+            "anciennete_min_mois": 1,
             "comparaison_legal": "plus_favorable",
             "bareme": [
               {
@@ -1811,7 +1811,7 @@
             ],
             "salaries": "Cadres",
             "formule": "Déchets départ volontaire (art. 2.24.1) : 2,5/10 de mois par année × 10 = 2,5 mois",
-            "anciennete_min_mois": 6,
+            "anciennete_min_mois": 1,
             "comparaison_legal": "plus_favorable",
             "bareme": [
               {
@@ -1875,12 +1875,13 @@
         "notes": [
           "Relu sur Légifrance (art. 2.22 et 2.24). Licenciement (art. 2.22) : ouvriers et employés, barème légal ; TAM jusqu'à 10 ans 1/4 de mois par année, au-delà de 10 ans 1/5 jusqu'à 10 ans puis 2/5 ; cadres de moins de 3 ans 1/4 de mois par année, à partir de 3 ans 1/5 (moins de 3 ans), 2/5 (3 à 10 ans) et 1/2 (au-delà), par tranches ; salaire le plus favorable des 12 ou 3 derniers mois.",
           "Départ volontaire (art. 2.24.1) : 1,5/10 de mois par année (ouvriers, employés, TAM), 2,5/10 (cadres). Mise à la retraite (art. 2.24.2) : 1/4 puis 1/3 de mois par année (ouvriers, employés, TAM), 3/10 puis 1/3 (cadres) ; au moins l'indemnité légale.",
-          "Inaptitude d'origine professionnelle : l'indemnité conventionnelle est doublée (lecture de l'outil de calcul d'indemnités)."
+          "Inaptitude d'origine professionnelle : la loi double l'indemnité légale (L1226-14) ; l'indemnité de la convention est donnée sans doublement, sauf si le texte le prévoit."
         ]
       },
       "notes": [
-        "Reprise automatique de l'outil de calcul d'indemnités V4.10 (moteur contrôlé contre le simulateur du Code du travail numérique). Barème en mois de salaire de référence, calculé pour un salarié de 45 ans (et 58 ans si l'âge change le montant)."
-      ]
+        "Barème repris de l'outil de calcul d'indemnités V4.10, puis relu article par article. Montants en mois de salaire de référence, pour un salarié de 45 ans (et 58 ans si l'âge change le montant)."
+      ],
+      "verifie_le": "2026-12-24"
     },
     {
       "id": "taux.prevoyance.2026",
@@ -1890,7 +1891,7 @@
         "fin": null,
         "condition": "Convention, art. 6.15 (version étendue, JO du 2 avril 2026)"
       },
-      "statut": "brouillon",
+      "statut": "relu",
       "source": [
         {
           "texte": "KALITEXT000039179294",
@@ -1922,7 +1923,8 @@
             "repartition": "À la charge exclusive de l'employeur"
           }
         ]
-      }
+      },
+      "verifie_le": "2026-12-24"
     },
     {
       "id": "contrats.controle",

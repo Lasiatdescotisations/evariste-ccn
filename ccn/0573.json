@@ -1562,9 +1562,9 @@
       "effet": {
         "debut": "2026-11-24",
         "debut_estime": true,
-        "condition": "Règle en vigueur à la date de l'outil de calcul d'indemnités V4.10 (novembre 2026) ; date d'effet du texte non relevée."
+        "condition": "Barème en vigueur en novembre 2026 (outil V4.10), relu le 24 décembre 2026 ; date d'effet du texte non relevée."
       },
-      "statut": "brouillon",
+      "statut": "relu",
       "source": [
         {
           "texte": "KALITEXT000005673619",
@@ -1589,6 +1589,27 @@
           "article": "KALIARTI000026802057",
           "num": "4 de l’Avenant I relatif aux cadres",
           "titre_texte": "Avenant I relatif aux cadres"
+        },
+        {
+          "texte": "KALITEXT000005673619",
+          "article": "KALIARTI000026801989",
+          "num": "41",
+          "titre_texte": "Convention collective nationale de commerces de gros du 23 juin 1970. Etendue par arrêté du 15 juin 1972 JONC 29 août 1972. Mise à jour par accord du 27 septembre 1984 étendu par arrêté du 4 février 1985 JORF 16 février 1985.",
+          "extension": "1972-08-29"
+        },
+        {
+          "texte": "KALITEXT000005673629",
+          "article": "KALIARTI000005836506",
+          "num": "5",
+          "titre_texte": "Avenant I relatif aux cadres",
+          "extension": null
+        },
+        {
+          "texte": "KALITEXT000026802073",
+          "article": "KALIARTI000026802066",
+          "num": "5",
+          "titre_texte": "Avenant II relatif aux agents de maîtrise et techniciens, secteur alimentaire",
+          "extension": null
         }
       ],
       "parametres": {
@@ -2436,23 +2457,23 @@
           "Licenciement (art. 37 et avenants I et II) : seuil de 1 an d'ancienneté ; employés 1/5 de mois par année + 2/15 au-delà de 10 ans ; agents de maîtrise 2/10 + 2/15 au-delà de 10 ans ; cadres 2/10 jusqu'à 5 ans, puis 3/10 (années 1 à 9), 4/10 (10e à 19e), 5/10 (à partir de la 20e), plafond 12 mois, majoration de 15 % (50 à 55 ans) ou 20 % (55 ans et plus) avec 15 ans d'ancienneté.",
           "Agents de maîtrise licenciés pour motif économique à 55 ans et plus avec 15 ans d'ancienneté (licenciement pour motif économique) : 2/10 jusqu'à 9 ans, 3/10 ensuite, majoration de 20 %, plafond de 6 mois ; plafond majoration comprise (lecture arbitrée par l'auteur).",
           "Relu sur Légifrance (art. 37, 41 ; avenant I cadres, art. 4 et 5 ; avenant II agents de maîtrise, art. 4 et 5). Allocation de retraite, départ ou mise (taux appliqué à toutes les années de présence, salaire des 12 derniers mois) : employés 1/10 de mois par année dès 2 ans, plafond 3 mois ; agents de maîtrise 2/20 par année, plus 1/20 par année au-delà de 10 ans pour ceux qui ont plus de 15 ans, plafond 6 mois ; cadres 2/20 par année de 2 à 9 ans, 3/20 de 10 à 19 ans, 4/20 à partir de 20 ans (taux de la tranche atteinte appliqué à toutes les années), plafond 6 mois. En mise à la retraite, jamais moins que l'indemnité légale.",
-          "Inaptitude d'origine professionnelle : l'indemnité conventionnelle est doublée (lecture de l'outil de calcul d'indemnités)."
+          "Inaptitude d'origine professionnelle : la loi double l'indemnité légale (L1226-14) ; l'indemnité de la convention est donnée sans doublement, sauf si le texte le prévoit."
         ]
       },
       "notes": [
-        "Reprise automatique de l'outil de calcul d'indemnités V4.10 (moteur contrôlé contre le simulateur du Code du travail numérique). Barème en mois de salaire de référence, calculé pour un salarié de 45 ans (et 58 ans si l'âge change le montant)."
-      ]
+        "Barème repris de l'outil de calcul d'indemnités V4.10, puis relu article par article. Montants en mois de salaire de référence, pour un salarié de 45 ans (et 58 ans si l'âge change le montant)."
+      ],
+      "verifie_le": "2026-12-24"
     },
     {
       "id": "taux.prevoyance.2025",
       "theme": "taux",
       "effet": {
-        "debut": "2025-12-11",
+        "debut": "2026-07-01",
         "fin": null,
-        "condition": "Accord du 17 septembre 2025 (prévoyance cadres), étendu le 11 décembre 2025 ; Date d'effet non relevée : date de l'arrêté d'extension",
-        "debut_estime": true
+        "condition": "Accord du 17 septembre 2025 (prévoyance cadres), étendu le 11 décembre 2025 ; effet le 1er juillet 2026 (art. 10 : au plus tôt le 1er juillet 2026)"
       },
-      "statut": "brouillon",
+      "statut": "relu",
       "source": [
         {
           "texte": "KALITEXT000053320369",
@@ -2475,7 +2496,8 @@
             "condition": "Dont au moins 0,76 % pour la garantie décès"
           }
         ]
-      }
+      },
+      "verifie_le": "2026-12-24"
     },
     {
       "id": "taux.paritarisme.2025",
@@ -2485,7 +2507,7 @@
         "fin": null,
         "condition": "Avenant n° 1 du 15 mai 2025 à l'accord du 23 juin 2020"
       },
-      "statut": "brouillon",
+      "statut": "relu",
       "source": [
         {
           "texte": "KALITEXT000042463567",
@@ -2506,7 +2528,8 @@
             "condition": "Évolue comme les minima conventionnels"
           }
         ]
-      }
+      },
+      "verifie_le": "2026-12-24"
     },
     {
       "id": "absences.controle",

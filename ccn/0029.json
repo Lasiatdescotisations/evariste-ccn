@@ -69,7 +69,8 @@
       "notes": [
         "Montant relevé sur un site secondaire, recommandation absente de KALI au 18/12/2026 : à confirmer sur le texte agréé.",
         "Salaire de base réel = coefficient de base conventionnel du métier (annexe I, regroupements de métiers) × valeur du point ; la valeur du point n'est pas publiée dans KALI.",
-        "SMC inférieur au SMIC en vigueur (1 897,35 €) : le SMIC s'applique."
+        "SMC inférieur au SMIC en vigueur (1 897,35 €) : le SMIC s'applique.",
+        "Reste en brouillon : recommandation patronale absente de Légifrance, montant relevé sur un site secondaire."
       ]
     },
     {
@@ -1258,9 +1259,9 @@
       "effet": {
         "debut": "2026-11-24",
         "debut_estime": true,
-        "condition": "Règle en vigueur à la date de l'outil de calcul d'indemnités V4.10 (novembre 2026) ; date d'effet du texte non relevée."
+        "condition": "Barème en vigueur en novembre 2026 (outil V4.10), relu le 24 décembre 2026 ; date d'effet du texte non relevée."
       },
-      "statut": "brouillon",
+      "statut": "relu",
       "source": [
         {
           "texte": "KALITEXT000029787837",
@@ -1688,12 +1689,13 @@
         "notes": [
           "Licenciement (art. 15.02.3, dénoncé : « non en vigueur » sur Légifrance, relu le 04/12/2026) : le minimum légal s'applique ; assiette la plus favorable entre 1/12 des 12 mois et 1/3 des 3 mois.",
           "Départ volontaire (art. 15.03.2.2, relu sur Légifrance, non étendu) : à partir de 10 ans, 1 mois de 10 à 14 ans, 2 de 15 à 19, 4 de 20 à 24, 5 de 25 à 29, 6 à partir de 30 ans, sauf dispositions légales plus favorables. Mise à la retraite (art. 15.03.1.2) : allocation légale.",
-          "Inaptitude d'origine professionnelle : l'indemnité conventionnelle est doublée (lecture de l'outil de calcul d'indemnités)."
+          "Inaptitude d'origine professionnelle : la loi double l'indemnité légale (L1226-14) ; l'indemnité de la convention est donnée sans doublement, sauf si le texte le prévoit."
         ]
       },
       "notes": [
-        "Reprise automatique de l'outil de calcul d'indemnités V4.10 (moteur contrôlé contre le simulateur du Code du travail numérique). Barème en mois de salaire de référence, calculé pour un salarié de 45 ans (et 58 ans si l'âge change le montant)."
-      ]
+        "Barème repris de l'outil de calcul d'indemnités V4.10, puis relu article par article. Montants en mois de salaire de référence, pour un salarié de 45 ans (et 58 ans si l'âge change le montant)."
+      ],
+      "verifie_le": "2026-12-24"
     },
     {
       "id": "taux.sante.2024",
@@ -1703,7 +1705,7 @@
         "fin": null,
         "condition": "1er juillet 2024 (additif n° 6 du 12 mars 2024)"
       },
-      "statut": "brouillon",
+      "statut": "relu",
       "source": [
         {
           "texte": "KALITEXT000050329315",
@@ -1741,7 +1743,8 @@
         "adherents": [
           "FEHAP"
         ]
-      }
+      },
+      "verifie_le": "2026-12-24"
     },
     {
       "id": "taux.prevoyance.2019",
@@ -1751,7 +1754,7 @@
         "fin": null,
         "condition": "Art. 14.05 (avenant n° 2022-03 du 21 juin 2022)"
       },
-      "statut": "brouillon",
+      "statut": "relu",
       "source": [
         {
           "texte": "KALITEXT000029787837",
@@ -1779,7 +1782,8 @@
         "adherents": [
           "FEHAP"
         ]
-      }
+      },
+      "verifie_le": "2026-12-24"
     },
     {
       "id": "maladie.maternite",

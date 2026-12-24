@@ -1100,13 +1100,30 @@
       "effet": {
         "debut": "2026-11-24",
         "debut_estime": true,
-        "condition": "Règle en vigueur à la date de l'outil de calcul d'indemnités V4.10 (novembre 2026) ; date d'effet du texte non relevée."
+        "condition": "Barème en vigueur en novembre 2026 (outil V4.10), relu le 24 décembre 2026 ; date d'effet du texte non relevée."
       },
-      "statut": "brouillon",
+      "statut": "relu",
       "source": [
         {
-          "num": "Indemnités de rupture",
-          "url": "https://code.travail.gouv.fr/outils/indemnite-licenciement"
+          "texte": "KALITEXT000005666342",
+          "article": "KALIARTI000005816219",
+          "num": "223.2",
+          "titre_texte": "Convention collective nationale des pompes funèbres du 1er mars 1974. Etendue par arrêté du 17 décembre 1993 JORF 28 janvier 1994.",
+          "extension": "1994-01-28"
+        },
+        {
+          "texte": "KALITEXT000005666342",
+          "article": "KALIARTI000005816222",
+          "num": "223.4",
+          "titre_texte": "Convention collective nationale des pompes funèbres du 1er mars 1974. Etendue par arrêté du 17 décembre 1993 JORF 28 janvier 1994.",
+          "extension": "1994-01-28"
+        },
+        {
+          "texte": "KALITEXT000005666342",
+          "article": "KALIARTI000020049139",
+          "num": "224.2",
+          "titre_texte": "Convention collective nationale des pompes funèbres du 1er mars 1974. Etendue par arrêté du 17 décembre 1993 JORF 28 janvier 1994.",
+          "extension": "1994-01-28"
         }
       ],
       "parametres": {
@@ -1294,7 +1311,7 @@
             ],
             "salaries": "Ouvriers, administratifs, techniciens, maîtrise",
             "formule": "Pompes funèbres (art. 223.2) : 10 an(s) retenus (trimestre commencé compté) : 10 % + 25 % de 4 à 12 ans + 35 % au-delà = 2,5 mois",
-            "anciennete_min_mois": 6,
+            "anciennete_min_mois": 1,
             "comparaison_legal": "variable",
             "bareme": [
               {
@@ -1426,7 +1443,7 @@
             ],
             "salaries": "Ouvriers, administratifs, techniciens, maîtrise",
             "formule": "Pompes funèbres départ retraite (art. 224.2) : le plus élevé de la moitié de l'indemnité de licenciement (1,25) et de 1/10 + 1/15 au-delà de 10 ans (1) = 1,25 mois",
-            "anciennete_min_mois": 6,
+            "anciennete_min_mois": 1,
             "comparaison_legal": "plus_favorable",
             "bareme": [
               {
@@ -1668,7 +1685,7 @@
             ],
             "salaries": "Cadres et assimilés",
             "formule": "Pompes funèbres (art. 223.2) : 10 an(s) retenus (trimestre commencé compté) : 10 % + 25 % de 4 à 12 ans + 40 % au-delà = 2,5 mois",
-            "anciennete_min_mois": 6,
+            "anciennete_min_mois": 1,
             "comparaison_legal": "variable",
             "bareme": [
               {
@@ -1800,7 +1817,7 @@
             ],
             "salaries": "Cadres et assimilés",
             "formule": "Pompes funèbres départ retraite (art. 224.2) : le plus élevé de la moitié de l'indemnité de licenciement (1,25) et de 1/10 + 1/15 au-delà de 10 ans (1) = 1,25 mois",
-            "anciennete_min_mois": 6,
+            "anciennete_min_mois": 1,
             "comparaison_legal": "plus_favorable",
             "bareme": [
               {
@@ -1867,12 +1884,13 @@
           "Assiette conventionnelle : fixe moyen des 3 derniers mois + 1/12 des variables des 12 mois ; ici plus favorable des moyennes 12 / 3 mois.",
           "Retraite (art. 224.2) : départ = moitié de l'indemnité conventionnelle de licenciement, au moins 1/10 de mois par année + 1/15 au-delà de 10 ans ; mise à la retraite = moitié de l'indemnité conventionnelle, au moins le légal.",
           "Art. 223.1 supprimé : avant 2 ans, seul le légal s'applique. Art. 223.4 (relu) : avec 5 ans d'ancienneté, complément de 1 mois au-delà de 50 ans et de 2 mois au-delà de 55 ans, hors plafond ; non dû si le salarié bénéficie d'une garantie de ressources. Licenciement à 60 ans ou plus : l'indemnité de départ en retraite s'ajoute (calculée).",
-          "Inaptitude d'origine professionnelle : l'indemnité conventionnelle est doublée (lecture de l'outil de calcul d'indemnités)."
+          "Inaptitude d'origine professionnelle : la loi double l'indemnité légale (L1226-14) ; l'indemnité de la convention est donnée sans doublement, sauf si le texte le prévoit."
         ]
       },
       "notes": [
-        "Reprise automatique de l'outil de calcul d'indemnités V4.10 (moteur contrôlé contre le simulateur du Code du travail numérique). Barème en mois de salaire de référence, calculé pour un salarié de 45 ans (et 58 ans si l'âge change le montant)."
-      ]
+        "Barème repris de l'outil de calcul d'indemnités V4.10, puis relu article par article. Montants en mois de salaire de référence, pour un salarié de 45 ans (et 58 ans si l'âge change le montant)."
+      ],
+      "verifie_le": "2026-12-24"
     },
     {
       "id": "taux.sante.2017",
@@ -1880,10 +1898,9 @@
       "effet": {
         "debut": "2017-04-30",
         "fin": null,
-        "condition": "Accord du 17 mai 2016, étendu en avril 2017 ; Date d'effet non relevée : date de l'arrêté d'extension",
-        "debut_estime": true
+        "condition": "Accord du 17 mai 2016, étendu en avril 2017 ; effet le 30 avril 2017 (publication de l'arrêté d'extension ; adhérents : dès le 1er janvier 2016)"
       },
-      "statut": "brouillon",
+      "statut": "relu",
       "source": [
         {
           "texte": "KALITEXT000033136463",
@@ -1903,9 +1920,18 @@
             "taux": 1.14,
             "unite": "pourcent_pmss",
             "repartition": "50 % employeur, 50 % salarié"
+          },
+          {
+            "libelle": "Frais de santé : salarié (adhésion obligatoire)",
+            "salaries": "Alsace-Moselle",
+            "assiette": "PMSS",
+            "taux": 0.86,
+            "unite": "pourcent_pmss",
+            "repartition": "50 % employeur, 50 % salarié"
           }
         ]
-      }
+      },
+      "verifie_le": "2026-12-24"
     },
     {
       "id": "taux.paritarisme.2021",
@@ -1915,7 +1941,7 @@
         "fin": null,
         "condition": "Accord du 1er décembre 2020 (art. 7.1), montant fixé pour 2021"
       },
-      "statut": "brouillon",
+      "statut": "relu",
       "source": [
         {
           "texte": "KALITEXT000043710363",
@@ -1938,7 +1964,8 @@
       },
       "notes": [
         "Montant de 2021 ; il est ensuite fixé chaque année par la CPPNI, à vérifier pour l'année en cours."
-      ]
+      ],
+      "verifie_le": "2026-12-24"
     }
   ],
   "sans_disposition": {

@@ -812,15 +812,29 @@
       "effet": {
         "debut": "2026-11-24",
         "debut_estime": true,
-        "condition": "Règle en vigueur à la date de l'outil de calcul d'indemnités V4.10 (novembre 2026) ; date d'effet du texte non relevée."
+        "condition": "Barème en vigueur en novembre 2026 (outil V4.10), relu le 24 décembre 2026 ; date d'effet du texte non relevée."
       },
-      "statut": "brouillon",
+      "statut": "relu",
       "source": [
         {
           "texte": "KALITEXT000026803629",
           "article": "KALIARTI000046093607",
           "num": "4, Chapitre VI",
           "titre_texte": "Texte de base : Convention collective nationale des commerces de détail non alimentaires : antiquités, brocante, galeries d'art (œuvres d'art), arts de la table, coutellerie, droguerie, équipement du foyer, bazars, commerces ménagers, modélisme, jeux, jouets, puérinatalité, maroquinerie, instruments de musique, partitions et accessoires, presse et jeux de hasard ou pronostics, produits de la vape du 9 mai 2012 (avenant du 9 mai 2012)"
+        },
+        {
+          "texte": "KALITEXT000026803629",
+          "article": "KALIARTI000046093611",
+          "num": "6",
+          "titre_texte": "Convention collective nationale des commerces de détail non alimentaires : antiquités, brocante, galeries d'art (œuvres d'art), arts de la table, coutellerie, droguerie, équipement du foyer, bazars, commerces ménagers, modélisme, jeux, jouets, puérinatalité, maroquinerie, instruments de musique, partitions et accessoires, presse et jeux de hasard ou pronostics, produits de la vape du 9 mai 2012 (avenant du 9 mai 2012)",
+          "extension": "2014-01-04"
+        },
+        {
+          "texte": "KALITEXT000026803629",
+          "article": "KALIARTI000046093615",
+          "num": "8",
+          "titre_texte": "Convention collective nationale des commerces de détail non alimentaires : antiquités, brocante, galeries d'art (œuvres d'art), arts de la table, coutellerie, droguerie, équipement du foyer, bazars, commerces ménagers, modélisme, jeux, jouets, puérinatalité, maroquinerie, instruments de musique, partitions et accessoires, presse et jeux de hasard ou pronostics, produits de la vape du 9 mai 2012 (avenant du 9 mai 2012)",
+          "extension": "2014-01-04"
         }
       ],
       "parametres": {
@@ -1028,23 +1042,23 @@
         "notes": [
           "Relu sur Légifrance (chap. VI, art. 4, 6 et 8). Licenciement : après 8 mois ; 1/4 de mois par année jusqu'à 10 ans, 1/3 à partir de 10 ans, plus 1/15 par année à partir de 10 ans. Salaire le plus favorable des 12 ou 3 derniers mois.",
           "Départ volontaire (art. 6) : 1 mois après 10 ans, 1,5 après 15, 2 après 20, 2,5 après 25, 3 après 30 (« après N ans » = N ans révolus, lecture arbitrée par l'auteur), même salaire de référence. Mise à la retraite (art. 8) : au moins l'indemnité conventionnelle de licenciement.",
-          "Inaptitude d'origine professionnelle : l'indemnité conventionnelle est doublée (lecture de l'outil de calcul d'indemnités)."
+          "Inaptitude d'origine professionnelle : la loi double l'indemnité légale (L1226-14) ; l'indemnité de la convention est donnée sans doublement, sauf si le texte le prévoit."
         ]
       },
       "notes": [
-        "Reprise automatique de l'outil de calcul d'indemnités V4.10 (moteur contrôlé contre le simulateur du Code du travail numérique). Barème en mois de salaire de référence, calculé pour un salarié de 45 ans (et 58 ans si l'âge change le montant)."
-      ]
+        "Barème repris de l'outil de calcul d'indemnités V4.10, puis relu article par article. Montants en mois de salaire de référence, pour un salarié de 45 ans (et 58 ans si l'âge change le montant)."
+      ],
+      "verifie_le": "2026-12-24"
     },
     {
       "id": "taux.paritarisme.2020",
       "theme": "taux",
       "effet": {
-        "debut": "2020-11-06",
+        "debut": "2020-12-01",
         "fin": null,
-        "condition": "Accord du 27 juin 2019, étendu le 6 novembre 2020 ; Date d'effet non relevée : date de l'arrêté d'extension",
-        "debut_estime": true
+        "condition": "Accord du 27 juin 2019, étendu le 6 novembre 2020 ; effet le 1er décembre 2020 (art. 8)"
       },
-      "statut": "brouillon",
+      "statut": "relu",
       "source": [
         {
           "texte": "KALITEXT000041439724",
@@ -1069,10 +1083,11 @@
             "taux": 0.07,
             "taux_employeur": 0.07,
             "unite": "pourcent",
-            "condition": "Plafonnée par établissement selon l'effectif (500 € par an pour les plus petits)"
+            "condition": "Total par établissement plafonné à 500 € par an sous 20 salariés, 1 000 € à partir de 20"
           }
         ]
-      }
+      },
+      "verifie_le": "2026-12-24"
     },
     {
       "id": "absences.controle",

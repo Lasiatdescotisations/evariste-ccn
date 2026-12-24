@@ -1493,13 +1493,72 @@
       "effet": {
         "debut": "2026-11-24",
         "debut_estime": true,
-        "condition": "Règle en vigueur à la date de l'outil de calcul d'indemnités V4.10 (novembre 2026) ; date d'effet du texte non relevée."
+        "condition": "Barème en vigueur en novembre 2026 (outil V4.10), relu le 24 décembre 2026 ; date d'effet du texte non relevée."
       },
-      "statut": "brouillon",
+      "statut": "relu",
       "source": [
         {
-          "num": "Indemnités de rupture",
-          "url": "https://code.travail.gouv.fr/outils/indemnite-licenciement"
+          "texte": "KALITEXT000020377916",
+          "article": "KALIARTI000042201341",
+          "num": "9",
+          "titre_texte": "Convention collective nationale des entreprises du paysage du 10 octobre 2008",
+          "extension": "2009-03-25"
+        },
+        {
+          "texte": "KALITEXT000020377916",
+          "article": "KALIARTI000042201344",
+          "num": "9",
+          "titre_texte": "Convention collective nationale des entreprises du paysage du 10 octobre 2008",
+          "extension": "2009-03-25"
+        },
+        {
+          "texte": "KALITEXT000020377916",
+          "article": "KALIARTI000042201346",
+          "num": "10",
+          "titre_texte": "Convention collective nationale des entreprises du paysage du 10 octobre 2008",
+          "extension": "2009-03-25"
+        },
+        {
+          "texte": "KALITEXT000020377916",
+          "article": "KALIARTI000054490395",
+          "num": "12",
+          "titre_texte": "Convention collective nationale des entreprises du paysage du 10 octobre 2008",
+          "extension": "2009-03-25"
+        },
+        {
+          "texte": "KALITEXT000020377916",
+          "article": "KALIARTI000054490397",
+          "num": "11",
+          "titre_texte": "Convention collective nationale des entreprises du paysage du 10 octobre 2008",
+          "extension": "2009-03-25"
+        },
+        {
+          "texte": "KALITEXT000020377916",
+          "article": "KALIARTI000042201325",
+          "num": "11",
+          "titre_texte": "Convention collective nationale des entreprises du paysage du 10 octobre 2008",
+          "extension": "2009-03-25"
+        },
+        {
+          "texte": "KALITEXT000020377916",
+          "article": "KALIARTI000027909433",
+          "num": "13",
+          "titre_texte": "Convention collective nationale des entreprises du paysage du 10 octobre 2008",
+          "extension": "2009-03-25"
+        },
+        {
+          "texte": "KALITEXT000020377916",
+          "article": "KALIARTI000027909447",
+          "num": "12",
+          "titre_texte": "Convention collective nationale des entreprises du paysage du 10 octobre 2008",
+          "extension": "2009-03-25"
+        },
+        {
+          "texte": "KALITEXT000020377916",
+          "article": "KALIARTI000027909465",
+          "num": "12",
+          "titre_texte": "Convention collective nationale des entreprises du paysage du 10 octobre 2008",
+          "extension": "2009-03-25"
         }
       ],
       "parametres": {
@@ -1643,9 +1702,9 @@
             "motifs": [
               "mise_retraite"
             ],
-            "formule": "Paysage (art. 11-12) : 1/9 de mois par année d'ancienneté = 1,1111 mois",
+            "formule": "Plus favorable entre l'indemnité légale de licenciement et l'indemnité de départ de la convention : c'est toujours l'indemnité légale",
             "anciennete_min_mois": 8,
-            "comparaison_legal": "moins_favorable",
+            "comparaison_legal": "egal",
             "bareme": [
               {
                 "anciennete_mois": 12,
@@ -1664,52 +1723,54 @@
               },
               {
                 "anciennete_mois": 96,
-                "mois": 0.8889,
+                "mois": 2.0,
                 "legal": 2.0
               },
               {
                 "anciennete_mois": 120,
-                "mois": 1.1111,
+                "mois": 2.5,
                 "legal": 2.5
               },
               {
                 "anciennete_mois": 180,
-                "mois": 1.6667,
+                "mois": 4.1667,
                 "legal": 4.1667
               },
               {
                 "anciennete_mois": 240,
-                "mois": 2.2222,
+                "mois": 5.8333,
                 "legal": 5.8333
               },
               {
                 "anciennete_mois": 300,
-                "mois": 2.7778,
+                "mois": 7.5,
                 "legal": 7.5
               },
               {
                 "anciennete_mois": 360,
-                "mois": 3.3333,
+                "mois": 9.1667,
                 "legal": 9.1667
               },
               {
                 "anciennete_mois": 480,
-                "mois": 4.4444,
+                "mois": 12.5,
                 "legal": 12.5
               }
             ],
             "courbes": [
               {
-                "segments": "0:0 8:0.16666667:0.02083333 61:0.56481481:0.00925926"
+                "segments": "0:0 8:0.16666667:0.02083333 121:2.52777778:0.02777778"
               }
-            ]
+            ],
+            "renvoi_legal": true
           },
           {
             "motifs": [
               "depart_retraite"
             ],
-            "formule": "Paysage (art. 11-12) : 1/9 de mois par année d'ancienneté = 1,1111 mois",
-            "anciennete_min_mois": 96,
+            "salaries": "Ouvriers, employés, techniciens et agents de maîtrise",
+            "formule": "Annexes ouvriers et employés (art. 12) et TAM (art. 11) : 1/9 de mois par année d'ancienneté, à partir de plus de 5 ans",
+            "anciennete_min_mois": 61,
             "comparaison_legal": "plus_favorable",
             "bareme": [
               {
@@ -1768,19 +1829,86 @@
                 "segments": "0:0 61:0.56481481:0.00925926"
               }
             ]
+          },
+          {
+            "motifs": [
+              "depart_retraite"
+            ],
+            "salaries": "Cadres",
+            "formule": "Annexe cadres, art. 11 : 1/10 de mois par année de 2 à moins de 5 ans ; 1 mois de 5 à moins de 10 ans ; ensuite 1/10 par année + 1/15 par année au-delà de 10 ans",
+            "anciennete_min_mois": 24,
+            "comparaison_legal": "plus_favorable",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0.2,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 1,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 1,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 1.0,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 1.8333,
+                "legal": 1
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 2.6667,
+                "legal": 1.5
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 3.5,
+                "legal": 1.5
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 4.3333,
+                "legal": 2
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 6.0,
+                "legal": 2
+              }
+            ],
+            "courbes": [
+              {
+                "segments": "0:0 24:0.2:0.00833333 60:1 121:1.01388889:0.01388889"
+              }
+            ]
           }
         ],
         "notes": [
           "Licenciement (art. 9 et 10 des annexes, relus sur Légifrance) : 8 mois d'ancienneté, 1/4 de mois par année jusqu'à 10 ans puis 1/3 : identique au barème légal.",
-          "Départ volontaire à la retraite (art. 11 et 12) : plus de 5 ans d'ancienneté et pension à taux plein : 1/9 de mois par année d'ancienneté, au prorata des mois complets.",
+          "Départ volontaire à la retraite à taux plein : ouvriers, employés, techniciens et agents de maîtrise, 1/9 de mois par année après plus de 5 ans, au prorata des mois complets ; cadres, barème propre dès 2 ans (annexe cadres, art. 11).",
           "Mise à la retraite (art. 12 et 13) : le plus favorable entre l'indemnité légale et l'indemnité de départ conventionnelle ; préavis de 6 mois.",
           "Salaire de référence : le plus favorable entre 1/12 des 12 derniers mois et 1/3 des 3 derniers (primes annuelles au prorata).",
-          "Inaptitude d'origine professionnelle : l'indemnité conventionnelle est doublée (lecture de l'outil de calcul d'indemnités)."
+          "Inaptitude d'origine professionnelle : la loi double l'indemnité légale (L1226-14) ; l'indemnité de la convention est donnée sans doublement, sauf si le texte le prévoit."
         ]
       },
       "notes": [
-        "Reprise automatique de l'outil de calcul d'indemnités V4.10 (moteur contrôlé contre le simulateur du Code du travail numérique). Barème en mois de salaire de référence, calculé pour un salarié de 45 ans (et 58 ans si l'âge change le montant)."
-      ]
+        "Barème repris de l'outil de calcul d'indemnités V4.10, puis relu article par article. Montants en mois de salaire de référence, pour un salarié de 45 ans (et 58 ans si l'âge change le montant)."
+      ],
+      "verifie_le": "2026-12-24"
     },
     {
       "id": "absences.controle",

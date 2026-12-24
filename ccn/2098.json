@@ -1126,9 +1126,9 @@
       "effet": {
         "debut": "2026-11-24",
         "debut_estime": true,
-        "condition": "Règle en vigueur à la date de l'outil de calcul d'indemnités V4.10 (novembre 2026) ; date d'effet du texte non relevée."
+        "condition": "Barème en vigueur en novembre 2026 (outil V4.10), relu le 24 décembre 2026 ; date d'effet du texte non relevée."
       },
-      "statut": "brouillon",
+      "statut": "relu",
       "source": [
         {
           "texte": "KALITEXT000005679323",
@@ -1138,9 +1138,17 @@
         },
         {
           "texte": "KALITEXT000005679323",
-          "article": "KALIARTI000005850668",
-          "num": "3.1 de l’Avenant cadres",
-          "titre_texte": "Avenant cadres Convention collective nationale du 13 août 1999"
+          "article": "KALIARTI000005850680",
+          "num": "3.2",
+          "titre_texte": "Avenant cadres Convention collective nationale du 13 août 1999",
+          "extension": null
+        },
+        {
+          "texte": "KALITEXT000005679043",
+          "article": "KALIARTI000005850366",
+          "num": "19",
+          "titre_texte": "Convention collective nationale du personnel des prestataires de services dans le domaine du secteur tertiaire du 13 août 1999",
+          "extension": null
         }
       ],
       "parametres": {
@@ -1721,12 +1729,13 @@
           "Non-cadres (art. 19.2, relu sur Légifrance) : à partir de 2 ans, barème progressif par tranche : 1/10 de mois par année jusqu'à 5 ans, 1/7 de 6 à 10, 1/5 de 11 à 20, 1/4 de 21 à 30, 1/3 au-delà ; plafond 1 an de salaire. Toujours inférieur au légal, qui s'applique.",
           "Retraite (avenant cadres, art. 3.2, relu sur Légifrance) : allocation des cadres de 0,5 mois (2 à 5 ans), 1 mois après 5 ans, puis 2, 3, 4, 5 et 6 mois après 10, 15, 20, 25 et 30 ans ; « chaque période entamée donnera lieu à un calcul proportionnel » : progression linéaire entre deux paliers (lecture arbitrée par l'auteur). Non-cadres : pas d'allocation conventionnelle, minimum légal.",
           "Cadres (avenant, art. 3.1, relu sur Légifrance) : salaire de référence = 1/12 des 12 derniers mois.",
-          "Inaptitude d'origine professionnelle : l'indemnité conventionnelle est doublée (lecture de l'outil de calcul d'indemnités)."
+          "Inaptitude d'origine professionnelle : la loi double l'indemnité légale (L1226-14) ; l'indemnité de la convention est donnée sans doublement, sauf si le texte le prévoit."
         ]
       },
       "notes": [
-        "Reprise automatique de l'outil de calcul d'indemnités V4.10 (moteur contrôlé contre le simulateur du Code du travail numérique). Barème en mois de salaire de référence, calculé pour un salarié de 45 ans (et 58 ans si l'âge change le montant)."
-      ]
+        "Barème repris de l'outil de calcul d'indemnités V4.10, puis relu article par article. Montants en mois de salaire de référence, pour un salarié de 45 ans (et 58 ans si l'âge change le montant)."
+      ],
+      "verifie_le": "2026-12-24"
     },
     {
       "id": "taux.sante.2026",
@@ -1736,7 +1745,7 @@
         "fin": null,
         "condition": "1er janvier 2026 (avenant du 9 septembre 2025, étendu le 16 décembre 2025)"
       },
-      "statut": "brouillon",
+      "statut": "relu",
       "source": [
         {
           "texte": "KALITEXT000053320543",
@@ -1761,18 +1770,18 @@
       },
       "notes": [
         "Seul le taux de la base 1 est cité dans le texte relu ; bases 2 et 3 et régime local à relever."
-      ]
+      ],
+      "verifie_le": "2026-12-24"
     },
     {
       "id": "taux.formation.2026",
       "theme": "taux",
       "effet": {
-        "debut": "2026-07-03",
-        "fin": null,
-        "condition": "Avenant du 24 mars 2026, étendu le 3 juillet 2026 ; Date d'effet non relevée : date de l'arrêté d'extension",
-        "debut_estime": true
+        "debut": "2026-07-11",
+        "fin": "2026-12-31",
+        "condition": "Avenant du 24 mars 2026, étendu le 3 juillet 2026 ; effet le 11 juillet 2026 (publication de l'arrêté d'extension ; adhérents : exercices 2025 et 2026)"
       },
-      "statut": "brouillon",
+      "statut": "relu",
       "source": [
         {
           "texte": "KALITEXT000054337542",
@@ -1814,7 +1823,11 @@
             "assiette": "Masse salariale brute"
           }
         ]
-      }
+      },
+      "notes": [
+        "Avenant conclu pour les exercices 2025 et 2026 : il cesse de plein droit le 31 décembre 2026 (art. 4.1)."
+      ],
+      "verifie_le": "2026-12-24"
     },
     {
       "id": "taux.paritarisme.2015",
@@ -1824,7 +1837,7 @@
         "fin": null,
         "condition": "1er janvier 2015 (avenant du 24 novembre 2014 à l'accord du 28 octobre 2003)"
       },
-      "statut": "brouillon",
+      "statut": "relu",
       "source": [
         {
           "texte": "KALITEXT000030483215",
@@ -1843,10 +1856,11 @@
             "taux": 0.03,
             "taux_employeur": 0.03,
             "unite": "pourcent",
-            "condition": "Minimum de 23 € par an"
+            "condition": "Minimum 23 €, maximum 1 525 € par an ; entreprises sans salarié exclues"
           }
         ]
-      }
+      },
+      "verifie_le": "2026-12-24"
     },
     {
       "id": "absences.controle",

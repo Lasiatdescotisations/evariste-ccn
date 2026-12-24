@@ -1037,9 +1037,9 @@
       "effet": {
         "debut": "2026-11-24",
         "debut_estime": true,
-        "condition": "Règle en vigueur à la date de l'outil de calcul d'indemnités V4.10 (novembre 2026) ; date d'effet du texte non relevée."
+        "condition": "Barème en vigueur en novembre 2026 (outil V4.10), relu le 24 décembre 2026 ; date d'effet du texte non relevée."
       },
-      "statut": "brouillon",
+      "statut": "relu",
       "source": [
         {
           "texte": "KALITEXT000005675709",
@@ -1053,6 +1053,13 @@
           "titre_texte": "Convention collective nationale de la pâtisserie du 30 juin 1983",
           "article": "KALIARTI000005841361",
           "num": "24"
+        },
+        {
+          "texte": "KALITEXT000005675709",
+          "article": "KALIARTI000005841359",
+          "num": "23",
+          "titre_texte": "Convention collective nationale de la pâtisserie du 30 juin 1983. Etendue par arrêté du 29 décembre 1983 JONC 13 janvier 1984.",
+          "extension": "1984-01-13"
         }
       ],
       "parametres": {
@@ -1326,12 +1333,13 @@
         "notes": [
           "Relu sur Légifrance (art. 21, 23 et 24). Licenciement : calcul légal (art. 21, rédaction de l'avenant n° 116 du 19 mars 2026).",
           "Départ volontaire (art. 23) : 1 mois après 10 ans d'ancienneté dans la profession, 2 après 15, 3 après 20, 4 après 30 (« après N ans » = N ans révolus, lecture arbitrée par l'auteur ; ancienneté dans la profession : champ facultatif de la fiche, vide = ancienneté dans l'entreprise). Mise à la retraite (art. 24) : le plus élevé de l'indemnité de licenciement et de l'indemnité de départ.",
-          "Inaptitude d'origine professionnelle : l'indemnité conventionnelle est doublée (lecture de l'outil de calcul d'indemnités)."
+          "Inaptitude d'origine professionnelle : la loi double l'indemnité légale (L1226-14) ; l'indemnité de la convention est donnée sans doublement, sauf si le texte le prévoit."
         ]
       },
       "notes": [
-        "Reprise automatique de l'outil de calcul d'indemnités V4.10 (moteur contrôlé contre le simulateur du Code du travail numérique). Barème en mois de salaire de référence, calculé pour un salarié de 45 ans (et 58 ans si l'âge change le montant)."
-      ]
+        "Barème repris de l'outil de calcul d'indemnités V4.10, puis relu article par article. Montants en mois de salaire de référence, pour un salarié de 45 ans (et 58 ans si l'âge change le montant)."
+      ],
+      "verifie_le": "2026-12-24"
     },
     {
       "id": "taux.prevoyance.2024",
@@ -1341,7 +1349,7 @@
         "fin": null,
         "condition": "1er janvier 2024 (art. 48.4, version étendue en décembre 2023)"
       },
-      "statut": "brouillon",
+      "statut": "relu",
       "source": [
         {
           "texte": "KALITEXT000005675709",
@@ -1389,7 +1397,8 @@
             "unite": "pourcent"
           }
         ]
-      }
+      },
+      "verifie_le": "2026-12-24"
     },
     {
       "id": "taux.sante.2026",
@@ -1399,7 +1408,7 @@
         "fin": null,
         "condition": "1er janvier 2026 (art. 62, avenant n° 113 du 13 novembre 2025)"
       },
-      "statut": "brouillon",
+      "statut": "relu",
       "source": [
         {
           "texte": "KALITEXT000005675709",
@@ -1432,7 +1441,8 @@
       },
       "notes": [
         "Avenant étendu en décembre 2026 : appliqué au 1er janvier 2026 par les adhérents."
-      ]
+      ],
+      "verifie_le": "2026-12-24"
     },
     {
       "id": "taux.paritarisme.2025",
@@ -1442,7 +1452,7 @@
         "fin": null,
         "condition": "Art. 53.2, étendu en février 2025"
       },
-      "statut": "brouillon",
+      "statut": "relu",
       "source": [
         {
           "texte": "KALITEXT000005675709",
@@ -1470,7 +1480,8 @@
             "unite": "pourcent"
           }
         ]
-      }
+      },
+      "verifie_le": "2026-12-24"
     }
   ],
   "sans_disposition": {
