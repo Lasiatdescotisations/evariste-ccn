@@ -51,6 +51,51 @@
         }
       }
     },
+    "remplacee_par": {
+      "type": "object",
+      "description": "Convention qui remplace celle-ci à la date indiquée (fusion de branches). Les règles portent alors une fin la veille.",
+      "required": [
+        "idcc",
+        "date"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "idcc": {
+          "type": "string",
+          "pattern": "^[0-9]{4}$"
+        },
+        "date": {
+          "$ref": "#/$defs/date"
+        },
+        "texte": {
+          "type": "string"
+        }
+      }
+    },
+    "remplace": {
+      "type": "object",
+      "description": "Conventions remplacées par celle-ci à la date indiquée.",
+      "required": [
+        "idcc",
+        "date"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "idcc": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[0-9]{4}$"
+          }
+        },
+        "date": {
+          "$ref": "#/$defs/date"
+        },
+        "texte": {
+          "type": "string"
+        }
+      }
+    },
     "classifications": {
       "type": "array",
       "description": "Grilles de classification. Une même grille peut servir à plusieurs règles (minima, préavis…).",
@@ -1264,17 +1309,38 @@
                 "description": "Dates récurrentes de la prime, lues par l'échéancier de la page. Absent si l'article ne fixe pas de date (préciser alors `versement`).",
                 "items": {
                   "type": "object",
-                  "required": ["nature", "mois"],
+                  "required": [
+                    "nature",
+                    "mois"
+                  ],
                   "additionalProperties": false,
                   "properties": {
                     "nature": {
-                      "enum": ["paie", "limite", "appreciation"],
+                      "enum": [
+                        "paie",
+                        "limite",
+                        "appreciation"
+                      ],
                       "description": "paie : versée avec la paie du mois ; limite : versée au plus tard à cette date ; appreciation : date à laquelle s'apprécie une condition ou se calcule la prime."
                     },
-                    "mois": {"type": "integer", "minimum": 1, "maximum": 12},
-                    "jour": {"type": "integer", "minimum": 1, "maximum": 31},
-                    "texte": {"type": "string", "description": "Remplace le texte affiché par défaut."},
-                    "exercice": {"const": "precedent", "description": "La prime versée se rapporte à l'année civile précédente."}
+                    "mois": {
+                      "type": "integer",
+                      "minimum": 1,
+                      "maximum": 12
+                    },
+                    "jour": {
+                      "type": "integer",
+                      "minimum": 1,
+                      "maximum": 31
+                    },
+                    "texte": {
+                      "type": "string",
+                      "description": "Remplace le texte affiché par défaut."
+                    },
+                    "exercice": {
+                      "const": "precedent",
+                      "description": "La prime versée se rapporte à l'année civile précédente."
+                    }
                   }
                 }
               },
