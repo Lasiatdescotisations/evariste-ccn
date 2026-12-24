@@ -1019,6 +1019,195 @@
       ]
     },
     {
+      "id": "primes.2022",
+      "theme": "primes",
+      "effet": {
+        "debut": "2022-10-12",
+        "fin": "2026-11-19",
+        "condition": "Article 8 modifié par l'avenant du 7 juin 2022, étendu (JO du 11 octobre 2022) ; adhérents : 7 juin 2022."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-24",
+      "source": [
+        {
+          "texte": "KALITEXT000005671152",
+          "titre_texte": "Convention collective nationale de la pharmacie d'officine du 3 décembre 1997",
+          "article": "KALIARTI000046291264",
+          "num": "8",
+          "extension": "2022-10-11"
+        },
+        {
+          "texte": "KALITEXT000032730272",
+          "titre_texte": "Annexe II : Formation professionnelle tout au long de la vie (Accord du 7 mars 2016)",
+          "article": "KALIARTI000032730388",
+          "num": "16.3"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "autre",
+            "libelle": "Prime de personnel polyglotte (usage régulier d'une langue étrangère)",
+            "taux": 8,
+            "assiette": "salaire minimum du coefficient",
+            "periodicite": "mensuelle",
+            "formules": [
+              {
+                "nom": "Prime mensuelle",
+                "calcul": "minimum * 8%",
+                "variables": [
+                  {
+                    "id": "minimum",
+                    "libelle": "Salaire minimum du coefficient",
+                    "unite": "€"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "autre",
+            "libelle": "Prime de travail en sous-sol (plus de la moitié du temps)",
+            "taux": 10,
+            "assiette": "salaire minimum du coefficient",
+            "periodicite": "mensuelle",
+            "formules": [
+              {
+                "nom": "Prime mensuelle",
+                "calcul": "minimum * 10%",
+                "variables": [
+                  {
+                    "id": "minimum",
+                    "libelle": "Salaire minimum du coefficient",
+                    "unite": "€"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "assiette": "Valeur du point",
+            "libelle": "Prime tutorale : 15 points conventionnels par mois",
+            "periodicite": "mensuelle",
+            "type": "autre",
+            "versement": "Pendant l'exercice effectif des fonctions de maître d'apprentissage ou de tuteur ; en vigueur depuis le 16/10/2016 (contrôle du 22/12/2026)"
+          },
+          {
+            "type": "autre",
+            "libelle": "Prime de CQP Dermo-cosmétique pharmaceutique : 30 fois la valeur du point",
+            "montant": 158.34,
+            "periodicite": "mensuelle",
+            "assiette": "Valeur du point conventionnel (5,278 € depuis le 17 avril 2026)",
+            "versement": "Préparateurs et pharmaciens adjoints titulaires, s'ils pratiquent les activités du CQP",
+            "formules": [
+              {
+                "nom": "Prime mensuelle",
+                "calcul": "30 * point",
+                "variables": [
+                  {
+                    "id": "point",
+                    "libelle": "Valeur du point",
+                    "unite": "€",
+                    "defaut": 5.278
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "autre",
+            "libelle": "Prime de CQP Produits cosmétiques et d'hygiène : 20 fois la valeur du point",
+            "montant": 105.56,
+            "periodicite": "mensuelle",
+            "assiette": "Valeur du point conventionnel (5,278 € depuis le 17 avril 2026)",
+            "versement": "Salariés titulaires, s'ils pratiquent les activités du CQP",
+            "formules": [
+              {
+                "nom": "Prime mensuelle",
+                "calcul": "20 * point",
+                "variables": [
+                  {
+                    "id": "point",
+                    "libelle": "Valeur du point",
+                    "unite": "€",
+                    "defaut": 5.278
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "autre",
+            "libelle": "Prime de CQP Dispensation de matériel médical à l'officine : 40 fois la valeur du point",
+            "montant": 211.12,
+            "periodicite": "mensuelle",
+            "assiette": "Valeur du point conventionnel (5,278 € depuis le 17 avril 2026)",
+            "versement": "Préparateurs et pharmaciens adjoints titulaires, s'ils pratiquent les activités du CQP",
+            "formules": [
+              {
+                "nom": "Prime mensuelle",
+                "calcul": "40 * point",
+                "variables": [
+                  {
+                    "id": "point",
+                    "libelle": "Valeur du point",
+                    "unite": "€",
+                    "defaut": 5.278
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "autre",
+            "libelle": "Prime pour réalisation de préparations pharmaceutiques : 25 fois la valeur du point",
+            "montant": 131.95,
+            "periodicite": "mensuelle",
+            "assiette": "Valeur du point conventionnel (5,278 € depuis le 17 avril 2026)",
+            "versement": "Préparateurs réalisant régulièrement des préparations allopathiques et homéopathiques",
+            "formules": [
+              {
+                "nom": "Prime mensuelle",
+                "calcul": "25 * point",
+                "variables": [
+                  {
+                    "id": "point",
+                    "libelle": "Valeur du point",
+                    "unite": "€",
+                    "defaut": 5.278
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "autre",
+            "libelle": "Prime du titre de conseiller en dermo-cosmétique (ancien titre)",
+            "taux": 10,
+            "assiette": "salaire minimum du coefficient",
+            "periodicite": "mensuelle",
+            "formules": [
+              {
+                "nom": "Prime mensuelle",
+                "calcul": "minimum * 10%",
+                "variables": [
+                  {
+                    "id": "minimum",
+                    "libelle": "Salaire minimum du coefficient",
+                    "unite": "€"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "notes": [
+        "Langues étrangères : + 4 points de pourcentage par langue supplémentaire.",
+        "Primes de langues et de sous-sol au prorata des heures ; ces primes figurent sur une ligne distincte du bulletin et ne modifient pas le coefficient."
+      ]
+    },
+    {
       "id": "primes.2019",
       "theme": "primes",
       "effet": {

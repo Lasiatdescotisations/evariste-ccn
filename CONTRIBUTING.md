@@ -11,7 +11,7 @@ Vous ne voulez pas modifier vous-même ? Utilisez **« Signaler une erreur »** 
 
 ## Règles de rédaction
 
-- **Une nouvelle version ne remplace pas l'ancienne** : on clôt la règle précédente (`effet.fin`) et on en ajoute une nouvelle, pour garder l'historique.
+- **Une nouvelle version ne remplace pas l'ancienne** : on clôt la règle précédente (`effet.fin`) et on en ajoute une nouvelle, avec le même identifiant, date mise à part (`minima.2025`, `minima.2026`) : la page range l'ancienne sous la nouvelle. Seule la correction d'une erreur modifie une règle en place.
 - **Date d'effet** : celle qui s'applique à toutes les entreprises de la branche (en général après l'extension). Un texte non étendu va dans `champ.adherents`.
 - **Statut** : `brouillon` (extrait, non relu), `relu` (recoupé avec le texte, avec `verifie_le`), `valide`.
 - **sans_disposition** : thème vérifié pour lequel la convention ne prévoit rien de plus que la loi.

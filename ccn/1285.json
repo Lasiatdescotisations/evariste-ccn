@@ -3963,6 +3963,56 @@
       ]
     },
     {
+      "id": "deplacements.controle.2024",
+      "theme": "deplacements",
+      "effet": {
+        "debut": "2024-09-01",
+        "fin": "2026-09-19",
+        "condition": "Accord du 2 mai 2024, étendu (JO du 9 août 2024), applicable au 1er septembre 2024 pour les défraiements."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-24",
+      "source": [
+        {
+          "texte": "KALITEXT000049949387",
+          "titre_texte": "Accord du 2 mai 2024 relatif aux salaires pour l'année 2024",
+          "article": "KALIARTI000049949399",
+          "num": "2",
+          "extension": "2024-08-09"
+        }
+      ],
+      "parametres": {
+        "frais": [
+          {
+            "type": "grand_deplacement",
+            "libelle": "Indemnité de déplacement (journée complète)",
+            "montant": 115.7,
+            "condition": "Ventilée en 2 repas, chambre et petit déjeuner",
+            "article": "VIII.2"
+          },
+          {
+            "type": "repas",
+            "libelle": "Chaque repas principal",
+            "montant": 20.7,
+            "article": "VIII.2"
+          },
+          {
+            "type": "chambre",
+            "libelle": "Chambre et petit déjeuner",
+            "montant": 74.3,
+            "article": "VIII.2"
+          },
+          {
+            "type": "petit_dejeuner",
+            "libelle": "Petit déjeuner seul",
+            "montant": 7.3,
+            "condition": "Indemnité de petit déjeuner déconnectée de la nuitée",
+            "article": "VIII.2"
+          }
+        ]
+      }
+    },
+    {
       "id": "deplacements.controle",
       "theme": "deplacements",
       "effet": {
