@@ -1104,9 +1104,9 @@
       "effet": {
         "debut": "2026-11-24",
         "debut_estime": true,
-        "condition": "Règle en vigueur à la date de l'outil de calcul d'indemnités V4.10 (novembre 2026) ; date d'effet du texte non relevée."
+        "condition": "Barème en vigueur en novembre 2026 (outil V4.10), relu le 24 décembre 2026 ; date d'effet du texte non relevée."
       },
-      "statut": "brouillon",
+      "statut": "relu",
       "source": [
         {
           "texte": "KALITEXT000005643372",
@@ -1137,7 +1137,8 @@
               "inaptitude_non_pro",
               "rupture_conventionnelle"
             ],
-            "formule": "Confiserie licenciement (art. 18) : 1/5 de mois × 10 an(s) = 2 mois",
+            "salaries": "Employés et ouvriers",
+            "formule": "Art. 18 : 1/10 de mois par année de 2 à 5 ans d'ancienneté ; 1/5 de mois par année depuis l'entrée dès 5 ans",
             "anciennete_min_mois": 24,
             "comparaison_legal": "moins_favorable",
             "bareme": [
@@ -1153,7 +1154,7 @@
               },
               {
                 "anciennete_mois": 60,
-                "mois": 1,
+                "mois": 1.0,
                 "legal": 1.25
               },
               {
@@ -1163,32 +1164,32 @@
               },
               {
                 "anciennete_mois": 120,
-                "mois": 2,
+                "mois": 2.0,
                 "legal": 2.5
               },
               {
                 "anciennete_mois": 180,
-                "mois": 3,
+                "mois": 3.0,
                 "legal": 4.1667
               },
               {
                 "anciennete_mois": 240,
-                "mois": 4,
+                "mois": 4.0,
                 "legal": 5.8333
               },
               {
                 "anciennete_mois": 300,
-                "mois": 5,
+                "mois": 5.0,
                 "legal": 7.5
               },
               {
                 "anciennete_mois": 360,
-                "mois": 6,
+                "mois": 6.0,
                 "legal": 9.1667
               },
               {
                 "anciennete_mois": 480,
-                "mois": 8,
+                "mois": 8.0,
                 "legal": 12.5
               }
             ],
@@ -1200,9 +1201,155 @@
           },
           {
             "motifs": [
+              "licenciement",
+              "inaptitude_non_pro",
+              "rupture_conventionnelle"
+            ],
+            "salaries": "Agents de maîtrise",
+            "formule": "Annexe I, art. 8 : 3/10 de mois par année jusqu'à 10 ans, 4/10 de 10 à 25 ans (25 ans au plus)",
+            "anciennete_min_mois": 1,
+            "comparaison_legal": "variable",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0.3,
+                "legal": 0.25
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0.6,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 1.5,
+                "legal": 1.25
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 2.4,
+                "legal": 2.0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 3.0,
+                "legal": 2.5
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 5.0,
+                "legal": 4.1667
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 7.0,
+                "legal": 5.8333
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 9.0,
+                "legal": 7.5
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 9.0,
+                "legal": 9.1667
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 9.0,
+                "legal": 12.5
+              }
+            ],
+            "courbes": [
+              {
+                "segments": "0:0:0.025 121:3.03333333:0.03333333 301:9"
+              }
+            ]
+          },
+          {
+            "motifs": [
+              "licenciement",
+              "inaptitude_non_pro",
+              "rupture_conventionnelle"
+            ],
+            "salaries": "Cadres",
+            "formule": "Annexe I, art. 8 : 4/10 de mois par année jusqu'à 10 ans, 5/10 de 10 à 20 ans, 6/10 de 20 à 30 ans (30 ans au plus)",
+            "anciennete_min_mois": 1,
+            "comparaison_legal": "plus_favorable",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0.4,
+                "legal": 0.25
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0.8,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 2.0,
+                "legal": 1.25
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 3.2,
+                "legal": 2.0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 4.0,
+                "legal": 2.5
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 6.5,
+                "legal": 4.1667
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 9.0,
+                "legal": 5.8333
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 12.0,
+                "legal": 7.5
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 15.0,
+                "legal": 9.1667
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 15.0,
+                "legal": 12.5
+              }
+            ],
+            "courbes": [
+              {
+                "segments": "0:0:0.03333333 121:4.04166667:0.04166667 241:9.05:0.05 361:15"
+              }
+            ],
+            "courbes_eco": [
+              {
+                "segments": "0:0:0.03333333 121:4.04166667:0.04166667 241:9.05:0.05 361:15"
+              },
+              {
+                "age_min": 50,
+                "segments": "0:0:0.03333333 121:4.04166667:0.04166667 180:7.8:0.05 241:10.86:0.06 361:18"
+              }
+            ]
+          },
+          {
+            "motifs": [
               "inaptitude_pro"
             ],
-            "formule": "Confiserie licenciement (art. 18) : 1/5 de mois × 10 an(s) = 2 mois",
+            "salaries": "Employés et ouvriers",
+            "formule": "Art. 18 : 1/10 de mois par année de 2 à 5 ans d'ancienneté ; 1/5 de mois par année depuis l'entrée dès 5 ans",
             "anciennete_min_mois": 24,
             "comparaison_legal": "moins_favorable",
             "bareme": [
@@ -1218,7 +1365,7 @@
               },
               {
                 "anciennete_mois": 60,
-                "mois": 1,
+                "mois": 1.0,
                 "legal": 2.5
               },
               {
@@ -1228,38 +1375,170 @@
               },
               {
                 "anciennete_mois": 120,
-                "mois": 2,
+                "mois": 2.0,
                 "legal": 5.0
               },
               {
                 "anciennete_mois": 180,
-                "mois": 3,
+                "mois": 3.0,
                 "legal": 8.3333
               },
               {
                 "anciennete_mois": 240,
-                "mois": 4,
+                "mois": 4.0,
                 "legal": 11.6667
               },
               {
                 "anciennete_mois": 300,
-                "mois": 5,
+                "mois": 5.0,
                 "legal": 15.0
               },
               {
                 "anciennete_mois": 360,
-                "mois": 6,
+                "mois": 6.0,
                 "legal": 18.3333
               },
               {
                 "anciennete_mois": 480,
-                "mois": 8,
+                "mois": 8.0,
                 "legal": 25.0
               }
             ],
             "courbes": [
               {
                 "segments": "0:0 24:0.2:0.00833333 60:1:0.01666667"
+              }
+            ]
+          },
+          {
+            "motifs": [
+              "inaptitude_pro"
+            ],
+            "salaries": "Agents de maîtrise",
+            "formule": "Annexe I, art. 8 : 3/10 de mois par année jusqu'à 10 ans, 4/10 de 10 à 25 ans (25 ans au plus)",
+            "anciennete_min_mois": 1,
+            "comparaison_legal": "moins_favorable",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0.3,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0.6,
+                "legal": 1.0
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 1.5,
+                "legal": 2.5
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 2.4,
+                "legal": 4.0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 3.0,
+                "legal": 5.0
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 5.0,
+                "legal": 8.3333
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 7.0,
+                "legal": 11.6667
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 9.0,
+                "legal": 15.0
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 9.0,
+                "legal": 18.3333
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 9.0,
+                "legal": 25.0
+              }
+            ],
+            "courbes": [
+              {
+                "segments": "0:0:0.025 121:3.03333333:0.03333333 301:9"
+              }
+            ]
+          },
+          {
+            "motifs": [
+              "inaptitude_pro"
+            ],
+            "salaries": "Cadres",
+            "formule": "Annexe I, art. 8 : 4/10 de mois par année jusqu'à 10 ans, 5/10 de 10 à 20 ans, 6/10 de 20 à 30 ans (30 ans au plus)",
+            "anciennete_min_mois": 1,
+            "comparaison_legal": "moins_favorable",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0.4,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0.8,
+                "legal": 1.0
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 2.0,
+                "legal": 2.5
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 3.2,
+                "legal": 4.0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 4.0,
+                "legal": 5.0
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 6.5,
+                "legal": 8.3333
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 9.0,
+                "legal": 11.6667
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 12.0,
+                "legal": 15.0
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 15.0,
+                "legal": 18.3333
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 15.0,
+                "legal": 25.0
+              }
+            ],
+            "courbes": [
+              {
+                "segments": "0:0:0.03333333 121:4.04166667:0.04166667 241:9.05:0.05 361:15"
               }
             ]
           },
@@ -1385,15 +1664,17 @@
           }
         ],
         "notes": [
-          "Relu sur Légifrance (art. 18 et 19). Licenciement (art. 18) : dès 2 ans, 1/10 de mois par année sous 5 ans, 1/5 de mois par année dès 5 ans (depuis la 1re année) : inférieur au légal, qui l'emporte.",
+          "Licenciement, employés et ouvriers (art. 18) : inférieur au légal, qui l'emporte. Agents de maîtrise et cadres (annexe I, art. 8) : barèmes plus favorables, au prorata des mois, sur la moyenne des 12 derniers mois.",
+          "Cadre de 50 ans révolus et d'au moins 15 ans d'ancienneté licencié pour motif économique : indemnité majorée de 20 %.",
+          "Agent de maîtrise licencié après 65 ans : l'article 8 ne prévoit pas d'indemnité ; l'indemnité légale reste due.",
           "Départ volontaire et mise à la retraite (art. 19.4) : indemnité de fin de carrière par tranches d'ancienneté dans la branche : 4/20 de mois par année jusqu'à 10 ans, 5/20 de 10 à 20 ans, 6/20 de 20 à 30 ans (30 ans au plus), salaire le plus favorable des 12 ou 3 derniers mois ; plafond de 50 000 € ; jamais moins que l'indemnité légale de licenciement (mise) ou de départ (départ). Ancienneté dans la branche : champ facultatif de la fiche (vide : ancienneté dans l'entreprise).",
-          "Inaptitude d'origine professionnelle : l'indemnité conventionnelle est doublée (lecture de l'outil de calcul d'indemnités)."
+          "Inaptitude d'origine professionnelle : la loi double l'indemnité légale (L1226-14) ; l'indemnité de la convention est donnée sans doublement, sauf si le texte le prévoit."
         ]
       },
       "notes": [
-        "Reprise automatique de l'outil de calcul d'indemnités V4.10 (moteur contrôlé contre le simulateur du Code du travail numérique). Barème en mois de salaire de référence, calculé pour un salarié de 45 ans (et 58 ans si l'âge change le montant).",
-        "Agents de maîtrise et cadres : barème propre de l'annexe I, art. 8 (3/10 puis 4/10 ; cadres 4/10, 5/10, 6/10 de mois par année)."
-      ]
+        "Barème repris de l'outil de calcul d'indemnités V4.10, puis relu article par article. Montants en mois de salaire de référence, pour un salarié de 45 ans (et 58 ans si l'âge change le montant)."
+      ],
+      "verifie_le": "2026-12-24"
     },
     {
       "id": "taux.prevoyance.2026",
@@ -1403,7 +1684,7 @@
         "fin": null,
         "condition": "Avenant n° 11 du 16 décembre 2025, étendu en juin 2026"
       },
-      "statut": "brouillon",
+      "statut": "relu",
       "source": [
         {
           "texte": "KALITEXT000053973079",
@@ -1444,7 +1725,8 @@
       "notes": [
         "Cotisations à la charge exclusive de l'employeur ; total 0,36 %, appelé à 0,255 % du 1er janvier au 31 décembre 2026.",
         "Taux des garanties décès, incapacité et invalidité (avenant n° 10 du 18 avril 2025) non relevés."
-      ]
+      ],
+      "verifie_le": "2026-12-24"
     },
     {
       "id": "taux.paritarisme.2025",
@@ -1454,7 +1736,7 @@
         "fin": null,
         "condition": "Avenant n° 1 du 10 avril 2025, étendu en juillet 2025"
       },
-      "statut": "brouillon",
+      "statut": "relu",
       "source": [
         {
           "texte": "KALITEXT000051947464",
@@ -1475,7 +1757,8 @@
             "unite": "pourcent"
           }
         ]
-      }
+      },
+      "verifie_le": "2026-12-24"
     }
   ],
   "sans_disposition": {

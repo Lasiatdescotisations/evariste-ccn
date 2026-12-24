@@ -953,9 +953,9 @@
       "effet": {
         "debut": "2026-11-24",
         "debut_estime": true,
-        "condition": "Règle en vigueur à la date de l'outil de calcul d'indemnités V4.10 (novembre 2026) ; date d'effet du texte non relevée."
+        "condition": "Barème en vigueur en novembre 2026 (outil V4.10), relu le 24 décembre 2026 ; date d'effet du texte non relevée."
       },
-      "statut": "brouillon",
+      "statut": "relu",
       "source": [
         {
           "texte": "KALITEXT000039116990",
@@ -1284,12 +1284,13 @@
         "notes": [
           "Relu sur Légifrance (art. 36 à 38). Licenciement (art. 36) : 8 mois ; un taux unique, fixé selon l'ancienneté totale, s'applique à toutes les années : 0,30 mois (moins de 5 ans), 0,34 (5 à 10), 0,38 (10 à 15), 0,42 (15 à 20), 0,45 (20 à 25), 0,48 (25 à 30), 0,49 (30 à 35), 0,50 (35 ans et plus) ; plafond 20 mois hors majorations ; + 1 mois au-delà de 45 ans ou à 15 ans d'ancienneté, + 1 mois de plus au-delà de 50 ans ; salaire le plus favorable des 12 ou 3 derniers mois. Le barème transitoire b) a expiré.",
           "Départ volontaire (art. 37) : 3 ans ; 3/10 de mois par année, plafond 9 mois. Mise à la retraite (art. 38) : 3 ans ; 3/10 de mois par année (le plafond n'est pas étendu), au moins l'indemnité légale.",
-          "Inaptitude d'origine professionnelle : l'indemnité conventionnelle est doublée (lecture de l'outil de calcul d'indemnités)."
+          "Inaptitude d'origine professionnelle : la loi double l'indemnité légale (L1226-14) ; l'indemnité de la convention est donnée sans doublement, sauf si le texte le prévoit."
         ]
       },
       "notes": [
-        "Reprise automatique de l'outil de calcul d'indemnités V4.10 (moteur contrôlé contre le simulateur du Code du travail numérique). Barème en mois de salaire de référence, calculé pour un salarié de 45 ans (et 58 ans si l'âge change le montant)."
-      ]
+        "Barème repris de l'outil de calcul d'indemnités V4.10, puis relu article par article. Montants en mois de salaire de référence, pour un salarié de 45 ans (et 58 ans si l'âge change le montant)."
+      ],
+      "verifie_le": "2026-12-24"
     },
     {
       "id": "taux.prevoyance.2026",
@@ -1299,7 +1300,7 @@
         "fin": null,
         "condition": "Avenant du 8 juillet 2025 à l'accord du 9 juillet 2015, art. 1er : taux d'appel 2026"
       },
-      "statut": "brouillon",
+      "statut": "relu",
       "source": [
         {
           "texte": "KALITEXT000053401642",
@@ -1340,7 +1341,8 @@
       },
       "notes": [
         "Taux appelés à 91,33 % du taux contractuel pour 2026 ; avenant du 7 juillet 2026 (2027, mêmes taux) non étendu."
-      ]
+      ],
+      "verifie_le": "2026-12-24"
     },
     {
       "id": "taux.sante.2026",
@@ -1350,7 +1352,7 @@
         "fin": null,
         "condition": "Avenant du 8 juillet 2025 à l'accord du 9 juillet 2015, art. 1er : taux d'appel 2026 maladie-chirurgie-maternité"
       },
-      "statut": "brouillon",
+      "statut": "relu",
       "source": [
         {
           "texte": "KALITEXT000053401642",
@@ -1379,7 +1381,8 @@
       },
       "notes": [
         "Répartition employeur/salarié non relevée ; régime local Alsace-Moselle et régime supplémentaire (art. 25) non repris."
-      ]
+      ],
+      "verifie_le": "2026-12-24"
     },
     {
       "id": "contrats.controle",

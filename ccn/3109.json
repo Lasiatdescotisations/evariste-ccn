@@ -1436,9 +1436,9 @@
       "effet": {
         "debut": "2026-11-24",
         "debut_estime": true,
-        "condition": "Règle en vigueur à la date de l'outil de calcul d'indemnités V4.10 (novembre 2026) ; date d'effet du texte non relevée."
+        "condition": "Barème en vigueur en novembre 2026 (outil V4.10), relu le 24 décembre 2026 ; date d'effet du texte non relevée."
       },
-      "statut": "brouillon",
+      "statut": "relu",
       "source": [
         {
           "texte": "KALITEXT000027035745",
@@ -1463,6 +1463,27 @@
           "titre_texte": "Convention collective nationale des 5 branches industries alimentaires diverses du 21 mars 2012",
           "article": "KALIARTI000046524783",
           "num": "4.12.4"
+        },
+        {
+          "texte": "KALITEXT000027035745",
+          "article": "KALIARTI000046525948",
+          "num": "4.13",
+          "titre_texte": "Convention collective nationale des 5 branches industries alimentaires diverses du 21 mars 2012",
+          "extension": "2013-05-31"
+        },
+        {
+          "texte": "KALITEXT000027035745",
+          "article": "KALIARTI000046525985",
+          "num": "4.13.1",
+          "titre_texte": "Convention collective nationale des 5 branches industries alimentaires diverses du 21 mars 2012",
+          "extension": "2013-05-31"
+        },
+        {
+          "texte": "KALITEXT000027035745",
+          "article": "KALIARTI000046526130",
+          "num": "4.13.2",
+          "titre_texte": "Convention collective nationale des 5 branches industries alimentaires diverses du 21 mars 2012",
+          "extension": "2013-05-31"
         }
       ],
       "parametres": {
@@ -1476,7 +1497,7 @@
             ],
             "salaries": "Ouvriers et employés",
             "formule": "5 branches industries alimentaires ouvriers et employés (art. 4.12.1) : 2/10 de mois par année = 2 mois",
-            "anciennete_min_mois": 18,
+            "anciennete_min_mois": 13,
             "comparaison_legal": "moins_favorable",
             "bareme": [
               {
@@ -1560,7 +1581,7 @@
             ],
             "salaries": "Ouvriers et employés",
             "formule": "5 branches industries alimentaires ouvriers et employés (art. 4.12.1) : 2/10 de mois par année = 2 mois",
-            "anciennete_min_mois": 18,
+            "anciennete_min_mois": 13,
             "comparaison_legal": "moins_favorable",
             "bareme": [
               {
@@ -1797,7 +1818,7 @@
             ],
             "salaries": "Techniciens et agents de maîtrise",
             "formule": "5 branches industries alimentaires TAM (art. 4.12.2) : 2/10 de mois par année jusqu'à 15 ans, 3/10 au-delà = 2 mois",
-            "anciennete_min_mois": 18,
+            "anciennete_min_mois": 13,
             "comparaison_legal": "moins_favorable",
             "bareme": [
               {
@@ -1881,7 +1902,7 @@
             ],
             "salaries": "Techniciens et agents de maîtrise",
             "formule": "5 branches industries alimentaires TAM (art. 4.12.2) : 2/10 de mois par année jusqu'à 15 ans, 3/10 au-delà = 2 mois",
-            "anciennete_min_mois": 18,
+            "anciennete_min_mois": 13,
             "comparaison_legal": "moins_favorable",
             "bareme": [
               {
@@ -2118,7 +2139,7 @@
             ],
             "salaries": "Cadres",
             "formule": "5 branches industries alimentaires cadres (art. 4.12.3) : 4/10 de mois par année jusqu'à 15 ans, 6/10 à partir de la 16e = 4 mois",
-            "anciennete_min_mois": 18,
+            "anciennete_min_mois": 13,
             "comparaison_legal": "variable",
             "bareme": [
               {
@@ -2200,7 +2221,7 @@
             ],
             "salaries": "Cadres",
             "formule": "5 branches industries alimentaires cadres (art. 4.12.3) : 4/10 de mois par année jusqu'à 15 ans, 6/10 à partir de la 16e = 4 mois",
-            "anciennete_min_mois": 18,
+            "anciennete_min_mois": 13,
             "comparaison_legal": "moins_favorable",
             "bareme": [
               {
@@ -2433,12 +2454,13 @@
           "Mise à la retraite (art. 4.13.2.1) : moitié de l'indemnité conventionnelle de licenciement, au moins l'indemnité légale de licenciement.",
           "Seuil de 57 ans et demi : apprécié au mois près quand la date de naissance est renseignée, sinon en années entières.",
           "Art. 4.12 (relu le 05/12/2026) : indemnité due au salarié licencié avant l'âge de la retraite à taux plein, majoration d'âge sauf allocation de préretraite : cases de la fiche.",
-          "Inaptitude d'origine professionnelle : l'indemnité conventionnelle est doublée (lecture de l'outil de calcul d'indemnités)."
+          "Inaptitude d'origine professionnelle : la loi double l'indemnité légale (L1226-14) ; l'indemnité de la convention est donnée sans doublement, sauf si le texte le prévoit."
         ]
       },
       "notes": [
-        "Reprise automatique de l'outil de calcul d'indemnités V4.10 (moteur contrôlé contre le simulateur du Code du travail numérique). Barème en mois de salaire de référence, calculé pour un salarié de 45 ans (et 58 ans si l'âge change le montant)."
-      ]
+        "Barème repris de l'outil de calcul d'indemnités V4.10, puis relu article par article. Montants en mois de salaire de référence, pour un salarié de 45 ans (et 58 ans si l'âge change le montant)."
+      ],
+      "verifie_le": "2026-12-24"
     },
     {
       "id": "taux.prevoyance.2024",
@@ -2448,7 +2470,7 @@
         "fin": null,
         "condition": "Convention, art. 10.8 bis : cotisation minimale du régime de prévoyance (étendu, JO du 8 octobre 2024)"
       },
-      "statut": "brouillon",
+      "statut": "relu",
       "source": [
         {
           "texte": "KALITEXT000027035745",
@@ -2475,7 +2497,8 @@
       },
       "notes": [
         "Avenant n° 30 du 5 novembre 2025 non relu (taux du régime recommandé)."
-      ]
+      ],
+      "verifie_le": "2026-12-24"
     },
     {
       "id": "nuit.controle",

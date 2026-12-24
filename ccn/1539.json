@@ -1288,12 +1288,15 @@
         "debut": "2026-11-27",
         "condition": "Date de relecture de la règle sur Légifrance ; la date d’effet du texte n’a pas été relevée."
       },
-      "statut": "brouillon",
-      "verifie_le": "2026-11-27",
+      "statut": "relu",
+      "verifie_le": "2026-12-24",
       "source": [
         {
-          "num": "art. 3.3",
-          "url": "https://www.legifrance.gouv.fr/conv_coll/id/KALICONT000005635434"
+          "texte": "KALITEXT000005644275",
+          "article": "KALIARTI000005775003",
+          "num": "3.3",
+          "titre_texte": "Convention collective nationale des entreprises du bureau et du numérique – Commerces et services du 15 décembre 1988. Etendue par arrêté du 14 décembre 1989 JORF 30 décembre 1989.",
+          "extension": "1989-12-30"
         }
       ],
       "parametres": {
@@ -1415,13 +1418,37 @@
       "effet": {
         "debut": "2026-11-24",
         "debut_estime": true,
-        "condition": "Règle en vigueur à la date de l'outil de calcul d'indemnités V4.10 (novembre 2026) ; date d'effet du texte non relevée."
+        "condition": "Barème en vigueur en novembre 2026 (outil V4.10), relu le 24 décembre 2026 ; date d'effet du texte non relevée."
       },
-      "statut": "brouillon",
+      "statut": "relu",
       "source": [
         {
-          "num": "Indemnités de rupture",
-          "url": "https://code.travail.gouv.fr/outils/indemnite-licenciement"
+          "texte": "KALITEXT000005644275",
+          "article": "KALIARTI000020601391",
+          "num": "3.7",
+          "titre_texte": "Convention collective nationale des entreprises du bureau et du numérique – Commerces et services du 15 décembre 1988. Etendue par arrêté du 14 décembre 1989 JORF 30 décembre 1989.",
+          "extension": "1989-12-30"
+        },
+        {
+          "texte": "KALITEXT000005644275",
+          "article": "KALIARTI000005775010",
+          "num": "3.8",
+          "titre_texte": "Convention collective nationale des entreprises du bureau et du numérique – Commerces et services du 15 décembre 1988. Etendue par arrêté du 14 décembre 1989 JORF 30 décembre 1989.",
+          "extension": "1989-12-30"
+        },
+        {
+          "texte": "KALITEXT000005644275",
+          "article": "KALIARTI000020601393",
+          "num": "5.14",
+          "titre_texte": "Convention collective nationale des entreprises du bureau et du numérique – Commerces et services du 15 décembre 1988. Etendue par arrêté du 14 décembre 1989 JORF 30 décembre 1989.",
+          "extension": "1989-12-30"
+        },
+        {
+          "texte": "KALITEXT000005644275",
+          "article": "KALIARTI000005775049",
+          "num": "5.15",
+          "titre_texte": "Convention collective nationale des entreprises du bureau et du numérique – Commerces et services du 15 décembre 1988. Etendue par arrêté du 14 décembre 1989 JORF 30 décembre 1989.",
+          "extension": "1989-12-30"
         }
       ],
       "parametres": {
@@ -2019,23 +2046,23 @@
           "Licenciement non-cadres (art. 3.7, relu sur Légifrance) : 1 an d'ancienneté ; 1/5 de mois par année, plus 2/15 par année au-delà de 10 ans. Encadrement (art. 5.14) : même barème, majoré de 5 % entre 50 et 55 ans et de 10 % au-delà de 55 ans, plafond 9 mois majorations comprises.",
           "Retraite non-cadres (art. 3.8) : 0,5 mois après 5 ans, 1 après 10, 1,5 après 15, 2 après 20, 2,5 après 30. Encadrement (art. 5.15) : 1,5 après 10 ans, 2 après 15, 2,5 après 20, 3 après 30. « Après N ans » = N ans révolus (lecture arbitrée par l'auteur). En mise à la retraite par l'employeur, l'indemnité ne peut être inférieure à l'indemnité conventionnelle de licenciement.",
           "Salaire de référence : le plus favorable entre 1/12 des 12 derniers mois et 1/3 des 3 derniers (primes annuelles au prorata).",
-          "Inaptitude d'origine professionnelle : l'indemnité conventionnelle est doublée (lecture de l'outil de calcul d'indemnités)."
+          "Inaptitude d'origine professionnelle : la loi double l'indemnité légale (L1226-14) ; l'indemnité de la convention est donnée sans doublement, sauf si le texte le prévoit."
         ]
       },
       "notes": [
-        "Reprise automatique de l'outil de calcul d'indemnités V4.10 (moteur contrôlé contre le simulateur du Code du travail numérique). Barème en mois de salaire de référence, calculé pour un salarié de 45 ans (et 58 ans si l'âge change le montant)."
-      ]
+        "Barème repris de l'outil de calcul d'indemnités V4.10, puis relu article par article. Montants en mois de salaire de référence, pour un salarié de 45 ans (et 58 ans si l'âge change le montant)."
+      ],
+      "verifie_le": "2026-12-24"
     },
     {
       "id": "taux.prevoyance.2024",
       "theme": "taux",
       "effet": {
-        "debut": "2024-10-12",
+        "debut": "2025-01-01",
         "fin": null,
-        "condition": "Avenant du 24 avril 2024, étendu en octobre 2024 ; Date d'effet non relevée : date de l'arrêté d'extension",
-        "debut_estime": true
+        "condition": "Avenant du 24 avril 2024, étendu en octobre 2024 ; effet le 1er janvier 2025 (art. 6)"
       },
-      "statut": "brouillon",
+      "statut": "relu",
       "source": [
         {
           "texte": "KALITEXT000050135955",
@@ -2081,7 +2108,8 @@
         "notes": [
           "Répartition 50 / 50 ; l'incapacité de travail des non-cadres (0,45 %) est entièrement à la charge du salarié."
         ]
-      }
+      },
+      "verifie_le": "2026-12-24"
     }
   ],
   "sans_disposition": {

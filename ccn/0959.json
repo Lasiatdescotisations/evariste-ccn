@@ -1131,9 +1131,9 @@
       "effet": {
         "debut": "2026-11-24",
         "debut_estime": true,
-        "condition": "Règle en vigueur à la date de l'outil de calcul d'indemnités V4.10 (novembre 2026) ; date d'effet du texte non relevée."
+        "condition": "Barème en vigueur en novembre 2026 (outil V4.10), relu le 24 décembre 2026 ; date d'effet du texte non relevée."
       },
-      "statut": "brouillon",
+      "statut": "relu",
       "source": [
         {
           "texte": "KALITEXT000029459570",
@@ -1141,6 +1141,20 @@
           "article": "KALIARTI000038102841",
           "num": "21",
           "extension": "2020-01-22"
+        },
+        {
+          "texte": "KALITEXT000005676235",
+          "article": "KALIARTI000029237407",
+          "num": "unique",
+          "titre_texte": "Annexe II à la convention collective du 3 février 1978 relative à l'indemnité de départ à la retraite des salariés non cadres",
+          "extension": null
+        },
+        {
+          "texte": "KALITEXT000005676241",
+          "article": "KALIARTI000038102847",
+          "num": "4",
+          "titre_texte": "Annexe IV Avenant cadres Accord du 1er juillet 1993",
+          "extension": null
         }
       ],
       "parametres": {
@@ -1350,12 +1364,13 @@
         "notes": [
           "Relu sur Légifrance (art. 21 d et e ; annexe II, avenant n° 2014-1 ; annexe IV cadres, art. 4). Licenciement : 8 mois ; 1/4 de mois par année jusqu'à 10 ans, 1/3 au-delà = barème légal, cadres compris ; salaire le plus favorable des 12 ou 3 derniers mois. Mise à la retraite : pas de clause, indemnité légale.",
           "Départ volontaire (art. 21 e et annexe II, cadres compris) : dès 2 ans, 0,2 mois (2 à 3 ans), 0,3 (3 à 4), 0,4 (4 à 5), 1 (5 à 10), 1,5 (10 à 15), 2 (15 à 20), 2,5 (20 à 25), 3 (25 à 30), 3,5 (30 à 35), 4 mois (35 ans et plus).",
-          "Inaptitude d'origine professionnelle : l'indemnité conventionnelle est doublée (lecture de l'outil de calcul d'indemnités)."
+          "Inaptitude d'origine professionnelle : la loi double l'indemnité légale (L1226-14) ; l'indemnité de la convention est donnée sans doublement, sauf si le texte le prévoit."
         ]
       },
       "notes": [
-        "Reprise automatique de l'outil de calcul d'indemnités V4.10 (moteur contrôlé contre le simulateur du Code du travail numérique). Barème en mois de salaire de référence, calculé pour un salarié de 45 ans (et 58 ans si l'âge change le montant)."
-      ]
+        "Barème repris de l'outil de calcul d'indemnités V4.10, puis relu article par article. Montants en mois de salaire de référence, pour un salarié de 45 ans (et 58 ans si l'âge change le montant)."
+      ],
+      "verifie_le": "2026-12-24"
     },
     {
       "id": "taux.prevoyance.2025",
@@ -1365,7 +1380,7 @@
         "fin": null,
         "condition": "Avenants du 17 octobre 2024 (non-cadres et cadres), étendus en mars 2025"
       },
-      "statut": "brouillon",
+      "statut": "relu",
       "source": [
         {
           "texte": "KALITEXT000050968612",
@@ -1423,18 +1438,18 @@
       },
       "notes": [
         "Taux 2024 ; non-cadres : cotisation entièrement à la charge de l'employeur."
-      ]
+      ],
+      "verifie_le": "2026-12-24"
     },
     {
       "id": "taux.sante.2025",
       "theme": "taux",
       "effet": {
-        "debut": "2025-01-01",
+        "debut": "2025-08-01",
         "fin": null,
-        "condition": "Avenant n° 1 du 9 janvier 2025 à l'accord du 9 juillet 2021",
-        "debut_estime": true
+        "condition": "Avenant n° 1 du 9 janvier 2025 à l'accord du 9 juillet 2021 ; effet le 1er août 2025 (publication de l'arrêté d'extension ; adhérents : dès le 1er avril 2025)"
       },
-      "statut": "brouillon",
+      "statut": "relu",
       "source": [
         {
           "texte": "KALITEXT000051694803",
@@ -1467,18 +1482,18 @@
       },
       "notes": [
         "Option facultative : + 0,54 % PMSS. Date d'effet non relevée : 1er janvier 2025 estimé."
-      ]
+      ],
+      "verifie_le": "2026-12-24"
     },
     {
       "id": "taux.paritarisme.2018",
       "theme": "taux",
       "effet": {
-        "debut": "2018-01-01",
+        "debut": "2020-02-22",
         "fin": null,
-        "condition": "Avenant du 14 juin 2018 à l'accord du 3 octobre 2005",
-        "debut_estime": true
+        "condition": "Avenant du 14 juin 2018 à l'accord du 3 octobre 2005 ; effet le 22 février 2020 (publication de l'arrêté d'extension ; adhérents : dès juillet 2018)"
       },
-      "statut": "brouillon",
+      "statut": "relu",
       "source": [
         {
           "texte": "KALITEXT000038014422",
@@ -1493,13 +1508,14 @@
         "lignes": [
           {
             "libelle": "Financement du paritarisme",
-            "assiette": "Salaires bruts (L242-1 CSS)",
+            "assiette": "Salaires bruts (L242-1 CSS), dans la limite du plafond de la sécurité sociale",
             "taux": 0.04,
             "taux_employeur": 0.04,
             "unite": "pourcent"
           }
         ]
-      }
+      },
+      "verifie_le": "2026-12-24"
     },
     {
       "id": "contrats.controle",

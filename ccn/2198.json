@@ -1441,9 +1441,9 @@
       "effet": {
         "debut": "2026-11-24",
         "debut_estime": true,
-        "condition": "Règle en vigueur à la date de l'outil de calcul d'indemnités V4.10 (novembre 2026) ; date d'effet du texte non relevée."
+        "condition": "Barème en vigueur en novembre 2026 (outil V4.10), relu le 24 décembre 2026 ; date d'effet du texte non relevée."
       },
-      "statut": "brouillon",
+      "statut": "relu",
       "source": [
         {
           "texte": "KALITEXT000005672062",
@@ -1712,7 +1712,7 @@
             ],
             "salaries": "Ouvriers et employés",
             "formule": "Vente à distance ouvriers et employés départ (art. 17) : 25 heures par année de présence × 10 = 250 h, soit 1,6483 mois sur 151,67 h",
-            "anciennete_min_mois": 6,
+            "anciennete_min_mois": 1,
             "comparaison_legal": "plus_favorable",
             "bareme": [
               {
@@ -2367,12 +2367,13 @@
           "Agents de maîtrise (art. 14) : 2 ans ; 3/10 de mois par année jusqu'à 5 ans, 4/10 de 6 à 10 ans, 5/10 à partir de 11 ans ; prorata ; plafond 12 mois ; à partir de 50 ans + 30 %, plafond 15,6 mois ; salaire le plus favorable de la moyenne des 12 derniers mois et du dernier mois. Retraite (art. 15) : 1, 2, 3, 4, 5 mois après 5, 10, 15, 20, 25 ans.",
           "Cadres (art. 15) : 2 ans ; 4/10 de mois par année jusqu'à 5 ans, 5/10 de 6 à 10, 6/10 de 11 à 15, 8/10 au-delà ; plafond 15 mois ; à partir de 50 ans + 30 %, plafond 19,5 mois. Retraite (art. 16) : 1 à 6 mois après 5, 10, 15, 20, 25, 30 ans.",
           "Cadres (art. 15, relu le 28/11/2026) : en cas de licenciement directement lié à une cession, une fusion, une absorption ou une prise de participation, dans les 18 mois qui suivent, l'indemnité est majorée de 50 % (au lieu de 30 %), plafond 22,5 mois. Case de la fiche (tous âges ; à 50 ans et plus, elle remplace la majoration de 30 %).",
-          "Inaptitude d'origine professionnelle : l'indemnité conventionnelle est doublée (lecture de l'outil de calcul d'indemnités)."
+          "Inaptitude d'origine professionnelle : la loi double l'indemnité légale (L1226-14) ; l'indemnité de la convention est donnée sans doublement, sauf si le texte le prévoit."
         ]
       },
       "notes": [
-        "Reprise automatique de l'outil de calcul d'indemnités V4.10 (moteur contrôlé contre le simulateur du Code du travail numérique). Barème en mois de salaire de référence, calculé pour un salarié de 45 ans (et 58 ans si l'âge change le montant)."
-      ]
+        "Barème repris de l'outil de calcul d'indemnités V4.10, puis relu article par article. Montants en mois de salaire de référence, pour un salarié de 45 ans (et 58 ans si l'âge change le montant)."
+      ],
+      "verifie_le": "2026-12-24"
     },
     {
       "id": "maladie.maternite.cadres",

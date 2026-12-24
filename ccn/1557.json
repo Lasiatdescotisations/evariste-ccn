@@ -1702,13 +1702,37 @@
       "effet": {
         "debut": "2026-11-24",
         "debut_estime": true,
-        "condition": "Règle en vigueur à la date de l'outil de calcul d'indemnités V4.10 (novembre 2026) ; date d'effet du texte non relevée."
+        "condition": "Barème en vigueur en novembre 2026 (outil V4.10), relu le 24 décembre 2026 ; date d'effet du texte non relevée."
       },
-      "statut": "brouillon",
+      "statut": "relu",
       "source": [
         {
-          "num": "Indemnités de rupture",
-          "url": "https://code.travail.gouv.fr/outils/indemnite-licenciement"
+          "texte": "KALITEXT000005642624",
+          "article": "KALIARTI000024682077",
+          "num": "80",
+          "titre_texte": "Convention collective nationale du commerce des articles de sports et d'équipements de loisirs du 26 juin 1989.",
+          "extension": "1989-10-21"
+        },
+        {
+          "texte": "KALITEXT000005642624",
+          "article": "KALIARTI000024682080",
+          "num": "81",
+          "titre_texte": "Convention collective nationale du commerce des articles de sports et d'équipements de loisirs du 26 juin 1989.",
+          "extension": "1989-10-21"
+        },
+        {
+          "texte": "KALITEXT000005642636",
+          "article": "KALIARTI000027033733",
+          "num": "10",
+          "titre_texte": "Avenant du 11 octobre 1989 relatif aux cadres",
+          "extension": null
+        },
+        {
+          "texte": "KALITEXT000005642636",
+          "article": "KALIARTI000027033736",
+          "num": "11",
+          "titre_texte": "Avenant du 11 octobre 1989 relatif aux cadres",
+          "extension": null
         }
       ],
       "parametres": {
@@ -2268,12 +2292,13 @@
           "Licenciement (art. 80, relu sur Légifrance) : 1 an de présence continue ; 1/5 de mois par année + 2/15 par année au-delà de 10 ans.",
           "Départ en retraite (art. 81, relu sur Légifrance) : de 2 à 10 ans de présence, 1/20 du salaire moyen des 3 derniers mois par année ; à partir de 10 ans, 1/10 du salaire moyen des 12 derniers mois par année depuis la première, ou l'indemnité légale si plus favorable. Mise à la retraite : indemnité légale de licenciement.",
           "Avenant cadres du 11/10/1989 (relu sur Légifrance) : art. 10, même barème que le licenciement, porté à 8 mois pour le cadre de 50 ans et plus avec 20 ans d'ancienneté continue comme cadre (ancienneté saisie assimilée) ; art. 11, allocation de fin de carrière : 1 mois après 2 ans, 2 après 10, 3 après 20, 4 après 30 (« après N ans » = N ans révolus, lecture arbitrée par l'auteur) ; mise à la retraite : indemnité légale de licenciement.",
-          "Inaptitude d'origine professionnelle : l'indemnité conventionnelle est doublée (lecture de l'outil de calcul d'indemnités)."
+          "Inaptitude d'origine professionnelle : la loi double l'indemnité légale (L1226-14) ; l'indemnité de la convention est donnée sans doublement, sauf si le texte le prévoit."
         ]
       },
       "notes": [
-        "Reprise automatique de l'outil de calcul d'indemnités V4.10 (moteur contrôlé contre le simulateur du Code du travail numérique). Barème en mois de salaire de référence, calculé pour un salarié de 45 ans (et 58 ans si l'âge change le montant)."
-      ]
+        "Barème repris de l'outil de calcul d'indemnités V4.10, puis relu article par article. Montants en mois de salaire de référence, pour un salarié de 45 ans (et 58 ans si l'âge change le montant)."
+      ],
+      "verifie_le": "2026-12-24"
     },
     {
       "id": "taux.prevoyance.2022",
@@ -2281,10 +2306,9 @@
       "effet": {
         "debut": "2022-07-08",
         "fin": null,
-        "condition": "Avenant n° 8 du 30 septembre 2021, étendu en juillet 2022 ; Date d'effet non relevée : date de l'arrêté d'extension",
-        "debut_estime": true
+        "condition": "Avenant n° 8 du 30 septembre 2021, étendu en juillet 2022 ; effet le 8 juillet 2022 (publication de l'arrêté d'extension ; adhérents : dès le 1er janvier 2022)"
       },
-      "statut": "brouillon",
+      "statut": "relu",
       "source": [
         {
           "texte": "KALITEXT000045396501",
@@ -2318,9 +2342,10 @@
           }
         ],
         "notes": [
-          "L'avenant rectificatif n° 8 bis (non étendu) place la part salariale cadres de 0,16 % sur la tranche A au lieu de la tranche B."
+          "Cadres : le texte étendu écrit « tranche B » pour la part salariale de 0,16 %, mais son total de 1,66 % porte sur la tranche A ; l'avenant rectificatif n° 8 bis (non étendu) confirme la tranche A."
         ]
-      }
+      },
+      "verifie_le": "2026-12-24"
     }
   ],
   "sans_disposition": {

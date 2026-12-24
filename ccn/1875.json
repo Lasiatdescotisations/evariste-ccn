@@ -1789,9 +1789,9 @@
       "effet": {
         "debut": "2026-11-24",
         "debut_estime": true,
-        "condition": "Règle en vigueur à la date de l'outil de calcul d'indemnités V4.10 (novembre 2026) ; date d'effet du texte non relevée."
+        "condition": "Barème en vigueur en novembre 2026 (outil V4.10), relu le 24 décembre 2026 ; date d'effet du texte non relevée."
       },
-      "statut": "brouillon",
+      "statut": "relu",
       "source": [
         {
           "texte": "KALITEXT000005667112",
@@ -2085,15 +2085,17 @@
         "notes": [
           "Relu sur Légifrance (art. 51 à 53). Licenciement (art. 51) et mise à la retraite (art. 52, à partir de 70 ans sans accord du salarié) : dès 1 an, 1/5 de mois par année + 2/15 par année au-delà de 10 ans : inférieur au légal, qui l'emporte. Salaire le plus favorable des 12 ou 3 derniers mois.",
           "Départ volontaire (art. 53) : dès 10 ans, 1/2 mois (10 à 15 ans), 1 (15 à 20), 1,5 (20 à 30), 2 (30 ans et plus) = barème légal.",
-          "Inaptitude d'origine professionnelle : l'indemnité conventionnelle est doublée (lecture de l'outil de calcul d'indemnités)."
+          "Inaptitude d'origine professionnelle : la loi double l'indemnité légale (L1226-14) ; l'indemnité de la convention est donnée sans doublement, sauf si le texte le prévoit."
         ]
       },
       "notes": [
-        "Reprise automatique de l'outil de calcul d'indemnités V4.10 (moteur contrôlé contre le simulateur du Code du travail numérique). Barème en mois de salaire de référence, calculé pour un salarié de 45 ans (et 58 ans si l'âge change le montant)."
+        "Barème repris de l'outil de calcul d'indemnités V4.10, puis relu article par article. Montants en mois de salaire de référence, pour un salarié de 45 ans (et 58 ans si l'âge change le montant).",
+        "Convention remplacée le 1er janvier 2027 par la convention nationale des établissements de soins vétérinaires du 24 juin 2025 (IDCC 3256), étendue au JO du 19 décembre 2026."
       ],
       "champ": {
         "activite": "Personnel des cabinets et cliniques (hors vétérinaires praticiens)"
-      }
+      },
+      "verifie_le": "2026-12-24"
     },
     {
       "id": "indemnites.praticiens",
@@ -2101,9 +2103,9 @@
       "effet": {
         "debut": "2026-11-24",
         "debut_estime": true,
-        "condition": "Règle en vigueur à la date de l'outil de calcul d'indemnités V4.10 (novembre 2026) ; date d'effet du texte non relevée."
+        "condition": "Barème en vigueur en novembre 2026 (outil V4.10), relu le 24 décembre 2026 ; date d'effet du texte non relevée."
       },
-      "statut": "brouillon",
+      "statut": "relu",
       "source": [
         {
           "texte": "KALITEXT000005671986",
@@ -2396,11 +2398,13 @@
         ]
       },
       "notes": [
-        "Reprise automatique de l'outil de calcul d'indemnités V4.10 (moteur contrôlé contre le simulateur du Code du travail numérique). Barème en mois de salaire de référence, calculé pour un salarié de 45 ans (et 58 ans si l'âge change le montant)."
+        "Barème repris de l'outil de calcul d'indemnités V4.10, puis relu article par article. Montants en mois de salaire de référence, pour un salarié de 45 ans (et 58 ans si l'âge change le montant).",
+        "Convention remplacée le 1er janvier 2027 par la convention nationale des établissements de soins vétérinaires du 24 juin 2025 (IDCC 3256), étendue au JO du 19 décembre 2026."
       ],
       "champ": {
         "activite": "Vétérinaires praticiens salariés"
-      }
+      },
+      "verifie_le": "2026-12-24"
     },
     {
       "id": "taux.prevoyance.2026",
@@ -2410,7 +2414,7 @@
         "fin": null,
         "condition": "Annexe IV, art. 13 (avenant n° 90 du 15 octobre 2025), étendu en avril 2026"
       },
-      "statut": "brouillon",
+      "statut": "relu",
       "source": [
         {
           "texte": "KALITEXT000048953979",
@@ -2442,8 +2446,10 @@
         ]
       },
       "notes": [
-        "Dont mensualisation (maintien de salaire) 0,83 % TA et 1,97 % TB, à la charge de l'employeur."
-      ]
+        "Dont mensualisation (maintien de salaire) 0,83 % TA et 1,97 % TB, à la charge de l'employeur.",
+        "Convention remplacée le 1er janvier 2027 par la convention nationale des établissements de soins vétérinaires du 24 juin 2025 (IDCC 3256), étendue au JO du 19 décembre 2026."
+      ],
+      "verifie_le": "2026-12-24"
     },
     {
       "id": "taux.sante.2025",
@@ -2451,10 +2457,9 @@
       "effet": {
         "debut": "2025-12-26",
         "fin": null,
-        "condition": "Avenant n° 5 du 26 novembre 2024, étendu en décembre 2025",
-        "debut_estime": true
+        "condition": "Avenant n° 5 du 26 novembre 2024, étendu en décembre 2025 ; effet le 26 décembre 2025 (publication de l'arrêté d'extension ; adhérents : dès le 1er janvier 2024)"
       },
-      "statut": "brouillon",
+      "statut": "relu",
       "source": [
         {
           "texte": "KALITEXT000052437509",
@@ -2484,7 +2489,11 @@
             "repartition": "50 % employeur, 50 % salarié"
           }
         ]
-      }
+      },
+      "notes": [
+        "Convention remplacée le 1er janvier 2027 par la convention nationale des établissements de soins vétérinaires du 24 juin 2025 (IDCC 3256), étendue au JO du 19 décembre 2026."
+      ],
+      "verifie_le": "2026-12-24"
     },
     {
       "id": "primes.praticiens",

@@ -1075,13 +1075,23 @@
       "effet": {
         "debut": "2026-11-24",
         "debut_estime": true,
-        "condition": "Règle en vigueur à la date de l'outil de calcul d'indemnités V4.10 (novembre 2026) ; date d'effet du texte non relevée."
+        "condition": "Barème en vigueur en novembre 2026 (outil V4.10), relu le 24 décembre 2026 ; date d'effet du texte non relevée."
       },
-      "statut": "brouillon",
+      "statut": "relu",
       "source": [
         {
-          "num": "Indemnités de rupture",
-          "url": "https://code.travail.gouv.fr/outils/indemnite-licenciement"
+          "texte": "KALITEXT000005671102",
+          "article": "KALIARTI000005829273",
+          "num": "16",
+          "titre_texte": "Convention collective nationale du négoce et des prestations de services dans les domaines médico-techniques du 9 avril 1997",
+          "extension": "1998-03-12"
+        },
+        {
+          "texte": "KALITEXT000005671102",
+          "article": "KALIARTI000052016342",
+          "num": "17",
+          "titre_texte": "Convention collective nationale du négoce et des prestations de services dans les domaines médico-techniques du 9 avril 1997",
+          "extension": "1998-03-12"
         }
       ],
       "parametres": {
@@ -1681,23 +1691,23 @@
           "Licenciement (art. 16.4, relu sur Légifrance) : 2 ans d'ancienneté ; 1/5 du salaire mensuel moyen par année complète ou proratisée ; majoration de 50 % pour les cadres de plus de 48 ans révolus.",
           "Départ (art. 17.1), à partir de 60 ans : moitié de l'indemnité de licenciement. Mise à la retraite (art. 17.2) : indemnité calculée comme l'indemnité de licenciement.",
           "Période de calcul de la moyenne mensuelle non précisée : assiette la plus favorable retenue.",
-          "Inaptitude d'origine professionnelle : l'indemnité conventionnelle est doublée (lecture de l'outil de calcul d'indemnités)."
+          "Inaptitude d'origine professionnelle : la loi double l'indemnité légale (L1226-14) ; l'indemnité de la convention est donnée sans doublement, sauf si le texte le prévoit."
         ]
       },
       "notes": [
-        "Reprise automatique de l'outil de calcul d'indemnités V4.10 (moteur contrôlé contre le simulateur du Code du travail numérique). Barème en mois de salaire de référence, calculé pour un salarié de 45 ans (et 58 ans si l'âge change le montant)."
-      ]
+        "Barème repris de l'outil de calcul d'indemnités V4.10, puis relu article par article. Montants en mois de salaire de référence, pour un salarié de 45 ans (et 58 ans si l'âge change le montant)."
+      ],
+      "verifie_le": "2026-12-24"
     },
     {
       "id": "taux.prevoyance.2021",
       "theme": "taux",
       "effet": {
-        "debut": "2021-04-14",
+        "debut": "2021-04-08",
         "fin": null,
-        "condition": "Accord du 25 septembre 2020 (art. 7) ; Date d'effet non relevée : date de l'arrêté d'extension",
-        "debut_estime": true
+        "condition": "Accord du 25 septembre 2020 (art. 7) ; effet le 8 avril 2021 (publication de l'arrêté d'extension ; adhérents : dès le 1er janvier 2021)"
       },
-      "statut": "brouillon",
+      "statut": "relu",
       "source": [
         {
           "texte": "KALITEXT000043074981",
@@ -1725,7 +1735,8 @@
             "unite": "pourcent"
           }
         ]
-      }
+      },
+      "verifie_le": "2026-12-24"
     },
     {
       "id": "taux.sante.2021",
@@ -1733,10 +1744,9 @@
       "effet": {
         "debut": "2021-04-14",
         "fin": null,
-        "condition": "Accord du 25 septembre 2020, étendu en avril 2021 ; Date d'effet non relevée : date de l'arrêté d'extension",
-        "debut_estime": true
+        "condition": "Accord du 25 septembre 2020, étendu en avril 2021 ; effet le 14 avril 2021 (publication de l'arrêté d'extension ; adhérents : dès le 1er janvier 2021)"
       },
-      "statut": "brouillon",
+      "statut": "relu",
       "source": [
         {
           "texte": "KALITEXT000043074943",
@@ -1756,7 +1766,8 @@
             "repartition": "60 % employeur, 40 % salarié"
           }
         ]
-      }
+      },
+      "verifie_le": "2026-12-24"
     }
   ],
   "sans_disposition": {

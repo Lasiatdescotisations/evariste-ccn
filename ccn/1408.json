@@ -1638,9 +1638,9 @@
       "effet": {
         "debut": "2026-11-24",
         "debut_estime": true,
-        "condition": "Règle en vigueur à la date de l'outil de calcul d'indemnités V4.10 (novembre 2026) ; date d'effet du texte non relevée."
+        "condition": "Barème en vigueur en novembre 2026 (outil V4.10), relu le 24 décembre 2026 ; date d'effet du texte non relevée."
       },
-      "statut": "brouillon",
+      "statut": "relu",
       "source": [
         {
           "texte": "KALITEXT000005643589",
@@ -1659,6 +1659,27 @@
           "titre_texte": "Convention collective nationale et accords de branche des entreprises de la distribution, logistique et services des énergies de proximité du 20 décembre 1985",
           "article": "KALIARTI000005773448",
           "num": "7 (chapitre VI)"
+        },
+        {
+          "texte": "KALITEXT000005643589",
+          "article": "KALIARTI000054810108",
+          "num": "10",
+          "titre_texte": "Convention collective nationale et accords de branche des entreprises de la distribution, logistique et services des énergies de proximité du 20 décembre 1985",
+          "extension": "1990-08-08"
+        },
+        {
+          "texte": "KALITEXT000005643589",
+          "article": "KALIARTI000054810112",
+          "num": "10",
+          "titre_texte": "Convention collective nationale et accords de branche des entreprises de la distribution, logistique et services des énergies de proximité du 20 décembre 1985",
+          "extension": "1990-08-08"
+        },
+        {
+          "texte": "KALITEXT000005643589",
+          "article": "KALIARTI000054810116",
+          "num": "9",
+          "titre_texte": "Convention collective nationale et accords de branche des entreprises de la distribution, logistique et services des énergies de proximité du 20 décembre 1985",
+          "extension": "1990-08-08"
         }
       ],
       "parametres": {
@@ -2532,12 +2553,13 @@
         "notes": [
           "Relu sur Légifrance (chap. II ouvriers et employés et chap. IV techniciens et agents de maîtrise, art. 8 et 10 ; chap. VI cadres, art. 7 et 9 ; correspondance des catégories vérifiée le 04/12/2026). Licenciement : dès 2 ans ; par tranches 1/10 (jusqu'à 5 ans), 3/10 (5 à 10), 4/10 (10 à 15), 6/10 au-delà ; cadres 3/10, 4/10, 6/10, 7/10 ; forfait de 2/10 de mois (2 à 5 ans) ou 1/10 (5 à 10 ans) ; plafond 8 mois (annexe I), 10 mois (annexe II), 15 mois (cadres). Licenciement économique : supplément de 2 mois (50 à 52 ans), 3 mois (53 à 55 ans), 1 mois (56 à 59 ans), dès 2 ans.",
           "Départ (dès 60 ans ou carrière longue ; accord du 3 avril 2026, étendu, sorties à compter du 01/05/2026, relu le 04/12/2026) : 1 mois (2 à 5 ans), 2 (5 à 15), 3 (15 à 20), 4 (20 à 25), 5 (25 à 35), 6 (plus de 35) ; cadres 1, 2, 3 (15 à 20), 4 (20 à 25), 5 (25 à 30), 6 (plus de 30). Sorties antérieures : 1, 2, 3 (15 à 25), 4 (25 à 35), 5 (plus de 35) ; cadres 1, 2, 3 (15 à 25), 4 (25 à 30), 5 (plus de 30). Mise à la retraite : 1,5 (2 à 5 ans), 2,5 (5 à 10), 3 (10 à 15), 4 (15 à 20), 5 (20 à 25), 6 (25 à 30), 7 mois (plus de 30). Salaire le plus favorable des 12 ou 3 derniers mois.",
-          "Inaptitude d'origine professionnelle : l'indemnité conventionnelle est doublée (lecture de l'outil de calcul d'indemnités)."
+          "Inaptitude d'origine professionnelle : la loi double l'indemnité légale (L1226-14) ; l'indemnité de la convention est donnée sans doublement, sauf si le texte le prévoit."
         ]
       },
       "notes": [
-        "Reprise automatique de l'outil de calcul d'indemnités V4.10 (moteur contrôlé contre le simulateur du Code du travail numérique). Barème en mois de salaire de référence, calculé pour un salarié de 45 ans (et 58 ans si l'âge change le montant)."
-      ]
+        "Barème repris de l'outil de calcul d'indemnités V4.10, puis relu article par article. Montants en mois de salaire de référence, pour un salarié de 45 ans (et 58 ans si l'âge change le montant)."
+      ],
+      "verifie_le": "2026-12-24"
     },
     {
       "id": "nuit.controle",

@@ -791,13 +791,23 @@
       "effet": {
         "debut": "2026-11-24",
         "debut_estime": true,
-        "condition": "Règle en vigueur à la date de l'outil de calcul d'indemnités V4.10 (novembre 2026) ; date d'effet du texte non relevée."
+        "condition": "Barème en vigueur en novembre 2026 (outil V4.10), relu le 24 décembre 2026 ; date d'effet du texte non relevée."
       },
-      "statut": "brouillon",
+      "statut": "relu",
       "source": [
         {
-          "num": "Indemnités de rupture",
-          "url": "https://code.travail.gouv.fr/outils/indemnite-licenciement"
+          "texte": "KALITEXT000043562373",
+          "article": "KALIARTI000043562411",
+          "num": "23",
+          "titre_texte": "Convention collective nationale des métiers du commerce de détail alimentaire spécialisé du 12 janvier 2021 - Etendue par arrêté du 17 septembre 2021 JORF 23 décembre 2021",
+          "extension": "2021-12-23"
+        },
+        {
+          "texte": "KALITEXT000043562373",
+          "article": "KALIARTI000043562419",
+          "num": "25.4",
+          "titre_texte": "Convention collective nationale des métiers du commerce de détail alimentaire spécialisé du 12 janvier 2021 - Etendue par arrêté du 17 septembre 2021 JORF 23 décembre 2021",
+          "extension": "2021-12-23"
         }
       ],
       "parametres": {
@@ -1009,12 +1019,13 @@
           "Départ volontaire à la retraite (art. 25.4.1) : 2 ans d'ancienneté ; 1/10 de mois par année de présence, plafonné à 3 mois.",
           "Mise à la retraite (art. 25.4.2) : indemnité légale (70 ans).",
           "Salaire de référence : le plus favorable entre 1/12 des 12 derniers mois et 1/3 des 3 derniers (primes annuelles au prorata).",
-          "Inaptitude d'origine professionnelle : l'indemnité conventionnelle est doublée (lecture de l'outil de calcul d'indemnités)."
+          "Inaptitude d'origine professionnelle : la loi double l'indemnité légale (L1226-14) ; l'indemnité de la convention est donnée sans doublement, sauf si le texte le prévoit."
         ]
       },
       "notes": [
-        "Reprise automatique de l'outil de calcul d'indemnités V4.10 (moteur contrôlé contre le simulateur du Code du travail numérique). Barème en mois de salaire de référence, calculé pour un salarié de 45 ans (et 58 ans si l'âge change le montant)."
-      ]
+        "Barème repris de l'outil de calcul d'indemnités V4.10, puis relu article par article. Montants en mois de salaire de référence, pour un salarié de 45 ans (et 58 ans si l'âge change le montant)."
+      ],
+      "verifie_le": "2026-12-24"
     },
     {
       "id": "taux.prevoyance.2026",
@@ -1024,7 +1035,7 @@
         "fin": null,
         "condition": "1er janvier 2026 (avenant n° 1 du 17 décembre 2025, étendu le 2 avril 2026)"
       },
-      "statut": "brouillon",
+      "statut": "relu",
       "source": [
         {
           "texte": "KALITEXT000053748441",
@@ -1045,23 +1056,38 @@
             "taux_employeur": 0.63,
             "taux_salarie": 0.43,
             "unite": "pourcent"
+          },
+          {
+            "libelle": "Prévoyance cadres (dont indemnité de départ à la retraite 0,07 %)",
+            "salaries": "Cadres",
+            "assiette": "Tranche 1",
+            "taux": 1.42,
+            "taux_employeur": 1.42,
+            "taux_salarie": 0,
+            "unite": "pourcent"
+          },
+          {
+            "libelle": "Prévoyance cadres (dont indemnité de départ à la retraite 0,07 %)",
+            "salaries": "Cadres",
+            "assiette": "Tranche 2",
+            "taux": 1.42,
+            "taux_employeur": 0.07,
+            "taux_salarie": 1.35,
+            "unite": "pourcent"
           }
         ]
       },
-      "notes": [
-        "Taux des cadres (art. 8.2) non relevés."
-      ]
+      "verifie_le": "2026-12-24"
     },
     {
       "id": "taux.sante.2023",
       "theme": "taux",
       "effet": {
-        "debut": "2023-12-27",
+        "debut": "2024-01-01",
         "fin": null,
-        "condition": "Accord du 29 août 2023, étendu le 27 décembre 2023 ; Date d'effet non relevée : date de l'arrêté d'extension",
-        "debut_estime": true
+        "condition": "Accord du 29 août 2023, étendu le 27 décembre 2023 ; effet le 1er janvier 2024 (art. 14)"
       },
-      "statut": "brouillon",
+      "statut": "relu",
       "source": [
         {
           "texte": "KALITEXT000048558113",
@@ -1092,23 +1118,37 @@
         "notes": [
           "Employeur : au moins 50 % de la cotisation."
         ]
-      }
+      },
+      "verifie_le": "2026-12-24"
     },
     {
       "id": "taux.formation.2021",
       "theme": "taux",
       "effet": {
-        "debut": "2021-12-23",
+        "debut": "2022-01-01",
         "fin": null,
-        "condition": "Accord du 19 avril 2021, étendu le 23 décembre 2021 ; Date d'effet non relevée : date de l'arrêté d'extension",
-        "debut_estime": true
+        "condition": "Accord du 19 avril 2021, étendu le 23 décembre 2021 ; effet le 1er janvier 2022 (art. 29)"
       },
-      "statut": "brouillon",
+      "statut": "relu",
       "source": [
         {
           "texte": "KALITEXT000044065250",
           "article": "KALIARTI000044065406",
           "num": "24.1.1",
+          "titre_texte": "Accord du 19 avril 2021 relatif à la formation professionnelle et à l'alternance",
+          "extension": "2021-12-23"
+        },
+        {
+          "texte": "KALITEXT000044065250",
+          "article": "KALIARTI000044065407",
+          "num": "24.1.2",
+          "titre_texte": "Accord du 19 avril 2021 relatif à la formation professionnelle et à l'alternance",
+          "extension": "2021-12-23"
+        },
+        {
+          "texte": "KALITEXT000044065250",
+          "article": "KALIARTI000044065408",
+          "num": "24.1.3",
           "titre_texte": "Accord du 19 avril 2021 relatif à la formation professionnelle et à l'alternance",
           "extension": "2021-12-23"
         }
@@ -1123,23 +1163,36 @@
             "taux": 0.15,
             "taux_employeur": 0.15,
             "unite": "pourcent"
+          },
+          {
+            "libelle": "Contribution conventionnelle supplémentaire",
+            "salaries": "20 à moins de 50 salariés",
+            "assiette": "Masse salariale",
+            "taux": 0.6,
+            "taux_employeur": 0.6,
+            "unite": "pourcent"
+          },
+          {
+            "libelle": "Contribution conventionnelle supplémentaire",
+            "salaries": "50 salariés et plus",
+            "assiette": "Masse salariale",
+            "taux": 0.7,
+            "taux_employeur": 0.7,
+            "unite": "pourcent"
           }
         ]
       },
-      "notes": [
-        "Taux pour 20 salariés et plus (art. 24.1.2) non relevé."
-      ]
+      "verifie_le": "2026-12-24"
     },
     {
       "id": "taux.paritarisme.2021",
       "theme": "taux",
       "effet": {
-        "debut": "2021-12-23",
+        "debut": "2022-01-01",
         "fin": null,
-        "condition": "Accord du 19 mai 2021, étendu le 23 décembre 2021 ; Date d'effet non relevée : date de l'arrêté d'extension",
-        "debut_estime": true
+        "condition": "Accord du 19 mai 2021, étendu le 23 décembre 2021 ; effet le 1er janvier 2022 (art. 8)"
       },
-      "statut": "brouillon",
+      "statut": "relu",
       "source": [
         {
           "texte": "KALITEXT000044085496",
@@ -1160,7 +1213,8 @@
             "unite": "pourcent"
           }
         ]
-      }
+      },
+      "verifie_le": "2026-12-24"
     },
     {
       "id": "absences.controle",

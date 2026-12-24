@@ -1058,13 +1058,23 @@
       "effet": {
         "debut": "2026-11-24",
         "debut_estime": true,
-        "condition": "Règle en vigueur à la date de l'outil de calcul d'indemnités V4.10 (novembre 2026) ; date d'effet du texte non relevée."
+        "condition": "Barème en vigueur en novembre 2026 (outil V4.10), relu le 24 décembre 2026 ; date d'effet du texte non relevée."
       },
-      "statut": "brouillon",
+      "statut": "relu",
       "source": [
         {
-          "num": "Indemnités de rupture",
-          "url": "https://code.travail.gouv.fr/outils/indemnite-licenciement"
+          "texte": "KALITEXT000027036235",
+          "article": "KALIARTI000050340242",
+          "num": "8",
+          "titre_texte": "Convention collective nationale de l'esthétique-cosmétique et de l'enseignement technique et professionnel lié aux métiers de l'esthétique et de la parfumerie du 24 juin 2011",
+          "extension": "2012-06-12"
+        },
+        {
+          "texte": "KALITEXT000027036235",
+          "article": "KALIARTI000027036258",
+          "num": "9",
+          "titre_texte": "Convention collective nationale de l'esthétique-cosmétique et de l'enseignement technique et professionnel lié aux métiers de l'esthétique et de la parfumerie du 24 juin 2011",
+          "extension": "2012-06-12"
         }
       ],
       "parametres": {
@@ -1209,10 +1219,9 @@
             "motifs": [
               "depart_retraite"
             ],
-            "formule": "Esthétique (art. 8 = légal) : renvoi au barème légal (D1237-1) = 0,5 mois.",
-            "renvoi_legal": true,
+            "formule": "Art. 9 : 1 mois après 10 ans d'ancienneté, 2 mois après 20 ans, 3 mois après 30 ans",
             "anciennete_min_mois": 120,
-            "comparaison_legal": "egal",
+            "comparaison_legal": "plus_favorable",
             "bareme": [
               {
                 "anciennete_mois": 12,
@@ -1236,7 +1245,7 @@
               },
               {
                 "anciennete_mois": 120,
-                "mois": 0.5,
+                "mois": 1,
                 "legal": 0.5
               },
               {
@@ -1246,40 +1255,43 @@
               },
               {
                 "anciennete_mois": 240,
-                "mois": 1.5,
+                "mois": 2,
                 "legal": 1.5
               },
               {
                 "anciennete_mois": 300,
-                "mois": 1.5,
+                "mois": 2,
                 "legal": 1.5
               },
               {
                 "anciennete_mois": 360,
-                "mois": 2,
+                "mois": 3,
                 "legal": 2
               },
               {
                 "anciennete_mois": 480,
-                "mois": 2,
+                "mois": 3,
                 "legal": 2
               }
             ],
             "courbes": [
               {
-                "segments": "0:0 120:0.5 180:1 240:1.5 360:2"
+                "segments": "0:0 120:1 240:2 360:3"
               }
             ]
           }
         ],
         "notes": [
-          "Art. 8 (nouvelle rédaction par l'avenant n° 35 du 14/02/2024, relu sur Légifrance) : préavis et procédure, mais aucune indemnité de licenciement ou de retraite supérieure à la loi : renvoi au barème légal.",
-          "Inaptitude d'origine professionnelle : l'indemnité conventionnelle est doublée (lecture de l'outil de calcul d'indemnités)."
+          "Licenciement (art. 8) et mise à la retraite (art. 9) : indemnité légale.",
+          "Départ volontaire à la retraite (art. 9, étendu) : 1, 2 ou 3 mois après 10, 20 ou 30 ans d'ancienneté ; plus favorable que la loi.",
+          "Salaire de référence : moyenne des 12 derniers mois, ou des 3 derniers si elle est supérieure.",
+          "Inaptitude d'origine professionnelle : la loi double l'indemnité légale (L1226-14) ; l'indemnité de la convention est donnée sans doublement, sauf si le texte le prévoit."
         ]
       },
       "notes": [
-        "Reprise automatique de l'outil de calcul d'indemnités V4.10 (moteur contrôlé contre le simulateur du Code du travail numérique). Barème en mois de salaire de référence, calculé pour un salarié de 45 ans (et 58 ans si l'âge change le montant)."
-      ]
+        "Barème repris de l'outil de calcul d'indemnités V4.10, puis relu article par article. Montants en mois de salaire de référence, pour un salarié de 45 ans (et 58 ans si l'âge change le montant)."
+      ],
+      "verifie_le": "2026-12-24"
     },
     {
       "id": "taux.prevoyance.2019",
@@ -1289,7 +1301,7 @@
         "fin": null,
         "condition": "1er janvier 2019 (avenant n° 19 du 25 octobre 2018)"
       },
-      "statut": "brouillon",
+      "statut": "relu",
       "source": [
         {
           "texte": "KALITEXT000038377834",
@@ -1311,7 +1323,8 @@
             "repartition": "50 / 50 ; maintien de salaire 2e période (0,13 %) à la charge exclusive de l'employeur"
           }
         ]
-      }
+      },
+      "verifie_le": "2026-12-24"
     },
     {
       "id": "taux.sante.2024",
@@ -1319,10 +1332,9 @@
       "effet": {
         "debut": "2024-10-08",
         "fin": null,
-        "condition": "Avenant n° 5 du 6 juin 2024, étendu le 8 octobre 2024 ; Date d'effet non relevée : date de l'arrêté d'extension",
-        "debut_estime": true
+        "condition": "Avenant n° 5 du 6 juin 2024, étendu le 8 octobre 2024 ; effet le 8 octobre 2024 (art. 11 : publication de l'arrêté d'extension)"
       },
-      "statut": "brouillon",
+      "statut": "relu",
       "source": [
         {
           "texte": "KALITEXT000050145322",
@@ -1355,18 +1367,18 @@
       },
       "notes": [
         "Options obligatoires possibles : option 1 1,81 %, option 2 2,08 % du PMSS (régime général)."
-      ]
+      ],
+      "verifie_le": "2026-12-24"
     },
     {
       "id": "taux.formation.2020",
       "theme": "taux",
       "effet": {
-        "debut": "2020-12-24",
+        "debut": "2021-01-01",
         "fin": null,
-        "condition": "Avenant n° 26 du 14 mai 2020, étendu le 24 décembre 2020 ; Date d'effet non relevée : date de l'arrêté d'extension",
-        "debut_estime": true
+        "condition": "Avenant n° 26 du 14 mai 2020, étendu le 24 décembre 2020 ; effet le 1er janvier 2021 (art. 8)"
       },
-      "statut": "brouillon",
+      "statut": "relu",
       "source": [
         {
           "texte": "KALITEXT000042598145",
@@ -1396,7 +1408,8 @@
             "condition": "Dont 0,40 % de contribution conventionnelle"
           }
         ]
-      }
+      },
+      "verifie_le": "2026-12-24"
     },
     {
       "id": "absences.controle",

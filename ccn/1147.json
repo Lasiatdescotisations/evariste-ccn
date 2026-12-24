@@ -578,20 +578,14 @@
       "effet": {
         "debut": "2026-11-24",
         "debut_estime": true,
-        "condition": "Règle en vigueur à la date de l'outil de calcul d'indemnités V4.10 (novembre 2026) ; date d'effet du texte non relevée."
+        "condition": "Barème en vigueur en novembre 2026 (outil V4.10), relu le 24 décembre 2026 ; date d'effet du texte non relevée."
       },
-      "statut": "brouillon",
+      "statut": "relu",
       "source": [
         {
           "texte": "KALITEXT000005681857",
           "article": "KALIARTI000027745280",
           "num": "25",
-          "titre_texte": "Texte de base : Convention collective nationale du personnel des cabinets médicaux  du 14 octobre 1981"
-        },
-        {
-          "texte": "KALITEXT000005681857",
-          "article": "KALIARTI000005856073",
-          "num": "13",
           "titre_texte": "Texte de base : Convention collective nationale du personnel des cabinets médicaux  du 14 octobre 1981"
         }
       ],
@@ -605,7 +599,7 @@
               "rupture_conventionnelle"
             ],
             "formule": "Cabinets médicaux (art. 25) : 1/5 de mois par année + 2/15 au-delà de 10 ans = 2 mois",
-            "anciennete_min_mois": 18,
+            "anciennete_min_mois": 13,
             "comparaison_legal": "moins_favorable",
             "bareme": [
               {
@@ -670,7 +664,7 @@
               "inaptitude_pro"
             ],
             "formule": "Cabinets médicaux (art. 25) : 1/5 de mois par année + 2/15 au-delà de 10 ans = 2 mois",
-            "anciennete_min_mois": 18,
+            "anciennete_min_mois": 13,
             "comparaison_legal": "moins_favorable",
             "bareme": [
               {
@@ -865,12 +859,13 @@
         "notes": [
           "Relu sur Légifrance (art. 25). Licenciement : plus de 1 an d'ancienneté ; 1/5 de mois par année, plus 2/15 par année au-delà de 10 ans ; salaire le plus favorable des 12 ou 3 derniers mois. Le légal l'emporte presque toujours.",
           "Départ volontaire : 1/2 mois après 10 ans, 1 après 15, 1,5 après 20, 2 après 30, 2,5 après 35, 3 après 40 (« après N ans » = N ans révolus, lecture arbitrée par l'auteur). Mise à la retraite : pas de clause, indemnité légale de licenciement.",
-          "Inaptitude d'origine professionnelle : l'indemnité conventionnelle est doublée (lecture de l'outil de calcul d'indemnités)."
+          "Inaptitude d'origine professionnelle : la loi double l'indemnité légale (L1226-14) ; l'indemnité de la convention est donnée sans doublement, sauf si le texte le prévoit."
         ]
       },
       "notes": [
-        "Reprise automatique de l'outil de calcul d'indemnités V4.10 (moteur contrôlé contre le simulateur du Code du travail numérique). Barème en mois de salaire de référence, calculé pour un salarié de 45 ans (et 58 ans si l'âge change le montant)."
-      ]
+        "Barème repris de l'outil de calcul d'indemnités V4.10, puis relu article par article. Montants en mois de salaire de référence, pour un salarié de 45 ans (et 58 ans si l'âge change le montant)."
+      ],
+      "verifie_le": "2026-12-24"
     },
     {
       "id": "taux.prevoyance.2023",
@@ -880,7 +875,7 @@
         "fin": null,
         "condition": "1er avril 2023 (avenant n° 88 du 27 janvier 2023)"
       },
-      "statut": "brouillon",
+      "statut": "relu",
       "source": [
         {
           "texte": "KALITEXT000047514720",
@@ -912,18 +907,18 @@
             "unite": "pourcent"
           }
         ]
-      }
+      },
+      "verifie_le": "2026-12-24"
     },
     {
       "id": "taux.formation.2022",
       "theme": "taux",
       "effet": {
-        "debut": "2022-05-23",
+        "debut": "2022-06-09",
         "fin": null,
-        "condition": "Avenant n° 83 du 4 novembre 2021, étendu le 23 mai 2022 ; Date d'effet non relevée : date de l'arrêté d'extension",
-        "debut_estime": true
+        "condition": "Avenant n° 83 du 4 novembre 2021, étendu le 23 mai 2022 ; effet le 9 juin 2022 (publication de l'arrêté d'extension ; adhérents : dès janvier 2022)"
       },
-      "statut": "brouillon",
+      "statut": "relu",
       "source": [
         {
           "texte": "KALITEXT000045694497",
@@ -961,18 +956,18 @@
             "unite": "pourcent"
           }
         ]
-      }
+      },
+      "verifie_le": "2026-12-24"
     },
     {
       "id": "taux.paritarisme.2012",
       "theme": "taux",
       "effet": {
-        "debut": "2012-04-02",
+        "debut": "2012-04-11",
         "fin": null,
-        "condition": "Avenant n° 56 du 24 août 2011, étendu le 2 avril 2012 ; Date d'effet non relevée : date de l'arrêté d'extension",
-        "debut_estime": true
+        "condition": "Avenant n° 56 du 24 août 2011, étendu le 2 avril 2012 ; effet le 11 avril 2012 (publication de l'arrêté d'extension)"
       },
-      "statut": "brouillon",
+      "statut": "relu",
       "source": [
         {
           "texte": "KALITEXT000024983918",
@@ -993,7 +988,8 @@
             "unite": "pourcent"
           }
         ]
-      }
+      },
+      "verifie_le": "2026-12-24"
     },
     {
       "id": "absences.controle",

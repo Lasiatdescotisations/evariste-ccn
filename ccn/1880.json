@@ -1557,13 +1557,37 @@
       "effet": {
         "debut": "2026-11-24",
         "debut_estime": true,
-        "condition": "Règle en vigueur à la date de l'outil de calcul d'indemnités V4.10 (novembre 2026) ; date d'effet du texte non relevée."
+        "condition": "Barème en vigueur en novembre 2026 (outil V4.10), relu le 24 décembre 2026 ; date d'effet du texte non relevée."
       },
-      "statut": "brouillon",
+      "statut": "relu",
       "source": [
         {
-          "num": "Indemnités de rupture",
-          "url": "https://code.travail.gouv.fr/outils/indemnite-licenciement"
+          "texte": "KALITEXT000005653292",
+          "article": "KALIARTI000021245234",
+          "num": "43",
+          "titre_texte": "Convention collective nationale du négoce de l'ameublement du 31 mai 1995",
+          "extension": "2002-07-25"
+        },
+        {
+          "texte": "KALITEXT000005653292",
+          "article": "KALIARTI000021245236",
+          "num": "44",
+          "titre_texte": "Convention collective nationale du négoce de l'ameublement du 31 mai 1995",
+          "extension": "2002-07-25"
+        },
+        {
+          "texte": "KALITEXT000005653491",
+          "article": "KALIARTI000021245249",
+          "num": "8",
+          "titre_texte": "Avenant du 31 mai 1995 relatif aux cadres",
+          "extension": null
+        },
+        {
+          "texte": "KALITEXT000005653491",
+          "article": "KALIARTI000005789698",
+          "num": "9",
+          "titre_texte": "Avenant du 31 mai 1995 relatif aux cadres",
+          "extension": null
         }
       ],
       "parametres": {
@@ -2109,12 +2133,13 @@
           "Salaire de référence : le plus favorable entre 1/12 des 12 derniers mois et 1/3 des 3 derniers (primes annuelles au prorata).",
           "Cadres (avenant du 31/05/1995, relu sur Légifrance) : licenciement (art. 8) identique au barème général ; départ et mise à la retraite (art. 9) selon un coefficient par ancienneté « supérieure à » N années révolues, lue « N ans ou plus » (lecture arbitrée par l'auteur) : 0,10 (1 an), 0,30 (2), puis + 0,20 par an jusqu'à 1,70 (9), 2,00 (10), puis + 0,20 par an jusqu'à 6,00 (30 ans) et + 0,20 par année au-delà.",
           "Mise à la retraite des non-cadres : pas de disposition propre, indemnité légale.",
-          "Inaptitude d'origine professionnelle : l'indemnité conventionnelle est doublée (lecture de l'outil de calcul d'indemnités)."
+          "Inaptitude d'origine professionnelle : la loi double l'indemnité légale (L1226-14) ; l'indemnité de la convention est donnée sans doublement, sauf si le texte le prévoit."
         ]
       },
       "notes": [
-        "Reprise automatique de l'outil de calcul d'indemnités V4.10 (moteur contrôlé contre le simulateur du Code du travail numérique). Barème en mois de salaire de référence, calculé pour un salarié de 45 ans (et 58 ans si l'âge change le montant)."
-      ]
+        "Barème repris de l'outil de calcul d'indemnités V4.10, puis relu article par article. Montants en mois de salaire de référence, pour un salarié de 45 ans (et 58 ans si l'âge change le montant)."
+      ],
+      "verifie_le": "2026-12-24"
     },
     {
       "id": "taux.prevoyance.2021",
@@ -2124,7 +2149,7 @@
         "fin": null,
         "condition": "1er janvier 2021 (avenant n° 10 du 1er septembre 2020)"
       },
-      "statut": "brouillon",
+      "statut": "relu",
       "source": [
         {
           "texte": "KALITEXT000043145526",
@@ -2147,18 +2172,18 @@
             "condition": "Dont rentes OCIRP 0,15 %"
           }
         ]
-      }
+      },
+      "verifie_le": "2026-12-24"
     },
     {
       "id": "taux.sante.2015",
       "theme": "taux",
       "effet": {
-        "debut": "2015-12-26",
+        "debut": "2016-01-01",
         "fin": null,
-        "condition": "Accord du 30 juin 2015, étendu en décembre 2015 ; Date d'effet non relevée : date de l'arrêté d'extension",
-        "debut_estime": true
+        "condition": "Accord du 30 juin 2015, étendu en décembre 2015 ; effet le 1er janvier 2016 (version en vigueur sur Légifrance)"
       },
-      "statut": "brouillon",
+      "statut": "relu",
       "source": [
         {
           "texte": "KALITEXT000031567588",
@@ -2178,7 +2203,8 @@
             "repartition": "60 % employeur, 40 % salarié"
           }
         ]
-      }
+      },
+      "verifie_le": "2026-12-24"
     },
     {
       "id": "taux.paritarisme.2026",
@@ -2188,7 +2214,7 @@
         "fin": null,
         "condition": "Collecte du 1er semestre 2026 (avenant n° 6 du 23 octobre 2025, étendu le 12 février 2026)"
       },
-      "statut": "brouillon",
+      "statut": "relu",
       "source": [
         {
           "texte": "KALITEXT000023556576",
@@ -2213,7 +2239,8 @@
             "assiette": "Masse salariale brute (assiette formation)",
             "taux": 0.02,
             "taux_employeur": 0.02,
-            "unite": "pourcent"
+            "unite": "pourcent",
+            "condition": "Minimum 50 € par entreprise"
           },
           {
             "libelle": "Contribution forfaitaire",
@@ -2222,7 +2249,8 @@
             "unite": "euros_an"
           }
         ]
-      }
+      },
+      "verifie_le": "2026-12-24"
     },
     {
       "id": "contrats.controle",

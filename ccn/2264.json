@@ -267,8 +267,8 @@
           "CNETh"
         ]
       },
-      "statut": "brouillon",
-      "verifie_le": "2026-12-21",
+      "statut": "relu",
+      "verifie_le": "2026-12-24",
       "source": [
         {
           "texte": "KALITEXT000048151007",
@@ -527,8 +527,8 @@
           "CNETh"
         ]
       },
-      "statut": "brouillon",
-      "verifie_le": "2026-12-21",
+      "statut": "relu",
+      "verifie_le": "2026-12-24",
       "source": [
         {
           "texte": "KALITEXT000047632332",
@@ -744,7 +744,7 @@
         "condition": "Article 84 étendu (JO du 17 mars 2010)."
       },
       "statut": "brouillon",
-      "verifie_le": "2026-12-21",
+      "verifie_le": "2026-12-24",
       "source": [
         {
           "texte": "KALITEXT000005658770",
@@ -782,7 +782,8 @@
         "Garantie du régime de prévoyance de branche, sans condition d'ancienneté : 100 % du net pendant 90 jours par année civile, puis 80 % du brut (moyenne des 6 derniers mois) maintenu en net tant que la sécurité sociale indemnise.",
         "Carence de 3 jours pour les non-cadres, aucune pour les cadres en cas de maladie.",
         "Le texte comporte une seconde phrase prévoyant 100 % du net pendant toute l'incapacité : rédaction ambiguë, à vérifier.",
-        "Article 84 remplacé le 1er janvier 2024 par une version non étendue (KALIARTI000048183350) au même texte : la contradiction (80 % ou 100 % après 90 jours) demeure ; un avis d'interprétation de l'article 84.1 est annexé à la convention."
+        "Article 84 remplacé le 1er janvier 2024 par une version non étendue (KALIARTI000048183350) au même texte : la contradiction (80 % ou 100 % après 90 jours) demeure ; un avis d'interprétation de l'article 84.1 est annexé à la convention.",
+        "Reste en brouillon : l'article 84.1 annonce 80 % puis 100 % après 90 jours."
       ]
     },
     {
@@ -793,7 +794,7 @@
         "condition": "Article 84 étendu (JO du 17 mars 2010)."
       },
       "statut": "brouillon",
-      "verifie_le": "2026-12-21",
+      "verifie_le": "2026-12-24",
       "source": [
         {
           "texte": "KALITEXT000005658770",
@@ -829,7 +830,8 @@
       },
       "notes": [
         "Maladie professionnelle, accident du travail ou de trajet : indemnisation immédiate, mêmes montants.",
-        "Article 84 remplacé le 1er janvier 2024 par une version non étendue (KALIARTI000048183350) au même texte : la contradiction (80 % ou 100 % après 90 jours) demeure ; un avis d'interprétation de l'article 84.1 est annexé à la convention."
+        "Article 84 remplacé le 1er janvier 2024 par une version non étendue (KALIARTI000048183350) au même texte : la contradiction (80 % ou 100 % après 90 jours) demeure ; un avis d'interprétation de l'article 84.1 est annexé à la convention.",
+        "Reste en brouillon : l'article 84.1 annonce 80 % puis 100 % après 90 jours."
       ]
     },
     {
@@ -1104,15 +1106,22 @@
       "effet": {
         "debut": "2026-11-24",
         "debut_estime": true,
-        "condition": "Règle en vigueur à la date de l'outil de calcul d'indemnités V4.10 (novembre 2026) ; date d'effet du texte non relevée."
+        "condition": "Barème en vigueur en novembre 2026 (outil V4.10), relu le 24 décembre 2026 ; date d'effet du texte non relevée."
       },
-      "statut": "brouillon",
+      "statut": "relu",
       "source": [
         {
           "texte": "KALITEXT000005658770",
           "article": "KALIARTI000020981961",
           "num": "47",
           "titre_texte": "Texte de base : Convention collective nationale de l'hospitalisation privée du 18 avril 2002\n"
+        },
+        {
+          "texte": "KALITEXT000005658770",
+          "article": "KALIARTI000005802016",
+          "num": "50",
+          "titre_texte": "Convention collective nationale de l'hospitalisation privée du 18 avril 2002",
+          "extension": "2003-11-15"
         }
       ],
       "parametres": {
@@ -1654,12 +1663,13 @@
         "notes": [
           "Relu sur Légifrance (texte de base, art. 47 et 50.4). Licenciement (art. 47) : un an d'ancienneté ; non-cadres 1/5 de mois par année, plus 1/5 pour les années au-delà de 10 ans ; cadres de moins de 5 ans 1/5 de mois par année ; cadres de 5 ans et plus 1/2 mois par année jusqu'à 5 ans puis 1 mois par année au-delà, plafond 12 mois (15 mois au-delà de 15 ans) ; champ « dont ancienneté comme cadre » de la fiche : le temps passé comme non-cadre suit le barème des non-cadres (vide : toute l'ancienneté est comptée comme cadre) ; calcul au prorata ; salaire le plus favorable des 12 ou 3 derniers mois.",
           "Départ et mise à la retraite (art. 50.4) : 2 ans ; 1/8 de mois par année complète jusqu'à 10 ans, 1/6 au-delà. La mise à la retraite reste au moins égale à l'indemnité légale de licenciement.",
-          "Inaptitude d'origine professionnelle : l'indemnité conventionnelle est doublée (lecture de l'outil de calcul d'indemnités)."
+          "Inaptitude d'origine professionnelle : la loi double l'indemnité légale (L1226-14) ; l'indemnité de la convention est donnée sans doublement, sauf si le texte le prévoit."
         ]
       },
       "notes": [
-        "Reprise automatique de l'outil de calcul d'indemnités V4.10 (moteur contrôlé contre le simulateur du Code du travail numérique). Barème en mois de salaire de référence, calculé pour un salarié de 45 ans (et 58 ans si l'âge change le montant)."
-      ]
+        "Barème repris de l'outil de calcul d'indemnités V4.10, puis relu article par article. Montants en mois de salaire de référence, pour un salarié de 45 ans (et 58 ans si l'âge change le montant)."
+      ],
+      "verifie_le": "2026-12-24"
     },
     {
       "id": "taux.prevoyance.2022",
@@ -1669,7 +1679,7 @@
         "fin": null,
         "condition": "Avenant n° 32 du 7 décembre 2021 relatif au régime de prévoyance"
       },
-      "statut": "brouillon",
+      "statut": "relu",
       "source": [
         {
           "texte": "KALITEXT000045808131",
@@ -1694,8 +1704,13 @@
         ]
       },
       "notes": [
-        "Taux global porté de 1,69 % à 2 % au 1er janvier 2022 ; établissements thermaux : avenant du 25 février 2022, non repris."
-      ]
+        "L'avenant n° 32 vise exclusivement les établissements thermaux (ancienne convention du thermalisme, IDCC 2104) : les cliniques et les établissements pour personnes âgées ne sont pas concernés.",
+        "Taux global porté de 1,69 % à 2 % au 1er janvier 2022."
+      ],
+      "champ": {
+        "activite": "Établissements thermaux (NAF 96.04Z)"
+      },
+      "verifie_le": "2026-12-24"
     },
     {
       "id": "contrats.controle",

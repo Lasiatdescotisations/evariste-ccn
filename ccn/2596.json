@@ -797,15 +797,22 @@
       "effet": {
         "debut": "2026-11-24",
         "debut_estime": true,
-        "condition": "Règle en vigueur à la date de l'outil de calcul d'indemnités V4.10 (novembre 2026) ; date d'effet du texte non relevée."
+        "condition": "Barème en vigueur en novembre 2026 (outil V4.10), relu le 24 décembre 2026 ; date d'effet du texte non relevée."
       },
-      "statut": "brouillon",
+      "statut": "relu",
       "source": [
         {
           "texte": "KALITEXT000018563760",
           "article": "KALIARTI000018563854",
           "num": "7.5.1",
           "titre_texte": "Texte de base : Convention collective nationale de la coiffure et des professions connexes du 10 juillet 2006. Etendue par arrêté du 3 avril 2007 JORF 17 avril 2007."
+        },
+        {
+          "texte": "KALITEXT000018563760",
+          "article": "KALIARTI000018563857",
+          "num": "7.5.2",
+          "titre_texte": "Convention collective nationale de la coiffure et des professions connexes du 10 juillet 2006. Etendue par arrêté du 3 avril 2007 JORF 17 avril 2007.",
+          "extension": "2007-04-17"
         }
       ],
       "parametres": {
@@ -1287,12 +1294,13 @@
         "notes": [
           "Art. 7.5.1 (relu sur Légifrance) : emplois techniques, esthétique et non techniques : indemnité légale. Cadres et agents de maîtrise : 1/4 de mois par année de présence, plafond 6 mois, sur le salaire réel moyen de la dernière année ; le légal s'applique s'il est plus favorable.",
           "Art. 7.5.2 : départ à la retraite au barème légal pour tous.",
-          "Inaptitude d'origine professionnelle : l'indemnité conventionnelle est doublée (lecture de l'outil de calcul d'indemnités)."
+          "Inaptitude d'origine professionnelle : la loi double l'indemnité légale (L1226-14) ; l'indemnité de la convention est donnée sans doublement, sauf si le texte le prévoit."
         ]
       },
       "notes": [
-        "Reprise automatique de l'outil de calcul d'indemnités V4.10 (moteur contrôlé contre le simulateur du Code du travail numérique). Barème en mois de salaire de référence, calculé pour un salarié de 45 ans (et 58 ans si l'âge change le montant)."
-      ]
+        "Barème repris de l'outil de calcul d'indemnités V4.10, puis relu article par article. Montants en mois de salaire de référence, pour un salarié de 45 ans (et 58 ans si l'âge change le montant)."
+      ],
+      "verifie_le": "2026-12-24"
     },
     {
       "id": "taux.sante.2025",
@@ -1302,7 +1310,7 @@
         "fin": null,
         "condition": "1er juillet 2025 (avenant n° 9 du 12 mars 2025)"
       },
-      "statut": "brouillon",
+      "statut": "relu",
       "source": [
         {
           "texte": "KALITEXT000051787163",
@@ -1348,18 +1356,18 @@
           "L'employeur prend en charge au moins 59 % de la cotisation globale de la couverture obligatoire.",
           "Options : confort 0,859 % (adulte) / 0,534 % (enfant), confort plus 1,231 % / 0,784 % du PMSS."
         ]
-      }
+      },
+      "verifie_le": "2026-12-24"
     },
     {
       "id": "taux.paritarisme.2022",
       "theme": "taux",
       "effet": {
-        "debut": "2022-11-14",
+        "debut": "2023-01-01",
         "fin": null,
-        "condition": "Avenant n° 5 du 16 mars 2022, étendu le 14 novembre 2022 ; Date d'effet non relevée : date de l'arrêté d'extension",
-        "debut_estime": true
+        "condition": "Avenant n° 5 du 16 mars 2022, étendu le 14 novembre 2022 ; effet le 1er janvier 2023 (art. 5.1)"
       },
-      "statut": "brouillon",
+      "statut": "relu",
       "source": [
         {
           "texte": "KALITEXT000046033760",
@@ -1379,7 +1387,8 @@
             "unite": "pourcent"
           }
         ]
-      }
+      },
+      "verifie_le": "2026-12-24"
     },
     {
       "id": "absences.controle",

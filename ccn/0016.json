@@ -4246,9 +4246,9 @@
       "effet": {
         "debut": "2026-11-24",
         "debut_estime": true,
-        "condition": "Règle en vigueur à la date de l'outil de calcul d'indemnités V4.10 (novembre 2026) ; date d'effet du texte non relevée."
+        "condition": "Barème en vigueur en novembre 2026 (outil V4.10), relu le 24 décembre 2026 ; date d'effet du texte non relevée."
       },
-      "statut": "brouillon",
+      "statut": "relu",
       "source": [
         {
           "texte": "KALITEXT000005678895",
@@ -4267,6 +4267,41 @@
           "article": "KALIARTI000005849570",
           "num": "17 de l’Accord du 30 octobre 1951 relatif aux ingénieurs et cadres Annexe IV",
           "titre_texte": " Accord du 30 octobre 1951 relatif aux ingénieurs et cadres - Annexe IV"
+        },
+        {
+          "texte": "KALITEXT000005678903",
+          "article": "KALIARTI000005849510",
+          "num": "14",
+          "titre_texte": "Accord du 27 février 1951 relatif aux employés Annexe II",
+          "extension": null
+        },
+        {
+          "texte": "KALITEXT000005678889",
+          "article": "KALIARTI000005849276",
+          "num": "21 ter",
+          "titre_texte": "Accord du 30 mars 1951 relatif aux techniciens et agents de maîtrise Annexe III",
+          "extension": null
+        },
+        {
+          "texte": "KALITEXT000005678903",
+          "article": "KALIARTI000005849523",
+          "num": "17 ter",
+          "titre_texte": "Accord du 27 février 1951 relatif aux employés Annexe II",
+          "extension": null
+        },
+        {
+          "texte": "KALITEXT000005678895",
+          "article": "KALIARTI000005849401",
+          "num": "11 quinquies",
+          "titre_texte": "Accord du 16 juin 1961 relatif aux ouvriers - annexe I",
+          "extension": null
+        },
+        {
+          "texte": "KALITEXT000005678909",
+          "article": "KALIARTI000005849573",
+          "num": "18",
+          "titre_texte": "Accord du 30 octobre 1951 relatif aux ingénieurs et cadres - Annexe IV",
+          "extension": null
         }
       ],
       "parametres": {
@@ -5398,23 +5433,24 @@
           "Retraite (ouvriers, employés, techniciens et agents de maîtrise) : 1/2 mois après 10 ans, 1 mois après 15, 1,5 après 20, 2 après 25, 2,5 après 30, pour un salarié de 65 ans ou de 60 ans dans les cas prévus par le texte (inaptitude, retraite anticipée, retraite complémentaire liquidée) ; avant 60 ans, minimum légal ; de 60 à 64 ans, case de la fiche (cochée par défaut).",
           "Ingénieurs et cadres (annexe IV, relue sur Légifrance) : licenciement (art. 17) dès 3 ans, 4/10 de mois par année comme cadre (3/10 pour les années comme ETAM ou employé : toute l'ancienneté saisie est comptée comme cadre). Réduction de 20 % par année au-delà de 60 ans et indemnité complémentaire des 61-64 ans : appliquées si la case de la fiche est cochée. Champ « dont ancienneté comme cadre » : répartit les années entre 4/10 et 3/10.",
           "Retraite des cadres (art. 18), départ ou mise : 4,5 % de la rémunération réelle annuelle après 10 ans, 10 % après 15, 17 % après 20, 21 % après 25, 25 % après 30 ans (dont 5 ans comme cadre) ; plancher (10 à 33 % de la rémunération annuelle garantie du groupe) et plafond (100 à 170 % de celle du groupe 1) appliqués si ces montants sont saisis dans la fiche.",
-          "Inaptitude d'origine professionnelle : l'indemnité conventionnelle est doublée (lecture de l'outil de calcul d'indemnités)."
+          "Inaptitude d'origine professionnelle : la loi double l'indemnité légale (L1226-14) ; l'indemnité de la convention est donnée sans doublement, sauf si le texte le prévoit."
         ]
       },
       "notes": [
-        "Reprise automatique de l'outil de calcul d'indemnités V4.10 (moteur contrôlé contre le simulateur du Code du travail numérique). Barème en mois de salaire de référence, calculé pour un salarié de 45 ans (et 58 ans si l'âge change le montant)."
-      ]
+        "Barème repris de l'outil de calcul d'indemnités V4.10, puis relu article par article. Montants en mois de salaire de référence, pour un salarié de 45 ans (et 58 ans si l'âge change le montant).",
+        "Voyageurs, départ à la retraite des ouvriers : 3 mois après 30 ans (avenant n° 114) et 3,5 mois après 35 ans (avenant n° 120, étendu en avril 2026)."
+      ],
+      "verifie_le": "2026-12-24"
     },
     {
       "id": "taux.prevoyance.2022",
       "theme": "taux",
       "effet": {
-        "debut": "2022-06-20",
+        "debut": "2022-07-01",
         "fin": null,
-        "condition": "Accord du 28 mars 2022 (transport sanitaire), étendu le 20 juin 2022 ; Date d'effet non relevée : date de l'arrêté d'extension",
-        "debut_estime": true
+        "condition": "Accord du 28 mars 2022 (transport sanitaire), étendu le 20 juin 2022 ; effet le 1er juillet 2022 (art. 11)"
       },
-      "statut": "brouillon",
+      "statut": "relu",
       "source": [
         {
           "texte": "KALITEXT000046043318",
@@ -5441,18 +5477,18 @@
       },
       "champ": {
         "activite": "Transport sanitaire"
-      }
+      },
+      "verifie_le": "2026-12-24"
     },
     {
       "id": "taux.paritarisme.2019",
       "theme": "taux",
       "effet": {
-        "debut": "2019-12-13",
+        "debut": "2020-01-01",
         "fin": null,
-        "condition": "Accord du 13 décembre 2018, étendu le 13 décembre 2019 ; Date d'effet non relevée : date de l'arrêté d'extension",
-        "debut_estime": true
+        "condition": "Accord du 13 décembre 2018, étendu le 13 décembre 2019 ; effet le 1er janvier 2020 (art. 9 : premier jour du mois suivant la publication de l'arrêté d'extension)"
       },
-      "statut": "brouillon",
+      "statut": "relu",
       "source": [
         {
           "texte": "KALITEXT000038545362",
@@ -5475,7 +5511,8 @@
             "repartition": "Parts égales employeur et salarié"
           }
         ]
-      }
+      },
+      "verifie_le": "2026-12-24"
     },
     {
       "id": "absences.enfant_hospitalise.trm",
@@ -7243,7 +7280,6 @@
       "theme": "temps_travail",
       "effet": {
         "debut": "2017-01-01",
-        "debut_estime": true,
         "condition": "Règle réglementaire (Code des transports, ancien décret n° 83-40), rappelée en renvoi : ce n'est pas une clause de la convention."
       },
       "champ": {
@@ -7252,20 +7288,24 @@
         ],
         "activite": "Transport routier de marchandises (personnel roulant)"
       },
-      "statut": "brouillon",
-      "verifie_le": "2026-12-22",
+      "statut": "relu",
+      "verifie_le": "2026-12-24",
       "source": [
         {
-          "num": "Données sociales du TRM, annexe F (ministère de la Transition écologique)",
-          "url": "https://www.statistiques.developpement-durable.gouv.fr/edition-numerique/donnees-sociales-transport-routier-marchandises/20-annexe-f--la-duree.php"
+          "num": "D3312-45 du Code des transports",
+          "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000033450327"
         },
         {
-          "num": "Carte mémo temps de travail TRM (DREAL Normandie, juin 2026)",
-          "url": "https://www.normandie.developpement-durable.gouv.fr/IMG/pdf/20260612_cartememo-tps-travail-trm-3t5.pdf"
+          "num": "D3312-46 du Code des transports",
+          "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000033450329"
         },
         {
-          "num": "Cass. soc. 28 mars 2018, n° 17-14082 (Weblex)",
-          "url": "https://www.weblex.fr/weblex-actualite/transport-routier-des-jours-de-repos-non-cumulables"
+          "num": "R3312-47 du Code des transports",
+          "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000033450331"
+        },
+        {
+          "num": "R3312-48 du Code des transports",
+          "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000033450333"
         }
       ],
       "parametres": {
@@ -7297,8 +7337,8 @@
         ]
       },
       "notes": [
-        "Heures supplémentaires : au-delà de la durée équivalente à la durée légale.",
-        "Tranches du repos trimestriel lues sur une source secondaire (Weblex, arrêt du 28 mars 2018) : à confirmer sur Légifrance."
+        "Heures supplémentaires : au-delà de ces durées (R3312-47).",
+        "Repos trimestriel à prendre dans les trois mois (R3312-48) ; tranches différentes si le temps de service est décompté sur quatre mois (R3312-49)."
       ]
     }
   ],

@@ -365,9 +365,9 @@
       "effet": {
         "debut": "2026-11-24",
         "debut_estime": true,
-        "condition": "Règle en vigueur à la date de l'outil de calcul d'indemnités V4.10 (novembre 2026) ; date d'effet du texte non relevée."
+        "condition": "Barème en vigueur en novembre 2026 (outil V4.10), relu le 24 décembre 2026 ; date d'effet du texte non relevée."
       },
-      "statut": "brouillon",
+      "statut": "relu",
       "source": [
         {
           "texte": "KALITEXT000026943196",
@@ -648,23 +648,23 @@
           "Départ volontaire à la retraite (art. 4) : néant avant 10 ans ; 0,5 mois de 10 à 15 ans ; 1 mois de 15 à 20 ans ; 1,5 mois de 20 à 30 ans ; 2 mois au-delà. Aux seuils exacts (15, 20, 30 ans), le palier supérieur est retenu (lecture arbitrée par l'auteur).",
           "Mise à la retraite (art. 3) : conditions et indemnité légales.",
           "Salaire de référence : le plus favorable entre 1/12 des 12 derniers mois et 1/3 des 3 derniers (primes annuelles au prorata).",
-          "Inaptitude d'origine professionnelle : l'indemnité conventionnelle est doublée (lecture de l'outil de calcul d'indemnités)."
+          "Inaptitude d'origine professionnelle : la loi double l'indemnité légale (L1226-14) ; l'indemnité de la convention est donnée sans doublement, sauf si le texte le prévoit."
         ]
       },
       "notes": [
-        "Reprise automatique de l'outil de calcul d'indemnités V4.10 (moteur contrôlé contre le simulateur du Code du travail numérique). Barème en mois de salaire de référence, calculé pour un salarié de 45 ans (et 58 ans si l'âge change le montant)."
-      ]
+        "Barème repris de l'outil de calcul d'indemnités V4.10, puis relu article par article. Montants en mois de salaire de référence, pour un salarié de 45 ans (et 58 ans si l'âge change le montant)."
+      ],
+      "verifie_le": "2026-12-24"
     },
     {
       "id": "taux.prevoyance.2025",
       "theme": "taux",
       "effet": {
-        "debut": "2025-12-19",
+        "debut": "2026-05-01",
         "fin": null,
-        "condition": "Accord du 6 février 2025, étendu le 19 décembre 2025 ; Date d'effet non relevée : date de l'arrêté d'extension",
-        "debut_estime": true
+        "condition": "Accord du 6 février 2025, étendu le 19 décembre 2025 ; effet le 1er mai 2026 (art. 15 : premier jour du quatrième mois suivant la publication de l'arrêté d'extension)"
       },
-      "statut": "brouillon",
+      "statut": "relu",
       "source": [
         {
           "texte": "KALITEXT000051843463",
@@ -682,31 +682,37 @@
             "salaries": "Non-cadres",
             "assiette": "Tranche 1",
             "taux": 0.9,
-            "unite": "pourcent"
+            "unite": "pourcent",
+            "taux_employeur": 0.45,
+            "taux_salarie": 0.45,
+            "repartition": "50 % employeur, 50 % salarié"
           },
           {
             "libelle": "Prévoyance non-cadres",
             "salaries": "Non-cadres",
             "assiette": "Tranche 2",
             "taux": 1.16,
-            "unite": "pourcent"
+            "unite": "pourcent",
+            "taux_employeur": 0.58,
+            "taux_salarie": 0.58,
+            "repartition": "50 % employeur, 50 % salarié"
           }
         ]
       },
       "notes": [
-        "Taux garantis 3 ans par les assureurs co-recommandés ; répartition à l'art. 8.2."
-      ]
+        "Taux garantis 3 ans par les assureurs co-recommandés (art. 8)."
+      ],
+      "verifie_le": "2026-12-24"
     },
     {
       "id": "taux.paritarisme.2010",
       "theme": "taux",
       "effet": {
-        "debut": "2010-04-20",
+        "debut": "2010-04-27",
         "fin": null,
-        "condition": "Accord du 18 décembre 2009, étendu le 20 avril 2010 ; Date d'effet non relevée : date de l'arrêté d'extension",
-        "debut_estime": true
+        "condition": "Accord du 18 décembre 2009, étendu le 20 avril 2010 ; effet le 27 avril 2010 (publication de l'arrêté d'extension ; adhérents : dès décembre 2009)"
       },
-      "statut": "brouillon",
+      "statut": "relu",
       "source": [
         {
           "texte": "KALITEXT000022271536",
@@ -729,7 +735,8 @@
       },
       "notes": [
         "Avenant de révision du 9 novembre 2018 non relu : taux à confirmer."
-      ]
+      ],
+      "verifie_le": "2026-12-24"
     },
     {
       "id": "absences.controle",

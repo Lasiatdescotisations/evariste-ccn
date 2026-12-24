@@ -806,15 +806,15 @@
       "theme": "maladie",
       "effet": {
         "debut": "1993-01-01",
-        "condition": "Avenant Collaborateurs du 15 mai 1991, étendu par arrêté du 29 juillet 1991 (JO du 7 août 1991)."
+        "condition": "Dispositions cadres du 17 décembre 1992, étendues ; article dans sa version en vigueur."
       },
       "champ": {
         "categories": [
           "cadre"
         ]
       },
-      "statut": "brouillon",
-      "verifie_le": "2026-12-21",
+      "statut": "relu",
+      "verifie_le": "2026-12-24",
       "source": [
         {
           "texte": "KALITEXT000005682082",
@@ -897,8 +897,8 @@
         "debut": "1962-06-07",
         "condition": "Convention étendue par arrêté du 14 mai 1962 (JO du 7 juin 1962)."
       },
-      "statut": "brouillon",
-      "verifie_le": "2026-12-21",
+      "statut": "relu",
+      "verifie_le": "2026-12-24",
       "source": [
         {
           "texte": "KALITEXT000005682020",
@@ -1617,7 +1617,7 @@
         "fin": null,
         "condition": "Accord du 29 octobre 2014 instaurant un régime de prévoyance, art. 5"
       },
-      "statut": "brouillon",
+      "statut": "relu",
       "source": [
         {
           "texte": "KALITEXT000030370171",
@@ -1643,7 +1643,8 @@
       },
       "notes": [
         "Avenant n° 1 du 19 décembre 2024 non relu."
-      ]
+      ],
+      "verifie_le": "2026-12-24"
     },
     {
       "id": "taux.formation.2023",
@@ -1653,7 +1654,7 @@
         "fin": null,
         "condition": "Avenant n° 3 du 29 juin 2023 à l'accord du 25 mars 2015, art. 3"
       },
-      "statut": "brouillon",
+      "statut": "relu",
       "source": [
         {
           "texte": "KALITEXT000048150449",
@@ -1668,6 +1669,7 @@
         "lignes": [
           {
             "libelle": "Contribution conventionnelle supplémentaire de formation",
+            "salaries": "10 salariés et plus",
             "assiette": "Masse salariale brute",
             "taux": 0.15,
             "taux_employeur": 0.15,
@@ -1676,8 +1678,9 @@
         ]
       },
       "notes": [
-        "Champ des entreprises redevables non relu (début de l'article)."
-      ]
+        "Entreprises de moins de 10 salariés : aucune contribution conventionnelle."
+      ],
+      "verifie_le": "2026-12-24"
     },
     {
       "id": "contrats.controle",

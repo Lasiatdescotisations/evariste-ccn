@@ -1096,15 +1096,23 @@
       "effet": {
         "debut": "2026-11-24",
         "debut_estime": true,
-        "condition": "Règle en vigueur à la date de l'outil de calcul d'indemnités V4.10 (novembre 2026) ; date d'effet du texte non relevée."
+        "condition": "Barème en vigueur en novembre 2026 (outil V4.10), relu le 24 décembre 2026 ; date d'effet du texte non relevée."
       },
-      "statut": "brouillon",
+      "statut": "relu",
       "source": [
         {
           "texte": "KALITEXT000025805457",
-          "article": "KALIARTI000044956626",
-          "num": "26.1",
-          "titre_texte": "Texte de base : Convention collective nationale de la branche de l'aide, de l'accompagnement, des soins et des services à domicile du 21 mai 2010"
+          "article": "KALIARTI000025805636",
+          "num": "29",
+          "titre_texte": "Convention collective nationale de la branche de l'aide, de l'accompagnement, des soins et des services à domicile du 21 mai 2010",
+          "extension": "2011-12-29"
+        },
+        {
+          "texte": "KALITEXT000025805457",
+          "article": "KALIARTI000044392525",
+          "num": "26",
+          "titre_texte": "Convention collective nationale de la branche de l'aide, de l'accompagnement, des soins et des services à domicile du 21 mai 2010",
+          "extension": "2011-12-29"
         }
       ],
       "parametres": {
@@ -1378,23 +1386,23 @@
         "notes": [
           "Licenciement (art. 26.1 b, relu sur Légifrance) : 8 mois d'ancienneté, 1/4 de mois par année jusqu'à 10 ans puis 1/3 : identique au barème légal. Recoupé avec le simulateur officiel.",
           "Mise à la retraite (art. 29.2 a) : 2 ans d'ancienneté, 1/5 de mois par année + 2/15 par année au-delà de 10 ans. Départ volontaire (art. 29.2 b) : 1/2 mois après 5 ans, 1 après 10, 1,5 après 15, 2 après 20, 2,5 après 25, 3 après 30 (« après N ans » = N ans révolus, lecture arbitrée par l'auteur).",
-          "Inaptitude d'origine professionnelle : l'indemnité conventionnelle est doublée (lecture de l'outil de calcul d'indemnités)."
+          "Inaptitude d'origine professionnelle : la loi double l'indemnité légale (L1226-14) ; l'indemnité de la convention est donnée sans doublement, sauf si le texte le prévoit."
         ]
       },
       "notes": [
-        "Reprise automatique de l'outil de calcul d'indemnités V4.10 (moteur contrôlé contre le simulateur du Code du travail numérique). Barème en mois de salaire de référence, calculé pour un salarié de 45 ans (et 58 ans si l'âge change le montant)."
-      ]
+        "Barème repris de l'outil de calcul d'indemnités V4.10, puis relu article par article. Montants en mois de salaire de référence, pour un salarié de 45 ans (et 58 ans si l'âge change le montant)."
+      ],
+      "verifie_le": "2026-12-24"
     },
     {
       "id": "taux.prevoyance.2021",
       "theme": "taux",
       "effet": {
-        "debut": "2021-11-26",
+        "debut": "2021-12-11",
         "fin": null,
-        "condition": "Avenant n° 46-2021 du 21 janvier 2021, étendu en novembre 2021 ; Date d'effet non relevée : date de l'arrêté d'extension",
-        "debut_estime": true
+        "condition": "Avenant n° 46-2021 du 21 janvier 2021, étendu en novembre 2021 ; effet le 11 décembre 2021 (publication de l'arrêté d'extension ; adhérents : dès le 1er juin 2021)"
       },
-      "statut": "brouillon",
+      "statut": "relu",
       "source": [
         {
           "texte": "KALITEXT000043941329",
@@ -1424,18 +1432,18 @@
             "unite": "pourcent"
           }
         ]
-      }
+      },
+      "verifie_le": "2026-12-24"
     },
     {
       "id": "taux.sante.2025",
       "theme": "taux",
       "effet": {
-        "debut": "2025-03-05",
+        "debut": "2025-03-23",
         "fin": null,
-        "condition": "Avenant n° 64/2024 du 27 septembre 2024, étendu en mars 2025 ; Date d'effet non relevée : date de l'arrêté d'extension",
-        "debut_estime": true
+        "condition": "Avenant n° 64/2024 du 27 septembre 2024, étendu en mars 2025 ; effet le 23 mars 2025 (art. 6.4 : lendemain de la publication de l'arrêté d'extension ; adhérents : dès le 1er avril 2025)"
       },
-      "statut": "brouillon",
+      "statut": "relu",
       "source": [
         {
           "texte": "KALITEXT000051315026",
@@ -1468,7 +1476,8 @@
       },
       "notes": [
         "Répartition 58 / 42 lue dans l'avenant n° 60/2023."
-      ]
+      ],
+      "verifie_le": "2026-12-24"
     },
     {
       "id": "taux.formation.2018",
@@ -1476,10 +1485,9 @@
       "effet": {
         "debut": "2018-01-19",
         "fin": null,
-        "condition": "Art. 25 de la convention, version étendue en janvier 2018 ; Date d'effet non relevée : date de l'arrêté d'extension",
-        "debut_estime": true
+        "condition": "Art. 25 de la convention, version étendue en janvier 2018 ; effet le 19 janvier 2018 (extension de la version en vigueur)"
       },
-      "statut": "brouillon",
+      "statut": "relu",
       "source": [
         {
           "texte": "KALITEXT000025805457",
@@ -1493,25 +1501,25 @@
         "type": "formation",
         "lignes": [
           {
-            "libelle": "Contribution formation (légale + conventionnelle)",
+            "libelle": "Contribution formation totale (légale + conventionnelle)",
             "assiette": "Masse salariale brute",
             "taux": 2.04,
             "unite": "pourcent",
-            "condition": "Part conventionnelle de 1,49 % à 1,04 % selon la taille"
+            "condition": "Dont part conventionnelle de 1,49 % (moins de 11 salariés) ou 1,04 %"
           }
         ]
-      }
+      },
+      "verifie_le": "2026-12-24"
     },
     {
       "id": "taux.paritarisme.2016",
       "theme": "taux",
       "effet": {
-        "debut": "2016-10-04",
+        "debut": "2016-10-15",
         "fin": null,
-        "condition": "Avenant n° 26-2016 du 27 janvier 2016, étendu en octobre 2016 ; Date d'effet non relevée : date de l'arrêté d'extension",
-        "debut_estime": true
+        "condition": "Avenant n° 26-2016 du 27 janvier 2016, étendu en octobre 2016 ; effet le 15 octobre 2016 (publication de l'arrêté d'extension ; adhérents : dès le 1er août 2016)"
       },
-      "statut": "brouillon",
+      "statut": "relu",
       "source": [
         {
           "texte": "KALITEXT000033106206",
@@ -1532,7 +1540,8 @@
             "unite": "pourcent"
           }
         ]
-      }
+      },
+      "verifie_le": "2026-12-24"
     },
     {
       "id": "deplacements.controle",

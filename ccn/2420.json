@@ -326,7 +326,8 @@
       "notes": [
         "Texte absent de KALI : montants relevés sur une source secondaire, à confirmer sur l'avenant.",
         "Cadres au forfait jours : minima majorés de 10 % (accord du 11 décembre 2012).",
-        "Nord et Pas-de-Calais : majoration de 2,78 %."
+        "Nord et Pas-de-Calais : majoration de 2,78 %.",
+        "Reste en brouillon : avenant n° 78 du 19 janvier 2026 publié ni dans KALI ni au Bulletin officiel ; montants relevés sur une source secondaire."
       ]
     },
     {
@@ -827,9 +828,9 @@
       "effet": {
         "debut": "2026-11-24",
         "debut_estime": true,
-        "condition": "Règle en vigueur à la date de l'outil de calcul d'indemnités V4.10 (novembre 2026) ; date d'effet du texte non relevée."
+        "condition": "Barème en vigueur en novembre 2026 (outil V4.10), relu le 24 décembre 2026 ; date d'effet du texte non relevée."
       },
-      "statut": "brouillon",
+      "statut": "relu",
       "source": [
         {
           "texte": "KALITEXT000017941844",
@@ -1065,13 +1066,14 @@
           "Relu sur Légifrance (art. 7.5, 7.7, 7.8, 7.10). Texte « en vigueur non étendu » : barème appliqué seulement si la case « entreprise adhérente » est cochée ; sinon, minimum légal.",
           "Licenciement : 3/10 de mois par année dès 2 ans révolus jusqu'à 10 ans, 6/10 au-delà, plafond 15 mois, majoration de 10 % au-delà de 55 ans. Mise à la retraite (art. 7.7, y compris après 65 ans, art. 7.8) : 2/10 puis 5/10 au-delà de 10 ans, plafond 12 mois. Départ (art. 7.10, plus de 60 ans, ou dès 55 ans avec liquidation de la retraite) : 1,5/10 puis 3/10 au-delà de 10 ans, plafond 8 mois.",
           "Rémunération de référence prévue par la convention : dernier mois avant notification + 1/12 de la part variable (vos fiches utilisent la moyenne des 12 mois).",
-          "Inaptitude d'origine professionnelle : l'indemnité conventionnelle est doublée (lecture de l'outil de calcul d'indemnités)."
+          "Inaptitude d'origine professionnelle : la loi double l'indemnité légale (L1226-14) ; l'indemnité de la convention est donnée sans doublement, sauf si le texte le prévoit."
         ]
       },
       "notes": [
-        "Reprise automatique de l'outil de calcul d'indemnités V4.10 (moteur contrôlé contre le simulateur du Code du travail numérique). Barème en mois de salaire de référence, calculé pour un salarié de 45 ans (et 58 ans si l'âge change le montant).",
+        "Barème repris de l'outil de calcul d'indemnités V4.10, puis relu article par article. Montants en mois de salaire de référence, pour un salarié de 45 ans (et 58 ans si l'âge change le montant).",
         "Entreprises non adhérentes à une organisation signataire (texte non étendu) : la règle des adhérents est donnée à part."
-      ]
+      ],
+      "verifie_le": "2026-12-24"
     },
     {
       "id": "indemnites.2420.adherents",
@@ -1079,9 +1081,9 @@
       "effet": {
         "debut": "2026-11-24",
         "debut_estime": true,
-        "condition": "Règle en vigueur à la date de l'outil de calcul d'indemnités V4.10 (novembre 2026) ; date d'effet du texte non relevée."
+        "condition": "Barème en vigueur en novembre 2026 (outil V4.10), relu le 24 décembre 2026 ; date d'effet du texte non relevée."
       },
-      "statut": "brouillon",
+      "statut": "relu",
       "source": [
         {
           "texte": "KALITEXT000017941844",
@@ -1407,17 +1409,18 @@
           "Relu sur Légifrance (art. 7.5, 7.7, 7.8, 7.10). Texte « en vigueur non étendu » : barème appliqué seulement si la case « entreprise adhérente » est cochée ; sinon, minimum légal.",
           "Licenciement : 3/10 de mois par année dès 2 ans révolus jusqu'à 10 ans, 6/10 au-delà, plafond 15 mois, majoration de 10 % au-delà de 55 ans. Mise à la retraite (art. 7.7, y compris après 65 ans, art. 7.8) : 2/10 puis 5/10 au-delà de 10 ans, plafond 12 mois. Départ (art. 7.10, plus de 60 ans, ou dès 55 ans avec liquidation de la retraite) : 1,5/10 puis 3/10 au-delà de 10 ans, plafond 8 mois.",
           "Rémunération de référence prévue par la convention : dernier mois avant notification + 1/12 de la part variable (vos fiches utilisent la moyenne des 12 mois).",
-          "Inaptitude d'origine professionnelle : l'indemnité conventionnelle est doublée (lecture de l'outil de calcul d'indemnités)."
+          "Inaptitude d'origine professionnelle : la loi double l'indemnité légale (L1226-14) ; l'indemnité de la convention est donnée sans doublement, sauf si le texte le prévoit."
         ]
       },
       "notes": [
-        "Reprise automatique de l'outil de calcul d'indemnités V4.10 (moteur contrôlé contre le simulateur du Code du travail numérique). Barème en mois de salaire de référence, calculé pour un salarié de 45 ans (et 58 ans si l'âge change le montant)."
+        "Barème repris de l'outil de calcul d'indemnités V4.10, puis relu article par article. Montants en mois de salaire de référence, pour un salarié de 45 ans (et 58 ans si l'âge change le montant)."
       ],
       "champ": {
         "adherents": [
           "Organisations patronales signataires"
         ]
-      }
+      },
+      "verifie_le": "2026-12-24"
     },
     {
       "id": "taux.formation.2020",
@@ -1454,8 +1457,10 @@
       },
       "notes": [
         "Cotisation spécifique des employeurs du BTP prévue par le Code du travail ; son taux est fixé par cet accord.",
-        "Prévoyance et frais de santé du BTP (PRO BTP) : taux fixés hors convention collective, non relevés."
-      ]
+        "Prévoyance et frais de santé du BTP (PRO BTP) : taux fixés hors convention collective, non relevés.",
+        "Reste en brouillon : l'accord fixe 0,15 %, un barème professionnel de 2026 indique 0,30 % ; aucun texte plus récent trouvé dans KALI."
+      ],
+      "verifie_le": "2026-12-24"
     }
   ],
   "notes": [

@@ -1256,13 +1256,37 @@
       "effet": {
         "debut": "2026-11-24",
         "debut_estime": true,
-        "condition": "Règle en vigueur à la date de l'outil de calcul d'indemnités V4.10 (novembre 2026) ; date d'effet du texte non relevée."
+        "condition": "Barème en vigueur en novembre 2026 (outil V4.10), relu le 24 décembre 2026 ; date d'effet du texte non relevée."
       },
-      "statut": "brouillon",
+      "statut": "relu",
       "source": [
         {
-          "num": "Indemnités de rupture",
-          "url": "https://code.travail.gouv.fr/outils/indemnite-licenciement"
+          "texte": "KALITEXT000005680147",
+          "article": "KALIARTI000005852062",
+          "num": "36",
+          "titre_texte": "Convention collective nationale des commerces et services de l'audiovisuel, de l'électronique et de l'équipement ménager du 26 novembre 1992. Etendue par arrêté du 9 mars 1993 JORF 19 mars 1993.",
+          "extension": "1993-03-19"
+        },
+        {
+          "texte": "KALITEXT000005680147",
+          "article": "KALIARTI000005852064",
+          "num": "38",
+          "titre_texte": "Convention collective nationale des commerces et services de l'audiovisuel, de l'électronique et de l'équipement ménager du 26 novembre 1992. Etendue par arrêté du 9 mars 1993 JORF 19 mars 1993.",
+          "extension": "1993-03-19"
+        },
+        {
+          "texte": "KALITEXT000005680147",
+          "article": "KALIARTI000005852087",
+          "num": "8",
+          "titre_texte": "Convention collective nationale des commerces et services de l'audiovisuel, de l'électronique et de l'équipement ménager du 26 novembre 1992. Etendue par arrêté du 9 mars 1993 JORF 19 mars 1993.",
+          "extension": "1993-03-19"
+        },
+        {
+          "texte": "KALITEXT000005680147",
+          "article": "KALIARTI000005852089",
+          "num": "9",
+          "titre_texte": "Convention collective nationale des commerces et services de l'audiovisuel, de l'électronique et de l'équipement ménager du 26 novembre 1992. Etendue par arrêté du 9 mars 1993 JORF 19 mars 1993.",
+          "extension": "1993-03-19"
         }
       ],
       "parametres": {
@@ -1867,12 +1891,13 @@
           "Cadres (avenant, art. 8) : 0,10 (1 an), 0,30 (2), puis + 0,20 par an jusqu'à 1,70 (9), 2,00 (10), puis + 0,20 par an jusqu'à 6,00 (30) et au-delà ; majoration de 15 % à 50 ans et plus.",
           "Départ et mise à la retraite (art. 38 ; avenant cadres, art. 9) : mêmes tableaux de coefficients que le licenciement de la catégorie, sans majoration d'âge ; assiette sur 12 mois pour les non-cadres.",
           "Salaire de référence : le plus favorable entre 1/12 des 12 derniers mois et 1/3 des 3 derniers (primes annuelles au prorata).",
-          "Inaptitude d'origine professionnelle : l'indemnité conventionnelle est doublée (lecture de l'outil de calcul d'indemnités)."
+          "Inaptitude d'origine professionnelle : la loi double l'indemnité légale (L1226-14) ; l'indemnité de la convention est donnée sans doublement, sauf si le texte le prévoit."
         ]
       },
       "notes": [
-        "Reprise automatique de l'outil de calcul d'indemnités V4.10 (moteur contrôlé contre le simulateur du Code du travail numérique). Barème en mois de salaire de référence, calculé pour un salarié de 45 ans (et 58 ans si l'âge change le montant)."
-      ]
+        "Barème repris de l'outil de calcul d'indemnités V4.10, puis relu article par article. Montants en mois de salaire de référence, pour un salarié de 45 ans (et 58 ans si l'âge change le montant)."
+      ],
+      "verifie_le": "2026-12-24"
     },
     {
       "id": "taux.prevoyance.2026",
@@ -1882,7 +1907,7 @@
         "fin": null,
         "condition": "1er janvier 2026 (avenant n° 62 du 12 novembre 2025, étendu le 2 avril 2026)"
       },
-      "statut": "brouillon",
+      "statut": "relu",
       "source": [
         {
           "texte": "KALITEXT000053504259",
@@ -1905,18 +1930,18 @@
         "notes": [
           "1,24 % du 1er janvier 2023 au 31 décembre 2025 (avenant n° 55)."
         ]
-      }
+      },
+      "verifie_le": "2026-12-24"
     },
     {
       "id": "taux.sante.2018",
       "theme": "taux",
       "effet": {
-        "debut": "2018-02-21",
+        "debut": "2018-03-01",
         "fin": null,
-        "condition": "Accord du 13 avril 2017, étendu en février 2018 ; Date d'effet non relevée : date de l'arrêté d'extension",
-        "debut_estime": true
+        "condition": "Accord du 13 avril 2017, étendu en février 2018 ; effet le 1er mars 2018 (art. 7)"
       },
-      "statut": "brouillon",
+      "statut": "relu",
       "source": [
         {
           "texte": "KALITEXT000036026086",
@@ -1936,7 +1961,8 @@
             "repartition": "50 % employeur, 50 % salarié"
           }
         ]
-      }
+      },
+      "verifie_le": "2026-12-24"
     },
     {
       "id": "taux.paritarisme.2026",
@@ -1946,7 +1972,7 @@
         "fin": null,
         "condition": "Collecte du 1er semestre 2026 (avenant n° 5 du 21 octobre 2025, étendu le 12 février 2026)"
       },
-      "statut": "brouillon",
+      "statut": "relu",
       "source": [
         {
           "texte": "KALITEXT000038201342",
@@ -1979,10 +2005,12 @@
             "libelle": "Contribution forfaitaire",
             "salaries": "Par établissement",
             "montant": 45,
-            "unite": "euros_an"
+            "unite": "euros_an",
+            "condition": "Forfait prévu pour l'année 2026"
           }
         ]
-      }
+      },
+      "verifie_le": "2026-12-24"
     },
     {
       "id": "contrats.controle",
@@ -2116,7 +2144,7 @@
         "condition": "Titre V, article 4, dans sa version en vigueur depuis le 01/03/2000."
       },
       "statut": "brouillon",
-      "verifie_le": "2026-12-22",
+      "verifie_le": "2026-12-24",
       "source": [
         {
           "texte": "KALITEXT000005680147",
@@ -2147,7 +2175,8 @@
       "notes": [
         "Clause (titre V, art. 4) : « une indemnité journalière, complémentaire à celle versée par la sécurité sociale, égale à 100 % du salaire net correspondant à la tranche B », pendant toute la durée légale du congé.",
         "Ambigu : la clause peut viser le seul salaire au-dessus du plafond de la sécurité sociale (tranche B) ou un salaire net total plafonné à la tranche B. Garantie versée par l'organisme de prévoyance, pas par l'employeur.",
-        "Durée légale du congé de maternité (16 semaines dans le cas général, codée 112 jours)."
+        "Durée légale du congé de maternité (16 semaines dans le cas général, codée 112 jours).",
+        "Reste en brouillon : « salaire net correspondant à la tranche B » peut se lire de deux façons."
       ]
     }
   ],

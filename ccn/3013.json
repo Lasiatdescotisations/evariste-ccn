@@ -1079,9 +1079,9 @@
       "effet": {
         "debut": "2026-11-24",
         "debut_estime": true,
-        "condition": "Règle en vigueur à la date de l'outil de calcul d'indemnités V4.10 (novembre 2026) ; date d'effet du texte non relevée."
+        "condition": "Barème en vigueur en novembre 2026 (outil V4.10), relu le 24 décembre 2026 ; date d'effet du texte non relevée."
       },
-      "statut": "brouillon",
+      "statut": "relu",
       "source": [
         {
           "texte": "KALITEXT000027180940",
@@ -1367,12 +1367,13 @@
         "notes": [
           "Relu sur Légifrance (art. 29 et 31). Licenciement : dès 1 an, 1/5 de mois par année + 2/15 au-delà de 10 ans (inférieur au légal) ; salaire le plus favorable des 12 ou 3 derniers mois. Mise à la retraite : au moins l'indemnité conventionnelle de licenciement.",
           "Départ volontaire (art. 31) : 1/2 mois après 5 ans, 1,5 après 10, 2 après 15, 2,5 après 20, 3 après 30 (« après N ans » = N ans révolus, lecture arbitrée par l'auteur).",
-          "Inaptitude d'origine professionnelle : l'indemnité conventionnelle est doublée (lecture de l'outil de calcul d'indemnités)."
+          "Inaptitude d'origine professionnelle : la loi double l'indemnité légale (L1226-14) ; l'indemnité de la convention est donnée sans doublement, sauf si le texte le prévoit."
         ]
       },
       "notes": [
-        "Reprise automatique de l'outil de calcul d'indemnités V4.10 (moteur contrôlé contre le simulateur du Code du travail numérique). Barème en mois de salaire de référence, calculé pour un salarié de 45 ans (et 58 ans si l'âge change le montant)."
-      ]
+        "Barème repris de l'outil de calcul d'indemnités V4.10, puis relu article par article. Montants en mois de salaire de référence, pour un salarié de 45 ans (et 58 ans si l'âge change le montant)."
+      ],
+      "verifie_le": "2026-12-24"
     },
     {
       "id": "taux.prevoyance.2021",
@@ -1382,7 +1383,7 @@
         "fin": null,
         "condition": "Accord du 2 juillet 2018, art. 8, réécrit par l'avenant n° 1 du 8 décembre 2020"
       },
-      "statut": "brouillon",
+      "statut": "relu",
       "source": [
         {
           "texte": "KALITEXT000043710199",
@@ -1424,7 +1425,8 @@
       },
       "notes": [
         "Taux fixés pour 2021 et 2022 ; l'avenant n° 2 du 19 septembre 2024 modifie les prestations sans nouveau taux dans KALI."
-      ]
+      ],
+      "verifie_le": "2026-12-24"
     },
     {
       "id": "taux.formation.2016",
@@ -1434,7 +1436,7 @@
         "fin": null,
         "condition": "Accord du 16 septembre 2015, art. 4"
       },
-      "statut": "brouillon",
+      "statut": "relu",
       "source": [
         {
           "texte": "KALITEXT000032003321",
@@ -1449,7 +1451,7 @@
         "lignes": [
           {
             "libelle": "Contribution conventionnelle de formation",
-            "salaries": "Employeurs de 10 salariés et plus",
+            "salaries": "Employeurs de 10 à 299 salariés",
             "assiette": "Rémunérations",
             "taux": 0.1,
             "taux_employeur": 0.1,
@@ -1459,7 +1461,8 @@
       },
       "notes": [
         "En plus des contributions légales (0,55 % et 1 %)."
-      ]
+      ],
+      "verifie_le": "2026-12-24"
     },
     {
       "id": "contrats.controle",

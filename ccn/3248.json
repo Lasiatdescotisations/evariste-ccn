@@ -1552,15 +1552,29 @@
       "effet": {
         "debut": "2026-11-24",
         "debut_estime": true,
-        "condition": "Règle en vigueur à la date de l'outil de calcul d'indemnités V4.10 (novembre 2026) ; date d'effet du texte non relevée."
+        "condition": "Barème en vigueur en novembre 2026 (outil V4.10), relu le 24 décembre 2026 ; date d'effet du texte non relevée."
       },
-      "statut": "brouillon",
+      "statut": "relu",
       "source": [
         {
           "texte": "KALITEXT000046314281",
           "article": "KALIARTI000046314538",
           "num": "75.3.1.2",
           "titre_texte": "Texte de base : Convention collective nationale de la métallurgie du 7 février 2022 - Étendue par arrêté du 14 décembre 2022 JORF 22 décembre 2022"
+        },
+        {
+          "texte": "KALITEXT000046314281",
+          "article": "KALIARTI000046314537",
+          "num": "75.3.1.1",
+          "titre_texte": "Convention collective nationale de la métallurgie du 7 février 2022 - Étendue par arrêté du 14 décembre 2022 JORF 22 décembre 2022",
+          "extension": "2022-12-22"
+        },
+        {
+          "texte": "KALITEXT000046314281",
+          "article": "KALIARTI000046314553",
+          "num": "77.3",
+          "titre_texte": "Convention collective nationale de la métallurgie du 7 février 2022 - Étendue par arrêté du 14 décembre 2022 JORF 22 décembre 2022",
+          "extension": "2022-12-22"
         }
       ],
       "parametres": {
@@ -2197,12 +2211,13 @@
           "Minoration de 5 à 40 % à partir de 61 ans (groupes F à I, art. 75.3.3) appliquée par défaut ; une case de la fiche l'écarte si le salarié démontre ne pas remplir les conditions du taux plein. Majoration de 50 % pour licenciement motivé par des absences (case de la fiche, art. 91.2, appliquée à l'indemnité de l'art. 75.3, plafond compris). Non gérés : salarié anciennement cadre classé dans les groupes A à E, forfait jour, temps partiel.",
           "Statut « modélisé » : tous les motifs et catégories sont calculés ; les cas non gérés listés ci-dessus restent à traiter à la main.",
           "Départ volontaire (art. 77.3) : 0,5 mois dès 2 ans, 1 dès 5, 2 dès 10, 3 dès 20, 4 dès 30, 5 dès 35, 6 dès 40 ans. Mise à la retraite (art. 78.3) : indemnité légale de licenciement.",
-          "Inaptitude d'origine professionnelle : l'indemnité conventionnelle est doublée (lecture de l'outil de calcul d'indemnités)."
+          "Inaptitude d'origine professionnelle : la loi double l'indemnité légale (L1226-14) ; l'indemnité de la convention est donnée sans doublement, sauf si le texte le prévoit."
         ]
       },
       "notes": [
-        "Reprise automatique de l'outil de calcul d'indemnités V4.10 (moteur contrôlé contre le simulateur du Code du travail numérique). Barème en mois de salaire de référence, calculé pour un salarié de 45 ans (et 58 ans si l'âge change le montant)."
-      ]
+        "Barème repris de l'outil de calcul d'indemnités V4.10, puis relu article par article. Montants en mois de salaire de référence, pour un salarié de 45 ans (et 58 ans si l'âge change le montant)."
+      ],
+      "verifie_le": "2026-12-24"
     },
     {
       "id": "taux.prevoyance.2023",
@@ -2212,7 +2227,7 @@
         "fin": null,
         "condition": "1er janvier 2023 (art. 166.2 de la CCN, rédaction de l'avenant du 11 juillet 2023)"
       },
-      "statut": "brouillon",
+      "statut": "relu",
       "source": [
         {
           "texte": "KALITEXT000048437108",
@@ -2245,7 +2260,8 @@
         "notes": [
           "À la charge exclusive de l'employeur ; taux minorés possibles quand le contrat a constitué des réserves."
         ]
-      }
+      },
+      "verifie_le": "2026-12-24"
     }
   ],
   "sans_disposition": {

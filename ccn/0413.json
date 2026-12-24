@@ -505,7 +505,7 @@
       "effet": {
         "debut": "2026-11-24",
         "debut_estime": true,
-        "condition": "Règle en vigueur à la date de l'outil de calcul d'indemnités V4.10 (novembre 2026) ; date d'effet du texte non relevée."
+        "condition": "Barème en vigueur en novembre 2026 (outil V4.10), relu le 24 décembre 2026 ; date d'effet du texte non relevée."
       },
       "statut": "brouillon",
       "source": [
@@ -516,16 +516,11 @@
           "titre_texte": "Texte de base : Convention collective nationale de travail des établissements et services pour personnes inadaptées et handicapées du 15 mars 1966. Mise à jour au 15 septembre 1976.\n"
         },
         {
-          "texte": "KALITEXT000005684727",
-          "article": "KALIARTI000005863474",
-          "num": "18",
-          "titre_texte": "Annexe n° 8 relative aux dispositions particulières aux personnels éducatifs en situation temporaire d'emploi salarié en attente de formation ou bénéficiant de formation en cours d'emploi"
-        },
-        {
-          "texte": "KALITEXT000022192697",
-          "article": "KALIARTI000005863111",
+          "texte": "KALITEXT000005684719",
+          "article": "KALIARTI000022837395",
           "num": "10",
-          "titre_texte": "Texte de base : Convention collective nationale de travail des établissements et services pour personnes inadaptées et handicapées du 15 mars 1966. Mise à jour au 15 septembre 1976.\n"
+          "titre_texte": "Annexe n° 6 Dispositions spéciales aux cadres",
+          "extension": null
         }
       ],
       "parametres": {
@@ -807,7 +802,7 @@
             ],
             "salaries": "Cadres",
             "formule": "CCN 66 cadres (annexe 6, art. 10) : 1 mois par année comme cadre = 10 mois",
-            "anciennete_min_mois": 36,
+            "anciennete_min_mois": 25,
             "comparaison_legal": "variable",
             "bareme": [
               {
@@ -873,7 +868,7 @@
             ],
             "salaries": "Cadres",
             "formule": "CCN 66 cadres (annexe 6, art. 10) : 1 mois par année comme cadre = 10 mois",
-            "anciennete_min_mois": 36,
+            "anciennete_min_mois": 25,
             "comparaison_legal": "variable",
             "bareme": [
               {
@@ -1070,13 +1065,15 @@
           "Non-cadres (art. 17, non étendu) : 1/2 mois par année dès 2 ans, plafond 6 mois, salaire moyen des 3 derniers mois ; appliqué seulement si la case « entreprise adhérente » est cochée.",
           "Cadres (annexe 6, art. 10, relu sur Légifrance) : plus de 2 ans ; 1/2 mois par année comme non-cadre (6 mois au plus) et 1 mois par année comme cadre, total plafonné à 12 mois (18 mois pour les directeurs généraux et directeurs d'établissement : case de la fiche) ; champ « dont ancienneté comme cadre » pour répartir les années, vide : toute l'ancienneté est comptée comme cadre ; salaire moyen des 3 derniers mois de pleine activité.",
           "Départ à la retraite (art. 18, non étendu, relu sur Légifrance) : 1 mois des derniers appointements avec 10 ans dans l'entreprise, 3 mois avec 15 ans dans la branche, 6 mois avec 25 ans dans la branche ; l'ancienneté saisie est retenue. Appliqué aussi à la mise à la retraite, le légal restant dû s'il est supérieur.",
-          "Inaptitude d'origine professionnelle : l'indemnité conventionnelle est doublée (lecture de l'outil de calcul d'indemnités)."
+          "Inaptitude d'origine professionnelle : la loi double l'indemnité légale (L1226-14) ; l'indemnité de la convention est donnée sans doublement, sauf si le texte le prévoit."
         ]
       },
       "notes": [
-        "Reprise automatique de l'outil de calcul d'indemnités V4.10 (moteur contrôlé contre le simulateur du Code du travail numérique). Barème en mois de salaire de référence, calculé pour un salarié de 45 ans (et 58 ans si l'âge change le montant).",
-        "Entreprises non adhérentes à une organisation signataire (texte non étendu) : la règle des adhérents est donnée à part."
-      ]
+        "Barème repris de l'outil de calcul d'indemnités V4.10, puis relu article par article. Montants en mois de salaire de référence, pour un salarié de 45 ans (et 58 ans si l'âge change le montant).",
+        "Entreprises non adhérentes à une organisation signataire (texte non étendu) : la règle des adhérents est donnée à part.",
+        "Reste en brouillon : les articles 17, 18 et l'article 10 de l'annexe 6 ne sont pas étendus. Cette règle applique le légal aux non-cadres mais les barèmes de la convention aux cadres et à la retraite ; pour une entreprise non adhérente, seul le légal devrait s'appliquer."
+      ],
+      "verifie_le": "2026-12-24"
     },
     {
       "id": "indemnites.0413.adherents",
@@ -1084,9 +1081,9 @@
       "effet": {
         "debut": "2026-11-24",
         "debut_estime": true,
-        "condition": "Règle en vigueur à la date de l'outil de calcul d'indemnités V4.10 (novembre 2026) ; date d'effet du texte non relevée."
+        "condition": "Barème en vigueur en novembre 2026 (outil V4.10), relu le 24 décembre 2026 ; date d'effet du texte non relevée."
       },
-      "statut": "brouillon",
+      "statut": "relu",
       "source": [
         {
           "texte": "KALITEXT000022192697",
@@ -1095,16 +1092,11 @@
           "titre_texte": "Texte de base : Convention collective nationale de travail des établissements et services pour personnes inadaptées et handicapées du 15 mars 1966. Mise à jour au 15 septembre 1976.\n"
         },
         {
-          "texte": "KALITEXT000005684727",
-          "article": "KALIARTI000005863474",
-          "num": "18",
-          "titre_texte": "Annexe n° 8 relative aux dispositions particulières aux personnels éducatifs en situation temporaire d'emploi salarié en attente de formation ou bénéficiant de formation en cours d'emploi"
-        },
-        {
-          "texte": "KALITEXT000022192697",
-          "article": "KALIARTI000005863111",
+          "texte": "KALITEXT000005684719",
+          "article": "KALIARTI000022837395",
           "num": "10",
-          "titre_texte": "Texte de base : Convention collective nationale de travail des établissements et services pour personnes inadaptées et handicapées du 15 mars 1966. Mise à jour au 15 septembre 1976.\n"
+          "titre_texte": "Annexe n° 6 Dispositions spéciales aux cadres",
+          "extension": null
         }
       ],
       "parametres": {
@@ -1384,7 +1376,7 @@
             ],
             "salaries": "Cadres",
             "formule": "CCN 66 cadres (annexe 6, art. 10) : 1 mois par année comme cadre = 10 mois",
-            "anciennete_min_mois": 36,
+            "anciennete_min_mois": 25,
             "comparaison_legal": "variable",
             "bareme": [
               {
@@ -1450,7 +1442,7 @@
             ],
             "salaries": "Cadres",
             "formule": "CCN 66 cadres (annexe 6, art. 10) : 1 mois par année comme cadre = 10 mois",
-            "anciennete_min_mois": 36,
+            "anciennete_min_mois": 25,
             "comparaison_legal": "variable",
             "bareme": [
               {
@@ -1647,17 +1639,18 @@
           "Non-cadres (art. 17, non étendu) : 1/2 mois par année dès 2 ans, plafond 6 mois, salaire moyen des 3 derniers mois ; appliqué seulement si la case « entreprise adhérente » est cochée.",
           "Cadres (annexe 6, art. 10, relu sur Légifrance) : plus de 2 ans ; 1/2 mois par année comme non-cadre (6 mois au plus) et 1 mois par année comme cadre, total plafonné à 12 mois (18 mois pour les directeurs généraux et directeurs d'établissement : case de la fiche) ; champ « dont ancienneté comme cadre » pour répartir les années, vide : toute l'ancienneté est comptée comme cadre ; salaire moyen des 3 derniers mois de pleine activité.",
           "Départ à la retraite (art. 18, non étendu, relu sur Légifrance) : 1 mois des derniers appointements avec 10 ans dans l'entreprise, 3 mois avec 15 ans dans la branche, 6 mois avec 25 ans dans la branche ; l'ancienneté saisie est retenue. Appliqué aussi à la mise à la retraite, le légal restant dû s'il est supérieur.",
-          "Inaptitude d'origine professionnelle : l'indemnité conventionnelle est doublée (lecture de l'outil de calcul d'indemnités)."
+          "Inaptitude d'origine professionnelle : la loi double l'indemnité légale (L1226-14) ; l'indemnité de la convention est donnée sans doublement, sauf si le texte le prévoit."
         ]
       },
       "notes": [
-        "Reprise automatique de l'outil de calcul d'indemnités V4.10 (moteur contrôlé contre le simulateur du Code du travail numérique). Barème en mois de salaire de référence, calculé pour un salarié de 45 ans (et 58 ans si l'âge change le montant)."
+        "Barème repris de l'outil de calcul d'indemnités V4.10, puis relu article par article. Montants en mois de salaire de référence, pour un salarié de 45 ans (et 58 ans si l'âge change le montant)."
       ],
       "champ": {
         "adherents": [
           "Nexem (ou établissement appliquant volontairement la CCN 66)"
         ]
-      }
+      },
+      "verifie_le": "2026-12-24"
     },
     {
       "id": "taux.prevoyance.2022",
@@ -1667,7 +1660,7 @@
         "fin": null,
         "condition": "Exercice 2022 (avenant n° 362 du 16 septembre 2021, non étendu)"
       },
-      "statut": "brouillon",
+      "statut": "relu",
       "source": [
         {
           "texte": "KALITEXT000045396275",
@@ -1684,13 +1677,19 @@
             "libelle": "Prévoyance (taux d'appel auprès des assureurs recommandés)",
             "assiette": "Tranche A",
             "taux": 2.49,
-            "unite": "pourcent"
+            "unite": "pourcent",
+            "taux_employeur": 1.245,
+            "taux_salarie": 1.245,
+            "repartition": "50 % employeur, 50 % salarié"
           },
           {
             "libelle": "Prévoyance (taux d'appel auprès des assureurs recommandés)",
             "assiette": "Tranche B",
             "taux": 2.49,
-            "unite": "pourcent"
+            "unite": "pourcent",
+            "taux_employeur": 1.245,
+            "taux_salarie": 1.245,
+            "repartition": "50 % employeur, 50 % salarié"
           }
         ]
       },
@@ -1701,7 +1700,8 @@
       },
       "notes": [
         "Taux annoncés pour 2022 et 2023 ; à revoir."
-      ]
+      ],
+      "verifie_le": "2026-12-24"
     },
     {
       "id": "taux.paritarisme.2020",
@@ -1711,7 +1711,7 @@
         "fin": null,
         "condition": "Avenant n° 360 du 10 décembre 2020 (non étendu)"
       },
-      "statut": "brouillon",
+      "statut": "relu",
       "source": [
         {
           "texte": "KALITEXT000043942517",
@@ -1738,7 +1738,8 @@
         "adherents": [
           "Nexem (ou établissement appliquant volontairement la CCN 66)"
         ]
-      }
+      },
+      "verifie_le": "2026-12-24"
     },
     {
       "id": "absences.controle",

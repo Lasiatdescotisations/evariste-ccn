@@ -1886,9 +1886,9 @@
       "effet": {
         "debut": "2026-11-24",
         "debut_estime": true,
-        "condition": "Règle en vigueur à la date de l'outil de calcul d'indemnités V4.10 (novembre 2026) ; date d'effet du texte non relevée."
+        "condition": "Barème en vigueur en novembre 2026 (outil V4.10), relu le 24 décembre 2026 ; date d'effet du texte non relevée."
       },
-      "statut": "brouillon",
+      "statut": "relu",
       "source": [
         {
           "texte": "KALITEXT000027172340",
@@ -1901,6 +1901,13 @@
           "article": "KALIARTI000027172405",
           "num": "4.2",
           "titre_texte": "Texte de base : Convention collective nationale des entreprises de propreté et services associés du 26 juillet 2011"
+        },
+        {
+          "texte": "KALITEXT000027172340",
+          "article": "KALIARTI000027172426",
+          "num": "4.12",
+          "titre_texte": "Convention collective nationale des entreprises de propreté et services associés du 26 juillet 2011",
+          "extension": "2012-07-28"
         }
       ],
       "parametres": {
@@ -2173,12 +2180,13 @@
           "Relu sur Légifrance le 28/11/2026 (texte de base, art. 4.11.3 et 4.12). Licenciement (art. 4.11.3) : de 2 à 5 ans, 1/10 de mois par année ; de 6 à 10 ans, 1/10 pour les 5 premières années et 1/6 de la 6e à la 10e ; au-delà, + 1/5 par année après 10 ans. Ce barème est toujours inférieur à l'indemnité légale, que le texte réserve expressément : le légal s'applique.",
           "Départ volontaire (art. 4.12.1) : 1/2 mois après 10 ans, 1 mois après 15 ans, 1,5 mois après 20 ans, 2,5 mois après 30 ans (plus favorable que le légal à partir de 30 ans) ; salaire le plus favorable des 12 ou 3 derniers mois, primes annuelles au prorata. Mise à la retraite (art. 4.12.2) : indemnité de licenciement de l'art. 4.11.3, donc au moins l'indemnité légale.",
           "Ancienneté (art. 4.2) : seule compte l'ancienneté du contrat en cours.",
-          "Inaptitude d'origine professionnelle : l'indemnité conventionnelle est doublée (lecture de l'outil de calcul d'indemnités)."
+          "Inaptitude d'origine professionnelle : la loi double l'indemnité légale (L1226-14) ; l'indemnité de la convention est donnée sans doublement, sauf si le texte le prévoit."
         ]
       },
       "notes": [
-        "Reprise automatique de l'outil de calcul d'indemnités V4.10 (moteur contrôlé contre le simulateur du Code du travail numérique). Barème en mois de salaire de référence, calculé pour un salarié de 45 ans (et 58 ans si l'âge change le montant)."
-      ]
+        "Barème repris de l'outil de calcul d'indemnités V4.10, puis relu article par article. Montants en mois de salaire de référence, pour un salarié de 45 ans (et 58 ans si l'âge change le montant)."
+      ],
+      "verifie_le": "2026-12-24"
     },
     {
       "id": "taux.prevoyance.2018",
@@ -2188,7 +2196,7 @@
         "fin": null,
         "condition": "1er décembre 2018 (avenant n° 9 du 13 octobre 2016)"
       },
-      "statut": "brouillon",
+      "statut": "relu",
       "source": [
         {
           "texte": "KALITEXT000033913930",
@@ -2211,8 +2219,9 @@
         ]
       },
       "notes": [
-        "Taux fixé pour la période ouverte au 1er décembre 2018 ; avenants ultérieurs à vérifier."
-      ]
+        "L'avenant n° 20 du 7 juin 2023 (étendu) modifie le maintien des garanties, pas le taux."
+      ],
+      "verifie_le": "2026-12-24"
     },
     {
       "id": "taux.formation.2026",
@@ -2220,9 +2229,9 @@
       "effet": {
         "debut": "2026-06-13",
         "fin": null,
-        "condition": "Avenant n° 22 du 13 mars 2025"
+        "condition": "Avenant n° 22 du 13 mars 2025, étendu (JO du 12 juin 2026)"
       },
-      "statut": "brouillon",
+      "statut": "relu",
       "source": [
         {
           "texte": "KALITEXT000051695012",
@@ -2244,7 +2253,8 @@
             "condition": "Exigible au 28 février N+1 ; dont 0,1 % affecté aux priorités de branche"
           }
         ]
-      }
+      },
+      "verifie_le": "2026-12-24"
     },
     {
       "id": "absences.controle",

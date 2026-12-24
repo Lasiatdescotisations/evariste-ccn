@@ -71,7 +71,8 @@
         "Montant relevé sur alisfa.fr le 18/12/2026 (23 000 € au 1er janvier 2026, soit 1 916,67 € par mois) ; KALI affiche encore 22 100 € au 1er janvier 2024. Calendrier annoncé : 22 600 € (2025), 23 000 € (2026), 23 300 € (2027), à confirmer pour 2027.",
         "Valeur du point : 55 € (inchangée).",
         "Annuels, payés par douzième, sur un équivalent temps plein.",
-        "La pesée (points par critère) dépend de l'emploi : pas de grille fermée de niveaux."
+        "La pesée (points par critère) dépend de l'emploi : pas de grille fermée de niveaux.",
+        "Reste en brouillon : montant de 2026 publié par la branche, absent de KALI."
       ]
     },
     {
@@ -710,13 +711,30 @@
       "effet": {
         "debut": "2026-11-24",
         "debut_estime": true,
-        "condition": "Règle en vigueur à la date de l'outil de calcul d'indemnités V4.10 (novembre 2026) ; date d'effet du texte non relevée."
+        "condition": "Barème en vigueur en novembre 2026 (outil V4.10), relu le 24 décembre 2026 ; date d'effet du texte non relevée."
       },
-      "statut": "brouillon",
+      "statut": "relu",
       "source": [
         {
-          "num": "Indemnités de rupture",
-          "url": "https://code.travail.gouv.fr/outils/indemnite-licenciement"
+          "texte": "KALITEXT000005677408",
+          "article": "KALIARTI000005845451",
+          "num": "8",
+          "titre_texte": "Convention collective nationale des acteurs du lien social et familial : centres sociaux et socioculturels, associations d'accueil de jeunes enfants, associations de développement social local du 4 juin 1983. Etendue par arrêté du 22 janvier 1987 JORF 12 février 1987. (1)",
+          "extension": "1987-02-12"
+        },
+        {
+          "texte": "KALITEXT000005677408",
+          "article": "KALIARTI000052844881",
+          "num": "5",
+          "titre_texte": "Convention collective nationale des acteurs du lien social et familial : centres sociaux et socioculturels, associations d'accueil de jeunes enfants, associations de développement social local du 4 juin 1983. Etendue par arrêté du 22 janvier 1987 JORF 12 février 1987. (1)",
+          "extension": "1987-02-12"
+        },
+        {
+          "texte": "KALITEXT000005677408",
+          "article": "KALIARTI000005845350",
+          "num": "unique",
+          "titre_texte": "Convention collective nationale des acteurs du lien social et familial : centres sociaux et socioculturels, associations d'accueil de jeunes enfants, associations de développement social local du 4 juin 1983. Etendue par arrêté du 22 janvier 1987 JORF 12 février 1987. (1)",
+          "extension": "1987-02-12"
         }
       ],
       "parametres": {
@@ -862,7 +880,7 @@
             ],
             "salaries": "Non-cadres",
             "formule": "ALISFA retraite (chap. X) : 1/60 de la rémunération annuelle par année, 15 ans au plus = 2 mois",
-            "anciennete_min_mois": 6,
+            "anciennete_min_mois": 1,
             "comparaison_legal": "moins_favorable",
             "bareme": [
               {
@@ -928,7 +946,7 @@
             ],
             "salaries": "Non-cadres",
             "formule": "ALISFA retraite (chap. X) : 1/60 de la rémunération annuelle par année, 15 ans au plus = 2 mois",
-            "anciennete_min_mois": 6,
+            "anciennete_min_mois": 1,
             "comparaison_legal": "plus_favorable",
             "bareme": [
               {
@@ -996,7 +1014,7 @@
             ],
             "salaries": "Cadres",
             "formule": "ALISFA cadres (chap. XI, art. 5) : 1/2 mois par année = 5 mois",
-            "anciennete_min_mois": 18,
+            "anciennete_min_mois": 13,
             "comparaison_legal": "variable",
             "bareme": [
               {
@@ -1062,7 +1080,7 @@
             ],
             "salaries": "Cadres",
             "formule": "ALISFA cadres (chap. XI, art. 5) : 1/2 mois par année = 5 mois",
-            "anciennete_min_mois": 18,
+            "anciennete_min_mois": 13,
             "comparaison_legal": "moins_favorable",
             "bareme": [
               {
@@ -1128,7 +1146,7 @@
             ],
             "salaries": "Cadres",
             "formule": "ALISFA retraite (chap. X) : 1/60 de la rémunération annuelle par année, 15 ans au plus = 2 mois",
-            "anciennete_min_mois": 6,
+            "anciennete_min_mois": 1,
             "comparaison_legal": "moins_favorable",
             "bareme": [
               {
@@ -1194,7 +1212,7 @@
             ],
             "salaries": "Cadres",
             "formule": "ALISFA retraite (chap. X) : 1/60 de la rémunération annuelle par année, 15 ans au plus = 2 mois",
-            "anciennete_min_mois": 6,
+            "anciennete_min_mois": 1,
             "comparaison_legal": "plus_favorable",
             "bareme": [
               {
@@ -1260,23 +1278,23 @@
           "Cadres (chap. XI, art. 5) : plus d'un an ; 1/2 mois par année, plafond 9 mois, jamais moins que le légal.",
           "Retraite (chap. X) : 1/60 de la rémunération annuelle par année de présence, au plus 15 années, soit 0,2 mois par année et 3 mois au plus ; au moins le légal. Calcul « sur la valeur du point au départ » : assiette ordinaire retenue ici. Appliqué au départ et, par prudence, à la mise à la retraite (le légal reste dû).",
           "Salaire de référence : le plus favorable entre 1/12 des 12 derniers mois et 1/3 des 3 derniers (primes annuelles au prorata).",
-          "Inaptitude d'origine professionnelle : l'indemnité conventionnelle est doublée (lecture de l'outil de calcul d'indemnités)."
+          "Inaptitude d'origine professionnelle : la loi double l'indemnité légale (L1226-14) ; l'indemnité de la convention est donnée sans doublement, sauf si le texte le prévoit."
         ]
       },
       "notes": [
-        "Reprise automatique de l'outil de calcul d'indemnités V4.10 (moteur contrôlé contre le simulateur du Code du travail numérique). Barème en mois de salaire de référence, calculé pour un salarié de 45 ans (et 58 ans si l'âge change le montant)."
-      ]
+        "Barème repris de l'outil de calcul d'indemnités V4.10, puis relu article par article. Montants en mois de salaire de référence, pour un salarié de 45 ans (et 58 ans si l'âge change le montant)."
+      ],
+      "verifie_le": "2026-12-24"
     },
     {
       "id": "taux.prevoyance.2026",
       "theme": "taux",
       "effet": {
-        "debut": "2026-04-02",
+        "debut": "2026-05-01",
         "fin": null,
-        "condition": "Avenant n° 02-25 du 10 octobre 2025, étendu le 2 avril 2026 ; Date d'effet non relevée : date de l'arrêté d'extension",
-        "debut_estime": true
+        "condition": "Avenant n° 02-25 du 10 octobre 2025, étendu le 2 avril 2026 ; effet le 1er mai 2026 (art. 5 : premier jour du mois suivant la publication de l'arrêté d'extension)"
       },
-      "statut": "brouillon",
+      "statut": "relu",
       "source": [
         {
           "texte": "KALITEXT000053320463",
@@ -1328,18 +1346,18 @@
         "notes": [
           "Clé de répartition non-cadres : 61,67 % employeur, 38,33 % salarié ; elle reste fixe si les taux d'appel changent."
         ]
-      }
+      },
+      "verifie_le": "2026-12-24"
     },
     {
       "id": "taux.formation.2022",
       "theme": "taux",
       "effet": {
-        "debut": "2022-10-11",
+        "debut": "2022-11-01",
         "fin": null,
-        "condition": "Avenant n° 05-20 du 10 juillet 2020 (chapitre VIII), version étendue en octobre 2022 ; Date d'effet non relevée : date de l'arrêté d'extension",
-        "debut_estime": true
+        "condition": "Avenant n° 05-20 du 10 juillet 2020 (chapitre VIII), version étendue en octobre 2022 ; effet le 1er novembre 2022 (version étendue en vigueur sur Légifrance)"
       },
-      "statut": "brouillon",
+      "statut": "relu",
       "source": [
         {
           "texte": "KALITEXT000042463667",
@@ -1353,14 +1371,24 @@
         "type": "formation",
         "lignes": [
           {
-            "libelle": "Contribution générale formation (légale + conventionnelle)",
+            "libelle": "Contribution conventionnelle de formation",
+            "salaries": "Moins de 11 salariés (ETP)",
             "assiette": "Masse salariale brute annuelle",
-            "taux": 2.1,
+            "taux": 1.55,
             "unite": "pourcent",
-            "condition": "Part conventionnelle = 2,1 % moins la contribution légale (0,55 % ou 1 %)"
+            "condition": "Total de 2,10 % avec la contribution légale de 0,55 %"
+          },
+          {
+            "libelle": "Contribution conventionnelle de formation",
+            "salaries": "11 salariés et plus (ETP)",
+            "assiette": "Masse salariale brute annuelle",
+            "taux": 1.1,
+            "unite": "pourcent",
+            "condition": "Total de 2,10 % avec la contribution légale de 1 %"
           }
         ]
-      }
+      },
+      "verifie_le": "2026-12-24"
     },
     {
       "id": "taux.paritarisme.2022",
@@ -1368,10 +1396,9 @@
       "effet": {
         "debut": "2022-06-09",
         "fin": null,
-        "condition": "Art. 2 du chapitre II, version étendue le 9 juin 2022 ; Date d'effet non relevée : date de l'arrêté d'extension",
-        "debut_estime": true
+        "condition": "Art. 2 du chapitre II, version étendue le 9 juin 2022 ; effet le 9 juin 2022 (version étendue de l'article)"
       },
-      "statut": "brouillon",
+      "statut": "relu",
       "source": [
         {
           "texte": "KALITEXT000005677408",
@@ -1394,7 +1421,8 @@
             "condition": "Minimum 20 € par an"
           }
         ]
-      }
+      },
+      "verifie_le": "2026-12-24"
     },
     {
       "id": "primes.controle",
