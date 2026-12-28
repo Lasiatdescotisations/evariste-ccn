@@ -189,6 +189,180 @@
           ]
         }
       ]
+    },
+    {
+      "id": "tas",
+      "libelle": "Coefficients 210 à 800 de l'ancienne convention des textiles artificiels et synthétiques (6 juin 1996), maintenus jusqu'au 31 décembre 2026",
+      "niveaux": [
+        {
+          "id": "tas210",
+          "libelle": "Coefficient 210",
+          "coefficient": 210,
+          "alias_dsn": [
+            "^\\s*(coef\\.?\\s*)?210\\s*$"
+          ]
+        },
+        {
+          "id": "tas225",
+          "libelle": "Coefficient 225",
+          "coefficient": 225,
+          "alias_dsn": [
+            "^\\s*(coef\\.?\\s*)?225\\s*$"
+          ]
+        },
+        {
+          "id": "tas240",
+          "libelle": "Coefficient 240",
+          "coefficient": 240,
+          "alias_dsn": [
+            "^\\s*(coef\\.?\\s*)?240\\s*$"
+          ]
+        },
+        {
+          "id": "tas255",
+          "libelle": "Coefficient 255",
+          "coefficient": 255,
+          "alias_dsn": [
+            "^\\s*(coef\\.?\\s*)?255\\s*$"
+          ]
+        },
+        {
+          "id": "tas270",
+          "libelle": "Coefficient 270",
+          "coefficient": 270,
+          "alias_dsn": [
+            "^\\s*(coef\\.?\\s*)?270\\s*$"
+          ]
+        },
+        {
+          "id": "tas285",
+          "libelle": "Coefficient 285",
+          "coefficient": 285,
+          "alias_dsn": [
+            "^\\s*(coef\\.?\\s*)?285\\s*$"
+          ]
+        },
+        {
+          "id": "tas300",
+          "libelle": "Coefficient 300",
+          "coefficient": 300,
+          "alias_dsn": [
+            "^\\s*(coef\\.?\\s*)?300\\s*$"
+          ]
+        },
+        {
+          "id": "tas315",
+          "libelle": "Coefficient 315",
+          "coefficient": 315,
+          "alias_dsn": [
+            "^\\s*(coef\\.?\\s*)?315\\s*$"
+          ]
+        },
+        {
+          "id": "tas330",
+          "libelle": "Coefficient 330",
+          "coefficient": 330,
+          "alias_dsn": [
+            "^\\s*(coef\\.?\\s*)?330\\s*$"
+          ]
+        },
+        {
+          "id": "tas345",
+          "libelle": "Coefficient 345",
+          "coefficient": 345,
+          "alias_dsn": [
+            "^\\s*(coef\\.?\\s*)?345\\s*$"
+          ]
+        },
+        {
+          "id": "tas360",
+          "libelle": "Coefficient 360",
+          "coefficient": 360,
+          "alias_dsn": [
+            "^\\s*(coef\\.?\\s*)?360\\s*$"
+          ]
+        },
+        {
+          "id": "tas375",
+          "libelle": "Coefficient 375",
+          "coefficient": 375,
+          "alias_dsn": [
+            "^\\s*(coef\\.?\\s*)?375\\s*$"
+          ]
+        },
+        {
+          "id": "tas390",
+          "libelle": "Coefficient 390",
+          "coefficient": 390,
+          "alias_dsn": [
+            "^\\s*(coef\\.?\\s*)?390\\s*$"
+          ]
+        },
+        {
+          "id": "tas405",
+          "libelle": "Coefficient 405",
+          "coefficient": 405,
+          "alias_dsn": [
+            "^\\s*(coef\\.?\\s*)?405\\s*$"
+          ]
+        },
+        {
+          "id": "tas420",
+          "libelle": "Coefficient 420",
+          "coefficient": 420,
+          "alias_dsn": [
+            "^\\s*(coef\\.?\\s*)?420\\s*$"
+          ]
+        },
+        {
+          "id": "tas435",
+          "libelle": "Coefficient 435",
+          "coefficient": 435,
+          "alias_dsn": [
+            "^\\s*(coef\\.?\\s*)?435\\s*$"
+          ]
+        },
+        {
+          "id": "tas450",
+          "libelle": "Coefficient 450",
+          "coefficient": 450,
+          "alias_dsn": [
+            "^\\s*(coef\\.?\\s*)?450\\s*$"
+          ]
+        },
+        {
+          "id": "tas500",
+          "libelle": "Coefficient 500",
+          "coefficient": 500,
+          "alias_dsn": [
+            "^\\s*(coef\\.?\\s*)?500\\s*$"
+          ]
+        },
+        {
+          "id": "tas600",
+          "libelle": "Coefficient 600",
+          "coefficient": 600,
+          "alias_dsn": [
+            "^\\s*(coef\\.?\\s*)?600\\s*$"
+          ]
+        },
+        {
+          "id": "tas700",
+          "libelle": "Coefficient 700",
+          "coefficient": 700,
+          "alias_dsn": [
+            "^\\s*(coef\\.?\\s*)?700\\s*$"
+          ]
+        },
+        {
+          "id": "tas800",
+          "libelle": "Coefficient 800",
+          "coefficient": 800,
+          "alias_dsn": [
+            "^\\s*(coef\\.?\\s*)?800\\s*$"
+          ]
+        }
+      ]
     }
   ],
   "regles": [
@@ -312,6 +486,122 @@
         "Niveaux 1 à 3 classés ouvriers et 4 à 6 ETAM pour les règles par catégorie : les niveaux sont communs aux ouvriers et aux ETAM, le statut réel prime.",
         "Ouvriers au rendement : moyenne horaire supérieure de 0,19 € au minimum horaire.",
         "Textiles artificiels et synthétiques : barème propre (accord du 15 juillet 2026), non modélisé."
+      ]
+    },
+    {
+      "id": "minima.tas.2026-07",
+      "theme": "minima",
+      "effet": {
+        "debut": "2026-07-01",
+        "condition": "Accord du 15 juillet 2026, barème au 1er juillet 2026 (étendu par arrêté du 22 septembre 2026, JO du 30 septembre 2026)."
+      },
+      "champ": {
+        "activite": "Textiles artificiels et synthétiques (entreprises de l'ancienne branche rapprochée de l'industrie textile)"
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-28",
+      "source": [
+        {
+          "texte": "KALITEXT000055100663",
+          "titre_texte": "Accord du 15 juillet 2026 relatif aux salaires minima (secteur des textiles artificiels et synthétiques et produits assimilés)",
+          "article": "KALIARTI000055100667",
+          "num": "1er",
+          "extension": "2026-09-30"
+        }
+      ],
+      "parametres": {
+        "unite": "mensuel",
+        "base_horaire_mensuelle": 152.19,
+        "valeurs": [
+          {
+            "niveau": "tas210",
+            "montant": 1893
+          },
+          {
+            "niveau": "tas225",
+            "montant": 1899
+          },
+          {
+            "niveau": "tas240",
+            "montant": 1904
+          },
+          {
+            "niveau": "tas255",
+            "montant": 1914
+          },
+          {
+            "niveau": "tas270",
+            "montant": 1924
+          },
+          {
+            "niveau": "tas285",
+            "montant": 1936
+          },
+          {
+            "niveau": "tas300",
+            "montant": 1949
+          },
+          {
+            "niveau": "tas315",
+            "montant": 1959
+          },
+          {
+            "niveau": "tas330",
+            "montant": 1969
+          },
+          {
+            "niveau": "tas345",
+            "montant": 2073
+          },
+          {
+            "niveau": "tas360",
+            "montant": 2212
+          },
+          {
+            "niveau": "tas375",
+            "montant": 2349
+          },
+          {
+            "niveau": "tas390",
+            "montant": 2483
+          },
+          {
+            "niveau": "tas405",
+            "montant": 2676
+          },
+          {
+            "niveau": "tas420",
+            "montant": 2818
+          },
+          {
+            "niveau": "tas435",
+            "montant": 3011
+          },
+          {
+            "niveau": "tas450",
+            "montant": 3205
+          },
+          {
+            "niveau": "tas500",
+            "montant": 3589
+          },
+          {
+            "niveau": "tas600",
+            "montant": 4473
+          },
+          {
+            "niveau": "tas700",
+            "montant": 5579
+          },
+          {
+            "niveau": "tas800",
+            "montant": 6908
+          }
+        ]
+      },
+      "notes": [
+        "Salaire mensuel garanti sur 152,19 heures (35 h). Classifications de l'ancienne convention maintenues jusqu'au 31 décembre 2026 (accord de rapprochement, titre III).",
+        "Rémunération minimale annuelle garantie 2026 : 22 500 € ; RGA ATAM par niveau de responsabilité : B 22 500 €, C 22 650 €, D 23 200 €, E 23 450 €, F 27 950 €, G 31 850 €, H 38 150 € (art. 2 et 3, vérification au 31 décembre 2026)."
       ]
     },
     {
