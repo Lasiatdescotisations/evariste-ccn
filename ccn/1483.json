@@ -239,7 +239,8 @@
       "theme": "minima",
       "effet": {
         "debut": "2026-04-01",
-        "condition": "1er jour du mois civil suivant la publication de l'arrêté d'extension (JO du 19 mars 2026)."
+        "condition": "1er jour du mois civil suivant la publication de l'arrêté d'extension (JO du 19 mars 2026).",
+        "fin": "2026-12-31"
       },
       "statut": "relu",
       "verifie_le": "2026-12-13",
@@ -312,6 +313,87 @@
       },
       "notes": [
         "B, C, D avec ancienneté (3, 6, 9, 12, 15, 18 ans) : B 2 629 à 2 704 € ; C 4 055 à 4 130 € ; D 4 214 à 4 289 € (+15 € par palier de 3 ans)."
+      ]
+    },
+    {
+      "id": "minima.2027",
+      "theme": "minima",
+      "effet": {
+        "debut": "2027-01-01",
+        "condition": "1er jour du mois civil suivant la publication de l'arrêté d'extension (arrêté du 10 décembre 2026, JO du 19 décembre 2026)."
+      },
+      "statut": "relu",
+      "verifie_le": "2026-12-28",
+      "source": [
+        {
+          "texte": "KALITEXT000055249337",
+          "titre_texte": "Avenant n° 30 du 18 septembre 2026 relatif aux salaires minima et à la prime d'ancienneté",
+          "article": "KALIARTI000055249340",
+          "num": "1er",
+          "extension": "2026-12-19"
+        }
+      ],
+      "parametres": {
+        "unite": "mensuel",
+        "assiette": "Salaire minimum hiérarchique = rémunération minimale + prime d'ancienneté (employés et A1/A2) ; pour B, C et D, minima majorés selon l'ancienneté (voir notes).",
+        "valeurs": [
+          {
+            "niveau": "e1",
+            "montant": 1868
+          },
+          {
+            "niveau": "e2",
+            "montant": 1873
+          },
+          {
+            "niveau": "e3",
+            "montant": 1883
+          },
+          {
+            "niveau": "e4",
+            "montant": 1897
+          },
+          {
+            "niveau": "e5",
+            "montant": 1918
+          },
+          {
+            "niveau": "e6",
+            "montant": 1955
+          },
+          {
+            "niveau": "e7",
+            "montant": 2014
+          },
+          {
+            "niveau": "e8",
+            "montant": 2083
+          },
+          {
+            "niveau": "a1",
+            "montant": 2198
+          },
+          {
+            "niveau": "a2",
+            "montant": 2302
+          },
+          {
+            "niveau": "b",
+            "montant": 2619
+          },
+          {
+            "niveau": "c",
+            "montant": 4005
+          },
+          {
+            "niveau": "d",
+            "montant": 4164
+          }
+        ]
+      },
+      "notes": [
+        "B, C, D avec ancienneté (3, 6, 9, 12, 15, 18 ans) : B 2 669 à 2 744 € ; C 4 055 à 4 130 € ; D 4 214 à 4 289 € (+15 € par palier de 3 ans).",
+        "Primes d'ancienneté des employés et A1/A2 inchangées par l'avenant n° 30 (art. 2)."
       ]
     },
     {
