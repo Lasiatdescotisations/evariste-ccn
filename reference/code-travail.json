@@ -1,6 +1,6 @@
 {
   "description": "Règles légales de référence (Code du travail, Sécurité sociale, URSSAF). Données versionnées : mettre à jour à chaque changement et noter la date de vérification.",
-  "verifie_le": "2026-12-21",
+  "verifie_le": "2027-01-02",
   "essai": {
     "source": "C. trav., art. L. 1221-19, L. 1221-21 et L. 1221-22 (versions en vigueur au 13/12/2026, lues sur Légifrance via PISTE)",
     "duree_max_mois": {
@@ -31,42 +31,29 @@
         {
           "groupe": "Plafond de la Sécurité sociale",
           "libelle": "Plafond mensuel de la Sécurité sociale (PMSS)",
-          "valeur": "4 005 €",
-          "source": "Arrêté du 22 décembre 2025 ; service-public.gouv.fr",
-          "url": "https://entreprendre.service-public.gouv.fr/actualites/A15386?profil=tout",
-          "depuis": "2026-01-01",
-          "suivant": {
-            "valeur": "4 075 €",
-            "depuis": "2027-01-01",
-            "source": "Arrêté du 18 novembre 2026 (JO du 28 novembre 2026)",
-            "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055159295"
-          }
+          "valeur": "4 075 €",
+          "source": "Arrêté du 18 novembre 2026 (JO du 28 novembre 2026)",
+          "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055159295",
+          "depuis": "2027-01-01",
+          "note": "2026 : 4 005 €."
         },
         {
           "groupe": "Plafond de la Sécurité sociale",
           "libelle": "Plafond annuel",
-          "valeur": "48 060 €",
-          "source": "PMSS × 12",
-          "depuis": "2026-01-01",
-          "suivant": {
-            "valeur": "48 900 €",
-            "depuis": "2027-01-01",
-            "source": "PMSS 2027 × 12"
-          }
+          "valeur": "48 900 €",
+          "source": "PMSS 2027 × 12",
+          "depuis": "2027-01-01",
+          "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055159295",
+          "note": "2026 : 48 060 €."
         },
         {
           "groupe": "Plafond de la Sécurité sociale",
           "libelle": "Plafond journalier / horaire",
-          "valeur": "220 € / 30 €",
-          "source": "Arrêté du 22 décembre 2025 ; service-public.gouv.fr (gratification = 15 % de 30 €)",
-          "url": "https://entreprendre.service-public.gouv.fr/actualites/A18709?lang=en",
-          "depuis": "2026-01-01",
-          "suivant": {
-            "valeur": "224 € (journalier ; horaire non fixé par l’arrêté)",
-            "depuis": "2027-01-01",
-            "source": "Arrêté du 18 novembre 2026 (JO du 28 novembre 2026)",
-            "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055159295"
-          }
+          "valeur": "224 € / 30 €",
+          "source": "Arrêté du 18 novembre 2026 (journalier) ; Urssaf, plafonds au 1er janvier 2027 (horaire)",
+          "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055159295",
+          "depuis": "2027-01-01",
+          "note": "2026 : 220 € et 30 €."
         },
         {
           "groupe": "Comparaison avec les minima",
@@ -312,15 +299,11 @@
         {
           "groupe": "Garantie et sortie",
           "libelle": "Garantie des droits",
-          "valeur": "Droits garantis par l’AGS dans la limite de 6 fois le plafond mensuel des contributions chômage (96 120 € en 2026) ; à défaut d’assurance spécifique, les droits au-delà de ce plafond sont payés au salarié",
+          "valeur": "Droits garantis par l’AGS dans la limite de 6 fois le plafond mensuel des contributions chômage (97 800 € en 2027) ; à défaut d’assurance spécifique, les droits au-delà de ce plafond sont payés au salarié",
           "source": "C. trav., art. L. 3151-4, D. 3154-1, D. 3253-5",
           "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000033515973",
-          "depuis": "2026-01-01",
-          "suivant": {
-            "valeur": "97 800 € (6 × 4 PMSS de 2027)",
-            "depuis": "2027-01-01",
-            "source": "PMSS 2027 × 4 × 6"
-          }
+          "depuis": "2027-01-01",
+          "note": "6 × 4 PMSS. 2026 : 96 120 €."
         },
         {
           "groupe": "Garantie et sortie",
@@ -900,16 +883,11 @@
         {
           "groupe": "Indemnisation par la Sécurité sociale",
           "libelle": "Montant de l’IJ",
-          "valeur": "IJ calculée comme l’IJ de maternité (3 derniers salaires plafonnés au PMSS, / 91,25, moins 21 %), multipliée par 0,7 le 1er mois et 0,6 le 2e mois : au plus 72,81 € par jour le 1er mois et 62,41 € le 2e mois en 2026",
+          "valeur": "IJ calculée comme l’IJ de maternité (3 derniers salaires plafonnés au PMSS, / 91,25, moins 21 %), multipliée par 0,7 le 1er mois et 0,6 le 2e mois : au plus 74,09 € par jour le 1er mois et 63,50 € le 2e mois en 2027",
           "source": "CSS, art. L. 331-8-1, R. 331-5-1",
           "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054167652",
-          "depuis": "2026-07-01",
-          "suivant": {
-            "valeur": "Au plus 74,09 € par jour le 1er mois et 63,50 € le 2e mois (PMSS 2027 de 4 075 €)",
-            "depuis": "2027-01-01",
-            "source": "IJ maternité maximale 2027 × 0,7 ou × 0,6"
-          },
-          "note": "Exemple : salaire de 3 000 € par mois → 9 000 / 91,25 × 0,79 = 77,92 € → 54,54 € par jour le 1er mois, 46,75 € le 2e. Pas de maintien de salaire légal par l’employeur ; vérifier la convention collective.",
+          "depuis": "2027-01-01",
+          "note": "Exemple : salaire de 3 000 € par mois → 9 000 / 91,25 × 0,79 = 77,92 € → 54,54 € par jour le 1er mois, 46,75 € le 2e. Le plafond retenu est celui en vigueur le dernier jour du mois qui précède l’arrêt : un congé débutant en janvier 2027 reste calculé sur le PMSS de 2026 (72,81 € puis 62,41 €). Pas de maintien de salaire légal par l’employeur ; vérifier la convention collective.",
           "regime": {
             "cotisations": "Pas de cotisations sociales sur l’IJ ; en cas de maintien de salaire avec subrogation, la part correspondant aux IJ est exclue de l’assiette des cotisations",
             "csg": "CSG de 6,2 % (dont 3,8 % déductible) et CRDS de 0,5 % sur le montant brut de l’IJ",
@@ -957,11 +935,11 @@
         {
           "groupe": "Proche aidant",
           "libelle": "Allocation journalière du proche aidant (AJPA)",
-          "valeur": "66,66 € par jour (33,33 € par demi-journée), 66 jours par personne aidée dans la limite de 22 jours par mois, 264 jours sur la carrière ; versée par la CAF",
-          "source": "CSS, art. L. 168-8 ; monparcourshandicap.gouv.fr",
-          "url": "https://www.monparcourshandicap.gouv.fr/aides/allocation-journaliere-du-proche-aidant-ajpa",
-          "depuis": "2026-01-01",
-          "note": "Montant indexé sur le SMIC : à revoir à chaque revalorisation."
+          "valeur": "69,31 € par jour (34,66 € par demi-journée ; Mayotte : 61,04 € et 30,52 €), 66 jours par personne aidée dans la limite de 22 jours par mois, 264 jours sur la carrière ; versée par la CAF",
+          "source": "CSS, art. L. 168-8 ; service-public.gouv.fr (vérifié au 1er janvier 2027)",
+          "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F16920",
+          "depuis": "2027-01-01",
+          "note": "2026 : 66,66 € et 33,33 €. Montant indexé sur le SMIC : à revoir à chaque revalorisation."
         },
         {
           "groupe": "Présence parentale",
@@ -981,10 +959,11 @@
         {
           "groupe": "Présence parentale",
           "libelle": "Allocation journalière de présence parentale (AJPP)",
-          "valeur": "66,64 € par jour (33,32 € par demi-journée), dans la limite de 22 jours par mois ; versée par la CAF",
-          "source": "caf.fr, barème de l’AJPP",
-          "url": "https://caf.fr/professionnels/offres-et-services/accompagnement-des-allocataires/bareme-allocation-journaliere-de-presence-parentale",
-          "depuis": "2026-04-01"
+          "valeur": "69,31 € par jour (34,66 € par demi-journée ; Mayotte : 61,04 € et 30,52 €), dans la limite de 22 jours par mois ; versée par la CAF",
+          "source": "service-public.gouv.fr (vérifié au 1er janvier 2027)",
+          "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F15132",
+          "depuis": "2027-01-01",
+          "note": "2026 : 66,64 € et 33,32 €."
         },
         {
           "groupe": "Fin de vie d’un proche",
@@ -1122,11 +1101,11 @@
           "note": "Exemple : salaire de 2 400 € par mois (sous le plafond de 2 656,29 €) → 7 200 € / 91,25 = 78,90 € → IJ de 39,45 € par jour, versée aussi les dimanches et jours fériés.",
           "regime": {
             "cotisations": "Pas de cotisations sociales sur l’IJ ; en cas de maintien de salaire avec subrogation, la part correspondant aux IJ est exclue de l’assiette des cotisations",
-            "csg": "CSG de 6,2 % (dont 3,8 % déductible) et CRDS de 0,5 % sur le montant brut de l’IJ",
-            "ir": "Imposable comme un salaire, sauf affection de longue durée (exonérée)",
+            "csg": "IJ versées à partir du 01/01/2027 : CSG de 9,2 % (dont 6,8 % déductible) et CRDS de 0,5 % sur le montant brut de l’IJ (CSG de 6,2 % jusqu’au 31/12/2026)",
+            "ir": "Imposable comme un salaire ; affection de longue durée : imposable pour 50 % de son montant dès les revenus de 2026 (elle était exonérée)",
             "employeur": "Déduites du salaire maintenu (maintien légal ou conventionnel) ; l’employeur qui maintient le salaire est subrogé dans les IJ",
-            "source": "CSS, art. L. 136-8, II, 1° b ; CGI, art. 80 quinquies et 81, 8°",
-            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054336623"
+            "source": "CSS, art. L. 136-8, II (loi de finances pour 2027, art. 2) ; CGI, art. 80 quinquies et 81, 8° (même loi, art. 2 et 105)",
+            "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055398620"
           }
         },
         {
@@ -1161,23 +1140,18 @@
         {
           "groupe": "Accident du travail et maladie professionnelle",
           "libelle": "Plafond",
-          "valeur": "Salaire journalier retenu dans la limite de 0,226 % du PASS, soit 108,62 € en 2026 : IJ maximale de 65,17 € (60 %) puis 86,89 € (80 %) ; l’IJ ne peut pas dépasser le salaire journalier net (salaire diminué du taux forfaitaire de cotisations salariales)",
+          "valeur": "Salaire journalier retenu dans la limite de 0,226 % du PASS, soit 110,51 € en 2027 : IJ maximale de 66,31 € (60 %) puis 88,41 € (80 %) ; l’IJ ne peut pas dépasser le salaire journalier net (salaire diminué du taux forfaitaire de cotisations salariales)",
           "source": "CSS, art. L. 433-2, R. 433-2, R. 433-4",
           "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054932705",
-          "depuis": "2026-10-02",
-          "note": "Le plafond était de 0,834 % du PASS jusqu’au 01/10/2026 (décret n° 2026-909 du 30 septembre 2026).",
-          "suivant": {
-            "valeur": "Salaire journalier retenu dans la limite de 110,51 € (0,226 % du PASS 2027) : IJ maximale de 66,31 € puis 88,41 €",
-            "depuis": "2027-01-01",
-            "source": "PASS 2027 × 0,226 %"
-          },
+          "depuis": "2027-01-01",
+          "note": "Montants calculés sur le PASS 2027 ; service-public.gouv.fr affiche 110,52 € et 88,42 € (arrondis). Du 02/10/2026 au 31/12/2026 : 108,62 €, soit 65,17 € puis 86,89 €. Le plafond était de 0,834 % du PASS jusqu’au 01/10/2026 (décret n° 2026-909 du 30 septembre 2026).",
           "regime": {
             "cotisations": "Pas de cotisations sociales sur l’IJ ; en cas de maintien de salaire avec subrogation, la part correspondant aux IJ est exclue de l’assiette des cotisations",
-            "csg": "CSG de 6,2 % (dont 3,8 % déductible) et CRDS de 0,5 % sur le montant brut de l’IJ",
-            "ir": "Imposable pour 50 % de son montant (l’autre moitié est exonérée)",
+            "csg": "IJ versées à partir du 01/01/2027 : CSG de 9,2 % (dont 6,8 % déductible) et CRDS de 0,5 % sur le montant brut de l’IJ (CSG de 6,2 % jusqu’au 31/12/2026)",
+            "ir": "Imposable en totalité dès les revenus de 2026 (l’exonération de 50 % est supprimée)",
             "employeur": "Pas de carence pour le maintien légal de salaire ; IJ déduites du salaire maintenu, avec subrogation si le salaire est maintenu",
-            "source": "CSS, art. L. 136-8, II, 1° b ; CGI, art. 80 quinquies et 81, 8°",
-            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054336623"
+            "source": "CSS, art. L. 136-8, II (loi de finances pour 2027, art. 2) ; CGI, art. 80 quinquies et 81, 8° (même loi, art. 2 et 105)",
+            "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055398620"
           }
         },
         {
@@ -1190,15 +1164,10 @@
         {
           "groupe": "Maternité, paternité et naissance",
           "libelle": "Calcul de l’IJ de maternité",
-          "valeur": "Salaires des 3 mois précédant l’arrêt, chacun plafonné au PMSS, divisés par 91,25, puis diminués d’un taux forfaitaire de cotisations salariales fixé par arrêté (21 %) ; IJ maximale de 104,02 € en 2026 ; minimum fixé par arrêté",
-          "source": "CSS, art. R. 331-5",
+          "valeur": "Salaires des 3 mois précédant l’arrêt, chacun plafonné au PMSS, divisés par 91,25, puis diminués d’un taux forfaitaire de cotisations salariales fixé par arrêté (21 %) ; IJ maximale de 105,84 € en 2027 ; minimum fixé par arrêté",
+          "source": "CSS, art. R. 331-5 ; ameli.fr, montants au 1er janvier 2027",
           "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054167779",
-          "depuis": "2026-07-01",
-          "suivant": {
-            "valeur": "IJ maximale de 105,84 € (PMSS 2027 de 4 075 €)",
-            "depuis": "2027-01-01",
-            "source": "PMSS 2027 × 3 / 91,25 × 79 %"
-          },
+          "depuis": "2027-01-01",
           "regime": {
             "cotisations": "Pas de cotisations sociales sur l’IJ ; en cas de maintien de salaire avec subrogation, la part correspondant aux IJ est exclue de l’assiette des cotisations",
             "csg": "CSG de 6,2 % (dont 3,8 % déductible) et CRDS de 0,5 % sur le montant brut de l’IJ",
@@ -1206,7 +1175,8 @@
             "employeur": "Subrogation si le salaire est maintenu ; maintien éventuel prévu par la convention collective",
             "source": "CSS, art. L. 136-8, II, 1° b ; CGI, art. 80 quinquies et 81, 8°",
             "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054336623"
-          }
+          },
+          "note": "Le plafond retenu est celui en vigueur le dernier jour du mois qui précède l’arrêt : un congé débutant en janvier 2027 reste calculé sur le PMSS de 2026 (IJ maximale de 104,02 €)."
         },
         {
           "groupe": "Maternité, paternité et naissance",
@@ -1233,10 +1203,10 @@
         {
           "groupe": "Maternité, paternité et naissance",
           "libelle": "Congé supplémentaire de naissance",
-          "valeur": "IJ de maternité × 0,7 le 1er mois et × 0,6 le 2e mois : au plus 72,81 € puis 62,41 € par jour en 2026 (détail dans la rubrique « Congé supplémentaire de naissance »)",
+          "valeur": "IJ de maternité × 0,7 le 1er mois et × 0,6 le 2e mois : au plus 74,09 € puis 63,50 € par jour en 2027 (détail dans la rubrique « Congé supplémentaire de naissance »)",
           "source": "CSS, art. L. 331-8-1, R. 331-5-1",
           "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054167652",
-          "depuis": "2026-07-01",
+          "depuis": "2027-01-01",
           "regime": {
             "cotisations": "Pas de cotisations sociales sur l’IJ ; en cas de maintien de salaire avec subrogation, la part correspondant aux IJ est exclue de l’assiette des cotisations",
             "csg": "CSG de 6,2 % (dont 3,8 % déductible) et CRDS de 0,5 % sur le montant brut de l’IJ",
@@ -1245,7 +1215,8 @@
             "source": "CSS, art. L. 136-8, II, 1° b ; CGI, art. 80 quinquies",
             "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054336623"
           },
-          "voir": "conge_naissance"
+          "voir": "conge_naissance",
+          "note": "Le plafond retenu est celui en vigueur le dernier jour du mois qui précède l’arrêt : un congé débutant en janvier 2027 reste calculé sur le PMSS de 2026 (72,81 € puis 62,41 €)."
         },
         {
           "groupe": "Temps partiel thérapeutique",
@@ -1308,10 +1279,10 @@
           "note": "Exemple : salaire de 2 400 € par mois, IJ maladie de 39,45 €. Temps de travail à 60 % sur un mois de 30 jours : perte de 960 € / 30 = 32,00 €, l’IJ est ramenée à 32,00 €. À 50 % : perte de 1 200 € / 30 = 40,00 €, l’IJ reste à 39,45 €. En pratique, la caisse part de la perte de salaire brute déclarée par l’employeur et la rapporte aux jours calendaires de la période ; le texte ne précise ni le brut ni ce diviseur.",
           "regime": {
             "cotisations": "Pas de cotisations sociales sur l’IJ ; le salaire des heures travaillées est soumis aux cotisations habituelles",
-            "csg": "CSG de 6,2 % (dont 3,8 % déductible) et CRDS de 0,5 % sur le montant brut de l’IJ",
-            "source": "CSS, art. L. 136-8, II, 1° b ; CGI, art. 80 quinquies et 81, 8°",
-            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054336623",
-            "ir": "Imposable comme un salaire, sauf affection de longue durée (exonérée)",
+            "csg": "IJ versées à partir du 01/01/2027 : CSG de 9,2 % (dont 6,8 % déductible) et CRDS de 0,5 % sur le montant brut de l’IJ (CSG de 6,2 % jusqu’au 31/12/2026)",
+            "source": "CSS, art. L. 136-8, II (loi de finances pour 2027, art. 2) ; CGI, art. 80 quinquies et 81, 8° (même loi, art. 2 et 105)",
+            "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055398620",
+            "ir": "Imposable comme un salaire ; affection de longue durée : imposable pour 50 % de son montant dès les revenus de 2026 (elle était exonérée)",
             "employeur": "IJ versée en plus du salaire des heures travaillées ; à l’employeur en cas de subrogation"
           }
         },
@@ -1340,10 +1311,10 @@
           "note": "Ici, le texte ne fixe pas de plafond égal à la perte de salaire : c’est la caisse qui apprécie. Une nouvelle attestation est due à chaque changement d’emploi ou de rémunération.",
           "regime": {
             "cotisations": "Pas de cotisations sociales sur l’IJ ; le salaire des heures travaillées est soumis aux cotisations habituelles",
-            "csg": "CSG de 6,2 % (dont 3,8 % déductible) et CRDS de 0,5 % sur le montant brut de l’IJ",
-            "source": "CSS, art. L. 136-8, II, 1° b ; CGI, art. 80 quinquies et 81, 8°",
-            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054336623",
-            "ir": "Imposable pour 50 % de son montant (l’autre moitié est exonérée)",
+            "csg": "IJ versées à partir du 01/01/2027 : CSG de 9,2 % (dont 6,8 % déductible) et CRDS de 0,5 % sur le montant brut de l’IJ (CSG de 6,2 % jusqu’au 31/12/2026)",
+            "source": "CSS, art. L. 136-8, II (loi de finances pour 2027, art. 2) ; CGI, art. 80 quinquies et 81, 8° (même loi, art. 2 et 105)",
+            "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055398620",
+            "ir": "Imposable en totalité dès les revenus de 2026 (l’exonération de 50 % est supprimée)",
             "employeur": "IJ versée en plus du salaire des heures travaillées ; à l’employeur en cas de subrogation"
           }
         },
@@ -1464,12 +1435,12 @@
           "source": "C. trav., art. L. 1226-14",
           "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006900981",
           "regime": {
-            "cotisations": "Indemnité spéciale : même régime que l’indemnité de licenciement (exclue dans la limite de 2 PASS pour sa part non imposable). Indemnité compensatrice : soumise comme un salaire selon l’administration (BOSS), point discuté",
-            "csg": "Indemnité spéciale : exonérée dans la limite de l’indemnité légale ou conventionnelle et de la part exclue des cotisations",
-            "ir": "Indemnité spéciale : non imposable dans les limites de l’indemnité de licenciement (CGI, art. 80 duodecies)",
+            "cotisations": "Indemnité spéciale : même régime que l’indemnité de licenciement (rupture à partir du 01/01/2027 : exclue dans la limite de 1 PASS, soit 48 900 €). Indemnité compensatrice : soumise comme un salaire selon l’administration (BOSS), point discuté",
+            "csg": "Indemnité spéciale : exonérée dans la même limite",
+            "ir": "Indemnité spéciale : non imposable dans la limite de 1 PASS, toutes indemnités confondues (48 060 € pour les sommes versées en 2026, 48 900 € en 2027)",
             "employeur": "Déductible du résultat",
-            "source": "CSS, art. L. 242-1, II, 7° ; CGI, art. 80 duodecies",
-            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000053282401"
+            "source": "CSS, art. L. 242-1, II, 7° et L. 136-1-1 (loi n° 2026-1331 du 30 décembre 2026, art. 8) ; CGI, art. 80 duodecies (loi n° 2026-1330 du 30 décembre 2026, art. 2 et 105)",
+            "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055399939"
           }
         },
         {
@@ -1673,12 +1644,12 @@
           "source": "C. trav., art. L. 1234-9, R. 1234-2",
           "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000035644154",
           "regime": {
-            "cotisations": "Exclue de l’assiette pour sa part non imposable, dans la limite de 2 PASS (96 120 € en 2026) ; entièrement soumise au-delà de 10 PASS",
-            "csg": "Exonérée dans la limite du plus petit montant entre l’indemnité légale ou conventionnelle et la part exclue des cotisations ; soumise au-delà",
-            "ir": "Non imposable dans la limite la plus élevée entre : le montant légal ou conventionnel ; 2 fois la rémunération annuelle brute de l’année précédente ou 50 % de l’indemnité, dans la limite de 6 PASS",
+            "cotisations": "Rupture prenant effet à partir du 01/01/2027 : exclue de l’assiette dans la limite de 1 PASS (48 900 €), toutes indemnités de la rupture confondues (transaction et sommes accordées par le juge comprises) ; entièrement soumise au-delà de 10 PASS (489 000 €). Rupture antérieure : part non imposable, dans la limite de 2 PASS ; les anciennes règles restent applicables aux plans de sauvegarde de l’emploi validés ou homologués avant le 31/12/2026",
+            "csg": "Même limite que les cotisations : exonérée jusqu’à 1 PASS, soumise au-delà. Rupture antérieure au 01/01/2027 : limite de l’indemnité légale ou conventionnelle",
+            "ir": "Non imposable dans la limite de 1 PASS, toutes indemnités confondues : 48 060 € pour les sommes versées en 2026, 48 900 € en 2027. Les limites de 2 fois la rémunération annuelle ou 50 % de l’indemnité, et du montant légal ou conventionnel, sont supprimées dès les revenus de 2026",
             "employeur": "Déductible du résultat",
-            "source": "CSS, art. L. 242-1, II, 7° et L. 136-1-1 ; CGI, art. 80 duodecies",
-            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000051200373"
+            "source": "CSS, art. L. 242-1, II, 7° et L. 136-1-1 (loi n° 2026-1331 du 30 décembre 2026, art. 8) ; CGI, art. 80 duodecies (loi n° 2026-1330 du 30 décembre 2026, art. 2 et 105)",
+            "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055399939"
           }
         },
         {
@@ -1724,12 +1695,12 @@
           "source": "C. trav., art. L. 1237-13",
           "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000019071182",
           "regime": {
-            "cotisations": "Exclue de l’assiette pour sa part non imposable, dans la limite de 2 PASS (96 120 € en 2026) ; entièrement soumise au-delà de 10 PASS",
-            "csg": "Exonérée dans la limite du plus petit montant entre l’indemnité légale ou conventionnelle et la part exclue des cotisations ; soumise au-delà",
-            "ir": "Si le salarié ne peut pas liquider une pension de retraite de base : même limite que l’indemnité de licenciement (6 PASS) ; sinon entièrement imposable (et soumise aux cotisations et à la CSG)",
-            "employeur": "Déductible du résultat, contribution patronale de 40 % sur la part exclue des cotisations",
-            "source": "CSS, art. L. 242-1, II, 7° et L. 136-1-1 ; CGI, art. 80 duodecies ; CSS, art. L. 137-12",
-            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000051200373"
+            "cotisations": "Rupture prenant effet à partir du 01/01/2027 : exclue de l’assiette dans la limite de 1 PASS (48 900 €), toutes indemnités de la rupture confondues (transaction et sommes accordées par le juge comprises) ; entièrement soumise au-delà de 10 PASS (489 000 €). Rupture antérieure : part non imposable, dans la limite de 2 PASS",
+            "csg": "Même limite que les cotisations : exonérée jusqu’à 1 PASS, soumise au-delà. Rupture antérieure au 01/01/2027 : limite de l’indemnité légale ou conventionnelle",
+            "ir": "Si le salarié ne peut pas bénéficier d’une pension de retraite : non imposable dans la limite de 1 PASS, toutes indemnités confondues : 48 060 € pour les sommes versées en 2026, 48 900 € en 2027. Les limites de 2 fois la rémunération annuelle ou 50 % de l’indemnité, et du montant légal ou conventionnel, sont supprimées dès les revenus de 2026. S’il le peut : entièrement imposable",
+            "employeur": "Déductible du résultat ; contribution patronale de 40 % sur la part exonérée de CSG (au plus 19 560 € en 2027)",
+            "source": "CSS, art. L. 242-1, II, 7° et L. 136-1-1 (loi n° 2026-1331 du 30 décembre 2026, art. 8) ; CGI, art. 80 duodecies (loi n° 2026-1330 du 30 décembre 2026, art. 2 et 105) ; CSS, art. L. 137-12",
+            "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055399939"
           }
         },
         {
@@ -1746,9 +1717,9 @@
           "source": "C. trav., art. L. 1237-9, D. 1237-1",
           "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000018537484",
           "regime": {
-            "cotisations": "Entièrement soumise aux cotisations sociales",
-            "csg": "Soumise à la CSG-CRDS",
-            "ir": "Imposable",
+            "cotisations": "Entièrement soumise aux cotisations sociales pour les ruptures jusqu’au 31/12/2026. Ruptures à partir du 01/01/2027 : la nouvelle rédaction de la loi ne distingue plus ce cas ; précisions du BOSS attendues, rester sur l’assujettissement par prudence",
+            "csg": "Soumise à la CSG-CRDS ; même réserve à partir du 01/01/2027",
+            "ir": "Imposable (sauf départ dans le cadre d’un plan de sauvegarde de l’emploi)",
             "employeur": "Charge de personnel déductible du résultat",
             "source": "CSS, art. L. 242-1 ; CGI, art. 80 duodecies",
             "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000053282401"
@@ -1768,12 +1739,12 @@
           "source": "C. trav., art. L. 1237-5, L. 1237-7",
           "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000052437183",
           "regime": {
-            "cotisations": "Exclue de l’assiette pour sa part non imposable, dans la limite de 2 PASS (96 120 € en 2026) ; entièrement soumise au-delà de 10 PASS",
-            "csg": "Exonérée dans la limite du plus petit montant entre l’indemnité légale ou conventionnelle et la part exclue des cotisations ; soumise au-delà",
-            "ir": "Non imposable dans la limite la plus élevée entre : le montant légal ou conventionnel ; 2 fois la rémunération annuelle brute de l’année précédente ou 50 % de l’indemnité, dans la limite de 5 PASS",
-            "employeur": "Déductible du résultat, contribution patronale de 40 % sur la part exclue des cotisations",
-            "source": "CSS, art. L. 242-1, II, 7° et L. 136-1-1 ; CGI, art. 80 duodecies ; CSS, art. L. 137-12",
-            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000051200373"
+            "cotisations": "Rupture prenant effet à partir du 01/01/2027 : exclue de l’assiette dans la limite de 1 PASS (48 900 €), toutes indemnités de la rupture confondues (transaction et sommes accordées par le juge comprises) ; entièrement soumise au-delà de 10 PASS (489 000 €). Rupture antérieure : part non imposable, dans la limite de 2 PASS",
+            "csg": "Même limite que les cotisations : exonérée jusqu’à 1 PASS, soumise au-delà. Rupture antérieure au 01/01/2027 : limite de l’indemnité légale ou conventionnelle",
+            "ir": "Non imposable dans la limite de 1 PASS, toutes indemnités confondues : 48 060 € pour les sommes versées en 2026, 48 900 € en 2027. Les limites de 2 fois la rémunération annuelle ou 50 % de l’indemnité, et du montant légal ou conventionnel, sont supprimées dès les revenus de 2026",
+            "employeur": "Déductible du résultat ; contribution patronale de 40 % sur la part exonérée de CSG (au plus 19 560 € en 2027)",
+            "source": "CSS, art. L. 242-1, II, 7° et L. 136-1-1 (loi n° 2026-1331 du 30 décembre 2026, art. 8) ; CGI, art. 80 duodecies (loi n° 2026-1330 du 30 décembre 2026, art. 2 et 105) ; CSS, art. L. 137-12",
+            "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055399939"
           }
         },
         {
@@ -1854,7 +1825,7 @@
           "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000043521814",
           "regime": {
             "cotisations": "Pour la part au-delà du préavis : même régime que l’indemnité d’activité partielle (pas de cotisations de sécurité sociale)",
-            "csg": "CSG de 6,2 % et CRDS de 0,5 % (revenu de remplacement)",
+            "csg": "Jusqu’au 31/12/2026 : CSG de 6,2 % et CRDS de 0,5 % (revenu de remplacement). En 2027 : taux à confirmer par l’administration (BOSS), la loi de financement de la Sécurité sociale pour 2027 (art. 20) ayant supprimé le taux de 6,2 % pour les allocations chômage",
             "ir": "Imposable",
             "employeur": "Déductible",
             "source": "C. trav., art. L. 1233-72, L. 5122-4",
@@ -1888,12 +1859,12 @@
           "source": "C. trav., art. L. 1235-3",
           "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000036762052",
           "regime": {
-            "cotisations": "Exclue de l’assiette dans la limite de 2 PASS (96 120 € en 2026) pour sa part non imposable",
+            "cotisations": "Rupture prenant effet à partir du 01/01/2027 : exclue de l’assiette dans la limite de 1 PASS (48 900 €), à additionner avec les autres indemnités de la rupture. Rupture antérieure : limite de 2 PASS",
             "csg": "Exonérée dans la limite de la part exclue des cotisations",
-            "ir": "Non imposable en totalité",
+            "ir": "Non imposable dans la limite de 1 PASS, toutes indemnités confondues (48 060 € pour les sommes versées en 2026, 48 900 € en 2027) ; l’exonération totale est supprimée dès les revenus de 2026",
             "employeur": "Déductible du résultat",
-            "source": "CGI, art. 80 duodecies, 1, 1° ; CSS, art. L. 242-1, II, 7°",
-            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000051200373"
+            "source": "CSS, art. L. 242-1, II, 7° et L. 136-1-1 (loi n° 2026-1331 du 30 décembre 2026, art. 8) ; CGI, art. 80 duodecies (loi n° 2026-1330 du 30 décembre 2026, art. 2 et 105)",
+            "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055399939"
           }
         },
         {
@@ -2352,19 +2323,20 @@
         {
           "groupe": "Saisie sur salaire",
           "libelle": "Saisie sur salaire : barème annuel",
-          "valeur": "Fraction saisissable : 1/20 jusqu’à 4 480 € ; 1/10 jusqu’à 8 730 € ; 1/5 jusqu’à 13 000 € ; 1/4 jusqu’à 17 230 € ; 1/3 jusqu’à 21 470 € ; 2/3 jusqu’à 25 810 € ; totalité au-delà (tranches de rémunération annuelle nette)",
-          "source": "C. trav., art. R. 3252-2",
-          "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000053193584",
-          "depuis": "2026-01-01",
-          "note": "Barème revalorisé chaque année par décret : à revérifier en janvier."
+          "valeur": "Fraction saisissable : 1/20 jusqu’à 4 600 € ; 1/10 jusqu’à 8 960 € ; 1/5 jusqu’à 13 330 € ; 1/4 jusqu’à 17 670 € ; 1/3 jusqu’à 22 020 € ; 2/3 jusqu’à 26 470 € ; totalité au-delà (tranches de rémunération annuelle nette)",
+          "source": "C. trav., art. R. 3252-2 ; décret n° 2026-1240 du 22 décembre 2026",
+          "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000055350650",
+          "depuis": "2027-01-01",
+          "note": "2026 : 4 480 €, 8 730 €, 13 000 €, 17 230 €, 21 470 €, 25 810 €. Barème revalorisé chaque année par décret."
         },
         {
           "groupe": "Saisie sur salaire",
           "libelle": "Saisie : personnes à charge",
-          "valeur": "Chaque seuil est relevé de 1 740 € par personne à charge (conjoint ou ascendant aux ressources inférieures au RSA, enfant à charge ou bénéficiaire d’une pension alimentaire)",
-          "source": "C. trav., art. R. 3252-3",
-          "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000053193590",
-          "depuis": "2026-01-01"
+          "valeur": "Chaque seuil est relevé de 1 790 € par personne à charge (conjoint ou ascendant aux ressources inférieures au RSA, enfant à charge ou bénéficiaire d’une pension alimentaire)",
+          "source": "C. trav., art. R. 3252-3 ; décret n° 2026-1240 du 22 décembre 2026",
+          "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000055350652",
+          "depuis": "2027-01-01",
+          "note": "2026 : 1 740 €."
         },
         {
           "groupe": "Saisie sur salaire",
@@ -2409,7 +2381,7 @@
           "note": "Variables et primes non mensuelles : moyenne des 12 mois civils précédant le premier jour d’activité partielle de l’entreprise. L’indemnité nette ne peut dépasser le salaire net horaire habituel.",
           "regime": {
             "cotisations": "Revenu de remplacement : pas de cotisations de sécurité sociale sur l’indemnité légale",
-            "csg": "CSG de 6,2 % et CRDS de 0,5 % (après abattement de 1,75 %) ; l’indemnité complémentaire versée par l’employeur au-delà de l’indemnité légale est soumise à la CSG-CRDS des revenus d’activité (9,7 %) depuis le 01/01/2023",
+            "csg": "Jusqu’au 31/12/2026 : CSG de 6,2 % et CRDS de 0,5 % (après abattement de 1,75 %). En 2027 : taux à confirmer par l’administration (BOSS), la loi de financement de la Sécurité sociale pour 2027 (art. 20) ayant supprimé le taux de 6,2 % pour les allocations chômage. L’indemnité complémentaire versée par l’employeur au-delà de l’indemnité légale est soumise à la CSG-CRDS des revenus d’activité (9,7 %) depuis le 01/01/2023",
             "ir": "Imposable (régime fiscal des allocations d’assurance chômage)",
             "employeur": "Charge de personnel déductible ; remboursée en partie par l’allocation",
             "source": "C. trav., art. L. 5122-4 ; CSS, art. L. 136-8, II, 1°",
@@ -2471,17 +2443,17 @@
         {
           "groupe": "Sécurité sociale",
           "libelle": "Maladie, maternité, invalidité, décès",
-          "valeur": "Employeur 13 % sur la totalité ; salarié 0 % (1,30 % en Alsace-Moselle, régime local)",
-          "source": "CSS, art. D. 242-3",
-          "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000036679615",
-          "depuis": "2026-01-01",
-          "note": "Depuis le 01/01/2026, les taux réduits de 7 % (maladie) et 3,45 % (allocations familiales) sont intégrés à la réduction générale dégressive unique ; ils ne subsistent que pour certains régimes et exonérations spécifiques (LODEOM, ZFU, ZFRR…)."
+          "valeur": "Employeur 12,93 % sur la totalité ; salarié 0 % (1,30 % en Alsace-Moselle, régime local)",
+          "source": "CSS, art. D. 242-3 ; décret n° 2026-1364 du 30 décembre 2026",
+          "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055402421",
+          "depuis": "2027-01-01",
+          "note": "2026 : 13 %. Depuis le 01/01/2026, les taux réduits de maladie (6,93 % en 2027) et d’allocations familiales (3,45 %) sont intégrés à la réduction générale dégressive unique ; ils ne subsistent que pour certains régimes et exonérations spécifiques (LODEOM, ZFU, ZFRR…)."
         },
         {
           "groupe": "Sécurité sociale",
           "libelle": "Vieillesse plafonnée",
           "valeur": "Employeur 8,55 % ; salarié 6,90 % (dans la limite du PASS)",
-          "source": "CSS, art. D. 242-4",
+          "source": "CSS, art. D. 242-4 ; Urssaf, taux au 1er janvier 2027",
           "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000053302465",
           "depuis": "2026-01-01"
         },
@@ -2489,7 +2461,7 @@
           "groupe": "Sécurité sociale",
           "libelle": "Vieillesse déplafonnée",
           "valeur": "Employeur 2,11 % ; salarié 0,40 % (sur la totalité)",
-          "source": "CSS, art. D. 242-4",
+          "source": "CSS, art. D. 242-4 ; Urssaf, taux au 1er janvier 2027",
           "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000053302465",
           "depuis": "2026-01-01"
         },
@@ -2497,7 +2469,7 @@
           "groupe": "Sécurité sociale",
           "libelle": "Allocations familiales",
           "valeur": "Employeur 5,25 % sur la totalité",
-          "source": "CSS, art. D. 241-3-1",
+          "source": "CSS, art. D. 241-3-1 ; Urssaf, taux au 1er janvier 2027",
           "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000052196883",
           "depuis": "2026-01-01"
         },
@@ -2512,8 +2484,8 @@
           "groupe": "Contributions patronales",
           "libelle": "CSA, FNAL, dialogue social",
           "valeur": "Contribution solidarité autonomie 0,30 % ; FNAL 0,10 % dans la limite du PASS (moins de 50 salariés) ou 0,50 % sur la totalité (50 salariés et plus) ; contribution au dialogue social 0,016 %",
-          "source": "Cleiss, taux au 1er janvier 2026",
-          "url": "https://www.cleiss.fr/docs/cotisations/france.html",
+          "source": "Urssaf, taux au 1er janvier 2027",
+          "url": "https://www.urssaf.fr/accueil/outils-documentation/taux-baremes/taux-cotisations-secteur-prive.html",
           "depuis": "2026-01-01"
         },
         {
@@ -2534,9 +2506,9 @@
         {
           "groupe": "Assurance chômage et AGS",
           "libelle": "Assurance chômage",
-          "valeur": "Employeur 4,00 % dans la limite de 4 PASS (16 020 € par mois en 2026) ; pas de part salariale",
-          "source": "Unédic, taux de contribution",
-          "url": "https://www.unedic.org/la-reglementation/fiches-thematiques/taux-de-contribution",
+          "valeur": "Employeur 4,00 % dans la limite de 4 PASS (16 300 € par mois en 2027) ; pas de part salariale",
+          "source": "Unédic, taux de contribution ; Urssaf, taux au 1er janvier 2027",
+          "url": "https://www.urssaf.fr/accueil/outils-documentation/taux-baremes/taux-cotisations-secteur-prive.html",
           "depuis": "2025-05-01",
           "note": "Bonus-malus de 3 % à 5,05 % pour les entreprises de 11 salariés et plus de sept secteurs ; +0,5 point pour les CDD d’usage de 3 mois ou moins des dockers occasionnels et intermittents."
         },
@@ -2552,7 +2524,7 @@
           "groupe": "Retraite complémentaire Agirc-Arrco",
           "libelle": "Tranche 1 (jusqu’au PASS)",
           "valeur": "7,87 % (employeur 4,72 %, salarié 3,15 %) ; CEG 2,15 % (1,29 % / 0,86 %)",
-          "source": "Cleiss, taux au 1er janvier 2026 ; ANI Agirc-Arrco du 17 novembre 2017",
+          "source": "ANI Agirc-Arrco du 17 novembre 2017 ; circulaire Agirc-Arrco 2026-4-SG-DRJ du 19 novembre 2026 (relevée sur legisocial.fr)",
           "url": "https://www.cleiss.fr/docs/cotisations/france.html",
           "depuis": "2026-01-01"
         },
@@ -2560,7 +2532,7 @@
           "groupe": "Retraite complémentaire Agirc-Arrco",
           "libelle": "Tranche 2 (de 1 à 8 PASS)",
           "valeur": "21,59 % (employeur 12,95 %, salarié 8,64 %) ; CEG 2,70 % (1,62 % / 1,08 %)",
-          "source": "Cleiss, taux au 1er janvier 2026",
+          "source": "ANI Agirc-Arrco du 17 novembre 2017 ; circulaire Agirc-Arrco 2026-4-SG-DRJ du 19 novembre 2026 (relevée sur legisocial.fr)",
           "url": "https://www.cleiss.fr/docs/cotisations/france.html",
           "depuis": "2026-01-01"
         },
@@ -2568,30 +2540,32 @@
           "groupe": "Retraite complémentaire Agirc-Arrco",
           "libelle": "CET et APEC",
           "valeur": "CET 0,35 % (0,21 % / 0,14 %) pour les salaires au-dessus du PASS, sur la totalité jusqu’à 8 PASS ; APEC 0,06 % (0,036 % / 0,024 %) pour les cadres, jusqu’à 4 PASS",
-          "source": "Cleiss, taux au 1er janvier 2026",
+          "source": "ANI Agirc-Arrco du 17 novembre 2017 ; circulaire Agirc-Arrco 2026-4-SG-DRJ du 19 novembre 2026 (relevée sur legisocial.fr)",
           "url": "https://www.cleiss.fr/docs/cotisations/france.html",
           "depuis": "2026-01-01"
         },
         {
           "groupe": "CSG et CRDS",
           "libelle": "Salaires",
-          "valeur": "CSG 9,2 % (dont 6,8 % déductible) et CRDS 0,5 %, sur 98,25 % du salaire brut (abattement de 1,75 % pour frais professionnels, dans la limite de 4 PASS), plus la part patronale de prévoyance et de mutuelle",
+          "valeur": "CSG 9,2 % (dont 6,8 % déductible) et CRDS 0,5 %, sur 98,25 % du salaire brut (abattement de 1,75 % pour frais professionnels, dans la limite de 4 PASS, soit 195 600 € en 2027), plus la part patronale de prévoyance et de mutuelle",
           "source": "CSS, art. L. 136-1-1, L. 136-8",
           "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054336623"
         },
         {
           "groupe": "CSG et CRDS",
           "libelle": "Revenus de remplacement",
-          "valeur": "IJSS et allocations chômage ou d’activité partielle : CSG 6,2 % et CRDS 0,5 %",
-          "source": "CSS, art. L. 136-8, II",
-          "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054336623"
+          "valeur": "Indemnités journalières de maladie et d’accident du travail, allocations chômage : CSG 9,2 % (dont 6,8 % déductible) ; indemnités journalières de maternité, de paternité, d’adoption et de naissance : CSG 6,2 % (dont 3,8 % déductible) ; CRDS 0,5 % dans tous les cas",
+          "source": "CSS, art. L. 136-8, II ; loi de finances pour 2027, art. 2 ; loi de financement de la Sécurité sociale pour 2027, art. 20",
+          "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055398620",
+          "depuis": "2027-01-01",
+          "note": "Jusqu’au 31/12/2026 : 6,2 % pour tous ces revenus. Activité partielle et congé de reclassement : le taux applicable en 2027 reste à confirmer par l’administration (BOSS)."
         },
         {
           "groupe": "Forfait social",
           "libelle": "Taux",
           "valeur": "20 % (taux normal) ; 8 % sur la prévoyance et la mutuelle à partir de 11 salariés ; taux propres à l’épargne salariale (voir la rubrique Épargne salariale)",
-          "source": "CSS, art. L. 137-15, L. 137-16",
-          "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000044626637"
+          "source": "CSS, art. L. 137-15 (rédaction de la loi de financement de la Sécurité sociale pour 2027, art. 9), L. 137-16",
+          "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055399939"
         },
         {
           "groupe": "Assiettes particulières",
@@ -2612,21 +2586,16 @@
           "valeur": "Pour quelques activités, les cotisations de Sécurité sociale (assurances sociales, accidents du travail, allocations familiales) sont calculées sur une base fixée par arrêté, selon la tranche de rémunération, au lieu du salaire réel. L’employeur et le salarié peuvent convenir de cotiser sur le salaire réel",
           "source": "Arrêtés du 11 octobre 1976 (animateurs), du 28 décembre 1987 (formateurs), du 27 juillet 1994 (sport) et du 31 mai 2001 (vente à domicile)",
           "url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000732652",
-          "note": "Les bases en SMIC se calculent avec le SMIC horaire du 1er janvier (12,02 € en 2026), celles en plafonds avec le plafond journalier du 1er janvier (220 € en 2026, 224 € en 2027). Distinct de la déduction forfaitaire spécifique (plus bas), qui abat le salaire d’un pourcentage."
+          "note": "Les bases en SMIC se calculent avec le SMIC horaire du 1er janvier (12,51 € en 2027), celles en plafonds avec le plafond journalier du 1er janvier (224 € en 2027). Distinct de la déduction forfaitaire spécifique (plus bas), qui abat le salaire d’un pourcentage."
         },
         {
           "groupe": "Sport",
           "libelle": "Franchise par manifestation sportive",
-          "valeur": "154 € par manifestation (70 % du plafond journalier), dans la limite de 5 manifestations par mois (770 €) : aucune cotisation ni CSG-CRDS sur cette part",
-          "source": "Arrêté du 27 juillet 1994 ; circulaire DSS du 28 juillet 1994 ; fiche FFVB 2026",
+          "valeur": "156,80 € par manifestation (70 % du plafond journalier), dans la limite de 5 manifestations par mois (784 €) : aucune cotisation ni CSG-CRDS sur cette part",
+          "source": "Arrêté du 27 juillet 1994 ; circulaire DSS du 28 juillet 1994 ; plafond journalier 2027",
           "url": "https://extranet.ffvb.org/data/Files/manuel_juridique/fiches_pratiques_juridiques/FICHE_PRATIQUE_2-FRANCHISE_DE_COTISATIONS_ET_ASSIETTE_FORFAITAIRE.pdf",
-          "depuis": "2026-01-01",
+          "depuis": "2027-01-01",
           "note": "Associations et clubs à but non lucratif de moins de 10 salariés permanents, pour une compétition opposant au moins deux clubs. Bénéficiaires : sportifs et personnes assurant le fonctionnement de la manifestation (guichetiers, billettistes, accompagnateurs). Exclus : éducateurs, moniteurs, entraîneurs, arbitres, personnel médical et administratif, dirigeants salariés.",
-          "suivant": {
-            "valeur": "156,80 € par manifestation (70 % de 224 €)",
-            "depuis": "2027-01-01",
-            "source": "Plafond journalier 2027"
-          },
           "idcc": [
             "2511"
           ]
@@ -2634,41 +2603,41 @@
         {
           "groupe": "Sport",
           "libelle": "Assiette forfaitaire dans le sport",
-          "valeur": "Rémunération mensuelle inférieure à 115 SMIC horaires (1 382 € en 2026) : cotisations sur une base de 5 à 50 SMIC horaires selon la tranche (de 60 € à 601 €). Le salaire réel peut être retenu d’un commun accord",
-          "source": "Arrêté du 27 juillet 1994, art. 1 à 4",
-          "url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000732652",
-          "depuis": "2026-01-01",
-          "note": "Fédérations sportives agréées et groupements affiliés, organisateurs agréés de manifestations sportives, et associations de jeunesse ou d’éducation populaire agréées pour l’enseignement et la pratique d’un sport ; organismes à but lucratif exclus. Exclus : personnel administratif, dirigeants et administrateurs salariés, personnel médical et paramédical. Cumul avec la franchise : la base ne porte que sur la part au-delà, tant que le total reste sous 2 152 € par mois. Non cumulable avec les réductions de cotisations patronales.",
+          "valeur": "Rémunération mensuelle inférieure à 115 SMIC horaires (1 439 € en 2027) : cotisations sur une base de 5 à 50 SMIC horaires selon la tranche (de 63 € à 626 €). Le salaire réel peut être retenu d’un commun accord",
+          "source": "Arrêté du 27 juillet 1994, art. 1 à 4 ; Urssaf, bases forfaitaires au 1er janvier 2027",
+          "url": "https://www.urssaf.fr/accueil/outils-documentation/taux-baremes/base-forfaitaire-franchise.html",
+          "depuis": "2027-01-01",
+          "note": "Fédérations sportives agréées et groupements affiliés, organisateurs agréés de manifestations sportives, et associations de jeunesse ou d’éducation populaire agréées pour l’enseignement et la pratique d’un sport ; organismes à but lucratif exclus. Exclus : personnel administratif, dirigeants et administrateurs salariés, personnel médical et paramédical. Cumul avec la franchise : la base ne porte que sur la part au-delà, tant que le total reste sous 2 223 € par mois. Non cumulable avec les réductions de cotisations patronales.",
           "tableaux": [
             {
-              "titre": "Barème 2026 (SMIC horaire 12,02 €)",
+              "titre": "Barème 2027 (SMIC horaire 12,51 €)",
               "colonnes": [
                 "Rémunération brute mensuelle",
                 "Base de cotisations"
               ],
               "lignes": [
                 [
-                  "Moins de 45 SMIC (541 €)",
-                  "5 SMIC : 60 €"
+                  "Moins de 45 SMIC (563 €)",
+                  "5 SMIC : 63 €"
                 ],
                 [
-                  "De 45 à moins de 60 SMIC (541 € à 721 €)",
-                  "15 SMIC : 180 €"
+                  "De 45 à moins de 60 SMIC (563 € à 751 €)",
+                  "15 SMIC : 188 €"
                 ],
                 [
-                  "De 60 à moins de 80 SMIC (721 € à 962 €)",
-                  "25 SMIC : 301 €"
+                  "De 60 à moins de 80 SMIC (751 € à 1 001 €)",
+                  "25 SMIC : 313 €"
                 ],
                 [
-                  "De 80 à moins de 100 SMIC (962 € à 1 202 €)",
-                  "35 SMIC : 421 €"
+                  "De 80 à moins de 100 SMIC (1 001 € à 1 251 €)",
+                  "35 SMIC : 438 €"
                 ],
                 [
-                  "De 100 à moins de 115 SMIC (1 202 € à 1 382 €)",
-                  "50 SMIC : 601 €"
+                  "De 100 à moins de 115 SMIC (1 251 € à 1 439 €)",
+                  "50 SMIC : 626 €"
                 ],
                 [
-                  "115 SMIC (1 382 €) et plus",
+                  "115 SMIC (1 439 €) et plus",
                   "Salaire réel"
                 ]
               ],
@@ -2684,13 +2653,13 @@
           "groupe": "Centres de vacances et de loisirs",
           "libelle": "Animateurs et directeurs des accueils collectifs de mineurs",
           "valeur": "Personnel pédagogique occasionnel (contrat d’engagement éducatif compris) : base forfaitaire par jour, semaine ou mois selon la fonction, de 1 à 100 SMIC horaires",
-          "source": "Arrêté du 11 octobre 1976, art. 1 et 2",
-          "url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000292575",
-          "depuis": "2026-01-01",
+          "source": "Arrêté du 11 octobre 1976, art. 1 et 2 ; Urssaf, bases forfaitaires au 1er janvier 2027",
+          "url": "https://www.urssaf.fr/accueil/outils-documentation/taux-baremes/base-forfaitaire-franchise.html",
+          "depuis": "2027-01-01",
           "note": "Accueils déclarés (centres de vacances, de loisirs, colonies). La CSG et la CRDS ne sont dues que par le personnel rémunéré en espèces. Semaines et mois comptés de date à date.",
           "tableaux": [
             {
-              "titre": "Bases 2026 (SMIC horaire 12,02 €)",
+              "titre": "Bases 2027 (SMIC horaire 12,51 €)",
               "colonnes": [
                 "Fonction",
                 "Par jour",
@@ -2700,27 +2669,27 @@
               "lignes": [
                 [
                   "Animateur au pair (nourri, logé)",
-                  "1 SMIC : 12 €",
-                  "5 SMIC : 60 €",
-                  "20 SMIC : 240 €"
+                  "1 SMIC : 13 €",
+                  "5 SMIC : 63 €",
+                  "20 SMIC : 250 €"
                 ],
                 [
                   "Animateur rémunéré, assistant sanitaire",
-                  "1,5 SMIC : 18 €",
-                  "7,5 SMIC : 90 €",
-                  "30 SMIC : 361 €"
+                  "1,5 SMIC : 19 €",
+                  "7,5 SMIC : 94 €",
+                  "30 SMIC : 375 €"
                 ],
                 [
                   "Directeur adjoint, économe",
                   "—",
-                  "17,5 SMIC : 210 €",
-                  "70 SMIC : 841 €"
+                  "17,5 SMIC : 219 €",
+                  "70 SMIC : 876 €"
                 ],
                 [
                   "Directeur",
                   "—",
-                  "25 SMIC : 301 €",
-                  "100 SMIC : 1 202 €"
+                  "25 SMIC : 313 €",
+                  "100 SMIC : 1 251 €"
                 ]
               ],
               "note": "Montants arrondis à l’euro le plus proche."
@@ -2733,10 +2702,10 @@
         {
           "groupe": "Formateurs occasionnels",
           "libelle": "Formateurs occasionnels",
-          "valeur": "Base forfaitaire par journée de formation, selon la rémunération brute du jour : de 68,20 € (moins de 220 €) à 972,40 € (de 1 540 € à moins de 2 200 €) ; salaire réel à partir de 2 200 €",
+          "valeur": "Base forfaitaire par journée de formation, selon la rémunération brute du jour : de 69,44 € (moins de 224 €) à 990,08 € (de 1 568 € à moins de 2 240 €) ; salaire réel à partir de 2 240 €",
           "source": "Arrêté du 28 décembre 1987, art. 1 à 4",
           "url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000495234",
-          "depuis": "2026-01-01",
+          "depuis": "2027-01-01",
           "note": "Formateurs occasionnels des organismes ou entreprises (formation continue) et des établissements d’enseignement : au plus 30 jours civils d’activité par an pour le même organisme. Base de 0,31 à 4,42 plafonds journaliers ; salaire réel possible d’un commun accord. Une journée compte une fois, quels que soient la durée et le nombre d’interventions. Seuil dépassé : régularisation de l’année sur le salaire réel.",
           "tableaux": [
             {
@@ -2813,18 +2782,111 @@
         {
           "groupe": "Vente à domicile",
           "libelle": "Vendeurs à domicile indépendants (VDI)",
-          "valeur": "Rémunération appréciée par trimestre civil : moins de 8 plafonds journaliers (1 760 € en 2026), cotisation forfaitaire par tranche, dont 33 % à la charge du vendeur ; de 8 à moins de 27 plafonds journaliers (5 940 €), taux normaux appliqués à une base forfaitaire par tranche ; 27 plafonds et plus, salaire réel dès le premier euro",
-          "source": "Arrêté du 31 mai 2001, art. 1 à 3 ; circulaire DSS/FSS/5B n° 2001-286",
-          "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000590421",
-          "depuis": "2026-01-01",
-          "note": "Vente à domicile par démarchage ou par réunion (VRP multicartes et vente par téléphone exclus). Selon la circulaire : moins de 3 plafonds journaliers par trimestre (660 € en 2026), aucune cotisation ; abattement préalable de 10 %. Droit commun possible d’un commun accord. Montants de chaque tranche : tableau publié au JO du 23 juin 2001 (non repris ici). Inscription au RCS ou au registre des agents commerciaux obligatoire après 3 années civiles au-dessus de 50 % du plafond annuel."
+          "valeur": "Rémunération appréciée par trimestre civil : moins de 8 plafonds journaliers (1 792 € en 2027), cotisation forfaitaire par tranche, dont 33 % à la charge du vendeur ; de 8 à moins de 27 plafonds journaliers (6 048 €), taux normaux appliqués à une base forfaitaire par tranche ; 27 plafonds et plus, salaire réel dès le premier euro",
+          "source": "Arrêté du 31 mai 2001, art. 1 à 3 ; circulaire DSS/FSS/5B n° 2001-286 ; Urssaf, bases forfaitaires au 1er janvier 2027",
+          "url": "https://www.urssaf.fr/accueil/outils-documentation/taux-baremes/base-forfaitaire-franchise.html",
+          "depuis": "2027-01-01",
+          "note": "Vente à domicile par démarchage ou par réunion (VRP multicartes et vente par téléphone exclus). Selon la circulaire : moins de 3 plafonds journaliers par trimestre (672 € en 2027), aucune cotisation. Droit commun possible d’un commun accord. Inscription au RCS ou au registre des agents commerciaux obligatoire après 3 années civiles au-dessus de 50 % du plafond annuel.",
+          "tableaux": [
+            {
+              "titre": "Cotisations forfaitaires par trimestre (2027)",
+              "colonnes": [
+                "Rémunération brute trimestrielle",
+                "Part du vendeur",
+                "Part de l’entreprise",
+                "Total"
+              ],
+              "lignes": [
+                [
+                  "Moins de 672 €",
+                  "10 €",
+                  "20 €",
+                  "30 € (non versés : aucune cotisation)"
+                ],
+                [
+                  "De 672 € à moins de 1 344 €",
+                  "20 €",
+                  "40 €",
+                  "60 €"
+                ],
+                [
+                  "De 1 344 € à moins de 1 792 €",
+                  "59 €",
+                  "121 €",
+                  "180 €"
+                ]
+              ]
+            },
+            {
+              "titre": "Bases forfaitaires par trimestre (2027)",
+              "colonnes": [
+                "Rémunération brute trimestrielle",
+                "Base de cotisations"
+              ],
+              "lignes": [
+                [
+                  "De 1 792 € à 2 239 €",
+                  "784 €"
+                ],
+                [
+                  "De 2 240 € à 2 687 €",
+                  "1 008 €"
+                ],
+                [
+                  "De 2 688 € à 2 911 €",
+                  "1 232 €"
+                ],
+                [
+                  "De 2 912 € à 3 359 €",
+                  "1 568 €"
+                ],
+                [
+                  "De 3 360 € à 3 583 €",
+                  "1 792 €"
+                ],
+                [
+                  "De 3 584 € à 4 031 €",
+                  "2 128 €"
+                ],
+                [
+                  "De 4 032 € à 4 255 €",
+                  "2 464 €"
+                ],
+                [
+                  "De 4 256 € à 4 703 €",
+                  "3 024 €"
+                ],
+                [
+                  "De 4 704 € à 4 927 €",
+                  "3 360 €"
+                ],
+                [
+                  "De 4 928 € à 5 375 €",
+                  "3 920 €"
+                ],
+                [
+                  "De 5 376 € à 5 599 €",
+                  "4 368 €"
+                ],
+                [
+                  "De 5 600 € à 6 047 €",
+                  "4 816 €"
+                ],
+                [
+                  "6 048 € et plus",
+                  "Salaire réel"
+                ]
+              ],
+              "note": "Rémunération après abattement de 10 % pour frais professionnels."
+            }
+          ]
         },
         {
           "groupe": "Autres cas",
           "libelle": "Gratification de stage",
-          "valeur": "Franchise de 15 % du plafond horaire par heure de stage (4,50 € en 2026) : seule la part au-delà est soumise à cotisations",
+          "valeur": "Franchise de 15 % du plafond horaire par heure de stage (4,50 € en 2027) : seule la part au-delà est soumise à cotisations",
           "source": "Code de l’éducation, art. L. 124-6 ; Code de la sécurité sociale, art. L. 242-4-1",
-          "depuis": "2026-01-01",
+          "depuis": "2027-01-01",
           "voir": "jeunes"
         },
         {
@@ -2848,16 +2910,10 @@
         {
           "groupe": "Déduction forfaitaire spécifique (DFS)",
           "libelle": "Taux par profession",
-          "valeur": "2026 : construction 7 %, propreté 3 %, transport routier de marchandises 17 %, journalistes et VRP 24 %, aviation civile 26 %, casinos 5 % (taux d’origine de 8 %), spectacle 16 % ou 18 % ; autres professions : taux de 2025 diminué de 15 % de ce taux chaque année, nul en 2032",
+          "valeur": "2027 : construction 6 %, propreté 2 %, transport routier de marchandises 16 %, journalistes et VRP 22 %, aviation civile 25 %, casinos 4 % (taux d’origine de 8 %), spectacle 14 % ou 15 % ; autres professions : taux de 2025 diminué chaque année de 15 % de ce taux, nul en 2032",
           "source": "Arrêté du 4 septembre 2025, art. 9, II et III ; taux d’origine : art. 5 de l’annexe IV du CGI (rédaction au 31/12/2000)",
           "url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000052198430",
-          "depuis": "2026-01-01",
-          "suivant": {
-            "valeur": "Construction 6 %, propreté 2 %, transport routier 16 %, journalistes et VRP 22 %, aviation civile 25 %, casinos 4 %, spectacle 14 % ou 15 %",
-            "depuis": "2027-01-01",
-            "source": "Arrêté du 4 septembre 2025",
-            "url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000052198430"
-          },
+          "depuis": "2027-01-01",
           "tableaux": [
             {
               "titre": "Taux et calendrier par profession",
@@ -2983,7 +3039,7 @@
           "source": "CSS, art. L. 911-7, III",
           "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000031686110",
           "regime": {
-            "cotisations": "Exclue de l’assiette des cotisations (caractère collectif et obligatoire, contrat responsable) dans la limite de 6 % du PASS + 1,5 % de la rémunération, total plafonné à 12 % du PASS (5 767,20 € en 2026), limite commune avec la prévoyance",
+            "cotisations": "Exclue de l’assiette des cotisations (caractère collectif et obligatoire, contrat responsable) dans la limite de 6 % du PASS + 1,5 % de la rémunération, total plafonné à 12 % du PASS (5 868 € en 2027), limite commune avec la prévoyance",
             "csg": "Soumise à la CSG-CRDS ; forfait social de 8 % à partir de 11 salariés",
             "ir": "Part patronale santé ajoutée au revenu imposable ; cotisations salariales déductibles dans la limite de 5 % du PASS + 2 % de la rémunération, total plafonné à 2 % de 8 PASS",
             "employeur": "Déductible du résultat",
@@ -3072,9 +3128,9 @@
         {
           "groupe": "Prime de partage de la valeur (PPV)",
           "libelle": "Plafond d’exonération",
-          "valeur": "3 000 € par bénéficiaire et par année civile ; 6 000 € si l’employeur a un accord d’intéressement (entreprises soumises à la participation) ou d’intéressement ou de participation (autres entreprises) ; associations et fondations reconnues et ESAT : 6 000 € sans condition",
-          "source": "Loi n° 2022-1158, art. 1er, V",
-          "url": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000048488870",
+          "valeur": "Jusqu’au 31/12/2026 : 3 000 € par bénéficiaire et par année civile ; 6 000 € si l’employeur a un accord d’intéressement (entreprises soumises à la participation) ou d’intéressement ou de participation (autres entreprises) ; associations et fondations reconnues et ESAT : 6 000 € sans condition. À partir du 01/01/2027 : plafond fixé par décret, non paru",
+          "source": "Loi n° 2022-1158, art. 1er, V ; loi n° 2026-1331 du 30 décembre 2026, art. 9 (CSS, art. L. 242-1)",
+          "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055399939",
           "regime": {
             "cotisations": "Exonérée de toutes cotisations sociales salariales et patronales, légales et conventionnelles, dans la limite du plafond ; au-delà, soumise comme un salaire",
             "csg": "Soumise à la CSG-CRDS, sauf exonération temporaire ci-dessous",
@@ -3082,34 +3138,31 @@
             "employeur": "Assimilée à l’intéressement pour le forfait social (exonération dans les entreprises de moins de 250 salariés)",
             "source": "Loi n° 2022-1158, art. 1er, V, VI bis et VI ter",
             "url": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000048488870"
-          }
+          },
+          "note": "Le plafond 2027 doit être fixé par décret, sans dépasser 1/15 du PASS (3 260 €, ou 6 520 € s’il est doublé). Ce décret n’est pas paru au 02/01/2027 : vérifier sa parution avant de verser une prime en 2027."
         },
         {
           "groupe": "Prime de partage de la valeur (PPV)",
           "libelle": "Exonération temporaire d’impôt et de CSG",
-          "valeur": "Entreprises de moins de 50 salariés : PPV versée entre le 01/01/2024 et le 31/12/2026 aux salariés rémunérés moins de 3 SMIC annuels sur 12 mois, exonérée d’impôt sur le revenu et de CSG-CRDS (incluse dans le revenu fiscal de référence)",
-          "source": "Loi n° 2022-1158, art. 1er, VI bis et VI quater",
-          "url": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000048488870",
-          "note": "Prend fin le 31/12/2026, sauf prolongation par la loi de finances ou de financement pour 2027 : à vérifier en janvier."
+          "valeur": "Salariés rémunérés moins de 3 SMIC annuels sur les 12 mois précédents : PPV exonérée d’impôt sur le revenu et de CSG-CRDS (incluse dans le revenu fiscal de référence). Entreprises de moins de 50 salariés : primes versées du 01/01/2024 au 31/12/2027 ; entreprises de 50 salariés et plus : primes versées du 01/01/2027 au 30/06/2027",
+          "source": "Loi n° 2022-1158, art. 1er, VI bis ; loi n° 2026-1331 du 30 décembre 2026, art. 9",
+          "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055399939",
+          "note": "Prolongée d’un an par la loi pour 2027 (elle devait prendre fin le 31/12/2026). Le forfait social reste dû dans les entreprises de 250 salariés et plus."
         },
         {
           "groupe": "Prime de partage de la valeur (PPV)",
           "libelle": "Placement sur un plan d’épargne",
           "valeur": "Affectée à un PEE, PEI, PERCO ou PER d’entreprise dans le délai réglementaire : exonérée d’impôt sur le revenu dans la limite de 3 000 € ou 6 000 €",
           "source": "Loi n° 2022-1158, art. 1er, VI ter",
-          "url": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000048488870"
+          "url": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000048488870",
+          "note": "Limite de 2026. Le plafond 2027 doit être fixé par décret, sans dépasser 1/15 du PASS (3 260 €, ou 6 520 € s’il est doublé). Ce décret n’est pas paru au 02/01/2027."
         },
         {
           "groupe": "Intéressement",
           "libelle": "Plafonds",
-          "valeur": "Par bénéficiaire : 75 % du PASS, soit 36 045 € en 2026 ; global : 20 % des salaires bruts de l’année",
-          "source": "C. trav., art. L. 3314-8",
+          "valeur": "Par bénéficiaire : 75 % du PASS, soit 36 675 € pour l’exercice 2027 ; global : 20 % des salaires bruts de l’année",
+          "source": "C. trav., art. L. 3314-8 ; PASS 2027 × 75 %",
           "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000038613229",
-          "suivant": {
-            "valeur": "Par bénéficiaire : 36 675 € (75 % du PASS 2027) ; global : 20 % des salaires bruts",
-            "depuis": "2027-01-01",
-            "source": "PASS 2027 × 75 %"
-          },
           "regime": {
             "cotisations": "Exclu de l’assiette des cotisations (ne peut se substituer à un élément de salaire)",
             "csg": "Soumis à la CSG-CRDS",
@@ -3117,7 +3170,9 @@
             "employeur": "Déductible du bénéfice ; forfait social de 20 %, sauf entreprises de moins de 250 salariés",
             "source": "C. trav., art. L. 3312-4, L. 3315-2 ; CSS, art. L. 137-15",
             "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000037075048"
-          }
+          },
+          "depuis": "2027-01-01",
+          "note": "Primes de l’exercice 2026 versées en 2027 : 36 045 €."
         },
         {
           "groupe": "Intéressement",
@@ -3144,14 +3199,9 @@
         {
           "groupe": "Participation",
           "libelle": "Plafonds individuels",
-          "valeur": "Salaire de répartition plafonné à 3 PASS (144 180 € en 2026) ; droits par salarié plafonnés aux 3/4 de ce montant (108 135 € en 2026)",
+          "valeur": "Salaire de répartition plafonné à 3 PASS (146 700 € pour l’exercice 2027) ; droits par salarié plafonnés aux 3/4 de ce montant (110 025 €)",
           "source": "C. trav., art. D. 3324-10, D. 3324-12",
           "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000042053882",
-          "suivant": {
-            "valeur": "Salaire plafonné à 146 700 € ; droits plafonnés à 110 025 €",
-            "depuis": "2027-01-01",
-            "source": "PASS 2027"
-          },
           "regime": {
             "cotisations": "Exclue de l’assiette des cotisations",
             "csg": "Soumise à la CSG-CRDS",
@@ -3159,7 +3209,9 @@
             "employeur": "Déductible du bénéfice ; forfait social de 20 %, sauf entreprises non soumises à l’obligation de participation",
             "source": "C. trav., art. L. 3325-2 ; CSS, art. L. 242-1 et L. 137-15",
             "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000038613180"
-          }
+          },
+          "depuis": "2027-01-01",
+          "note": "Exercice 2026 : 144 180 € et 108 135 €."
         },
         {
           "groupe": "Participation",
@@ -3178,14 +3230,9 @@
         {
           "groupe": "Plan d’épargne entreprise (PEE)",
           "libelle": "Abondement de l’employeur",
-          "valeur": "Au plus 8 % du PASS par an et par bénéficiaire, soit 3 844,80 € en 2026, et au plus 3 fois le versement du salarié (intéressement, participation, PPV et versements volontaires) ; majoration possible de 80 % pour l’achat d’actions de l’entreprise",
+          "valeur": "Au plus 8 % du PASS par an et par bénéficiaire, soit 3 912 € en 2027, et au plus 3 fois le versement du salarié (intéressement, participation, PPV et versements volontaires) ; majoration possible de 80 % pour l’achat d’actions de l’entreprise",
           "source": "C. trav., art. L. 3332-11, R. 3332-8",
           "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000049905618",
-          "suivant": {
-            "valeur": "Au plus 3 912 € (8 % du PASS 2027) et 3 fois le versement du salarié",
-            "depuis": "2027-01-01",
-            "source": "PASS 2027 × 8 %"
-          },
           "regime": {
             "cotisations": "Exclu de l’assiette des cotisations",
             "csg": "Soumis à la CSG-CRDS",
@@ -3193,26 +3240,27 @@
             "employeur": "Déductible du bénéfice ; forfait social de 20 % (10 % pour l’abondement d’actions de l’entreprise), sauf entreprises non soumises à la participation",
             "source": "C. trav., art. L. 3332-27 ; CSS, art. L. 137-16",
             "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000037075039"
-          }
+          },
+          "depuis": "2027-01-01",
+          "note": "2026 : 3 844,80 €."
         },
         {
           "groupe": "Plan d’épargne entreprise (PEE)",
           "libelle": "Versement unilatéral en actions",
-          "valeur": "Possible sans versement du salarié si le règlement le prévoit, attribution uniforme à tous, actions indisponibles 5 ans ; le plafond est alors porté à 16 % du PASS (7 689,60 € en 2026)",
+          "valeur": "Possible sans versement du salarié si le règlement le prévoit, attribution uniforme à tous, actions indisponibles 5 ans ; le plafond est alors porté à 16 % du PASS (7 824 € en 2027)",
           "source": "C. trav., art. L. 3332-11, 1°, R. 3332-8",
           "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000048488949",
-          "suivant": {
-            "valeur": "Plafond de 7 824 € (16 % du PASS 2027)",
-            "depuis": "2027-01-01",
-            "source": "PASS 2027 × 16 %"
-          }
+          "depuis": "2027-01-01",
+          "note": "2026 : 7 689,60 €."
         },
         {
           "groupe": "Plan d’épargne entreprise (PEE)",
           "libelle": "Partage de la valorisation de l’entreprise",
-          "valeur": "Versements dans la limite de 30 % du PASS (14 418 € en 2026), hors plafond d’abondement",
+          "valeur": "Versements dans la limite de 30 % du PASS (14 670 € en 2027), hors plafond d’abondement",
           "source": "C. trav., art. L. 3332-11, 2°",
-          "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000048488949"
+          "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000048488949",
+          "depuis": "2027-01-01",
+          "note": "2026 : 14 418 €."
         },
         {
           "groupe": "Plan d’épargne entreprise (PEE)",
@@ -3224,14 +3272,9 @@
         {
           "groupe": "Plan d’épargne retraite d’entreprise (PER collectif, PERCO)",
           "libelle": "Abondement de l’employeur",
-          "valeur": "Au plus 16 % du PASS par an et par bénéficiaire, soit 7 689,60 € en 2026, et au plus 3 fois le versement du salarié",
+          "valeur": "Au plus 16 % du PASS par an et par bénéficiaire, soit 7 824 € en 2027, et au plus 3 fois le versement du salarié",
           "source": "C. trav., art. R. 3334-2 ; CMF, art. D. 224-10",
           "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000049854452",
-          "suivant": {
-            "valeur": "Au plus 7 824 € (16 % du PASS 2027)",
-            "depuis": "2027-01-01",
-            "source": "PASS 2027 × 16 %"
-          },
           "regime": {
             "cotisations": "Exclu de l’assiette des cotisations",
             "csg": "Soumis à la CSG-CRDS",
@@ -3239,7 +3282,9 @@
             "employeur": "Déductible ; forfait social de 20 %, ramené à 16 % si l’épargne est en partie investie en titres de PME-ETI ; exonéré dans les entreprises non soumises à la participation",
             "source": "CSS, art. L. 242-1 et L. 137-16 ; CMF, art. L. 224-20",
             "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000044626637"
-          }
+          },
+          "depuis": "2027-01-01",
+          "note": "2026 : 7 689,60 €."
         },
         {
           "groupe": "Plan d’épargne retraite d’entreprise (PER collectif, PERCO)",
@@ -3266,8 +3311,8 @@
           "groupe": "Forfait social",
           "libelle": "Exonérations",
           "valeur": "Entreprises non soumises à l’obligation de participation (en pratique moins de 50 salariés) : participation, intéressement et abondements ; entreprises de 50 à 249 salariés : intéressement et PPV",
-          "source": "CSS, art. L. 137-15",
-          "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000047452686"
+          "source": "CSS, art. L. 137-15 (rédaction de la loi n° 2026-1331 du 30 décembre 2026, art. 9)",
+          "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055399939"
         }
       ]
     },
@@ -3282,12 +3327,12 @@
           "source": "C. trav., art. L. 3261-2, R. 3261-1, R. 3261-3",
           "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000020080272",
           "regime": {
-            "cotisations": "Exonérée pour la prise en charge obligatoire de 50 % ; la part facultative au-delà est soumise",
-            "csg": "Exonérée (part obligatoire)",
-            "ir": "Non imposable (part obligatoire)",
+            "cotisations": "Exonérée pour la prise en charge obligatoire de 50 % ; la part facultative au-delà est aussi exonérée jusqu’à 75 % du prix au total, pour les sommes versées de 2022 à 2027",
+            "csg": "Exonérée dans les mêmes limites",
+            "ir": "Non imposable dans les mêmes limites",
             "employeur": "Déductible",
-            "source": "CGI, art. 81, 19° ter a ; CSS, art. L. 136-1-1, III, 4° d",
-            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000055032575"
+            "source": "CGI, art. 81, 19° ter a ; CSS, art. L. 136-1-1, III, 4° d ; loi n° 2022-1157, art. 2, III (prolongé par la loi de finances pour 2027, art. 6)",
+            "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055398620"
           }
         },
         {
@@ -3328,16 +3373,17 @@
         {
           "groupe": "Abonnement de transports publics",
           "libelle": "Abonnement : exonération",
-          "valeur": "La prise en charge obligatoire est exonérée de cotisations, CSG-CRDS et impôt sur le revenu, sans plafond",
-          "source": "CGI, art. 81, 19° ter a ; CSS, art. L. 136-1-1",
-          "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000055032575"
+          "valeur": "La prise en charge obligatoire de 50 % est exonérée de cotisations, CSG-CRDS et impôt sur le revenu, sans plafond ; la part facultative l’est aussi, jusqu’à 75 % du prix au total, pour les sommes versées de 2022 à 2027",
+          "source": "CGI, art. 81, 19° ter a ; CSS, art. L. 136-1-1, III, 4° d ; loi n° 2022-1157, art. 2, III (prolongé par la loi de finances pour 2027, art. 6)",
+          "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055398620"
         },
         {
           "groupe": "Prime de transport (carburant, recharge)",
           "libelle": "Prime de transport (carburant, recharge électrique)",
           "valeur": "Facultative ; réservée aux salariés dont le domicile ou le lieu de travail n’est pas desservi par les transports collectifs (ou hors périmètre d’un plan de mobilité obligatoire), ou dont les horaires imposent le véhicule personnel ; non cumulable avec la prise en charge de l’abonnement",
-          "source": "C. trav., art. L. 3261-3",
-          "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000039785085"
+          "source": "C. trav., art. L. 3261-3 ; loi de finances pour 2027, art. 2, III",
+          "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000039785085",
+          "note": "En 2026 et 2027, ces conditions (desserte, horaires) et l’interdiction du cumul avec l’abonnement sont suspendues : la prime peut être versée à tous les salariés qui utilisent leur véhicule pour venir travailler."
         },
         {
           "groupe": "Prime de transport (carburant, recharge)",
@@ -3370,18 +3416,19 @@
         {
           "groupe": "Règles communes à la prime et au forfait",
           "libelle": "Plafond d’exonération : prime de transport et forfait mobilités durables",
-          "valeur": "600 € par an et par salarié au total, dont 300 € au plus pour le carburant ; en cumul avec l’abonnement : 900 € par an, ou le montant de la prise en charge de l’abonnement s’il est plus élevé",
-          "source": "CGI, art. 81, 19° ter b ; CSS, art. L. 136-1-1",
-          "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000055032575",
-          "note": "2026 : le Gouvernement a annoncé une prime carburant exonérée jusqu’à 1 000 € pour les sommes versées jusqu’au 31/12/2026, cumulable avec l’abonnement et à conditions assouplies ; le BOSS et l’URSSAF admettent de l’appliquer avant la publication des textes. Non encore inscrit dans le CGI au 19/12/2026 (source : Code du travail numérique, actualité du 22/09/2026).",
+          "valeur": "2027 : 1 000 € par an et par salarié pour le carburant ; 600 € pour la recharge (électrique, hybride, hydrogène) et le forfait mobilités durables. En cumul du forfait mobilités durables avec l’abonnement : 900 € par an, ou le montant de la prise en charge de l’abonnement s’il est plus élevé",
+          "source": "Loi de finances pour 2027, art. 2, III (impôt) ; décret n° 2026-974 modifié par le décret n° 2026-1363 du 30 décembre 2026 (cotisations et CSG)",
+          "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055402406",
+          "note": "2026 : mêmes plafonds pour l’impôt sur le revenu ; pour les cotisations, 1 000 € de carburant sur les sommes versées d’octobre au 31/12/2026. Règle permanente, hors mesure temporaire : 600 € dont 300 € de carburant (CGI, art. 81, 19° ter b).",
           "regime": {
-            "cotisations": "Exonérés dans la limite de 600 € par an (dont 300 € de carburant), 900 € en cumul avec l’abonnement ; soumis au-delà",
+            "cotisations": "Exonérés en 2027 dans la limite de 1 000 € pour le carburant et de 600 € pour la recharge et le forfait mobilités durables ; soumis au-delà",
             "csg": "Exonérés dans les mêmes limites",
             "ir": "Non imposables dans les mêmes limites",
             "employeur": "Déductibles",
-            "source": "CGI, art. 81, 19° ter b ; CSS, art. L. 136-1-1, III, 4° e",
-            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000055032575"
-          }
+            "source": "Loi de finances pour 2027, art. 2, III ; décret n° 2026-1363 du 30 décembre 2026",
+            "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055402406"
+          },
+          "depuis": "2027-01-01"
         }
       ]
     },
@@ -3392,66 +3439,69 @@
         {
           "groupe": "Repas",
           "libelle": "Repas sur le lieu de travail",
-          "valeur": "7,50 €",
-          "source": "Arrêté du 20 décembre 2002 (barème revalorisé) ; service-public.gouv.fr",
-          "url": "https://entreprendre.service-public.gouv.fr/actualites/A17991?profil=societe",
-          "depuis": "2026-01-01",
+          "valeur": "7,60 €",
+          "source": "Arrêté du 4 septembre 2025 relatif aux frais professionnels ; Urssaf, barème au 1er janvier 2027",
+          "url": "https://www.urssaf.fr/accueil/outils-documentation/taux-baremes/frais-professionnels.html",
+          "depuis": "2027-01-01",
           "regime": {
             "cotisations": "Allocation forfaitaire exonérée dans la limite du barème, si les conditions du déplacement sont remplies ; soumise au-delà",
             "csg": "Exonérée dans la même limite",
             "ir": "Non imposable (frais d’emploi couverts)",
             "employeur": "Déductible",
-            "source": "Arrêté du 20 décembre 2002 relatif aux frais professionnels ; CGI, art. 81, 1°",
-            "url": "https://entreprendre.service-public.gouv.fr/actualites/A17991?profil=societe"
-          }
+            "source": "Arrêté du 4 septembre 2025 relatif aux frais professionnels ; CGI, art. 81, 1°",
+            "url": "https://www.urssaf.fr/accueil/outils-documentation/taux-baremes/frais-professionnels.html"
+          },
+          "note": "2026 : 7,50 €."
         },
         {
           "groupe": "Repas",
           "libelle": "Repas hors locaux (chantier, déplacement)",
-          "valeur": "10,40 €",
-          "source": "service-public.gouv.fr",
-          "url": "https://entreprendre.service-public.gouv.fr/actualites/A17991?profil=societe",
-          "depuis": "2026-01-01",
+          "valeur": "10,60 €",
+          "source": "Arrêté du 4 septembre 2025 relatif aux frais professionnels ; Urssaf, barème au 1er janvier 2027",
+          "url": "https://www.urssaf.fr/accueil/outils-documentation/taux-baremes/frais-professionnels.html",
+          "depuis": "2027-01-01",
           "regime": {
             "cotisations": "Allocation forfaitaire exonérée dans la limite du barème, si les conditions du déplacement sont remplies ; soumise au-delà",
             "csg": "Exonérée dans la même limite",
             "ir": "Non imposable (frais d’emploi couverts)",
             "employeur": "Déductible",
-            "source": "Arrêté du 20 décembre 2002 relatif aux frais professionnels ; CGI, art. 81, 1°",
-            "url": "https://entreprendre.service-public.gouv.fr/actualites/A17991?profil=societe"
-          }
+            "source": "Arrêté du 4 septembre 2025 relatif aux frais professionnels ; CGI, art. 81, 1°",
+            "url": "https://www.urssaf.fr/accueil/outils-documentation/taux-baremes/frais-professionnels.html"
+          },
+          "note": "2026 : 10,40 €."
         },
         {
           "groupe": "Repas",
           "libelle": "Repas au restaurant en déplacement",
-          "valeur": "21,40 €",
-          "source": "service-public.gouv.fr",
-          "url": "https://entreprendre.service-public.gouv.fr/actualites/A17991?profil=societe",
-          "depuis": "2026-01-01",
+          "valeur": "21,80 €",
+          "source": "Arrêté du 4 septembre 2025 relatif aux frais professionnels ; Urssaf, barème au 1er janvier 2027",
+          "url": "https://www.urssaf.fr/accueil/outils-documentation/taux-baremes/frais-professionnels.html",
+          "depuis": "2027-01-01",
           "regime": {
             "cotisations": "Allocation forfaitaire exonérée dans la limite du barème, si les conditions du déplacement sont remplies ; soumise au-delà",
             "csg": "Exonérée dans la même limite",
             "ir": "Non imposable (frais d’emploi couverts)",
             "employeur": "Déductible",
-            "source": "Arrêté du 20 décembre 2002 relatif aux frais professionnels ; CGI, art. 81, 1°",
-            "url": "https://entreprendre.service-public.gouv.fr/actualites/A17991?profil=societe"
-          }
+            "source": "Arrêté du 4 septembre 2025 relatif aux frais professionnels ; CGI, art. 81, 1°",
+            "url": "https://www.urssaf.fr/accueil/outils-documentation/taux-baremes/frais-professionnels.html"
+          },
+          "note": "2026 : 21,40 €."
         },
         {
           "groupe": "Déplacements",
           "libelle": "Grand déplacement",
-          "valeur": "Salarié qui ne peut pas rentrer chaque jour chez lui : par jour, repas 21,40 € ; logement et petit-déjeuner 76,60 € à Paris et dans les 92, 93, 94, 56,80 € ailleurs ; montants réduits de 15 % après 3 mois et de 30 % après 2 ans sur un même lieu",
-          "source": "Barème Urssaf 2026 (fiche du 10 mars 2026) ; weblex.fr",
-          "url": "https://www.weblex.fr/chiffres-cles/bareme-indemnites-forfaitaires-grands-deplacements-pour-la-metropole-annee-2026",
-          "depuis": "2026-01-01",
-          "note": "Au-delà de 6 ans sur un même lieu, il ne s’agit plus d’un déplacement. Grand déplacement présumé si le trajet dépasse 50 km (aller) et 1 h 30 en transports en commun.",
+          "valeur": "Salarié qui ne peut pas rentrer chaque jour chez lui : par jour, repas 21,80 € ; logement et petit-déjeuner 77,90 € à Paris et dans les 92, 93, 94, 57,80 € ailleurs ; montants réduits de 15 % après 3 mois et de 30 % après 2 ans sur un même lieu",
+          "source": "Arrêté du 4 septembre 2025 relatif aux frais professionnels ; Urssaf, barème au 1er janvier 2027",
+          "url": "https://www.urssaf.fr/accueil/outils-documentation/taux-baremes/frais-professionnels.html",
+          "depuis": "2027-01-01",
+          "note": "2026 : 21,40 €, 76,60 € et 56,80 €. Au-delà de 6 ans sur un même lieu, il ne s’agit plus d’un déplacement. Grand déplacement présumé si le trajet dépasse 50 km (aller) et 1 h 30 en transports en commun.",
           "regime": {
             "cotisations": "Allocation forfaitaire exonérée dans la limite du barème, si les conditions du déplacement sont remplies ; soumise au-delà",
             "csg": "Exonérée dans la même limite",
             "ir": "Non imposable (frais d’emploi couverts)",
             "employeur": "Déductible",
-            "source": "Arrêté du 20 décembre 2002 relatif aux frais professionnels ; CGI, art. 81, 1°",
-            "url": "https://travail-industrie.com/blog/article-titre/baremes-urssaf-grand-deplacements-2026"
+            "source": "Arrêté du 4 septembre 2025 relatif aux frais professionnels ; CGI, art. 81, 1°",
+            "url": "https://www.urssaf.fr/accueil/outils-documentation/taux-baremes/frais-professionnels.html"
           },
           "tableaux": [
             {
@@ -3465,21 +3515,21 @@
               "lignes": [
                 [
                   "Repas",
-                  "21,40 €",
-                  "18,20 €",
-                  "15,00 €"
+                  "21,80 €",
+                  "18,50 €",
+                  "15,30 €"
                 ],
                 [
                   "Logement et petit-déjeuner (75, 92, 93, 94)",
-                  "76,60 €",
-                  "65,10 €",
-                  "53,60 €"
+                  "77,90 €",
+                  "66,20 €",
+                  "54,50 €"
                 ],
                 [
                   "Logement et petit-déjeuner (autres départements)",
-                  "56,80 €",
-                  "48,30 €",
-                  "39,80 €"
+                  "57,80 €",
+                  "49,10 €",
+                  "40,50 €"
                 ]
               ]
             }
@@ -3491,13 +3541,13 @@
           "valeur": "Allocation exonérée dans la limite du barème fiscal, selon la puissance fiscale et la distance professionnelle annuelle (d) : par exemple 5 CV jusqu’à 5 000 km = d × 0,636 € ; majoration de 20 % pour un véhicule électrique. Barème 2026 identique à 2025",
           "source": "Barème Urssaf des indemnités kilométriques (arrêté du 27 mars 2023, reconduit)",
           "url": "https://www.urssaf.fr/accueil/outils-documentation/taux-baremes/indemnites-kilometriques.html",
-          "note": "Justificatifs : puissance fiscale, distance domicile-lieu de travail ou de mission, motif et nombre de trajets. La part au-delà du barème est soumise à cotisations. Pas de plafond de distance.",
+          "note": "Barème 2027 non paru au 02/01/2027 : celui de 2026 s’applique en attendant. Justificatifs : puissance fiscale, distance domicile-lieu de travail ou de mission, motif et nombre de trajets. La part au-delà du barème est soumise à cotisations. Pas de plafond de distance.",
           "regime": {
             "cotisations": "Allocation forfaitaire exonérée dans la limite du barème, si les conditions du déplacement sont remplies ; soumise au-delà",
             "csg": "Exonérée dans la même limite",
             "ir": "Non imposable (frais d’emploi couverts)",
             "employeur": "Déductible",
-            "source": "Arrêté du 20 décembre 2002 relatif aux frais professionnels ; CGI, art. 81, 1°",
+            "source": "Arrêté du 4 septembre 2025 relatif aux frais professionnels ; CGI, art. 81, 1°",
             "url": "https://www.editions-tissot.fr/actualite/droit-du-travail/indemnite-kilometrique"
           },
           "tableaux": [
@@ -3627,10 +3677,10 @@
         {
           "groupe": "Frais de télétravail",
           "libelle": "Allocation forfaitaire sans accord",
-          "valeur": "2,70 € par jour de télétravail dans la limite de 59,40 € par mois, ou 11 € par mois pour un jour de télétravail par semaine (22 € pour deux jours…)",
-          "source": "BOSS ; service-public.gouv.fr",
-          "url": "https://entreprendre.service-public.gouv.fr/actualites/A18043",
-          "depuis": "2026-01-01",
+          "valeur": "2,70 € par jour de télétravail dans la limite de 59,40 € par mois, ou 11,20 € par mois pour un jour de télétravail par semaine (22,40 € pour deux jours…)",
+          "source": "Arrêté du 4 septembre 2025 relatif aux frais professionnels ; Urssaf, barème au 1er janvier 2027",
+          "url": "https://www.urssaf.fr/accueil/outils-documentation/taux-baremes/frais-professionnels.html",
+          "depuis": "2027-01-01",
           "regime": {
             "cotisations": "Présumée utilisée conformément à son objet : exclue de l’assiette dans ces limites ; au-delà, exonérée seulement sur justificatifs",
             "csg": "Exclue de l’assiette de la CSG-CRDS dans les mêmes limites",
@@ -3638,15 +3688,17 @@
             "employeur": "Frais professionnels déductibles",
             "source": "BOSS, Frais professionnels ; CGI, art. 81, 1°",
             "url": "https://entreprendre.service-public.gouv.fr/actualites/A18043"
-          }
+          },
+          "note": "2026 : même montant par jour ; 11 € par mois pour un jour par semaine."
         },
         {
           "groupe": "Frais de télétravail",
           "libelle": "Allocation forfaitaire prévue par accord",
-          "valeur": "Si un accord de branche, de groupe ou interprofessionnel la prévoit : 3,30 € par jour dans la limite de 72,60 € par mois, ou 13,20 € par mois pour un jour par semaine",
-          "source": "BOSS ; service-public.gouv.fr",
-          "url": "https://entreprendre.service-public.gouv.fr/actualites/A18043",
-          "depuis": "2026-01-01"
+          "valeur": "Si un accord de branche, de groupe ou interprofessionnel la prévoit : 3,40 € par jour dans la limite de 74,80 € par mois, ou 13,40 € par mois pour un jour par semaine",
+          "source": "Arrêté du 4 septembre 2025 relatif aux frais professionnels ; Urssaf, barème au 1er janvier 2027",
+          "url": "https://www.urssaf.fr/accueil/outils-documentation/taux-baremes/frais-professionnels.html",
+          "depuis": "2027-01-01",
+          "note": "2026 : 3,30 €, 72,60 € et 13,20 €."
         },
         {
           "groupe": "Frais de télétravail",
@@ -3664,10 +3716,11 @@
         {
           "groupe": "Avantages en nature",
           "libelle": "Avantage en nature repas (cas général)",
-          "valeur": "5,50 € par repas, 11,00 € par jour (évaluation forfaitaire URSSAF)",
-          "source": "Barème URSSAF 2026 (relevé sur culture-rh.com, à confirmer sur urssaf.fr)",
-          "url": "https://culture-rh.com/avantages-en-nature-2026/",
-          "depuis": "2026-01-01"
+          "valeur": "5,60 € par repas, 11,20 € par jour (évaluation forfaitaire URSSAF)",
+          "source": "Urssaf, barème au 1er janvier 2027",
+          "url": "https://www.urssaf.fr/accueil/outils-documentation/taux-baremes/avantages-en-nature.html",
+          "depuis": "2027-01-01",
+          "note": "2026 : 5,50 € et 11,00 €."
         },
         {
           "groupe": "Avantages en nature",
@@ -3681,10 +3734,10 @@
         {
           "groupe": "Avantages en nature",
           "libelle": "Avantage en nature logement",
-          "valeur": "Évaluation forfaitaire par mois selon la rémunération brute mensuelle : de 79,70 € (1 pièce, moins de 2 002,50 €) à 225,60 € (6 007,50 € et plus) ; eau, gaz, électricité, chauffage et garage compris. L’employeur peut aussi retenir la valeur locative",
-          "source": "Arrêté du 10 décembre 2002 modifié (arrêté du 25 février 2025) ; barème Urssaf 2026 relevé sur weblex.fr",
-          "url": "https://www.weblex.fr/chiffres-cles/bareme-forfaitaire-avantage-en-nature-logement-annee-2026",
-          "depuis": "2026-01-01",
+          "valeur": "Évaluation forfaitaire par mois selon la rémunération brute mensuelle : de 81,10 € (1 pièce, moins de 2 037,50 €) à 229,40 € (6 112,50 € et plus) ; eau, gaz, électricité, chauffage et garage compris. L’employeur peut aussi retenir la valeur locative",
+          "source": "Arrêté du 10 décembre 2002 modifié (arrêté du 25 février 2025) ; Urssaf, barème au 1er janvier 2027",
+          "url": "https://www.urssaf.fr/accueil/outils-documentation/taux-baremes/avantages-en-nature.html",
+          "depuis": "2027-01-01",
           "tableaux": [
             {
               "titre": "Barème mensuel par tranche de rémunération",
@@ -3695,57 +3748,58 @@
               ],
               "lignes": [
                 [
-                  "Moins de 2 002,50 €",
-                  "79,70 €",
-                  "42,60 €"
+                  "Moins de 2 037,50 €",
+                  "81,10 €",
+                  "43,30 €"
                 ],
                 [
-                  "De 2 002,50 € à 2 402,99 €",
-                  "93,00 €",
-                  "59,70 €"
+                  "De 2 037,50 € à 2 444,99 €",
+                  "94,60 €",
+                  "60,70 €"
                 ],
                 [
-                  "De 2 403,00 € à 2 803,49 €",
-                  "106,20 €",
-                  "79,70 €"
+                  "De 2 445,00 € à 2 852,49 €",
+                  "108,00 €",
+                  "81,10 €"
                 ],
                 [
-                  "De 2 803,50 € à 3 604,49 €",
-                  "119,40 €",
-                  "99,50 €"
+                  "De 2 852,50 € à 3 667,49 €",
+                  "121,40 €",
+                  "101,20 €"
                 ],
                 [
-                  "De 3 604,50 € à 4 405,49 €",
-                  "146,40 €",
-                  "126,10 €"
+                  "De 3 667,50 € à 4 482,49 €",
+                  "148,90 €",
+                  "128,20 €"
                 ],
                 [
-                  "De 4 405,50 € à 5 206,49 €",
-                  "172,60 €",
-                  "152,40 €"
+                  "De 4 482,50 € à 5 297,49 €",
+                  "175,50 €",
+                  "155,00 €"
                 ],
                 [
-                  "De 5 206,50 € à 6 007,49 €",
-                  "199,40 €",
-                  "185,70 €"
+                  "De 5 297,50 € à 6 112,49 €",
+                  "202,80 €",
+                  "188,90 €"
                 ],
                 [
-                  "6 007,50 € et plus",
-                  "225,60 €",
-                  "212,30 €"
+                  "6 112,50 € et plus",
+                  "229,40 €",
+                  "215,90 €"
                 ]
               ],
-              "note": "Tranches calculées sur le PMSS 2026 (4 005 €) ; elles changent avec le PMSS 2027."
+              "note": "Tranches calculées sur le PMSS 2027 (4 075 €)."
             }
-          ]
+          ],
+          "note": "2026 : de 79,70 € à 225,60 €."
         },
         {
           "groupe": "Titres-restaurant",
           "libelle": "Titre-restaurant : part patronale exonérée",
-          "valeur": "7,32 € maximum par titre",
-          "source": "service-public.gouv.fr",
-          "url": "https://entreprendre.service-public.gouv.fr/actualites/A17989?lang=fr&profil=tout",
-          "depuis": "2026-01-01",
+          "valeur": "7,57 € maximum par titre",
+          "source": "Urssaf, barème au 1er janvier 2027",
+          "url": "https://www.urssaf.fr/accueil/outils-documentation/taux-baremes/avantages-en-nature.html",
+          "depuis": "2027-01-01",
           "regime": {
             "cotisations": "Exonérée dans la limite fixée chaque année, si la participation est comprise entre 50 et 60 % de la valeur du titre ; soumise au-delà",
             "csg": "Exonérée dans la même limite",
@@ -3753,15 +3807,16 @@
             "employeur": "Déductible",
             "source": "CGI, art. 81, 19° ; CSS, art. L. 136-1-1, III, 4° a",
             "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000055032575"
-          }
+          },
+          "note": "2026 : 7,32 €."
         },
         {
           "groupe": "Titres-restaurant",
           "libelle": "Titre-restaurant : participation employeur",
-          "valeur": "Entre 50 % et 60 % de la valeur du titre (valeur de 12,20 € à 14,64 € pour une exonération maximale)",
+          "valeur": "Entre 50 % et 60 % de la valeur du titre (valeur de 12,62 € à 15,14 € pour une exonération maximale)",
           "source": "CSS, art. L. 136-1-1 ; CGI, art. 81, 19°",
           "url": "https://entreprendre.service-public.gouv.fr/actualites/A17989?lang=fr&profil=tout",
-          "depuis": "2026-01-01"
+          "depuis": "2027-01-01"
         },
         {
           "groupe": "Titres-restaurant",
@@ -3775,16 +3830,11 @@
         {
           "groupe": "Chèques-vacances",
           "libelle": "Chèques-vacances : contribution maximale de l’employeur",
-          "valeur": "80 % de la valeur des titres si la rémunération moyenne du salarié sur les 3 mois précédant l’attribution est inférieure au PMSS (4 005 € par mois en 2026) ; 50 % au-delà",
-          "source": "C. tourisme, art. D. 411-6-1 (Légifrance, vérifié le 14/12/2026)",
+          "valeur": "80 % de la valeur des titres si la rémunération moyenne du salarié sur les 3 mois précédant l’attribution est inférieure au PMSS (4 075 € par mois en 2027) ; 50 % au-delà",
+          "source": "C. tourisme, art. D. 411-6-1 ; PMSS 2027",
           "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000021182091",
-          "depuis": "2026-01-01",
-          "suivant": {
-            "valeur": "Seuil porté à 4 075 € (PMSS 2027) ; taux inchangés (80 % / 50 %)",
-            "depuis": "2027-01-01",
-            "source": "LégiSocial (21/11/2026)",
-            "url": "https://www.legisocial.fr/reperes-sociaux/cheques-vacances-2027-participation-maximale-50-80.html"
-          }
+          "depuis": "2027-01-01",
+          "note": "2026 : seuil de 4 005 €."
         },
         {
           "groupe": "Chèques-vacances",
@@ -3860,10 +3910,10 @@
         {
           "groupe": "Véhicule et outils numériques",
           "libelle": "Véhicule électrique",
-          "valeur": "Abattement de 70 % (forfait) dans la limite de 4 641,60 € par an, ou 50 % (frais réels) dans la limite de 2 026,30 € ; électricité de recharge payée par l’employeur non comptée ; véhicules mis à disposition jusqu’au 31/12/2027 respectant l’éco-score",
-          "source": "Arrêté du 10 décembre 2002 modifié ; legisocial.fr",
-          "url": "https://www.legisocial.fr/reperes-sociaux/avantage-en-nature-vehicule-2026.html",
-          "depuis": "2026-01-01",
+          "valeur": "Abattement de 70 % (forfait) dans la limite de 4 720,50 € par an, ou 50 % (frais réels) dans la limite de 2 060,70 € ; électricité de recharge payée par l’employeur non comptée ; véhicules mis à disposition jusqu’au 31/12/2027 respectant l’éco-score",
+          "source": "Arrêté du 10 décembre 2002 modifié ; Urssaf, barème au 1er janvier 2027",
+          "url": "https://www.urssaf.fr/accueil/outils-documentation/taux-baremes/avantages-en-nature.html",
+          "depuis": "2027-01-01",
           "regime": {
             "cotisations": "L’avantage en nature est soumis aux cotisations comme un salaire",
             "csg": "Soumis à la CSG-CRDS",
@@ -3871,7 +3921,8 @@
             "employeur": "Coûts du véhicule déductibles (amortissement plafonné selon les émissions)",
             "source": "CSS, art. L. 242-1 ; CGI, art. 82",
             "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000053282401"
-          }
+          },
+          "note": "2026 : 4 641,60 € et 2 026,30 €."
         },
         {
           "groupe": "Véhicule et outils numériques",
@@ -3882,16 +3933,11 @@
         {
           "groupe": "Cadeaux et gratifications",
           "libelle": "Bons d’achat et cadeaux (CSE ou employeur)",
-          "valeur": "Exonérés si le total de l’année ne dépasse pas 5 % du PMSS : 200 € en 2026. Au-delà, exonération par événement (Noël, naissance, mariage, retraite, rentrée scolaire, fête des mères ou des pères) si le bon est lié à l’événement, précise son usage et ne dépasse pas 200 € par événement (par enfant de moins de 16 ans pour Noël)",
-          "source": "BOSS, avantages en nature ; crowe.com",
+          "valeur": "Exonérés si le total de l’année ne dépasse pas 5 % du PMSS : 204 € en 2027. Au-delà, exonération par événement (Noël, naissance, mariage, retraite, rentrée scolaire, fête des mères ou des pères) si le bon est lié à l’événement, précise son usage et ne dépasse pas 204 € par événement (par enfant de moins de 16 ans pour Noël)",
+          "source": "BOSS, communiqué du 16 octobre 2026 ; Urssaf, barème au 1er janvier 2027",
           "url": "https://www.crowe.com/fr/remetis/news/cadeau-salaries",
-          "depuis": "2026-01-01",
-          "suivant": {
-            "valeur": "204 € (5 % du PMSS 2027)",
-            "depuis": "2027-01-01",
-            "source": "BOSS, communiqué du 16 octobre 2026"
-          },
-          "note": "Le seuil n’est pas une franchise : un bon qui ne remplit pas les conditions est soumis en totalité."
+          "depuis": "2027-01-01",
+          "note": "2026 : 200 €. Le seuil n’est pas une franchise : un bon qui ne remplit pas les conditions est soumis en totalité."
         }
       ]
     },
@@ -3992,17 +4038,18 @@
           "groupe": "Stage",
           "libelle": "Gratification de stage",
           "valeur": "4,50 € par heure de présence (15 % du plafond horaire) ; obligatoire au-delà de 2 mois (308 h) dans l’année d’enseignement",
-          "source": "C. éduc., art. L. 124-6 ; service-public.gouv.fr",
-          "url": "https://entreprendre.service-public.gouv.fr/actualites/A18709?lang=en",
-          "depuis": "2026-01-01",
+          "source": "C. éduc., art. L. 124-6 ; Urssaf, bases forfaitaires au 1er janvier 2027",
+          "url": "https://www.urssaf.fr/accueil/outils-documentation/taux-baremes/base-forfaitaire-franchise.html",
+          "depuis": "2027-01-01",
           "regime": {
-            "cotisations": "Exonérée jusqu’à 15 % du plafond horaire de la Sécurité sociale par heure de stage (4,50 € en 2026) ; soumise sur l’excédent",
+            "cotisations": "Exonérée jusqu’à 15 % du plafond horaire de la Sécurité sociale par heure de stage (4,50 € en 2027) ; soumise sur l’excédent",
             "csg": "Exonérée dans la même limite",
             "ir": "Non imposable dans la limite du SMIC annuel",
             "employeur": "Déductible",
             "source": "C. éduc., art. L. 124-6 (franchise de cotisations) ; CGI, art. 81 bis",
             "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000029236245"
-          }
+          },
+          "note": "Montant inchangé par rapport à 2026."
         }
       ]
     },
@@ -4061,27 +4108,29 @@
         {
           "groupe": "Champ d’application",
           "libelle": "Champ",
-          "valeur": "Rémunérations inférieures à 3 SMIC ; maximale au SMIC, dégressive jusqu’à 3 SMIC",
-          "source": "CSS, art. L. 241-13 ; service-public.gouv.fr",
-          "url": "https://entreprendre.service-public.gouv.fr/vosdroits/F24542?profil=tout",
-          "depuis": "2026-01-01"
+          "valeur": "Rémunérations inférieures à 3 SMIC (SMIC du 1er janvier 2026, 1 823,03 € par mois) ; maximale au SMIC, dégressive jusqu’à 3 SMIC",
+          "source": "CSS, art. L. 241-13 ; décret n° 2026-1364 du 30 décembre 2026",
+          "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055402421",
+          "depuis": "2027-01-01",
+          "note": "À partir de 2027, la loi de financement de la Sécurité sociale (art. 9) prévoit de tenir compte de la prime de partage de la valeur et de l’épargne salariale dans le calcul. Décret d’application non paru au 02/01/2027."
         },
         {
           "groupe": "Calcul",
           "libelle": "Coefficient maximal",
-          "valeur": "0,3981 (moins de 50 salariés) ; 0,4021 (50 salariés et plus)",
-          "source": "service-public.gouv.fr",
-          "url": "https://entreprendre.service-public.gouv.fr/vosdroits/F24542?profil=tout",
-          "depuis": "2026-01-01"
+          "valeur": "0,3978 (moins de 50 salariés) ; 0,4018 (50 salariés et plus)",
+          "source": "CSS, art. D. 241-7 ; décret n° 2026-1364 du 30 décembre 2026",
+          "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055402421",
+          "depuis": "2027-01-01",
+          "note": "2026 : 0,3981 et 0,4021."
         },
         {
           "groupe": "Calcul",
           "libelle": "Formule",
-          "valeur": "Tmin + Tdelta × [½ × (3 × SMIC annuel / rémunération annuelle brute − 1)]^1,75 ; Tmin 0,0200 ; Tdelta 0,3781 ou 0,3821",
-          "source": "service-public.gouv.fr",
-          "url": "https://entreprendre.service-public.gouv.fr/vosdroits/F24542?profil=tout",
-          "depuis": "2026-01-01",
-          "note": "Décret n° 2026-1037 du 6 novembre 2026 : à partir de 2027, calcul dérogatoire (réduction minorée) pour les branches dont le minimum conventionnel sans qualification est resté sous le SMIC toute l’année précédente ; liste fixée par arrêté avant le 31 janvier. SMIC de référence pour 2026 : celui du 1er janvier 2026 (1 823,03 € par mois), la revalorisation du 1er juin 2026 n’étant pas reprise dans le calcul selon service-public.gouv.fr."
+          "valeur": "Tmin + Tdelta × [½ × (3 × SMIC annuel / rémunération annuelle brute − 1)]^1,75 ; Tmin 0,0200 ; Tdelta 0,3778 (moins de 50 salariés) ou 0,3818 (50 et plus)",
+          "source": "CSS, art. D. 241-7 ; décret n° 2026-1364 du 30 décembre 2026",
+          "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055402421",
+          "depuis": "2027-01-01",
+          "note": "2026 : Tdelta 0,3781 ou 0,3821. SMIC de référence pour 2027 : il reste celui du 1er janvier 2026 (1 823,03 € par mois). Décret n° 2026-1037 du 6 novembre 2026 : à partir de 2027, calcul dérogatoire (réduction minorée) pour les branches dont le minimum conventionnel sans qualification est resté sous le SMIC toute l’année précédente ; liste fixée par arrêté avant le 31 janvier."
         }
       ]
     },
@@ -4209,8 +4258,8 @@
           "groupe": "Cotisations",
           "libelle": "Régime local d’assurance maladie",
           "valeur": "Cotisation salariale supplémentaire de 1,30 % ; taxe d’apprentissage à 0,44 % (voir la rubrique Taux de cotisations)",
-          "source": "Cleiss, taux au 1er janvier 2026",
-          "url": "https://www.cleiss.fr/docs/cotisations/france.html",
+          "source": "Urssaf, taux au 1er janvier 2027",
+          "url": "https://www.urssaf.fr/accueil/outils-documentation/taux-baremes/taux-cotisations-secteur-prive.html",
           "depuis": "2026-01-01",
           "voir": "cotisations"
         }
