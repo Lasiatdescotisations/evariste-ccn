@@ -1,0 +1,218 @@
+{
+  "idcc": "2870",
+  "titre": "Convention collective des ouvriers du bâtiment, des travaux publics et des industries et activités connexes de la Guyane du 25 novembre 2009",
+  "titre_court": "BTP ouvriers Guyane",
+  "mots_cles": [
+    "Guyane",
+    "outre-mer",
+    "Cayenne",
+    "Kourou",
+    "BTP",
+    "bâtiment",
+    "travaux publics",
+    "ouvriers du bâtiment",
+    "maçon",
+    "chef d'équipe"
+  ],
+  "kali": {
+    "bocc": "2027-01-02"
+  },
+  "classifications": [
+    {
+      "id": "ouvriers",
+      "libelle": "Emplois des ouvriers (grille de l'accord de salaires)",
+      "niveaux": [
+        {
+          "id": "OE1",
+          "libelle": "Ouvrier d'exécution 1, coefficient 158",
+          "categorie": "ouvrier",
+          "coefficient": 158,
+          "alias_dsn": [
+            "\\bOE1\\b"
+          ]
+        },
+        {
+          "id": "OE2",
+          "libelle": "Ouvrier d'exécution 2, coefficient 164",
+          "categorie": "ouvrier",
+          "coefficient": 164,
+          "alias_dsn": [
+            "\\bOE2\\b"
+          ]
+        },
+        {
+          "id": "OP1",
+          "libelle": "Ouvrier professionnel 1, coefficient 167",
+          "categorie": "ouvrier",
+          "coefficient": 167,
+          "alias_dsn": [
+            "\\bOP1\\b"
+          ]
+        },
+        {
+          "id": "OP2",
+          "libelle": "Ouvrier professionnel 2, coefficient 169",
+          "categorie": "ouvrier",
+          "coefficient": 169,
+          "alias_dsn": [
+            "\\bOP2\\b"
+          ]
+        },
+        {
+          "id": "OC",
+          "libelle": "OC, coefficient 174",
+          "categorie": "ouvrier",
+          "coefficient": 174,
+          "alias_dsn": [
+            "\\bOC\\b"
+          ]
+        },
+        {
+          "id": "MO",
+          "libelle": "Maître ouvrier, coefficient 180",
+          "categorie": "ouvrier",
+          "coefficient": 180,
+          "alias_dsn": [
+            "\\bMO\\b"
+          ]
+        },
+        {
+          "id": "MCE1",
+          "libelle": "MCE1, coefficient 192",
+          "categorie": "ouvrier",
+          "coefficient": 192,
+          "alias_dsn": [
+            "\\bMCE1\\b"
+          ]
+        },
+        {
+          "id": "MCE2",
+          "libelle": "MCE2, coefficient 220",
+          "categorie": "ouvrier",
+          "coefficient": 220,
+          "alias_dsn": [
+            "\\bMCE2\\b"
+          ]
+        }
+      ],
+      "source": {
+        "titre_texte": "Accord du 11 mars 2026 relatif aux salaires des ouvriers du BTP de la Guyane",
+        "num": "Grille des salaires",
+        "url": "https://www.legifrance.gouv.fr/download/pdf/bocc?id=boc_20260043_0000_0006.pdf&isForGlobalBocc=false",
+        "extension": "2026-11-26"
+      }
+    }
+  ],
+  "regles": [
+    {
+      "id": "minima.2026-04",
+      "theme": "minima",
+      "effet": {
+        "debut": "2026-04-01",
+        "condition": "Toutes entreprises : extension publiée au Journal officiel du 26 novembre 2026 ; adhérents : dès le 1er avril 2026."
+      },
+      "statut": "relu",
+      "verifie_le": "2027-01-02",
+      "source": [
+        {
+          "titre_texte": "Accord du 11 mars 2026 relatif aux salaires des ouvriers du BTP de la Guyane",
+          "num": "Grille des salaires",
+          "url": "https://www.legifrance.gouv.fr/download/pdf/bocc?id=boc_20260043_0000_0006.pdf&isForGlobalBocc=false",
+          "extension": "2026-11-26"
+        }
+      ],
+      "parametres": {
+        "unite": "mensuel",
+        "base_horaire_mensuelle": 151.67,
+        "valeurs": [
+          {
+            "niveau": "OE1",
+            "montant": 1823.03
+          },
+          {
+            "niveau": "OE2",
+            "montant": 1840.08
+          },
+          {
+            "niveau": "OP1",
+            "montant": 1873.74
+          },
+          {
+            "niveau": "OP2",
+            "montant": 1896.18
+          },
+          {
+            "niveau": "OC",
+            "montant": 1952.28
+          },
+          {
+            "niveau": "MO",
+            "montant": 2019.6
+          },
+          {
+            "niveau": "MCE1",
+            "montant": 2154.24
+          },
+          {
+            "niveau": "MCE2",
+            "montant": 2468.4
+          }
+        ]
+      },
+      "notes": [
+        "Valeur du point : 11,22 €. Le montant de OE1 dépasse le calcul par le point : il correspond au SMIC du 1er janvier 2026."
+      ]
+    },
+    {
+      "id": "deplacements.2026",
+      "theme": "deplacements",
+      "effet": {
+        "debut": "2026-04-01",
+        "condition": "Toutes entreprises : extension publiée au Journal officiel du 26 novembre 2026 ; adhérents : dès le 1er avril 2026."
+      },
+      "statut": "relu",
+      "verifie_le": "2027-01-02",
+      "source": [
+        {
+          "titre_texte": "Accord du 11 mars 2026 relatif aux salaires des ouvriers du BTP de la Guyane",
+          "num": "Petits déplacements",
+          "url": "https://www.legifrance.gouv.fr/download/pdf/bocc?id=boc_20260043_0000_0006.pdf&isForGlobalBocc=false",
+          "extension": "2026-11-26"
+        }
+      ],
+      "parametres": {
+        "zones": [
+          {
+            "zone": "1",
+            "km_min": 0,
+            "km_max": 60,
+            "trajet": 6.84,
+            "transport": 5.61
+          },
+          {
+            "zone": "2",
+            "km_min": 61,
+            "km_max": 120,
+            "trajet": 10.1,
+            "transport": 8.98
+          },
+          {
+            "zone": "3",
+            "km_min": 121,
+            "trajet": 14.59,
+            "transport": 11.22
+          }
+        ],
+        "repas": 10.4
+      },
+      "notes": [
+        "Zones et calcul : accord du 30 juin 2016 sur les petits déplacements. Aucun montant 2027 publié au 2 janvier 2027."
+      ]
+    }
+  ],
+  "releve_partiel": "le texte de base n'est pas publié sur Légifrance. Consultez la convention papier, puis le Code du travail.",
+  "notes": [
+    "Convention étendue par arrêté du 10 juin 2010 (Journal officiel du 18 juin 2010). Texte de base non publié sur Légifrance (ni dans KALI, ni au Bulletin officiel en ligne) : seuls les minima, primes et petits déplacements des accords publiés sont donnés. Les autres sujets (préavis, maladie, congés, rupture…) sont à lire dans la convention papier. Une règle absente ici n'a pas été relevée : elle n'est pas forcément absente de la convention.",
+    "Prévoyance et retraite : régime propre aux Antilles et à la Guyane (CRP-BTP), et non celui de PRO BTP en métropole ; taux non relevés."
+  ]
+}

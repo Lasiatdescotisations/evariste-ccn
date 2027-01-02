@@ -1,0 +1,1251 @@
+{
+  "idcc": "3144",
+  "titre": "Convention collective des employés, techniciens et agents de maîtrise du bâtiment et des travaux publics de la Guadeloupe du 24 juillet 2008",
+  "titre_court": "BTP ETAM Guadeloupe",
+  "mots_cles": [
+    "Guadeloupe",
+    "Saint-Martin",
+    "Saint-Barthélemy",
+    "Antilles",
+    "outre-mer",
+    "ETAM du bâtiment",
+    "travaux publics",
+    "BTP",
+    "employés techniciens agents de maîtrise"
+  ],
+  "kali": {
+    "cont": "KALICONT000027334050",
+    "piste": "2027-01-02"
+  },
+  "classifications": [
+    {
+      "id": "etam",
+      "libelle": "Classification des ETAM du bâtiment et des travaux publics (niveaux A à H)",
+      "niveaux": [
+        {
+          "id": "A",
+          "libelle": "Niveau A",
+          "categorie": "employe",
+          "position": "A",
+          "alias_dsn": [
+            "\\bniv\\w*\\.?\\s*A\\b",
+            "^\\s*A\\s*$"
+          ]
+        },
+        {
+          "id": "B",
+          "libelle": "Niveau B",
+          "categorie": "employe",
+          "position": "B",
+          "alias_dsn": [
+            "\\bniv\\w*\\.?\\s*B\\b",
+            "^\\s*B\\s*$"
+          ]
+        },
+        {
+          "id": "C",
+          "libelle": "Niveau C",
+          "categorie": "employe",
+          "position": "C",
+          "alias_dsn": [
+            "\\bniv\\w*\\.?\\s*C\\b",
+            "^\\s*C\\s*$"
+          ]
+        },
+        {
+          "id": "D",
+          "libelle": "Niveau D",
+          "categorie": "employe",
+          "position": "D",
+          "alias_dsn": [
+            "\\bniv\\w*\\.?\\s*D\\b",
+            "^\\s*D\\s*$"
+          ]
+        },
+        {
+          "id": "E",
+          "libelle": "Niveau E (techniciens et agents de maîtrise)",
+          "categorie": "etam",
+          "position": "E",
+          "alias_dsn": [
+            "\\bniv\\w*\\.?\\s*E\\b",
+            "^\\s*E\\s*$"
+          ]
+        },
+        {
+          "id": "F",
+          "libelle": "Niveau F (techniciens et agents de maîtrise)",
+          "categorie": "etam",
+          "position": "F",
+          "alias_dsn": [
+            "\\bniv\\w*\\.?\\s*F\\b",
+            "^\\s*F\\s*$"
+          ]
+        },
+        {
+          "id": "G",
+          "libelle": "Niveau G (techniciens et agents de maîtrise)",
+          "categorie": "etam",
+          "position": "G",
+          "alias_dsn": [
+            "\\bniv\\w*\\.?\\s*G\\b",
+            "^\\s*G\\s*$"
+          ]
+        },
+        {
+          "id": "H",
+          "libelle": "Niveau H (techniciens et agents de maîtrise)",
+          "categorie": "etam",
+          "position": "H",
+          "alias_dsn": [
+            "\\bniv\\w*\\.?\\s*H\\b",
+            "^\\s*H\\s*$"
+          ]
+        }
+      ],
+      "source": {
+        "texte": "KALITEXT000050130405",
+        "titre_texte": "Accord du 24 mai 2024 relatif aux salaires et primes",
+        "article": "KALIARTI000050130409",
+        "num": "1er",
+        "extension": "2024-08-13"
+      }
+    }
+  ],
+  "regles": [
+    {
+      "id": "minima.2024-05",
+      "theme": "minima",
+      "effet": {
+        "debut": "2024-05-01",
+        "condition": "Toutes entreprises : extension publiée au Journal officiel du 13 août 2024 ; adhérents : dès le 1er mai 2024."
+      },
+      "statut": "relu",
+      "verifie_le": "2027-01-02",
+      "source": [
+        {
+          "texte": "KALITEXT000050130405",
+          "titre_texte": "Accord du 24 mai 2024 relatif aux salaires et primes",
+          "article": "KALIARTI000050130409",
+          "num": "1er",
+          "extension": "2024-08-13"
+        }
+      ],
+      "parametres": {
+        "unite": "mensuel",
+        "base_horaire_mensuelle": 151.67,
+        "valeurs": [
+          {
+            "niveau": "A",
+            "montant": 1789.17
+          },
+          {
+            "niveau": "B",
+            "montant": 1828.73
+          },
+          {
+            "niveau": "C",
+            "montant": 1905.56
+          },
+          {
+            "niveau": "D",
+            "montant": 2072.49
+          },
+          {
+            "niveau": "E",
+            "montant": 2163.3
+          },
+          {
+            "niveau": "F",
+            "montant": 2454.97
+          },
+          {
+            "niveau": "G",
+            "montant": 2712.52
+          },
+          {
+            "niveau": "H",
+            "montant": 2974.49
+          }
+        ]
+      },
+      "notes": [
+        "Un accord plus récent sur les salaires et primes (avis d'extension au Journal officiel du 5 septembre 2025) n'est ni étendu ni publié au 2 janvier 2027 : les entreprises adhérentes doivent le vérifier."
+      ]
+    },
+    {
+      "id": "essai",
+      "theme": "periode_essai",
+      "effet": {
+        "debut": "2014-02-01",
+        "condition": "Toutes entreprises : extension publiée au Journal officiel du 1er février 2014 ; adhérents : plus tôt."
+      },
+      "statut": "relu",
+      "verifie_le": "2027-01-02",
+      "source": [
+        {
+          "texte": "KALITEXT000027223039",
+          "titre_texte": "Convention collective des ETAM du bâtiment et des travaux publics de la Guadeloupe du 24 juillet 2008",
+          "article": "KALIARTI000027223076",
+          "num": "2.3",
+          "extension": "2014-02-01"
+        }
+      ],
+      "parametres": {
+        "conclu_le": "2008-07-24",
+        "lignes": [
+          {
+            "categories": [
+              "employe"
+            ],
+            "duree": 2,
+            "unite": "mois",
+            "renouvellement": 2
+          },
+          {
+            "categories": [
+              "etam"
+            ],
+            "duree": 3,
+            "unite": "mois",
+            "renouvellement": 3
+          }
+        ]
+      },
+      "notes": [
+        "Renouvelable une fois, délai de prévenance de 8 jours calendaires.",
+        "Rupture par l'employeur : 24 h avant 8 jours de présence, 48 h jusqu'à 1 mois, 2 semaines après 1 mois, 1 mois après 3 mois. Par le salarié : 24 h avant 8 jours, 48 h ensuite.",
+        "Niveaux A à D : employés ; niveau E et au-delà : techniciens et agents de maîtrise."
+      ]
+    },
+    {
+      "id": "preavis",
+      "theme": "preavis",
+      "effet": {
+        "debut": "2014-02-01",
+        "condition": "Toutes entreprises : extension publiée au Journal officiel du 1er février 2014 ; adhérents : plus tôt."
+      },
+      "statut": "relu",
+      "verifie_le": "2027-01-02",
+      "source": [
+        {
+          "texte": "KALITEXT000027223039",
+          "titre_texte": "Convention collective des ETAM du bâtiment et des travaux publics de la Guadeloupe du 24 juillet 2008",
+          "article": "KALIARTI000027223110",
+          "num": "8.1",
+          "extension": "2014-02-01"
+        },
+        {
+          "texte": "KALITEXT000027223039",
+          "titre_texte": "Convention collective des ETAM du bâtiment et des travaux publics de la Guadeloupe du 24 juillet 2008",
+          "article": "KALIARTI000027223192",
+          "num": "8.12",
+          "extension": "2014-02-01"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "motif": "tous",
+            "duree": 1,
+            "unite": "mois"
+          },
+          {
+            "motif": "tous",
+            "anciennete_min_annees": 2,
+            "duree": 2,
+            "unite": "mois"
+          }
+        ]
+      },
+      "notes": [
+        "Licenciement avec 15 ans d'ancienneté et plus de 55 ans : 3 mois (critère d'âge non modélisé).",
+        "Départ à la retraite : 1 mois avant 2 ans d'ancienneté, 2 mois ensuite (art. 8.12)."
+      ]
+    },
+    {
+      "id": "majorations",
+      "theme": "majorations",
+      "effet": {
+        "debut": "2014-02-01",
+        "condition": "Toutes entreprises : extension publiée au Journal officiel du 1er février 2014 ; adhérents : plus tôt."
+      },
+      "statut": "relu",
+      "verifie_le": "2027-01-02",
+      "source": [
+        {
+          "texte": "KALITEXT000027223039",
+          "titre_texte": "Convention collective des ETAM du bâtiment et des travaux publics de la Guadeloupe du 24 juillet 2008",
+          "article": "KALIARTI000027223143",
+          "num": "3.2.3",
+          "extension": "2014-02-01"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "dimanche",
+            "libelle": "Nuit (20 h - 6 h), dimanche ou jour férié exceptionnel, sans cumul avec les heures supplémentaires",
+            "taux": 100,
+            "unite": "pourcent"
+          }
+        ]
+      },
+      "notes": [
+        "Les heures supplémentaires de nuit sont en plus récupérées par un repos de même durée."
+      ]
+    },
+    {
+      "id": "dimanche",
+      "theme": "dimanche",
+      "effet": {
+        "debut": "2014-02-01",
+        "condition": "Toutes entreprises : extension publiée au Journal officiel du 1er février 2014 ; adhérents : plus tôt."
+      },
+      "statut": "relu",
+      "verifie_le": "2027-01-02",
+      "source": [
+        {
+          "texte": "KALITEXT000027223039",
+          "titre_texte": "Convention collective des ETAM du bâtiment et des travaux publics de la Guadeloupe du 24 juillet 2008",
+          "article": "KALIARTI000027223143",
+          "num": "3.2.3",
+          "extension": "2014-02-01"
+        },
+        {
+          "texte": "KALITEXT000027223039",
+          "titre_texte": "Convention collective des ETAM du bâtiment et des travaux publics de la Guadeloupe du 24 juillet 2008",
+          "article": "KALIARTI000027223151",
+          "num": "4.2.2",
+          "extension": "2014-02-01"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "majoration",
+            "libelle": "Heures exceptionnelles du dimanche",
+            "taux": 100,
+            "condition": "Pas de cumul avec les heures supplémentaires ; entre nuit, dimanche et férié, seul le taux le plus élevé est retenu"
+          },
+          {
+            "type": "repos",
+            "libelle": "Repos hebdomadaire",
+            "valeur": "48 heures consécutives, dont le dimanche"
+          }
+        ]
+      }
+    },
+    {
+      "id": "nuit",
+      "theme": "nuit",
+      "effet": {
+        "debut": "2014-02-01",
+        "condition": "Toutes entreprises : extension publiée au Journal officiel du 1er février 2014 ; adhérents : plus tôt."
+      },
+      "statut": "relu",
+      "verifie_le": "2027-01-02",
+      "source": [
+        {
+          "texte": "KALITEXT000027223039",
+          "titre_texte": "Convention collective des ETAM du bâtiment et des travaux publics de la Guadeloupe du 24 juillet 2008",
+          "article": "KALIARTI000027223160",
+          "num": "4.2.10",
+          "extension": "2014-02-01"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "plage",
+            "libelle": "Travailleur de nuit",
+            "valeur": "3 heures entre 21 h et 6 h au moins 2 fois par semaine, ou 270 heures par an"
+          },
+          {
+            "type": "contrepartie_repos",
+            "libelle": "Repos compensateur",
+            "valeur": "1 jour pour 270 à 349 heures de nuit dans l'année, 2 jours à partir de 350 heures"
+          },
+          {
+            "type": "contrepartie_financiere",
+            "libelle": "Compensation financière",
+            "valeur": "Fixée par l'entreprise après consultation du personnel"
+          }
+        ]
+      }
+    },
+    {
+      "id": "temps",
+      "theme": "temps_travail",
+      "effet": {
+        "debut": "2014-02-01",
+        "condition": "Toutes entreprises : extension publiée au Journal officiel du 1er février 2014 ; adhérents : plus tôt."
+      },
+      "statut": "relu",
+      "verifie_le": "2027-01-02",
+      "source": [
+        {
+          "texte": "KALITEXT000027223039",
+          "titre_texte": "Convention collective des ETAM du bâtiment et des travaux publics de la Guadeloupe du 24 juillet 2008",
+          "article": "KALIARTI000027223146",
+          "num": "4.1.2",
+          "extension": "2014-02-01"
+        },
+        {
+          "texte": "KALITEXT000027223039",
+          "titre_texte": "Convention collective des ETAM du bâtiment et des travaux publics de la Guadeloupe du 24 juillet 2008",
+          "article": "KALIARTI000027223151",
+          "num": "4.2.2",
+          "extension": "2014-02-01"
+        },
+        {
+          "texte": "KALITEXT000027223039",
+          "titre_texte": "Convention collective des ETAM du bâtiment et des travaux publics de la Guadeloupe du 24 juillet 2008",
+          "article": "KALIARTI000027223158",
+          "num": "4.2.9",
+          "extension": "2014-02-01"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "contingent_hs",
+            "libelle": "Contingent d'heures supplémentaires",
+            "heures": 180,
+            "valeur": "180 h par an, 215 h si l'horaire n'est pas annualisé"
+          },
+          {
+            "type": "duree_hebdo",
+            "libelle": "Semaine de travail",
+            "valeur": "2 jours de repos consécutifs, dont le dimanche"
+          },
+          {
+            "type": "forfait_jours",
+            "libelle": "Forfait jours",
+            "jours": 218,
+            "valeur": "218 jours et 15 jours de RTT, 235 jours au plus par accord ; ETAM autonomes à partir de la « position V » (rédaction du texte, qui ne correspond pas aux niveaux A à H)"
+          }
+        ]
+      }
+    },
+    {
+      "id": "primes",
+      "theme": "primes",
+      "effet": {
+        "debut": "2014-02-01",
+        "condition": "Toutes entreprises : extension publiée au Journal officiel du 1er février 2014 ; adhérents : plus tôt."
+      },
+      "statut": "relu",
+      "verifie_le": "2027-01-02",
+      "source": [
+        {
+          "texte": "KALITEXT000027223039",
+          "titre_texte": "Convention collective des ETAM du bâtiment et des travaux publics de la Guadeloupe du 24 juillet 2008",
+          "article": "KALIARTI000027223091",
+          "num": "5.1.2",
+          "extension": "2014-02-01"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "vacances",
+            "libelle": "Prime de vacances : 30 % de l'indemnité de congés des 24 jours ouvrables",
+            "taux": 30,
+            "assiette": "Indemnité de congés payés des 24 jours ouvrables légaux",
+            "periodicite": "annuelle",
+            "anciennete_min_mois": 6,
+            "versement": "Avec l'indemnité de congés",
+            "formules": [
+              {
+                "nom": "Prime de vacances",
+                "calcul": "icp * 30%",
+                "variables": [
+                  {
+                    "id": "icp",
+                    "libelle": "Indemnité de congés payés des 24 jours ouvrables",
+                    "unite": "€"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "notes": [
+        "6 mois de présence dans une ou plusieurs entreprises relevant d'une caisse de congés payés du BTP. Pas de cumul avec un versement ayant le même objet."
+      ]
+    },
+    {
+      "id": "conges",
+      "theme": "conges",
+      "effet": {
+        "debut": "2014-02-01",
+        "condition": "Toutes entreprises : extension publiée au Journal officiel du 1er février 2014 ; adhérents : plus tôt."
+      },
+      "statut": "relu",
+      "verifie_le": "2027-01-02",
+      "source": [
+        {
+          "texte": "KALITEXT000027223039",
+          "titre_texte": "Convention collective des ETAM du bâtiment et des travaux publics de la Guadeloupe du 24 juillet 2008",
+          "article": "KALIARTI000027223090",
+          "num": "5.1.1",
+          "extension": "2014-02-01"
+        },
+        {
+          "texte": "KALITEXT000027223039",
+          "titre_texte": "Convention collective des ETAM du bâtiment et des travaux publics de la Guadeloupe du 24 juillet 2008",
+          "article": "KALIARTI000027223092",
+          "num": "5.1.3",
+          "extension": "2014-02-01"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "anciennete",
+            "libelle": "Congés d'ancienneté",
+            "jours": 2,
+            "unite": "ouvrables",
+            "condition": "Plus de 5 ans dans l'entreprise, ou plus de 10 ans dans le BTP"
+          },
+          {
+            "type": "anciennete",
+            "libelle": "Congés d'ancienneté",
+            "jours": 3,
+            "unite": "ouvrables",
+            "condition": "Plus de 10 ans dans l'entreprise, ou plus de 20 ans dans le BTP"
+          },
+          {
+            "type": "fractionnement",
+            "libelle": "Congé principal fractionné à la demande de l'employeur",
+            "jours": 2,
+            "unite": "ouvrables",
+            "condition": "Et une indemnité de 8/100 des appointements mensuels ; pas de cumul avec les jours légaux de fractionnement"
+          }
+        ]
+      },
+      "notes": [
+        "Ancienneté appréciée à la fin de la période de référence (31 mars) ; jours pris hors congé principal sauf accord de l'entreprise."
+      ]
+    },
+    {
+      "id": "absences",
+      "theme": "absences",
+      "effet": {
+        "debut": "2014-02-01",
+        "condition": "Toutes entreprises : extension publiée au Journal officiel du 1er février 2014 ; adhérents : plus tôt."
+      },
+      "statut": "relu",
+      "verifie_le": "2027-01-02",
+      "source": [
+        {
+          "texte": "KALITEXT000027223039",
+          "titre_texte": "Convention collective des ETAM du bâtiment et des travaux publics de la Guadeloupe du 24 juillet 2008",
+          "article": "KALIARTI000027223095",
+          "num": "5.2",
+          "extension": "2014-02-01"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "evenement": "mariage_pacs",
+            "libelle": "Mariage",
+            "jours": 4,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "autre",
+            "libelle": "Pacs (inférieur au légal de 4 jours)",
+            "jours": 3,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "mariage_enfant",
+            "libelle": "Mariage d'un enfant",
+            "jours": 1,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_conjoint",
+            "libelle": "Décès du conjoint marié ou pacsé",
+            "jours": 3,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_enfant",
+            "libelle": "Décès d'un enfant",
+            "jours": 3,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_parent",
+            "libelle": "Décès du père, de la mère",
+            "jours": 3,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_beau_parent",
+            "libelle": "Décès d'un beau-parent",
+            "jours": 2,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_frere_soeur",
+            "libelle": "Décès d'un frère, d'une sœur",
+            "jours": 2,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_grand_parent",
+            "libelle": "Décès d'un grand-parent",
+            "jours": 2,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_petit_enfant",
+            "libelle": "Décès d'un petit-enfant",
+            "jours": 2,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_autre",
+            "libelle": "Décès d'un beau-frère, d'une belle-sœur",
+            "jours": 2,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "naissance",
+            "libelle": "Naissance",
+            "jours": 3,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "adoption",
+            "libelle": "Arrivée d'un enfant en vue d'adoption",
+            "jours": 3,
+            "unite": "ouvrables"
+          }
+        ]
+      },
+      "notes": [
+        "Quand la loi accorde plus (décès d'un enfant : 12 ou 14 jours ; parents, beaux-parents, frères et sœurs : 3 jours ; Pacs : 4 jours ; annonce du handicap d'un enfant), le minimum légal s'applique.",
+        "Absences non déduites des congés et sans perte de salaire."
+      ]
+    },
+    {
+      "id": "feries",
+      "theme": "feries",
+      "effet": {
+        "debut": "2014-02-01",
+        "condition": "Toutes entreprises : extension publiée au Journal officiel du 1er février 2014 ; adhérents : plus tôt."
+      },
+      "statut": "relu",
+      "verifie_le": "2027-01-02",
+      "source": [
+        {
+          "texte": "KALITEXT000027223039",
+          "titre_texte": "Convention collective des ETAM du bâtiment et des travaux publics de la Guadeloupe du 24 juillet 2008",
+          "article": "KALIARTI000027223097",
+          "num": "5.3",
+          "extension": "2014-02-01"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "maintien_salaire",
+            "libelle": "Jours fériés légaux",
+            "valeur": "Indemnisés dans les conditions légales ; leur chômage ne peut pas être récupéré"
+          }
+        ]
+      }
+    },
+    {
+      "id": "maladie",
+      "theme": "maladie",
+      "effet": {
+        "debut": "2014-02-01",
+        "condition": "Article exclu de l'extension : adhérents seulement. Date d'effet exacte non relevée."
+      },
+      "champ": {
+        "adherents": [
+          "Organisations patronales signataires"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2027-01-02",
+      "source": [
+        {
+          "texte": "KALITEXT000027223039",
+          "titre_texte": "Convention collective des ETAM du bâtiment et des travaux publics de la Guadeloupe du 24 juillet 2008",
+          "article": "KALIARTI000027223103",
+          "num": "6.5"
+        },
+        {
+          "texte": "KALITEXT000027223039",
+          "titre_texte": "Convention collective des ETAM du bâtiment et des travaux publics de la Guadeloupe du 24 juillet 2008",
+          "article": "KALIARTI000027223102",
+          "num": "6.4"
+        }
+      ],
+      "parametres": {
+        "origine": "non_professionnelle",
+        "carence_jours": 0,
+        "anciennete_min_mois": 12,
+        "deduction_ij": "brutes",
+        "paliers": [
+          {
+            "anciennete_min_annees": 1,
+            "periodes": [
+              {
+                "jours": 90,
+                "taux": 100
+              }
+            ]
+          }
+        ],
+        "assiette": "non_precise",
+        "plafond_net": true,
+        "salaire_reference": "appointements mensuels (maintien intégral pendant 90 jours)",
+        "decompte": "année civile (90 jours à plein tarif)",
+        "citations": [
+          {
+            "sujet": "reference",
+            "extrait": "Pendant les 90 premiers jours à compter du jour de l'arrêt de travail, l'employeur maintiendra à l'ETAM ses appointements mensuels, dans les conditions de l'article 6.4",
+            "num": "6.5",
+            "article": "KALIARTI000027223103"
+          },
+          {
+            "sujet": "plafond",
+            "extrait": "ne pourra avoir pour effet d'excéder la rémunération qui aurait été perçue par l'ETAM s'il avait travaillé",
+            "num": "6.4",
+            "article": "KALIARTI000027223102"
+          }
+        ]
+      },
+      "notes": [
+        "Un an de présence dans l'entreprise, ou 5 ans de services dans le BTP.",
+        "Articles 6.2 et 6.5 exclus de l'extension (clause désignant l'organisme de prévoyance) : ce maintien ne s'impose qu'aux entreprises adhérentes des organisations signataires. Pour les autres, maintien légal (C. trav., art. L. 1226-1)."
+      ]
+    },
+    {
+      "id": "maladie.pro",
+      "theme": "maladie",
+      "effet": {
+        "debut": "2014-02-01",
+        "condition": "Article exclu de l'extension : adhérents seulement. Date d'effet exacte non relevée."
+      },
+      "champ": {
+        "adherents": [
+          "Organisations patronales signataires"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2027-01-02",
+      "source": [
+        {
+          "texte": "KALITEXT000027223039",
+          "titre_texte": "Convention collective des ETAM du bâtiment et des travaux publics de la Guadeloupe du 24 juillet 2008",
+          "article": "KALIARTI000027223103",
+          "num": "6.5"
+        },
+        {
+          "texte": "KALITEXT000027223039",
+          "titre_texte": "Convention collective des ETAM du bâtiment et des travaux publics de la Guadeloupe du 24 juillet 2008",
+          "article": "KALIARTI000027223102",
+          "num": "6.4"
+        }
+      ],
+      "parametres": {
+        "origine": "professionnelle",
+        "carence_jours": 0,
+        "anciennete_min_mois": 0,
+        "deduction_ij": "brutes",
+        "paliers": [
+          {
+            "anciennete_min_annees": 0,
+            "periodes": [
+              {
+                "jours": 90,
+                "taux": 100
+              }
+            ]
+          }
+        ],
+        "assiette": "non_precise",
+        "plafond_net": true,
+        "salaire_reference": "appointements mensuels (maintien intégral pendant 90 jours)",
+        "decompte": "année civile (90 jours à plein tarif)",
+        "citations": [
+          {
+            "sujet": "reference",
+            "extrait": "Pendant les 90 premiers jours à compter du jour de l'arrêt de travail, l'employeur maintiendra à l'ETAM ses appointements mensuels, dans les conditions de l'article 6.4",
+            "num": "6.5",
+            "article": "KALIARTI000027223103"
+          },
+          {
+            "sujet": "plafond",
+            "extrait": "ne pourra avoir pour effet d'excéder la rémunération qui aurait été perçue par l'ETAM s'il avait travaillé",
+            "num": "6.4",
+            "article": "KALIARTI000027223102"
+          }
+        ]
+      },
+      "notes": [
+        "Articles 6.2 et 6.5 exclus de l'extension (clause désignant l'organisme de prévoyance) : ce maintien ne s'impose qu'aux entreprises adhérentes des organisations signataires. Pour les autres, maintien légal (C. trav., art. L. 1226-1)."
+      ]
+    },
+    {
+      "id": "maladie.maternite",
+      "theme": "maladie",
+      "effet": {
+        "debut": "2014-02-01",
+        "condition": "Toutes entreprises : extension publiée au Journal officiel du 1er février 2014 ; adhérents : plus tôt."
+      },
+      "statut": "relu",
+      "verifie_le": "2027-01-02",
+      "source": [
+        {
+          "texte": "KALITEXT000027223039",
+          "titre_texte": "Convention collective des ETAM du bâtiment et des travaux publics de la Guadeloupe du 24 juillet 2008",
+          "article": "KALIARTI000027223105",
+          "num": "6.7",
+          "extension": "2014-02-01"
+        },
+        {
+          "texte": "KALITEXT000027223039",
+          "titre_texte": "Convention collective des ETAM du bâtiment et des travaux publics de la Guadeloupe du 24 juillet 2008",
+          "article": "KALIARTI000027223102",
+          "num": "6.4",
+          "extension": "2014-02-01"
+        }
+      ],
+      "parametres": {
+        "cas": "maternite",
+        "carence_jours": 0,
+        "anciennete_min_mois": 12,
+        "deduction_ij": "brutes",
+        "paliers": [
+          {
+            "anciennete_min_annees": 1,
+            "periodes": [
+              {
+                "jours": 112,
+                "taux": 100
+              }
+            ]
+          }
+        ],
+        "assiette": "non_precise",
+        "plafond_net": true,
+        "salaire_reference": "appointements mensuels"
+      },
+      "notes": [
+        "Un an de présence dans l'entreprise ; 16 semaines au plus, avant ou après l'accouchement."
+      ]
+    },
+    {
+      "id": "anciennete-absences",
+      "theme": "anciennete_absences",
+      "effet": {
+        "debut": "2014-02-01",
+        "condition": "Toutes entreprises : extension publiée au Journal officiel du 1er février 2014 ; adhérents : plus tôt."
+      },
+      "statut": "relu",
+      "verifie_le": "2027-01-02",
+      "source": [
+        {
+          "texte": "KALITEXT000027223039",
+          "titre_texte": "Convention collective des ETAM du bâtiment et des travaux publics de la Guadeloupe du 24 juillet 2008",
+          "article": "KALIARTI000027223193",
+          "num": "8.13",
+          "extension": "2014-02-01"
+        }
+      ],
+      "parametres": {
+        "pour": [
+          "indemnite_licenciement"
+        ],
+        "lignes": [
+          {
+            "absence": "maladie",
+            "prise_en_compte": "totale",
+            "article": "art. 8.13"
+          },
+          {
+            "absence": "accident_trajet",
+            "prise_en_compte": "totale",
+            "article": "art. 8.13"
+          }
+        ]
+      },
+      "notes": [
+        "Maladies, accidents, maternités, congés payés et congés exceptionnels de courte durée comptés. Fractions d'année arrondies au douzième le plus proche. Les autres absences suivent le Code du travail."
+      ]
+    },
+    {
+      "id": "indemnites",
+      "theme": "indemnites",
+      "effet": {
+        "debut": "2014-02-01",
+        "condition": "Toutes entreprises : extension publiée au Journal officiel du 1er février 2014 ; adhérents : plus tôt."
+      },
+      "statut": "relu",
+      "verifie_le": "2027-01-02",
+      "source": [
+        {
+          "texte": "KALITEXT000027223039",
+          "titre_texte": "Convention collective des ETAM du bâtiment et des travaux publics de la Guadeloupe du 24 juillet 2008",
+          "article": "KALIARTI000027223181",
+          "num": "8.4",
+          "extension": "2014-02-01"
+        },
+        {
+          "texte": "KALITEXT000027223039",
+          "titre_texte": "Convention collective des ETAM du bâtiment et des travaux publics de la Guadeloupe du 24 juillet 2008",
+          "article": "KALIARTI000027223182",
+          "num": "8.5",
+          "extension": "2014-02-01"
+        },
+        {
+          "texte": "KALITEXT000027223039",
+          "titre_texte": "Convention collective des ETAM du bâtiment et des travaux publics de la Guadeloupe du 24 juillet 2008",
+          "article": "KALIARTI000027223186",
+          "num": "8.7",
+          "extension": "2014-02-01"
+        },
+        {
+          "texte": "KALITEXT000027223039",
+          "titre_texte": "Convention collective des ETAM du bâtiment et des travaux publics de la Guadeloupe du 24 juillet 2008",
+          "article": "KALIARTI000027223189",
+          "num": "8.10",
+          "extension": "2014-02-01"
+        },
+        {
+          "texte": "KALITEXT000027223039",
+          "titre_texte": "Convention collective des ETAM du bâtiment et des travaux publics de la Guadeloupe du 24 juillet 2008",
+          "article": "KALIARTI000027223193",
+          "num": "8.13",
+          "extension": "2014-02-01"
+        }
+      ],
+      "parametres": {
+        "salaire_reference": "max_12_3",
+        "lignes": [
+          {
+            "motifs": [
+              "licenciement",
+              "inaptitude_non_pro",
+              "rupture_conventionnelle"
+            ],
+            "formule": "Licenciement (art. 8.5) : 2,5/10 de mois par année jusqu'à 15 ans, 3,5/10 au-delà, 10 mois au plus",
+            "anciennete_min_mois": 24,
+            "comparaison_legal": "moins_favorable",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0,
+                "legal": 0.25
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0.5,
+                "legal": 0.5,
+                "mois_58": 0.55
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 1.25,
+                "legal": 1.25,
+                "mois_58": 1.375
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 2.0,
+                "legal": 2.0,
+                "mois_58": 2.2
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 2.5,
+                "legal": 2.5,
+                "mois_58": 2.75
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 3.75,
+                "legal": 4.1667,
+                "mois_58": 4.125
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 5.5,
+                "legal": 5.8333,
+                "mois_58": 6.05
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 7.25,
+                "legal": 7.5,
+                "mois_58": 7.975
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 9.0,
+                "legal": 9.1667,
+                "mois_58": 9.9
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 10,
+                "legal": 12.5,
+                "mois_58": 11.0
+              }
+            ],
+            "courbes": [
+              {
+                "age_min": 18,
+                "segments": "0:0 24:0.5:0.02083333 181:3.77916667:0.02916667 395:10"
+              },
+              {
+                "age_min": 56,
+                "segments": "0:0 24:0.55:0.02291667 181:4.15708333:0.03208333 395:11"
+              }
+            ]
+          },
+          {
+            "motifs": [
+              "inaptitude_pro"
+            ],
+            "formule": "Licenciement (art. 8.5) : 2,5/10 de mois par année jusqu'à 15 ans, 3,5/10 au-delà, 10 mois au plus",
+            "anciennete_min_mois": 24,
+            "comparaison_legal": "moins_favorable",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0.5,
+                "legal": 1.0,
+                "mois_58": 0.55
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 1.25,
+                "legal": 2.5,
+                "mois_58": 1.375
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 2.0,
+                "legal": 4.0,
+                "mois_58": 2.2
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 2.5,
+                "legal": 5.0,
+                "mois_58": 2.75
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 3.75,
+                "legal": 8.3333,
+                "mois_58": 4.125
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 5.5,
+                "legal": 11.6667,
+                "mois_58": 6.05
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 7.25,
+                "legal": 15.0,
+                "mois_58": 7.975
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 9.0,
+                "legal": 18.3333,
+                "mois_58": 9.9
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 10,
+                "legal": 25.0,
+                "mois_58": 11.0
+              }
+            ],
+            "courbes": [
+              {
+                "age_min": 18,
+                "segments": "0:0 24:0.5:0.02083333 181:3.77916667:0.02916667 395:10"
+              },
+              {
+                "age_min": 56,
+                "segments": "0:0 24:0.55:0.02291667 181:4.15708333:0.03208333 395:11"
+              }
+            ]
+          },
+          {
+            "motifs": [
+              "mise_retraite"
+            ],
+            "formule": "Mise à la retraite (art. 8.7) : 1,5/10 de mois par année jusqu'à 10 ans, 2,5/10 au-delà, 8 mois au plus",
+            "anciennete_min_mois": 24,
+            "comparaison_legal": "moins_favorable",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0,
+                "legal": 0.25
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0.3,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 0.75,
+                "legal": 1.25
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 1.2,
+                "legal": 2.0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 1.5,
+                "legal": 2.5
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 2.75,
+                "legal": 4.1667
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 4.0,
+                "legal": 5.8333
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 5.25,
+                "legal": 7.5
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 6.5,
+                "legal": 9.1667
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 8,
+                "legal": 12.5
+              }
+            ],
+            "courbes": [
+              {
+                "segments": "0:0 24:0.3:0.0125 121:1.52083333:0.02083333 433:8"
+              }
+            ]
+          },
+          {
+            "motifs": [
+              "depart_retraite"
+            ],
+            "formule": "Départ à la retraite (art. 8.10) : 1/10 de mois par année jusqu'à 10 ans, 1,5/10 au-delà, 5 mois au plus",
+            "anciennete_min_mois": 24,
+            "comparaison_legal": "plus_favorable",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0.2,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 0.5,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 0.8,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 1.0,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 1.75,
+                "legal": 1
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 2.5,
+                "legal": 1.5
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 3.25,
+                "legal": 1.5
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 4.0,
+                "legal": 2
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 5,
+                "legal": 2
+              }
+            ],
+            "courbes": [
+              {
+                "segments": "0:0 24:0.2:0.00833333 121:1.0125:0.0125 441:5"
+              }
+            ]
+          }
+        ],
+        "majoration_age": true,
+        "notes": [
+          "Plus de 55 ans à la fin du préavis : indemnité de licenciement majorée de 10 %, en plus du plafond.",
+          "Convention : dernier mois de salaire, plus 1/12 de la part variable des 12 derniers mois ; la référence légale est retenue ici.",
+          "Arrêté d'extension : l'indemnité légale est due dès 8 mois d'ancienneté, même si la convention en demande davantage.",
+          "Inaptitude d'origine professionnelle : la loi double l'indemnité légale (L. 1226-14) ; l'indemnité de la convention est donnée sans doublement."
+        ]
+      },
+      "notes": [
+        "Montants en mois de salaire de référence, pour un salarié de 45 ans (et 58 ans si l'âge change le montant). Le minimum légal s'applique dès qu'il est plus favorable."
+      ]
+    }
+  ],
+  "sans_disposition": {
+    "anciennete": "Pas de prime d'ancienneté dans la convention des ETAM.",
+    "avantages": "Pas d'avantage en nature conventionnel relevé."
+  },
+  "notes": [
+    "S'applique en Guadeloupe ; le champ du texte vise aussi Saint-Martin et Saint-Barthélemy.",
+    "Prévoyance et retraite : régime propre aux Antilles et à la Guyane (CRP-BTP), et non celui de PRO BTP en métropole ; taux non relevés.",
+    "Petits déplacements et primes de chantier : fixés pour les ouvriers, voir la convention 2328."
+  ]
+}

@@ -113,7 +113,9 @@ def valider(chemin, validateur, kali):
             for c in smic.comparer(r, auj):
                 alertes.append(f"{r['id']} : sous le SMIC ({c['smic_horaire']} €/h, soit {c['smic_equivalent']} en {r['parametres']['unite']}) : "
                                + ", ".join(n["niveau"] for n in c["niveaux"]))
-    if kali and "piste" in doc["kali"] and "kali_data" not in doc["kali"]:
+    if kali and "cont" not in doc["kali"]:
+        alertes.append("CCN absente de KALI (accords lus au Bulletin officiel) : contrôle des articles non fait")
+    elif kali and "piste" in doc["kali"] and "kali_data" not in doc["kali"]:
         alertes.append("CCN absente de kali-data (sources lues via PISTE) : contrôle des articles non fait")
     elif kali:
         arts = charger_kali(kali, doc["kali"]["cont"])

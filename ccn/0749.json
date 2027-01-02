@@ -1,0 +1,294 @@
+{
+  "idcc": "0749",
+  "titre": "Convention collective des ouvriers du bâtiment et des travaux publics de la Martinique du 28 décembre 1973",
+  "titre_court": "BTP ouvriers Martinique",
+  "mots_cles": [
+    "Martinique",
+    "Antilles",
+    "outre-mer",
+    "ouvriers du bâtiment",
+    "travaux publics",
+    "BTP",
+    "maçon",
+    "chef d'équipe"
+  ],
+  "kali": {
+    "bocc": "2027-01-02"
+  },
+  "classifications": [
+    {
+      "id": "ouvriers",
+      "libelle": "Emplois des ouvriers (sigles de l'accord de salaires)",
+      "niveaux": [
+        {
+          "id": "OM",
+          "libelle": "OM",
+          "categorie": "ouvrier",
+          "position": "OM",
+          "alias_dsn": [
+            "\\bOM\\b"
+          ]
+        },
+        {
+          "id": "OS2",
+          "libelle": "OS2",
+          "categorie": "ouvrier",
+          "position": "OS2",
+          "alias_dsn": [
+            "\\bOS2\\b"
+          ]
+        },
+        {
+          "id": "OS3",
+          "libelle": "OS3",
+          "categorie": "ouvrier",
+          "position": "OS3",
+          "alias_dsn": [
+            "\\bOS3\\b"
+          ]
+        },
+        {
+          "id": "OQ1",
+          "libelle": "OQ1",
+          "categorie": "ouvrier",
+          "position": "OQ1",
+          "alias_dsn": [
+            "\\bOQ1\\b"
+          ]
+        },
+        {
+          "id": "OQ2",
+          "libelle": "OQ2",
+          "categorie": "ouvrier",
+          "position": "OQ2",
+          "alias_dsn": [
+            "\\bOQ2\\b"
+          ]
+        },
+        {
+          "id": "OQ3",
+          "libelle": "OQ3",
+          "categorie": "ouvrier",
+          "position": "OQ3",
+          "alias_dsn": [
+            "\\bOQ3\\b"
+          ]
+        },
+        {
+          "id": "OHQ",
+          "libelle": "OHQ",
+          "categorie": "ouvrier",
+          "position": "OHQ",
+          "alias_dsn": [
+            "\\bOHQ\\b"
+          ]
+        },
+        {
+          "id": "MOP",
+          "libelle": "MOP",
+          "categorie": "ouvrier",
+          "position": "MOP",
+          "alias_dsn": [
+            "\\bMOP\\b"
+          ]
+        },
+        {
+          "id": "CE1",
+          "libelle": "Chef d'équipe 1",
+          "categorie": "ouvrier",
+          "position": "CE1",
+          "alias_dsn": [
+            "\\bCE1\\b"
+          ]
+        },
+        {
+          "id": "CE2",
+          "libelle": "Chef d'équipe 2",
+          "categorie": "ouvrier",
+          "position": "CE2",
+          "alias_dsn": [
+            "\\bCE2\\b"
+          ]
+        }
+      ],
+      "source": {
+        "texte": "KALITEXT000052437500",
+        "titre_texte": "Protocole d'accord du 28 août 2025 relatif aux salaires au 1er septembre 2025",
+        "article": "KALIARTI000052437505",
+        "num": "2",
+        "extension": "2025-11-13"
+      }
+    }
+  ],
+  "regles": [
+    {
+      "id": "minima.2024-08",
+      "theme": "minima",
+      "effet": {
+        "debut": "2024-08-01",
+        "fin": "2025-08-31",
+        "condition": "Toutes entreprises : extension publiée au Journal officiel du 5 décembre 2024 ; adhérents : dès le 1er août 2024."
+      },
+      "statut": "relu",
+      "verifie_le": "2027-01-02",
+      "source": [
+        {
+          "texte": "KALITEXT000050506534",
+          "titre_texte": "Protocole d'accord du 29 août 2024 relatif aux salaires",
+          "article": "KALIARTI000050506539",
+          "num": "2",
+          "extension": "2024-12-05"
+        }
+      ],
+      "parametres": {
+        "unite": "horaire",
+        "base_horaire_mensuelle": 151.67,
+        "valeurs": [
+          {
+            "niveau": "OM",
+            "montant": 12.19
+          },
+          {
+            "niveau": "OS2",
+            "montant": 12.22
+          },
+          {
+            "niveau": "OS3",
+            "montant": 12.26
+          },
+          {
+            "niveau": "OQ1",
+            "montant": 12.69
+          },
+          {
+            "niveau": "OQ2",
+            "montant": 13.54
+          },
+          {
+            "niveau": "OQ3",
+            "montant": 14.72
+          },
+          {
+            "niveau": "OHQ",
+            "montant": 15.91
+          },
+          {
+            "niveau": "MOP",
+            "montant": 16.29
+          },
+          {
+            "niveau": "CE1",
+            "montant": 16.71
+          },
+          {
+            "niveau": "CE2",
+            "montant": 17.87
+          }
+        ]
+      }
+    },
+    {
+      "id": "minima.2025-09",
+      "theme": "minima",
+      "effet": {
+        "debut": "2025-09-01",
+        "condition": "Toutes entreprises : extension publiée au Journal officiel du 13 novembre 2025 ; adhérents : dès le 1er septembre 2025."
+      },
+      "statut": "relu",
+      "verifie_le": "2027-01-02",
+      "source": [
+        {
+          "texte": "KALITEXT000052437500",
+          "titre_texte": "Protocole d'accord du 28 août 2025 relatif aux salaires au 1er septembre 2025",
+          "article": "KALIARTI000052437505",
+          "num": "2",
+          "extension": "2025-11-13"
+        }
+      ],
+      "parametres": {
+        "unite": "horaire",
+        "base_horaire_mensuelle": 151.67,
+        "valeurs": [
+          {
+            "niveau": "OM",
+            "montant": 12.31
+          },
+          {
+            "niveau": "OS2",
+            "montant": 12.34
+          },
+          {
+            "niveau": "OS3",
+            "montant": 12.38
+          },
+          {
+            "niveau": "OQ1",
+            "montant": 12.82
+          },
+          {
+            "niveau": "OQ2",
+            "montant": 13.67
+          },
+          {
+            "niveau": "OQ3",
+            "montant": 14.87
+          },
+          {
+            "niveau": "OHQ",
+            "montant": 16.07
+          },
+          {
+            "niveau": "MOP",
+            "montant": 16.45
+          },
+          {
+            "niveau": "CE1",
+            "montant": 16.88
+          },
+          {
+            "niveau": "CE2",
+            "montant": 18.05
+          }
+        ]
+      }
+    },
+    {
+      "id": "primes",
+      "theme": "primes",
+      "effet": {
+        "debut": "2024-08-01",
+        "condition": "Toutes entreprises : extension publiée au Journal officiel du 5 décembre 2024 ; adhérents : dès le 1er août 2024."
+      },
+      "statut": "relu",
+      "verifie_le": "2027-01-02",
+      "source": [
+        {
+          "texte": "KALITEXT000050506534",
+          "titre_texte": "Protocole d'accord du 29 août 2024 relatif aux salaires",
+          "article": "KALIARTI000050506540",
+          "num": "3",
+          "extension": "2024-12-05"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "autre",
+            "libelle": "Prime de transport",
+            "montant": 75.0,
+            "periodicite": "mensuelle"
+          }
+        ]
+      },
+      "notes": [
+        "Le protocole ne précise pas de condition d'attribution."
+      ]
+    }
+  ],
+  "releve_partiel": "le texte de base n'est pas publié sur Légifrance. Consultez la convention papier, puis le Code du travail.",
+  "notes": [
+    " Texte de base non publié sur Légifrance (ni dans KALI, ni au Bulletin officiel en ligne) : seuls les minima, primes et petits déplacements des accords publiés sont donnés. Les autres sujets (préavis, maladie, congés, rupture…) sont à lire dans la convention papier. Une règle absente ici n'a pas été relevée : elle n'est pas forcément absente de la convention.",
+    "Intitulés des emplois donnés par leurs sigles, comme dans l'accord de salaires (le texte de classification n'est pas en ligne).",
+    "Prévoyance et retraite : régime propre aux Antilles et à la Guyane (CRP-BTP), et non celui de PRO BTP en métropole ; taux non relevés."
+  ]
+}

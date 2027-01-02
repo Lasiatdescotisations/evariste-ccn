@@ -1201,6 +1201,45 @@
         "Barème repris de l'outil de calcul d'indemnités V4.10, puis relu article par article. Montants en mois de salaire de référence, pour un salarié de 45 ans (et 58 ans si l'âge change le montant)."
       ],
       "verifie_le": "2026-12-24"
+    },
+    {
+      "id": "taux.formation.2022",
+      "theme": "taux",
+      "effet": {
+        "debut": "2022-01-01",
+        "fin": null,
+        "condition": "Article L. 6331-38 du Code du travail, en vigueur depuis le 1er janvier 2022"
+      },
+      "statut": "relu",
+      "source": [
+        {
+          "num": "L6331-38 du Code du travail",
+          "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000044981911"
+        },
+        {
+          "num": "L6331-41 du Code du travail",
+          "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000042914264"
+        }
+      ],
+      "parametres": {
+        "type": "formation",
+        "organisme": "CCCA-BTP",
+        "lignes": [
+          {
+            "libelle": "Cotisation apprentissage BTP (CCCA-BTP)",
+            "assiette": "Assiette de la contribution à la formation professionnelle",
+            "taux": 0.22,
+            "taux_employeur": 0.22,
+            "unite": "pourcent",
+            "condition": "Même taux pour toutes les tailles d'entreprise"
+          }
+        ]
+      },
+      "notes": [
+        "Taux fixé par la loi à défaut d'accord de branche : 0,22 % pour les travaux publics, 0,30 % pour le bâtiment.",
+        "À partir de 11 salariés, la loi prévoit qu'elle est prélevée sur la contribution à la formation professionnelle déjà versée (art. L. 6331-41)."
+      ],
+      "verifie_le": "2027-01-02"
     }
   ],
   "sans_disposition": {
@@ -1210,6 +1249,7 @@
   },
   "notes": [
     "Classification : avenant n° 1 du 5 septembre 2017 (KALITEXT000036504478).",
-    "Cotisations : déduction forfaitaire spécifique pour les cadres travaillant sur les chantiers, 7 % en 2026, 6 % en 2027, supprimée en 2032, voir le Code du travail, rubrique Assiettes forfaitaires."
+    "Cotisations : déduction forfaitaire spécifique pour les cadres travaillant sur les chantiers, 7 % en 2026, 6 % en 2027, supprimée en 2032, voir le Code du travail, rubrique Assiettes forfaitaires.",
+    "Outre-mer : le BTP a ses propres conventions, voir 3204 (Guyane) et 0771 (La Réunion). Aucune convention du BTP propre à Mayotte n'a été trouvée."
   ]
 }

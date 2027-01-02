@@ -1,0 +1,1317 @@
+{
+  "idcc": "3107",
+  "titre": "Convention collective des employés, techniciens et agents de maîtrise du bâtiment, travaux publics et activités annexes de la Martinique du 31 mai 2012",
+  "titre_court": "BTP ETAM Martinique",
+  "mots_cles": [
+    "Martinique",
+    "Antilles",
+    "outre-mer",
+    "ETAM du bâtiment",
+    "travaux publics",
+    "BTP",
+    "employés techniciens agents de maîtrise"
+  ],
+  "kali": {
+    "cont": "KALICONT000027343053",
+    "piste": "2027-01-02"
+  },
+  "classifications": [
+    {
+      "id": "etam",
+      "libelle": "Classification des ETAM du bâtiment et des travaux publics (niveaux A à H)",
+      "niveaux": [
+        {
+          "id": "A",
+          "libelle": "Niveau A",
+          "categorie": "employe",
+          "position": "A",
+          "alias_dsn": [
+            "\\bniv\\w*\\.?\\s*A\\b",
+            "^\\s*A\\s*$"
+          ]
+        },
+        {
+          "id": "B",
+          "libelle": "Niveau B",
+          "categorie": "employe",
+          "position": "B",
+          "alias_dsn": [
+            "\\bniv\\w*\\.?\\s*B\\b",
+            "^\\s*B\\s*$"
+          ]
+        },
+        {
+          "id": "C",
+          "libelle": "Niveau C",
+          "categorie": "employe",
+          "position": "C",
+          "alias_dsn": [
+            "\\bniv\\w*\\.?\\s*C\\b",
+            "^\\s*C\\s*$"
+          ]
+        },
+        {
+          "id": "D",
+          "libelle": "Niveau D",
+          "categorie": "employe",
+          "position": "D",
+          "alias_dsn": [
+            "\\bniv\\w*\\.?\\s*D\\b",
+            "^\\s*D\\s*$"
+          ]
+        },
+        {
+          "id": "E",
+          "libelle": "Niveau E (techniciens et agents de maîtrise)",
+          "categorie": "etam",
+          "position": "E",
+          "alias_dsn": [
+            "\\bniv\\w*\\.?\\s*E\\b",
+            "^\\s*E\\s*$"
+          ]
+        },
+        {
+          "id": "F",
+          "libelle": "Niveau F (techniciens et agents de maîtrise)",
+          "categorie": "etam",
+          "position": "F",
+          "alias_dsn": [
+            "\\bniv\\w*\\.?\\s*F\\b",
+            "^\\s*F\\s*$"
+          ]
+        },
+        {
+          "id": "G",
+          "libelle": "Niveau G (techniciens et agents de maîtrise)",
+          "categorie": "etam",
+          "position": "G",
+          "alias_dsn": [
+            "\\bniv\\w*\\.?\\s*G\\b",
+            "^\\s*G\\s*$"
+          ]
+        },
+        {
+          "id": "H",
+          "libelle": "Niveau H (techniciens et agents de maîtrise)",
+          "categorie": "etam",
+          "position": "H",
+          "alias_dsn": [
+            "\\bniv\\w*\\.?\\s*H\\b",
+            "^\\s*H\\s*$"
+          ]
+        }
+      ],
+      "source": {
+        "texte": "KALITEXT000052437500",
+        "titre_texte": "Protocole d'accord du 28 août 2025 relatif aux salaires au 1er septembre 2025",
+        "article": "KALIARTI000052437505",
+        "num": "2",
+        "extension": "2025-11-13"
+      }
+    }
+  ],
+  "regles": [
+    {
+      "id": "minima.2024-08",
+      "theme": "minima",
+      "effet": {
+        "debut": "2024-08-01",
+        "fin": "2025-08-31",
+        "condition": "Toutes entreprises : extension publiée au Journal officiel du 5 décembre 2024 ; adhérents : dès le 1er août 2024."
+      },
+      "statut": "relu",
+      "verifie_le": "2027-01-02",
+      "source": [
+        {
+          "texte": "KALITEXT000050506534",
+          "titre_texte": "Protocole d'accord du 29 août 2024 relatif aux salaires",
+          "article": "KALIARTI000050506539",
+          "num": "2",
+          "extension": "2024-12-05"
+        }
+      ],
+      "parametres": {
+        "unite": "mensuel",
+        "base_horaire_mensuelle": 151.67,
+        "valeurs": [
+          {
+            "niveau": "A",
+            "montant": 1849.94
+          },
+          {
+            "niveau": "B",
+            "montant": 1854.41
+          },
+          {
+            "niveau": "C",
+            "montant": 1875.52
+          },
+          {
+            "niveau": "D",
+            "montant": 2030.8
+          },
+          {
+            "niveau": "E",
+            "montant": 2245.83
+          },
+          {
+            "niveau": "F",
+            "montant": 2556.43
+          },
+          {
+            "niveau": "G",
+            "montant": 2837.17
+          },
+          {
+            "niveau": "H",
+            "montant": 3129.83
+          }
+        ]
+      }
+    },
+    {
+      "id": "minima.2025-09",
+      "theme": "minima",
+      "effet": {
+        "debut": "2025-09-01",
+        "condition": "Toutes entreprises : extension publiée au Journal officiel du 13 novembre 2025 ; adhérents : dès le 1er septembre 2025."
+      },
+      "statut": "relu",
+      "verifie_le": "2027-01-02",
+      "source": [
+        {
+          "texte": "KALITEXT000052437500",
+          "titre_texte": "Protocole d'accord du 28 août 2025 relatif aux salaires au 1er septembre 2025",
+          "article": "KALIARTI000052437505",
+          "num": "2",
+          "extension": "2025-11-13"
+        }
+      ],
+      "parametres": {
+        "unite": "mensuel",
+        "base_horaire_mensuelle": 151.67,
+        "valeurs": [
+          {
+            "niveau": "A",
+            "montant": 1868.44
+          },
+          {
+            "niveau": "B",
+            "montant": 1872.95
+          },
+          {
+            "niveau": "C",
+            "montant": 1894.27
+          },
+          {
+            "niveau": "D",
+            "montant": 2051.11
+          },
+          {
+            "niveau": "E",
+            "montant": 2268.29
+          },
+          {
+            "niveau": "F",
+            "montant": 2581.99
+          },
+          {
+            "niveau": "G",
+            "montant": 2865.54
+          },
+          {
+            "niveau": "H",
+            "montant": 3161.13
+          }
+        ]
+      }
+    },
+    {
+      "id": "essai",
+      "theme": "periode_essai",
+      "effet": {
+        "debut": "2013-06-19",
+        "condition": "Toutes entreprises : extension publiée au Journal officiel du 19 juin 2013 ; adhérents : plus tôt."
+      },
+      "statut": "relu",
+      "verifie_le": "2027-01-02",
+      "source": [
+        {
+          "texte": "KALITEXT000027206504",
+          "titre_texte": "Convention collective des ETAM du bâtiment, des travaux publics et activités annexes de la Martinique du 31 mai 2012",
+          "article": "KALIARTI000027206538",
+          "num": "2.3",
+          "extension": "2013-06-19"
+        }
+      ],
+      "parametres": {
+        "conclu_le": "2012-05-31",
+        "lignes": [
+          {
+            "categories": [
+              "employe"
+            ],
+            "duree": 2,
+            "unite": "mois",
+            "renouvellement": 2
+          },
+          {
+            "categories": [
+              "etam"
+            ],
+            "duree": 3,
+            "unite": "mois",
+            "renouvellement": 3
+          }
+        ]
+      },
+      "notes": [
+        "Renouvelable une fois, délai de prévenance de 8 jours calendaires.",
+        "Rupture par l'employeur : 24 h avant 8 jours de présence, 48 h jusqu'à 1 mois, 2 semaines après 1 mois, 1 mois après 3 mois. Par le salarié : 24 h avant 8 jours, 48 h ensuite.",
+        "L'essai correspond à du travail effectif : une absence ou une fermeture le prolonge d'autant.",
+        "Niveaux A à D : employés ; niveau E et au-delà : techniciens et agents de maîtrise."
+      ]
+    },
+    {
+      "id": "preavis",
+      "theme": "preavis",
+      "effet": {
+        "debut": "2013-06-19",
+        "condition": "Toutes entreprises : extension publiée au Journal officiel du 19 juin 2013 ; adhérents : plus tôt."
+      },
+      "statut": "relu",
+      "verifie_le": "2027-01-02",
+      "source": [
+        {
+          "texte": "KALITEXT000027206504",
+          "titre_texte": "Convention collective des ETAM du bâtiment, des travaux publics et activités annexes de la Martinique du 31 mai 2012",
+          "article": "KALIARTI000027206573",
+          "num": "8.1",
+          "extension": "2013-06-19"
+        },
+        {
+          "texte": "KALITEXT000027206504",
+          "titre_texte": "Convention collective des ETAM du bâtiment, des travaux publics et activités annexes de la Martinique du 31 mai 2012",
+          "article": "KALIARTI000027206641",
+          "num": "8.12",
+          "extension": "2013-06-19"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "motif": "tous",
+            "duree": 1,
+            "unite": "mois"
+          },
+          {
+            "motif": "tous",
+            "anciennete_min_annees": 2,
+            "duree": 2,
+            "unite": "mois"
+          },
+          {
+            "motif": "licenciement",
+            "anciennete_min_annees": 15,
+            "duree": 3,
+            "unite": "mois"
+          }
+        ]
+      },
+      "notes": [
+        "Départ à la retraite : 1 mois avant 2 ans d'ancienneté, 2 mois ensuite (art. 8.12)."
+      ]
+    },
+    {
+      "id": "majorations",
+      "theme": "majorations",
+      "effet": {
+        "debut": "2013-06-19",
+        "condition": "Toutes entreprises : extension publiée au Journal officiel du 19 juin 2013 ; adhérents : plus tôt."
+      },
+      "statut": "relu",
+      "verifie_le": "2027-01-02",
+      "source": [
+        {
+          "texte": "KALITEXT000027206504",
+          "titre_texte": "Convention collective des ETAM du bâtiment, des travaux publics et activités annexes de la Martinique du 31 mai 2012",
+          "article": "KALIARTI000027206602",
+          "num": "3.2.3",
+          "extension": "2013-06-19"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "dimanche",
+            "libelle": "Nuit (21 h - 6 h), dimanche ou jour férié exceptionnel, sans cumul avec les heures supplémentaires",
+            "taux": 100,
+            "unite": "pourcent"
+          }
+        ]
+      },
+      "notes": [
+        "Les heures supplémentaires de nuit sont en plus récupérées par un repos de même durée."
+      ]
+    },
+    {
+      "id": "dimanche",
+      "theme": "dimanche",
+      "effet": {
+        "debut": "2013-06-19",
+        "condition": "Toutes entreprises : extension publiée au Journal officiel du 19 juin 2013 ; adhérents : plus tôt."
+      },
+      "statut": "relu",
+      "verifie_le": "2027-01-02",
+      "source": [
+        {
+          "texte": "KALITEXT000027206504",
+          "titre_texte": "Convention collective des ETAM du bâtiment, des travaux publics et activités annexes de la Martinique du 31 mai 2012",
+          "article": "KALIARTI000027206602",
+          "num": "3.2.3",
+          "extension": "2013-06-19"
+        },
+        {
+          "texte": "KALITEXT000027206504",
+          "titre_texte": "Convention collective des ETAM du bâtiment, des travaux publics et activités annexes de la Martinique du 31 mai 2012",
+          "article": "KALIARTI000027206610",
+          "num": "4.2.1",
+          "extension": "2013-06-19"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "majoration",
+            "libelle": "Heures exceptionnelles du dimanche",
+            "taux": 100,
+            "condition": "Pas de cumul avec les heures supplémentaires ; entre nuit, dimanche et férié, seul le taux le plus élevé est retenu"
+          },
+          {
+            "type": "repos",
+            "libelle": "Repos hebdomadaire",
+            "valeur": "48 heures consécutives, dont le dimanche"
+          }
+        ]
+      }
+    },
+    {
+      "id": "nuit",
+      "theme": "nuit",
+      "effet": {
+        "debut": "2013-06-19",
+        "condition": "Toutes entreprises : extension publiée au Journal officiel du 19 juin 2013 ; adhérents : plus tôt."
+      },
+      "statut": "relu",
+      "verifie_le": "2027-01-02",
+      "source": [
+        {
+          "texte": "KALITEXT000027206504",
+          "titre_texte": "Convention collective des ETAM du bâtiment, des travaux publics et activités annexes de la Martinique du 31 mai 2012",
+          "article": "KALIARTI000027206619",
+          "num": "4.2.9",
+          "extension": "2013-06-19"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "plage",
+            "libelle": "Travailleur de nuit",
+            "valeur": "3 heures entre 21 h et 6 h au moins 2 fois par semaine, ou 270 heures par an"
+          },
+          {
+            "type": "contrepartie_repos",
+            "libelle": "Repos compensateur",
+            "valeur": "1 jour pour 270 à 349 heures de nuit dans l'année, 2 jours à partir de 350 heures"
+          },
+          {
+            "type": "contrepartie_financiere",
+            "libelle": "Compensation financière",
+            "valeur": "Fixée par l'entreprise après consultation du personnel"
+          }
+        ]
+      }
+    },
+    {
+      "id": "temps",
+      "theme": "temps_travail",
+      "effet": {
+        "debut": "2013-06-19",
+        "condition": "Toutes entreprises : extension publiée au Journal officiel du 19 juin 2013 ; adhérents : plus tôt."
+      },
+      "statut": "relu",
+      "verifie_le": "2027-01-02",
+      "source": [
+        {
+          "texte": "KALITEXT000027206504",
+          "titre_texte": "Convention collective des ETAM du bâtiment, des travaux publics et activités annexes de la Martinique du 31 mai 2012",
+          "article": "KALIARTI000027206606",
+          "num": "4.1.2",
+          "extension": "2013-06-19"
+        },
+        {
+          "texte": "KALITEXT000027206504",
+          "titre_texte": "Convention collective des ETAM du bâtiment, des travaux publics et activités annexes de la Martinique du 31 mai 2012",
+          "article": "KALIARTI000027206609",
+          "num": "4.1.5",
+          "extension": "2013-06-19"
+        },
+        {
+          "texte": "KALITEXT000027206504",
+          "titre_texte": "Convention collective des ETAM du bâtiment, des travaux publics et activités annexes de la Martinique du 31 mai 2012",
+          "article": "KALIARTI000027206617",
+          "num": "4.2.8",
+          "extension": "2013-06-19"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "contingent_hs",
+            "libelle": "Contingent d'heures supplémentaires",
+            "heures": 200,
+            "valeur": "200 h par an"
+          },
+          {
+            "type": "duree_max",
+            "libelle": "Durées maximales",
+            "valeur": "10 h par jour ; 48 h par semaine ; 45 h en moyenne sur 12 semaines, 44 h sur le semestre"
+          },
+          {
+            "type": "forfait_jours",
+            "libelle": "Forfait jours",
+            "jours": 218,
+            "valeur": "218 jours au plus ; ETAM autonomes à partir du niveau E ; 22 mai non compté comme jour travaillé"
+          }
+        ]
+      }
+    },
+    {
+      "id": "primes",
+      "theme": "primes",
+      "effet": {
+        "debut": "2013-06-19",
+        "condition": "Toutes entreprises : extension publiée au Journal officiel du 19 juin 2013 ; adhérents : plus tôt."
+      },
+      "statut": "relu",
+      "verifie_le": "2027-01-02",
+      "source": [
+        {
+          "texte": "KALITEXT000027206504",
+          "titre_texte": "Convention collective des ETAM du bâtiment, des travaux publics et activités annexes de la Martinique du 31 mai 2012",
+          "article": "KALIARTI000027206553",
+          "num": "5.1.2",
+          "extension": "2013-06-19"
+        },
+        {
+          "texte": "KALITEXT000050506534",
+          "titre_texte": "Protocole d'accord du 29 août 2024 relatif aux salaires",
+          "article": "KALIARTI000050506540",
+          "num": "3",
+          "extension": "2024-12-05"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "vacances",
+            "libelle": "Prime de vacances : 30 % de l'indemnité de congés des 24 jours ouvrables",
+            "taux": 30,
+            "assiette": "Indemnité de congés payés des 24 jours ouvrables légaux",
+            "periodicite": "annuelle",
+            "anciennete_min_mois": 6,
+            "versement": "Avec l'indemnité de congés",
+            "formules": [
+              {
+                "nom": "Prime de vacances",
+                "calcul": "icp * 30%",
+                "variables": [
+                  {
+                    "id": "icp",
+                    "libelle": "Indemnité de congés payés des 24 jours ouvrables",
+                    "unite": "€"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "autre",
+            "libelle": "Prime de transport",
+            "montant": 75.0,
+            "periodicite": "mensuelle"
+          }
+        ]
+      },
+      "notes": [
+        "6 mois de présence dans une ou plusieurs entreprises relevant d'une caisse de congés payés du BTP. Pas de cumul avec un versement ayant le même objet."
+      ]
+    },
+    {
+      "id": "conges",
+      "theme": "conges",
+      "effet": {
+        "debut": "2013-06-19",
+        "condition": "Toutes entreprises : extension publiée au Journal officiel du 19 juin 2013 ; adhérents : plus tôt."
+      },
+      "statut": "relu",
+      "verifie_le": "2027-01-02",
+      "source": [
+        {
+          "texte": "KALITEXT000027206504",
+          "titre_texte": "Convention collective des ETAM du bâtiment, des travaux publics et activités annexes de la Martinique du 31 mai 2012",
+          "article": "KALIARTI000027206552",
+          "num": "5.1.1",
+          "extension": "2013-06-19"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "anciennete",
+            "libelle": "Ancienneté dans la profession",
+            "jours": 1,
+            "unite": "ouvrables",
+            "condition": "De 10 à 20 ans"
+          },
+          {
+            "type": "anciennete",
+            "libelle": "Ancienneté dans la profession",
+            "jours": 2,
+            "unite": "ouvrables",
+            "condition": "Après 20 ans"
+          },
+          {
+            "type": "anciennete",
+            "libelle": "Ancienneté dans l'entreprise ou le groupe",
+            "jours": 2,
+            "unite": "ouvrables",
+            "condition": "À partir de 10 ans"
+          },
+          {
+            "type": "anciennete",
+            "libelle": "Ancienneté dans l'entreprise ou le groupe",
+            "jours": 3,
+            "unite": "ouvrables",
+            "condition": "À partir de 20 ans"
+          },
+          {
+            "type": "anciennete",
+            "libelle": "Ancienneté dans l'entreprise ou le groupe",
+            "jours": 4,
+            "unite": "ouvrables",
+            "condition": "À partir de 25 ans"
+          }
+        ]
+      },
+      "notes": [
+        "Ancienneté appréciée à la fin de la période de référence (31 mars) ; jours pris hors congé principal sauf accord de l'entreprise.",
+        "Payés par la caisse régionale de congés payés du BTP et majorés de 30 %."
+      ]
+    },
+    {
+      "id": "absences",
+      "theme": "absences",
+      "effet": {
+        "debut": "2017-11-01",
+        "condition": "Accord étendu ; en vigueur depuis le 1er novembre 2017."
+      },
+      "statut": "relu",
+      "verifie_le": "2027-01-02",
+      "source": [
+        {
+          "texte": "KALITEXT000036512208",
+          "titre_texte": "Accord du 12 octobre 2017 relatif aux congés pour événements familiaux",
+          "article": "KALIARTI000036512211",
+          "num": "1er"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "evenement": "mariage_pacs",
+            "libelle": "Mariage ou Pacs",
+            "jours": 4,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "mariage_enfant",
+            "libelle": "Mariage d'un enfant",
+            "jours": 2,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "naissance",
+            "libelle": "Naissance",
+            "jours": 3,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "adoption",
+            "libelle": "Arrivée d'un enfant en vue d'adoption",
+            "jours": 3,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_enfant",
+            "libelle": "Décès d'un enfant",
+            "jours": 5,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_conjoint",
+            "libelle": "Décès du conjoint marié ou pacsé",
+            "jours": 4,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_parent",
+            "libelle": "Décès du père, de la mère",
+            "jours": 4,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_beau_parent",
+            "libelle": "Décès d'un beau-parent",
+            "jours": 3,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_frere_soeur",
+            "libelle": "Décès d'un frère, d'une sœur",
+            "jours": 3,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_grand_parent",
+            "libelle": "Décès d'un grand-parent",
+            "jours": 2,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_petit_enfant",
+            "libelle": "Décès d'un petit-enfant",
+            "jours": 1,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_autre",
+            "libelle": "Décès d'un beau-frère, d'une belle-sœur",
+            "jours": 1,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "handicap_enfant",
+            "libelle": "Annonce du handicap d'un enfant",
+            "jours": 2,
+            "unite": "ouvrables"
+          }
+        ]
+      },
+      "notes": [
+        "Quand la loi accorde plus (décès d'un enfant : 12 ou 14 jours ; parents, beaux-parents, frères et sœurs : 3 jours ; Pacs : 4 jours ; annonce du handicap d'un enfant), le minimum légal s'applique."
+      ]
+    },
+    {
+      "id": "feries",
+      "theme": "feries",
+      "effet": {
+        "debut": "2013-06-19",
+        "condition": "Toutes entreprises : extension publiée au Journal officiel du 19 juin 2013 ; adhérents : plus tôt."
+      },
+      "statut": "relu",
+      "verifie_le": "2027-01-02",
+      "source": [
+        {
+          "texte": "KALITEXT000027206504",
+          "titre_texte": "Convention collective des ETAM du bâtiment, des travaux publics et activités annexes de la Martinique du 31 mai 2012",
+          "article": "KALIARTI000027206559",
+          "num": "5.3",
+          "extension": "2013-06-19"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "maintien_salaire",
+            "libelle": "Jours fériés légaux",
+            "valeur": "Indemnisés dans les conditions légales ; leur chômage ne peut pas être récupéré"
+          }
+        ]
+      }
+    },
+    {
+      "id": "maladie",
+      "theme": "maladie",
+      "effet": {
+        "debut": "2013-06-19",
+        "condition": "Article exclu de l'extension : adhérents seulement. Date d'effet exacte non relevée."
+      },
+      "champ": {
+        "adherents": [
+          "Organisations patronales signataires"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2027-01-02",
+      "source": [
+        {
+          "texte": "KALITEXT000027206504",
+          "titre_texte": "Convention collective des ETAM du bâtiment, des travaux publics et activités annexes de la Martinique du 31 mai 2012",
+          "article": "KALIARTI000027206565",
+          "num": "6.5"
+        },
+        {
+          "texte": "KALITEXT000027206504",
+          "titre_texte": "Convention collective des ETAM du bâtiment, des travaux publics et activités annexes de la Martinique du 31 mai 2012",
+          "article": "KALIARTI000027206564",
+          "num": "6.4"
+        }
+      ],
+      "parametres": {
+        "origine": "non_professionnelle",
+        "carence_jours": 0,
+        "anciennete_min_mois": 12,
+        "deduction_ij": "brutes",
+        "paliers": [
+          {
+            "anciennete_min_annees": 1,
+            "periodes": [
+              {
+                "jours": 90,
+                "taux": 100
+              }
+            ]
+          }
+        ],
+        "assiette": "non_precise",
+        "plafond_net": true,
+        "salaire_reference": "appointements mensuels (maintien intégral pendant 90 jours)",
+        "decompte": "année civile (90 jours à plein tarif)",
+        "citations": [
+          {
+            "sujet": "reference",
+            "extrait": "Pendant les 90 premiers jours à compter du jour de l'arrêt de travail, l'employeur maintiendra à l'ETAM ses appointements mensuels, dans les conditions de l'article 6.4",
+            "num": "6.5",
+            "article": "KALIARTI000027206565"
+          }
+        ]
+      },
+      "notes": [
+        "Un an de présence dans l'entreprise, ou 5 ans de services dans le BTP.",
+        "Articles 6.2 et 6.5 exclus de l'extension (clause désignant l'organisme de prévoyance) : ce maintien ne s'impose qu'aux entreprises adhérentes des organisations signataires. Pour les autres, maintien légal (C. trav., art. L. 1226-1)."
+      ]
+    },
+    {
+      "id": "maladie.pro",
+      "theme": "maladie",
+      "effet": {
+        "debut": "2013-06-19",
+        "condition": "Article exclu de l'extension : adhérents seulement. Date d'effet exacte non relevée."
+      },
+      "champ": {
+        "adherents": [
+          "Organisations patronales signataires"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2027-01-02",
+      "source": [
+        {
+          "texte": "KALITEXT000027206504",
+          "titre_texte": "Convention collective des ETAM du bâtiment, des travaux publics et activités annexes de la Martinique du 31 mai 2012",
+          "article": "KALIARTI000027206565",
+          "num": "6.5"
+        },
+        {
+          "texte": "KALITEXT000027206504",
+          "titre_texte": "Convention collective des ETAM du bâtiment, des travaux publics et activités annexes de la Martinique du 31 mai 2012",
+          "article": "KALIARTI000027206564",
+          "num": "6.4"
+        }
+      ],
+      "parametres": {
+        "origine": "professionnelle",
+        "carence_jours": 0,
+        "anciennete_min_mois": 0,
+        "deduction_ij": "brutes",
+        "paliers": [
+          {
+            "anciennete_min_annees": 0,
+            "periodes": [
+              {
+                "jours": 90,
+                "taux": 100
+              }
+            ]
+          }
+        ],
+        "assiette": "non_precise",
+        "plafond_net": true,
+        "salaire_reference": "appointements mensuels (maintien intégral pendant 90 jours)",
+        "decompte": "année civile (90 jours à plein tarif)",
+        "citations": [
+          {
+            "sujet": "reference",
+            "extrait": "Pendant les 90 premiers jours à compter du jour de l'arrêt de travail, l'employeur maintiendra à l'ETAM ses appointements mensuels, dans les conditions de l'article 6.4",
+            "num": "6.5",
+            "article": "KALIARTI000027206565"
+          }
+        ]
+      },
+      "notes": [
+        "Articles 6.2 et 6.5 exclus de l'extension (clause désignant l'organisme de prévoyance) : ce maintien ne s'impose qu'aux entreprises adhérentes des organisations signataires. Pour les autres, maintien légal (C. trav., art. L. 1226-1)."
+      ]
+    },
+    {
+      "id": "maladie.maternite",
+      "theme": "maladie",
+      "effet": {
+        "debut": "2013-06-19",
+        "condition": "Toutes entreprises : extension publiée au Journal officiel du 19 juin 2013 ; adhérents : plus tôt."
+      },
+      "statut": "relu",
+      "verifie_le": "2027-01-02",
+      "source": [
+        {
+          "texte": "KALITEXT000027206504",
+          "titre_texte": "Convention collective des ETAM du bâtiment, des travaux publics et activités annexes de la Martinique du 31 mai 2012",
+          "article": "KALIARTI000027206567",
+          "num": "6.7",
+          "extension": "2013-06-19"
+        },
+        {
+          "texte": "KALITEXT000027206504",
+          "titre_texte": "Convention collective des ETAM du bâtiment, des travaux publics et activités annexes de la Martinique du 31 mai 2012",
+          "article": "KALIARTI000027206564",
+          "num": "6.4",
+          "extension": "2013-06-19"
+        }
+      ],
+      "parametres": {
+        "cas": "maternite",
+        "carence_jours": 0,
+        "anciennete_min_mois": 12,
+        "deduction_ij": "brutes",
+        "paliers": [
+          {
+            "anciennete_min_annees": 1,
+            "periodes": [
+              {
+                "jours": 112,
+                "taux": 100
+              }
+            ]
+          }
+        ],
+        "assiette": "non_precise",
+        "plafond_net": true,
+        "salaire_reference": "appointements mensuels"
+      },
+      "notes": [
+        "Un an de présence dans l'entreprise ; 16 semaines au plus, avant ou après l'accouchement."
+      ]
+    },
+    {
+      "id": "anciennete-absences",
+      "theme": "anciennete_absences",
+      "effet": {
+        "debut": "2013-06-19",
+        "condition": "Toutes entreprises : extension publiée au Journal officiel du 19 juin 2013 ; adhérents : plus tôt."
+      },
+      "statut": "relu",
+      "verifie_le": "2027-01-02",
+      "source": [
+        {
+          "texte": "KALITEXT000027206504",
+          "titre_texte": "Convention collective des ETAM du bâtiment, des travaux publics et activités annexes de la Martinique du 31 mai 2012",
+          "article": "KALIARTI000027206642",
+          "num": "8.13",
+          "extension": "2013-06-19"
+        }
+      ],
+      "parametres": {
+        "pour": [
+          "indemnite_licenciement"
+        ],
+        "lignes": [
+          {
+            "absence": "maladie",
+            "prise_en_compte": "totale",
+            "article": "art. 8.13"
+          },
+          {
+            "absence": "accident_trajet",
+            "prise_en_compte": "totale",
+            "article": "art. 8.13"
+          }
+        ]
+      },
+      "notes": [
+        "Maladies, accidents, maternités, congés payés et congés exceptionnels de courte durée comptés. Fractions d'année arrondies au douzième le plus proche. Les autres absences suivent le Code du travail."
+      ]
+    },
+    {
+      "id": "indemnites",
+      "theme": "indemnites",
+      "effet": {
+        "debut": "2013-06-19",
+        "condition": "Toutes entreprises : extension publiée au Journal officiel du 19 juin 2013 ; adhérents : plus tôt."
+      },
+      "statut": "relu",
+      "verifie_le": "2027-01-02",
+      "source": [
+        {
+          "texte": "KALITEXT000027206504",
+          "titre_texte": "Convention collective des ETAM du bâtiment, des travaux publics et activités annexes de la Martinique du 31 mai 2012",
+          "article": "KALIARTI000027206632",
+          "num": "8.4",
+          "extension": "2013-06-19"
+        },
+        {
+          "texte": "KALITEXT000027206504",
+          "titre_texte": "Convention collective des ETAM du bâtiment, des travaux publics et activités annexes de la Martinique du 31 mai 2012",
+          "article": "KALIARTI000027206633",
+          "num": "8.5",
+          "extension": "2013-06-19"
+        },
+        {
+          "texte": "KALITEXT000027206504",
+          "titre_texte": "Convention collective des ETAM du bâtiment, des travaux publics et activités annexes de la Martinique du 31 mai 2012",
+          "article": "KALIARTI000027206636",
+          "num": "8.8",
+          "extension": "2013-06-19"
+        },
+        {
+          "texte": "KALITEXT000027206504",
+          "titre_texte": "Convention collective des ETAM du bâtiment, des travaux publics et activités annexes de la Martinique du 31 mai 2012",
+          "article": "KALIARTI000027206638",
+          "num": "8.10",
+          "extension": "2013-06-19"
+        },
+        {
+          "texte": "KALITEXT000027206504",
+          "titre_texte": "Convention collective des ETAM du bâtiment, des travaux publics et activités annexes de la Martinique du 31 mai 2012",
+          "article": "KALIARTI000027206642",
+          "num": "8.13",
+          "extension": "2013-06-19"
+        }
+      ],
+      "parametres": {
+        "salaire_reference": "max_12_3",
+        "lignes": [
+          {
+            "motifs": [
+              "licenciement",
+              "inaptitude_non_pro",
+              "rupture_conventionnelle"
+            ],
+            "formule": "Licenciement (art. 8.5) : 2,5/10 de mois par année jusqu'à 10 ans, 3/10 au-delà, 8 mois au plus",
+            "anciennete_min_mois": 24,
+            "comparaison_legal": "moins_favorable",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0,
+                "legal": 0.25
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0.5,
+                "legal": 0.5,
+                "mois_58": 0.5
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 1.25,
+                "legal": 1.25,
+                "mois_58": 1.25
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 2.0,
+                "legal": 2.0,
+                "mois_58": 2.0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 2.5,
+                "legal": 2.5,
+                "mois_58": 2.75
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 4.0,
+                "legal": 4.1667,
+                "mois_58": 4.6
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 5.5,
+                "legal": 5.8333,
+                "mois_58": 6.325
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 7.0,
+                "legal": 7.5,
+                "mois_58": 8.05
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 8,
+                "legal": 9.1667,
+                "mois_58": 9.2
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 8,
+                "legal": 12.5,
+                "mois_58": 9.2
+              }
+            ],
+            "courbes": [
+              {
+                "age_min": 18,
+                "segments": "0:0 24:0.5:0.02083333 121:2.525:0.025 341:8"
+              },
+              {
+                "age_min": 56,
+                "segments": "0:0 24:0.5:0.02083333 120:2.75:0.0275 180:4.6:0.02875 341:9.2"
+              }
+            ]
+          },
+          {
+            "motifs": [
+              "inaptitude_pro"
+            ],
+            "formule": "Licenciement (art. 8.5) : 2,5/10 de mois par année jusqu'à 10 ans, 3/10 au-delà, 8 mois au plus",
+            "anciennete_min_mois": 24,
+            "comparaison_legal": "moins_favorable",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0.5,
+                "legal": 1.0,
+                "mois_58": 0.5
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 1.25,
+                "legal": 2.5,
+                "mois_58": 1.25
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 2.0,
+                "legal": 4.0,
+                "mois_58": 2.0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 2.5,
+                "legal": 5.0,
+                "mois_58": 2.75
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 4.0,
+                "legal": 8.3333,
+                "mois_58": 4.6
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 5.5,
+                "legal": 11.6667,
+                "mois_58": 6.325
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 7.0,
+                "legal": 15.0,
+                "mois_58": 8.05
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 8,
+                "legal": 18.3333,
+                "mois_58": 9.2
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 8,
+                "legal": 25.0,
+                "mois_58": 9.2
+              }
+            ],
+            "courbes": [
+              {
+                "age_min": 18,
+                "segments": "0:0 24:0.5:0.02083333 121:2.525:0.025 341:8"
+              },
+              {
+                "age_min": 56,
+                "segments": "0:0 24:0.5:0.02083333 120:2.75:0.0275 180:4.6:0.02875 341:9.2"
+              }
+            ]
+          },
+          {
+            "motifs": [
+              "mise_retraite"
+            ],
+            "formule": "Mise à la retraite (art. 8.8) : 2,5/10 de mois par année jusqu'à 15 ans, 3/10 au-delà, 8 mois au plus",
+            "anciennete_min_mois": 12,
+            "comparaison_legal": "moins_favorable",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0.25,
+                "legal": 0.25
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0.5,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 1.25,
+                "legal": 1.25
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 2.0,
+                "legal": 2.0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 2.5,
+                "legal": 2.5
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 3.75,
+                "legal": 4.1667
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 5.25,
+                "legal": 5.8333
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 6.75,
+                "legal": 7.5
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 8,
+                "legal": 9.1667
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 8,
+                "legal": 12.5
+              }
+            ],
+            "courbes": [
+              {
+                "segments": "0:0 12:0.25:0.02083333 181:3.775:0.025 351:8"
+              }
+            ]
+          },
+          {
+            "motifs": [
+              "depart_retraite"
+            ],
+            "formule": "Départ à la retraite (art. 8.10) : 1/10 de mois par année jusqu'à 10 ans, 1,5/10 au-delà, 5 mois au plus",
+            "anciennete_min_mois": 24,
+            "comparaison_legal": "plus_favorable",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0.2,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 0.5,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 0.8,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 1.0,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 1.75,
+                "legal": 1
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 2.5,
+                "legal": 1.5
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 3.25,
+                "legal": 1.5
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 4.0,
+                "legal": 2
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 5,
+                "legal": 2
+              }
+            ],
+            "courbes": [
+              {
+                "segments": "0:0 24:0.2:0.00833333 121:1.0125:0.0125 441:5"
+              }
+            ]
+          }
+        ],
+        "majoration_age": true,
+        "notes": [
+          "Plus de 55 ans à la fin du préavis : indemnité de licenciement majorée de 10 % avec 10 ans d'ancienneté, 15 % avec 15 ans, en plus du plafond.",
+          "L'article 8.4 demande 2 ans d'ancienneté, l'article 8.5 fait partir le barème d'un an.",
+          "Départ à la retraite : dernier mois de salaire, plus 1/12 de la part variable.",
+          "Arrêté d'extension : l'indemnité légale est due dès 8 mois d'ancienneté, même si la convention en demande davantage.",
+          "Inaptitude d'origine professionnelle : la loi double l'indemnité légale (L. 1226-14) ; l'indemnité de la convention est donnée sans doublement."
+        ]
+      },
+      "notes": [
+        "Montants en mois de salaire de référence, pour un salarié de 45 ans (et 58 ans si l'âge change le montant). Le minimum légal s'applique dès qu'il est plus favorable."
+      ]
+    }
+  ],
+  "sans_disposition": {
+    "anciennete": "Pas de prime d'ancienneté dans la convention des ETAM.",
+    "avantages": "Pas d'avantage en nature conventionnel relevé."
+  },
+  "notes": [
+    "Prévoyance et retraite : régime propre aux Antilles et à la Guyane (CRP-BTP), et non celui de PRO BTP en métropole ; taux non relevés.",
+    "Indemnités de fin de carrière : l'accord du 13 octobre 2021 (non étendu) renvoie au règlement de la caisse de prévoyance, sans montant."
+  ]
+}

@@ -1,0 +1,249 @@
+{
+  "idcc": "0771",
+  "titre": "Convention collective des cadres du bâtiment et des travaux publics de La Réunion du 9 mai 1974",
+  "titre_court": "BTP cadres Réunion",
+  "mots_cles": [
+    "Réunion",
+    "La Réunion",
+    "outre-mer",
+    "océan Indien",
+    "BTP",
+    "bâtiment",
+    "travaux publics",
+    "cadres du bâtiment",
+    "ingénieurs",
+    "conducteur de travaux"
+  ],
+  "kali": {
+    "bocc": "2027-01-02"
+  },
+  "classifications": [
+    {
+      "id": "cadres",
+      "libelle": "Positions et coefficients des cadres",
+      "niveaux": [
+        {
+          "id": "60",
+          "libelle": "Position A, débutant de moins de 24 ans, coefficient 60",
+          "categorie": "cadre",
+          "coefficient": 60,
+          "alias_dsn": [
+            "\\b60\\b"
+          ]
+        },
+        {
+          "id": "65",
+          "libelle": "Position A, débutant diplômé, 1re tranche d'âge, coefficient 65",
+          "categorie": "cadre",
+          "coefficient": 65,
+          "alias_dsn": [
+            "\\b65\\b"
+          ]
+        },
+        {
+          "id": "70",
+          "libelle": "Position A, débutant de 24 à 26 ans, coefficient 70",
+          "categorie": "cadre",
+          "coefficient": 70,
+          "alias_dsn": [
+            "\\b70\\b"
+          ]
+        },
+        {
+          "id": "75",
+          "libelle": "Position A, débutant diplômé, 2e tranche d'âge, coefficient 75",
+          "categorie": "cadre",
+          "coefficient": 75,
+          "alias_dsn": [
+            "\\b75\\b"
+          ]
+        },
+        {
+          "id": "80",
+          "libelle": "Position A, débutant de 26 à 28 ans, coefficient 80",
+          "categorie": "cadre",
+          "coefficient": 80,
+          "alias_dsn": [
+            "\\b80\\b"
+          ]
+        },
+        {
+          "id": "85",
+          "libelle": "Position A, débutant diplômé, 3e tranche d'âge, coefficient 85",
+          "categorie": "cadre",
+          "coefficient": 85,
+          "alias_dsn": [
+            "\\b85\\b"
+          ]
+        },
+        {
+          "id": "90",
+          "libelle": "Position B, 1er échelon, catégorie I, coefficient 90",
+          "categorie": "cadre",
+          "coefficient": 90,
+          "alias_dsn": [
+            "\\b90\\b"
+          ]
+        },
+        {
+          "id": "95",
+          "libelle": "Position B, 1er échelon, catégorie I, après 5 ans, coefficient 95",
+          "categorie": "cadre",
+          "coefficient": 95,
+          "alias_dsn": [
+            "\\b95\\b"
+          ]
+        },
+        {
+          "id": "100",
+          "libelle": "Position B, 1er échelon, catégorie II, coefficient 100",
+          "categorie": "cadre",
+          "coefficient": 100,
+          "alias_dsn": [
+            "\\b100\\b"
+          ]
+        },
+        {
+          "id": "103",
+          "libelle": "Position B, 1er échelon, catégorie II, après 5 ans, coefficient 103",
+          "categorie": "cadre",
+          "coefficient": 103,
+          "alias_dsn": [
+            "\\b103\\b"
+          ]
+        },
+        {
+          "id": "108",
+          "libelle": "Position B, 2e échelon, catégorie I, coefficient 108",
+          "categorie": "cadre",
+          "coefficient": 108,
+          "alias_dsn": [
+            "\\b108\\b"
+          ]
+        },
+        {
+          "id": "120",
+          "libelle": "Position B, 2e échelon, catégorie II, coefficient 120",
+          "categorie": "cadre",
+          "coefficient": 120,
+          "alias_dsn": [
+            "\\b120\\b"
+          ]
+        },
+        {
+          "id": "130",
+          "libelle": "Position C, 1er échelon, coefficient 130",
+          "categorie": "cadre",
+          "coefficient": 130,
+          "alias_dsn": [
+            "\\b130\\b"
+          ]
+        },
+        {
+          "id": "162",
+          "libelle": "Position C, 2e échelon, coefficient 162",
+          "categorie": "cadre",
+          "coefficient": 162,
+          "alias_dsn": [
+            "\\b162\\b"
+          ]
+        }
+      ],
+      "source": {
+        "titre_texte": "Accord du 16 décembre 2025 relatif aux salaires du BTP de La Réunion au 1er janvier 2026",
+        "num": "Barème cadres",
+        "url": "https://www.legifrance.gouv.fr/download/pdf/bocc?id=boc_20260005_0000_0005.pdf&isForGlobalBocc=false",
+        "extension": "2026-03-19"
+      }
+    }
+  ],
+  "regles": [
+    {
+      "id": "minima.2026",
+      "theme": "minima",
+      "effet": {
+        "debut": "2026-01-01",
+        "condition": "Toutes entreprises : extension publiée au Journal officiel du 19 mars 2026 ; adhérents : dès le 1er janvier 2026."
+      },
+      "statut": "relu",
+      "verifie_le": "2027-01-02",
+      "source": [
+        {
+          "titre_texte": "Accord du 16 décembre 2025 relatif aux salaires du BTP de La Réunion au 1er janvier 2026",
+          "num": "Barème cadres",
+          "url": "https://www.legifrance.gouv.fr/download/pdf/bocc?id=boc_20260005_0000_0005.pdf&isForGlobalBocc=false",
+          "extension": "2026-03-19"
+        }
+      ],
+      "parametres": {
+        "unite": "mensuel",
+        "base_horaire_mensuelle": 151.67,
+        "valeurs": [
+          {
+            "niveau": "60",
+            "montant": 3085.83
+          },
+          {
+            "niveau": "65",
+            "montant": 3312.31
+          },
+          {
+            "niveau": "70",
+            "montant": 3537.63
+          },
+          {
+            "niveau": "75",
+            "montant": 3764.13
+          },
+          {
+            "niveau": "80",
+            "montant": 3990.67
+          },
+          {
+            "niveau": "85",
+            "montant": 4217.16
+          },
+          {
+            "niveau": "90",
+            "montant": 4442.38
+          },
+          {
+            "niveau": "95",
+            "montant": 4668.93
+          },
+          {
+            "niveau": "100",
+            "montant": 4895.42
+          },
+          {
+            "niveau": "103",
+            "montant": 5030.87
+          },
+          {
+            "niveau": "108",
+            "montant": 5257.35
+          },
+          {
+            "niveau": "120",
+            "montant": 5800.27
+          },
+          {
+            "niveau": "130",
+            "montant": 6253.29
+          },
+          {
+            "niveau": "162",
+            "montant": 7700.97
+          }
+        ]
+      },
+      "notes": [
+        "Aucun accord 2027 publié au 2 janvier 2027 : le barème de 2026 reste applicable, sous réserve du SMIC."
+      ]
+    }
+  ],
+  "releve_partiel": "le texte de base n'est pas publié sur Légifrance. Consultez la convention papier, puis le Code du travail.",
+  "notes": [
+    "Convention étendue par arrêté du 4 août 1975 (Journal officiel du 15 août 1975). Texte de base non publié sur Légifrance (ni dans KALI, ni au Bulletin officiel en ligne) : seuls les minima, primes et petits déplacements des accords publiés sont donnés. Les autres sujets (préavis, maladie, congés, rupture…) sont à lire dans la convention papier. Une règle absente ici n'a pas été relevée : elle n'est pas forcément absente de la convention."
+  ]
+}

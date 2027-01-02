@@ -26,11 +26,25 @@
     "kali": {
       "type": "object",
       "description": "Conteneur KALI de la convention et version des données ouvertes utilisée pour le relevé.",
-      "required": [
-        "cont"
+      "anyOf": [
+        {
+          "required": [
+            "cont"
+          ]
+        },
+        {
+          "required": [
+            "bocc"
+          ]
+        }
       ],
       "additionalProperties": false,
       "properties": {
+        "bocc": {
+          "type": "string",
+          "format": "date",
+          "description": "Date du relevé fait dans le Bulletin officiel des conventions collectives, pour une convention absente de KALI (pas de conteneur)."
+        },
         "cont": {
           "type": "string",
           "pattern": "^KALICONT[0-9]{12}$"
@@ -50,6 +64,10 @@
           "description": "Date du relevé fait directement sur legifrance.gouv.fr (navigateur), pour une CCN absente de kali-data quand PISTE est indisponible."
         }
       }
+    },
+    "releve_partiel": {
+      "type": "string",
+      "description": "Présent quand le texte de base n'est publié nulle part en ligne : la page présente alors les thèmes sans règle comme non relevés, et non comme absents de la convention."
     },
     "remplacee_par": {
       "type": "object",
@@ -202,7 +220,7 @@
         },
         "url": {
           "type": "string",
-          "description": "Source secondaire (page web) quand le texte n'est pas dans KALI ; la règle reste alors au statut brouillon."
+          "description": "Page web quand le texte n'est pas dans KALI. Document officiel affiché par legifrance.gouv.fr (Journal officiel, Bulletin officiel) : la règle peut être relue. Toute autre page est une source secondaire : la règle reste au statut brouillon."
         }
       },
       "anyOf": [

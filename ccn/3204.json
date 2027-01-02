@@ -1,0 +1,1182 @@
+{
+  "idcc": "3204",
+  "titre": "Convention collective des ingénieurs et cadres du bâtiment, des travaux publics et des industries et activités connexes de la Guyane du 5 mai 2014",
+  "titre_court": "BTP cadres Guyane",
+  "mots_cles": [
+    "Guyane",
+    "outre-mer",
+    "Cayenne",
+    "Kourou",
+    "BTP",
+    "bâtiment",
+    "travaux publics",
+    "cadres du bâtiment",
+    "ingénieurs",
+    "conducteur de travaux"
+  ],
+  "kali": {
+    "bocc": "2027-01-02"
+  },
+  "classifications": [
+    {
+      "id": "cadres",
+      "libelle": "Positions des ingénieurs et cadres",
+      "niveaux": [
+        {
+          "id": "A1",
+          "libelle": "Position A, échelon 1",
+          "categorie": "cadre",
+          "position": "A1",
+          "alias_dsn": [
+            "\\bA1\\b"
+          ]
+        },
+        {
+          "id": "A2",
+          "libelle": "Position A, échelon 2",
+          "categorie": "cadre",
+          "position": "A2",
+          "alias_dsn": [
+            "\\bA2\\b"
+          ]
+        },
+        {
+          "id": "B1",
+          "libelle": "Position B, échelon 1",
+          "categorie": "cadre",
+          "position": "B1",
+          "alias_dsn": [
+            "\\bB1\\b"
+          ]
+        },
+        {
+          "id": "B2",
+          "libelle": "Position B, échelon 2",
+          "categorie": "cadre",
+          "position": "B2",
+          "alias_dsn": [
+            "\\bB2\\b"
+          ]
+        },
+        {
+          "id": "B3",
+          "libelle": "Position B, échelon 3",
+          "categorie": "cadre",
+          "position": "B3",
+          "alias_dsn": [
+            "\\bB3\\b"
+          ]
+        },
+        {
+          "id": "B4",
+          "libelle": "Position B, échelon 4",
+          "categorie": "cadre",
+          "position": "B4",
+          "alias_dsn": [
+            "\\bB4\\b"
+          ]
+        },
+        {
+          "id": "C1",
+          "libelle": "Position C, échelon 1",
+          "categorie": "cadre",
+          "position": "C1",
+          "alias_dsn": [
+            "\\bC1\\b"
+          ]
+        },
+        {
+          "id": "C2",
+          "libelle": "Position C, échelon 2",
+          "categorie": "cadre",
+          "position": "C2",
+          "alias_dsn": [
+            "\\bC2\\b"
+          ]
+        }
+      ],
+      "source": {
+        "titre_texte": "Accord du 25 septembre 2025 relatif aux salaires des ingénieurs et cadres du BTP de la Guyane",
+        "num": "Grille des salaires",
+        "url": "https://www.legifrance.gouv.fr/download/pdf/bocc?id=boc_20250049_0000_0024.pdf&isForGlobalBocc=false",
+        "extension": "2026-03-19"
+      }
+    }
+  ],
+  "regles": [
+    {
+      "id": "minima.2025-10",
+      "theme": "minima",
+      "effet": {
+        "debut": "2025-10-01",
+        "condition": "Toutes entreprises : extension publiée au Journal officiel du 19 mars 2026 ; adhérents : dès le 1er octobre 2025."
+      },
+      "statut": "relu",
+      "verifie_le": "2027-01-02",
+      "source": [
+        {
+          "titre_texte": "Accord du 25 septembre 2025 relatif aux salaires des ingénieurs et cadres du BTP de la Guyane",
+          "num": "Grille des salaires",
+          "url": "https://www.legifrance.gouv.fr/download/pdf/bocc?id=boc_20250049_0000_0024.pdf&isForGlobalBocc=false",
+          "extension": "2026-03-19"
+        }
+      ],
+      "parametres": {
+        "unite": "annuel",
+        "valeurs": [
+          {
+            "niveau": "A1",
+            "montant": 32169.0
+          },
+          {
+            "niveau": "A2",
+            "montant": 34092.0
+          },
+          {
+            "niveau": "B1",
+            "montant": 39484.0
+          },
+          {
+            "niveau": "B2",
+            "montant": 41928.0
+          },
+          {
+            "niveau": "B3",
+            "montant": 43686.0
+          },
+          {
+            "niveau": "B4",
+            "montant": 46849.0
+          },
+          {
+            "niveau": "C1",
+            "montant": 50245.0
+          },
+          {
+            "niveau": "C2",
+            "montant": 55269.0
+          }
+        ]
+      },
+      "notes": [
+        "Montants annuels pour 35 heures, congés payés et prime de vacances compris.",
+        "Forfait jours (+ 15 %) : A1 36 994 € ; A2 39 207 € ; B1 45 407 € ; B2 48 217 € ; B3 50 238 € ; B4 53 876 € ; C1 57 782 € ; C2 63 559 €."
+      ]
+    },
+    {
+      "id": "essai",
+      "theme": "periode_essai",
+      "effet": {
+        "debut": "2018-02-16",
+        "condition": "Toutes entreprises : extension publiée au Journal officiel du 16 février 2018 ; adhérents : plus tôt."
+      },
+      "statut": "relu",
+      "verifie_le": "2027-01-02",
+      "source": [
+        {
+          "titre_texte": "Convention collective des ingénieurs et cadres du BTP de la Guyane du 5 mai 2014",
+          "num": "art. 2.3",
+          "url": "https://www.legifrance.gouv.fr/download/pdf/bocc?id=boc_20150002_0000_0006.pdf&isForGlobalBocc=false",
+          "extension": "2018-02-16"
+        }
+      ],
+      "parametres": {
+        "conclu_le": "2014-05-05",
+        "lignes": [
+          {
+            "categories": [
+              "cadre"
+            ],
+            "duree": 3,
+            "unite": "mois",
+            "renouvellement": 3
+          }
+        ]
+      },
+      "notes": [
+        "Renouvelable une fois, délai de prévenance de 8 jours calendaires.",
+        "Rupture par l'employeur : 24 h avant 8 jours de présence, 48 h jusqu'à 1 mois, 2 semaines après 1 mois, 1 mois après 3 mois. Par le salarié : 24 h avant 8 jours, 48 h ensuite.",
+        "L'essai doit être écrit dans le contrat."
+      ]
+    },
+    {
+      "id": "preavis",
+      "theme": "preavis",
+      "effet": {
+        "debut": "2018-02-16",
+        "condition": "Toutes entreprises : extension publiée au Journal officiel du 16 février 2018 ; adhérents : plus tôt."
+      },
+      "statut": "relu",
+      "verifie_le": "2027-01-02",
+      "source": [
+        {
+          "titre_texte": "Convention collective des ingénieurs et cadres du BTP de la Guyane du 5 mai 2014",
+          "num": "art. 7.1",
+          "url": "https://www.legifrance.gouv.fr/download/pdf/bocc?id=boc_20150002_0000_0006.pdf&isForGlobalBocc=false",
+          "extension": "2018-02-16"
+        },
+        {
+          "titre_texte": "Convention collective des ingénieurs et cadres du BTP de la Guyane du 5 mai 2014",
+          "num": "art. 7.3",
+          "url": "https://www.legifrance.gouv.fr/download/pdf/bocc?id=boc_20150002_0000_0006.pdf&isForGlobalBocc=false",
+          "extension": "2018-02-16"
+        },
+        {
+          "titre_texte": "Convention collective des ingénieurs et cadres du BTP de la Guyane du 5 mai 2014",
+          "num": "art. 7.8",
+          "url": "https://www.legifrance.gouv.fr/download/pdf/bocc?id=boc_20150002_0000_0006.pdf&isForGlobalBocc=false",
+          "extension": "2018-02-16"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "motif": "licenciement",
+            "duree": 2,
+            "unite": "mois"
+          },
+          {
+            "motif": "licenciement",
+            "anciennete_min_annees": 2,
+            "duree": 3,
+            "unite": "mois"
+          },
+          {
+            "motif": "demission",
+            "duree": 3,
+            "unite": "mois"
+          }
+        ]
+      },
+      "notes": [
+        "Recherche d'emploi : 5 journées par mois payées, fractionnables en demi-journées (art. 7.3).",
+        "Départ volontaire à la retraite : 2 mois ; mise à la retraite : 3 mois (art. 7.8)."
+      ]
+    },
+    {
+      "id": "majorations",
+      "theme": "majorations",
+      "effet": {
+        "debut": "2018-02-16",
+        "condition": "Toutes entreprises : extension publiée au Journal officiel du 16 février 2018 ; adhérents : plus tôt."
+      },
+      "statut": "relu",
+      "verifie_le": "2027-01-02",
+      "source": [
+        {
+          "titre_texte": "Convention collective des ingénieurs et cadres du BTP de la Guyane du 5 mai 2014",
+          "num": "art. 3.2.2.2",
+          "url": "https://www.legifrance.gouv.fr/download/pdf/bocc?id=boc_20150002_0000_0006.pdf&isForGlobalBocc=false",
+          "extension": "2018-02-16"
+        },
+        {
+          "titre_texte": "Convention collective des ingénieurs et cadres du BTP de la Guyane du 5 mai 2014",
+          "num": "art. 3.2.2.5",
+          "url": "https://www.legifrance.gouv.fr/download/pdf/bocc?id=boc_20150002_0000_0006.pdf&isForGlobalBocc=false",
+          "extension": "2018-02-16"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "nuit",
+            "libelle": "Nuit exceptionnelle (21 h - 6 h), 1re à 8e heure",
+            "taux": 100,
+            "unite": "pourcent"
+          },
+          {
+            "type": "nuit",
+            "libelle": "Nuit exceptionnelle (21 h - 6 h), à partir de la 9e heure",
+            "taux": 125,
+            "unite": "pourcent"
+          },
+          {
+            "type": "astreinte",
+            "libelle": "Intervention pendant une astreinte",
+            "taux": 25,
+            "unite": "pourcent"
+          },
+          {
+            "type": "astreinte",
+            "libelle": "Intervention pendant une astreinte, de nuit, un dimanche ou un jour férié",
+            "taux": 100,
+            "unite": "pourcent"
+          }
+        ]
+      },
+      "notes": [
+        "Cadres en forfait jours : pas de majoration horaire. Intervention d'astreinte : une journée au-delà de 4 heures, sinon une demi-journée, doublée la nuit, le dimanche et les jours fériés.",
+        "Dimanche et jours fériés hors astreinte : aucun taux de branche (art. 3.2.2.6)."
+      ]
+    },
+    {
+      "id": "dimanche",
+      "theme": "dimanche",
+      "effet": {
+        "debut": "2018-02-16",
+        "condition": "Toutes entreprises : extension publiée au Journal officiel du 16 février 2018 ; adhérents : plus tôt."
+      },
+      "statut": "relu",
+      "verifie_le": "2027-01-02",
+      "source": [
+        {
+          "titre_texte": "Convention collective des ingénieurs et cadres du BTP de la Guyane du 5 mai 2014",
+          "num": "art. 3.2.2.6",
+          "url": "https://www.legifrance.gouv.fr/download/pdf/bocc?id=boc_20150002_0000_0006.pdf&isForGlobalBocc=false",
+          "extension": "2018-02-16"
+        },
+        {
+          "titre_texte": "Convention collective des ingénieurs et cadres du BTP de la Guyane du 5 mai 2014",
+          "num": "art. 3.2.2.1",
+          "url": "https://www.legifrance.gouv.fr/download/pdf/bocc?id=boc_20150002_0000_0006.pdf&isForGlobalBocc=false",
+          "extension": "2018-02-16"
+        },
+        {
+          "titre_texte": "Convention collective des ingénieurs et cadres du BTP de la Guyane du 5 mai 2014",
+          "num": "art. 3.2.2.2",
+          "url": "https://www.legifrance.gouv.fr/download/pdf/bocc?id=boc_20150002_0000_0006.pdf&isForGlobalBocc=false",
+          "extension": "2018-02-16"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "recours",
+            "libelle": "Travail du dimanche",
+            "valeur": "Dans le cadre légal et par accord d'entreprise, obligatoire pour fixer repos ou compensation des cadres en forfait jours ; aucune majoration de branche"
+          },
+          {
+            "type": "repos",
+            "libelle": "Repos hebdomadaire",
+            "valeur": "48 heures consécutives, dont le dimanche"
+          },
+          {
+            "type": "majoration",
+            "libelle": "Intervention d'astreinte le dimanche",
+            "taux": 100,
+            "condition": "Hors forfait jours ; en forfait jours, la journée ou demi-journée d'intervention est doublée"
+          }
+        ]
+      }
+    },
+    {
+      "id": "nuit",
+      "theme": "nuit",
+      "effet": {
+        "debut": "2018-02-16",
+        "condition": "Toutes entreprises : extension publiée au Journal officiel du 16 février 2018 ; adhérents : plus tôt."
+      },
+      "statut": "relu",
+      "verifie_le": "2027-01-02",
+      "source": [
+        {
+          "titre_texte": "Convention collective des ingénieurs et cadres du BTP de la Guyane du 5 mai 2014",
+          "num": "art. 3.2.2.5",
+          "url": "https://www.legifrance.gouv.fr/download/pdf/bocc?id=boc_20150002_0000_0006.pdf&isForGlobalBocc=false",
+          "extension": "2018-02-16"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "plage",
+            "libelle": "Travailleur de nuit",
+            "valeur": "3 heures entre 21 h et 6 h au moins 2 fois par semaine, ou 270 heures sur 12 mois"
+          },
+          {
+            "type": "contrepartie_repos",
+            "libelle": "Repos compensateur",
+            "valeur": "1 jour pour 235 à 314 heures de nuit dans l'année, 2 jours à partir de 315 heures"
+          },
+          {
+            "type": "contrepartie_financiere",
+            "libelle": "Compensation financière du travailleur de nuit",
+            "taux": 10,
+            "valeur": "10 % au moins, avec panier et indemnité de transport"
+          },
+          {
+            "type": "pause",
+            "libelle": "Pause",
+            "valeur": "30 minutes pour un poste d'au moins 6 heures"
+          },
+          {
+            "type": "autre",
+            "libelle": "Nuit exceptionnelle",
+            "valeur": "+ 100 % de la 1re à la 8e heure, + 125 % à partir de la 9e ; prévenance de 2 jours ; ne vise pas les cadres en forfait jours"
+          }
+        ]
+      }
+    },
+    {
+      "id": "temps",
+      "theme": "temps_travail",
+      "effet": {
+        "debut": "2018-02-16",
+        "condition": "Toutes entreprises : extension publiée au Journal officiel du 16 février 2018 ; adhérents : plus tôt."
+      },
+      "statut": "relu",
+      "verifie_le": "2027-01-02",
+      "source": [
+        {
+          "titre_texte": "Convention collective des ingénieurs et cadres du BTP de la Guyane du 5 mai 2014",
+          "num": "art. 3.2.1.2",
+          "url": "https://www.legifrance.gouv.fr/download/pdf/bocc?id=boc_20150002_0000_0006.pdf&isForGlobalBocc=false",
+          "extension": "2018-02-16"
+        },
+        {
+          "titre_texte": "Convention collective des ingénieurs et cadres du BTP de la Guyane du 5 mai 2014",
+          "num": "art. 3.2.1.6",
+          "url": "https://www.legifrance.gouv.fr/download/pdf/bocc?id=boc_20150002_0000_0006.pdf&isForGlobalBocc=false",
+          "extension": "2018-02-16"
+        },
+        {
+          "titre_texte": "Convention collective des ingénieurs et cadres du BTP de la Guyane du 5 mai 2014",
+          "num": "art. 3.2.2.2",
+          "url": "https://www.legifrance.gouv.fr/download/pdf/bocc?id=boc_20150002_0000_0006.pdf&isForGlobalBocc=false",
+          "extension": "2018-02-16"
+        },
+        {
+          "titre_texte": "Convention collective des ingénieurs et cadres du BTP de la Guyane du 5 mai 2014",
+          "num": "art. 3.2.2.4",
+          "url": "https://www.legifrance.gouv.fr/download/pdf/bocc?id=boc_20150002_0000_0006.pdf&isForGlobalBocc=false",
+          "extension": "2018-02-16"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "contingent_hs",
+            "libelle": "Contingent d'heures supplémentaires",
+            "heures": 145,
+            "valeur": "145 h par an, 180 h si l'horaire n'est pas annualisé"
+          },
+          {
+            "type": "duree_max",
+            "libelle": "Durées maximales",
+            "valeur": "10 h par jour, 48 h par semaine, 44 h en moyenne"
+          },
+          {
+            "type": "astreinte",
+            "libelle": "Astreintes",
+            "valeur": "Indemnité ou repos fixés par accord ; interventions majorées (voir Majorations)"
+          },
+          {
+            "type": "forfait_heures",
+            "libelle": "Forfait annuel en heures",
+            "heures": 1745,
+            "valeur": "1 745 h par an"
+          },
+          {
+            "type": "forfait_jours",
+            "libelle": "Forfait jours",
+            "jours": 217,
+            "taux": 15,
+            "valeur": "217 jours ; minimum majoré de 15 % ; rachat jusqu'à 235 jours, payés 10 % de plus ; valeur d'un jour : 1/22 du mois"
+          }
+        ]
+      },
+      "notes": [
+        "Arrêté d'extension : un accord d'entreprise doit préciser les cadres visés par le forfait jours, le suivi de la charge de travail et le droit à la déconnexion.",
+        "Jours de repos non pris du fait de l'employeur : payés 10 % de plus."
+      ]
+    },
+    {
+      "id": "primes",
+      "theme": "primes",
+      "effet": {
+        "debut": "2018-02-16",
+        "condition": "Toutes entreprises : extension publiée au Journal officiel du 16 février 2018 ; adhérents : plus tôt."
+      },
+      "statut": "relu",
+      "verifie_le": "2027-01-02",
+      "source": [
+        {
+          "titre_texte": "Convention collective des ingénieurs et cadres du BTP de la Guyane du 5 mai 2014",
+          "num": "art. 4.1.2",
+          "url": "https://www.legifrance.gouv.fr/download/pdf/bocc?id=boc_20150002_0000_0006.pdf&isForGlobalBocc=false",
+          "extension": "2018-02-16"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "vacances",
+            "libelle": "Prime de vacances : 30 % de l'indemnité de congés des 24 jours ouvrables",
+            "taux": 30,
+            "assiette": "Indemnité de congés payés des 24 jours ouvrables légaux",
+            "periodicite": "annuelle",
+            "anciennete_min_mois": 6,
+            "versement": "Avec l'indemnité de congés",
+            "formules": [
+              {
+                "nom": "Prime de vacances",
+                "calcul": "icp * 30%",
+                "variables": [
+                  {
+                    "id": "icp",
+                    "libelle": "Indemnité de congés payés des 24 jours ouvrables",
+                    "unite": "€"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "notes": [
+        "6 mois de présence dans une ou plusieurs entreprises relevant d'une caisse de congés payés du BTP. Pas de cumul avec un versement ayant le même objet."
+      ]
+    },
+    {
+      "id": "conges",
+      "theme": "conges",
+      "effet": {
+        "debut": "2018-02-16",
+        "condition": "Toutes entreprises : extension publiée au Journal officiel du 16 février 2018 ; adhérents : plus tôt."
+      },
+      "statut": "relu",
+      "verifie_le": "2027-01-02",
+      "source": [
+        {
+          "titre_texte": "Convention collective des ingénieurs et cadres du BTP de la Guyane du 5 mai 2014",
+          "num": "art. 4.1.1",
+          "url": "https://www.legifrance.gouv.fr/download/pdf/bocc?id=boc_20150002_0000_0006.pdf&isForGlobalBocc=false",
+          "extension": "2018-02-16"
+        },
+        {
+          "titre_texte": "Convention collective des ingénieurs et cadres du BTP de la Guyane du 5 mai 2014",
+          "num": "art. 4.1.3",
+          "url": "https://www.legifrance.gouv.fr/download/pdf/bocc?id=boc_20150002_0000_0006.pdf&isForGlobalBocc=false",
+          "extension": "2018-02-16"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "anciennete",
+            "libelle": "Congés d'ancienneté",
+            "jours": 2,
+            "unite": "ouvrables",
+            "condition": "Plus de 5 ans dans l'entreprise, ou plus de 10 ans dans le BTP"
+          },
+          {
+            "type": "anciennete",
+            "libelle": "Congés d'ancienneté",
+            "jours": 3,
+            "unite": "ouvrables",
+            "condition": "Plus de 10 ans dans l'entreprise, ou plus de 20 ans dans le BTP"
+          },
+          {
+            "type": "fractionnement",
+            "libelle": "Congé principal fractionné à la demande de l'employeur",
+            "jours": 2,
+            "unite": "ouvrables",
+            "condition": "Et une indemnité de 8/100 des appointements mensuels ; pas de cumul avec les jours légaux de fractionnement"
+          }
+        ]
+      },
+      "notes": [
+        "Ancienneté appréciée à la fin de la période de référence (31 mars) ; jours pris hors congé principal sauf accord de l'entreprise."
+      ]
+    },
+    {
+      "id": "absences",
+      "theme": "absences",
+      "effet": {
+        "debut": "2018-02-16",
+        "condition": "Toutes entreprises : extension publiée au Journal officiel du 16 février 2018 ; adhérents : plus tôt."
+      },
+      "statut": "relu",
+      "verifie_le": "2027-01-02",
+      "source": [
+        {
+          "titre_texte": "Convention collective des ingénieurs et cadres du BTP de la Guyane du 5 mai 2014",
+          "num": "art. 4.2",
+          "url": "https://www.legifrance.gouv.fr/download/pdf/bocc?id=boc_20150002_0000_0006.pdf&isForGlobalBocc=false",
+          "extension": "2018-02-16"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "evenement": "mariage_pacs",
+            "libelle": "Mariage ou Pacs",
+            "jours": 4,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "mariage_enfant",
+            "libelle": "Mariage d'un enfant",
+            "jours": 2,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "autre",
+            "libelle": "Mariage d'un petit-enfant",
+            "jours": 1,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_conjoint",
+            "libelle": "Décès du conjoint marié ou pacsé",
+            "jours": 3,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_enfant",
+            "libelle": "Décès d'un enfant",
+            "jours": 3,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_parent",
+            "libelle": "Décès du père, de la mère",
+            "jours": 3,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_beau_parent",
+            "libelle": "Décès d'un beau-parent",
+            "jours": 1,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_frere_soeur",
+            "libelle": "Décès d'un frère, d'une sœur",
+            "jours": 1,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_grand_parent",
+            "libelle": "Décès d'un grand-parent",
+            "jours": 1,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_petit_enfant",
+            "libelle": "Décès d'un petit-enfant",
+            "jours": 1,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "deces_autre",
+            "libelle": "Décès d'un beau-frère, d'une belle-sœur",
+            "jours": 1,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "naissance",
+            "libelle": "Naissance",
+            "jours": 3,
+            "unite": "ouvrables"
+          },
+          {
+            "evenement": "adoption",
+            "libelle": "Arrivée d'un enfant en vue d'adoption",
+            "jours": 3,
+            "unite": "ouvrables"
+          }
+        ]
+      },
+      "notes": [
+        "Quand la loi accorde plus (décès d'un enfant : 12 ou 14 jours ; parents, beaux-parents, frères et sœurs : 3 jours ; Pacs : 4 jours ; annonce du handicap d'un enfant), le minimum légal s'applique."
+      ]
+    },
+    {
+      "id": "feries",
+      "theme": "feries",
+      "effet": {
+        "debut": "2018-02-16",
+        "condition": "Toutes entreprises : extension publiée au Journal officiel du 16 février 2018 ; adhérents : plus tôt."
+      },
+      "statut": "relu",
+      "verifie_le": "2027-01-02",
+      "source": [
+        {
+          "titre_texte": "Convention collective des ingénieurs et cadres du BTP de la Guyane du 5 mai 2014",
+          "num": "art. 4.3",
+          "url": "https://www.legifrance.gouv.fr/download/pdf/bocc?id=boc_20150002_0000_0006.pdf&isForGlobalBocc=false",
+          "extension": "2018-02-16"
+        },
+        {
+          "titre_texte": "Convention collective des ingénieurs et cadres du BTP de la Guyane du 5 mai 2014",
+          "num": "art. 3.2.2.6",
+          "url": "https://www.legifrance.gouv.fr/download/pdf/bocc?id=boc_20150002_0000_0006.pdf&isForGlobalBocc=false",
+          "extension": "2018-02-16"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "chomes",
+            "libelle": "Abolition de l'esclavage",
+            "valeur": "Le 10 juin est un jour férié chômé"
+          }
+        ]
+      }
+    },
+    {
+      "id": "maladie",
+      "theme": "maladie",
+      "effet": {
+        "debut": "2018-02-16",
+        "condition": "Toutes entreprises : extension publiée au Journal officiel du 16 février 2018 ; adhérents : plus tôt."
+      },
+      "statut": "relu",
+      "verifie_le": "2027-01-02",
+      "source": [
+        {
+          "titre_texte": "Convention collective des ingénieurs et cadres du BTP de la Guyane du 5 mai 2014",
+          "num": "art. 5.4",
+          "url": "https://www.legifrance.gouv.fr/download/pdf/bocc?id=boc_20150002_0000_0006.pdf&isForGlobalBocc=false",
+          "extension": "2018-02-16"
+        },
+        {
+          "titre_texte": "Convention collective des ingénieurs et cadres du BTP de la Guyane du 5 mai 2014",
+          "num": "art. 5.3",
+          "url": "https://www.legifrance.gouv.fr/download/pdf/bocc?id=boc_20150002_0000_0006.pdf&isForGlobalBocc=false",
+          "extension": "2018-02-16"
+        }
+      ],
+      "parametres": {
+        "origine": "non_professionnelle",
+        "carence_jours": 0,
+        "anciennete_min_mois": 12,
+        "deduction_ij": "brutes",
+        "paliers": [
+          {
+            "anciennete_min_annees": 1,
+            "periodes": [
+              {
+                "jours": 90,
+                "taux": 100
+              }
+            ]
+          }
+        ],
+        "assiette": "non_precise",
+        "plafond_net": true,
+        "salaire_reference": "appointements mensuels (maintien intégral pendant 90 jours)",
+        "decompte": "année glissante (90 jours, consécutifs ou non)"
+      },
+      "notes": [
+        "Un an de présence dans l'entreprise, ou 5 ans de services dans le BTP.",
+        "Accident de sport : exclu si l'arrêt dépasse un mois.",
+        "Arrêté d'extension : le maintien légal (C. trav., art. L. 1226-1 et D. 1226-1) s'applique s'il est plus favorable."
+      ]
+    },
+    {
+      "id": "maladie.pro",
+      "theme": "maladie",
+      "effet": {
+        "debut": "2018-02-16",
+        "condition": "Toutes entreprises : extension publiée au Journal officiel du 16 février 2018 ; adhérents : plus tôt."
+      },
+      "statut": "relu",
+      "verifie_le": "2027-01-02",
+      "source": [
+        {
+          "titre_texte": "Convention collective des ingénieurs et cadres du BTP de la Guyane du 5 mai 2014",
+          "num": "art. 5.4",
+          "url": "https://www.legifrance.gouv.fr/download/pdf/bocc?id=boc_20150002_0000_0006.pdf&isForGlobalBocc=false",
+          "extension": "2018-02-16"
+        },
+        {
+          "titre_texte": "Convention collective des ingénieurs et cadres du BTP de la Guyane du 5 mai 2014",
+          "num": "art. 5.3",
+          "url": "https://www.legifrance.gouv.fr/download/pdf/bocc?id=boc_20150002_0000_0006.pdf&isForGlobalBocc=false",
+          "extension": "2018-02-16"
+        }
+      ],
+      "parametres": {
+        "origine": "professionnelle",
+        "carence_jours": 0,
+        "anciennete_min_mois": 0,
+        "deduction_ij": "brutes",
+        "paliers": [
+          {
+            "anciennete_min_annees": 0,
+            "periodes": [
+              {
+                "jours": 90,
+                "taux": 100
+              }
+            ]
+          }
+        ],
+        "assiette": "non_precise",
+        "plafond_net": true,
+        "salaire_reference": "appointements mensuels (maintien intégral pendant 90 jours)",
+        "decompte": "année glissante (90 jours, consécutifs ou non)"
+      },
+      "notes": [
+        "Accident de sport : exclu si l'arrêt dépasse un mois.",
+        "Arrêté d'extension : le maintien légal (C. trav., art. L. 1226-1 et D. 1226-1) s'applique s'il est plus favorable."
+      ]
+    },
+    {
+      "id": "maladie.maternite",
+      "theme": "maladie",
+      "effet": {
+        "debut": "2018-02-16",
+        "condition": "Toutes entreprises : extension publiée au Journal officiel du 16 février 2018 ; adhérents : plus tôt."
+      },
+      "statut": "relu",
+      "verifie_le": "2027-01-02",
+      "source": [
+        {
+          "titre_texte": "Convention collective des ingénieurs et cadres du BTP de la Guyane du 5 mai 2014",
+          "num": "art. 5.6",
+          "url": "https://www.legifrance.gouv.fr/download/pdf/bocc?id=boc_20150002_0000_0006.pdf&isForGlobalBocc=false",
+          "extension": "2018-02-16"
+        }
+      ],
+      "parametres": {
+        "cas": "maternite",
+        "carence_jours": 0,
+        "anciennete_min_mois": 12,
+        "deduction_ij": "brutes",
+        "paliers": [
+          {
+            "anciennete_min_annees": 1,
+            "periodes": [
+              {
+                "jours": 112,
+                "taux": 100
+              }
+            ]
+          }
+        ],
+        "assiette": "non_precise",
+        "plafond_net": true,
+        "salaire_reference": "appointements mensuels"
+      },
+      "notes": [
+        "Un an de présence dans l'entreprise ; 16 semaines au plus, avant ou après l'accouchement."
+      ]
+    },
+    {
+      "id": "anciennete-absences",
+      "theme": "anciennete_absences",
+      "effet": {
+        "debut": "2018-02-16",
+        "condition": "Toutes entreprises : extension publiée au Journal officiel du 16 février 2018 ; adhérents : plus tôt."
+      },
+      "statut": "relu",
+      "verifie_le": "2027-01-02",
+      "source": [
+        {
+          "titre_texte": "Convention collective des ingénieurs et cadres du BTP de la Guyane du 5 mai 2014",
+          "num": "art. 7.9",
+          "url": "https://www.legifrance.gouv.fr/download/pdf/bocc?id=boc_20150002_0000_0006.pdf&isForGlobalBocc=false",
+          "extension": "2018-02-16"
+        }
+      ],
+      "parametres": {
+        "pour": [
+          "indemnite_licenciement"
+        ],
+        "lignes": [
+          {
+            "absence": "maladie",
+            "prise_en_compte": "totale",
+            "article": "art. 7.9"
+          },
+          {
+            "absence": "accident_trajet",
+            "prise_en_compte": "totale",
+            "article": "art. 7.9"
+          }
+        ]
+      },
+      "notes": [
+        "Maladies, accidents, maternités, congés payés et congés exceptionnels de courte durée comptés. Fractions d'année arrondies au douzième le plus proche. Les autres absences suivent le Code du travail."
+      ]
+    },
+    {
+      "id": "indemnites",
+      "theme": "indemnites",
+      "effet": {
+        "debut": "2018-02-16",
+        "condition": "Toutes entreprises : extension publiée au Journal officiel du 16 février 2018 ; adhérents : plus tôt."
+      },
+      "statut": "relu",
+      "verifie_le": "2027-01-02",
+      "source": [
+        {
+          "titre_texte": "Convention collective des ingénieurs et cadres du BTP de la Guyane du 5 mai 2014",
+          "num": "art. 7.4",
+          "url": "https://www.legifrance.gouv.fr/download/pdf/bocc?id=boc_20150002_0000_0006.pdf&isForGlobalBocc=false",
+          "extension": "2018-02-16"
+        },
+        {
+          "titre_texte": "Convention collective des ingénieurs et cadres du BTP de la Guyane du 5 mai 2014",
+          "num": "art. 7.5",
+          "url": "https://www.legifrance.gouv.fr/download/pdf/bocc?id=boc_20150002_0000_0006.pdf&isForGlobalBocc=false",
+          "extension": "2018-02-16"
+        },
+        {
+          "titre_texte": "Convention collective des ingénieurs et cadres du BTP de la Guyane du 5 mai 2014",
+          "num": "art. 7.6",
+          "url": "https://www.legifrance.gouv.fr/download/pdf/bocc?id=boc_20150002_0000_0006.pdf&isForGlobalBocc=false",
+          "extension": "2018-02-16"
+        },
+        {
+          "titre_texte": "Convention collective des ingénieurs et cadres du BTP de la Guyane du 5 mai 2014",
+          "num": "art. 7.9",
+          "url": "https://www.legifrance.gouv.fr/download/pdf/bocc?id=boc_20150002_0000_0006.pdf&isForGlobalBocc=false",
+          "extension": "2018-02-16"
+        }
+      ],
+      "parametres": {
+        "salaire_reference": "moyenne_12",
+        "lignes": [
+          {
+            "motifs": [
+              "licenciement",
+              "inaptitude_non_pro",
+              "rupture_conventionnelle"
+            ],
+            "formule": "Licenciement (art. 7.5) : 3/10 de mois par année jusqu'à 10 ans, 6/10 au-delà, 15 mois au plus",
+            "anciennete_min_mois": 24,
+            "comparaison_legal": "variable",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0,
+                "legal": 0.25
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0.6,
+                "legal": 0.5,
+                "mois_58": 0.66
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 1.5,
+                "legal": 1.25,
+                "mois_58": 1.65
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 2.4,
+                "legal": 2.0,
+                "mois_58": 2.64
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 3.0,
+                "legal": 2.5,
+                "mois_58": 3.3
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 6.0,
+                "legal": 4.1667,
+                "mois_58": 6.6
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 9.0,
+                "legal": 5.8333,
+                "mois_58": 9.9
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 12.0,
+                "legal": 7.5,
+                "mois_58": 13.2
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 15.0,
+                "legal": 9.1667,
+                "mois_58": 16.5
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 15,
+                "legal": 12.5,
+                "mois_58": 16.5
+              }
+            ],
+            "courbes": [
+              {
+                "age_min": 18,
+                "segments": "0:0 24:0.6:0.025 121:3.05:0.05 361:15"
+              },
+              {
+                "age_min": 56,
+                "segments": "0:0 24:0.66:0.0275 121:3.355:0.055 361:16.5"
+              }
+            ]
+          },
+          {
+            "motifs": [
+              "inaptitude_pro"
+            ],
+            "formule": "Licenciement (art. 7.5) : 3/10 de mois par année jusqu'à 10 ans, 6/10 au-delà, 15 mois au plus",
+            "anciennete_min_mois": 24,
+            "comparaison_legal": "moins_favorable",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0.6,
+                "legal": 1.0,
+                "mois_58": 0.66
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 1.5,
+                "legal": 2.5,
+                "mois_58": 1.65
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 2.4,
+                "legal": 4.0,
+                "mois_58": 2.64
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 3.0,
+                "legal": 5.0,
+                "mois_58": 3.3
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 6.0,
+                "legal": 8.3333,
+                "mois_58": 6.6
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 9.0,
+                "legal": 11.6667,
+                "mois_58": 9.9
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 12.0,
+                "legal": 15.0,
+                "mois_58": 13.2
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 15.0,
+                "legal": 18.3333,
+                "mois_58": 16.5
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 15,
+                "legal": 25.0,
+                "mois_58": 16.5
+              }
+            ],
+            "courbes": [
+              {
+                "age_min": 18,
+                "segments": "0:0 24:0.6:0.025 121:3.05:0.05 361:15"
+              },
+              {
+                "age_min": 56,
+                "segments": "0:0 24:0.66:0.0275 121:3.355:0.055 361:16.5"
+              }
+            ]
+          },
+          {
+            "motifs": [
+              "depart_retraite"
+            ],
+            "formule": "Départ à la retraite (art. 7.6) : 1,5/10 de mois par année jusqu'à 10 ans, 3/10 au-delà, 8 mois au plus",
+            "anciennete_min_mois": 24,
+            "comparaison_legal": "plus_favorable",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0.3,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 0.75,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 1.2,
+                "legal": 0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 1.5,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 3.0,
+                "legal": 1
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 4.5,
+                "legal": 1.5
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 6.0,
+                "legal": 1.5
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 7.5,
+                "legal": 2
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 8,
+                "legal": 2
+              }
+            ],
+            "courbes": [
+              {
+                "segments": "0:0 24:0.3:0.0125 121:1.525:0.025 381:8"
+              }
+            ]
+          }
+        ],
+        "majoration_age": true,
+        "notes": [
+          "Plus de 55 ans : indemnité de licenciement majorée de 10 %.",
+          "Mise à la retraite : l'article 7.7 (2/10 puis 5/10 de mois au-delà de 10 ans, 12 mois au plus) est exclu de l'extension. L'indemnité légale s'applique ; une entreprise adhérente retient le plus favorable des deux.",
+          "Convention : dernier mois de salaire, plus 1/12 de la part variable ; la moyenne des 12 mois est retenue ici.",
+          "Arrêté d'extension : l'indemnité légale est due dès 8 mois d'ancienneté, même si la convention en demande davantage.",
+          "Inaptitude d'origine professionnelle : la loi double l'indemnité légale (L. 1226-14) ; l'indemnité de la convention est donnée sans doublement."
+        ]
+      },
+      "notes": [
+        "Montants en mois de salaire de référence, pour un salarié de 45 ans (et 58 ans si l'âge change le montant). Le minimum légal s'applique dès qu'il est plus favorable."
+      ]
+    }
+  ],
+  "sans_disposition": {
+    "anciennete": "Pas de prime d'ancienneté relevée dans la convention.",
+    "avantages": "Pas d'avantage en nature conventionnel relevé."
+  },
+  "notes": [
+    "Prévoyance et retraite : régime propre aux Antilles et à la Guyane (CRP-BTP), et non celui de PRO BTP en métropole ; taux non relevés.",
+    "Déplacement de plus d'une semaine : un voyage de détente par semaine (art. 6.1.3). Véhicule personnel : remboursé au moins au barème fiscal (art. 6.1.6)."
+  ]
+}

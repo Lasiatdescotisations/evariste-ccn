@@ -1373,6 +1373,72 @@
       }
     },
     {
+      "id": "majorations.poitou_charentes",
+      "theme": "majorations",
+      "effet": {
+        "debut": "2002-09-01"
+      },
+      "champ": {
+        "territoire": "Poitou-Charentes (Nouvelle-Aquitaine)",
+        "region": "Nouvelle-Aquitaine"
+      },
+      "statut": "relu",
+      "verifie_le": "2027-01-02",
+      "source": [
+        {
+          "texte": "KALITEXT000005647151",
+          "titre_texte": "Accord du 3 juin 2002 relatif aux astreintes dans la région Poitou-Charentes",
+          "article": "KALIARTI000005778445",
+          "num": "11"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "dimanche",
+            "libelle": "Intervention d'astreinte le dimanche, un jour férié ou la nuit",
+            "taux": 100,
+            "unite": "pourcent"
+          }
+        ]
+      }
+    },
+    {
+      "id": "majorations.nord_pas_de_calais",
+      "theme": "majorations",
+      "effet": {
+        "debut": "2015-01-01"
+      },
+      "champ": {
+        "territoire": "Nord et Pas-de-Calais",
+        "region": "Hauts-de-France",
+        "adherents": [
+          "Organisations patronales signataires"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2027-01-02",
+      "source": [
+        {
+          "texte": "KALITEXT000030068555",
+          "titre_texte": "Accord du 3 octobre 2014 relatif à la mise à jour de la convention (Nord - Pas-de-Calais)",
+          "article": "KALIARTI000030068566",
+          "num": "2.1",
+          "extension": null
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "dimanche",
+            "libelle": "Dimanche, jour férié ou nuit (20 h - 6 h), sans cumul",
+            "taux": 100,
+            "unite": "pourcent"
+          }
+        ]
+      }
+    },
+    {
       "id": "primes.1990",
       "theme": "primes",
       "effet": {
@@ -4342,7 +4408,94 @@
         ]
       },
       "notes": [
-        "Exemple relevé, non étendu : Nord et Pas-de-Calais, 100 % (accord du 3 octobre 2014), pour les entreprises adhérentes."
+        "Accords régionaux publiés sur Légifrance (recherche du 2 janvier 2027) : Nord et Pas-de-Calais, et Poitou-Charentes pour les astreintes (entreprises jusqu'à 10 salariés). Aucun accord trouvé dans les autres régions : faute d'accord d'entreprise, seules les majorations pour heures supplémentaires s'appliquent.",
+        "Île-de-France : la convention régionale du 28 juin 1993 prévoyait 100 % le dimanche (art. 3.1.3). Les organisations patronales l'ont dénoncée en février 2018, même si Légifrance l'affiche encore en vigueur : vérifiez l'accord ou l'usage de l'entreprise avant de l'appliquer."
+      ]
+    },
+    {
+      "id": "dimanche.nord_pas_de_calais",
+      "theme": "dimanche",
+      "effet": {
+        "debut": "2015-01-01"
+      },
+      "champ": {
+        "territoire": "Nord et Pas-de-Calais",
+        "region": "Hauts-de-France",
+        "adherents": [
+          "Organisations patronales signataires"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2027-01-02",
+      "source": [
+        {
+          "texte": "KALITEXT000030068555",
+          "titre_texte": "Accord du 3 octobre 2014 relatif à la mise à jour de la convention (Nord - Pas-de-Calais)",
+          "article": "KALIARTI000030068566",
+          "num": "2.1",
+          "extension": null
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "majoration",
+            "libelle": "Heures du dimanche",
+            "taux": 100,
+            "condition": "Pas de cumul entre heures supplémentaires, dimanche, férié et nuit : le taux le plus élevé est retenu"
+          },
+          {
+            "type": "recours",
+            "libelle": "Travail du dimanche",
+            "valeur": "Doit rester exceptionnel"
+          }
+        ]
+      }
+    },
+    {
+      "id": "dimanche.poitou_charentes",
+      "theme": "dimanche",
+      "effet": {
+        "debut": "2002-09-01"
+      },
+      "champ": {
+        "territoire": "Poitou-Charentes (Nouvelle-Aquitaine)",
+        "region": "Nouvelle-Aquitaine"
+      },
+      "statut": "relu",
+      "verifie_le": "2027-01-02",
+      "source": [
+        {
+          "texte": "KALITEXT000005647151",
+          "titre_texte": "Accord du 3 juin 2002 relatif aux astreintes dans la région Poitou-Charentes",
+          "article": "KALIARTI000005778445",
+          "num": "11"
+        },
+        {
+          "texte": "KALITEXT000005647151",
+          "titre_texte": "Accord du 3 juin 2002 relatif aux astreintes dans la région Poitou-Charentes",
+          "article": "KALIARTI000005778446",
+          "num": "12"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "majoration",
+            "libelle": "Intervention pendant une astreinte, un dimanche ou un jour férié",
+            "taux": 100,
+            "condition": "S'ajoute à la prime d'astreinte ; déplacement compté dans le temps payé"
+          },
+          {
+            "type": "prime",
+            "libelle": "Astreinte d'un dimanche ou d'un jour férié",
+            "valeur": "4 fois le taux horaire de base par jour, 4,5 fois par nuit",
+            "condition": "Au prorata si l'astreinte dure moins de 7 heures, avec un minimum de 2/7"
+          }
+        ]
+      },
+      "notes": [
+        "Accord du 3 juin 2002 sur les astreintes : il ne fixe rien pour le travail du dimanche hors astreinte."
       ]
     }
   ],
@@ -4352,8 +4505,9 @@
     "nuit": "Pas de disposition nationale sur le travail de nuit relevée : l'accord Nord - Pas-de-Calais du 3 octobre 2014 (100 %, 20 h - 6 h, panier de nuit) et l'accord de l'Isère du 9 décembre 2019 sont régionaux."
   },
   "notes": [
-    "Minima fixés par accord régional : les 13 régions de métropole sont relevées. Outre-mer : non couvert ici (conventions locales propres à chaque territoire).",
+    "Minima fixés par accord régional : les 13 régions de métropole sont relevées.",
     "Indemnités de petits déplacements : relevées pour les 13 régions (accords régionaux ou départementaux).",
-    "Cotisations : déduction forfaitaire spécifique des ouvriers du bâtiment, 7 % en 2026, 6 % en 2027, supprimée en 2032 (accord collectif, CSE ou accord du salarié), voir le Code du travail, rubrique Assiettes forfaitaires."
+    "Cotisations : déduction forfaitaire spécifique des ouvriers du bâtiment, 7 % en 2026, 6 % en 2027, supprimée en 2032 (accord collectif, CSE ou accord du salarié), voir le Code du travail, rubrique Assiettes forfaitaires.",
+    "Outre-mer : le BTP a ses propres conventions, voir 2328 (Guadeloupe), 0749 (Martinique), 2870 (Guyane) et 2389 (La Réunion). Aucune convention du BTP propre à Mayotte n'a été trouvée."
   ]
 }
