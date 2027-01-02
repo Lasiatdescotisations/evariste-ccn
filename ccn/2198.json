@@ -2467,6 +2467,83 @@
         "Périodes légales du congé ; aussi pour l'adoption.",
         "Durée légale du congé de maternité (16 semaines dans le cas général, codée 112 jours)."
       ]
+    },
+    {
+      "id": "dimanche.maitrise",
+      "theme": "dimanche",
+      "effet": {
+        "debut": "2001-02-06",
+        "debut_estime": true
+      },
+      "champ": {
+        "categories": [
+          "agent_maitrise"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2027-01-02",
+      "source": [
+        {
+          "texte": "KALITEXT000005672060",
+          "titre_texte": "Avenant \"Agents de maîtrise et techniciens\" Convention collective nationale du 6 février 2001",
+          "article": "KALIARTI000005832347",
+          "num": "10"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "majoration",
+            "libelle": "Dimanche exceptionnel",
+            "taux": 100,
+            "condition": "Les heures sont aussi payées en plus de la rémunération mensuelle"
+          },
+          {
+            "type": "repos",
+            "libelle": "Dimanche exceptionnel",
+            "valeur": "Repos correspondant à ces heures, dans la quinzaine qui suit"
+          }
+        ]
+      }
+    },
+    {
+      "id": "dimanche.employes",
+      "theme": "dimanche",
+      "effet": {
+        "debut": "2001-02-06",
+        "debut_estime": true
+      },
+      "champ": {
+        "categories": [
+          "ouvrier",
+          "employe"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2027-01-02",
+      "source": [
+        {
+          "texte": "KALITEXT000005672062",
+          "titre_texte": "Avenant \"Ouvriers et Employés\" Convention collective nationale du 6 février 2001",
+          "article": "KALIARTI000005832369",
+          "num": "10"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "majoration",
+            "libelle": "Heures supplémentaires exceptionnelles du dimanche",
+            "taux": 100,
+            "condition": "Se cumule avec les majorations légales pour heures supplémentaires"
+          },
+          {
+            "type": "prime",
+            "libelle": "Rappel au travail un dimanche",
+            "valeur": "Indemnité de rappel doublée"
+          }
+        ]
+      }
     }
   ],
   "sans_disposition": {

@@ -515,7 +515,7 @@ function essaiLegal(c,p,l){if(!CT)return null;const cs=catsDe(c,l),D=CT.essai.du
  return {lg,cls:"",txt:cl?`Accord du ${fd(cl)}, postérieur au 26/06/2008 : la durée conventionnelle plus courte s'impose (art. L. 1221-22)`:"Date de l'accord inconnue"}}
 const smicAu=d=>SM?SM.periodes.filter(p=>p.debut<=d).pop():null;
 const eqv=(p,h)=>{let b=p.base_horaire_mensuelle??151.67;if(Math.abs(b-151.67)<0.02)b=35*52/12;return Math.round(h*({horaire:1,mensuel:b,annuel:b*12}[p.unite])*100)/100};
-const TH=[["synthese","Synthèse"],["minima","Minima"],["anciennete","Ancienneté"],["maladie","Maladie"],["majorations","Majorations"],["preavis","Préavis"],["indemnites","Indemnités de rupture"],["taux","Taux conventionnels"],["periode_essai","Période d'essai"],["primes","Primes"],["deplacements","Déplacements"],["conges","Congés supp."],["absences","Absences rémunérées"],["feries","Jours fériés"],["avantages","Avantages, pauses"],["temps_travail","Temps de travail"],["nuit","Travail de nuit"],["anciennete_absences","Absences et ancienneté"],["assiette_minima","Assiette des minima (RAG)"],["contrats_particuliers","Contrats particuliers"]];
+const TH=[["synthese","Synthèse"],["minima","Minima"],["anciennete","Ancienneté"],["maladie","Maladie"],["majorations","Majorations"],["preavis","Préavis"],["indemnites","Indemnités de rupture"],["taux","Taux conventionnels"],["periode_essai","Période d'essai"],["primes","Primes"],["deplacements","Déplacements"],["conges","Congés supp."],["absences","Absences rémunérées"],["feries","Jours fériés"],["avantages","Avantages, pauses"],["temps_travail","Temps de travail"],["nuit","Travail de nuit"],["dimanche","Travail du dimanche"],["anciennete_absences","Absences et ancienneté"],["assiette_minima","Assiette des minima (RAG)"],["contrats_particuliers","Contrats particuliers"]];
 const ABL={maladie:"Maladie non professionnelle",accident_trajet:"Accident de trajet",accident_travail:"Accident du travail",maladie_professionnelle:"Maladie professionnelle",maternite:"Congé de maternité",paternite:"Congé de paternité",adoption:"Congé d'adoption",conge_parental_temps_plein:"Congé parental à temps plein",conge_parental_temps_partiel:"Congé parental à temps partiel",presence_parentale:"Congé de présence parentale",proche_aidant:"Congé de proche aidant",solidarite_familiale:"Congé de solidarité familiale",conge_sans_solde:"Congé sans solde",conge_sabbatique:"Congé sabbatique",creation_entreprise:"Congé pour création d'entreprise",greve:"Grève",mise_a_pied:"Mise à pied disciplinaire",service_national:"Service national, réserve",formation:"Formation",conges_payes:"Congés payés",absences_autorisees:"Absences autorisées",activite_partielle:"Activité partielle",absence_injustifiee:"Absence injustifiée",toutes_suspensions:"Toutes les suspensions du contrat",autre:"Autre"};
 const PEC={totale:"Comptée",moitie:"Comptée pour moitié",limitee:"Comptée dans une limite",aucune:"Non comptée (déduite)"};
 const POUR={tous:"tous les droits liés à l'ancienneté",prime_anciennete:"prime d'ancienneté",indemnite_licenciement:"indemnité de licenciement",preavis:"préavis",maladie:"maintien de salaire maladie",conges:"congés"};
@@ -557,8 +557,9 @@ const RI=[["contrats_particuliers",["apprenti","apprentis","apprentie","apprenti
  ["anciennete",["anciennete"],"","prime d'ancienneté",""],
  ["anciennete_absences",["absence","absences","suspension"],"","absences et ancienneté","anciennete_absences"],
  ["maladie",["maladie","arret","arrets","maintien","carence","ijss","subrogation","accident","maternite","paternite"],"","maintien de salaire","maladie"],
- ["majorations",["majoration","majorations","heures","supplementaires","supplementaire","sup","hs","dimanche","dimanches","complementaires"],"","majorations","hs"],
+ ["majorations",["majoration","majorations","heures","supplementaires","supplementaire","sup","hs","complementaires"],"","majorations","hs"],
  ["nuit",["nuit","nuits","nocturne"],"","travail de nuit","nuit"],
+ ["dimanche",["dimanche","dimanches","dominical","dominicaux"],"","travail du dimanche","nuit"],
  ["feries",["ferie","feries","mai","paques","pentecote","solidarite"],"","jours fériés","feries"],
  ["conges",["conges","cp","fractionnement"],"","congés supplémentaires","cp"],
  ["absences",["mariage","pacs","deces","naissance","demenagement","evenement","evenements","familial","familiaux","enfant","enfants"],"","absences rémunérées","absences"],
@@ -723,7 +724,7 @@ function nrBloc(c,k){const t=nrT(k);if(!t)return "";const x=nrC(c).precisions?.[
  <details><summary>Convention ou loi : le raisonnement</summary>${t.partage?`<h4>Point par point</h4><ul>${t.partage.map(p=>`<li>${e(p.objet)} : ${p.prime==="branche"?"la branche prime":"l'accord d'entreprise prime"}</li>`).join("")}</ul>`:""}<h4>Pourquoi</h4><ol>${nrL(t.raisonnement)}</ol>${t.plancher?`<h4>Ce que la loi garantit</h4><p>${e(t.plancher)}</p>`:""}<h4>Dans tous les cas</h4><ul>${nrL(ART.general)}</ul></details></div>`}
 const nrSyn=(c,k)=>nrT(k)&&!nrC(c).sans_accord_entreprise?`<li class="nrs"><span class="nrt">${NRT[nrT(k).regime]}</span>${nrT(k).comparer?" Comparez avec la loi.":""}</li>`:"";
 function nrSection(c){const n=nrC(c),t=n.sans_accord_entreprise?`<p>${e(n.sans_accord_entreprise)}</p>`:nrSujets(c);return ART&&t?`<section class="rule"><h3>Accords d'entreprise</h3>${t}</section>`:""}
-const CTS={minima:"smic",maladie:"maladie",majorations:"hs",preavis:"rupture",periode_essai:"essai",deplacements:"frais",conges:"cp",absences:"absences",feries:"feries",avantages:"avantages",temps_travail:"duree",nuit:"nuit",anciennete_absences:"anciennete_absences",assiette_minima:"smic",contrats_particuliers:"jeunes",indemnites:"rupture"};
+const CTS={minima:"smic",maladie:"maladie",majorations:"hs",preavis:"rupture",periode_essai:"essai",deplacements:"frais",conges:"cp",absences:"absences",feries:"feries",avantages:"avantages",temps_travail:"duree",nuit:"nuit",dimanche:"nuit",anciennete_absences:"anciennete_absences",assiette_minima:"smic",contrats_particuliers:"jeunes",indemnites:"rupture"};
 function nonTraites(c){return TH.filter(([k])=>k!=="synthese"&&!c.regles.some(r=>r.theme===k)&&!nbBr(c,k))}
 function nonTraiteVue(c,NT){const LEG={absences:sd=>absLegal(sd),anciennete_absences:sd=>ancLegalTab(sd),assiette_minima:()=>ragLegal(),contrats_particuliers:()=>contratsLegal()};
  return `<p class="cond">Rubriques sur lesquelles aucune règle de la convention n'a été relevée. Le Code du travail s'applique s'il prévoit une règle.</p>`+NT.map(([k,lab])=>{const sd=c.sans_disposition?.[k],cs=CTS[k]&&CT?.sections?.find(x=>x.id===CTS[k]);
@@ -862,7 +863,7 @@ function corps(c,r){
  if(r.theme==="indemnites")return indemCorps(p);
  if(r.theme==="taux")return tauxCorps(p);
  if(r.theme==="temps_travail")return gen(c,p.lignes,"Règle");
- if(r.theme==="nuit")return gen(c,p.lignes,"Règle");
+ if(r.theme==="nuit"||r.theme==="dimanche")return gen(c,p.lignes,"Règle");
  if(r.theme==="conges")return gen(c,p.lignes,"Congé");
  if(r.theme==="feries")return gen(c,p.lignes,"Règle");
  if(r.theme==="avantages")return gen(c,p.lignes,"Avantage");
@@ -1341,7 +1342,7 @@ function analyse(){const c=conv(),N=nivs(c).find(n=>n.id===S.niv),K0=N?.categori
   const t=resume(c,r);if(t?.length)add(r.theme,r,t.filter(Boolean).map(x=>({t:x,q:q<1})))}
  if(!S.niv&&nivs(c).length)prec.add("la classification");else if(!K||K==="tous"){if([...c.regles].some(r=>enCours(r)&&(r.champ?.categories||r.parametres.lignes?.some(l=>l.categories?.length||/cadre|ouvrier|employe|maitrise/.test(nrm(l.salaries||""))))))prec.add("la catégorie")}
  const vus=new Set();return {c,N,K,m,B,hors,prec,nx:nx.sort((a,b)=>a.mo-b.mo).filter(x=>!vus.has(x.t)&&vus.add(x.t))}}
-const MOM=[["paie","Chaque mois",["minima","anciennete","primes","majorations","nuit","deplacements","avantages","taux","assiette_minima"]],["absence","En cas d'absence",["maladie","conges","absences","feries","anciennete_absences"]],["depart","Au départ",["preavis","indemnites"]],["contrat","Au contrat",["periode_essai","temps_travail","contrats_particuliers"]]];
+const MOM=[["paie","Chaque mois",["minima","anciennete","primes","majorations","nuit","dimanche","deplacements","avantages","taux","assiette_minima"]],["absence","En cas d'absence",["maladie","conges","absences","feries","anciennete_absences"]],["depart","Au départ",["preavis","indemnites"]],["contrat","Au contrat",["periode_essai","temps_travail","contrats_particuliers"]]];
 const li=x=>`<li>${x.ad?`<span class="tag adhr">Adhérents</span> `:""}${x.l?`${e(x.l)} : `:""}${x.b?`<b>${e(x.b)}</b>`:""}${x.t?(x.b?`<small>, ${e(x.t)}</small>`:e(x.t)):""}${x.a?`<br><span class="tag ${x.cls||"warn"}">${e(x.a)}</span>`:""}${x.q?`<br><span class="tag warn">À vérifier : salariés visés à confirmer</span>`:""}</li>`;
 /* Calculateurs dans « Mon cas » : la situation vient du formulaire, chaque volet ne demande que ce qui manque */
 const MK={},MO=new Set(),MN={preavis:"le préavis",anciennete:"la prime d'ancienneté",maladie:"le maintien de salaire",indemnites:"l'indemnité de rupture"};

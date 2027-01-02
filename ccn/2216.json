@@ -2156,6 +2156,76 @@
           }
         ]
       }
+    },
+    {
+      "id": "dimanche",
+      "theme": "dimanche",
+      "effet": {
+        "debut": "2019-05-03"
+      },
+      "statut": "relu",
+      "verifie_le": "2027-01-02",
+      "source": [
+        {
+          "texte": "KALITEXT000005640939",
+          "titre_texte": "Convention collective nationale du commerce de détail et de gros à prédominance alimentaire du 12 juillet 2001",
+          "article": "KALIARTI000039115968",
+          "num": "5.13"
+        },
+        {
+          "texte": "KALITEXT000005640939",
+          "titre_texte": "Convention collective nationale du commerce de détail et de gros à prédominance alimentaire du 12 juillet 2001",
+          "article": "KALIARTI000039115964",
+          "num": "5.12"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "volontariat",
+            "libelle": "Dérogation du préfet et dimanches du maire",
+            "valeur": "Volontariat du salarié"
+          },
+          {
+            "type": "majoration",
+            "libelle": "Dimanche occasionnel",
+            "taux": 100,
+            "condition": "S'ajoute à la rémunération mensuelle"
+          },
+          {
+            "type": "repos",
+            "libelle": "Dimanche occasionnel",
+            "valeur": "Repos hebdomadaire reporté dans la quinzaine qui précède ou qui suit"
+          },
+          {
+            "type": "majoration",
+            "libelle": "Dimanche habituel, surface de vente de 400 m² au plus",
+            "taux": 20,
+            "condition": "Si le salarié n'a pas 1 jour et demi de repos consécutif dans la semaine"
+          },
+          {
+            "type": "majoration",
+            "libelle": "Dimanche habituel, surface de vente de plus de 400 m²",
+            "taux": 30,
+            "condition": "Au moins ; heures travaillées jusqu'à 13 h"
+          },
+          {
+            "type": "repos",
+            "libelle": "Dimanche habituel, commerce de détail",
+            "valeur": "1 journée et demie par semaine, en principe consécutive"
+          },
+          {
+            "type": "garantie",
+            "libelle": "48 heures consécutives avec le dimanche",
+            "valeur": "Toutes les 12 semaines au moins ; toutes les 8 semaines si le dimanche est travaillé habituellement (détail)"
+          },
+          {
+            "type": "majoration",
+            "libelle": "Temps de travail annualisé ou modulé",
+            "valeur": "Les majorations restent dues"
+          }
+        ]
+      }
     }
   ],
   "sans_disposition": {

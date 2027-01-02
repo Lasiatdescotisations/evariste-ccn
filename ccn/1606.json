@@ -747,6 +747,13 @@
           "titre_texte": "Convention collective nationale du bricolage (vente au détail en libre-service) du 30 septembre 1991",
           "article": "KALIARTI000026478970",
           "num": "6.5"
+        },
+        {
+          "texte": "KALITEXT000028840867",
+          "titre_texte": "Accord du 23 janvier 2014 relatif au travail du dimanche",
+          "article": "KALIARTI000028840875",
+          "num": "5",
+          "extension": "2014-06-03"
         }
       ],
       "parametres": {
@@ -768,6 +775,12 @@
           {
             "type": "jour_ferie",
             "libelle": "Jour férié travaillé (hors 1er mai) : paiement des heures en plus de la mensualisation",
+            "taux": 100,
+            "unite": "pourcent"
+          },
+          {
+            "type": "dimanche",
+            "libelle": "Dimanche travaillé (rémunération au moins doublée)",
             "taux": 100,
             "unite": "pourcent"
           }
@@ -1560,6 +1573,96 @@
         "Plus de 1 an d'ancienneté ; périodes légales du congé ; aussi pour l'adoption.",
         "Durée légale du congé de maternité (16 semaines dans le cas général, codée 112 jours)."
       ]
+    },
+    {
+      "id": "dimanche",
+      "theme": "dimanche",
+      "effet": {
+        "debut": "2014-06-03",
+        "debut_estime": true,
+        "condition": "Étendu par arrêté du 03/06/2014 ; les entreprises adhérentes des signataires ont pu l'appliquer plus tôt."
+      },
+      "statut": "relu",
+      "verifie_le": "2027-01-02",
+      "source": [
+        {
+          "texte": "KALITEXT000028840867",
+          "titre_texte": "Accord du 23 janvier 2014 relatif au travail du dimanche",
+          "article": "KALIARTI000028840875",
+          "num": "5",
+          "extension": "2014-06-03"
+        },
+        {
+          "texte": "KALITEXT000028840867",
+          "titre_texte": "Accord du 23 janvier 2014 relatif au travail du dimanche",
+          "article": "KALIARTI000028840873",
+          "num": "3",
+          "extension": "2014-06-03"
+        },
+        {
+          "texte": "KALITEXT000028840867",
+          "titre_texte": "Accord du 23 janvier 2014 relatif au travail du dimanche",
+          "article": "KALIARTI000028840874",
+          "num": "4",
+          "extension": "2014-06-03"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "volontariat",
+            "libelle": "Volontariat",
+            "valeur": "Écrit, recueilli chaque année",
+            "condition": "Sauf salariés recrutés pour la fin de semaine"
+          },
+          {
+            "type": "volontariat",
+            "libelle": "Retour en arrière",
+            "valeur": "À tout moment, par écrit, prévenance de 1 mois, sans justification"
+          },
+          {
+            "type": "majoration",
+            "libelle": "Heures du dimanche",
+            "taux": 100,
+            "condition": "Rémunération au moins doublée"
+          },
+          {
+            "type": "majoration",
+            "libelle": "Forfait annuel en jours",
+            "valeur": "1/22 de la rémunération mensuelle au moins par journée entière"
+          },
+          {
+            "type": "repos",
+            "libelle": "Repos du dimanche travaillé",
+            "valeur": "Reporté sur un autre jour ouvrable de la même semaine",
+            "condition": "2 jours de repos hebdomadaire, dont une journée complète"
+          },
+          {
+            "type": "repos",
+            "libelle": "Repos supplémentaire : 1 à 15 dimanches dans l'année",
+            "valeur": "0,5 jour",
+            "condition": "Pris l'année suivante ; sauf salariés recrutés pour la fin de semaine"
+          },
+          {
+            "type": "repos",
+            "libelle": "Repos supplémentaire : 16 à 25 dimanches",
+            "valeur": "1 jour",
+            "condition": "Pris l'année suivante"
+          },
+          {
+            "type": "repos",
+            "libelle": "Repos supplémentaire : plus de 25 dimanches",
+            "valeur": "1,5 jour",
+            "condition": "Pris l'année suivante"
+          },
+          {
+            "type": "garantie",
+            "libelle": "Dimanches non travaillés",
+            "valeur": "12 par année civile au moins, congés payés compris",
+            "condition": "Au prorata en cas d'entrée ou de départ en cours d'année"
+          }
+        ]
+      }
     }
   ],
   "sans_disposition": {

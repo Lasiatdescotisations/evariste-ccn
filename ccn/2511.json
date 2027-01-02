@@ -1391,6 +1391,49 @@
           }
         ]
       }
+    },
+    {
+      "id": "dimanche",
+      "theme": "dimanche",
+      "effet": {
+        "debut": "2024-01-19"
+      },
+      "statut": "relu",
+      "verifie_le": "2027-01-02",
+      "source": [
+        {
+          "texte": "KALITEXT000017577657",
+          "titre_texte": "Convention collective nationale du sport du 7 juillet 2005",
+          "article": "KALIARTI000049400335",
+          "num": "5.1"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "recours",
+            "libelle": "Recours",
+            "valeur": "Emplois liés à la pratique, l'animation, l'enseignement ou l'encadrement sportif"
+          },
+          {
+            "type": "garantie",
+            "libelle": "Travail habituel le dimanche",
+            "valeur": "Mention obligatoire au contrat de travail"
+          },
+          {
+            "type": "garantie",
+            "libelle": "Travail habituel le dimanche : au choix de l'employeur",
+            "valeur": "2 jours de repos consécutifs par semaine, ou 11 dimanches non travaillés par an",
+            "condition": "Hors congés payés ; au prorata pour un contrat de moins d'un an"
+          },
+          {
+            "type": "majoration",
+            "libelle": "Jour de repos hebdomadaire travaillé",
+            "taux": 50,
+            "condition": "Ou repos de 1 h 30 par heure travaillée"
+          }
+        ]
+      }
     }
   ],
   "sans_disposition": {

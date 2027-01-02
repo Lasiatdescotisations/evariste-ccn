@@ -2817,6 +2817,69 @@
       "notes": [
         "Aucun congé d'ancienneté dans le texte général de la convention : seules les deux anciennes conventions fusionnées en prévoient."
       ]
+    },
+    {
+      "id": "dimanche",
+      "theme": "dimanche",
+      "effet": {
+        "debut": "1984-09-27"
+      },
+      "statut": "relu",
+      "verifie_le": "2027-01-02",
+      "source": [
+        {
+          "texte": "KALITEXT000005673619",
+          "titre_texte": "Convention collective nationale de commerces de gros du 23 juin 1970",
+          "article": "KALIARTI000005836418",
+          "num": "46"
+        },
+        {
+          "texte": "KALITEXT000005673619",
+          "titre_texte": "Convention collective nationale de commerces de gros du 23 juin 1970",
+          "article": "KALIARTI000026801942",
+          "num": "44"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "majoration",
+            "libelle": "Dimanche habituel",
+            "taux": 10
+          },
+          {
+            "type": "majoration",
+            "libelle": "Dimanche exceptionnel",
+            "taux": 100,
+            "condition": "S'ajoute aux heures supplémentaires"
+          },
+          {
+            "type": "limite",
+            "libelle": "Dimanche exceptionnel",
+            "valeur": "3 par an au plus"
+          },
+          {
+            "type": "repos",
+            "libelle": "Dimanche exceptionnel",
+            "valeur": "1 journée de repos équivalente, si possible dans la quinzaine qui suit"
+          },
+          {
+            "type": "limite",
+            "libelle": "Moins de 18 ans",
+            "valeur": "Travail du dimanche interdit"
+          },
+          {
+            "type": "repos",
+            "libelle": "Repos hebdomadaire, secteur non alimentaire",
+            "valeur": "48 heures consécutives, dimanche compris"
+          },
+          {
+            "type": "repos",
+            "libelle": "Repos hebdomadaire, secteur alimentaire",
+            "valeur": "36 heures consécutives, dimanche compris, plus une demi-journée par semaine ou une journée toutes les 2 semaines"
+          }
+        ]
+      }
     }
   ],
   "sans_disposition": {

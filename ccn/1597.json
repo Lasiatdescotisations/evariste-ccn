@@ -4355,6 +4355,36 @@
         "Versement d'une indemnité équivalente à 2, 4 ou 6 jours, par la caisse de congés payés.",
         "5e semaine prise du 1er novembre au 31 mars à défaut d'accord, sans jours de fractionnement."
       ]
+    },
+    {
+      "id": "dimanche",
+      "theme": "dimanche",
+      "effet": {
+        "debut": "1991-03-01"
+      },
+      "statut": "relu",
+      "verifie_le": "2027-01-02",
+      "source": [
+        {
+          "texte": "KALITEXT000005645150",
+          "titre_texte": "Convention collective nationale des ouvriers employés par les entreprises du bâtiment non visées par le décret du 1er mars 1962 (c'est-à-dire occupant plus de 10 salariés) du 8 octobre 1990",
+          "article": "KALIARTI000005776763",
+          "num": "1.3"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "majoration",
+            "libelle": "Majoration du dimanche",
+            "valeur": "Renvoyée aux accords régionaux ou départementaux",
+            "condition": "Vérifiez l'accord de votre région"
+          }
+        ]
+      },
+      "notes": [
+        "Exemple relevé, non étendu : Nord et Pas-de-Calais, 100 % (accord du 3 octobre 2014), pour les entreprises adhérentes."
+      ]
     }
   ],
   "sans_disposition": {

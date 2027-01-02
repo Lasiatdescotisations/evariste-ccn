@@ -1759,6 +1759,56 @@
         ]
       },
       "verifie_le": "2026-12-24"
+    },
+    {
+      "id": "dimanche",
+      "theme": "dimanche",
+      "effet": {
+        "debut": "1984-01-01",
+        "debut_estime": true
+      },
+      "statut": "relu",
+      "verifie_le": "2027-01-02",
+      "source": [
+        {
+          "texte": "KALITEXT000005643372",
+          "titre_texte": "Convention collective nationale des détaillants et détaillants-fabricants de la confiserie, chocolaterie, biscuiterie du 1er janvier 1984",
+          "article": "KALIARTI000005772854",
+          "num": "24"
+        },
+        {
+          "texte": "KALITEXT000005643372",
+          "titre_texte": "Convention collective nationale des détaillants et détaillants-fabricants de la confiserie, chocolaterie, biscuiterie du 1er janvier 1984",
+          "article": "KALIARTI000005772855",
+          "num": "25"
+        },
+        {
+          "texte": "KALITEXT000005643372",
+          "titre_texte": "Convention collective nationale des détaillants et détaillants-fabricants de la confiserie, chocolaterie, biscuiterie du 1er janvier 1984",
+          "article": "KALIARTI000005772853",
+          "num": "23"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "majoration",
+            "libelle": "Heures du dimanche",
+            "taux": 50
+          },
+          {
+            "type": "majoration",
+            "libelle": "Nuit du dimanche (0 h à 5 h et 22 h à 24 h)",
+            "taux": 87.5,
+            "condition": "Du salaire de base"
+          },
+          {
+            "type": "garantie",
+            "libelle": "Dimanches de repos",
+            "valeur": "2 par mois"
+          }
+        ]
+      }
     }
   ],
   "sans_disposition": {

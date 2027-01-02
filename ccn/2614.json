@@ -5376,6 +5376,36 @@
         "Taux fixés par le régime BTP Prévoyance, hors texte de la convention ; lus sur le site de la FNTP, à confirmer auprès de PRO BTP.",
         "Reste en brouillon : taux fixés par PRO BTP hors convention, lus sur une source secondaire."
       ]
+    },
+    {
+      "id": "dimanche",
+      "theme": "dimanche",
+      "effet": {
+        "debut": "2007-06-15",
+        "debut_estime": true,
+        "condition": "Étendu par arrêté du 15/06/2007 ; les entreprises adhérentes des signataires ont pu l'appliquer plus tôt."
+      },
+      "statut": "relu",
+      "verifie_le": "2027-01-02",
+      "source": [
+        {
+          "texte": "KALITEXT000018926214",
+          "titre_texte": "Convention collective nationale des employés, techniciens et agents de maîtrise des travaux publics du 12 juillet 2006",
+          "article": "KALIARTI000018926395",
+          "num": "4.2.10 (1)",
+          "extension": "2007-06-15"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "majoration",
+            "libelle": "Heures exceptionnelles du dimanche",
+            "taux": 100,
+            "condition": "Pas de cumul avec les heures supplémentaires"
+          }
+        ]
+      }
     }
   ],
   "sans_disposition": {

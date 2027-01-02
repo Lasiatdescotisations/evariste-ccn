@@ -2299,6 +2299,50 @@
           }
         ]
       }
+    },
+    {
+      "id": "dimanche.calvados",
+      "theme": "dimanche",
+      "effet": {
+        "debut": "1989-10-13",
+        "debut_estime": true
+      },
+      "champ": {
+        "territoire": "Calvados"
+      },
+      "statut": "relu",
+      "verifie_le": "2027-01-02",
+      "source": [
+        {
+          "texte": "KALITEXT000005675227",
+          "titre_texte": "Avenant du 13 octobre 1989 relatif aux dispositions particulières au Calvados",
+          "article": "KALIARTI000005840370",
+          "num": "7"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "volontariat",
+            "libelle": "Volontariat",
+            "valeur": "Salarié volontaire sollicité au moins 2 jours à l'avance, sauf urgence"
+          },
+          {
+            "type": "majoration",
+            "libelle": "Heures exceptionnelles du dimanche",
+            "taux": 100,
+            "condition": "Heures payées double"
+          },
+          {
+            "type": "repos",
+            "libelle": "Dimanche exceptionnel",
+            "valeur": "1 journée de repos compensatrice, en plus"
+          }
+        ]
+      },
+      "notes": [
+        "Aucune disposition nationale sur le travail du dimanche n'a été relevée : hors du Calvados, le régime légal s'applique."
+      ]
     }
   ],
   "sans_disposition": {

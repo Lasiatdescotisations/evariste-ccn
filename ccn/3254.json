@@ -3299,6 +3299,36 @@
       "notes": [
         "Le barème légal s'applique s'il est plus favorable (art. D6222-26 pour l'apprentissage, D6325-15 et D6325-18 pour le contrat de professionnalisation)."
       ]
+    },
+    {
+      "id": "dimanche.poissonnerie",
+      "theme": "dimanche",
+      "effet": {
+        "debut": "2025-11-01"
+      },
+      "champ": {
+        "activite": "Poissonnerie"
+      },
+      "statut": "relu",
+      "verifie_le": "2027-01-02",
+      "source": [
+        {
+          "texte": "KALITEXT000050700202",
+          "titre_texte": "Convention collective nationale de la boucherie, boucherie-charcuterie-traiteur, poissonnerie (détail et gros), écailler, traiteur de la mer du 24 septembre 2024",
+          "article": "KALIARTI000050700482",
+          "num": "100"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "repos",
+            "libelle": "Semaine avec travail le dimanche",
+            "valeur": "Repos hebdomadaire porté à 1 jour et demi, plus 11 heures de repos quotidien",
+            "condition": "Réparti par accord des parties"
+          }
+        ]
+      }
     }
   ],
   "sans_disposition": {

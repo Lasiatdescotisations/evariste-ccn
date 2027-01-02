@@ -1902,6 +1902,145 @@
       "notes": [
         "Indemnité kilométrique sur le barème fiscal (art. 33.1 et 33.2)."
       ]
+    },
+    {
+      "id": "dimanche.territoires",
+      "theme": "dimanche",
+      "effet": {
+        "debut": "2023-03-01",
+        "condition": "Date du plus ancien accord cité ; chaque accord a sa propre date d'effet."
+      },
+      "champ": {
+        "territoire": "Accords territoriaux étendus"
+      },
+      "statut": "relu",
+      "verifie_le": "2027-01-02",
+      "source": [
+        {
+          "texte": "KALITEXT000054455236",
+          "titre_texte": "Alsace (ex-IDCC 8422) Avenant n° 18 du 13 novembre 2025 portant accord de séparation de champ de l'accord territorial étendu du 14 février 2008",
+          "article": "KALIARTI000054455275",
+          "num": "20"
+        },
+        {
+          "texte": "KALITEXT000048044752",
+          "titre_texte": "Corrèze, Creuse et Haute-Vienne (ex-IDCC 9191, 9231 et 9871) Accords collectifs du 24 mai 1967, du 27 octobre 1993 et du 18 février 1965 concernant les exploitations agricoles (Accord du 8 mars 2023)",
+          "article": "KALIARTI000048044769",
+          "num": "5.3"
+        },
+        {
+          "texte": "KALITEXT000050624176",
+          "titre_texte": "Gers (ex-IDCC 9321) Accord collectif territorial étendu du 12 juin 1954 des entreprises de travaux agricoles et ruraux (Avenant n° 126 du 12 mars 2024)",
+          "article": "KALIARTI000050624233",
+          "num": "8.1"
+        },
+        {
+          "texte": "KALITEXT000054455150",
+          "titre_texte": "Grand Est Avenant n° 5 du 25 septembre 2025",
+          "article": "KALIARTI000054455176",
+          "num": "14"
+        },
+        {
+          "texte": "KALITEXT000054455150",
+          "titre_texte": "Grand Est Avenant n° 5 du 25 septembre 2025",
+          "article": "KALIARTI000054455173",
+          "num": "12"
+        },
+        {
+          "texte": "KALITEXT000052119479",
+          "titre_texte": "Hauts-de-France (ex-IDCC 8313, 9021, 9601 et 9802) Accords collectifs du 21 septembre 1984, du 12 juillet 1973, du 29 juillet 1963 et du 16 juin 1982 concernant les entreprises de travaux agricoles et ruraux (Accord régional du 13 décembre 2024)",
+          "article": "KALIARTI000052119518",
+          "num": "18"
+        },
+        {
+          "texte": "KALITEXT000047377041",
+          "titre_texte": "Isère (ex-IDCC 9383) Accord collectif du 30 novembre 2012 des entreprises de travaux agricoles et ruraux de l'Isère (Avenant n° 10 du 5 octobre 2022)",
+          "article": "KALIARTI000047377064",
+          "num": "15"
+        },
+        {
+          "texte": "KALITEXT000047703262",
+          "titre_texte": "Landes (ex-IDCC 9401) Accord collectif des exploitations agricoles de polyculture, d'élevage, de cultures spécialisées, entreprises de travaux agricoles et forestiers, d'arboriculture et coopératives d'utilisation de matériel agricole des Landes (Accord du 23 novembre 2022)",
+          "article": "KALIARTI000047703288",
+          "num": "16"
+        },
+        {
+          "texte": "KALITEXT000054034908",
+          "titre_texte": "Meurthe-et-Moselle, Meuse, Moselle et Vosges (ex-IDCC 8416) Accord collectif du 26 juin 2018 concernant les exploitations de polyculture, d'élevage, fruitières et viticoles, les entreprises de travaux agricoles et les CUMA (Avenant n° 3 bis du 21 mars 2024)",
+          "article": "KALIARTI000054034940",
+          "num": "14"
+        },
+        {
+          "texte": "KALITEXT000048558476",
+          "titre_texte": "Pays de la Loire (ex-IDCC 8523) Accord collectif du 10 février 1987 des exploitations et entreprises sylvicoles (Avenant n° 42 du 28 février 2023)",
+          "article": "KALIARTI000048558494",
+          "num": "7"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "majoration",
+            "libelle": "Alsace : 1 à 5 dimanches dans l'année civile",
+            "taux": 25,
+            "condition": "Cumul avec les seules heures supplémentaires, ou repos équivalent"
+          },
+          {
+            "type": "majoration",
+            "libelle": "Alsace : plus de 5 dimanches",
+            "taux": 50,
+            "condition": "Cumul avec les seules heures supplémentaires, ou repos équivalent"
+          },
+          {
+            "type": "majoration",
+            "libelle": "Corrèze, Creuse et Haute-Vienne",
+            "taux": 50
+          },
+          {
+            "type": "majoration",
+            "libelle": "Gers : dimanche exceptionnel",
+            "taux": 50
+          },
+          {
+            "type": "majoration",
+            "libelle": "Grand Est",
+            "taux": 100,
+            "condition": "Repos suspendu 6 fois par an au plus, avec repos égal ; sans cumul avec nuit et férié"
+          },
+          {
+            "type": "majoration",
+            "libelle": "Hauts-de-France",
+            "taux": 50
+          },
+          {
+            "type": "majoration",
+            "libelle": "Isère",
+            "taux": 50,
+            "condition": "Sauf 6 dimanches par an et par salarié ; pas de cumul avec les heures supplémentaires"
+          },
+          {
+            "type": "majoration",
+            "libelle": "Landes",
+            "taux": 50
+          },
+          {
+            "type": "majoration",
+            "libelle": "Lorraine",
+            "taux": 50,
+            "condition": "Ou repos équivalent d'un commun accord ; sauf récolte, vendanges, transformation, vente et accueil touristique"
+          },
+          {
+            "type": "majoration",
+            "libelle": "Pays de la Loire",
+            "taux": 50,
+            "condition": "Plus un repos égal ; pas de cumul avec les heures supplémentaires"
+          }
+        ]
+      },
+      "notes": [
+        "Majorations des heures du dimanche fixées par les accords territoriaux étendus. La convention nationale n'en fixe pas.",
+        "Territoire absent de la liste : aucune majoration du dimanche relevée, le Code rural et le Code du travail s'appliquent."
+      ]
     }
   ],
   "sans_disposition": {

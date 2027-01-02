@@ -1797,6 +1797,44 @@
           }
         ]
       }
+    },
+    {
+      "id": "dimanche",
+      "theme": "dimanche",
+      "effet": {
+        "debut": "2022-01-01"
+      },
+      "statut": "relu",
+      "verifie_le": "2027-01-02",
+      "source": [
+        {
+          "texte": "KALITEXT000021180979",
+          "titre_texte": "Convention collective nationale des gardiens, concierges et employés d'immeubles (réécrite par l'avenant n° 74 du 27 avril 2009 portant modification de la convention)",
+          "article": "KALIARTI000044606210",
+          "num": "19"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "recours",
+            "libelle": "Permanence des dimanches et jours fériés",
+            "valeur": "Par roulement, si la sécurité l'exige",
+            "condition": "Plusieurs salariés sur l'ensemble immobilier et autorisation administrative"
+          },
+          {
+            "type": "prime",
+            "libelle": "Permanence : première formule",
+            "valeur": "1/30 de la rémunération globale brute mensuelle conventionnelle, et repos de même durée dans la quinzaine"
+          },
+          {
+            "type": "prime",
+            "libelle": "Permanence : seconde formule",
+            "valeur": "2/30 de la même rémunération, sans repos",
+            "condition": "Permanence partielle : au prorata"
+          }
+        ]
+      }
     }
   ],
   "notes": [

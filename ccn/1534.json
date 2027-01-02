@@ -1709,7 +1709,43 @@
       "notes": [
         "Reprise du barème légal."
       ]
+    },
+    {
+      "id": "dimanche",
+      "theme": "dimanche",
+      "effet": {
+        "debut": "2021-06-01"
+      },
+      "statut": "relu",
+      "verifie_le": "2027-01-02",
+      "source": [
+        {
+          "texte": "KALITEXT000037940461",
+          "titre_texte": "Convention collective nationale des entreprises de l'industrie et des commerces en gros des viandes du 27 juin 2018 (Avenant du 27 juin 2018)",
+          "article": "KALIARTI000044406201",
+          "num": "72"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "majoration",
+            "libelle": "Heures du dimanche",
+            "taux": 100
+          },
+          {
+            "type": "repos",
+            "libelle": "À la place de la majoration",
+            "valeur": "Repos de durée équivalente",
+            "condition": "Seulement par accord d'entreprise ou d'établissement"
+          },
+          {
+            "type": "recours",
+            "libelle": "Recours",
+            "valeur": "Il faut une dérogation légale au repos dominical (L. 3132-4 à L. 3132-27-1)"
+          }
+        ]
+      }
     }
-  ],
-  "sans_disposition": {}
+  ]
 }

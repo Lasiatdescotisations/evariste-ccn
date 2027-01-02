@@ -2346,6 +2346,100 @@
         ]
       },
       "verifie_le": "2026-12-24"
+    },
+    {
+      "id": "dimanche",
+      "theme": "dimanche",
+      "effet": {
+        "debut": "2021-11-10",
+        "debut_estime": true,
+        "condition": "Étendu par arrêté du 10/11/2021 ; les entreprises adhérentes des signataires ont pu l'appliquer plus tôt."
+      },
+      "statut": "relu",
+      "verifie_le": "2027-01-02",
+      "source": [
+        {
+          "texte": "KALITEXT000036835976",
+          "titre_texte": "Accord du 6 novembre 2017 relatif aux contreparties au travail dominical",
+          "article": "KALIARTI000036835982",
+          "num": "3",
+          "extension": "2021-11-10"
+        },
+        {
+          "texte": "KALITEXT000036835976",
+          "titre_texte": "Accord du 6 novembre 2017 relatif aux contreparties au travail dominical",
+          "article": "KALIARTI000036835981",
+          "num": "2",
+          "extension": "2021-11-10"
+        },
+        {
+          "texte": "KALITEXT000036835976",
+          "titre_texte": "Accord du 6 novembre 2017 relatif aux contreparties au travail dominical",
+          "article": "KALIARTI000036835983",
+          "num": "4",
+          "extension": "2021-11-10"
+        },
+        {
+          "texte": "KALITEXT000036835976",
+          "titre_texte": "Accord du 6 novembre 2017 relatif aux contreparties au travail dominical",
+          "article": "KALIARTI000036835984",
+          "num": "5",
+          "extension": "2021-11-10"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "volontariat",
+            "libelle": "Volontariat",
+            "valeur": "Écrit, sur le modèle annexé à l'accord",
+            "condition": "Sauf contrat conclu pour travailler en fin de semaine"
+          },
+          {
+            "type": "volontariat",
+            "libelle": "Retour en arrière",
+            "valeur": "Par écrit, prévenance de 1 mois, 3 semaines pour une salariée enceinte"
+          },
+          {
+            "type": "majoration",
+            "libelle": "Heures du dimanche",
+            "taux": 100,
+            "condition": "Du salaire de base ; au forfait jours, rémunération de la journée ou demi-journée doublée"
+          },
+          {
+            "type": "repos",
+            "libelle": "Récupération",
+            "valeur": "1 journée, en priorité dans les 15 jours avant ou après le dimanche",
+            "condition": "Sauf salariés recrutés pour la fin de semaine ; le caractère « non rémunéré » prévu par l'accord n'a pas été étendu"
+          },
+          {
+            "type": "garantie",
+            "libelle": "Dimanches non travaillés",
+            "valeur": "Au moins 3 par an",
+            "condition": "Sauf étudiants, contrats de fin de semaine et demande expresse du salarié"
+          },
+          {
+            "type": "garantie",
+            "libelle": "Durée du travail le dimanche",
+            "valeur": "4 heures au moins",
+            "condition": "Sauf demande expresse du salarié"
+          },
+          {
+            "type": "garantie",
+            "libelle": "Garde d'enfants",
+            "valeur": "Jusqu'à 7 fois le minimum garanti par dimanche, plus 1,5 par enfant supplémentaire",
+            "condition": "Moins de 12 ans (18 ans en cas de handicap), sur justificatif"
+          },
+          {
+            "type": "limite",
+            "libelle": "Moins de 18 ans",
+            "valeur": "Travail du dimanche interdit"
+          }
+        ]
+      },
+      "notes": [
+        "Commerce des articles de sports : ouvertures en zones touristiques, zones commerciales, zones touristiques internationales et gares."
+      ]
     }
   ],
   "sans_disposition": {

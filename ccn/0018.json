@@ -1941,10 +1941,89 @@
         "Seulement pour les salariés dont la rémunération dépasse le plafond de la sécurité sociale : part au-delà du salaire plafonné indemnisée à 95 % du net.",
         "Durée légale du congé de maternité (16 semaines dans le cas général, codée 112 jours)."
       ]
+    },
+    {
+      "id": "dimanche",
+      "theme": "dimanche",
+      "effet": {
+        "debut": "2026-01-08",
+        "debut_estime": true,
+        "condition": "Étendu par arrêté du 08/01/2026 ; les entreprises adhérentes des signataires ont pu l'appliquer plus tôt."
+      },
+      "champ": {
+        "activite": "Textiles artificiels et synthétiques"
+      },
+      "statut": "relu",
+      "verifie_le": "2027-01-02",
+      "source": [
+        {
+          "texte": "KALITEXT000050140563",
+          "titre_texte": "Accord du 18 juin 2024 relatif au travail en service continu et semi-continu et à certaines dispositions du contrat de travail",
+          "article": "KALIARTI000050140576",
+          "num": "4",
+          "extension": "2026-01-08"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "majoration",
+            "libelle": "Heures du dimanche",
+            "taux": 100,
+            "condition": "Du salaire minimum horaire de la convention, en atelier à feu continu ou non"
+          },
+          {
+            "type": "repos",
+            "libelle": "Repos hebdomadaire",
+            "valeur": "35 heures continues un autre jour de la semaine"
+          },
+          {
+            "type": "majoration",
+            "libelle": "Cumul",
+            "valeur": "Pas de cumul quand un jour férié tombe un dimanche"
+          }
+        ]
+      },
+      "notes": [
+        "Accord d'harmonisation du 18 juin 2024, pour les entreprises relevant auparavant de la convention des textiles artificiels et synthétiques.",
+        "Autres entreprises textiles : la convention nationale renvoie les majorations du dimanche aux accords régionaux (art. 76 ouvriers), non relevés ici."
+      ]
+    },
+    {
+      "id": "majorations.dimanche.2024",
+      "theme": "majorations",
+      "effet": {
+        "debut": "2026-01-08",
+        "debut_estime": true,
+        "condition": "Étendu par arrêté du 08/01/2026 ; les entreprises adhérentes des signataires ont pu l'appliquer plus tôt."
+      },
+      "champ": {
+        "activite": "Textiles artificiels et synthétiques"
+      },
+      "statut": "relu",
+      "verifie_le": "2027-01-02",
+      "source": [
+        {
+          "texte": "KALITEXT000050140563",
+          "titre_texte": "Accord du 18 juin 2024 relatif au travail en service continu et semi-continu et à certaines dispositions du contrat de travail",
+          "article": "KALIARTI000050140576",
+          "num": "4",
+          "extension": "2026-01-08"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "dimanche",
+            "libelle": "Dimanche ou jour férié, du salaire minimum horaire conventionnel",
+            "taux": 100,
+            "unite": "pourcent"
+          }
+        ]
+      }
     }
   ],
   "sans_disposition": {
-    "primes": "Pas de 13e mois ni de prime conventionnelle nationale relevée (panier de nuit : thème Nuit).",
-    "majorations": "Pas de majoration chiffrée relevée dans les textes en vigueur : taux légaux (L3121-36 pour les heures supplémentaires)."
+    "primes": "Pas de 13e mois ni de prime conventionnelle nationale relevée (panier de nuit : thème Nuit)."
   }
 }

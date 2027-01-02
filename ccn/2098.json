@@ -2133,11 +2133,151 @@
           }
         ]
       }
+    },
+    {
+      "id": "dimanche.appels",
+      "theme": "dimanche",
+      "effet": {
+        "debut": "2003-07-21",
+        "debut_estime": true,
+        "condition": "Étendu par arrêté du 21/07/2003 ; les entreprises adhérentes des signataires ont pu l'appliquer plus tôt."
+      },
+      "champ": {
+        "activite": "Centres d'appels"
+      },
+      "statut": "relu",
+      "verifie_le": "2027-01-02",
+      "source": [
+        {
+          "texte": "KALITEXT000005680214",
+          "titre_texte": "Avenant du 20 juin 2002 relatif aux salariés des centres d'appels non intégrés",
+          "article": "KALIARTI000005852322",
+          "num": "4",
+          "extension": "2003-07-21"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "majoration",
+            "libelle": "Heures du dimanche",
+            "taux": 100
+          }
+        ]
+      }
+    },
+    {
+      "id": "dimanche.accueil",
+      "theme": "dimanche",
+      "effet": {
+        "debut": "2003-10-06",
+        "debut_estime": true,
+        "condition": "Étendu par arrêté du 06/10/2003 ; les entreprises adhérentes des signataires ont pu l'appliquer plus tôt."
+      },
+      "champ": {
+        "activite": "Accueil événementiel"
+      },
+      "statut": "relu",
+      "verifie_le": "2027-01-02",
+      "source": [
+        {
+          "texte": "KALITEXT000005680353",
+          "titre_texte": "Accord du 20 septembre 2002 relatif aux dispositions spécifiques à l'accueil événementiel",
+          "article": "KALIARTI000005852558",
+          "num": "3",
+          "extension": "2003-10-06"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "limite",
+            "libelle": "Dimanches travaillés",
+            "valeur": "20 par an et par salarié au plus"
+          },
+          {
+            "type": "majoration",
+            "libelle": "Du 1er au 12e dimanche",
+            "valeur": "Aucune majoration"
+          },
+          {
+            "type": "majoration",
+            "libelle": "Du 13e au 20e dimanche",
+            "taux": 50,
+            "condition": "De la rémunération brute"
+          }
+        ]
+      }
+    },
+    {
+      "id": "majorations.accueil.2002",
+      "theme": "majorations",
+      "effet": {
+        "debut": "2003-10-06",
+        "debut_estime": true,
+        "condition": "Étendu par arrêté du 06/10/2003 ; les entreprises adhérentes des signataires ont pu l'appliquer plus tôt."
+      },
+      "champ": {
+        "activite": "Accueil événementiel"
+      },
+      "statut": "relu",
+      "verifie_le": "2027-01-02",
+      "source": [
+        {
+          "texte": "KALITEXT000005680353",
+          "titre_texte": "Accord du 20 septembre 2002 relatif aux dispositions spécifiques à l'accueil événementiel",
+          "article": "KALIARTI000005852558",
+          "num": "3",
+          "extension": "2003-10-06"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "dimanche",
+            "libelle": "Du 13e au 20e dimanche travaillé dans l'année (aucune majoration avant)",
+            "taux": 50,
+            "unite": "pourcent"
+          }
+        ]
+      }
+    },
+    {
+      "id": "majorations.appels.2002",
+      "theme": "majorations",
+      "effet": {
+        "debut": "2003-07-21",
+        "debut_estime": true,
+        "condition": "Étendu par arrêté du 21/07/2003 ; les entreprises adhérentes des signataires ont pu l'appliquer plus tôt."
+      },
+      "champ": {
+        "activite": "Centres d'appels"
+      },
+      "statut": "relu",
+      "verifie_le": "2027-01-02",
+      "source": [
+        {
+          "texte": "KALITEXT000005680214",
+          "titre_texte": "Avenant du 20 juin 2002 relatif aux salariés des centres d'appels non intégrés",
+          "article": "KALIARTI000005852322",
+          "num": "4",
+          "extension": "2003-07-21"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "dimanche",
+            "libelle": "Dimanche ou jour férié",
+            "taux": 100,
+            "unite": "pourcent"
+          }
+        ]
+      }
     }
   ],
   "sans_disposition": {
     "anciennete": "Pas de prime d'ancienneté conventionnelle.",
-    "majorations": "Heures supplémentaires : taux légaux (art. 36), récupérables en repos majoré. Pas de majoration de nuit ou de dimanche relevée dans le texte de base.",
     "primes": "Pas de 13e mois ni de prime de vacances conventionnelle."
   }
 }

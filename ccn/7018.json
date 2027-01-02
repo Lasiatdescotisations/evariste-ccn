@@ -2082,6 +2082,56 @@
           }
         ]
       }
+    },
+    {
+      "id": "dimanche",
+      "theme": "dimanche",
+      "effet": {
+        "debut": "2009-03-25"
+      },
+      "statut": "relu",
+      "verifie_le": "2027-01-02",
+      "source": [
+        {
+          "texte": "KALITEXT000020377916",
+          "titre_texte": "Convention collective nationale des entreprises du paysage du 10 octobre 2008",
+          "article": "KALIARTI000020378022",
+          "num": "43"
+        },
+        {
+          "texte": "KALITEXT000020377916",
+          "titre_texte": "Convention collective nationale des entreprises du paysage du 10 octobre 2008",
+          "article": "KALIARTI000042201382",
+          "num": "62"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "majoration",
+            "libelle": "Heures exceptionnelles du dimanche",
+            "taux": 100,
+            "condition": "De la rémunération horaire de base"
+          },
+          {
+            "type": "majoration",
+            "libelle": "Entreprises de paysagisme d'intérieur",
+            "taux": 50,
+            "condition": "De la rémunération horaire de base"
+          },
+          {
+            "type": "limite",
+            "libelle": "Suspension du repos dominical",
+            "valeur": "9 fois par an au plus",
+            "condition": "Circonstances exceptionnelles ; information de l'administration et consultation du CSE s'il existe"
+          },
+          {
+            "type": "repos",
+            "libelle": "Repos de remplacement",
+            "valeur": "Repos équivalent dans les 6 jours ouvrables suivants"
+          }
+        ]
+      }
     }
   ],
   "sans_disposition": {

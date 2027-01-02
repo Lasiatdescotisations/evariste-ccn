@@ -2273,6 +2273,43 @@
         ]
       },
       "verifie_le": "2026-12-24"
+    },
+    {
+      "id": "dimanche",
+      "theme": "dimanche",
+      "effet": {
+        "debut": "2025-11-23"
+      },
+      "statut": "relu",
+      "verifie_le": "2027-01-02",
+      "source": [
+        {
+          "texte": "KALITEXT000050140835",
+          "titre_texte": "Avenant rectificatif n° 1 du 23 mai 2024 à l'avenant du 3 novembre 2022 relatif à la mise à jour de la convention collective",
+          "article": "KALIARTI000050140840",
+          "num": "2"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "repos",
+            "libelle": "Repos par roulement : contrepartie",
+            "valeur": "2 jours consécutifs comportant un dimanche, toutes les 4 semaines",
+            "condition": "À défaut, toutes les 4 semaines en moyenne sur l'année, hors congés payés"
+          },
+          {
+            "type": "garantie",
+            "libelle": "Week-ends de repos",
+            "valeur": "11 par an au moins (samedi-dimanche ou dimanche-lundi)"
+          },
+          {
+            "type": "repos",
+            "libelle": "Semaine d'un jour férié ou d'un événement",
+            "valeur": "Le repos est déplacé sur la semaine précédente ou suivante, ou à une date convenue"
+          }
+        ]
+      }
     }
   ],
   "sans_disposition": {

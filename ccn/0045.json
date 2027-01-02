@@ -1368,6 +1368,12 @@
           "titre_texte": "Avenant ouvriers de la convention collective nationale du caoutchouc",
           "article": "KALIARTI000029466601",
           "num": "Avenant ouvriers, art. 8"
+        },
+        {
+          "texte": "KALITEXT000005673836",
+          "titre_texte": "Avenant ouvriers CONVENTION COLLECTIVE NATIONALE du 6 mars 1953",
+          "article": "KALIARTI000029466597",
+          "num": "9"
         }
       ],
       "parametres": {
@@ -1381,6 +1387,18 @@
           {
             "type": "heures_supplementaires",
             "libelle": "Au-delà",
+            "taux": 50,
+            "unite": "pourcent"
+          },
+          {
+            "type": "dimanche",
+            "libelle": "Dimanche ou jour férié, hors horaire habituel",
+            "taux": 25,
+            "unite": "pourcent"
+          },
+          {
+            "type": "dimanche",
+            "libelle": "Dimanche ou jour férié, avec prise du repos compensateur",
             "taux": 50,
             "unite": "pourcent"
           }
@@ -2465,6 +2483,56 @@
       "notes": [
         "Collaborateurs : appointements payés pendant 14 semaines après 1 an de présence."
       ]
+    },
+    {
+      "id": "dimanche",
+      "theme": "dimanche",
+      "effet": {
+        "debut": "2014-02-26"
+      },
+      "statut": "relu",
+      "verifie_le": "2027-01-02",
+      "source": [
+        {
+          "texte": "KALITEXT000005673836",
+          "titre_texte": "Avenant ouvriers CONVENTION COLLECTIVE NATIONALE du 6 mars 1953",
+          "article": "KALIARTI000029466597",
+          "num": "9"
+        },
+        {
+          "texte": "KALITEXT000005673836",
+          "titre_texte": "Avenant ouvriers CONVENTION COLLECTIVE NATIONALE du 6 mars 1953",
+          "article": "KALIARTI000029466605",
+          "num": "7"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "majoration",
+            "libelle": "Heures du dimanche, de jour ou de nuit",
+            "taux": 25,
+            "condition": "Si l'horaire habituel de l'atelier ne comporte pas de travail le dimanche ; s'ajoute aux heures supplémentaires"
+          },
+          {
+            "type": "majoration",
+            "libelle": "Avec prise du repos compensateur correspondant",
+            "taux": 50,
+            "condition": "Au lieu de 25 %"
+          },
+          {
+            "type": "prime",
+            "libelle": "Rappel au travail un dimanche",
+            "valeur": "Indemnité de 2 heures de salaire",
+            "condition": "1 heure les autres jours, de jour"
+          },
+          {
+            "type": "recours",
+            "libelle": "Exclus",
+            "valeur": "Gardiennage, surveillance et service d'incendie"
+          }
+        ]
+      }
     }
   ],
   "sans_disposition": {

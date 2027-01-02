@@ -1586,6 +1586,43 @@
         "Indemnité de repas : montant fixé au contrat si l'assistant maternel fournit les repas.",
         "Véhicule personnel : indemnité kilométrique entre le barème de l'administration et le barème fiscal, partagée selon le nombre d'enfants transportés."
       ]
+    },
+    {
+      "id": "dimanche",
+      "theme": "dimanche",
+      "effet": {
+        "debut": "2022-01-01"
+      },
+      "statut": "relu",
+      "verifie_le": "2027-01-02",
+      "source": [
+        {
+          "texte": "KALITEXT000043941642",
+          "titre_texte": "Convention collective de la branche du secteur des particuliers employeurs et de l'emploi à domicile du 15 mars 2021",
+          "article": "KALIARTI000043942113",
+          "num": "46"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "repos",
+            "libelle": "Repos hebdomadaire",
+            "valeur": "De préférence le dimanche, prévu au contrat"
+          },
+          {
+            "type": "volontariat",
+            "libelle": "Repos travaillé",
+            "valeur": "À titre exceptionnel, avec l'accord écrit du salarié"
+          },
+          {
+            "type": "majoration",
+            "libelle": "Repos travaillé",
+            "taux": 25,
+            "condition": "Du salaire dû, ou repos rémunéré majoré dans la même proportion"
+          }
+        ]
+      }
     }
   ],
   "sans_disposition": {

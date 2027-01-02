@@ -944,6 +944,12 @@
           "titre_texte": "Convention collective nationale de la métallurgie du 7 février 2022",
           "article": "KALIARTI000046314758",
           "num": "110"
+        },
+        {
+          "texte": "KALITEXT000046314281",
+          "titre_texte": "Convention collective nationale de la métallurgie du 7 février 2022",
+          "article": "KALIARTI000046314844",
+          "num": "146"
         }
       ],
       "parametres": {
@@ -966,6 +972,12 @@
             "libelle": "Travailleur de nuit : réduction d'horaire de 20 minutes par semaine travaillée de nuit (jusqu'à 16 h de repos par an)",
             "taux": 0,
             "unite": "repos_pourcent"
+          },
+          {
+            "type": "dimanche",
+            "libelle": "Dimanche exceptionnel, du salaire de base (le taux le plus élevé, sans cumul avec nuit ou férié)",
+            "taux": 100,
+            "unite": "pourcent"
           }
         ]
       },
@@ -2262,6 +2274,54 @@
         ]
       },
       "verifie_le": "2026-12-24"
+    },
+    {
+      "id": "dimanche",
+      "theme": "dimanche",
+      "effet": {
+        "debut": "2024-01-01"
+      },
+      "statut": "relu",
+      "verifie_le": "2027-01-02",
+      "source": [
+        {
+          "texte": "KALITEXT000046314281",
+          "titre_texte": "Convention collective nationale de la métallurgie du 7 février 2022",
+          "article": "KALIARTI000046314844",
+          "num": "146"
+        },
+        {
+          "texte": "KALITEXT000046314281",
+          "titre_texte": "Convention collective nationale de la métallurgie du 7 février 2022",
+          "article": "KALIARTI000046314738",
+          "num": "105"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "majoration",
+            "libelle": "Heures exceptionnelles du dimanche",
+            "taux": 100,
+            "condition": "Du salaire de base ; il est tenu compte des avantages déjà versés pour le travail habituel du dimanche"
+          },
+          {
+            "type": "majoration",
+            "libelle": "Repos hebdomadaire fixé un autre jour",
+            "valeur": "Même majoration pour le travail exceptionnel de ce jour de repos"
+          },
+          {
+            "type": "majoration",
+            "libelle": "Cumul",
+            "valeur": "Cumul possible avec les heures supplémentaires ; entre nuit, dimanche et férié, seul le taux le plus élevé est retenu"
+          },
+          {
+            "type": "repos",
+            "libelle": "Repos hebdomadaire",
+            "valeur": "Le dimanche, sauf dérogations légales ou conventionnelles"
+          }
+        ]
+      }
     }
   ],
   "sans_disposition": {

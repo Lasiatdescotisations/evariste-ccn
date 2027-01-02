@@ -288,6 +288,12 @@
           "article": "KALIARTI000027040676",
           "num": "Partie 2, chap. II, section 2, III",
           "extension": "2014-04-30"
+        },
+        {
+          "texte": "KALITEXT000026943196",
+          "titre_texte": "Convention collective nationale des entreprises de services à la personne du 20 septembre 2012",
+          "article": "KALIARTI000027034191",
+          "num": "Texte"
         }
       ],
       "parametres": {
@@ -301,6 +307,12 @@
           {
             "type": "jour_ferie",
             "libelle": "Autres jours fériés travaillés (dès le 1er de l'année)",
+            "taux": 10,
+            "unite": "pourcent"
+          },
+          {
+            "type": "dimanche",
+            "libelle": "Dimanche travaillé (au moins, dès le premier de l'année)",
             "taux": 10,
             "unite": "pourcent"
           }
@@ -854,6 +866,49 @@
             "libelle": "Majoration des heures de nuit",
             "valeur": "5 % du taux horaire, travailleurs de nuit ou non",
             "taux": 5
+          }
+        ]
+      }
+    },
+    {
+      "id": "dimanche",
+      "theme": "dimanche",
+      "effet": {
+        "debut": "2014-11-01"
+      },
+      "statut": "relu",
+      "verifie_le": "2027-01-02",
+      "source": [
+        {
+          "texte": "KALITEXT000026943196",
+          "titre_texte": "Convention collective nationale des entreprises de services à la personne du 20 septembre 2012",
+          "article": "KALIARTI000027034191",
+          "num": "Texte"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "recours",
+            "libelle": "Recours",
+            "valeur": "Publics fragiles ou dépendants, et garde d'enfants"
+          },
+          {
+            "type": "limite",
+            "libelle": "Dimanches travaillés",
+            "valeur": "2 par mois au plus",
+            "condition": "Sauf accord du salarié"
+          },
+          {
+            "type": "majoration",
+            "libelle": "Heures du dimanche",
+            "taux": 10,
+            "condition": "Au moins, dès le premier dimanche de l'année"
+          },
+          {
+            "type": "volontariat",
+            "libelle": "Refus du dimanche",
+            "valeur": "Possible au contrat, dans les plages d'indisponibilité"
           }
         ]
       }

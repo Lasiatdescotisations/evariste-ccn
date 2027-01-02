@@ -1893,7 +1893,66 @@
           }
         ]
       }
+    },
+    {
+      "id": "dimanche",
+      "theme": "dimanche",
+      "effet": {
+        "debut": "2022-06-01"
+      },
+      "statut": "relu",
+      "verifie_le": "2027-01-02",
+      "source": [
+        {
+          "texte": "KALITEXT000005658770",
+          "titre_texte": "Convention collective nationale de l'hospitalisation privée du 18 avril 2002",
+          "article": "KALIARTI000046296782",
+          "num": "82"
+        },
+        {
+          "texte": "KALITEXT000005658770",
+          "titre_texte": "Convention collective nationale de l'hospitalisation privée du 18 avril 2002",
+          "article": "KALIARTI000005802040",
+          "num": "52",
+          "extension": "2003-10-29"
+        },
+        {
+          "texte": "KALITEXT000005660087",
+          "titre_texte": "Annexe concernant les établissements privés accueillant des personnes âgées (médico-social - EHPAD) - Avenant du 10 décembre 2002",
+          "article": "KALIARTI000033785903",
+          "num": "52 bis"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "prime",
+            "libelle": "Indemnité du dimanche travaillé",
+            "valeur": "0,60 point par heure ou fraction d'heure",
+            "condition": "Cumul possible quand un jour férié tombe un dimanche"
+          },
+          {
+            "type": "garantie",
+            "libelle": "Dimanches de repos",
+            "valeur": "1 toutes les 2 semaines au moins",
+            "condition": "Services à fonctionnement continu ; dérogation par accord d'entreprise, ou après consultation du CSE pour des volontaires"
+          },
+          {
+            "type": "garantie",
+            "libelle": "Médico-social : dimanches de repos",
+            "valeur": "1 toutes les 2 semaines ; 1 toutes les 3 semaines en cas d'organisation spécifique",
+            "condition": "Sauf volontaires recrutés pour le week-end"
+          },
+          {
+            "type": "garantie",
+            "libelle": "Médico-social : repos par roulement",
+            "valeur": "30 % de dimanches non travaillés par an au moins et 1 par mois, ou la moitié des repos du cycle donnés un dimanche"
+          }
+        ]
+      },
+      "notes": [
+        "Médico-social : annexe du 10 décembre 2002."
+      ]
     }
-  ],
-  "sans_disposition": {}
+  ]
 }

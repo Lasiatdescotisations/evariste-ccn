@@ -1885,6 +1885,63 @@
       "notes": [
         "Train : 2e classe SNCF. Le texte cite aussi « 64,79 € pour l'indemnité » sans en préciser l'objet."
       ]
+    },
+    {
+      "id": "dimanche",
+      "theme": "dimanche",
+      "effet": {
+        "debut": "2012-09-04",
+        "debut_estime": true
+      },
+      "champ": {
+        "adherents": [
+          "FEHAP"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2027-01-02",
+      "source": [
+        {
+          "texte": "KALITEXT000028059602",
+          "titre_texte": "Recommandation patronale du 4 septembre 2012",
+          "article": "KALIARTI000028059708",
+          "num": "17",
+          "extension": null
+        },
+        {
+          "texte": "KALITEXT000029787837",
+          "titre_texte": "Convention collective nationale des établissements privés d'hospitalisation, de soins, de cure et de garde à but non lucratif du 31 octobre 1951.",
+          "article": "KALIARTI000029952651",
+          "num": "05.05.2",
+          "extension": null
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "prime",
+            "libelle": "Indemnité pour 8 heures de travail le dimanche",
+            "valeur": "12,32 points",
+            "condition": "1,54 point par heure pour une autre durée ; au prorata si le poste est à cheval sur deux jours"
+          },
+          {
+            "type": "prime",
+            "libelle": "Jour férié tombant un dimanche",
+            "valeur": "Une seule indemnité"
+          },
+          {
+            "type": "garantie",
+            "libelle": "Dimanches de repos",
+            "valeur": "1 toutes les 3 semaines au moins",
+            "condition": "Services à fonctionnement continu"
+          },
+          {
+            "type": "garantie",
+            "libelle": "Autre organisation du travail",
+            "valeur": "15 dimanches non travaillés par an au moins, hors congés payés"
+          }
+        ]
+      }
     }
   ],
   "notes": [

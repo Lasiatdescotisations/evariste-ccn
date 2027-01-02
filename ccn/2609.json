@@ -2237,11 +2237,82 @@
         "Taux fixés par le régime BTP Prévoyance, hors texte de la convention ; lus dans un tableau CAPEB, à confirmer auprès de PRO BTP.",
         "Reste en brouillon : taux fixés par PRO BTP hors convention, lus sur une source secondaire."
       ]
+    },
+    {
+      "id": "dimanche",
+      "theme": "dimanche",
+      "effet": {
+        "debut": "2007-06-05",
+        "debut_estime": true,
+        "condition": "Étendu par arrêté du 05/06/2007 ; les entreprises adhérentes des signataires ont pu l'appliquer plus tôt."
+      },
+      "statut": "relu",
+      "verifie_le": "2027-01-02",
+      "source": [
+        {
+          "texte": "KALITEXT000018773681",
+          "titre_texte": "Convention collective nationale des employés, techniciens et agents de maîtrise du bâtiment du 12 juillet 2006",
+          "article": "KALIARTI000018773794",
+          "num": "3.2.3",
+          "extension": "2007-06-05"
+        },
+        {
+          "texte": "KALITEXT000018773681",
+          "titre_texte": "Convention collective nationale des employés, techniciens et agents de maîtrise du bâtiment du 12 juillet 2006",
+          "article": "KALIARTI000018773822",
+          "num": "4.2.2",
+          "extension": "2007-06-05"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "majoration",
+            "libelle": "Heures exceptionnelles du dimanche",
+            "taux": 100,
+            "condition": "Pas de cumul avec les heures supplémentaires ; entre nuit, dimanche et férié, seul le taux le plus élevé est retenu"
+          },
+          {
+            "type": "repos",
+            "libelle": "Repos hebdomadaire",
+            "valeur": "48 heures consécutives, dont le dimanche"
+          }
+        ]
+      }
+    },
+    {
+      "id": "majorations.2006",
+      "theme": "majorations",
+      "effet": {
+        "debut": "2007-06-05",
+        "debut_estime": true,
+        "condition": "Étendu par arrêté du 05/06/2007 ; les entreprises adhérentes des signataires ont pu l'appliquer plus tôt."
+      },
+      "statut": "relu",
+      "verifie_le": "2027-01-02",
+      "source": [
+        {
+          "texte": "KALITEXT000018773681",
+          "titre_texte": "Convention collective nationale des employés, techniciens et agents de maîtrise du bâtiment du 12 juillet 2006",
+          "article": "KALIARTI000018773794",
+          "num": "3.2.3",
+          "extension": "2007-06-05"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "dimanche",
+            "libelle": "Nuit (20 h - 6 h), dimanche ou jour férié exceptionnel, sans cumul avec les heures supplémentaires",
+            "taux": 100,
+            "unite": "pourcent"
+          }
+        ]
+      }
     }
   ],
   "sans_disposition": {
     "anciennete": "Pas de prime d'ancienneté conventionnelle nationale.",
-    "majorations": "Heures supplémentaires majorées selon les dispositions légales (art. 4.1.2).",
     "avantages": "Pas d'avantage en nature conventionnel relevé."
   },
   "notes": [

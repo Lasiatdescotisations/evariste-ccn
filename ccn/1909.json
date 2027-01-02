@@ -1186,6 +1186,53 @@
         "Régime facultatif (base comprise) : 2,15 % T1 et 3,28 % T2 pour les cadres, 1,30 % pour les non-cadres. Date d'effet estimée."
       ],
       "verifie_le": "2026-12-24"
+    },
+    {
+      "id": "dimanche",
+      "theme": "dimanche",
+      "effet": {
+        "debut": "2002-12-20"
+      },
+      "statut": "relu",
+      "verifie_le": "2027-01-02",
+      "source": [
+        {
+          "texte": "KALITEXT000005668281",
+          "titre_texte": "Convention collective nationale des organismes de tourisme du 5 février 1996",
+          "article": "KALIARTI000005821752",
+          "num": "14"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "majoration",
+            "libelle": "Dimanche habituel (plus de 8 par an)",
+            "taux": 50
+          },
+          {
+            "type": "repos",
+            "libelle": "Dimanche habituel",
+            "valeur": "1 heure récupérée pour 1 heure travaillée, en plus de la majoration"
+          },
+          {
+            "type": "majoration",
+            "libelle": "Dimanche exceptionnel (8 par an au plus)",
+            "taux": 50,
+            "condition": "Ou 3 heures récupérées pour 2 heures travaillées ; choix fixé d'un commun accord avant le dimanche"
+          },
+          {
+            "type": "repos",
+            "libelle": "Prise des récupérations",
+            "valeur": "Dans les 3 mois, dates fixées pour moitié par chaque partie"
+          },
+          {
+            "type": "recours",
+            "libelle": "Décompte des dimanches",
+            "valeur": "Du 1er juin au 31 mai"
+          }
+        ]
+      }
     }
   ]
 }
