@@ -1,5 +1,5 @@
 /* Logo en 3D (WebGL, sans bibliothèque) : carnet et ε en relief, une matière par thème (table TH, même clé que ccnx_da).
-   Un tour à l'arrivée, au survol, au toucher et au changement de thème. Animations réduites : fixe. Sans WebGL : le logo SVG reste. */
+   Un tour à l'arrivée, au survol, au toucher et au changement de thème. Animations réduites : fixe. Sans WebGL, ou avec « Logo en 2D » dans les Paramètres (variable logo de la page) : le logo SVG reste. */
 const Logo3D=(()=>{
 const TH={ // couverture, lettre, tranche, élastique, rayon des coins, matière, brillance, contour
  a:{bg:"#7d1d2c",fg:"#fff8ec",pg:"#efe3c8",el:"#d8b46a",r:7,m:1,g:.35},
@@ -99,11 +99,13 @@ function draw(canvas,da,yaw,pitch=.2){ // angles en radians
  gl.uniform1f(U.o,0);gl.drawArrays(gl.TRIANGLES,0,m.n);
  ctx.clearRect(0,0,n,n);ctx.imageSmoothingQuality="high";ctx.drawImage(cv,0,640-N,N,N,0,0,n,n);return true}
 return{draw,ok:!!gl,TH}})();
+let logoMaj;
 {const L=document.getElementById("lg3"),c=L.querySelector("canvas"),RM=matchMedia("(prefers-reduced-motion: reduce)"),R0=-Math.PI/6,D=1700;let t0=0,on=false;
 const da=()=>document.documentElement.dataset.da||"c";
-const pose=y=>{const n=Math.round(c.clientWidth*Math.min(devicePixelRatio||1,2));if(c.width!==n)c.width=c.height=n;const k=Logo3D.draw(c,da(),y);L.classList.toggle("ok",k);return k};
+const pose=y=>{if(logo==="2d"){L.classList.remove("ok");return false}const n=Math.round(c.clientWidth*Math.min(devicePixelRatio||1,2));if(c.width!==n)c.width=c.height=n;const k=Logo3D.draw(c,da(),y);L.classList.toggle("ok",k);return k};
 const pas=t=>{const u=Math.min(Math.max((t-t0)/D,0),1),e=u<.5?4*u*u*u:1-(2-2*u)**3/2;on=pose(R0+2*Math.PI*e)&&u<1;if(on)requestAnimationFrame(pas)};
-const tour=()=>{if(on)return;if(RM.matches){pose(R0);return}on=true;t0=performance.now();requestAnimationFrame(pas)};
-if(pose(R0)){L.addEventListener("pointerenter",e=>{if(e.pointerType==="mouse")tour()});L.addEventListener("click",tour);
+const tour=()=>{if(on||logo==="2d")return;if(RM.matches){pose(R0);return}on=true;t0=performance.now();requestAnimationFrame(pas)};
+logoMaj=()=>{if(!on)pose(R0);tour()}; // appelée par les Paramètres
+if(Logo3D.ok){L.addEventListener("pointerenter",e=>{if(e.pointerType==="mouse")tour()});L.addEventListener("click",tour);
  new ResizeObserver(()=>{if(!on)pose(R0)}).observe(c);
- new MutationObserver(()=>{if(!on)pose(R0);tour()}).observe(document.documentElement,{attributes:true,attributeFilter:["data-da"]});tour()}}
+ new MutationObserver(logoMaj).observe(document.documentElement,{attributes:true,attributeFilter:["data-da"]});logoMaj()}}
