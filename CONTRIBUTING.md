@@ -7,7 +7,7 @@
 3. Indiquez la source : identifiant `KALIARTI…` de l'article (dans l'adresse Légifrance `legifrance.gouv.fr/conv_coll/id/KALIARTI…`), numéro d'article, texte `KALITEXT…`.
 4. Proposez la modification (pull request). La validation automatique vérifie le schéma ; la page est republiée après fusion.
 
-Vous ne voulez pas modifier vous-même ? Utilisez **« Signaler une erreur »** : le ticket est prérempli avec la convention et la règle.
+Vous ne voulez pas modifier vous-même ? Utilisez **« Signaler une erreur »** : le signalement est prérempli avec la convention et la règle, à envoyer par formulaire (sans compte, réponse privée) ou par ticket GitHub (public).
 
 ## Règles de rédaction
 

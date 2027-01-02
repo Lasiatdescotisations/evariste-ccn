@@ -22,7 +22,10 @@ site = None
 if "--site" in sys.argv:
     i = sys.argv.index("--site")
     site = {"depot": sys.argv[i + 1], "branche": "main", "titre": "Évariste CCN", "sous_titre": "La convention collective exécutable & libre",
-            "licence_donnees": "Licence Ouverte 2.0 (Etalab)", "licence_code": "licence MIT"}
+            "licence_donnees": "Licence Ouverte 2.0 (Etalab)", "licence_code": "licence MIT",
+            # Formulaire de signalement : adresse publique et numéro de chaque question (voir README)
+            "formulaire": {"url": "https://docs.google.com/forms/d/e/1FAIpQLScjBUZPZL2US6_g4dRDF3maBJN_XL3u3NjC2V6N8n-rsLqMiA/viewform",
+                           "champs": {"regle": "entry.482907536", "erreur": "entry.870996808", "source": "entry.675058504", "joint": "entry.2093488997"}}}
     out = sys.argv[i + 2] if len(sys.argv) > i + 2 else os.path.join(R, "site", "index.html")
 else:
     out = os.path.join(R, "consultation.html")
