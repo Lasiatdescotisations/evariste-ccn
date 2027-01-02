@@ -1,0 +1,360 @@
+{
+  "idcc": "2389",
+  "titre": "Convention collective des ouvriers du bâtiment et des travaux publics de La Réunion du 13 mai 2004",
+  "titre_court": "BTP ouvriers Réunion",
+  "mots_cles": [
+    "Réunion",
+    "La Réunion",
+    "outre-mer",
+    "océan Indien",
+    "BTP",
+    "bâtiment",
+    "travaux publics",
+    "ouvriers du bâtiment",
+    "maçon",
+    "chef d'équipe"
+  ],
+  "kali": {
+    "bocc": "2027-01-02"
+  },
+  "classifications": [
+    {
+      "id": "ouvriers",
+      "libelle": "Coefficients des ouvriers",
+      "niveaux": [
+        {
+          "id": "102",
+          "libelle": "Niveau I, ouvriers d'exécution, coefficient 102",
+          "categorie": "ouvrier",
+          "coefficient": 102,
+          "alias_dsn": [
+            "\\b102\\b"
+          ]
+        },
+        {
+          "id": "103",
+          "libelle": "Niveau I, ouvriers d'exécution, coefficient 103",
+          "categorie": "ouvrier",
+          "coefficient": 103,
+          "alias_dsn": [
+            "\\b103\\b"
+          ]
+        },
+        {
+          "id": "105",
+          "libelle": "Niveau II, ouvriers professionnels, coefficient 105",
+          "categorie": "ouvrier",
+          "coefficient": 105,
+          "alias_dsn": [
+            "\\b105\\b"
+          ]
+        },
+        {
+          "id": "112",
+          "libelle": "Niveau II, ouvriers professionnels, coefficient 112",
+          "categorie": "ouvrier",
+          "coefficient": 112,
+          "alias_dsn": [
+            "\\b112\\b"
+          ]
+        },
+        {
+          "id": "118",
+          "libelle": "Niveau II, ouvriers professionnels, coefficient 118",
+          "categorie": "ouvrier",
+          "coefficient": 118,
+          "alias_dsn": [
+            "\\b118\\b"
+          ]
+        },
+        {
+          "id": "126",
+          "libelle": "Niveau II, ouvriers professionnels, coefficient 126",
+          "categorie": "ouvrier",
+          "coefficient": 126,
+          "alias_dsn": [
+            "\\b126\\b"
+          ]
+        },
+        {
+          "id": "137",
+          "libelle": "Niveau III, compagnons et chefs d'équipe, coefficient 137",
+          "categorie": "ouvrier",
+          "coefficient": 137,
+          "alias_dsn": [
+            "\\b137\\b"
+          ]
+        },
+        {
+          "id": "145",
+          "libelle": "Niveau III, compagnons et chefs d'équipe, coefficient 145",
+          "categorie": "ouvrier",
+          "coefficient": 145,
+          "alias_dsn": [
+            "\\b145\\b"
+          ]
+        },
+        {
+          "id": "159",
+          "libelle": "Niveau III, compagnons et chefs d'équipe, coefficient 159",
+          "categorie": "ouvrier",
+          "coefficient": 159,
+          "alias_dsn": [
+            "\\b159\\b"
+          ]
+        },
+        {
+          "id": "173",
+          "libelle": "Niveau IV, maîtres ouvriers, coefficient 173",
+          "categorie": "ouvrier",
+          "coefficient": 173,
+          "alias_dsn": [
+            "\\b173\\b"
+          ]
+        },
+        {
+          "id": "187",
+          "libelle": "Niveau IV, maîtres ouvriers, coefficient 187",
+          "categorie": "ouvrier",
+          "coefficient": 187,
+          "alias_dsn": [
+            "\\b187\\b"
+          ]
+        },
+        {
+          "id": "201",
+          "libelle": "Niveau IV, maîtres ouvriers, coefficient 201",
+          "categorie": "ouvrier",
+          "coefficient": 201,
+          "alias_dsn": [
+            "\\b201\\b"
+          ]
+        }
+      ],
+      "source": {
+        "titre_texte": "Accord du 16 décembre 2025 relatif aux salaires du BTP de La Réunion au 1er janvier 2026",
+        "num": "Barème ouvriers",
+        "url": "https://www.legifrance.gouv.fr/download/pdf/bocc?id=boc_20260005_0000_0005.pdf&isForGlobalBocc=false",
+        "extension": "2026-03-19"
+      }
+    }
+  ],
+  "regles": [
+    {
+      "id": "minima.2025",
+      "theme": "minima",
+      "effet": {
+        "debut": "2025-01-01",
+        "fin": "2025-12-31",
+        "condition": "Accord du 24 avril 2025, rappelé par l'accord du 16 décembre 2025 ; date d'effet à vérifier.",
+        "debut_estime": true
+      },
+      "statut": "relu",
+      "verifie_le": "2027-01-02",
+      "source": [
+        {
+          "titre_texte": "Accord du 16 décembre 2025 relatif aux salaires du BTP de La Réunion au 1er janvier 2026",
+          "num": "Barème ouvriers",
+          "url": "https://www.legifrance.gouv.fr/download/pdf/bocc?id=boc_20260005_0000_0005.pdf&isForGlobalBocc=false",
+          "extension": "2026-03-19"
+        }
+      ],
+      "parametres": {
+        "unite": "horaire",
+        "base_horaire_mensuelle": 151.67,
+        "valeurs": [
+          {
+            "niveau": "102",
+            "montant": 12.82
+          },
+          {
+            "niveau": "103",
+            "montant": 12.96
+          },
+          {
+            "niveau": "105",
+            "montant": 13.16
+          },
+          {
+            "niveau": "112",
+            "montant": 13.9
+          },
+          {
+            "niveau": "118",
+            "montant": 14.5
+          },
+          {
+            "niveau": "126",
+            "montant": 15.36
+          },
+          {
+            "niveau": "137",
+            "montant": 16.48
+          },
+          {
+            "niveau": "145",
+            "montant": 17.36
+          },
+          {
+            "niveau": "159",
+            "montant": 18.83
+          },
+          {
+            "niveau": "173",
+            "montant": 20.26
+          },
+          {
+            "niveau": "187",
+            "montant": 21.67
+          },
+          {
+            "niveau": "201",
+            "montant": 23.14
+          }
+        ]
+      }
+    },
+    {
+      "id": "minima.2026",
+      "theme": "minima",
+      "effet": {
+        "debut": "2026-01-01",
+        "condition": "Toutes entreprises : extension publiée au Journal officiel du 19 mars 2026 ; adhérents : dès le 1er janvier 2026."
+      },
+      "statut": "relu",
+      "verifie_le": "2027-01-02",
+      "source": [
+        {
+          "titre_texte": "Accord du 16 décembre 2025 relatif aux salaires du BTP de La Réunion au 1er janvier 2026",
+          "num": "Barème ouvriers",
+          "url": "https://www.legifrance.gouv.fr/download/pdf/bocc?id=boc_20260005_0000_0005.pdf&isForGlobalBocc=false",
+          "extension": "2026-03-19"
+        }
+      ],
+      "parametres": {
+        "unite": "horaire",
+        "base_horaire_mensuelle": 151.67,
+        "valeurs": [
+          {
+            "niveau": "102",
+            "montant": 13.01
+          },
+          {
+            "niveau": "103",
+            "montant": 13.15
+          },
+          {
+            "niveau": "105",
+            "montant": 13.36
+          },
+          {
+            "niveau": "112",
+            "montant": 14.11
+          },
+          {
+            "niveau": "118",
+            "montant": 14.72
+          },
+          {
+            "niveau": "126",
+            "montant": 15.59
+          },
+          {
+            "niveau": "137",
+            "montant": 16.73
+          },
+          {
+            "niveau": "145",
+            "montant": 17.62
+          },
+          {
+            "niveau": "159",
+            "montant": 19.11
+          },
+          {
+            "niveau": "173",
+            "montant": 20.56
+          },
+          {
+            "niveau": "187",
+            "montant": 22.0
+          },
+          {
+            "niveau": "201",
+            "montant": 23.49
+          }
+        ]
+      },
+      "notes": [
+        "Taux pour un horaire collectif de 35 heures.",
+        "Horaire collectif de 39 heures (heures 36 à 39 majorées de 25 %) : 102 : 12,62 € ; 103 : 12,71 € ; 105 : 12,81 € ; 112 : 13,27 € ; 118 : 13,84 € ; 126 : 14,64 € ; 137 : 15,73 € ; 145 : 16,59 € ; 159 : 17,97 € ; 173 : 19,37 € ; 187 : 20,78 € ; 201 : 22,14 €.",
+        "Aucun accord 2027 publié au 2 janvier 2027 : le barème de 2026 reste applicable, sous réserve du SMIC."
+      ]
+    },
+    {
+      "id": "deplacements.2025-07",
+      "theme": "deplacements",
+      "effet": {
+        "debut": "2025-07-01",
+        "fin": "2026-06-30",
+        "condition": "Toutes entreprises : extension publiée au Journal officiel du 19 mars 2026 ; adhérents : dès le 1er janvier 2026."
+      },
+      "statut": "relu",
+      "verifie_le": "2027-01-02",
+      "source": [
+        {
+          "titre_texte": "Accord du 16 décembre 2025 relatif aux salaires du BTP de La Réunion au 1er janvier 2026",
+          "num": "Panier",
+          "url": "https://www.legifrance.gouv.fr/download/pdf/bocc?id=boc_20260005_0000_0005.pdf&isForGlobalBocc=false",
+          "extension": "2026-03-19"
+        }
+      ],
+      "parametres": {
+        "frais": [
+          {
+            "type": "repas",
+            "libelle": "Indemnité de panier",
+            "montant": 13.4,
+            "condition": "Ouvriers non sédentaires, par jour"
+          }
+        ]
+      }
+    },
+    {
+      "id": "deplacements.2026-07",
+      "theme": "deplacements",
+      "effet": {
+        "debut": "2026-07-01",
+        "condition": "Toutes entreprises : extension publiée au Journal officiel du 19 mars 2026 ; adhérents : dès le 1er janvier 2026."
+      },
+      "statut": "relu",
+      "verifie_le": "2027-01-02",
+      "source": [
+        {
+          "titre_texte": "Accord du 16 décembre 2025 relatif aux salaires du BTP de La Réunion au 1er janvier 2026",
+          "num": "Panier",
+          "url": "https://www.legifrance.gouv.fr/download/pdf/bocc?id=boc_20260005_0000_0005.pdf&isForGlobalBocc=false",
+          "extension": "2026-03-19"
+        }
+      ],
+      "parametres": {
+        "frais": [
+          {
+            "type": "repas",
+            "libelle": "Indemnité de panier",
+            "montant": 13.56,
+            "condition": "Ouvriers non sédentaires, par jour"
+          }
+        ]
+      },
+      "notes": [
+        "Valable jusqu'au 30 juin 2027.",
+        "Indemnités de trajet et de transport : revalorisées de 1,20 % au 1er juillet 2026, mais l'accord n'en publie pas les montants."
+      ]
+    }
+  ],
+  "releve_partiel": "le texte de base n'est pas publié sur Légifrance. Consultez la convention papier, puis le Code du travail.",
+  "notes": [
+    "Convention étendue par arrêté du 13 décembre 2004 (Journal officiel du 26 décembre 2004). Texte de base non publié sur Légifrance (ni dans KALI, ni au Bulletin officiel en ligne) : seuls les minima, primes et petits déplacements des accords publiés sont donnés. Les autres sujets (préavis, maladie, congés, rupture…) sont à lire dans la convention papier. Une règle absente ici n'a pas été relevée : elle n'est pas forcément absente de la convention."
+  ]
+}

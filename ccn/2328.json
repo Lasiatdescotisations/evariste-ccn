@@ -1,0 +1,331 @@
+{
+  "idcc": "2328",
+  "titre": "Convention collective des ouvriers du bâtiment et des travaux publics de la Guadeloupe et dépendances du 28 février 2002",
+  "titre_court": "BTP ouvriers Guadeloupe",
+  "mots_cles": [
+    "Guadeloupe",
+    "Saint-Martin",
+    "Saint-Barthélemy",
+    "Antilles",
+    "outre-mer",
+    "ouvriers du bâtiment",
+    "travaux publics",
+    "BTP",
+    "maçon",
+    "chef d'équipe"
+  ],
+  "kali": {
+    "bocc": "2027-01-02"
+  },
+  "classifications": [
+    {
+      "id": "ouvriers",
+      "libelle": "Emplois des ouvriers (grille de l'accord de salaires)",
+      "niveaux": [
+        {
+          "id": "OE1",
+          "libelle": "Ouvrier d'exécution, position 1",
+          "categorie": "ouvrier",
+          "position": "OE1",
+          "alias_dsn": [
+            "\\bOE1\\b"
+          ]
+        },
+        {
+          "id": "OE2",
+          "libelle": "Ouvrier d'exécution, position 2",
+          "categorie": "ouvrier",
+          "position": "OE2",
+          "alias_dsn": [
+            "\\bOE2\\b"
+          ]
+        },
+        {
+          "id": "OP1",
+          "libelle": "Ouvrier professionnel, position 1",
+          "categorie": "ouvrier",
+          "position": "OP1",
+          "alias_dsn": [
+            "\\bOP1\\b"
+          ]
+        },
+        {
+          "id": "OP2",
+          "libelle": "Ouvrier professionnel, position 2",
+          "categorie": "ouvrier",
+          "position": "OP2",
+          "alias_dsn": [
+            "\\bOP2\\b"
+          ]
+        },
+        {
+          "id": "CP1",
+          "libelle": "Compagnon professionnel, position 1",
+          "categorie": "ouvrier",
+          "position": "CP1",
+          "alias_dsn": [
+            "\\bCP1\\b"
+          ]
+        },
+        {
+          "id": "CP2",
+          "libelle": "Compagnon professionnel, position 2",
+          "categorie": "ouvrier",
+          "position": "CP2",
+          "alias_dsn": [
+            "\\bCP2\\b"
+          ]
+        },
+        {
+          "id": "MO",
+          "libelle": "Maître ouvrier",
+          "categorie": "ouvrier",
+          "position": "MO",
+          "alias_dsn": [
+            "\\bMO\\b"
+          ]
+        },
+        {
+          "id": "CE1",
+          "libelle": "Chef d'équipe, position 1",
+          "categorie": "ouvrier",
+          "position": "CE1",
+          "alias_dsn": [
+            "\\bCE1\\b"
+          ]
+        },
+        {
+          "id": "CE2",
+          "libelle": "Chef d'équipe, position 2",
+          "categorie": "ouvrier",
+          "position": "CE2",
+          "alias_dsn": [
+            "\\bCE2\\b"
+          ]
+        }
+      ],
+      "source": {
+        "titre_texte": "Accord du 24 mai 2024 relatif aux salaires et primes des ouvriers du BTP de la Guadeloupe",
+        "num": "Grille des salaires",
+        "url": "https://www.legifrance.gouv.fr/download/pdf/bocc?id=boc_20240027_0000_0009.pdf&isForGlobalBocc=false",
+        "extension": "2024-08-13"
+      }
+    }
+  ],
+  "regles": [
+    {
+      "id": "minima.2024-05",
+      "theme": "minima",
+      "effet": {
+        "debut": "2024-05-01",
+        "condition": "Toutes entreprises : extension publiée au Journal officiel du 13 août 2024 ; adhérents : dès le 1er mai 2024."
+      },
+      "statut": "relu",
+      "verifie_le": "2027-01-02",
+      "source": [
+        {
+          "titre_texte": "Accord du 24 mai 2024 relatif aux salaires et primes des ouvriers du BTP de la Guadeloupe",
+          "num": "Grille des salaires",
+          "url": "https://www.legifrance.gouv.fr/download/pdf/bocc?id=boc_20240027_0000_0009.pdf&isForGlobalBocc=false",
+          "extension": "2024-08-13"
+        }
+      ],
+      "parametres": {
+        "unite": "mensuel",
+        "base_horaire_mensuelle": 151.67,
+        "valeurs": [
+          {
+            "niveau": "OE1",
+            "montant": 1789.17
+          },
+          {
+            "niveau": "OE2",
+            "montant": 1807.81
+          },
+          {
+            "niveau": "OP1",
+            "montant": 1919.65
+          },
+          {
+            "niveau": "OP2",
+            "montant": 2031.26
+          },
+          {
+            "niveau": "CP1",
+            "montant": 2254.48
+          },
+          {
+            "niveau": "CP2",
+            "montant": 2421.89
+          },
+          {
+            "niveau": "MO",
+            "montant": 2533.5
+          },
+          {
+            "niveau": "CE1",
+            "montant": 2566.98
+          },
+          {
+            "niveau": "CE2",
+            "montant": 2700.91
+          }
+        ]
+      },
+      "notes": [
+        "Taux horaires de l'accord : OE1 11,80 € ; OE2 11,92 € ; OP1 12,66 € ; OP2 13,39 € ; CP1 14,86 € ; CP2 15,97 € ; MO 16,70 € ; CE1 16,92 € ; CE2 17,81 €.",
+        "Un accord plus récent sur les salaires et primes (avis d'extension au Journal officiel du 5 septembre 2025) n'est ni étendu ni publié au 2 janvier 2027 : les entreprises adhérentes doivent le vérifier."
+      ]
+    },
+    {
+      "id": "anciennete",
+      "theme": "anciennete",
+      "effet": {
+        "debut": "2024-05-01",
+        "condition": "Toutes entreprises : extension publiée au Journal officiel du 13 août 2024 ; adhérents : dès le 1er mai 2024."
+      },
+      "statut": "relu",
+      "verifie_le": "2027-01-02",
+      "source": [
+        {
+          "titre_texte": "Accord du 24 mai 2024 relatif aux salaires et primes des ouvriers du BTP de la Guadeloupe",
+          "num": "Primes",
+          "url": "https://www.legifrance.gouv.fr/download/pdf/bocc?id=boc_20240027_0000_0009.pdf&isForGlobalBocc=false",
+          "extension": "2024-08-13"
+        }
+      ],
+      "parametres": {
+        "base": "salaire_reel",
+        "paliers": [
+          {
+            "annees": 3,
+            "taux": 3
+          },
+          {
+            "annees": 6,
+            "taux": 4.5
+          },
+          {
+            "annees": 9,
+            "taux": 7
+          },
+          {
+            "annees": 15,
+            "taux": 8.5
+          },
+          {
+            "annees": 20,
+            "taux": 13
+          }
+        ]
+      },
+      "notes": [
+        "L'accord donne les taux sans préciser l'assiette : le salaire de l'ouvrier est retenu ici, à vérifier dans la convention de 2002."
+      ]
+    },
+    {
+      "id": "primes",
+      "theme": "primes",
+      "effet": {
+        "debut": "2024-05-01",
+        "condition": "Toutes entreprises : extension publiée au Journal officiel du 13 août 2024 ; adhérents : dès le 1er mai 2024."
+      },
+      "statut": "relu",
+      "verifie_le": "2027-01-02",
+      "source": [
+        {
+          "titre_texte": "Accord du 24 mai 2024 relatif aux salaires et primes des ouvriers du BTP de la Guadeloupe",
+          "num": "Primes",
+          "url": "https://www.legifrance.gouv.fr/download/pdf/bocc?id=boc_20240027_0000_0009.pdf&isForGlobalBocc=false",
+          "extension": "2024-08-13"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "autre",
+            "libelle": "Prime de transport, tous les ouvriers",
+            "montant": 59.05,
+            "periodicite": "mensuelle"
+          },
+          {
+            "type": "panier",
+            "libelle": "Prime de panier",
+            "montant": 10.0,
+            "periodicite": "par_jour"
+          },
+          {
+            "type": "outillage",
+            "libelle": "Outillage : maçon, charpentier, menuisier (par heure)",
+            "montant": 0.1
+          },
+          {
+            "type": "outillage",
+            "libelle": "Outillage : carreleur, électricien (par heure)",
+            "montant": 0.09
+          },
+          {
+            "type": "outillage",
+            "libelle": "Outillage : plombier (par heure)",
+            "montant": 0.15
+          },
+          {
+            "type": "autre",
+            "libelle": "Hauteur, de 10 à 24 m",
+            "montant": 2.29,
+            "periodicite": "par_jour"
+          },
+          {
+            "type": "autre",
+            "libelle": "Hauteur, au-delà de 24 m (et grutier en cabine à plus de 12 m)",
+            "montant": 3.59,
+            "periodicite": "par_jour"
+          },
+          {
+            "type": "autre",
+            "libelle": "Marteau-piqueur (par heure)",
+            "montant": 0.29
+          },
+          {
+            "type": "autre",
+            "libelle": "Profondeur, de 1,50 m à 2 m",
+            "montant": 1.29,
+            "periodicite": "par_jour"
+          },
+          {
+            "type": "autre",
+            "libelle": "Profondeur, à partir de 2 m",
+            "montant": 4.19,
+            "periodicite": "par_jour"
+          },
+          {
+            "type": "autre",
+            "libelle": "Salissure (aussi ponçage de bétons et graissage de coffrages métalliques)",
+            "montant": 3.27,
+            "periodicite": "par_jour"
+          },
+          {
+            "type": "autre",
+            "libelle": "Travaux bitumineux",
+            "montant": 2.0,
+            "periodicite": "par_jour"
+          },
+          {
+            "type": "autre",
+            "libelle": "Travailleur de nuit",
+            "montant": 20.0,
+            "periodicite": "par_jour"
+          }
+        ]
+      },
+      "notes": [
+        "Panier : aussi pour les ouvriers sédentaires envoyés occasionnellement sur un chantier à plus de 7 km."
+      ]
+    }
+  ],
+  "releve_partiel": "le texte de base n'est pas publié sur Légifrance. Consultez la convention papier, puis le Code du travail.",
+  "notes": [
+    "Convention étendue par arrêté du 20 juillet 2004 (Journal officiel du 29 juillet 2004). Texte de base non publié sur Légifrance (ni dans KALI, ni au Bulletin officiel en ligne) : seuls les minima, primes et petits déplacements des accords publiés sont donnés. Les autres sujets (préavis, maladie, congés, rupture…) sont à lire dans la convention papier. Une règle absente ici n'a pas été relevée : elle n'est pas forcément absente de la convention.",
+    "Prévoyance et retraite : régime propre aux Antilles et à la Guyane (CRP-BTP), et non celui de PRO BTP en métropole ; taux non relevés."
+  ]
+}

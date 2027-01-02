@@ -2359,7 +2359,407 @@
         ]
       },
       "notes": [
-        "De nombreux accords départementaux organisent la fermeture des magasins le dimanche : à vérifier localement."
+        "Des accords départementaux limitent le nombre de dimanches ouverts et précisent les contreparties : voir les deux règles suivantes."
+      ]
+    },
+    {
+      "id": "dimanche.departements",
+      "theme": "dimanche",
+      "effet": {
+        "debut": "2008-04-24",
+        "condition": "Date du plus ancien accord cité ; chaque accord a sa propre date d'effet."
+      },
+      "champ": {
+        "territoire": "Accords départementaux étendus"
+      },
+      "statut": "relu",
+      "verifie_le": "2027-01-02",
+      "source": [
+        {
+          "texte": "KALITEXT000019349486",
+          "titre_texte": "Accord du 24 avril 2008 relatif à la fermeture dominicale des magasins de meubles (Corrèze)",
+          "article": "KALIARTI000019349491",
+          "num": "2",
+          "extension": "2008-10-09"
+        },
+        {
+          "texte": "KALITEXT000019349486",
+          "titre_texte": "Accord du 24 avril 2008 relatif à la fermeture dominicale des magasins de meubles (Corrèze)",
+          "article": "KALIARTI000019349493",
+          "num": "4",
+          "extension": "2008-10-09"
+        },
+        {
+          "texte": "KALITEXT000033913611",
+          "titre_texte": "Accord du 30 juin 2016 relatif au travail dominical (Gironde)",
+          "article": "KALIARTI000033913616",
+          "num": "2",
+          "extension": "2017-10-03"
+        },
+        {
+          "texte": "KALITEXT000033913611",
+          "titre_texte": "Accord du 30 juin 2016 relatif au travail dominical (Gironde)",
+          "article": "KALIARTI000033913622",
+          "num": "4",
+          "extension": "2017-10-03"
+        },
+        {
+          "texte": "KALITEXT000023104659",
+          "titre_texte": "Accord du 15 décembre 2009 relatif au travail dominical (Haute-Saône)",
+          "article": "KALIARTI000023104665",
+          "num": "2",
+          "extension": "2011-06-14"
+        },
+        {
+          "texte": "KALITEXT000023104670",
+          "titre_texte": "Accord du 15 décembre 2009 relatif à la fermeture dominicale des magasins (Haute-Saône)",
+          "article": "KALIARTI000023104675",
+          "num": "2",
+          "extension": null
+        },
+        {
+          "texte": "KALITEXT000034032338",
+          "titre_texte": "Accord du 21 septembre 2016 relatif au travail dominical (Indre-et-Loire)",
+          "article": "KALIARTI000034032346",
+          "num": "2",
+          "extension": "2017-10-03"
+        },
+        {
+          "texte": "KALITEXT000034032338",
+          "titre_texte": "Accord du 21 septembre 2016 relatif au travail dominical (Indre-et-Loire)",
+          "article": "KALIARTI000034032352",
+          "num": "4",
+          "extension": "2017-10-03"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "majoration",
+            "libelle": "Corrèze",
+            "valeur": "+ 100 % et repos égal aux heures travaillées ; 4 dimanches ouverts par an au plus ; volontariat, prévenance d'un mois"
+          },
+          {
+            "type": "majoration",
+            "libelle": "Gironde",
+            "valeur": "+ 100 % et repos égal aux heures travaillées ; 7 dimanches ouverts par an au plus ; volontariat, prévenance d'un mois ; 9 heures d'amplitude"
+          },
+          {
+            "type": "majoration",
+            "libelle": "Haute-Saône",
+            "valeur": "+ 100 % et repos égal aux heures travaillées ; 7 dimanches ouverts par an au plus ; calendrier affiché, 45 jours de prévenance en cas de changement"
+          },
+          {
+            "type": "majoration",
+            "libelle": "Indre-et-Loire",
+            "valeur": "+ 100 % et repos égal aux heures travaillées ; 6 dimanches ouverts par an au plus ; volontariat ; 9 heures d'amplitude ; moitié du trajet remboursée"
+          }
+        ]
+      },
+      "notes": [
+        "Le nombre de dimanches ouverts s'impose à tous les magasins du département seulement si le préfet a pris un arrêté de fermeture (C. trav., art. L. 3132-29).",
+        "Gironde : l'avenant du 6 novembre 2020 (non étendu) a changé les dates, pas le nombre de dimanches.",
+        "Haute-Saône : les contreparties sont étendues, pas la limite du nombre de dimanches."
+      ]
+    },
+    {
+      "id": "dimanche.departements.adherents",
+      "theme": "dimanche",
+      "effet": {
+        "debut": "2008-12-08",
+        "condition": "Date du plus ancien accord cité ; chaque accord a sa propre date d'effet."
+      },
+      "champ": {
+        "territoire": "Accords départementaux non étendus",
+        "adherents": [
+          "Organisations patronales signataires"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2027-01-02",
+      "source": [
+        {
+          "texte": "KALITEXT000038894535",
+          "titre_texte": "Accord du 12 mars 2019 relatif au repos dominical et à la fermeture des magasins d'ameublement et d'équipement de la maison le dimanche (Ain)",
+          "article": "KALIARTI000038894540",
+          "num": "2",
+          "extension": null
+        },
+        {
+          "texte": "KALITEXT000038894535",
+          "titre_texte": "Accord du 12 mars 2019 relatif au repos dominical et à la fermeture des magasins d'ameublement et d'équipement de la maison le dimanche (Ain)",
+          "article": "KALIARTI000038894546",
+          "num": "4",
+          "extension": null
+        },
+        {
+          "texte": "KALITEXT000045953912",
+          "titre_texte": "Accord départemental du 1er décembre 2021 relatif au repos dominical et la fermeture le dimanche (Aisne)",
+          "article": "KALIARTI000045953917",
+          "num": "2",
+          "extension": null
+        },
+        {
+          "texte": "KALITEXT000045953912",
+          "titre_texte": "Accord départemental du 1er décembre 2021 relatif au repos dominical et la fermeture le dimanche (Aisne)",
+          "article": "KALIARTI000045953923",
+          "num": "4",
+          "extension": null
+        },
+        {
+          "texte": "KALITEXT000022377928",
+          "titre_texte": "Accord du 8 décembre 2008 relatif à la fermeture le dimanche (Basse-Normandie)",
+          "article": "KALIARTI000022377933",
+          "num": "2",
+          "extension": null
+        },
+        {
+          "texte": "KALITEXT000022377928",
+          "titre_texte": "Accord du 8 décembre 2008 relatif à la fermeture le dimanche (Basse-Normandie)",
+          "article": "KALIARTI000022377950",
+          "num": "2",
+          "extension": null
+        },
+        {
+          "texte": "KALITEXT000022377928",
+          "titre_texte": "Accord du 8 décembre 2008 relatif à la fermeture le dimanche (Basse-Normandie)",
+          "article": "KALIARTI000022377951",
+          "num": "3",
+          "extension": null
+        },
+        {
+          "texte": "KALITEXT000037111006",
+          "titre_texte": "Accord du 17 janvier 2018 relatif au repos dominical et la fermeture des magasins d'ameublement et d'équipement de la maison le dimanche (Dordogne)",
+          "article": "KALIARTI000037111011",
+          "num": "2",
+          "extension": null
+        },
+        {
+          "texte": "KALITEXT000037111006",
+          "titre_texte": "Accord du 17 janvier 2018 relatif au repos dominical et la fermeture des magasins d'ameublement et d'équipement de la maison le dimanche (Dordogne)",
+          "article": "KALIARTI000037111017",
+          "num": "4",
+          "extension": null
+        },
+        {
+          "texte": "KALITEXT000041698320",
+          "titre_texte": "Accord du 25 septembre 2019 relatif au repos dominical et à la fermeture des magasins le dimanche (Haute-Garonne)",
+          "article": "KALIARTI000041698325",
+          "num": "2",
+          "extension": null
+        },
+        {
+          "texte": "KALITEXT000041698320",
+          "titre_texte": "Accord du 25 septembre 2019 relatif au repos dominical et à la fermeture des magasins le dimanche (Haute-Garonne)",
+          "article": "KALIARTI000041698331",
+          "num": "4",
+          "extension": null
+        },
+        {
+          "texte": "KALITEXT000041972936",
+          "titre_texte": "Accord du 14 mai 2019 relatif au repos dominical et à la fermeture des magasins le dimanche (Haute-Savoie)",
+          "article": "KALIARTI000041972941",
+          "num": "2",
+          "extension": null
+        },
+        {
+          "texte": "KALITEXT000041972936",
+          "titre_texte": "Accord du 14 mai 2019 relatif au repos dominical et à la fermeture des magasins le dimanche (Haute-Savoie)",
+          "article": "KALIARTI000041972947",
+          "num": "4",
+          "extension": null
+        },
+        {
+          "texte": "KALITEXT000020969756",
+          "titre_texte": "Accord du 6 mai 2009 relatif au travail du dimanche (Hérault)",
+          "article": "KALIARTI000020969764",
+          "num": "3",
+          "extension": null
+        },
+        {
+          "texte": "KALITEXT000020969756",
+          "titre_texte": "Accord du 6 mai 2009 relatif au travail du dimanche (Hérault)",
+          "article": "KALIARTI000020969765",
+          "num": "4",
+          "extension": null
+        },
+        {
+          "texte": "KALITEXT000049271279",
+          "titre_texte": "Accord du 27 septembre 2023 relatif au repos dominical, à la fermeture des magasins les dimanches et à l'organisation des jours fériés chômés (Ille-et-Vilaine)",
+          "article": "KALIARTI000049282502",
+          "num": "II",
+          "extension": null
+        },
+        {
+          "texte": "KALITEXT000049271279",
+          "titre_texte": "Accord du 27 septembre 2023 relatif au repos dominical, à la fermeture des magasins les dimanches et à l'organisation des jours fériés chômés (Ille-et-Vilaine)",
+          "article": "KALIARTI000049271286",
+          "num": "III",
+          "extension": null
+        },
+        {
+          "texte": "KALITEXT000025052929",
+          "titre_texte": "Accord du 11 juillet 2011 relatif à la fermeture le dimanche (Isère)",
+          "article": "KALIARTI000025052934",
+          "num": "2",
+          "extension": null
+        },
+        {
+          "texte": "KALITEXT000025052929",
+          "titre_texte": "Accord du 11 juillet 2011 relatif à la fermeture le dimanche (Isère)",
+          "article": "KALIARTI000025052940",
+          "num": "4",
+          "extension": null
+        },
+        {
+          "texte": "KALITEXT000037173228",
+          "titre_texte": "Accord du 19 janvier 2018 relatif au repos dominical et à la fermeture des magasins le dimanche (Landes)",
+          "article": "KALIARTI000037173233",
+          "num": "2",
+          "extension": null
+        },
+        {
+          "texte": "KALITEXT000037173228",
+          "titre_texte": "Accord du 19 janvier 2018 relatif au repos dominical et à la fermeture des magasins le dimanche (Landes)",
+          "article": "KALIARTI000037173239",
+          "num": "4",
+          "extension": null
+        },
+        {
+          "texte": "KALITEXT000048428351",
+          "titre_texte": "Accord du 11 octobre 2019 relatif au repos dominical et à la fermeture des magasins le dimanche (Lot-et-Garonne)",
+          "article": "KALIARTI000048428356",
+          "num": "2",
+          "extension": null
+        },
+        {
+          "texte": "KALITEXT000048428351",
+          "titre_texte": "Accord du 11 octobre 2019 relatif au repos dominical et à la fermeture des magasins le dimanche (Lot-et-Garonne)",
+          "article": "KALIARTI000048428362",
+          "num": "4",
+          "extension": null
+        },
+        {
+          "texte": "KALITEXT000037808112",
+          "titre_texte": "Accord du 6 février 2018 relatif au repos dominical et à la fermeture des magasins d'ameublement et d'équipement de la maison le dimanche (Maine-et-Loire)",
+          "article": "KALIARTI000037808117",
+          "num": "2",
+          "extension": null
+        },
+        {
+          "texte": "KALITEXT000037808112",
+          "titre_texte": "Accord du 6 février 2018 relatif au repos dominical et à la fermeture des magasins d'ameublement et d'équipement de la maison le dimanche (Maine-et-Loire)",
+          "article": "KALIARTI000037808126",
+          "num": "5",
+          "extension": null
+        },
+        {
+          "texte": "KALITEXT000023001202",
+          "titre_texte": "Accord du 15 janvier 2010 relatif au travail dominical (Pyrénées-Orientales)",
+          "article": "KALIARTI000023001207",
+          "num": "2",
+          "extension": null
+        },
+        {
+          "texte": "KALITEXT000023001202",
+          "titre_texte": "Accord du 15 janvier 2010 relatif au travail dominical (Pyrénées-Orientales)",
+          "article": "KALIARTI000023001212",
+          "num": "4",
+          "extension": null
+        },
+        {
+          "texte": "KALITEXT000041549467",
+          "titre_texte": "Accord du 28 janvier 2019 relatif au repos dominical (Vendée)",
+          "article": "KALIARTI000041549472",
+          "num": "2",
+          "extension": null
+        },
+        {
+          "texte": "KALITEXT000041549467",
+          "titre_texte": "Accord du 28 janvier 2019 relatif au repos dominical (Vendée)",
+          "article": "KALIARTI000041549479",
+          "num": "5",
+          "extension": null
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "majoration",
+            "libelle": "Ain",
+            "valeur": "+ 100 % et repos égal aux heures travaillées ; 6 dimanches ouverts par an au plus ; forfait jours : 1/22 du salaire mensuel ; 5 à 9 heures par dimanche ; aide à la garde d'enfants"
+          },
+          {
+            "type": "majoration",
+            "libelle": "Aisne",
+            "valeur": "+ 110 % du taux horaire minimum de la convention, et repos de remplacement ; forfait jours : 1/22 du minimum mensuel, majoré de 10 % ; 10 dimanches ouverts par an au plus"
+          },
+          {
+            "type": "majoration",
+            "libelle": "Calvados, Manche, Orne",
+            "valeur": "+ 100 % et repos égal aux heures travaillées ; 5 dimanches ouverts par an au plus ; 3 dimanches par salarié et 2 de suite au plus, sauf volontariat"
+          },
+          {
+            "type": "majoration",
+            "libelle": "Dordogne",
+            "valeur": "+ 100 % et repos égal aux heures travaillées ; 6 dimanches ouverts par an au plus ; 5 à 9 heures par dimanche"
+          },
+          {
+            "type": "majoration",
+            "libelle": "Haute-Garonne",
+            "valeur": "+ 110 % du taux horaire minimum de la convention, et repos de remplacement ; forfait jours : 1/22 du minimum mensuel, majoré de 10 % ; 7 dimanches ouverts par an au plus"
+          },
+          {
+            "type": "majoration",
+            "libelle": "Haute-Savoie",
+            "valeur": "+ 100 % et repos égal aux heures travaillées ; 7 dimanches ouverts par an au plus ; repos dans le mois"
+          },
+          {
+            "type": "majoration",
+            "libelle": "Hérault",
+            "valeur": "+ 100 % et repos égal aux heures travaillées ; 7 dimanches ouverts par an au plus"
+          },
+          {
+            "type": "majoration",
+            "libelle": "Ille-et-Vilaine",
+            "valeur": "+ 100 % et repos égal aux heures travaillées ; 6 dimanches et jours fériés ouverts par an au plus ; forfait jours : 1/22 du salaire mensuel"
+          },
+          {
+            "type": "majoration",
+            "libelle": "Isère",
+            "valeur": "+ 100 % et repos égal aux heures travaillées ; 6 dimanches ouverts par an au plus"
+          },
+          {
+            "type": "majoration",
+            "libelle": "Landes",
+            "valeur": "+ 100 % et repos égal aux heures travaillées ; 5 dimanches ouverts par an au plus ; 8 heures d'amplitude"
+          },
+          {
+            "type": "majoration",
+            "libelle": "Lot-et-Garonne",
+            "valeur": "+ 110 % du taux horaire minimum de la convention, et repos de remplacement ; forfait jours : 1/22 du minimum mensuel, majoré de 10 % ; 6 dimanches ouverts par an au plus"
+          },
+          {
+            "type": "majoration",
+            "libelle": "Maine-et-Loire",
+            "valeur": "+ 110 % du taux horaire minimum de la convention, et repos de remplacement ; forfait jours : 1/22 du minimum mensuel, majoré de 10 % ; 3 dimanches ouverts par an au plus"
+          },
+          {
+            "type": "majoration",
+            "libelle": "Pyrénées-Orientales",
+            "valeur": "+ 100 % et repos égal aux heures travaillées ; 5 dimanches ouverts par an au plus ; prévenance d'un mois"
+          },
+          {
+            "type": "majoration",
+            "libelle": "Vendée",
+            "valeur": "+ 110 % du taux horaire minimum de la convention, et repos de remplacement ; forfait jours : 1/22 du minimum mensuel, majoré de 10 % ; 3 dimanches ouverts par an au plus"
+          }
+        ]
+      },
+      "notes": [
+        "Le nombre de dimanches ouverts s'impose à tous les magasins du département seulement si le préfet a pris un arrêté de fermeture (C. trav., art. L. 3132-29).",
+        "Tous ces accords prévoient le volontariat, sauf celui de l'Isère, qui n'en parle pas. Une contrepartie plus favorable de la convention nationale ou de l'entreprise l'emporte, sans cumul.",
+        "Meurthe-et-Moselle : l'accord du 18 décembre 2015 ne valait que pour 2016."
       ]
     }
   ],
