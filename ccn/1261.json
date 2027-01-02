@@ -38,11 +38,18 @@
       "theme": "minima",
       "effet": {
         "debut": "2026-01-01",
-        "condition": "Chapitre V, article 1.1.1, tel que publié par la branche (alisfa.fr) : salaire socle au 1er janvier 2026. Version KALI encore à 22 100 € (2024)."
+        "fin": "2026-12-31",
+        "condition": "Calendrier de montée en charge 2024-2027 de la convention (article 2)."
       },
-      "statut": "brouillon",
-      "verifie_le": "2026-12-18",
+      "statut": "relu",
+      "verifie_le": "2027-01-02",
       "source": [
+        {
+          "texte": "KALITEXT000005677408",
+          "titre_texte": "Convention collective nationale des acteurs du lien social et familial : centres sociaux et socioculturels, associations d'accueil de jeunes enfants, associations de développement social local du 4 juin 1983",
+          "article": "KALIARTI000048577043",
+          "num": "2"
+        },
         {
           "num": "Chapitre V, art. 1.1.1 (texte de la branche)",
           "url": "https://www.alisfa.fr/convention-collective/thematiques/convention-collective-nationale/chapitre-v-systeme-de-remuneration/"
@@ -68,11 +75,53 @@
         "assiette": "Salaire socle + pesée de l'emploi × 55 € + points d'ancienneté de branche et de compétences × 55 €"
       },
       "notes": [
-        "Montant relevé sur alisfa.fr le 18/12/2026 (23 000 € au 1er janvier 2026, soit 1 916,67 € par mois) ; KALI affiche encore 22 100 € au 1er janvier 2024. Calendrier annoncé : 22 600 € (2025), 23 000 € (2026), 23 300 € (2027), à confirmer pour 2027.",
+        "Calendrier fixé par la convention : 22 100 € en 2024, 22 600 € en 2025, 23 000 € en 2026 et 23 300 € en 2027.",
         "Valeur du point : 55 € (inchangée).",
         "Annuels, payés par douzième, sur un équivalent temps plein.",
-        "La pesée (points par critère) dépend de l'emploi : pas de grille fermée de niveaux.",
-        "Reste en brouillon : montant de 2026 publié par la branche, absent de KALI."
+        "La pesée (points par critère) dépend de l'emploi : pas de grille fermée de niveaux."
+      ]
+    },
+    {
+      "id": "minima.socle.2027",
+      "theme": "minima",
+      "effet": {
+        "debut": "2027-01-01",
+        "condition": "Calendrier de montée en charge 2024-2027 de la convention (article 2)."
+      },
+      "statut": "relu",
+      "verifie_le": "2027-01-02",
+      "source": [
+        {
+          "texte": "KALITEXT000005677408",
+          "titre_texte": "Convention collective nationale des acteurs du lien social et familial : centres sociaux et socioculturels, associations d'accueil de jeunes enfants, associations de développement social local du 4 juin 1983",
+          "article": "KALIARTI000048577043",
+          "num": "2"
+        },
+        {
+          "texte": "KALITEXT000005677408",
+          "titre_texte": "Convention collective nationale des acteurs du lien social et familial : centres sociaux et socioculturels, associations d'accueil de jeunes enfants, associations de développement social local du 4 juin 1983",
+          "article": "KALIARTI000048577035",
+          "num": "V-4"
+        }
+      ],
+      "parametres": {
+        "unite": "annuel",
+        "valeur_point": 55,
+        "fixe": 23300,
+        "base_horaire_mensuelle": 151.67,
+        "valeurs": [
+          {
+            "niveau": "socle",
+            "montant": 23300
+          }
+        ],
+        "assiette": "Salaire socle + pesée de l'emploi × 55 € + points d'ancienneté de branche et de compétences × 55 €"
+      },
+      "notes": [
+        "Calendrier fixé par la convention : 22 100 € en 2024, 22 600 € en 2025, 23 000 € en 2026 et 23 300 € en 2027.",
+        "Valeur du point : 55 € (inchangée).",
+        "Annuels, payés par douzième, sur un équivalent temps plein.",
+        "La pesée (points par critère) dépend de l'emploi : pas de grille fermée de niveaux."
       ]
     },
     {

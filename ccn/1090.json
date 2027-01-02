@@ -1696,8 +1696,8 @@
         "debut": "2026-11-24",
         "condition": "Date de relecture de la règle sur Légifrance ; la date d’effet du texte n’a pas été relevée."
       },
-      "statut": "brouillon",
-      "verifie_le": "2026-12-24",
+      "statut": "relu",
+      "verifie_le": "2027-01-02",
       "source": [
         {
           "texte": "KALITEXT000005685156",
@@ -1715,15 +1715,18 @@
           {
             "absence": "maladie",
             "prise_en_compte": "limitee",
-            "mode": "plafond_cumule",
+            "mode": "excedent",
             "limite_jours": 180
+          },
+          {
+            "absence": "conge_parental_temps_plein",
+            "prise_en_compte": "moitie"
           }
         ]
       },
       "notes": [
-        "Maladie retenue dans la limite de 180 jours cumulés (cf. arbitrage). Les autres absences suivent le Code du travail. (Relu sur Légifrance le 24/11/2026.)",
-        "Repris de l’outil de calcul d’indemnités de rupture (V4.10), qui applique cette règle à l’ancienneté de l’indemnité. Les absences non citées suivent le Code du travail.",
-        "Reste en brouillon : l'article 1.13 b limite chaque interruption à « six mois consécutifs » et ne parle pas de cumul ; la règle retient 180 jours cumulés, lecture de l'auteur à confirmer."
+        "Article 1.13 b : maladie ou accident de la vie courante comptés « dans la limite d'une durée maximale de six mois consécutifs », appréciée pour chaque arrêt ; congé parental d'éducation compté pour moitié ; toutes les autres suspensions sont comptées.",
+        "Accident de trajet : non cité par l'article, qui ne vise que la « vie courante »."
       ]
     },
     {

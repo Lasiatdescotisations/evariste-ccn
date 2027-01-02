@@ -1728,7 +1728,7 @@
         "condition": "(ex-IDCC 567) Accord du 18 juin 2015, art. 1er",
         "debut_estime": true
       },
-      "statut": "brouillon",
+      "statut": "relu",
       "source": [
         {
           "texte": "KALITEXT000031148269",
@@ -1736,6 +1736,10 @@
           "num": "1er",
           "titre_texte": "(ex-IDCC 567) Accord du 18 juin 2015 relatif au développement de la formation professionnelle",
           "extension": null
+        },
+        {
+          "num": "Contributions conventionnelles par branche, masse salariale 2025 (OPCO 2i)",
+          "url": "https://www.opco2i.fr/wp-content/uploads/2023/04/opco2i-tableau-contributions-conventionnelles-branche-ms-25.pdf"
         }
       ],
       "parametres": {
@@ -1752,10 +1756,13 @@
         ]
       },
       "notes": [
-        "Accord de l'ancienne branche 0567 (étendu) : son application à toute la branche BJOH reste à confirmer.",
-        "Reste en brouillon : voir la note précédente."
+        "Accord de l'ancienne branche 0567 (étendu), toujours en vigueur : il ne vise que les entreprises de bijouterie, joaillerie, orfèvrerie.",
+        "Taux confirmé par le tableau OPCO 2i des contributions conventionnelles (masse salariale 2025). Le même tableau indique 0,05 % pour l'horlogerie (ancienne convention 1044)."
       ],
-      "verifie_le": "2026-12-24"
+      "verifie_le": "2027-01-02",
+      "champ": {
+        "activite": "Bijouterie, joaillerie, orfèvrerie (ancienne convention 0567)"
+      }
     },
     {
       "id": "contrats.controle",
