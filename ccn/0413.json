@@ -503,24 +503,26 @@
       "id": "indemnites.0413",
       "theme": "indemnites",
       "effet": {
-        "debut": "2026-11-24",
-        "debut_estime": true,
-        "condition": "Barème en vigueur en novembre 2026 (outil V4.10), relu le 24 décembre 2026 ; date d'effet du texte non relevée."
+        "debut": "2017-09-27",
+        "condition": "Code du travail, barème de l'indemnité de licenciement en vigueur depuis le 27 septembre 2017."
       },
-      "statut": "brouillon",
+      "statut": "relu",
       "source": [
         {
-          "texte": "KALITEXT000022192697",
-          "article": "KALIARTI000005863126",
-          "num": "17",
-          "titre_texte": "Texte de base : Convention collective nationale de travail des établissements et services pour personnes inadaptées et handicapées du 15 mars 1966. Mise à jour au 15 septembre 1976.\n"
+          "num": "R1234-2 du Code du travail",
+          "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000035644692"
         },
         {
-          "texte": "KALITEXT000005684719",
-          "article": "KALIARTI000022837395",
-          "num": "10",
-          "titre_texte": "Annexe n° 6 Dispositions spéciales aux cadres",
-          "extension": null
+          "num": "L1226-14 du Code du travail",
+          "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006900981"
+        },
+        {
+          "num": "L1237-7 du Code du travail",
+          "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000047453558"
+        },
+        {
+          "num": "D1237-1 du Code du travail",
+          "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000018537484"
         }
       ],
       "parametres": {
@@ -532,9 +534,7 @@
               "inaptitude_non_pro",
               "rupture_conventionnelle"
             ],
-            "salaries": "Non-cadres",
-            "formule": "CCN 66 non-cadres (art. 17 non étendu, entreprise non adhérente) : renvoi au calcul légal (1/4 de mois par année jusqu'à 10 ans, 1/3 au-delà) = 2,5 mois.",
-            "renvoi_legal": true,
+            "formule": "Calcul légal : 1/4 de mois par année jusqu'à 10 ans, 1/3 au-delà",
             "anciennete_min_mois": 8,
             "comparaison_legal": "egal",
             "bareme": [
@@ -555,7 +555,7 @@
               },
               {
                 "anciennete_mois": 96,
-                "mois": 2,
+                "mois": 2.0,
                 "legal": 2.0
               },
               {
@@ -593,149 +593,148 @@
               {
                 "segments": "0:0 8:0.16666667:0.02083333 121:2.52777778:0.02777778"
               }
-            ]
+            ],
+            "renvoi_legal": true
           },
           {
             "motifs": [
               "inaptitude_pro"
             ],
-            "salaries": "Non-cadres",
-            "formule": "CCN 66 non-cadres (art. 17 non étendu, entreprise non adhérente) : renvoi au calcul légal (1/4 de mois par année jusqu'à 10 ans, 1/3 au-delà) = 2,5 mois.",
-            "renvoi_legal": true,
+            "formule": "Calcul légal doublé (art. L. 1226-14) : deux fois 1/4 de mois par année jusqu'à 10 ans, 1/3 au-delà",
             "anciennete_min_mois": 8,
-            "comparaison_legal": "moins_favorable",
+            "comparaison_legal": "egal",
             "bareme": [
               {
                 "anciennete_mois": 12,
-                "mois": 0.25,
+                "mois": 0.5,
                 "legal": 0.5
               },
               {
                 "anciennete_mois": 24,
-                "mois": 0.5,
+                "mois": 1.0,
                 "legal": 1.0
               },
               {
                 "anciennete_mois": 60,
-                "mois": 1.25,
+                "mois": 2.5,
                 "legal": 2.5
               },
               {
                 "anciennete_mois": 96,
-                "mois": 2,
+                "mois": 4.0,
                 "legal": 4.0
               },
               {
                 "anciennete_mois": 120,
-                "mois": 2.5,
+                "mois": 5.0,
                 "legal": 5.0
               },
               {
                 "anciennete_mois": 180,
-                "mois": 4.1667,
+                "mois": 8.3333,
                 "legal": 8.3333
               },
               {
                 "anciennete_mois": 240,
-                "mois": 5.8333,
+                "mois": 11.6667,
                 "legal": 11.6667
               },
               {
                 "anciennete_mois": 300,
-                "mois": 7.5,
+                "mois": 15.0,
                 "legal": 15.0
               },
               {
                 "anciennete_mois": 360,
-                "mois": 9.1667,
+                "mois": 18.3333,
                 "legal": 18.3333
               },
               {
                 "anciennete_mois": 480,
-                "mois": 12.5,
+                "mois": 25.0,
                 "legal": 25.0
+              }
+            ],
+            "courbes": [
+              {
+                "segments": "0:0 8:0.33333333:0.04166667 121:5.05555556:0.05555556"
+              }
+            ],
+            "renvoi_legal": true
+          },
+          {
+            "motifs": [
+              "mise_retraite"
+            ],
+            "formule": "Calcul légal, comme l'indemnité de licenciement : 1/4 de mois par année jusqu'à 10 ans, 1/3 au-delà",
+            "anciennete_min_mois": 8,
+            "comparaison_legal": "egal",
+            "bareme": [
+              {
+                "anciennete_mois": 12,
+                "mois": 0.25,
+                "legal": 0.25
+              },
+              {
+                "anciennete_mois": 24,
+                "mois": 0.5,
+                "legal": 0.5
+              },
+              {
+                "anciennete_mois": 60,
+                "mois": 1.25,
+                "legal": 1.25
+              },
+              {
+                "anciennete_mois": 96,
+                "mois": 2.0,
+                "legal": 2.0
+              },
+              {
+                "anciennete_mois": 120,
+                "mois": 2.5,
+                "legal": 2.5
+              },
+              {
+                "anciennete_mois": 180,
+                "mois": 4.1667,
+                "legal": 4.1667
+              },
+              {
+                "anciennete_mois": 240,
+                "mois": 5.8333,
+                "legal": 5.8333
+              },
+              {
+                "anciennete_mois": 300,
+                "mois": 7.5,
+                "legal": 7.5
+              },
+              {
+                "anciennete_mois": 360,
+                "mois": 9.1667,
+                "legal": 9.1667
+              },
+              {
+                "anciennete_mois": 480,
+                "mois": 12.5,
+                "legal": 12.5
               }
             ],
             "courbes": [
               {
                 "segments": "0:0 8:0.16666667:0.02083333 121:2.52777778:0.02777778"
               }
-            ]
-          },
-          {
-            "motifs": [
-              "mise_retraite"
             ],
-            "salaries": "Non-cadres",
-            "formule": "CCN 66 mise à la retraite (art. 18) : 10 an(s) d'ancienneté → 1 mois de salaire",
-            "anciennete_min_mois": 8,
-            "comparaison_legal": "moins_favorable",
-            "bareme": [
-              {
-                "anciennete_mois": 12,
-                "mois": 0.25,
-                "legal": 0.25
-              },
-              {
-                "anciennete_mois": 24,
-                "mois": 0.5,
-                "legal": 0.5
-              },
-              {
-                "anciennete_mois": 60,
-                "mois": 1.25,
-                "legal": 1.25
-              },
-              {
-                "anciennete_mois": 96,
-                "mois": 2,
-                "legal": 2.0
-              },
-              {
-                "anciennete_mois": 120,
-                "mois": 1,
-                "legal": 2.5
-              },
-              {
-                "anciennete_mois": 180,
-                "mois": 3,
-                "legal": 4.1667
-              },
-              {
-                "anciennete_mois": 240,
-                "mois": 3,
-                "legal": 5.8333
-              },
-              {
-                "anciennete_mois": 300,
-                "mois": 6,
-                "legal": 7.5
-              },
-              {
-                "anciennete_mois": 360,
-                "mois": 6,
-                "legal": 9.1667
-              },
-              {
-                "anciennete_mois": 480,
-                "mois": 6,
-                "legal": 12.5
-              }
-            ],
-            "courbes": [
-              {
-                "segments": "0:0 8:0.16666667:0.02083333 120:1 180:3 300:6"
-              }
-            ]
+            "renvoi_legal": true
           },
           {
             "motifs": [
               "depart_retraite"
             ],
-            "salaries": "Non-cadres",
-            "formule": "CCN 66 départ retraite (art. 18) : 10 an(s) d'ancienneté → 1 mois de salaire",
+            "formule": "Calcul légal : 1/2 mois après 10 ans, 1 mois après 15 ans, 1 mois et demi après 20 ans, 2 mois après 30 ans",
             "anciennete_min_mois": 120,
-            "comparaison_legal": "plus_favorable",
+            "comparaison_legal": "egal",
             "bareme": [
               {
                 "anciennete_mois": 12,
@@ -759,306 +758,41 @@
               },
               {
                 "anciennete_mois": 120,
-                "mois": 1,
-                "legal": 0.5
-              },
-              {
-                "anciennete_mois": 180,
-                "mois": 3,
-                "legal": 1
-              },
-              {
-                "anciennete_mois": 240,
-                "mois": 3,
-                "legal": 1.5
-              },
-              {
-                "anciennete_mois": 300,
-                "mois": 6,
-                "legal": 1.5
-              },
-              {
-                "anciennete_mois": 360,
-                "mois": 6,
-                "legal": 2
-              },
-              {
-                "anciennete_mois": 480,
-                "mois": 6,
-                "legal": 2
-              }
-            ],
-            "courbes": [
-              {
-                "segments": "0:0 120:1 180:3 300:6"
-              }
-            ]
-          },
-          {
-            "motifs": [
-              "licenciement",
-              "inaptitude_non_pro",
-              "rupture_conventionnelle"
-            ],
-            "salaries": "Cadres",
-            "formule": "CCN 66 cadres (annexe 6, art. 10) : 1 mois par année comme cadre = 10 mois",
-            "anciennete_min_mois": 25,
-            "comparaison_legal": "variable",
-            "bareme": [
-              {
-                "anciennete_mois": 12,
-                "mois": 0,
-                "legal": 0.25
-              },
-              {
-                "anciennete_mois": 24,
-                "mois": 0,
-                "legal": 0.5
-              },
-              {
-                "anciennete_mois": 60,
-                "mois": 5,
-                "legal": 1.25
-              },
-              {
-                "anciennete_mois": 96,
-                "mois": 8,
-                "legal": 2.0
-              },
-              {
-                "anciennete_mois": 120,
-                "mois": 10,
-                "legal": 2.5
-              },
-              {
-                "anciennete_mois": 180,
-                "mois": 12,
-                "legal": 4.1667
-              },
-              {
-                "anciennete_mois": 240,
-                "mois": 12,
-                "legal": 5.8333
-              },
-              {
-                "anciennete_mois": 300,
-                "mois": 12,
-                "legal": 7.5
-              },
-              {
-                "anciennete_mois": 360,
-                "mois": 12,
-                "legal": 9.1667
-              },
-              {
-                "anciennete_mois": 480,
-                "mois": 12,
-                "legal": 12.5
-              }
-            ],
-            "courbes": [
-              {
-                "segments": "0:0 25:2.08333333:0.08333333 145:12"
-              }
-            ]
-          },
-          {
-            "motifs": [
-              "inaptitude_pro"
-            ],
-            "salaries": "Cadres",
-            "formule": "CCN 66 cadres (annexe 6, art. 10) : 1 mois par année comme cadre = 10 mois",
-            "anciennete_min_mois": 25,
-            "comparaison_legal": "variable",
-            "bareme": [
-              {
-                "anciennete_mois": 12,
-                "mois": 0,
-                "legal": 0.5
-              },
-              {
-                "anciennete_mois": 24,
-                "mois": 0,
-                "legal": 1.0
-              },
-              {
-                "anciennete_mois": 60,
-                "mois": 5,
-                "legal": 2.5
-              },
-              {
-                "anciennete_mois": 96,
-                "mois": 8,
-                "legal": 4.0
-              },
-              {
-                "anciennete_mois": 120,
-                "mois": 10,
-                "legal": 5.0
-              },
-              {
-                "anciennete_mois": 180,
-                "mois": 12,
-                "legal": 8.3333
-              },
-              {
-                "anciennete_mois": 240,
-                "mois": 12,
-                "legal": 11.6667
-              },
-              {
-                "anciennete_mois": 300,
-                "mois": 12,
-                "legal": 15.0
-              },
-              {
-                "anciennete_mois": 360,
-                "mois": 12,
-                "legal": 18.3333
-              },
-              {
-                "anciennete_mois": 480,
-                "mois": 12,
-                "legal": 25.0
-              }
-            ],
-            "courbes": [
-              {
-                "segments": "0:0 25:2.08333333:0.08333333 145:12"
-              }
-            ]
-          },
-          {
-            "motifs": [
-              "mise_retraite"
-            ],
-            "salaries": "Cadres",
-            "formule": "CCN 66 mise à la retraite (art. 18) : 10 an(s) d'ancienneté → 1 mois de salaire",
-            "anciennete_min_mois": 8,
-            "comparaison_legal": "moins_favorable",
-            "bareme": [
-              {
-                "anciennete_mois": 12,
-                "mois": 0.25,
-                "legal": 0.25
-              },
-              {
-                "anciennete_mois": 24,
                 "mois": 0.5,
                 "legal": 0.5
               },
               {
-                "anciennete_mois": 60,
-                "mois": 1.25,
-                "legal": 1.25
-              },
-              {
-                "anciennete_mois": 96,
-                "mois": 2,
-                "legal": 2.0
-              },
-              {
-                "anciennete_mois": 120,
-                "mois": 1,
-                "legal": 2.5
-              },
-              {
                 "anciennete_mois": 180,
-                "mois": 3,
-                "legal": 4.1667
-              },
-              {
-                "anciennete_mois": 240,
-                "mois": 3,
-                "legal": 5.8333
-              },
-              {
-                "anciennete_mois": 300,
-                "mois": 6,
-                "legal": 7.5
-              },
-              {
-                "anciennete_mois": 360,
-                "mois": 6,
-                "legal": 9.1667
-              },
-              {
-                "anciennete_mois": 480,
-                "mois": 6,
-                "legal": 12.5
-              }
-            ],
-            "courbes": [
-              {
-                "segments": "0:0 8:0.16666667:0.02083333 120:1 180:3 300:6"
-              }
-            ]
-          },
-          {
-            "motifs": [
-              "depart_retraite"
-            ],
-            "salaries": "Cadres",
-            "formule": "CCN 66 départ retraite (art. 18) : 10 an(s) d'ancienneté → 1 mois de salaire",
-            "anciennete_min_mois": 120,
-            "comparaison_legal": "plus_favorable",
-            "bareme": [
-              {
-                "anciennete_mois": 12,
-                "mois": 0,
-                "legal": 0
-              },
-              {
-                "anciennete_mois": 24,
-                "mois": 0,
-                "legal": 0
-              },
-              {
-                "anciennete_mois": 60,
-                "mois": 0,
-                "legal": 0
-              },
-              {
-                "anciennete_mois": 96,
-                "mois": 0,
-                "legal": 0
-              },
-              {
-                "anciennete_mois": 120,
                 "mois": 1,
-                "legal": 0.5
-              },
-              {
-                "anciennete_mois": 180,
-                "mois": 3,
                 "legal": 1
               },
               {
                 "anciennete_mois": 240,
-                "mois": 3,
+                "mois": 1.5,
                 "legal": 1.5
               },
               {
                 "anciennete_mois": 300,
-                "mois": 6,
+                "mois": 1.5,
                 "legal": 1.5
               },
               {
                 "anciennete_mois": 360,
-                "mois": 6,
+                "mois": 2,
                 "legal": 2
               },
               {
                 "anciennete_mois": 480,
-                "mois": 6,
+                "mois": 2,
                 "legal": 2
               }
             ],
             "courbes": [
               {
-                "segments": "0:0 120:1 180:3 300:6"
+                "segments": "0:0 120:0.5 180:1 240:1.5 360:2"
               }
-            ]
+            ],
+            "renvoi_legal": true
           }
         ],
         "notes": [
@@ -1069,11 +803,10 @@
         ]
       },
       "notes": [
-        "Barème repris de l'outil de calcul d'indemnités V4.10, puis relu article par article. Montants en mois de salaire de référence, pour un salarié de 45 ans (et 58 ans si l'âge change le montant).",
-        "Entreprises non adhérentes à une organisation signataire (texte non étendu) : la règle des adhérents est donnée à part.",
-        "Reste en brouillon : les articles 17, 18 et l'article 10 de l'annexe 6 ne sont pas étendus. Cette règle applique le légal aux non-cadres mais les barèmes de la convention aux cadres et à la retraite ; pour une entreprise non adhérente, seul le légal devrait s'appliquer."
+        "Entreprises non adhérentes à une organisation signataire : les articles 17 et 18 et l'article 10 de l'annexe 6 ne sont pas étendus. Seul le Code du travail s'applique, cadres compris. La règle des adhérents est donnée à part.",
+        "Montants en mois de salaire de référence."
       ],
-      "verifie_le": "2026-12-24"
+      "verifie_le": "2027-01-02"
     },
     {
       "id": "indemnites.0413.adherents",

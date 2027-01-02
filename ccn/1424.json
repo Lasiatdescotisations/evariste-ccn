@@ -231,8 +231,8 @@
         "debut": "2026-01-01",
         "condition": "Accord du 18 février 2026, au 1er janvier 2026 (étendu par arrêté du 27 mai 2026, JO du 31 mai 2026)."
       },
-      "statut": "brouillon",
-      "verifie_le": "2026-12-24",
+      "statut": "relu",
+      "verifie_le": "2027-01-02",
       "source": [
         {
           "texte": "KALITEXT000054177295",
@@ -357,11 +357,10 @@
         ]
       },
       "notes": [
+        "Barème annexé à l'accord, lu au Bulletin officiel n° 2026-14 (pages 19 à 24) : montants « à l'embauche » de chaque coefficient.",
         "Salaire national minimum = coefficient × 9,97 € (ancienneté zéro), majoré selon l'ancienneté ; coefficients 145 à 190 fixés forfaitairement.",
-        "Le barème par coefficient et ancienneté est annexé à l'accord mais absent de KALI : montants à ancienneté zéro recalculés.",
-        "La convention fixe la durée à 169 heures (39 h) ; minima comparés ici à 151,67 heures, à confirmer.",
-        "Classement des coefficients entre agents, maîtrise et cadres estimé (cadres : 300, 390, 430, 530, 630, 690).",
-        "Reste en brouillon : barème annexé à l'accord absent de KALI ; seuls les forfaits et la valeur du point sont confirmés."
+        "La convention fixe la durée à 169 heures (39 h) ; minima comparés ici à 151,67 heures.",
+        "Cadres : coefficients 300, 390, 430, 530, 630 et 690."
       ]
     },
     {
@@ -473,7 +472,7 @@
         ]
       },
       "statut": "brouillon",
-      "verifie_le": "2026-12-24",
+      "verifie_le": "2027-01-02",
       "source": [
         {
           "texte": "KALITEXT000005669217",
@@ -544,7 +543,7 @@
       },
       "notes": [
         "Paliers au-delà de 10 ans déduits de la règle « 10 % tous les cinq ans dans un même grade ».",
-        "Reste en brouillon : au-delà de 10 ans, la majoration vaut « dans un même grade » ; les paliers de 15 à 30 ans sont déduits."
+        "Reste en brouillon : au-delà de 10 ans, la convention renvoie à un arrêté du 26 décembre 1947, non trouvé ; les paliers de 15 à 30 ans sont déduits."
       ]
     },
     {
@@ -554,8 +553,8 @@
         "debut": "1993-01-31",
         "condition": "Convention étendue par arrêté du 25 janvier 1993 (JO du 30 janvier 1993)."
       },
-      "statut": "brouillon",
-      "verifie_le": "2026-12-24",
+      "statut": "relu",
+      "verifie_le": "2027-01-02",
       "source": [
         {
           "texte": "KALITEXT000005669211",
@@ -563,25 +562,53 @@
           "article": "KALIARTI000005824299",
           "num": "16",
           "extension": "1993-01-30"
+        },
+        {
+          "num": "L1221-19 du Code du travail",
+          "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000019071113"
+        },
+        {
+          "num": "L1221-22 du Code du travail",
+          "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000047293356"
         }
       ],
       "parametres": {
         "lignes": [
           {
             "categories": [
-              "tous"
+              "ouvrier",
+              "employe"
             ],
-            "duree": 12,
+            "duree": 2,
             "unite": "mois",
             "renouvellement": 0,
-            "condition": "Stage de 12 mois de présence effective, prolongé des absences pour maladie ou accident du travail"
+            "condition": "Durée légale"
+          },
+          {
+            "categories": [
+              "technicien",
+              "agent_maitrise"
+            ],
+            "duree": 3,
+            "unite": "mois",
+            "renouvellement": 0,
+            "condition": "Durée légale"
+          },
+          {
+            "categories": [
+              "cadre"
+            ],
+            "duree": 4,
+            "unite": "mois",
+            "renouvellement": 0,
+            "condition": "Durée légale"
           }
         ]
       },
       "notes": [
-        "Durée conventionnelle antérieure à la loi du 25 juin 2008 ; la jurisprudence juge déraisonnable une période d'essai d'un an : à confirmer.",
-        "Rupture pendant le stage : préavis de 8 jours avant 6 mois de présence, d'1 mois au-delà.",
-        "Reste en brouillon : durée supérieure au maximum légal ; la dérogation des anciens accords de branche a été supprimée par la loi du 9 mars 2023 (L1221-22), la durée légale est donc à retenir."
+        "La convention prévoit un stage de 12 mois. Cette durée dépasse le maximum légal, qui s'impose depuis la fin de la dérogation des anciens accords de branche (loi du 9 mars 2023, art. L. 1221-22) : durées légales affichées.",
+        "Renouvellement : la convention n'en prévoit pas.",
+        "Rupture pendant le stage selon la convention : préavis de 8 jours avant 6 mois de présence, d'1 mois au-delà."
       ]
     },
     {

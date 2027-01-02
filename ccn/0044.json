@@ -2287,14 +2287,18 @@
         "debut": "1976-01-01",
         "condition": "Convention du 30 décembre 1952 et ses avenants catégoriels, étendus par arrêté du 13 novembre 1956 ; article dans sa version étendue en vigueur."
       },
-      "statut": "brouillon",
-      "verifie_le": "2026-12-24",
+      "statut": "relu",
+      "verifie_le": "2027-01-02",
       "source": [
         {
           "texte": "KALITEXT000005677770",
           "titre_texte": "Avenant n° 3 du 16 juin 1955 relatif aux ingénieurs et cadres",
           "article": "KALIARTI000005846306",
           "num": "7"
+        },
+        {
+          "num": "Ministère du Travail : maintien de salaire, convention 44",
+          "url": "https://code.travail.gouv.fr/contribution/44-arret-maladie-quel-maintien-de-salaire"
         }
       ],
       "parametres": {
@@ -2318,13 +2322,39 @@
                 "taux": 50
               }
             ]
+          },
+          {
+            "anciennete_min_annees": 3,
+            "periodes": [
+              {
+                "jours": 150,
+                "taux": 100
+              },
+              {
+                "jours": 150,
+                "taux": 50
+              }
+            ]
+          },
+          {
+            "anciennete_min_annees": 6,
+            "periodes": [
+              {
+                "jours": 180,
+                "taux": 100
+              },
+              {
+                "jours": 180,
+                "taux": 50
+              }
+            ]
           }
         ]
       },
       "notes": [
-        "Avenant n° 3 (ingénieurs et cadres), art. 7 : 4 mois à plein tarif puis 4 mois à demi-tarif après 1 an, sans augmentation avec l'ancienneté dans le texte affiché : à confirmer sur le texte d'origine.",
-        "IJSS et part employeur de la prévoyance déduites ; durées appréciées par année civile.",
-        "Reste en brouillon : le texte de l'article 7 affiché sur Légifrance est incomplet (paragraphes 2 et 3 absents) et cette version n'est pas étendue."
+        "Ancienneté au premier jour de l'absence : de 1 à 3 ans, 4 mois à plein tarif puis 4 mois à demi-tarif ; de 3 à 6 ans, 5 mois et 5 mois ; 6 ans et plus, 6 mois et 6 mois.",
+        "Légifrance n'affiche que le premier palier de l'article 7. Les deux autres viennent de la fiche du ministère du Travail sur cette convention.",
+        "IJSS et part employeur de la prévoyance déduites ; durées appréciées par année civile."
       ],
       "champ": {
         "categories": [
