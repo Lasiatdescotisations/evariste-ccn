@@ -7340,6 +7340,170 @@
         "Heures supplémentaires : au-delà de ces durées (R3312-47).",
         "Repos trimestriel à prendre dans les trois mois (R3312-48) ; tranches différentes si le temps de service est décompté sur quatre mois (R3312-49)."
       ]
+    },
+    {
+      "id": "dimanche.ouvriers",
+      "theme": "dimanche",
+      "effet": {
+        "debut": "1993-12-13"
+      },
+      "champ": {
+        "categories": [
+          "ouvrier"
+        ]
+      },
+      "statut": "relu",
+      "verifie_le": "2027-01-02",
+      "source": [
+        {
+          "texte": "KALITEXT000005678895",
+          "titre_texte": "Accord du 16 juin 1961 relatif aux ouvriers - annexe I",
+          "article": "KALIARTI000005849381",
+          "num": "7 quater"
+        },
+        {
+          "texte": "KALITEXT000005678895",
+          "titre_texte": "Accord du 16 juin 1961 relatif aux ouvriers - annexe I",
+          "article": "KALIARTI000005849386",
+          "num": "8 bis"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "recours",
+            "libelle": "Heures comptées",
+            "valeur": "De 0 h à 24 h le dimanche",
+            "condition": "Le temps entre 0 h et 1 h 30 rattaché au service de la veille n'est pas compté"
+          },
+          {
+            "type": "prime",
+            "libelle": "Indemnité du dimanche travaillé",
+            "valeur": "Deux montants : moins de 3 heures, ou 3 heures et plus",
+            "condition": "En plus du salaire ; montants en euros au thème Majorations"
+          },
+          {
+            "type": "prime",
+            "libelle": "Cumul",
+            "valeur": "Pas de cumul avec l'indemnité de jour férié (art. 7 ter) ni avec une indemnité déjà versée par l'entreprise pour le dimanche"
+          },
+          {
+            "type": "repos",
+            "libelle": "Repos hebdomadaire",
+            "valeur": "Normalement le dimanche",
+            "condition": "Sauf nécessité impérieuse de l'exploitation"
+          },
+          {
+            "type": "garantie",
+            "libelle": "Services réguliers avec roulement",
+            "valeur": "1 dimanche sur 2 à la résidence, ou au moins 4 en 2 mois",
+            "condition": "Conducteurs"
+          }
+        ]
+      }
+    },
+    {
+      "id": "dimanche.voyageurs",
+      "theme": "dimanche",
+      "effet": {
+        "debut": "2024-01-01"
+      },
+      "champ": {
+        "activite": "Transport routier de voyageurs"
+      },
+      "statut": "relu",
+      "verifie_le": "2027-01-02",
+      "source": [
+        {
+          "texte": "KALITEXT000048051708",
+          "titre_texte": "Accord du 19 juin 2023 relatif aux dispositions spécifiques du dimanche ou jour férié travaillé des entreprises de transport routier de voyageurs",
+          "article": "KALIARTI000048051713",
+          "num": "2"
+        },
+        {
+          "texte": "KALITEXT000005679055",
+          "titre_texte": "Accord du 18 avril 2002 relatif à l'ARTT",
+          "article": "KALIARTI000005850173",
+          "num": "10",
+          "extension": "2003-12-22"
+        },
+        {
+          "texte": "KALITEXT000034991524",
+          "titre_texte": "Accord du 23 février 2017 relatif au contenu et aux conditions d'exercice de l'activité des conducteurs affectés aux services librement organisés (SLO)",
+          "article": "KALIARTI000034991538",
+          "num": "5",
+          "extension": "2019-04-19"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "prime",
+            "libelle": "Dimanche travaillé sur deux services séparés par un repos journalier",
+            "valeur": "Deux indemnités forfaitaires",
+            "condition": "Tout le personnel ; montant au thème Majorations"
+          },
+          {
+            "type": "limite",
+            "libelle": "Dimanches et jours fériés non travaillés",
+            "valeur": "25 par an (hors 1er mai)",
+            "condition": "Conducteurs ; nombre modifiable par accord d'entreprise ou d'établissement"
+          },
+          {
+            "type": "limite",
+            "libelle": "Conducteur de grand tourisme 150 V",
+            "valeur": "18 par an"
+          },
+          {
+            "type": "majoration",
+            "libelle": "Seuil ramené de 25 à 21",
+            "taux": 25,
+            "condition": "Majoration de la prime pour chaque dimanche ou férié travaillé en plus du fait de la réduction"
+          },
+          {
+            "type": "majoration",
+            "libelle": "En dessous de 21 dimanches et fériés non travaillés",
+            "taux": 50,
+            "condition": "Majoration de la prime pour chaque dimanche ou férié supplémentaire"
+          }
+        ]
+      },
+      "notes": [
+        "Mêmes règles pour les conducteurs des services librement organisés (accord du 23 février 2017, art. 5)."
+      ]
+    },
+    {
+      "id": "dimanche.sanitaire",
+      "theme": "dimanche",
+      "effet": {
+        "debut": "2018-08-01"
+      },
+      "champ": {
+        "activite": "Transport sanitaire (personnels ambulanciers)"
+      },
+      "statut": "relu",
+      "verifie_le": "2027-01-02",
+      "source": [
+        {
+          "texte": "KALITEXT000033415253",
+          "titre_texte": "Accord du 16 juin 2016 relatif à la durée et à l'organisation du travail dans les activités du transport sanitaire",
+          "article": "KALIARTI000033415274",
+          "num": "7"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "garantie",
+            "libelle": "Repos de 48 heures samedi et dimanche",
+            "valeur": "Au moins 2 par mois",
+            "condition": "Le contrat ou un avenant peut fixer d'autres règles, avec l'accord du salarié"
+          }
+        ]
+      },
+      "notes": [
+        "Indemnité du dimanche travaillé : thème Majorations."
+      ]
     }
   ],
   "notes": [

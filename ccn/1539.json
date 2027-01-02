@@ -2110,6 +2110,45 @@
         ]
       },
       "verifie_le": "2026-12-24"
+    },
+    {
+      "id": "dimanche",
+      "theme": "dimanche",
+      "effet": {
+        "debut": "2002-01-01"
+      },
+      "statut": "relu",
+      "verifie_le": "2027-01-02",
+      "source": [
+        {
+          "texte": "KALITEXT000005644309",
+          "titre_texte": "Avenant du 13 juillet 2001 relatif à l'aménagement et à la réduction du temps de travail à 35 heures",
+          "article": "KALIARTI000005775186",
+          "num": "Texte"
+        },
+        {
+          "texte": "KALITEXT000005644309",
+          "titre_texte": "Avenant du 13 juillet 2001 relatif à l'aménagement et à la réduction du temps de travail à 35 heures",
+          "article": "KALIARTI000005775185",
+          "num": "Texte"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "repos",
+            "libelle": "Repos hebdomadaire",
+            "valeur": "2 jours consécutifs comportant le dimanche",
+            "condition": "Dérogation pour les librairies-papeteries recevant du public"
+          },
+          {
+            "type": "repos",
+            "libelle": "Semaine avec ouverture exceptionnelle le dimanche",
+            "valeur": "1 jour de repos obligatoire dans la semaine",
+            "condition": "Entreprises ouvertes 7 jours cette semaine-là"
+          }
+        ]
+      }
     }
   ],
   "sans_disposition": {

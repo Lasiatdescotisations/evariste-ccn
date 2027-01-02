@@ -1767,6 +1767,38 @@
         "Contribution distincte de celle du financement du dialogue social (annexe, taux non relu)."
       ],
       "verifie_le": "2026-12-24"
+    },
+    {
+      "id": "dimanche",
+      "theme": "dimanche",
+      "effet": {
+        "debut": "2000-08-25"
+      },
+      "statut": "relu",
+      "verifie_le": "2027-01-02",
+      "source": [
+        {
+          "texte": "KALITEXT000005669278",
+          "titre_texte": "Accord-cadre du 22 décembre 1998 relatif à la branche sur l’emploi par l’organisation, l’aménagement, la réduction du temps de travail",
+          "article": "KALIARTI000005824596",
+          "num": "9"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "repos",
+            "libelle": "Repos hebdomadaire",
+            "valeur": "2 jours accolés dont le dimanche",
+            "condition": "Personnels affectés en permanence à des fonctions non liées à la continuité du service"
+          },
+          {
+            "type": "limite",
+            "libelle": "Dérogations",
+            "valeur": "3 semaines civiles par an au plus"
+          }
+        ]
+      }
     }
   ],
   "sans_disposition": {

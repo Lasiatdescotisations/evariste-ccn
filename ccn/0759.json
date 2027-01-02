@@ -1966,6 +1966,44 @@
         "Montant de 2021 ; il est ensuite fixé chaque année par la CPPNI, à vérifier pour l'année en cours."
       ],
       "verifie_le": "2026-12-24"
+    },
+    {
+      "id": "dimanche",
+      "theme": "dimanche",
+      "effet": {
+        "debut": "1974-03-02"
+      },
+      "statut": "relu",
+      "verifie_le": "2027-01-02",
+      "source": [
+        {
+          "texte": "KALITEXT000005666342",
+          "titre_texte": "Convention collective nationale des pompes funèbres du 1er mars 1974",
+          "article": "KALIARTI000005816244",
+          "num": "317"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "majoration",
+            "libelle": "Dimanche hors de l'horaire normal",
+            "taux": 75,
+            "condition": "Du salaire horaire"
+          },
+          {
+            "type": "repos",
+            "libelle": "Dimanche hors de l'horaire normal",
+            "valeur": "Repos égal au temps travaillé, dans les 6 jours suivants"
+          },
+          {
+            "type": "majoration",
+            "libelle": "Dimanche compris dans l'horaire normal",
+            "taux": 75,
+            "condition": "Sans récupération"
+          }
+        ]
+      }
     }
   ],
   "sans_disposition": {

@@ -1821,6 +1821,50 @@
         "Extensions facultatives (base) : conjoint 1,03 %, enfant 0,66 %, famille 1,97 % du PMSS (régime général) ; 0,52 %, 0,33 % et 0,99 % (Alsace-Moselle)."
       ],
       "verifie_le": "2026-12-24"
+    },
+    {
+      "id": "dimanche",
+      "theme": "dimanche",
+      "effet": {
+        "debut": "2002-07-01"
+      },
+      "statut": "relu",
+      "verifie_le": "2027-01-02",
+      "source": [
+        {
+          "texte": "KALITEXT000005675928",
+          "titre_texte": "Convention collective nationale des entreprises d'installation sans fabrication, y compris entretien, réparation, dépannage de matériel aéraulique, thermique, frigorifique et connexes du 21 janvier 1986.",
+          "article": "KALIARTI000005841992",
+          "num": "4-3"
+        },
+        {
+          "texte": "KALITEXT000005675928",
+          "titre_texte": "Convention collective nationale des entreprises d'installation sans fabrication, y compris entretien, réparation, dépannage de matériel aéraulique, thermique, frigorifique et connexes du 21 janvier 1986.",
+          "article": "KALIARTI000020614007",
+          "num": "10-5"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "majoration",
+            "libelle": "Heures du dimanche",
+            "taux": 50,
+            "condition": "Du taux horaire de base, ou repos de 50 %"
+          },
+          {
+            "type": "majoration",
+            "libelle": "Nuit du dimanche (0 h à 6 h et 21 h à 24 h)",
+            "taux": 10,
+            "condition": "En plus, du salaire de base"
+          },
+          {
+            "type": "repos",
+            "libelle": "Cadres : travail ou déplacement exceptionnel",
+            "valeur": "Majoration de 50 %, ou repos équivalent à prendre dans les 12 mois"
+          }
+        ]
+      }
     }
   ],
   "sans_disposition": {

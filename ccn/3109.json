@@ -2625,7 +2625,63 @@
       "notes": [
         "Maladie avec hospitalisation : dès le jour de prise en charge par la sécurité sociale, 180 jours dont 45 à 90 %."
       ]
+    },
+    {
+      "id": "dimanche",
+      "theme": "dimanche",
+      "effet": {
+        "debut": "2016-07-06"
+      },
+      "statut": "relu",
+      "verifie_le": "2027-01-02",
+      "source": [
+        {
+          "texte": "KALITEXT000027035745",
+          "titre_texte": "Convention collective nationale des 5 branches industries alimentaires diverses du 21 mars 2012",
+          "article": "KALIARTI000046532891",
+          "num": "7.1.6"
+        },
+        {
+          "texte": "KALITEXT000027035745",
+          "titre_texte": "Convention collective nationale des 5 branches industries alimentaires diverses du 21 mars 2012",
+          "article": "KALIARTI000046530838",
+          "num": "7.1.5",
+          "extension": "2013-05-24"
+        },
+        {
+          "texte": "KALITEXT000027035745",
+          "titre_texte": "Convention collective nationale des 5 branches industries alimentaires diverses du 21 mars 2012",
+          "article": "KALIARTI000046530015",
+          "num": "6.3",
+          "extension": "2013-05-24"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "majoration",
+            "libelle": "Heures exceptionnelles du dimanche",
+            "taux": 75,
+            "condition": "S'ajoute aux heures supplémentaires"
+          },
+          {
+            "type": "majoration",
+            "libelle": "Heures habituelles du dimanche",
+            "taux": 30,
+            "condition": "Sauf si la rémunération fixée par écrit à l'embauche en tient déjà compte"
+          },
+          {
+            "type": "repos",
+            "libelle": "Travail en équipes",
+            "valeur": "La majoration de 30 % peut être transformée en repos"
+          },
+          {
+            "type": "prime",
+            "libelle": "Rappel au travail un dimanche",
+            "valeur": "Indemnité de dérangement doublée (2/151,67 de la rémunération mensuelle)"
+          }
+        ]
+      }
     }
-  ],
-  "sans_disposition": {}
+  ]
 }

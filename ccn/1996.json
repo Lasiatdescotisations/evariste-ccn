@@ -2312,6 +2312,59 @@
       "notes": [
         "Fractionnement et enfants à charge : article 25, selon les règles du Code du travail."
       ]
+    },
+    {
+      "id": "dimanche",
+      "theme": "dimanche",
+      "effet": {
+        "debut": "2021-07-01"
+      },
+      "statut": "relu",
+      "verifie_le": "2027-01-02",
+      "source": [
+        {
+          "texte": "KALITEXT000005671182",
+          "titre_texte": "Accord du 23 mars 2000 relatif à la réduction du temps de travail",
+          "article": "KALIARTI000043992024",
+          "num": "4"
+        },
+        {
+          "texte": "KALITEXT000005671152",
+          "titre_texte": "Convention collective nationale de la pharmacie d'officine du 3 décembre 1997",
+          "article": "KALIARTI000043992026",
+          "num": "13"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "repos",
+            "libelle": "Repos hebdomadaire",
+            "valeur": "Le dimanche, 36 heures consécutives avec une demi-journée accolée"
+          },
+          {
+            "type": "recours",
+            "libelle": "Garde ou urgence le dimanche",
+            "valeur": "Possible si le contrat de travail le prévoit",
+            "condition": "Repos donné alors par roulement"
+          },
+          {
+            "type": "prime",
+            "libelle": "Garde le dimanche, volets ouverts ou fermés",
+            "valeur": "1,5 fois la valeur du point par heure de présence"
+          },
+          {
+            "type": "repos",
+            "libelle": "Garde le dimanche",
+            "valeur": "Repos compensateur d'égale durée"
+          },
+          {
+            "type": "garantie",
+            "libelle": "Programmation des gardes",
+            "valeur": "15 jours à l'avance, 2 jours ouvrables en cas de circonstances exceptionnelles"
+          }
+        ]
+      }
     }
   ],
   "sans_disposition": {

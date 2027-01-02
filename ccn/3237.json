@@ -1332,6 +1332,38 @@
       "notes": [
         "Les minimums légaux plus favorables s'appliquent (art. L3142-4 : 12 ou 14 jours pour un enfant, 5 jours pour l'annonce d'un handicap)."
       ]
+    },
+    {
+      "id": "dimanche",
+      "theme": "dimanche",
+      "effet": {
+        "debut": "2022-01-01"
+      },
+      "statut": "relu",
+      "verifie_le": "2027-01-02",
+      "source": [
+        {
+          "texte": "KALITEXT000043562373",
+          "titre_texte": "Convention collective nationale des métiers du commerce de détail alimentaire spécialisé du 12 janvier 2021",
+          "article": "KALIARTI000043562447",
+          "num": "32"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "repos",
+            "libelle": "Salarié présent le dimanche matin",
+            "valeur": "1 jour et demi consécutif : dimanche après-midi et lundi",
+            "condition": "35 heures consécutives au moins"
+          },
+          {
+            "type": "repos",
+            "libelle": "Repos hebdomadaire",
+            "valeur": "1 journée et demie, le dimanche et un autre jour"
+          }
+        ]
+      }
     }
   ],
   "sans_disposition": {

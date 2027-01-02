@@ -4689,6 +4689,81 @@
         "Congé pris hors du congé principal, indemnisé par la caisse de congés payés.",
         "5e semaine prise du 1er novembre au 31 mars à défaut d'accord, sans jours de fractionnement."
       ]
+    },
+    {
+      "id": "dimanche",
+      "theme": "dimanche",
+      "effet": {
+        "debut": "1993-06-01"
+      },
+      "statut": "relu",
+      "verifie_le": "2027-01-02",
+      "source": [
+        {
+          "texte": "KALITEXT000005658951",
+          "titre_texte": "Convention collective nationale des ouvriers des travaux publics du 15 décembre 1992",
+          "article": "KALIARTI000005801769",
+          "num": "3.12"
+        },
+        {
+          "texte": "KALITEXT000005658951",
+          "titre_texte": "Convention collective nationale des ouvriers des travaux publics du 15 décembre 1992",
+          "article": "KALIARTI000005801745",
+          "num": "1.2"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "repos",
+            "libelle": "Repos hebdomadaire",
+            "valeur": "48 heures : le dimanche, et le samedi en priorité ou le lundi"
+          },
+          {
+            "type": "majoration",
+            "libelle": "Majoration du dimanche",
+            "valeur": "Renvoyée aux accords régionaux ou départementaux",
+            "condition": "Vérifiez l'accord de votre région"
+          }
+        ]
+      }
+    },
+    {
+      "id": "dimanche.voies",
+      "theme": "dimanche",
+      "effet": {
+        "debut": "2012-01-01"
+      },
+      "champ": {
+        "adherents": [
+          "SETVF"
+        ],
+        "activite": "Travaux de voies ferrées (ouvriers), entreprises adhérentes"
+      },
+      "statut": "relu",
+      "verifie_le": "2027-01-02",
+      "source": [
+        {
+          "texte": "KALITEXT000025634128",
+          "titre_texte": "Avenant du 22 décembre 2011 relatif aux salaires et aux primes des ouvriers des travaux de voies ferrées",
+          "article": "KALIARTI000025634134",
+          "num": "4",
+          "extension": null
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "majoration",
+            "libelle": "Heures du dimanche",
+            "taux": 100,
+            "condition": "Pas de cumul avec les heures supplémentaires ni avec les heures exceptionnelles de nuit : la majoration la plus favorable s'applique"
+          }
+        ]
+      },
+      "notes": [
+        "Avenant national du 22 décembre 2011, non étendu."
+      ]
     }
   ],
   "sans_disposition": {

@@ -1933,6 +1933,38 @@
       "notes": [
         "Le barème légal s'applique s'il est plus favorable (art. D6222-26 pour l'apprentissage, D6325-15 et D6325-18 pour le contrat de professionnalisation)."
       ]
+    },
+    {
+      "id": "dimanche",
+      "theme": "dimanche",
+      "effet": {
+        "debut": "2020-10-21"
+      },
+      "statut": "relu",
+      "verifie_le": "2027-01-02",
+      "source": [
+        {
+          "texte": "KALITEXT000035512339",
+          "titre_texte": "Convention collective nationale des menuiseries, charpentes et constructions industrialisées et portes planes du 19 janvier 2017",
+          "article": "KALIARTI000043593675",
+          "num": "25"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "majoration",
+            "libelle": "Heures du dimanche en plus de l'horaire habituel",
+            "taux": 100,
+            "condition": "Pas de cumul avec les heures supplémentaires ni avec les autres majorations de travail exceptionnel"
+          },
+          {
+            "type": "recours",
+            "libelle": "Recours",
+            "valeur": "Seulement avec une dérogation prévue par le Code du travail"
+          }
+        ]
+      }
     }
   ],
   "sans_disposition": {

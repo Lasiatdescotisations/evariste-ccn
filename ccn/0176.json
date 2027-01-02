@@ -1502,7 +1502,46 @@
           }
         ]
       }
+    },
+    {
+      "id": "dimanche",
+      "theme": "dimanche",
+      "effet": {
+        "debut": "2021-04-02",
+        "debut_estime": true,
+        "condition": "Étendu par arrêté du 02/04/2021 ; les entreprises adhérentes des signataires ont pu l'appliquer plus tôt."
+      },
+      "statut": "relu",
+      "verifie_le": "2027-01-02",
+      "source": [
+        {
+          "texte": "KALITEXT000039116990",
+          "titre_texte": "Convention collective nationale de l'industrie pharmaceutique du 6 avril 1956 mise à jour par accord du 11 avril 2019",
+          "article": "KALIARTI000039117068",
+          "num": "24",
+          "extension": "2021-04-02"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "majoration",
+            "libelle": "Heures du dimanche (0 h à 24 h)",
+            "taux": 25,
+            "condition": "Au moins, du salaire de l'intéressé ; heures hors de l'horaire habituel"
+          },
+          {
+            "type": "majoration",
+            "libelle": "Cumul",
+            "valeur": "Pas de cumul avec les majorations pour travail de nuit"
+          },
+          {
+            "type": "recours",
+            "libelle": "Équipes de suppléance",
+            "valeur": "Non visées : elles ont leurs propres règles"
+          }
+        ]
+      }
     }
-  ],
-  "sans_disposition": {}
+  ]
 }

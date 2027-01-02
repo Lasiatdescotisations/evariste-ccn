@@ -1803,6 +1803,56 @@
           }
         ]
       }
+    },
+    {
+      "id": "dimanche",
+      "theme": "dimanche",
+      "effet": {
+        "debut": "2025-03-01"
+      },
+      "statut": "relu",
+      "verifie_le": "2027-01-02",
+      "source": [
+        {
+          "texte": "KALITEXT000005640427",
+          "titre_texte": "Convention collective nationale du personnel des entreprises de restauration de collectivités du 20 juin 1983",
+          "article": "KALIARTI000051704912",
+          "num": "36.1"
+        },
+        {
+          "texte": "KALITEXT000005640427",
+          "titre_texte": "Convention collective nationale du personnel des entreprises de restauration de collectivités du 20 juin 1983",
+          "article": "KALIARTI000005767295",
+          "num": "10"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "prime",
+            "libelle": "Prime d'activité continue (PAC)",
+            "valeur": "53 € par mois",
+            "condition": "Établissements ouverts 7 jours sur 7, dès que le salarié est amené à travailler le dimanche ; au prorata du temps de travail"
+          },
+          {
+            "type": "prime",
+            "libelle": "PAC à temps partiel",
+            "valeur": "50 % au moins du montant",
+            "condition": "Pour un mois complet de travail"
+          },
+          {
+            "type": "garantie",
+            "libelle": "Dimanches de repos",
+            "valeur": "1 sur 3 au moins",
+            "condition": "Établissements autorisés à travailler 7 jours sur 7"
+          },
+          {
+            "type": "repos",
+            "libelle": "Repos par roulement",
+            "valeur": "4 jours par quatorzaine, dont 2 fois 2 jours accolés par mois civil"
+          }
+        ]
+      }
     }
   ],
   "sans_disposition": {

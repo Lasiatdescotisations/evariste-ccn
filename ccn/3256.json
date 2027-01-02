@@ -2394,6 +2394,50 @@
       "notes": [
         "En plus de la contribution légale."
       ]
+    },
+    {
+      "id": "dimanche",
+      "theme": "dimanche",
+      "effet": {
+        "debut": "2027-01-01"
+      },
+      "statut": "relu",
+      "verifie_le": "2027-01-02",
+      "source": [
+        {
+          "texte": "KALITEXT000052344369",
+          "titre_texte": "Convention collective nationale des établissements de soins vétérinaires du 24 juin 2025",
+          "article": "KALIARTI000052344609",
+          "num": "97.1.1"
+        },
+        {
+          "texte": "KALITEXT000052344369",
+          "titre_texte": "Convention collective nationale des établissements de soins vétérinaires du 24 juin 2025",
+          "article": "KALIARTI000052344436",
+          "num": "20"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "majoration",
+            "libelle": "Heures du dimanche",
+            "taux": 20,
+            "condition": "Du salaire horaire de la catégorie ; s'ajoute aux heures supplémentaires, pas aux majorations de nuit ou de jour férié"
+          },
+          {
+            "type": "majoration",
+            "libelle": "Clause d'antériorité (service continu)",
+            "taux": 15,
+            "condition": "Salariés gardant l'ancien avantage de l'article 46 sur les jours fériés"
+          },
+          {
+            "type": "garantie",
+            "libelle": "Journées continues d'au moins 10 heures",
+            "valeur": "2 jours de repos consécutifs avec un dimanche par période de 2 semaines"
+          }
+        ]
+      }
     }
   ],
   "sans_disposition": {

@@ -1072,10 +1072,86 @@
         "1 an de services effectifs au jour de la naissance ; toute la durée du congé.",
         "Durée légale du congé de maternité (16 semaines dans le cas général, codée 112 jours)."
       ]
+    },
+    {
+      "id": "dimanche",
+      "theme": "dimanche",
+      "effet": {
+        "debut": "2019-01-01"
+      },
+      "statut": "relu",
+      "verifie_le": "2027-01-02",
+      "source": [
+        {
+          "texte": "KALITEXT000005649090",
+          "titre_texte": "Convention collective nationale des cabinets dentaires du 17 janvier 1992",
+          "article": "KALIARTI000039102443",
+          "num": "6.1"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "recours",
+            "libelle": "Recours",
+            "valeur": "Assistance du praticien lors d'une garde ou d'une astreinte de permanence des soins"
+          },
+          {
+            "type": "majoration",
+            "libelle": "Heures de garde",
+            "taux": 100,
+            "condition": "Du taux horaire de base ; pas de cumul avec les heures supplémentaires ou complémentaires"
+          },
+          {
+            "type": "repos",
+            "libelle": "À la place de la majoration de garde",
+            "valeur": "2 heures de repos par heure, dans les 2 mois",
+            "condition": "Accord écrit"
+          },
+          {
+            "type": "prime",
+            "libelle": "Astreinte du dimanche",
+            "valeur": "10 % du salaire horaire de la catégorie, par heure",
+            "condition": "Hors heures d'intervention"
+          },
+          {
+            "type": "majoration",
+            "libelle": "Intervention au cabinet pendant l'astreinte",
+            "taux": 100,
+            "condition": "Temps de déplacement compris"
+          }
+        ]
+      }
+    },
+    {
+      "id": "majorations.dimanche.2019",
+      "theme": "majorations",
+      "effet": {
+        "debut": "2019-01-01"
+      },
+      "statut": "relu",
+      "verifie_le": "2027-01-02",
+      "source": [
+        {
+          "texte": "KALITEXT000005649090",
+          "titre_texte": "Convention collective nationale des cabinets dentaires du 17 janvier 1992",
+          "article": "KALIARTI000039102443",
+          "num": "6.1"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "dimanche",
+            "libelle": "Garde, ou intervention pendant l'astreinte, un dimanche ou un jour férié (hors 1er mai)",
+            "taux": 100,
+            "unite": "pourcent"
+          }
+        ]
+      }
     }
   ],
   "sans_disposition": {
-    "majorations": "Pas de majoration conventionnelle propre (heures supplémentaires : taux légaux). Gardes et astreintes du dimanche : art. 6.1.4.",
     "anciennete_absences": "Code du travail : Aucune règle sur la maladie. (Relu sur Légifrance le 24/11/2026.)",
     "nuit": "Pas de disposition conventionnelle sur le travail de nuit relevée : régime légal (L3122-1 et suivants).",
     "conges": "Pas de congé d'ancienneté ni de jours supplémentaires relevés au-delà du Code du travail."

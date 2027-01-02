@@ -2107,6 +2107,93 @@
         ]
       },
       "verifie_le": "2026-12-24"
+    },
+    {
+      "id": "dimanche",
+      "theme": "dimanche",
+      "effet": {
+        "debut": "2023-05-01"
+      },
+      "statut": "relu",
+      "verifie_le": "2027-01-02",
+      "source": [
+        {
+          "texte": "KALITEXT000044253019",
+          "titre_texte": "Convention collective nationale des bureaux d'études techniques, des cabinets d'ingénieurs-conseils et des sociétés de conseils du 15 décembre 1987 mise à jour par avenant n° 46 du 16 juillet 2021",
+          "article": "KALIARTI000047513923",
+          "num": "6.3"
+        },
+        {
+          "texte": "KALITEXT000005679946",
+          "titre_texte": "Accord du 5 juillet 2001 relatif au statut des salariés du secteur d'activité d'organisation des foires, salons et congrès",
+          "article": "KALIARTI000046435282",
+          "num": "Texte"
+        },
+        {
+          "texte": "KALITEXT000005679885",
+          "titre_texte": "Annexe IV. Enquêteurs. Accord du 16 décembre 1991",
+          "article": "KALIARTI000047652037",
+          "num": "73"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "volontariat",
+            "libelle": "Dérogation du préfet",
+            "valeur": "Volontariat du salarié"
+          },
+          {
+            "type": "recours",
+            "libelle": "Dérogation permanente de droit",
+            "valeur": "Travail obligatoire s'il est prévu au contrat de travail"
+          },
+          {
+            "type": "majoration",
+            "libelle": "Exceptionnel : 15 premiers dimanches ou fériés de l'année civile",
+            "taux": 100,
+            "condition": "S'ajoute aux heures supplémentaires ; au forfait jours, sur la rémunération journalière"
+          },
+          {
+            "type": "majoration",
+            "libelle": "Habituel : à partir du 16e",
+            "taux": 25,
+            "condition": "S'ajoute aux heures supplémentaires ; au forfait jours, sur la rémunération journalière"
+          },
+          {
+            "type": "majoration",
+            "libelle": "Jour férié tombant un dimanche",
+            "valeur": "Une seule majoration"
+          },
+          {
+            "type": "recours",
+            "libelle": "Forfait jours",
+            "valeur": "Le dimanche travaillé compte dans le forfait"
+          },
+          {
+            "type": "recours",
+            "libelle": "Foires, salons et congrès : recours",
+            "valeur": "Préparation du matériel, montage, déroulement et démontage"
+          },
+          {
+            "type": "majoration",
+            "libelle": "Foires, salons et congrès : heures du dimanche",
+            "taux": 25,
+            "condition": "S'ajoute aux heures supplémentaires ; il est tenu compte des avantages déjà accordés pour le dimanche"
+          },
+          {
+            "type": "garantie",
+            "libelle": "Foires, salons et congrès : dimanches de repos",
+            "valeur": "1 par mois civil et 23 par an au moins"
+          },
+          {
+            "type": "majoration",
+            "libelle": "Chargés d'enquête : dimanche travaillé à la demande expresse de l'employeur",
+            "taux": 50,
+            "condition": "Des rémunérations minimales de la grille"
+          }
+        ]
+      }
     }
   ],
   "sans_disposition": {

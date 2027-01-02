@@ -912,6 +912,13 @@
           "titre_texte": "Accord du 28 mai 2002 relatif au travail de nuit",
           "article": "KALIARTI000005857049",
           "num": "5"
+        },
+        {
+          "texte": "KALITEXT000005682080",
+          "titre_texte": "Avenant \"Ouvriers, collaborateurs, employés, techniciens, dessinateurs et agents de maîtrise\" Avenant du 15 mai 1991",
+          "article": "KALIARTI000005856699",
+          "num": "9",
+          "extension": "1991-07-29"
         }
       ],
       "parametres": {
@@ -931,6 +938,12 @@
           {
             "type": "nuit",
             "libelle": "Travail de nuit exceptionnel (hors poste habituel)",
+            "taux": 100,
+            "unite": "pourcent"
+          },
+          {
+            "type": "dimanche",
+            "libelle": "Dimanche ou jour férié exceptionnel (à la place des heures supplémentaires)",
             "taux": 100,
             "unite": "pourcent"
           }
@@ -1903,7 +1916,48 @@
           }
         ]
       }
+    },
+    {
+      "id": "dimanche",
+      "theme": "dimanche",
+      "effet": {
+        "debut": "1991-07-29",
+        "debut_estime": true,
+        "condition": "Étendu par arrêté du 29/07/1991 ; les entreprises adhérentes des signataires ont pu l'appliquer plus tôt."
+      },
+      "statut": "relu",
+      "verifie_le": "2027-01-02",
+      "source": [
+        {
+          "texte": "KALITEXT000005682080",
+          "titre_texte": "Avenant \"Ouvriers, collaborateurs, employés, techniciens, dessinateurs et agents de maîtrise\" Avenant du 15 mai 1991",
+          "article": "KALIARTI000005856699",
+          "num": "9",
+          "extension": "1991-07-29"
+        },
+        {
+          "texte": "KALITEXT000005682080",
+          "titre_texte": "Avenant \"Ouvriers, collaborateurs, employés, techniciens, dessinateurs et agents de maîtrise\" Avenant du 15 mai 1991",
+          "article": "KALIARTI000005856701",
+          "num": "10"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "majoration",
+            "libelle": "Heures exceptionnelles du dimanche",
+            "taux": 100,
+            "condition": "Remplace les majorations pour heures supplémentaires"
+          },
+          {
+            "type": "prime",
+            "libelle": "Rappel au travail un dimanche",
+            "valeur": "Indemnité de 2 heures de salaire",
+            "condition": "1 heure les autres jours, de jour"
+          }
+        ]
+      }
     }
-  ],
-  "sans_disposition": {}
+  ]
 }

@@ -2725,7 +2725,83 @@
         "Exceptions : interventions d'astreinte, visites médicales, réunions collectives, formation, temps partiel thérapeutique.",
         "Cadres et personnel administratif : seulement s'ils sont affectés à la protection sur site. Sûreté aérienne (annexe VIII) : exclue."
       ]
+    },
+    {
+      "id": "dimanche",
+      "theme": "dimanche",
+      "effet": {
+        "debut": "2004-05-04",
+        "debut_estime": true,
+        "condition": "Étendu par arrêté du 04/05/2004 ; les entreprises adhérentes des signataires ont pu l'appliquer plus tôt."
+      },
+      "statut": "relu",
+      "verifie_le": "2027-01-02",
+      "source": [
+        {
+          "texte": "KALITEXT000005680974",
+          "titre_texte": "Accord du 29 octobre 2003 relatif aux modalités de rémunération du travail du dimanche",
+          "article": "KALIARTI000005853996",
+          "num": "1er",
+          "extension": "2004-05-04"
+        },
+        {
+          "texte": "KALITEXT000005680914",
+          "titre_texte": "Convention collective nationale des entreprises de prévention et de sécurité du 15 février 1985",
+          "article": "KALIARTI000054226430",
+          "num": "7"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "majoration",
+            "libelle": "Heures du dimanche (0 h à 24 h)",
+            "taux": 10,
+            "condition": "Du taux horaire minimum conventionnel, avant toute autre majoration"
+          },
+          {
+            "type": "majoration",
+            "libelle": "Cumul",
+            "valeur": "S'ajoute à la majoration de nuit ou de jour férié, sans entrer dans son calcul"
+          },
+          {
+            "type": "garantie",
+            "libelle": "Dimanches de repos",
+            "valeur": "2 par mois en moyenne sur 3 mois, accolés à un samedi ou un lundi",
+            "condition": "Salariés à temps plein"
+          }
+        ]
+      }
+    },
+    {
+      "id": "dimanche.surete",
+      "theme": "dimanche",
+      "effet": {
+        "debut": "2019-01-01"
+      },
+      "champ": {
+        "activite": "Sûreté aérienne et aéroportuaire (annexe VIII)"
+      },
+      "statut": "relu",
+      "verifie_le": "2027-01-02",
+      "source": [
+        {
+          "texte": "KALITEXT000005680938",
+          "titre_texte": "Annexe VIII : Dispositions particulières aux emplois de la sûreté aérienne et aéroportuaire (Ajoutée par avenant du 31 juillet 2002)",
+          "article": "KALIARTI000037938180",
+          "num": "3"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "majoration",
+            "libelle": "Heures du dimanche",
+            "taux": 50,
+            "condition": "Du taux horaire de base du salarié"
+          }
+        ]
+      }
     }
-  ],
-  "sans_disposition": {}
+  ]
 }

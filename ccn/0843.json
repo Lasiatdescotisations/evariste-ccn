@@ -1597,6 +1597,111 @@
           }
         ]
       }
+    },
+    {
+      "id": "dimanche",
+      "theme": "dimanche",
+      "effet": {
+        "debut": "1978-09-27"
+      },
+      "statut": "relu",
+      "verifie_le": "2027-01-02",
+      "source": [
+        {
+          "texte": "KALITEXT000005688564",
+          "titre_texte": "Convention collective nationale de la boulangerie-pâtisserie du 19 mars 1976",
+          "article": "KALIARTI000005873146",
+          "num": "28"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "majoration",
+            "libelle": "Heures du dimanche",
+            "taux": 20,
+            "condition": "Du salaire horaire de base ; salarié non payé à l'heure : minimum horaire de sa catégorie"
+          }
+        ]
+      },
+      "notes": [
+        "Certains accords départementaux prévoient mieux : voir la règle suivante."
+      ]
+    },
+    {
+      "id": "dimanche.departements",
+      "theme": "dimanche",
+      "effet": {
+        "debut": "1996-06-27",
+        "debut_estime": true
+      },
+      "champ": {
+        "territoire": "Départements cités"
+      },
+      "statut": "relu",
+      "verifie_le": "2027-01-02",
+      "source": [
+        {
+          "texte": "KALITEXT000005688618",
+          "titre_texte": "Accord du 27 juin 1996 relatif au repos hebdomadaire et à la fermeture des boulangeries, boulangeries-pâtisseries, magasins, dépôts ou locaux",
+          "article": "KALIARTI000005873461",
+          "num": "5"
+        },
+        {
+          "texte": "KALITEXT000005688586",
+          "titre_texte": "Loire-Atlantique - Convention collective départementale Avenant du 17 janvier 1995",
+          "article": "KALIARTI000005873335",
+          "num": "28"
+        },
+        {
+          "texte": "KALITEXT000005688636",
+          "titre_texte": "Vendée - Avenant du 18 mars 2002 relatif au travail du dimanche",
+          "article": "KALIARTI000005873533",
+          "num": "1er"
+        },
+        {
+          "texte": "KALITEXT000030316443",
+          "titre_texte": "Bouches-du-Rhône - Avenant n° 3 du 7 novembre 2014 relatif au travail du dimanche",
+          "article": "KALIARTI000030316447",
+          "num": "1er",
+          "extension": "2015-03-11"
+        },
+        {
+          "texte": "KALITEXT000005688604",
+          "titre_texte": "Calvados - Accord n° 2 du 2 mai 1996 relatif au travail des jours fériés ou de repos",
+          "article": "KALIARTI000005873427",
+          "num": "4"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "majoration",
+            "libelle": "Lot-et-Garonne",
+            "taux": 30
+          },
+          {
+            "type": "majoration",
+            "libelle": "Loire-Atlantique",
+            "taux": 25
+          },
+          {
+            "type": "majoration",
+            "libelle": "Vendée",
+            "taux": 30
+          },
+          {
+            "type": "majoration",
+            "libelle": "Bouches-du-Rhône",
+            "taux": 25
+          },
+          {
+            "type": "repos",
+            "libelle": "Calvados",
+            "valeur": "Une demi-journée de repos supplémentaire si le dimanche après-midi est travaillé"
+          }
+        ]
+      }
     }
   ],
   "sans_disposition": {

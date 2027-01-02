@@ -3295,6 +3295,55 @@
         ]
       },
       "verifie_le": "2026-12-24"
+    },
+    {
+      "id": "dimanche",
+      "theme": "dimanche",
+      "effet": {
+        "debut": "1984-05-29"
+      },
+      "statut": "relu",
+      "verifie_le": "2027-01-02",
+      "source": [
+        {
+          "texte": "KALITEXT000005651782",
+          "titre_texte": "Convention collective nationale des vins, cidres, jus de fruits, sirops, spiritueux et liqueurs de France du 13 février 1969",
+          "article": "KALIARTI000005785302",
+          "num": "35"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "recours",
+            "libelle": "Travail ponctuel",
+            "valeur": "Vendanges, surveillance des vinifications, tâches urgentes…",
+            "condition": "Avec la dérogation préfectorale requise"
+          },
+          {
+            "type": "recours",
+            "libelle": "Travail habituel",
+            "valeur": "Visites, réceptions, sécurité, gardiennage, cycles ininterrompus…"
+          },
+          {
+            "type": "majoration",
+            "libelle": "Dimanche exceptionnel",
+            "taux": 100,
+            "condition": "Pas de cumul avec les heures supplémentaires"
+          },
+          {
+            "type": "majoration",
+            "libelle": "Dimanche habituel",
+            "taux": 50,
+            "condition": "S'ajoute aux heures supplémentaires"
+          },
+          {
+            "type": "majoration",
+            "libelle": "Exception",
+            "valeur": "Pas de majoration si la rémunération fixée par écrit à l'embauche tient déjà compte du travail du dimanche"
+          }
+        ]
+      }
     }
   ],
   "sans_disposition": {

@@ -2231,6 +2231,77 @@
       "notes": [
         "Cadres : 90 premiers jours du congé."
       ]
+    },
+    {
+      "id": "dimanche",
+      "theme": "dimanche",
+      "effet": {
+        "debut": "2019-01-11"
+      },
+      "statut": "relu",
+      "verifie_le": "2027-01-02",
+      "source": [
+        {
+          "texte": "KALITEXT000005685156",
+          "titre_texte": "Convention collective nationale du commerce et de la réparation de l'automobile, du cycle et du motocycle et des activités connexes, ainsi que du contrôle technique automobile du 15 janvier 1981",
+          "article": "KALIARTI000038569467",
+          "num": "1.10"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "repos",
+            "libelle": "Repos hebdomadaire",
+            "valeur": "36 heures consécutives au moins, dimanche compris"
+          },
+          {
+            "type": "volontariat",
+            "libelle": "Dérogation temporaire ou exceptionnelle",
+            "valeur": "Volontariat du personnel strictement nécessaire"
+          },
+          {
+            "type": "majoration",
+            "libelle": "Dérogation du préfet",
+            "taux": 100,
+            "condition": "Du salaire horaire brut de base, en plus du repos fixé par l'arrêté"
+          },
+          {
+            "type": "majoration",
+            "libelle": "Autorisation du maire",
+            "taux": 100,
+            "condition": "Du salaire horaire brut de base"
+          },
+          {
+            "type": "repos",
+            "libelle": "Autorisation du maire",
+            "valeur": "Repos équivalent dans la quinzaine qui précède ou qui suit"
+          },
+          {
+            "type": "majoration",
+            "libelle": "Travaux urgents",
+            "taux": 50,
+            "condition": "Du salaire horaire brut de base"
+          },
+          {
+            "type": "limite",
+            "libelle": "Vendeurs de véhicules",
+            "valeur": "5 dimanches par année civile au plus",
+            "condition": "Vendeur itinérant : indemnité de l'article 1.16 à la place de la majoration"
+          },
+          {
+            "type": "repos",
+            "libelle": "Dérogation permanente (repos par roulement)",
+            "valeur": "24 heures consécutives au moins par semaine",
+            "condition": "Modalités fixées par le contrat ; la rémunération en tient compte"
+          },
+          {
+            "type": "majoration",
+            "libelle": "Cumul",
+            "valeur": "Les majorations s'ajoutent aux heures supplémentaires"
+          }
+        ]
+      }
     }
   ],
   "sans_disposition": {

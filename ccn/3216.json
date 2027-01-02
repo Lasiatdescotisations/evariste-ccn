@@ -3213,6 +3213,38 @@
           }
         ]
       }
+    },
+    {
+      "id": "dimanche",
+      "theme": "dimanche",
+      "effet": {
+        "debut": "2020-02-23"
+      },
+      "statut": "relu",
+      "verifie_le": "2027-01-02",
+      "source": [
+        {
+          "texte": "KALITEXT000032593548",
+          "titre_texte": "Convention collective nationale des salariés du négoce des matériaux de construction du 8 décembre 2015.",
+          "article": "KALIARTI000045361061",
+          "num": "1.8"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "repos",
+            "libelle": "Repos hebdomadaire",
+            "valeur": "48 heures, dimanche compris"
+          },
+          {
+            "type": "majoration",
+            "libelle": "Dimanche exceptionnel",
+            "taux": 100,
+            "condition": "Si le salarié n'a pas de repos équivalent dans la semaine qui suit ; s'ajoute aux heures supplémentaires"
+          }
+        ]
+      }
     }
   ],
   "notes": [

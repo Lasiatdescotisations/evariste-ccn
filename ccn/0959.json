@@ -1613,6 +1613,38 @@
           }
         ]
       }
+    },
+    {
+      "id": "dimanche",
+      "theme": "dimanche",
+      "effet": {
+        "debut": "2006-02-25"
+      },
+      "statut": "relu",
+      "verifie_le": "2027-01-02",
+      "source": [
+        {
+          "texte": "KALITEXT000029459570",
+          "titre_texte": "Convention collective nationale des laboratoires de biologie médicale extra-hospitaliers du 3 février 1978.",
+          "article": "KALIARTI000026688852",
+          "num": "9.1.6 (1) (2)"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "majoration",
+            "libelle": "Garde un dimanche",
+            "taux": 50,
+            "condition": "Au moins, du salaire horaire réel, prime d'ancienneté comprise"
+          },
+          {
+            "type": "repos",
+            "libelle": "À la place de la majoration",
+            "valeur": "Repos équivalent, d'un commun accord"
+          }
+        ]
+      }
     }
   ],
   "sans_disposition": {

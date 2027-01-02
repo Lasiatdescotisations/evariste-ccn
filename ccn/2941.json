@@ -1594,6 +1594,73 @@
           }
         ]
       }
+    },
+    {
+      "id": "dimanche",
+      "theme": "dimanche",
+      "effet": {
+        "debut": "2026-05-25"
+      },
+      "statut": "relu",
+      "verifie_le": "2027-01-02",
+      "source": [
+        {
+          "texte": "KALITEXT000025805457",
+          "titre_texte": "Convention collective nationale de la branche de l'aide, de l'accompagnement, des soins et des services à domicile du 21 mai 2010",
+          "article": "KALIARTI000054886269",
+          "num": "19"
+        },
+        {
+          "texte": "KALITEXT000025805457",
+          "titre_texte": "Convention collective nationale de la branche de l'aide, de l'accompagnement, des soins et des services à domicile du 21 mai 2010",
+          "article": "KALIARTI000051319914",
+          "num": "17"
+        },
+        {
+          "texte": "KALITEXT000025805457",
+          "titre_texte": "Convention collective nationale de la branche de l'aide, de l'accompagnement, des soins et des services à domicile du 21 mai 2010",
+          "article": "KALIARTI000025805657",
+          "num": "20",
+          "extension": "2011-12-23"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "majoration",
+            "libelle": "Heures du dimanche",
+            "taux": 45,
+            "condition": "Ou repos de 45 % du temps travaillé, à prendre dans les 2 mois"
+          },
+          {
+            "type": "limite",
+            "libelle": "Rythme",
+            "valeur": "1 dimanche travaillé sur 2 au plus"
+          },
+          {
+            "type": "limite",
+            "libelle": "Équipes de fin de semaine, volontaires",
+            "valeur": "3 dimanches travaillés au plus, puis 1 non travaillé"
+          },
+          {
+            "type": "volontariat",
+            "libelle": "Droit de refus",
+            "valeur": "2 dimanches ou jours fériés par an au plus",
+            "condition": "Sans faute ni motif de licenciement"
+          },
+          {
+            "type": "recours",
+            "libelle": "Mise en place",
+            "valeur": "Consultation du comité social et économique, s'il existe"
+          },
+          {
+            "type": "prime",
+            "libelle": "Astreinte du dimanche",
+            "valeur": "10 points par 24 heures",
+            "condition": "12 points pour une astreinte fractionnée"
+          }
+        ]
+      }
     }
   ],
   "sans_disposition": {

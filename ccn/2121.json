@@ -1722,6 +1722,52 @@
         "Prévoyance (accord du 13 décembre 2024) : taux non relevés."
       ],
       "verifie_le": "2026-12-24"
+    },
+    {
+      "id": "dimanche",
+      "theme": "dimanche",
+      "effet": {
+        "debut": "2026-03-01"
+      },
+      "statut": "relu",
+      "verifie_le": "2027-01-02",
+      "source": [
+        {
+          "texte": "KALITEXT000049878950",
+          "titre_texte": "Annexe IX - Stipulations spécifiques applicables aux techniciens du spectacle et aux artistes interprètes, engagés pour la production de phonogrammes et vidéogrammes musicaux",
+          "article": "KALIARTI000054273017",
+          "num": "3"
+        },
+        {
+          "texte": "KALITEXT000049878950",
+          "titre_texte": "Annexe IX - Stipulations spécifiques applicables aux techniciens du spectacle et aux artistes interprètes, engagés pour la production de phonogrammes et vidéogrammes musicaux",
+          "article": "KALIARTI000049886192",
+          "num": "4"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "majoration",
+            "libelle": "Artistes musiciens et choristes : service effectué un dimanche",
+            "taux": 100,
+            "condition": "Du cachet de base, ou de la rémunération minimum journée si elle est due à la journée"
+          },
+          {
+            "type": "majoration",
+            "libelle": "Techniciens : heures du dimanche",
+            "taux": 50
+          },
+          {
+            "type": "repos",
+            "libelle": "Techniciens : repos hebdomadaire",
+            "valeur": "Peut être donné un autre jour que le dimanche"
+          }
+        ]
+      },
+      "notes": [
+        "Édition phonographique seulement (annexe IX)."
+      ]
     }
   ],
   "sans_disposition": {

@@ -2117,7 +2117,50 @@
       "notes": [
         "Niveaux I à IV."
       ]
+    },
+    {
+      "id": "dimanche",
+      "theme": "dimanche",
+      "effet": {
+        "debut": "2021-02-12"
+      },
+      "statut": "relu",
+      "verifie_le": "2027-01-02",
+      "source": [
+        {
+          "texte": "KALITEXT000039179294",
+          "titre_texte": "Convention collective nationale des activités du déchet du 16 avril 2019 (Avenant n° 62 du 16 avril 2019)",
+          "article": "KALIARTI000043222769",
+          "num": "3.13"
+        },
+        {
+          "texte": "KALITEXT000039179294",
+          "titre_texte": "Convention collective nationale des activités du déchet du 16 avril 2019 (Avenant n° 62 du 16 avril 2019)",
+          "article": "KALIARTI000039179341",
+          "num": "2.11"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "majoration",
+            "libelle": "Heures exceptionnelles du dimanche",
+            "taux": 100,
+            "condition": "Niveaux I à III, sur la base du salaire minimum conventionnel"
+          },
+          {
+            "type": "majoration",
+            "libelle": "Service normal le dimanche, par roulement ou non",
+            "taux": 50,
+            "condition": "Niveaux I à III, sur la base du salaire minimum conventionnel"
+          },
+          {
+            "type": "garantie",
+            "libelle": "Salariés d'astreinte",
+            "valeur": "Au moins 2 dimanches libres sur 4"
+          }
+        ]
+      }
     }
-  ],
-  "sans_disposition": {}
+  ]
 }

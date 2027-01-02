@@ -1576,6 +1576,33 @@
         "Taux fixés par le contrat d'assurance, pas par les accords (vérifié le 19/12/2026)."
       ],
       "verifie_le": "2026-12-24"
+    },
+    {
+      "id": "dimanche",
+      "theme": "dimanche",
+      "effet": {
+        "debut": "1999-12-30"
+      },
+      "statut": "relu",
+      "verifie_le": "2027-01-02",
+      "source": [
+        {
+          "texte": "KALITEXT000005678817",
+          "titre_texte": "Convention collective nationale des chaînes de cafétérias et assimilés du 28 août 1998",
+          "article": "KALIARTI000005849330",
+          "num": "25"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "garantie",
+            "libelle": "2 jours de repos accolés avec le dimanche",
+            "valeur": "Toutes les 4 semaines au moins",
+            "condition": "Samedi et dimanche, ou dimanche et lundi"
+          }
+        ]
+      }
     }
   ],
   "sans_disposition": {

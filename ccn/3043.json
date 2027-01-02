@@ -2373,6 +2373,37 @@
           }
         ]
       }
+    },
+    {
+      "id": "dimanche",
+      "theme": "dimanche",
+      "effet": {
+        "debut": "2026-07-01"
+      },
+      "statut": "relu",
+      "verifie_le": "2027-01-02",
+      "source": [
+        {
+          "texte": "KALITEXT000027172340",
+          "titre_texte": "Convention collective nationale des entreprises de propreté et services associés du 26 juillet 2011",
+          "article": "KALIARTI000054488535",
+          "num": "4.7"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "majoration",
+            "libelle": "Dimanche prévu au planning ou au contrat",
+            "taux": 25
+          },
+          {
+            "type": "majoration",
+            "libelle": "Dimanche exceptionnel, non prévu",
+            "taux": 100
+          }
+        ]
+      }
     }
   ],
   "sans_disposition": {

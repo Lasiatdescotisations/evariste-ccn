@@ -2009,6 +2009,135 @@
         "Forfait par entreprise selon l'effectif ; le texte ne dit rien de l'effectif de 10 salariés exactement.",
         "Entreprises artisanales non concernées : elles relèvent de l'accord du 12 décembre 2001 (art. 1er)."
       ]
+    },
+    {
+      "id": "dimanche",
+      "theme": "dimanche",
+      "effet": {
+        "debut": "2024-06-28",
+        "debut_estime": true,
+        "condition": "Étendu par arrêté du 28/06/2024 ; les entreprises adhérentes des signataires ont pu l'appliquer plus tôt."
+      },
+      "statut": "relu",
+      "verifie_le": "2027-01-02",
+      "source": [
+        {
+          "texte": "KALITEXT000048974375",
+          "titre_texte": "Convention collective nationale de la bijouterie, joaillerie, orfèvrerie, horlogerie (BJOH) du 3 octobre 2023",
+          "article": "KALIARTI000048974532",
+          "num": "39",
+          "extension": "2024-06-28"
+        },
+        {
+          "texte": "KALITEXT000032512711",
+          "titre_texte": "(ex-IDCC 567) Accord du 15 janvier 2016 relatif au travail dominical",
+          "article": "KALIARTI000032512726",
+          "num": "5",
+          "extension": "2016-12-27"
+        },
+        {
+          "texte": "KALITEXT000032512711",
+          "titre_texte": "(ex-IDCC 567) Accord du 15 janvier 2016 relatif au travail dominical",
+          "article": "KALIARTI000032512723",
+          "num": "4",
+          "extension": "2016-12-27"
+        },
+        {
+          "texte": "KALITEXT000032512711",
+          "titre_texte": "(ex-IDCC 567) Accord du 15 janvier 2016 relatif au travail dominical",
+          "article": "KALIARTI000032512725",
+          "num": "4.2",
+          "extension": "2016-12-27"
+        },
+        {
+          "texte": "KALITEXT000032512711",
+          "titre_texte": "(ex-IDCC 567) Accord du 15 janvier 2016 relatif au travail dominical",
+          "article": "KALIARTI000032512727",
+          "num": "6",
+          "extension": "2016-12-27"
+        },
+        {
+          "texte": "KALITEXT000032512711",
+          "titre_texte": "(ex-IDCC 567) Accord du 15 janvier 2016 relatif au travail dominical",
+          "article": "KALIARTI000032512729",
+          "num": "7",
+          "extension": "2016-12-27"
+        },
+        {
+          "texte": "KALITEXT000032512711",
+          "titre_texte": "(ex-IDCC 567) Accord du 15 janvier 2016 relatif au travail dominical",
+          "article": "KALIARTI000032512730",
+          "num": "8",
+          "extension": "2016-12-27"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "majoration",
+            "libelle": "Dimanche exceptionnel",
+            "taux": 30,
+            "condition": "S'ajoute aux heures supplémentaires"
+          },
+          {
+            "type": "repos",
+            "libelle": "À la place de la majoration",
+            "valeur": "Repos équivalent, d'un commun accord"
+          },
+          {
+            "type": "volontariat",
+            "libelle": "Zones et gares : volontariat",
+            "valeur": "Accord écrit, au contrat ou dans un document spécifique"
+          },
+          {
+            "type": "volontariat",
+            "libelle": "Zones et gares : indisponibilités",
+            "valeur": "Jusqu'à 3 dimanches par an, prévenance de 1 mois",
+            "condition": "À défaut d'accord entre l'employeur et le salarié"
+          },
+          {
+            "type": "volontariat",
+            "libelle": "Zones et gares : retour en arrière",
+            "valeur": "Prévenance de 3 mois"
+          },
+          {
+            "type": "limite",
+            "libelle": "Zones et gares : salariés travaillant habituellement la semaine",
+            "valeur": "26 dimanches au plus la première année"
+          },
+          {
+            "type": "majoration",
+            "libelle": "Zones et gares : heures du dimanche",
+            "taux": 150,
+            "condition": "Salaire de base et prime d'ancienneté ; même taux sur la journée au forfait jours ; cumul avec la nuit, pas avec les heures supplémentaires ni les fériés"
+          },
+          {
+            "type": "repos",
+            "libelle": "Zones et gares : à la place de la majoration",
+            "valeur": "Repos rémunéré de valeur équivalente, par accord écrit"
+          },
+          {
+            "type": "garantie",
+            "libelle": "Zones et gares : 2 jours de repos consécutifs",
+            "valeur": "20 semaines par an au moins, sur demande"
+          },
+          {
+            "type": "garantie",
+            "libelle": "Zones et gares : garde d'enfants de moins de 12 ans",
+            "valeur": "80 % des frais, dans la limite de 1 830 € par an et par salarié",
+            "condition": "Sur justificatif"
+          },
+          {
+            "type": "garantie",
+            "libelle": "Zones et gares : travail finissant après 22 h",
+            "valeur": "Transport de retour organisé ou pris en charge par l'employeur"
+          }
+        ]
+      },
+      "notes": [
+        "Zones et gares : magasins ouverts le dimanche en zone touristique, touristique internationale ou commerciale, ou en gare (accord du 15 janvier 2016).",
+        "Commerces de détail : les contreparties légales propres aux zones dérogatoires et aux dimanches du maire restent dues (réserve de l'arrêté du 28 juin 2024)."
+      ]
     }
   ],
   "sans_disposition": {

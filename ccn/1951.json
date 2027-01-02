@@ -1386,6 +1386,50 @@
         "Taux de prévoyance (avenant n° 90 du 5 juin 2024) non relevés dans KALI."
       ],
       "verifie_le": "2026-12-24"
+    },
+    {
+      "id": "dimanche",
+      "theme": "dimanche",
+      "effet": {
+        "debut": "1998-04-25"
+      },
+      "statut": "relu",
+      "verifie_le": "2027-01-02",
+      "source": [
+        {
+          "texte": "KALITEXT000005670316",
+          "titre_texte": "Convention collective nationale des cabinets ou entreprises d'expertises en automobile du 20 novembre 1996",
+          "article": "KALIARTI000005826907",
+          "num": "3.18"
+        },
+        {
+          "texte": "KALITEXT000005670316",
+          "titre_texte": "Convention collective nationale des cabinets ou entreprises d'expertises en automobile du 20 novembre 1996",
+          "article": "KALIARTI000005826899",
+          "num": "3.12"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "majoration",
+            "libelle": "Heures exceptionnelles du dimanche",
+            "taux": 25,
+            "condition": "S'ajoute aux heures supplémentaires"
+          },
+          {
+            "type": "repos",
+            "libelle": "À la place de la majoration",
+            "valeur": "Repos compensateur majoré"
+          },
+          {
+            "type": "repos",
+            "libelle": "Repos hebdomadaire",
+            "valeur": "2 jours consécutifs, dont le dimanche",
+            "condition": "24 heures consécutives au moins en cas de travail exceptionnel le dimanche"
+          }
+        ]
+      }
     }
   ],
   "sans_disposition": {

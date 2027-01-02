@@ -134,6 +134,7 @@
           "avantages",
           "temps_travail",
           "nuit",
+          "dimanche",
           "anciennete_absences"
         ]
       },
@@ -310,6 +311,7 @@
             "avantages",
             "temps_travail",
             "nuit",
+            "dimanche",
             "anciennete_absences",
             "assiette_minima",
             "contrats_particuliers",
@@ -643,6 +645,22 @@
             "properties": {
               "parametres": {
                 "$ref": "#/$defs/p_nuit"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "theme": {
+                "const": "dimanche"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "parametres": {
+                "$ref": "#/$defs/p_dimanche"
               }
             }
           }
@@ -1875,6 +1893,65 @@
                   "contrepartie_financiere",
                   "duree_max",
                   "pause",
+                  "garantie",
+                  "autre"
+                ]
+              },
+              "libelle": {
+                "type": "string"
+              },
+              "valeur": {
+                "type": "string"
+              },
+              "heures": {
+                "type": "number"
+              },
+              "taux": {
+                "type": "number"
+              },
+              "jours": {
+                "type": "number"
+              },
+              "categories": {
+                "type": "array",
+                "items": {
+                  "$ref": "#/$defs/categorie"
+                }
+              },
+              "condition": {
+                "type": "string"
+              }
+            }
+          }
+        }
+      }
+    },
+    "p_dimanche": {
+      "type": "object",
+      "required": [
+        "lignes"
+      ],
+      "additionalProperties": false,
+      "description": "Travail du dimanche : recours, volontariat, contreparties, limites et garanties. Les taux sont repris au thème majorations.",
+      "properties": {
+        "lignes": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "type",
+              "libelle"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "type": {
+                "enum": [
+                  "recours",
+                  "volontariat",
+                  "majoration",
+                  "repos",
+                  "prime",
+                  "limite",
                   "garantie",
                   "autre"
                 ]

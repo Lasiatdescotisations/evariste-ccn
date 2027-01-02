@@ -1294,7 +1294,46 @@
           }
         ]
       }
+    },
+    {
+      "id": "dimanche",
+      "theme": "dimanche",
+      "effet": {
+        "debut": "1993-07-12",
+        "debut_estime": true,
+        "condition": "Étendu par arrêté du 12/07/1993 ; les entreprises adhérentes des signataires ont pu l'appliquer plus tôt."
+      },
+      "statut": "relu",
+      "verifie_le": "2027-01-02",
+      "source": [
+        {
+          "texte": "KALITEXT000005654646",
+          "titre_texte": "Convention collective nationale des sociétés d'assurances du 27 mai 1992",
+          "article": "KALIARTI000005792047",
+          "num": "50 (1)",
+          "extension": "1993-07-12"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "recours",
+            "libelle": "Travail du dimanche lié à la fonction",
+            "valeur": "Mention explicite au contrat de travail"
+          },
+          {
+            "type": "recours",
+            "libelle": "Recours durable pour un nombre significatif de salariés",
+            "valeur": "Négociation avec les organisations syndicales"
+          },
+          {
+            "type": "majoration",
+            "libelle": "Heures du dimanche",
+            "taux": 50,
+            "condition": "À défaut d'accord d'entreprise ; se cumule avec les heures supplémentaires"
+          }
+        ]
+      }
     }
-  ],
-  "sans_disposition": {}
+  ]
 }

@@ -2311,10 +2311,120 @@
           }
         ]
       }
+    },
+    {
+      "id": "dimanche",
+      "theme": "dimanche",
+      "effet": {
+        "debut": "2019-12-11",
+        "debut_estime": true,
+        "condition": "Étendu par arrêté du 11/12/2019 ; les entreprises adhérentes des signataires ont pu l'appliquer plus tôt."
+      },
+      "statut": "relu",
+      "verifie_le": "2027-01-02",
+      "source": [
+        {
+          "texte": "KALITEXT000035836157",
+          "titre_texte": "Accord du 4 juillet 2017 relatif à la dérogation au repos dominical",
+          "article": "KALIARTI000035836171",
+          "num": "1.4",
+          "extension": "2019-12-11"
+        },
+        {
+          "texte": "KALITEXT000035836157",
+          "titre_texte": "Accord du 4 juillet 2017 relatif à la dérogation au repos dominical",
+          "article": "KALIARTI000035836169",
+          "num": "1.3",
+          "extension": "2019-12-11"
+        },
+        {
+          "texte": "KALITEXT000035836157",
+          "titre_texte": "Accord du 4 juillet 2017 relatif à la dérogation au repos dominical",
+          "article": "KALIARTI000035836168",
+          "num": "1.2",
+          "extension": "2019-12-11"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "volontariat",
+            "libelle": "Volontariat",
+            "valeur": "Écrit, pour 6 mois puis pour 1 an renouvelable tacitement",
+            "condition": "Sauf contrat conclu pour travailler en fin de semaine"
+          },
+          {
+            "type": "volontariat",
+            "libelle": "Retour en arrière",
+            "valeur": "Prévenance de 1 mois, 15 jours pour une salariée enceinte"
+          },
+          {
+            "type": "majoration",
+            "libelle": "Heures du dimanche",
+            "taux": 100,
+            "condition": "Rémunération doublée ; au forfait jours, rémunération de la journée doublée"
+          },
+          {
+            "type": "repos",
+            "libelle": "Heures supplémentaires faites le dimanche",
+            "valeur": "Repos équivalent, plus la majoration de 100 %",
+            "condition": "À la place des majorations légales"
+          },
+          {
+            "type": "garantie",
+            "libelle": "2 jours de repos consécutifs",
+            "valeur": "Au moins 10 fois par an",
+            "condition": "Salariés travaillant sur 5 jours ou plus"
+          },
+          {
+            "type": "garantie",
+            "libelle": "Garde d'enfants",
+            "valeur": "Remboursée jusqu'à 40 € par dimanche",
+            "condition": "Enfant de moins de 12 ans (16 ans s'il est handicapé), sur justificatif"
+          },
+          {
+            "type": "garantie",
+            "libelle": "Planning",
+            "valeur": "Affiché pour le trimestre, au moins 1 mois avant le premier dimanche"
+          }
+        ]
+      },
+      "notes": [
+        "Zones touristiques, zones touristiques internationales, zones commerciales et certaines gares, à défaut d'accord d'entreprise conclu avant celui de la branche."
+      ]
+    },
+    {
+      "id": "majorations.dimanche.2017",
+      "theme": "majorations",
+      "effet": {
+        "debut": "2019-12-11",
+        "debut_estime": true,
+        "condition": "Étendu par arrêté du 11/12/2019 ; les entreprises adhérentes des signataires ont pu l'appliquer plus tôt."
+      },
+      "statut": "relu",
+      "verifie_le": "2027-01-02",
+      "source": [
+        {
+          "texte": "KALITEXT000035836157",
+          "titre_texte": "Accord du 4 juillet 2017 relatif à la dérogation au repos dominical",
+          "article": "KALIARTI000035836171",
+          "num": "1.4",
+          "extension": "2019-12-11"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "dimanche",
+            "libelle": "Dimanche, zones touristiques et commerciales, gares (rémunération doublée)",
+            "taux": 100,
+            "unite": "pourcent"
+          }
+        ]
+      }
     }
   ],
   "sans_disposition": {
-    "majorations": "Pas de majoration conventionnelle relevée : taux légaux pour les heures supplémentaires.",
     "primes": "Pas de 13e mois ni de prime de vacances conventionnelle relevés.",
     "deplacements": "Pas d'indemnité conventionnelle chiffrée : barèmes URSSAF (onglet « Code du travail »).",
     "anciennete_absences": "Code du travail : Aucune règle propre. (Relu sur Légifrance le 27/11/2026.)",

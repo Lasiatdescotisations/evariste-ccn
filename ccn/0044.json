@@ -2377,7 +2377,61 @@
           }
         ]
       }
+    },
+    {
+      "id": "dimanche",
+      "theme": "dimanche",
+      "effet": {
+        "debut": "1971-02-11",
+        "debut_estime": true
+      },
+      "statut": "relu",
+      "verifie_le": "2027-01-02",
+      "source": [
+        {
+          "texte": "KALITEXT000005677782",
+          "titre_texte": "Avenant n° 1 du 11 février 1971 relatif aux ouvriers et collaborateurs",
+          "article": "KALIARTI000005846381",
+          "num": "19"
+        },
+        {
+          "texte": "KALITEXT000005677782",
+          "titre_texte": "Avenant n° 1 du 11 février 1971 relatif aux ouvriers et collaborateurs",
+          "article": "KALIARTI000024579200",
+          "num": "12"
+        }
+      ],
+      "parametres": {
+        "lignes": [
+          {
+            "type": "majoration",
+            "libelle": "Heures du dimanche, de jour ou de nuit",
+            "taux": 40,
+            "condition": "Au moins ; si l'horaire habituel ne comporte pas de travail le dimanche"
+          },
+          {
+            "type": "prime",
+            "libelle": "Service continu : équipe commençant le dimanche",
+            "valeur": "Point mensuel × 100 % de 1/174 × coefficient, par heure"
+          },
+          {
+            "type": "prime",
+            "libelle": "Service semi-continu : équipe de nuit finissant ou commençant le dimanche",
+            "valeur": "Point mensuel × 100 % de 1/174 × coefficient, par heure",
+            "condition": "Si deux équipes se succèdent le dimanche, une seule reçoit la prime"
+          },
+          {
+            "type": "repos",
+            "libelle": "Service semi-continu",
+            "valeur": "1 jour de repos par période de 6 mois"
+          },
+          {
+            "type": "majoration",
+            "libelle": "Cumul",
+            "valeur": "La prime de dimanche s'ajoute aux majorations pour heures supplémentaires, sans entrer dans leur calcul"
+          }
+        ]
+      }
     }
-  ],
-  "sans_disposition": {}
+  ]
 }
