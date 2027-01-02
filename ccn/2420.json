@@ -248,17 +248,13 @@
           "FFB"
         ]
       },
-      "statut": "brouillon",
-      "verifie_le": "2026-12-13",
+      "statut": "relu",
+      "verifie_le": "2027-01-02",
       "source": [
         {
           "num": "Avenant n° 78",
           "titre_texte": "Avenant n° 78 du 19 janvier 2026 relatif aux salaires des ingénieurs et cadres du bâtiment",
-          "url": "https://www.juristique.org/conventionnel/salaires-ingenieurs-cadres-batiment-2026"
-        },
-        {
-          "num": "Actualité",
-          "url": "https://www.editions-tissot.fr/actualite/droit-du-travail/salaires-minimaux-des-cadres-du-batiment-nouveaux-montants-au-1er-fevrier"
+          "url": "https://www.juristique.org/wp-content/uploads/2026/03/avenant-78-du-19-janvier-2026-salaires-ingenieurs-cadres-batiment.pdf"
         }
       ],
       "parametres": {
@@ -324,10 +320,9 @@
         ]
       },
       "notes": [
-        "Texte absent de KALI : montants relevés sur une source secondaire, à confirmer sur l'avenant.",
+        "Montants relus le 02/01/2027 sur une copie du texte signé (FFB côté employeurs ; CFDT, CFTC, CFE-CGC et FO côté salariés). Avenant ni étendu ni publié sur Légifrance.",
         "Cadres au forfait jours : minima majorés de 10 % (accord du 11 décembre 2012).",
-        "Nord et Pas-de-Calais : majoration de 2,78 %.",
-        "Reste en brouillon : avenant n° 78 du 19 janvier 2026 publié ni dans KALI ni au Bulletin officiel ; montants relevés sur une source secondaire."
+        "Nord et Pas-de-Calais : majoration de 2,78 %."
       ]
     },
     {
@@ -1426,13 +1421,16 @@
       "id": "taux.formation.2020",
       "theme": "taux",
       "effet": {
-        "debut": "2020-01-01",
+        "debut": "2022-01-01",
         "fin": null,
-        "condition": "Accord du 22 novembre 2019 relatif à l'apprentissage (non étendu) ; date d'effet non relevée",
-        "debut_estime": true
+        "condition": "Article L. 6331-38 du Code du travail, en vigueur depuis le 1er janvier 2022"
       },
-      "statut": "brouillon",
+      "statut": "relu",
       "source": [
+        {
+          "num": "L6331-38 du Code du travail",
+          "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000044981911"
+        },
         {
           "texte": "KALITEXT000042126559",
           "article": "KALIARTI000042126562",
@@ -1448,19 +1446,18 @@
           {
             "libelle": "Cotisation apprentissage BTP (CCCA-BTP)",
             "assiette": "Rémunérations versées dans l'année",
-            "taux": 0.15,
-            "taux_employeur": 0.15,
+            "taux": 0.3,
+            "taux_employeur": 0.3,
             "unite": "pourcent",
-            "condition": "Même taux pour toutes les tailles d'entreprise ; le tableau CAPEB 2026 indique 0,30 %, écart à vérifier"
+            "condition": "Même taux pour toutes les tailles d'entreprise"
           }
         ]
       },
       "notes": [
-        "Cotisation spécifique des employeurs du BTP prévue par le Code du travail ; son taux est fixé par cet accord.",
-        "Prévoyance et frais de santé du BTP (PRO BTP) : taux fixés hors convention collective, non relevés.",
-        "Reste en brouillon : l'accord fixe 0,15 %, un barème professionnel de 2026 indique 0,30 % ; aucun texte plus récent trouvé dans KALI."
+        "Taux fixé par la loi à défaut d'accord : 0,30 % pour le bâtiment, quel que soit l'effectif. La moitié revient à l'opérateur de compétences de la construction (Constructys).",
+        "L'accord du 22 novembre 2019 prévoyait 0,15 %, mais son article 10 en suspend l'application jusqu'à l'extension, qui n'a pas eu lieu."
       ],
-      "verifie_le": "2026-12-24"
+      "verifie_le": "2027-01-02"
     }
   ],
   "notes": [
